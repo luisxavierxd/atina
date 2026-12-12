@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un corral circular para gallinas tiene un diámetro de $10\\text{ m}$. ¿Cuántos metros de malla se necesitan para rodear exactamente todo su contorno?",
+  "options": [
+    "$10\\pi$",
+    "$20\\pi$",
+    "$25\\pi$",
+    "$100\\pi$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. El perímetro de un círculo es $C = \\pi d = 10\\pi\\text{ m}$ (o bien $2\\pi r = 2\\pi(5) = 10\\pi\\text{ m}$).",
+    "Incorrecto. Proviene de sustituir el diámetro ($10\\text{ m}$) como si fuera el radio en la fórmula $2\\pi r$, obteniendo $2\\pi(10) = 20\\pi$.",
+    "Incorrecto. Corresponde al área del círculo ($\\pi r^2 = \\pi \\cdot 5^2 = 25\\pi$) en lugar de su perímetro.",
+    "Incorrecto. Resulta de calcular el área usando el diámetro como si fuera el radio ($\\pi \\cdot 10^2 = 100\\pi$)."
+  ],
+  "solution": "La cantidad de malla necesaria corresponde a la circunferencia (perímetro) del círculo. Con un diámetro $d = 10\\text{ m}$, el radio es $r = \\frac{10}{2} = 5\\text{ m}$:\n\n$$C = \\pi d = 2\\pi r = 2\\pi(5) = 10\\pi\\text{ m}$$",
+  "hint": "Distingue entre el diámetro y el radio, y recuerda que rodear el contorno significa calcular la circunferencia, no el área.",
+  "check": {
+    "answer": "10*pi",
+    "options": [
+      "10*pi",
+      "20*pi",
+      "25*pi",
+      "100*pi"
+    ]
+  }
+}

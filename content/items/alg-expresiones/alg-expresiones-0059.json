@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $6ax - 9ay + 4bx - 6by$?",
+  "options": [
+    "$(3a - 2b)(2x - 3y)$",
+    "$(3a + 2b)(2x - 3y)$",
+    "$(3a + 2b)(2x + 3y)$",
+    "$(3a + 2y)(2x - 3b)$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se asignó signo negativo al término $2b$ al agrupar; al desarrollar resulta $6ax - 9ay - 4bx + 6by$.",
+    "Correcta. Al agrupar de dos en dos se obtiene $3a(2x - 3y) + 2b(2x - 3y) = (3a + 2b)(2x - 3y)$.",
+    "Incorrecta. Se escribió signo positivo en el factor $(2x + 3y)$, lo que hace positivos todos los términos del desarrollo.",
+    "Incorrecta. Se mezclaron las variables al formar los binomios; su desarrollo es $6ax - 9ab + 4xy - 6by$."
+  ],
+  "solution": "Factorizamos por agrupación de términos:\n\n1. Agrupamos los primeros dos términos y los últimos dos:\n\n$$(6ax - 9ay) + (4bx - 6by)$$\n\n2. Extraemos el factor común de cada grupo:\n\n$$3a(2x - 3y) + 2b(2x - 3y)$$\n\n3. Como $(2x - 3y)$ es común a ambos términos, lo factorizamos:\n\n$$(3a + 2b)(2x - 3y)$$",
+  "hint": "Agrupa los dos primeros términos por un lado y los dos últimos por otro, y extrae el factor común de cada pareja para descubrir un binomio repetido.",
+  "check": {
+    "answer": "(3*a + 2*b)*(2*x - 3*y)",
+    "options": [
+      "(3*a - 2*b)*(2*x - 3*y)",
+      "(3*a + 2*b)*(2*x - 3*y)",
+      "(3*a + 2*b)*(2*x + 3*y)",
+      "(3*a + 2*y)*(2*x - 3*b)"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-estadistica-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una cooperativa de apicultores en Campeche registró los kilogramos de miel cosechados en cinco colmenas: $11, 7, 14, 6, 7$. ¿Cuál es la media aritmética de la miel cosechada por colmena, en kilogramos?",
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $7$ es la mediana (y también la moda) del conjunto ordenado $6, 7, 7, 11, 14$, no la media aritmética.",
+    "Incorrecta: $8$ corresponde al rango de los datos ($14 - 6 = 8$), no al promedio.",
+    "Correcta: la suma de los cinco datos es $11 + 7 + 14 + 6 + 7 = 45$, y al dividir entre $5$ se obtiene $\\frac{45}{5} = 9$.",
+    "Incorrecta: $10$ resulta de promediar únicamente el dato menor y el mayor ($\\frac{6 + 14}{2} = 10$), ignorando los demás valores."
+  ],
+  "solution": "Para calcular la **media aritmética**, sumamos todos los valores y dividimos el resultado entre la cantidad total de datos ($5$):\n\n$$\\text{Suma} = 11 + 7 + 14 + 6 + 7 = 45$$\n\n$$\\text{Media} = \\frac{45}{5} = 9$$\n\nPor lo tanto, la media aritmética es $9\\text{ kg}$.",
+  "hint": "Suma los kilogramos de las cinco colmenas y divide el total entre el número de colmenas.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "alg-sistemas-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$y = 4x$\n$x = 3$\n\n¿Cuál es el valor de $y$?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Sustituimos $x = 3$ en la primera ecuación:\n\n$y = 4(3) = 12$\n\nPor lo tanto, el valor de $y$ es $12$.",
+  "hint": "Sustituye el valor conocido de $x$ directamente en la primera ecuación.",
+  "check": {
+    "answer": "12"
+  }
+}

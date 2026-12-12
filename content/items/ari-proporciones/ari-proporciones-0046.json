@@ -1,0 +1,26 @@
+{
+  "id": "ari-proporciones-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una tienda de electrodomésticos, una licuadora tiene un precio de lista de $800$ pesos. Por temporada tiene un $25\\%$ de descuento y, al pagar en efectivo, se aplica un $10\\%$ de descuento adicional sobre el precio ya rebajado. ¿Cuántos pesos paga un cliente que compra la licuadora en efectivo?",
+  "answer": "540",
+  "accept": [],
+  "solution": "Los descuentos sucesivos se aplican uno después del otro, no se suman directamente.\n\n1. Aplicamos el primer descuento del $25\\%$ sobre $800$ pesos:\n$$25\\% \\text{ de } 800 = \\frac{1}{4} \\times 800 = 200$$\n$$\\text{Precio rebajado} = 800 - 200 = 600\\text{ pesos}$$\n\n2. Aplicamos el segundo descuento del $10\\%$ sobre los $600$ pesos:\n$$10\\% \\text{ de } 600 = 60$$\n$$\\text{Precio final} = 600 - 60 = 540\\text{ pesos}$$\n\nEl cliente paga $540$ pesos.",
+  "hint": "Calcula primero el precio con el $25\\%$ de descuento y luego aplica el $10\\%$ sobre ese nuevo precio.",
+  "check": {
+    "answer": "540"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para transportar la cosecha de aguacate de una huerta, $6$ camionetas iguales necesitan hacer $10$ viajes cada una. Si se dispone de $15$ camionetas con la misma capacidad, ¿cuántos viajes deberá hacer cada una para transportar la misma cosecha?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$9$",
+    "$25$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al haber más camionetas, cada una hace menos viajes (proporción inversa): el total de cargas es $6 \\times 10 = 60$, y $\\frac{60}{15} = 4$ viajes por camioneta.",
+    "Incorrecta. Corresponde a cuántos viajes menos hará cada camioneta ($10 - 4 = 6$) en lugar del total de viajes que deberá realizar.",
+    "Incorrecta. Resulta de restar el número de camionetas ($15 - 6 = 9$) o de operar de forma cruzada incorrecta ($\\frac{6 \\times 15}{10} = 9$).",
+    "Incorrecta. Aplica una regla de tres directa en lugar de inversa: $\\frac{10 \\times 15}{6} = 25$."
+  ],
+  "solution": "El número de camionetas y el número de viajes por camioneta son inversamente proporcionales, ya que el total de viajes-camioneta necesarios para la cosecha permanece constante:\n\n$$6 \\times 10 = 15 \\times x$$\n\n$$60 = 15x \\implies x = \\frac{60}{15} = 4$$\n\nCada camioneta deberá hacer **$4$ viajes**.",
+  "hint": "Primero calcula cuántas cargas completas de una camioneta se necesitan en total para mover toda la cosecha.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "25"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "alg-lineales-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $\\frac{x}{3} = 12$?",
+  "options": [
+    "$4$",
+    "$9$",
+    "$15$",
+    "$36$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Resulta de dividir $12$ entre $3$ en lugar de multiplicar ambos lados por $3$.",
+    "Resulta de restar $3$ a $12$ en lugar de aplicar la operación inversa de la división.",
+    "Resulta de sumar $3$ a $12$ en lugar de multiplicar por $3$.",
+    "Correcto. Al multiplicar ambos lados de la ecuación por $3$ se obtiene $x = 12 \\cdot 3 = 36$."
+  ],
+  "solution": "Para despejar $x$, multiplicamos ambos lados de la ecuación por $3$:\n\n$$3 \\cdot \\frac{x}{3} = 12 \\cdot 3$$\n\n$$x = 36$$\n\nComprobación: $\\frac{36}{3} = 12$.",
+  "hint": "Aplica en ambos lados la operación inversa de dividir entre $3$.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "4",
+      "9",
+      "15",
+      "36"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-lineales-0028"
+  ]
+}

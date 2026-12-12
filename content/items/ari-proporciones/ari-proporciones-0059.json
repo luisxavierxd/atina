@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una jornada de reforestación se plantaron pinos, encinos y oyameles en la razón $5:3:2$, respectivamente. Si se plantaron $120$ pinos más que encinos, ¿cuántos árboles se plantaron en total?",
+  "options": [
+    "$240$",
+    "$300$",
+    "$400$",
+    "$600$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Iguala $5k = 120$ como si se hubieran plantado $120$ pinos en total, obteniendo $k = 24$ y un total de $10 \\times 24 = 240$.",
+    "Incorrecta. Halla correctamente $k = 60$, pero responde únicamente con el número de pinos ($5 \\times 60 = 300$) en lugar del total de árboles.",
+    "Incorrecta. Usa la diferencia entre pinos y oyameles ($5k - 2k = 3k = 120$) en vez de pinos y encinos, obteniendo $k = 40$ y $10 \\times 40 = 400$.",
+    "Correcta. Representando las cantidades como $5k$, $3k$ y $2k$, se tiene $5k - 3k = 2k = 120 \\implies k = 60$, por lo que el total es $(5 + 3 + 2) \\times 60 = 600$ árboles."
+  ],
+  "solution": "Representamos las cantidades de pinos, encinos y oyameles mediante una constante de proporcionalidad $k$:\n\n- Pinos: $5k$\n- Encinos: $3k$\n- Oyameles: $2k$\n\nComo se plantaron $120$ pinos más que encinos:\n\n$$5k - 3k = 120 \\implies 2k = 120 \\implies k = 60$$\n\nEl número total de árboles plantados es:\n\n$$(5 + 3 + 2)k = 10k = 10(60) = 600\\text{ árboles}$$",
+  "hint": "Asigna $5k$, $3k$ y $2k$ a cada tipo de árbol y usa la diferencia entre pinos y encinos para encontrar el valor de $k$.",
+  "check": {
+    "answer": "600",
+    "options": [
+      "240",
+      "300",
+      "400",
+      "600"
+    ]
+  }
+}

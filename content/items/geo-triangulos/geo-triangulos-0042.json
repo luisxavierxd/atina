@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un taller de carpintería en Querétaro, se corta una escuadra de madera con forma de triángulo rectángulo cuyos catetos miden $6\\text{ cm}$ y $8\\text{ cm}$. ¿Cuántos centímetros mide su hipotenusa?",
+  "answer": "10",
+  "accept": [],
+  "solution": "Aplicamos el teorema de Pitágoras con los catetos $a = 6$ y $b = 8$:\n$$c^2 = 6^2 + 8^2 = 36 + 64 = 100$$\n$$c = \\sqrt{100} = 10.$$\n\nLa hipotenusa mide $10\\text{ cm}$.",
+  "hint": "Usa el teorema de Pitágoras: el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos.",
+  "check": {
+    "answer": "10"
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Elige el relativo correcto: «El autor ___ obra leímos ayer recibió un premio».",
   "options": [

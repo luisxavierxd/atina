@@ -1,0 +1,26 @@
+{
+  "id": "alg-funciones-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de cerámica, el costo promedio en pesos por taza producida al elaborar $x$ docenas de tazas al día está modelado por la función $C(x) = x^2 - 14x + 85$. ¿Cuál es el costo promedio mínimo, en pesos, por taza?",
+  "answer": "36",
+  "accept": [],
+  "solution": "La función $C(x) = x^2 - 14x + 85$ es una cuadrática con coeficiente principal positivo ($a = 1 > 0$), por lo que su parábola abre hacia arriba y alcanza su valor mínimo en el vértice.\n\nLa coordenada $x$ del vértice es:\n\n$$x_v = -\\frac{b}{2a} = -\\frac{-14}{2(1)} = 7$$\n\nEvaluamos la función en $x = 7$ para obtener el costo promedio mínimo:\n\n$$C(7) = 7^2 - 14(7) + 85 = 49 - 98 + 85 = 36$$\n\nPor lo tanto, el costo promedio mínimo por taza es de $36$ pesos.",
+  "hint": "Primero encuentra la coordenada $x$ del vértice de la parábola con $-\\frac{b}{2a}$ y luego evalúa la función en ese valor.",
+  "check": {
+    "answer": "36"
+  }
+}

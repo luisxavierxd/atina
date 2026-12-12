@@ -1,0 +1,26 @@
+{
+  "id": "geo-analitica-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano de un terreno triangular, donde cada unidad equivale a $1\\text{ metro}$, los vértices se ubican en $A(0, -7)$, $B(2, 1)$ y $C(8, 9)$. Si se tiende un cable recto desde el vértice $A$ hasta el punto medio del lado $BC$, ¿cuál es la longitud del cable, en metros?",
+  "answer": "13",
+  "accept": [],
+  "solution": "Primero encontramos las coordenadas del punto medio $M$ del segmento $BC$ con $B(2, 1)$ y $C(8, 9)$:\n$$M = \\left(\\frac{2 + 8}{2}, \\frac{1 + 9}{2}\\right) = \\left(\\frac{10}{2}, \\frac{10}{2}\\right) = (5, 5)$$\nAhora calculamos la distancia entre $A(0, -7)$ y $M(5, 5)$:\n$$d = \\sqrt{(5 - 0)^2 + (5 - (-7))^2} = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$$\nLa longitud del cable es de $13$ metros.",
+  "hint": "Calcula primero las coordenadas del punto medio entre $B$ y $C$, y después encuentra la distancia desde ese punto hasta $A$.",
+  "check": {
+    "answer": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un triángulo isósceles tiene un perímetro de $42\\text{ cm}$. Si la longitud de su base es $6\\text{ cm}$ menos que el doble de la longitud de uno de sus lados iguales, ¿cuánto mide la base, en centímetros?",
+  "options": [
+    "$12$",
+    "$18$",
+    "$24$",
+    "$26$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este valor corresponde a la longitud de cada uno de los lados iguales ($x = 12\\text{ cm}$) en lugar de la base.",
+    "Correcta. Con $2x + y = 42$ y $y = 2x - 6$ se obtiene $4x - 6 = 42$, de donde $x = 12$ y la base mide $y = 2(12) - 6 = 18\\text{ cm}$.",
+    "Incorrecta. Este resultado proviene de traducir incorrectamente la relación como $y = 2x + 6$, lo que da $4x + 6 = 42 \\implies x = 9$ y $y = 24$.",
+    "Incorrecta. Este error aparece al plantear el perímetro como $x + y = 42$, olvidando que el triángulo isósceles tiene dos lados iguales ($3x - 6 = 42 \\implies x = 16$ y $y = 26$)."
+  ],
+  "solution": "Sea $x$ la longitud de cada uno de los dos lados iguales y $y$ la longitud de la base. Planteamos el sistema:\n\n$2x + y = 42$\n$y = 2x - 6$\n\nSustituimos $y = 2x - 6$ en la primera ecuación:\n\n$2x + (2x - 6) = 42$\n$4x - 6 = 42$\n$4x = 48$\n$x = 12$\n\nCalculamos la longitud de la base:\n\n$y = 2(12) - 6 = 24 - 6 = 18$\n\nComprobación: el perímetro es $12 + 12 + 18 = 42\\text{ cm}$.",
+  "hint": "Recuerda que un triángulo isósceles tiene dos lados de igual longitud $x$ y una base $y$, así que su perímetro es $2x + y$.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "26"
+    ]
+  }
+}

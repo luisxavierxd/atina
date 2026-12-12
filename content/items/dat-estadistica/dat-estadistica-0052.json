@@ -1,0 +1,43 @@
+{
+  "id": "dat-estadistica-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En la siguiente tabla se muestra la altura, en centímetros, de seis macetas de cempasúchil en un vivero de Xochimilco:\n\n| Maceta | $A$ | $B$ | $C$ | $D$ | $E$ | $F$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Altura (cm) | $19$ | $25$ | $16$ | $28$ | $17$ | $21$ |\n\n¿Cuál es el rango de las alturas, en centímetros?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$21$",
+    "$28$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $6$ se obtiene al dividir el rango entre $2$ ($\\frac{28 - 16}{2} = 6$).",
+    "Correcta: el rango es la diferencia entre el valor máximo ($28$) y el valor mínimo ($16$), es decir, $28 - 16 = 12$.",
+    "Incorrecta: $21$ corresponde a la media aritmética de las seis alturas ($\\frac{126}{6} = 21$), no al rango.",
+    "Incorrecta: $28$ es únicamente la altura máxima; faltó restar la altura mínima ($16$)."
+  ],
+  "solution": "El **rango** se calcula restando el dato menor al dato mayor del conjunto.\n\n1. Identificamos la altura máxima en la tabla: $28\\text{ cm}$.\n2. Identificamos la altura mínima en la tabla: $16\\text{ cm}$.\n3. Restamos ambos valores:\n$$\\text{Rango} = 28 - 16 = 12$$\n\nPor lo tanto, el rango de las alturas es $12\\text{ cm}$.",
+  "hint": "Localiza la altura más grande y la más pequeña en la tabla y calcula su diferencia.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "12",
+      "21",
+      "28"
+    ]
+  }
+}

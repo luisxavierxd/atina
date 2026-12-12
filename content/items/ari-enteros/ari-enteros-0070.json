@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La suma de tres números primos distintos es $40$. ¿Cuál es el producto de esos tres números?",
+  "options": [
+    "$74$",
+    "$217$",
+    "$434$",
+    "$722$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al considerar erróneamente al $1$ como número primo usando la terna $1 + 2 + 37 = 40$, cuyo producto es $1 \\times 2 \\times 37 = 74$.",
+    "Incorrecta: se obtiene al hallar correctamente los tres primos ($2$, $7$ y $31$), pero multiplicar únicamente los dos primos impares ($7 \\times 31 = 217$) olvidando el factor $2$.",
+    "Correcta: como la suma $40$ es par, uno de los tres primos debe ser el único primo par ($2$), y los otros dos primos distintos deben sumar $38$; la única pareja posible es $7$ y $31$, cuyo producto con $2$ es $2 \\times 7 \\times 31 = 434$.",
+    "Incorrecta: se obtiene al olvidar que los tres primos deben ser distintos y tomar $2 + 19 + 19 = 40$, obteniendo $2 \\times 19 \\times 19 = 722$."
+  ],
+  "solution": "1. Analizamos la paridad: si los tres primos fueran impares, su suma sería impar. Como la suma es $40$ (par), exactamente uno de los tres primos debe ser par. El único número primo par es $2$.\n\n2. Los otros dos números primos deben ser impares, distintos entre sí y sumar $40 - 2 = 38$.\n\n3. Probamos los primos impares menores que $19$:\n   - $3 + 35 = 38$ ($35$ es compuesto)\n   - $5 + 33 = 38$ ($33$ es compuesto)\n   - $7 + 31 = 38$ (ambos son primos)\n   - $11 + 27 = 38$ ($27$ es compuesto)\n   - $13 + 25 = 38$ ($25$ es compuesto)\n   - $17 + 21 = 38$ ($21$ es compuesto)\n   - $19 + 19 = 38$ (no son distintos)\n\n4. La única terna válida es $2$, $7$ y $31$. Su producto es:\n\n$$2 \\times 7 \\times 31 = 14 \\times 31 = 434$$",
+  "hint": "Piensa en la paridad: la suma de tres números impares siempre es impar, así que uno de los tres primos debe ser el único primo par.",
+  "check": {
+    "answer": "434",
+    "options": [
+      "74",
+      "217",
+      "434",
+      "722"
+    ]
+  }
+}

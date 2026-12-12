@@ -1,0 +1,28 @@
+{
+  "id": "geo-analitica-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano, los puntos $P(-2, 1)$, $Q(1, 6)$ y $R(k, 9)$ son colineales (pertenecen a la misma recta). ¿Cuál es el valor de $k$?",
+  "answer": "14/5",
+  "accept": [
+    "2.8"
+  ],
+  "solution": "Como los tres puntos están sobre una misma recta, la pendiente entre $P$ y $Q$ debe ser igual a la pendiente entre $Q$ y $R$.\nCalculamos la pendiente $m_{PQ}$:\n$$m_{PQ} = \\frac{6 - 1}{1 - (-2)} = \\frac{5}{3}$$\nIgualamos con la pendiente $m_{QR}$:\n$$\\frac{9 - 6}{k - 1} = \\frac{5}{3} \\implies \\frac{3}{k - 1} = \\frac{5}{3}$$\nMultiplicamos en cruz y despejamos $k$:\n$$9 = 5(k - 1)$$\n$$9 = 5k - 5 \\implies 5k = 14 \\implies k = \\frac{14}{5} = 2.8$$",
+  "hint": "Si tres puntos están en la misma recta, la pendiente calculada con $P$ y $Q$ debe ser igual a la pendiente calculada con $Q$ y $R$.",
+  "check": {
+    "answer": "Rational(14,5)"
+  }
+}

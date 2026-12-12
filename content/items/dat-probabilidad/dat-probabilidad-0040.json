@@ -1,0 +1,26 @@
+{
+  "id": "dat-probabilidad-0040",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un botiquín escolar contiene $6$ curitas y varias vendas. Si al tomar un artículo al azar la probabilidad de sacar una curita es $\\frac{1}{4}$, ¿cuántas vendas hay en el botiquín?",
+  "answer": "18",
+  "accept": [],
+  "solution": "Sea $v$ el número de vendas. El total de artículos en el botiquín es $6 + v$.\\n\\nPlanteamos la probabilidad de sacar una curita:\\n$$\\frac{6}{6 + v} = \\frac{1}{4}$$\\n\\nMultiplicando en cruz:\\n$$6 \\times 4 = 6 + v \\implies 24 = 6 + v \\implies v = 18$$\\n\\nHay $18$ vendas en el botiquín.",
+  "hint": "Si $6$ curitas representan $\\frac{1}{4}$ del total de artículos, calcula primero el total y luego resta las curitas.",
+  "check": {
+    "answer": "18"
+  }
+}

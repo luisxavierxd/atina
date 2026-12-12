@@ -1,0 +1,26 @@
+{
+  "id": "alg-expresiones-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una panadería de Guadalajara, una charola rectangular mide $(4x + 5)\\text{ cm}$ de largo y $(3x + 2)\\text{ cm}$ de ancho, con $x > 0$. Al acomodar las galletas, se deja libre un margen uniforme de $1\\text{ cm}$ de ancho junto a cada uno de los cuatro bordes. Si el área del margen libre (en $\\text{cm}^2$) se expresa como $px + q$, ¿cuál es el valor de $p + q$?",
+  "answer": "24",
+  "accept": [],
+  "solution": "Primero calculamos el área total de la charola:\n$$A_{\\text{total}} = (4x + 5)(3x + 2) = 12x^2 + 8x + 15x + 10 = 12x^2 + 23x + 10$$\n\nAl dejar un margen de $1\\text{ cm}$ en cada borde, se restan $2\\text{ cm}$ al largo y $2\\text{ cm}$ al ancho para la zona interior:\n- Largo interior: $(4x + 5) - 2 = 4x + 3$\n- Ancho interior: $(3x + 2) - 2 = 3x$\n\nEl área de la zona interior es:\n$$A_{\\text{interior}} = (4x + 3)(3x) = 12x^2 + 9x$$\n\nRestamos para obtener el área del margen libre:\n$$A_{\\text{margen}} = (12x^2 + 23x + 10) - (12x^2 + 9x) = 14x + 10$$\n\nAsí, $p = 14$ y $q = 10$, de modo que:\n$$p + q = 14 + 10 = 24$$",
+  "hint": "Recuerda que un margen de $1\\text{ cm}$ en los cuatro bordes reduce en $2\\text{ cm}$ tanto el largo como el ancho del rectángulo interior.",
+  "check": {
+    "answer": "24"
+  }
+}

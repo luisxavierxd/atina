@@ -1,0 +1,30 @@
+{
+  "id": "geo-triangulos-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un trapecio $ABCD$ con bases paralelas $AB$ y $CD$, se sabe que $AB = 12\\text{ cm}$, $CD = 3\\text{ cm}$, $\\angle DAB = 60^\\circ$ y $\\angle CBA = 30^\\circ$. ¿Cuántos centímetros mide la diagonal $BD$?",
+  "answer": "21/2",
+  "accept": [
+    "10.5",
+    "42/4",
+    "63/6",
+    "84/8"
+  ],
+  "solution": "Prolongamos los lados no paralelos $AD$ y $BC$ hasta que se crucen en un punto $P$.\n\n1. En el triángulo $APB$, el ángulo en $P$ mide:\n$$\\angle APB = 180^\\circ - 60^\\circ - 30^\\circ = 90^\\circ.$$\nPor lo tanto, $\\triangle APB$ es un triángulo rectángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$ con hipotenusa $AB = 12$. Sus catetos son:\n$$AP = \\frac{12}{2} = 6 \\quad \\text{y} \\quad BP = 6\\sqrt{3}.$$\n\n2. Como $CD \\parallel AB$, los ángulos correspondientes son iguales: $\\angle PDC = 60^\\circ$ y $\\angle PCD = 30^\\circ$. Así, $\\triangle DPC$ también es un triángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$, con hipotenusa $CD = 3$. El cateto opuesto al ángulo de $30^\\circ$ mide:\n$$DP = \\frac{3}{2}.$$\n\n3. En el triángulo rectángulo $BPD$ (recto en $P$), la diagonal $BD$ es la hipotenusa. Aplicamos el teorema de Pitágoras:\n$$BD^2 = DP^2 + BP^2 = \\left(\\frac{3}{2}\\right)^2 + (6\\sqrt{3})^2 = \\frac{9}{4} + 108 = \\frac{9 + 432}{4} = \\frac{441}{4}.$$\n$$BD = \\sqrt{\\frac{441}{4}} = \\frac{21}{2} = 10.5.$$\n\nLa diagonal $BD$ mide $\\frac{21}{2}\\text{ cm}$ (o $10.5\\text{ cm}$).",
+  "hint": "Prolonga los lados $AD$ y $BC$ hasta que se intersequen en un punto $P$. Observa qué ángulo se forma en $P$ y usa triángulos notables de $30^\\circ$-$60^\\circ$-$90^\\circ$ junto con el teorema de Pitágoras.",
+  "check": {
+    "answer": "Rational(21,2)"
+  }
+}

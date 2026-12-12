@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un vivero comunitario de Cuernavaca se registró cuántas macetas de barro compró cada uno de $7$ clientes durante una mañana: $2, 5, 3, 5, 4, 5, 1$. ¿Cuál es la moda del número de macetas compradas por cliente?",
+  "answer": "5",
+  "accept": [],
+  "solution": "La **moda** es el valor que aparece con mayor frecuencia en un conjunto de datos.\n\nContamos cuántas veces aparece cada número:\n- $1$: $1$ vez\n- $2$: $1$ vez\n- $3$: $1$ vez\n- $4$: $1$ vez\n- $5$: $3$ veces\n\nComo el $5$ es el dato que más se repite, la moda es **$5$**.",
+  "hint": "Identifica cuál de los números aparece más veces en la lista.",
+  "check": {
+    "answer": "5"
+  }
+}

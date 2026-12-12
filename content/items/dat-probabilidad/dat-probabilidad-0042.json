@@ -1,0 +1,26 @@
+{
+  "id": "dat-probabilidad-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una práctica de tiro con arco, la probabilidad de que Daniela acierte al blanco es $\\frac{1}{3}$ y la probabilidad de que Rodrigo acierte al blanco es $\\frac{1}{4}$. Si sus disparos son independientes, ¿cuál es la probabilidad de que exactamente uno de los dos acierte? Escribe tu respuesta como fracción.",
+  "answer": "5/12",
+  "accept": [],
+  "solution": "Primero hallamos las probabilidades complementarias (fallar):\\n- $P(\\text{Daniela falle}) = 1 - \\frac{1}{3} = \\frac{2}{3}$\\n- $P(\\text{Rodrigo falle}) = 1 - \\frac{1}{4} = \\frac{3}{4}$\\n\\nQue exactamente uno acierte ocurre en dos casos mutuamente excluyentes:\\n1. Daniela acierta y Rodrigo falla: $\\frac{1}{3} \\times \\frac{3}{4} = \\frac{3}{12}$\\n2. Daniela falla y Rodrigo acierta: $\\frac{2}{3} \\times \\frac{1}{4} = \\frac{2}{12}$\\n\\nSumamos ambos casos:\\n$$P(\\text{exactamente uno}) = \\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$$",
+  "hint": "Divide el evento en dos casos posibles: que solo acierte Daniela o que solo acierte Rodrigo, y suma sus probabilidades.",
+  "check": {
+    "answer": "Rational(5,12)"
+  }
+}

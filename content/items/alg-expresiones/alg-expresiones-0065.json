@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un vivero de Aguascalientes, cada maceta de barro cuesta $(3n + 10)$ pesos y cada bolsa de composta cuesta $(n - 4)$ pesos, con $n > 4$. Si una clienta compra $4$ macetas y $3$ bolsas de composta, y recibe un descuento total de $(2n + 5)$ pesos, ¿qué expresión representa la cantidad que debe pagar, en pesos?",
+  "options": [
+    "$13n - 7$",
+    "$13n + 23$",
+    "$13n + 33$",
+    "$17n + 33$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se omitió multiplicar el término $+10$ por $4$ al calcular el costo de las macetas, usando $12n + 10$ en lugar de $12n + 40$.",
+    "Correcta. El monto total es $4(3n + 10) + 3(n - 4) - (2n + 5) = 12n + 40 + 3n - 12 - 2n - 5 = 13n + 23$.",
+    "Incorrecta. No se distribuyó el signo negativo al $+5$ del descuento, escribiendo $-2n + 5$ en lugar de $-2n - 5$.",
+    "Incorrecta. Se sumó el descuento $(2n + 5)$ al subtotal en vez de restarlo."
+  ],
+  "solution": "Planteamos la expresión para el costo total restando el descuento al importe de las macetas y la composta:\n\n$$4(3n + 10) + 3(n - 4) - (2n + 5)$$\n\nDesarrollamos cada paréntesis con cuidado en los signos:\n\n$$= 12n + 40 + 3n - 12 - 2n - 5$$\n\nReducimos términos semejantes:\n\n$$= (12 + 3 - 2)n + (40 - 12 - 5) = 13n + 23$$",
+  "hint": "Expresa primero el costo de las $4$ macetas y de las $3$ bolsas de composta, súmalos y al final resta todo el paréntesis del descuento.",
+  "check": {
+    "answer": "13*n + 23",
+    "options": [
+      "13*n - 7",
+      "13*n + 23",
+      "13*n + 33",
+      "17*n + 33"
+    ]
+  }
+}

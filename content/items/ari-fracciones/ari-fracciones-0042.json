@@ -1,0 +1,28 @@
+{
+  "id": "ari-fracciones-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una atleta entrena en una pista cuya vuelta mide $0.4$ kilómetros. Si da $9$ vueltas completas, ¿cuántos kilómetros recorre en total?",
+  "answer": "3.6",
+  "accept": [
+    "18/5"
+  ],
+  "solution": "Para hallar la distancia total, multiplicamos $0.4$ por $9$.\nComo $4 \\times 9 = 36$ y el factor $0.4$ tiene una cifra decimal, colocamos el punto dejando una cifra decimal:\n$0.4 \\times 9 = 3.6$\nLa atleta recorre $3.6$ kilómetros en total.",
+  "hint": "Multiplica la longitud de una vuelta por el número total de vueltas.",
+  "check": {
+    "answer": "Rational(18,5)"
+  }
+}

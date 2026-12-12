@@ -1,0 +1,29 @@
+{
+  "id": "geo-areas-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una empacadora en Mazatlán utiliza latas metálicas con forma de cilindro circular recto cerradas por ambas tapas. Si el radio de la base de cada lata mide $4\\text{ cm}$ y su área superficial total es de $62\\pi\\text{ cm}^2$, ¿cuál es la altura de la lata, en centímetros?",
+  "answer": "3.75",
+  "accept": [
+    "15/4",
+    "30/8"
+  ],
+  "solution": "El área superficial total $A_T$ de un cilindro cerrado es la suma de las áreas de sus dos tapas circulares y su área lateral:\n$$A_T = 2\\pi r^2 + 2\\pi r h$$\n\nSustituimos $r = 4$ y $A_T = 62\\pi$:\n$$2\\pi(4)^2 + 2\\pi(4)h = 62\\pi$$\n$$32\\pi + 8\\pi h = 62\\pi$$\n\nDividimos ambos lados entre $\\pi$ y despejamos $h$:\n$$32 + 8h = 62 \\Rightarrow 8h = 30 \\Rightarrow h = \\frac{30}{8} = \\frac{15}{4} = 3.75\\text{ cm}$$\n\nPor lo tanto, la altura de la lata es $3.75$ (o $\\frac{15}{4}$).",
+  "hint": "Recuerda que el área total del cilindro incluye dos tapas circulares ($2\\pi r^2$) además de la superficie lateral ($2\\pi r h$).",
+  "check": {
+    "answer": "Rational(15,4)"
+  }
+}

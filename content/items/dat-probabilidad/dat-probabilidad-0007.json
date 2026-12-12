@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-medium",
-    "batch": "2026-12-12-g64y"
+    "batch": "2026-12-12-g64y",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una clínica de Querétaro, dos médicos revisan de manera independiente la misma radiografía. La probabilidad de que el primer médico detecte una fractura pequeña es $\\frac{3}{4}$ y la probabilidad de que el segundo la detecte es $\\frac{2}{3}$. ¿Cuál es la probabilidad de que **exactamente uno** de los dos médicos detecte la fractura?",
   "options": [

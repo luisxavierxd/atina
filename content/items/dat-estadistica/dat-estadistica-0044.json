@@ -1,0 +1,29 @@
+{
+  "id": "dat-estadistica-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una escuela secundaria pública de San Luis Potosí se preguntó a $12$ alumnos cuántos hermanos tienen. Los resultados se muestran en la siguiente tabla:\n\n| Número de hermanos | Cantidad de alumnos |\n| :---: | :---: |\n| $0$ | $2$ |\n| $1$ | $3$ |\n| $2$ | $4$ |\n| $3$ | $2$ |\n| $4$ | $1$ |\n\n¿Cuál es la media aritmética del número de hermanos de estos $12$ alumnos?",
+  "answer": "1.75",
+  "accept": [
+    "7/4",
+    "14/8"
+  ],
+  "solution": "Para calcular la **media aritmética** a partir de una tabla de frecuencias, multiplicamos cada valor por su frecuencia, sumamos los productos y dividimos entre el total de alumnos.\n\n1. Suma total de hermanos:\n$$0(2) + 1(3) + 2(4) + 3(2) + 4(1) = 0 + 3 + 8 + 6 + 4 = 21$$\n\n2. Total de alumnos:\n$$2 + 3 + 4 + 2 + 1 = 12$$\n\n3. Media aritmética:\n$$\\frac{21}{12} = \\frac{7}{4} = 1.75$$\n\nLa media aritmética es **$1.75$** (equivalente a $\\frac{7}{4}$).",
+  "hint": "Multiplica cada número de hermanos por la cantidad de alumnos correspondiente, suma esos resultados y divide entre $12$.",
+  "check": {
+    "answer": "Rational(7,4)"
+  }
+}

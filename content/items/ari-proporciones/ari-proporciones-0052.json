@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un vivero hay $25$ macetas de barro, de las cuales $15$ tienen cactus. ¿Qué porcentaje de las macetas tiene cactus?",
+  "options": [
+    "$10\\%$",
+    "$15\\%$",
+    "$40\\%$",
+    "$60\\%$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Toma la cantidad de macetas sin cactus ($25 - 15 = 10$) como si fuera directamente un porcentaje.",
+    "Incorrecta. Confunde el número de macetas con cactus ($15$) con el porcentaje.",
+    "Incorrecta. Corresponde al porcentaje de macetas que no tienen cactus: $\\frac{10}{25} \\times 100\\% = 40\\%$.",
+    "Correcta. La proporción de macetas con cactus es $\\frac{15}{25} = \\frac{60}{100}$, que equivale al $60\\%$."
+  ],
+  "solution": "Para hallar el porcentaje, dividimos la cantidad de macetas con cactus entre el total y multiplicamos por $100\\%$:\n\n$$\\frac{15}{25} \\times 100\\% = \\frac{3}{5} \\times 100\\% = 60\\%$$\n\nTambién puede verse amplificando la fracción por $4$: $\\frac{15 \\times 4}{25 \\times 4} = \\frac{60}{100} = 60\\%$.",
+  "hint": "Expresa $15$ de $25$ como una fracción y conviértela a una fracción equivalente con denominador $100$.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "10",
+      "15",
+      "40",
+      "60"
+    ]
+  }
+}

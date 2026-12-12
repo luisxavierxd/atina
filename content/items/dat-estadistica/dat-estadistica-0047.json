@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una cooperativa apícola de Campeche, las primeras $6$ entregas semanales de miel tuvieron un promedio de $35\\text{ kg}$ por entrega. Después se corrigió el registro de una de esas entregas —que se había anotado como $29\\text{ kg}$ cuando en realidad fue de $41\\text{ kg}$— y se añadió una séptima entrega de $51\\text{ kg}$. ¿Cuál es el nuevo promedio, en kilogramos, de las $7$ entregas?",
+  "answer": "39",
+  "accept": [],
+  "solution": "1. Calculamos la suma inicial registrada de las $6$ entregas:\n$$6 \\times 35 = 210\\text{ kg}$$\n\n2. Aplicamos la corrección al sustituir $29\\text{ kg}$ por $41\\text{ kg}$ (un aumento de $41 - 29 = 12\\text{ kg}$):\n$$210 + 12 = 222\\text{ kg}$$\n\n3. Sumamos la séptima entrega de $51\\text{ kg}$:\n$$222 + 51 = 273\\text{ kg}$$\n\n4. Dividimos entre el total de $7$ entregas:\n$$\\frac{273}{7} = 39\\text{ kg}$$\n\nEl nuevo promedio es **$39$**.",
+  "hint": "Obtén primero la suma total de las $6$ entregas iniciales, ajusta esa suma con la diferencia del error, agrega la séptima entrega y divide entre $7$.",
+  "check": {
+    "answer": "39"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $x$ que satisface la ecuación $2x + 10 = 18$?",
+  "options": [
+    "$-1$",
+    "$4$",
+    "$8$",
+    "$14$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de dividir $18$ entre $2$ primero y luego restar $10$ sin haberlo dividido entre $2$: $9 - 10 = -1$.",
+    "Correcta. Primero se resta $10$ en ambos lados ($2x = 8$) y después se divide entre $2$ ($x = 4$).",
+    "Incorrecta. Se restó $10$ correctamente para obtener $2x = 8$, pero se omitió dividir entre $2$.",
+    "Incorrecta. Se sumó $10$ en lugar de restarlo ($2x = 28$) y luego se dividió entre $2$."
+  ],
+  "solution": "Restamos $10$ en ambos lados de la ecuación:\n\n$$2x = 18 - 10$$\n$$2x = 8$$\n\nAhora dividimos ambos lados entre $2$:\n\n$$x = \\frac{8}{2} = 4$$\n\nComprobación: $2(4) + 10 = 8 + 10 = 18$.",
+  "hint": "Primero aísla el término $2x$ restando $10$ en ambos lados y después despeja $x$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-1",
+      "4",
+      "8",
+      "14"
+    ]
+  }
+}

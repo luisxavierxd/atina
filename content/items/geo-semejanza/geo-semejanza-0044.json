@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un parque, dos andadores rectos $PR$ y $QS$ se cruzan en un punto $O$, de modo que $O$ queda entre $P$ y $R$, y también entre $Q$ y $S$. Los bordes rectos $PQ$ y $RS$ son paralelos entre sí. Si $OP = 6\\text{ m}$, $OR = 9\\text{ m}$ y $PQ = 8\\text{ m}$, ¿cuántos metros mide el segmento $RS$?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Analizamos los triángulos $OPQ$ y $ORS$:\n\n1. $\\angle POQ = \\angle ROS$ por ser ángulos opuestos por el vértice.\n2. Como $PQ \\parallel RS$, los ángulos $\\angle OPQ$ y $\\angle ORS$ son alternos internos, por lo que son iguales.\n3. Por el criterio AA, $\\triangle OPQ \\sim \\triangle ORS$, con $OP$ correspondiente a $OR$ y $PQ$ correspondiente a $RS$.\n4. Planteamos la proporción:\n$$\\frac{RS}{PQ} = \\frac{OR}{OP} \\implies \\frac{RS}{8} = \\frac{9}{6} = \\frac{3}{2}$$\n5. Despejamos $RS$:\n$$RS = 8 \\cdot \\frac{3}{2} = 12$$\n\nEl segmento $RS$ mide $12\\text{ m}$.",
+  "hint": "Usa ángulos opuestos por el vértice y ángulos alternos internos entre las rectas paralelas para mostrar que $\\triangle OPQ \\sim \\triangle ORS$.",
+  "check": {
+    "answer": "12"
+  }
+}

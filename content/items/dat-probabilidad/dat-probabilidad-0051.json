@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una estación ambiental de Saltillo hay dos sensores que operan de manera independiente. La probabilidad de que el sensor $1$ registre una medición correcta es de $0.9$, y la probabilidad de que el sensor $2$ registre una medición correcta es de $0.8$. ¿Cuál es la probabilidad de que el sensor $1$ no registre una medición correcta y el sensor $2$ sí lo haga?",
+  "options": [
+    "$0.08$",
+    "$0.1$",
+    "$0.18$",
+    "$0.72$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La probabilidad de que el sensor $1$ falle es $1 - 0.9 = 0.1$; al multiplicar por $0.8$ se obtiene $0.08$.",
+    "Se obtiene al restar las dos probabilidades dadas ($0.9 - 0.8$) en vez de usar el complemento y multiplicar.",
+    "Corresponde al caso inverso: que el sensor $1$ sí acierte y el sensor $2$ no ($0.9 \\cdot 0.2 = 0.18$).",
+    "Corresponde a la probabilidad de que ambos sensores registren una medición correcta ($0.9 \\cdot 0.8 = 0.72$)."
+  ],
+  "solution": "Primero hallamos la probabilidad del evento complementario para el sensor $1$:\n$$P(\\text{sensor } 1 \\text{ incorrecto}) = 1 - 0.9 = 0.1$$\nComo los sensores operan de forma independiente, multiplicamos esta probabilidad por la de que el sensor $2$ acierte:\n$$P = 0.1 \\times 0.8 = 0.08$$",
+  "hint": "Calcula primero la probabilidad de que el sensor $1$ no registre una medición correcta y luego multiplica por la probabilidad del sensor $2$.",
+  "check": {
+    "answer": "Rational(2,25)",
+    "options": [
+      "Rational(2,25)",
+      "Rational(1,10)",
+      "Rational(9,50)",
+      "Rational(18,25)"
+    ]
+  }
+}

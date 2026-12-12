@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el mayor factor primo del número $78$?",
+  "answer": "13",
+  "accept": [],
+  "solution": "Descomponemos $78$ en factores primos:\n\n$$78 = 2 \\times 39 = 2 \\times 3 \\times 13$$\n\nComo $2$, $3$ y $13$ son números primos, el mayor factor primo de $78$ es $13$.",
+  "hint": "Divide $78$ entre sus divisores primos más pequeños ($2$, $3$, etc.) hasta que solo queden factores primos.",
+  "check": {
+    "answer": "13"
+  }
+}

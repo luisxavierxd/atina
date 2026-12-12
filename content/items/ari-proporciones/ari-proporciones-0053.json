@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una cafetería se utilizan $6$ cucharadas de café molido para preparar $4$ tazas de café. Si se mantiene la misma proporción, ¿cuántas cucharadas de café molido se necesitan para preparar $12$ tazas?",
+  "options": [
+    "$8$",
+    "$14$",
+    "$18$",
+    "$24$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de invertir la razón en la regla de tres y calcular $\\frac{4 \\times 12}{6} = 8$.",
+    "Incorrecta. Usa un razonamiento aditivo: como $12$ es $8$ unidades mayor que $4$, suma $6 + 8 = 14$ en lugar de conservar la proporción.",
+    "Correcta. Como $12$ tazas es el triple de $4$ tazas, se necesita el triple de café: $6 \\times 3 = 18$ cucharadas.",
+    "Incorrecta. Resulta de multiplicar $6 \\times 4 = 24$ sin relacionar la razón con las $12$ tazas."
+  ],
+  "solution": "Planteamos una regla de tres directa donde $x$ es el número de cucharadas necesarias:\n\n$$\\frac{6}{4} = \\frac{x}{12}$$\n\nDespejamos $x$:\n\n$$x = \\frac{6 \\times 12}{4} = 6 \\times 3 = 18$$\n\nSe necesitan **$18$ cucharadas** de café molido.",
+  "hint": "Observa cuántas veces caben $4$ tazas en $12$ tazas y multiplica por ese mismo factor las cucharadas de café.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "8",
+      "14",
+      "18",
+      "24"
+    ]
+  }
+}

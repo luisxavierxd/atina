@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Dos cisternas, A y B, contienen cierta cantidad de agua. Si se pasan $150$ litros de la cisterna A a la cisterna B, ambas quedan con la misma cantidad de agua. En cambio, si se pasan $50$ litros de la cisterna B a la cisterna A, la cisterna A tendría el triple de agua que la cisterna B. ¿Cuántos litros de agua contiene inicialmente la cisterna A?",
+  "options": [
+    "$250$",
+    "$325$",
+    "$400$",
+    "$550$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este valor corresponde a la cantidad inicial de agua en la cisterna B ($250$ litros) en lugar de la cisterna A.",
+    "Incorrecta. Este resultado surge al plantear la primera condición como $a - b = 150$ (olvidando que la cisterna B también aumenta $150$ litros), lo que lleva a $b = 175$ y $a = 325$.",
+    "Incorrecta. Este número corresponde a la cantidad de litros que tendría cada cisterna al igualarse ($550 - 150 = 400$), no a la cantidad inicial en A.",
+    "Correcta. De $a - 150 = b + 150$ se tiene $a = b + 300$, y al sustituir en $a + 50 = 3(b - 50)$ resulta $b = 250$, por lo que $a = 550$ litros."
+  ],
+  "solution": "Sea $a$ la cantidad inicial de litros en la cisterna A y $b$ la cantidad inicial en la cisterna B.\n\n1. Si se pasan $150$ litros de A a B, quedan iguales:\n$a - 150 = b + 150 \\implies a = b + 300$\n\n2. Si se pasan $50$ litros de B a A, A tiene el triple que B:\n$a + 50 = 3(b - 50)$\n\nSustituimos $a = b + 300$ en la segunda ecuación:\n\n$(b + 300) + 50 = 3b - 150$\n$b + 350 = 3b - 150$\n$350 + 150 = 3b - b$\n$500 = 2b \\implies b = 250$\n\nHallamos el valor de $a$:\n\n$a = 250 + 300 = 550$\n\nComprobación: $550 - 150 = 400 = 250 + 150$, y $550 + 50 = 600 = 3(250 - 50)$.",
+  "hint": "Cuando se pasa agua de una cisterna a otra, una cantidad disminuye mientras la otra aumenta exactamente en la misma medida.",
+  "check": {
+    "answer": "550",
+    "options": [
+      "250",
+      "325",
+      "400",
+      "550"
+    ]
+  }
+}

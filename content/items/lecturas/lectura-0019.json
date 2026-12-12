@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q2: nota: El argumento de don Aurelio está en el párrafo que empieza en la línea 15 (tercer párrafo). Es correcto. | llm: q3: nota: La comparación sugiere que los archivos son algo frágil que se protege para que la comunidad se recupere después. El distractor D es demasiado categórico. | llm: q4: nota: El desenlace muestra a Ramiro envolviendo los tomos sin replicar y siguiendo a don Aurelio. Esto sugiere un cambio de actitud, pero el texto no dice sus motivos. Por eso A y C son plausibles,"
   },
   "passageId": "lectura-0019",
   "questions": [

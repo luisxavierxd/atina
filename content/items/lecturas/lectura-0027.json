@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "llm: q2: nota: La analogía se extiende hasta la línea 18 («la tubería decidió socorrer a la vecina»), no termina en la línea 17. | llm: q3: nota: Error menor de redacción en el enunciado: «En la oración línea 27» (falta «de la» o «En la línea 27»)."
   },
   "passageId": "lectura-0027",
   "questions": [

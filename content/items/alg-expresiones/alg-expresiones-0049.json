@@ -1,0 +1,26 @@
+{
+  "id": "alg-expresiones-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $a$ y $b$ son números reales positivos tales que $6a^2 + ab - 15b^2 = 0$, ¿cuál es el valor de $\\frac{a^2 + b^2}{ab}$?",
+  "answer": "13/6",
+  "accept": [],
+  "solution": "Factorizamos el trinomio homogéneo $6a^2 + ab - 15b^2$. Buscamos dos números cuyo producto sea $6(-15) = -90$ y cuya suma sea $1$; esos números son $10$ y $-9$:\n$$6a^2 + 10ab - 9ab - 15b^2 = 0$$\n$$2a(3a + 5b) - 3b(3a + 5b) = 0$$\n$$(2a - 3b)(3a + 5b) = 0$$\n\nComo $a > 0$ y $b > 0$, se cumple que $3a + 5b > 0$, así que necesariamente:\n$$2a - 3b = 0 \\implies 2a = 3b \\implies \\frac{a}{b} = \\frac{3}{2}$$\n\nReescribimos la expresión pedida separando la fracción:\n$$\\frac{a^2 + b^2}{ab} = \\frac{a}{b} + \\frac{b}{a} = \\frac{3}{2} + \\frac{2}{3} = \\frac{9 + 4}{6} = \\frac{13}{6}$$",
+  "hint": "Factoriza la ecuación cuadrática como producto de dos binomios en $a$ y $b$, y usa que ambos números son positivos para hallar la razón $\\frac{a}{b}$.",
+  "check": {
+    "answer": "Rational(13,6)"
+  }
+}

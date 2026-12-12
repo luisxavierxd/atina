@@ -1,0 +1,26 @@
+{
+  "id": "alg-lineales-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller textil de Oaxaca, Sofía y Diego elaboran tapetes. Durante un mes, Sofía tejió $4$ tapetes menos que el doble de los que tejió Diego. Si entre los dos tejieron $38$ tapetes en total, ¿cuántos tapetes tejió Sofía?",
+  "answer": "24",
+  "accept": [],
+  "solution": "Sea $d$ el número de tapetes que tejió Diego. Entonces Sofía tejió $2d - 4$ tapetes. Como entre los dos tejieron $38$:\n\n$$d + (2d - 4) = 38$$\n$$3d - 4 = 38$$\n$$3d = 42$$\n$$d = 14$$\n\nEsto corresponde a los tapetes de Diego. Para hallar los que tejió Sofía sustituimos $d = 14$:\n\n$$2(14) - 4 = 28 - 4 = 24$$\n\nComprobación: $14 + 24 = 38$.",
+  "hint": "Usa una incógnita para los tapetes de Diego, expresa los de Sofía en términos de esa incógnita y verifica al final por quién pregunta el enunciado.",
+  "check": {
+    "answer": "24"
+  }
+}

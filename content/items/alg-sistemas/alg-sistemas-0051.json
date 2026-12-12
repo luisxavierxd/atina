@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Dado el siguiente sistema de ecuaciones:\n\n$m - n = 7$\n$n = 4$\n\n¿Cuál es el valor de $m$?",
+  "options": [
+    "$-3$",
+    "$3$",
+    "$11$",
+    "$28$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este resultado se obtiene al calcular $4 - 7 = -3$ en lugar de sumar $4$ a ambos lados de la ecuación.",
+    "Incorrecta. Este valor resulta de restar $4$ a $7$ ($7 - 4 = 3$) en vez de sumarlo al despejar $m$.",
+    "Correcta. Al sustituir $n = 4$ en $m - n = 7$ se obtiene $m - 4 = 7$, de donde $m = 7 + 4 = 11$.",
+    "Incorrecta. Este resultado proviene de multiplicar $7 \\times 4 = 28$ en lugar de sumar ambos números."
+  ],
+  "solution": "Sustituimos el valor conocido $n = 4$ en la primera ecuación:\n\n$m - 4 = 7$\n\nSumamos $4$ en ambos lados para despejar $m$:\n\n$m = 7 + 4 = 11$\n\nComprobación: $11 - 4 = 7$.",
+  "hint": "Sustituye directamente el valor de $n$ en la primera ecuación y despeja $m$ usando la operación inversa a la resta.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "-3",
+      "3",
+      "11",
+      "28"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un restaurante en Oaxaca tiene $22$ mesas en total, algunas con capacidad para $4$ personas y otras para $6$ personas. Cuando todas las mesas están ocupadas a su máxima capacidad, caben exactamente $116$ comensales. ¿Cuántas mesas para $4$ personas tiene el restaurante?",
+  "options": [
+    "$8$",
+    "$11$",
+    "$14$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al resolver el sistema $x + y = 22$ y $4x + 6y = 116$ se obtiene $2x = 16$, por lo que hay $8$ mesas para $4$ personas.",
+    "Este resultado se obtiene al dividir las $22$ mesas entre $2$, suponiendo igual cantidad de cada tipo.",
+    "Este es el número de mesas para $6$ personas ($y = 14$), no el de mesas para $4$ personas.",
+    "Este error ocurre al llegar a $2x = 16$ tras eliminar $y$ y olvidar dividir entre $2$."
+  ],
+  "solution": "Sea $x$ el número de mesas para $4$ personas y $y$ el número de mesas para $6$ personas. Planteamos el sistema:\n\n$x + y = 22$\n\n$4x + 6y = 116$\n\nMultiplicamos la primera ecuación por $6$:\n\n$6x + 6y = 132$\n\nRestamos la segunda ecuación a la ecuación anterior:\n\n$(6x + 6y) - (4x + 6y) = 132 - 116$\n\n$2x = 16$\n\n$x = 8$\n\nComprobación: si $x = 8$, entonces $y = 22 - 8 = 14$, y la capacidad total es $4(8) + 6(14) = 32 + 84 = 116$ comensales.",
+  "hint": "Define una incógnita para cada tipo de mesa y escribe una ecuación para el total de mesas y otra para el total de personas.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "11",
+      "14",
+      "16"
+    ]
+  }
+}

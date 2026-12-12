@@ -1,0 +1,30 @@
+{
+  "id": "alg-cuadraticas-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de la solución positiva de la ecuación $(2x + 1)^2 = x^2 + 5$?",
+  "answer": "2/3",
+  "accept": [
+    "4/6",
+    "6/9",
+    "8/12"
+  ],
+  "solution": "Desarrollamos el binomio al cuadrado en el lado izquierdo:\n\n$$4x^2 + 4x + 1 = x^2 + 5$$\n\nAgrupamos todos los términos en el primer miembro:\n\n$$3x^2 + 4x - 4 = 0$$\n\nFactorizamos (o aplicamos la fórmula general):\n\n$$(3x - 2)(x + 2) = 0$$\n\nLas soluciones son $x = \\frac{2}{3}$ y $x = -2$. Por lo tanto, la solución positiva es $\\frac{2}{3}$.",
+  "hint": "Desarrolla correctamente el binomio al cuadrado $(2x + 1)^2$ sin olvidar el término lineal, luego iguala a cero y resuelve.",
+  "check": {
+    "answer": "Rational(2,3)"
+  }
+}

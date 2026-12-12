@@ -1,0 +1,26 @@
+{
+  "id": "ari-fracciones-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una cafetería se compraron $4.5$ kilogramos de café molido para empacarlo por completo en bolsas de $\\frac{3}{8}$ de kilogramo cada una. ¿Cuántas bolsas se llenan en total?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Para saber cuántas bolsas se llenan, dividimos $4.5$ entre $\\frac{3}{8}$.\n1. Convertimos $4.5$ a fracción: $4.5 = \\frac{9}{2}$.\n2. Dividimos multiplicando por el recíproco de $\\frac{3}{8}$:\n$\\frac{9}{2} \\div \\frac{3}{8} = \\frac{9}{2} \\times \\frac{8}{3} = \\frac{72}{6} = 12$\nSe llenan $12$ bolsas en total.",
+  "hint": "Convierte $4.5$ a fracción y divide esa cantidad entre $\\frac{3}{8}$ multiplicando por su recíproco.",
+  "check": {
+    "answer": "12"
+  }
+}

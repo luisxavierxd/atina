@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0044",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para un festival cultural se dispone de $5$ músicos de cuerda y $4$ músicos de viento. Se formará un trío integrado por $2$ músicos de cuerda y $1$ de viento, y luego se asignará a cada uno de los $3$ elegidos un turno distinto para su solo (primero, segundo o tercero), con la condición de que el músico de viento no puede tocar en el primer turno. ¿De cuántas maneras distintas puede organizarse la presentación?",
+  "options": [
+    "$80$",
+    "$160$",
+    "$240$",
+    "$320$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se obtiene al contar solo un orden para los dos últimos turnos (por ejemplo, $5 \\times 4 \\times 4 = 80$) o al olvidar que los $2$ músicos de cuerda pueden intercambiar sus turnos.",
+    "Correcta: hay $\\binom{5}{2} \\times 4 = 40$ tríos posibles y, por cada trío, $2 \\times 2! = 4$ asignaciones válidas de turno, dando $40 \\times 4 = 160$.",
+    "Se obtiene al multiplicar los $40$ tríos por todos los $3! = 6$ órdenes posibles ($40 \\times 6 = 240$), olvidando que el músico de viento no puede ir en el primer turno.",
+    "Se obtiene al usar $5 \\times 4 = 20$ en lugar de $\\binom{5}{2} = 10$ al elegir a los músicos de cuerda y multiplicar luego por $4$ y por los $4$ órdenes válidos ($20 \\times 4 \\times 4 = 320$), duplicando cada par de cuerda."
+  ],
+  "solution": "Resolvemos el problema en dos etapas:\n\n1. **Elegir el trío** ($2$ músicos de cuerda de $5$, y $1$ de viento de $4$):\n$$\\binom{5}{2} \\times \\binom{4}{1} = \\frac{5 \\times 4}{2} \\times 4 = 10 \\times 4 = 40\\text{ tríos}$$\n\n2. **Asignar los $3$ turnos** con la condición de que el músico de viento no vaya primero:\n- El músico de viento solo puede elegir entre el segundo o el tercer turno ($2$ opciones).\n- Los $2$ músicos de cuerda ocupan los $2$ turnos restantes de $2! = 2$ maneras.\n- Así, hay $2 \\times 2 = 4$ órdenes válidos por cada trío.\n\n3. **Combinar ambas etapas**:\n$$40 \\times 4 = 160$$\n\n(También se puede contar directamente por turnos: el músico de viento tiene $2$ turnos posibles y $4$ candidatos, y los otros $2$ turnos se llenan con $2$ de los $5$ músicos de cuerda en orden de $5 \\times 4 = 20$ formas; total: $2 \\times 4 \\times 20 = 160$.)",
+  "hint": "Separa el problema en dos pasos: primero cuenta cuántos tríos distintos pueden formarse, y luego cuenta de cuántas maneras pueden repartirse los tres turnos respetando la restricción del primer turno.",
+  "check": {
+    "answer": "160",
+    "options": [
+      "80",
+      "160",
+      "240",
+      "320"
+    ]
+  }
+}

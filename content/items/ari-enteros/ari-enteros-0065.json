@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de la expresión $4 \\times (-3) - (-15) \\div (-3)$?",
+  "options": [
+    "$-17$",
+    "$-7$",
+    "$7$",
+    "$17$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: primero se resuelven la multiplicación y la división, $4 \\times (-3) = -12$ y $(-15) \\div (-3) = 5$; luego se realiza la resta: $-12 - 5 = -17$.",
+    "Incorrecta: se obtiene al calcular erróneamente $(-15) \\div (-3) = -5$ y luego hacer $-12 - (-5) = -12 + 5 = -7$.",
+    "Incorrecta: se obtiene al omitir el signo negativo en $4 \\times (-3)$, calculando $12 - 5 = 7$.",
+    "Incorrecta: se obtiene al cometer dos errores de signo: evaluar $4 \\times (-3) = 12$ y $(-15) \\div (-3) = -5$, para luego hacer $12 - (-5) = 17$."
+  ],
+  "solution": "Respetamos la jerarquía de operaciones y las leyes de los signos:\n\n1. Multiplicación: $4 \\times (-3) = -12$.\n2. División: $(-15) \\div (-3) = 5$ (negativo entre negativo da positivo).\n3. Resta final:\n\n$$-12 - 5 = -17$$",
+  "hint": "Resuelve primero el producto y la división cuidando las leyes de los signos, y deja la resta central para el último paso.",
+  "check": {
+    "answer": "-17",
+    "options": [
+      "-17",
+      "-7",
+      "7",
+      "17"
+    ]
+  }
+}

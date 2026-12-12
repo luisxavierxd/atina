@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un curso universitario, la calificación final es el promedio aritmético de $4$ exámenes parciales con el mismo peso. En los primeros tres exámenes, Diego obtuvo $74$, $80$ y $77$. ¿Cuál es la calificación mínima que debe obtener en el cuarto examen para alcanzar un promedio final de al menos $81$?",
+  "options": [
+    "$81$",
+    "$85$",
+    "$89$",
+    "$93$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Obtener $81$ en el último examen solo da un promedio final de $\\frac{231 + 81}{4} = 78$, porque los tres exámenes previos tienen promedio menor a $81$.",
+    "Incorrecta. Proviene de promediar el promedio de los tres primeros exámenes ($77$) con la cuarta calificación dividiendo entre $2$: $\\frac{77 + x}{2} = 81 \\implies x = 85$.",
+    "Incorrecta. Se calcula bien que faltan $12$ puntos en los tres primeros exámenes respecto a $81$, pero se suman al promedio actual ($77 + 12 = 89$) en lugar de sumarlos a $81$.",
+    "Correcta. Al plantear $\\frac{74 + 80 + 77 + x}{4} \\ge 81$ resulta $231 + x \\ge 324$, de donde $x \\ge 93$."
+  ],
+  "solution": "Sea $x$ la calificación del cuarto examen. Para que el promedio de los $4$ exámenes sea al menos $81$, debe cumplirse:\n\n$$\\frac{74 + 80 + 77 + x}{4} \\ge 81$$\n\nSumamos las tres calificaciones conocidas ($74 + 80 + 77 = 231$):\n\n$$\\frac{231 + x}{4} \\ge 81$$\n\nMultiplicamos ambos lados por $4$:\n\n$$231 + x \\ge 324$$\n$$x \\ge 324 - 231$$\n$$x \\ge 93$$\n\nLa calificación mínima que debe obtener es $93$. Comprobación: $\\frac{231 + 93}{4} = \\frac{324}{4} = 81$.",
+  "hint": "Plantea una inecuación con el promedio de las $4$ calificaciones mayor o igual que $81$ y calcula primero la suma total de puntos necesaria.",
+  "check": {
+    "answer": "93",
+    "options": [
+      "81",
+      "85",
+      "89",
+      "93"
+    ]
+  }
+}

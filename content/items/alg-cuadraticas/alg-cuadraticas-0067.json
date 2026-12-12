@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un grupo de estudiantes universitarios en Xalapa rentó una camioneta por $2\\,400$ pesos en total para una práctica de campo, dividiendo el gasto en partes iguales. Antes de salir se integraron $4$ estudiantes más, lo que redujo la cuota por persona en $30$ pesos. ¿Cuántos pesos pagó finalmente cada estudiante?",
+  "options": [
+    "$90$",
+    "$100$",
+    "$120$",
+    "$150$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Proviene de confundir la cuota final ($120$ pesos) con la cuota original y volver a restar $30$ pesos ($120 - 30 = 90$).",
+    "Proviene de un error de signo al factorizar $n^2 + 4n - 320 = 0$, tomando $n = 20$ como el grupo original y dividiendo $2\\,400$ entre $20 + 4 = 24$.",
+    "Correcta. El grupo original tenía $16$ estudiantes (pagaban $150$ pesos cada uno); al sumarse $4$ quedaron $20$ estudiantes, por lo que cada uno pagó $\\frac{2\\,400}{20} = 120$ pesos.",
+    "Corresponde a la cuota original por estudiante ($\\frac{2\\,400}{16} = 150$), no a la cuota final después de que se integraron los $4$ estudiantes."
+  ],
+  "solution": "Sea $n$ el número original de estudiantes. La cuota original era $\\frac{2\\,400}{n}$ y, al sumarse $4$ personas, la cuota final es $\\frac{2\\,400}{n + 4}$. Como disminuyó en $30$ pesos:\n\n$$\\frac{2\\,400}{n} - \\frac{2\\,400}{n + 4} = 30$$\n\nDividimos toda la ecuación entre $30$:\n\n$$\\frac{80}{n} - \\frac{80}{n + 4} = 1$$\n\nMultiplicamos por $n(n + 4)$:\n\n$$80(n + 4) - 80n = n(n + 4)$$\n$$320 = n^2 + 4n$$\n$$n^2 + 4n - 320 = 0$$\n\nFactorizamos $(n + 20)(n - 16) = 0$. Como $n > 0$, se obtiene $n = 16$. Al final viajaron $16 + 4 = 20$ estudiantes, así que cada uno pagó:\n\n$$\\frac{2\\,400}{20} = 120\\text{ pesos}$$",
+  "hint": "Plantea la diferencia entre la cuota original $\\frac{2\\,400}{n}$ y la nueva cuota $\\frac{2\\,400}{n + 4}$ igualada a $30$; simplifica dividiendo entre $30$ antes de quitar denominadores.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "90",
+      "100",
+      "120",
+      "150"
+    ]
+  }
+}

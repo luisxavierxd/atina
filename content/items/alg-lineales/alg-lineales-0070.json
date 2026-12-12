@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Considera la ecuación $\\frac{3x - k}{2} - \\frac{x + k}{4} = 5$, donde $k$ es una constante entera. ¿Cuál es la suma de todos los valores enteros de $k$ para los cuales la solución real $x$ de esta ecuación satisface simultáneamente $x > 1$ y $5 - 2x \\ge -7$?",
+  "options": [
+    "$-9$",
+    "$-4$",
+    "$0$",
+    "$8$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de incluir $k = -5$ al ignorar que la desigualdad $x > 1$ es estricta (con $k = -5$ se obtiene $x = 1$), sumando los enteros de $-5$ a $3$, que da $-9$.",
+    "Correcto. Al despejar $x = \\frac{3k + 20}{5}$ e imponer $1 < x \\le 6$ se obtiene $-5 < k \\le \\frac{10}{3}$; los valores enteros de $k$ son $-4, -3, -2, -1, 0, 1, 2, 3$ y su suma es $-4$.",
+    "Resulta de redondear $\\frac{10}{3} \\approx 3.33$ hacia arriba e incluir $k = 4$ (para el cual $x = 6.4$ y $5 - 2x = -7.8 < -7$), o de suponer erróneamente que $x$ también debe ser entero (solo $k = 0$).",
+    "Corresponde a la cantidad de valores enteros de $k$ que cumplen la condición ($8$ valores) en lugar de la suma de dichos valores."
+  ],
+  "solution": "Primero despejamos $x$ en términos de $k$ multiplicando toda la ecuación por $4$:\n\n$$2(3x - k) - (x + k) = 20$$\n\n$$6x - 2k - x - k = 20$$\n\n$$5x - 3k = 20$$\n\n$$x = \\frac{3k + 20}{5}$$\n\nEn segundo lugar, resolvemos la desigualdad $5 - 2x \\ge -7$:\n\n$$-2x \\ge -12$$\n\nAl dividir entre $-2$ invertimos el sentido de la desigualdad:\n\n$$x \\le 6$$\n\nJunto con la condición $x > 1$, debemos cumplir $1 < x \\le 6$. Sustituimos la expresión de $x$:\n\n$$1 < \\frac{3k + 20}{5} \\le 6$$\n\nMultiplicamos por $5$:\n\n$$5 < 3k + 20 \\le 30$$\n\nRestamos $20$:\n\n$$-15 < 3k \\le 10$$\n\nDividimos entre $3$:\n\n$$-5 < k \\le \\frac{10}{3} \\approx 3.33$$\n\nLos valores enteros de $k$ en este intervalo son $-4, -3, -2, -1, 0, 1, 2, 3$. Su suma es:\n\n$$(-4) + (-3) + (-2) + (-1) + 0 + 1 + 2 + 3 = -4$$",
+  "hint": "Despeja $x$ en función de $k$ eliminando los denominadores, encuentra el intervalo de valores permitidos para $x$ y sustituye para hallar los posibles valores enteros de $k$.",
+  "check": {
+    "answer": "-4",
+    "options": [
+      "-9",
+      "-4",
+      "0",
+      "8"
+    ]
+  }
+}

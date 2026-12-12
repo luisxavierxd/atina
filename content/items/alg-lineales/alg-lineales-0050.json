@@ -1,0 +1,29 @@
+{
+  "id": "alg-lineales-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para cierta constante $k$, la solución $x$ de la ecuación $3(2x + k) - 5 = 41 + x - k$ satisface la inecuación $5 - 2x \\le -9$. ¿Cuál es el mayor valor posible de $k$?",
+  "answer": "11/4",
+  "accept": [
+    "2.75",
+    "22/8"
+  ],
+  "solution": "Primero resolvemos la inecuación para conocer la condición sobre $x$:\n\n$$5 - 2x \\le -9$$\n$$-2x \\le -14$$\n\nAl dividir ambos lados entre $-2$, invertimos el sentido de la desigualdad:\n\n$$x \\ge 7$$\n\nAhora despejamos $x$ en términos de $k$ en la ecuación dada:\n\n$$3(2x + k) - 5 = 41 + x - k$$\n$$6x + 3k - 5 = 41 + x - k$$\n$$6x - x = 41 + 5 - k - 3k$$\n$$5x = 46 - 4k$$\n$$x = \\frac{46 - 4k}{5}$$\n\nSustituimos esta expresión en la condición $x \\ge 7$:\n\n$$\\frac{46 - 4k}{5} \\ge 7$$\n$$46 - 4k \\ge 35$$\n$$-4k \\ge -11$$\n\nDividimos entre $-4$ e invertimos nuevamente el sentido de la desigualdad:\n\n$$k \\le \\frac{11}{4} = 2.75$$\n\nPor lo tanto, el mayor valor posible de $k$ es $\\frac{11}{4}$ (o $2.75$).",
+  "hint": "Despeja $x$ de la inecuación y también despeja $x$ en función de $k$ en la ecuación; luego combina ambos resultados recordando invertir la desigualdad al dividir entre un número negativo.",
+  "check": {
+    "answer": "Rational(11,4)"
+  }
+}

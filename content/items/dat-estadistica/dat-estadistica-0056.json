@@ -1,0 +1,43 @@
+{
+  "id": "dat-estadistica-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una frutería en Morelia registró en la siguiente tabla cuántas bolsas de aguacate compraron $10$ clientes durante una mañana:\n\n| Bolsas compradas | Número de clientes |\n| :---: | :---: |\n| $1$ | $4$ |\n| $2$ | $2$ |\n| $3$ | $1$ |\n| $4$ | $3$ |\n\n¿Cuál es la media aritmética de bolsas de aguacate compradas por cliente?",
+  "options": [
+    "$1$",
+    "$2$",
+    "$2.3$",
+    "$2.5$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $1$ es la moda (la cantidad de bolsas con mayor número de clientes), no la media.",
+    "Incorrecta: $2$ corresponde a la mediana de los $10$ clientes, no al promedio.",
+    "Correcta: el total de bolsas vendidas es $1(4) + 2(2) + 3(1) + 4(3) = 23$, que dividido entre $10$ clientes da $\\frac{23}{10} = 2.3$.",
+    "Incorrecta: $2.5$ se obtiene al promediar $1, 2, 3$ y $4$ sin tomar en cuenta cuántos clientes compraron cada cantidad ($\\frac{1 + 2 + 3 + 4}{4} = 2.5$)."
+  ],
+  "solution": "1. Calculamos el total de bolsas compradas multiplicando cada cantidad por su número de clientes:\n$$1(4) + 2(2) + 3(1) + 4(3) = 4 + 4 + 3 + 12 = 23$$\n\n2. Dividimos el total de bolsas entre los $10$ clientes ($4 + 2 + 1 + 3 = 10$):\n$$\\text{Media} = \\frac{23}{10} = 2.3$$\n\nPor lo tanto, la media aritmética es $2.3$ bolsas por cliente.",
+  "hint": "Multiplica cada número de bolsas por la cantidad de clientes correspondiente, suma esos productos y divide entre el total de clientes.",
+  "check": {
+    "answer": "Rational(23,10)",
+    "options": [
+      "1",
+      "2",
+      "Rational(23,10)",
+      "Rational(5,2)"
+    ]
+  }
+}

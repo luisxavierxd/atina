@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un vivero de Celaya se siembran $3$ semillas de una planta silvestre que germinan de manera independiente. La probabilidad de que cada semilla germine es de $\\frac{1}{3}$. ¿Cuál es la probabilidad de que germinen al menos $2$ de las $3$ semillas?",
+  "options": [
+    "$\\frac{1}{9}$",
+    "$\\frac{7}{27}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{19}{27}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: proviene de omitir los $3$ órdenes posibles en el caso de $2$ semillas (sumando $\\frac{2}{27} + \\frac{1}{27} = \\frac{1}{9}$), o de calcular simplemente $\\left(\\frac{1}{3}\\right)^2$.",
+    "Correcta: germinan exactamente $2$ semillas con probabilidad $3\\left(\\frac{1}{3}\\right)^2\\left(\\frac{2}{3}\\right) = \\frac{6}{27}$ y las $3$ semillas con probabilidad $\\left(\\frac{1}{3}\\right)^3 = \\frac{1}{27}$, sumando $\\frac{7}{27}$.",
+    "Incorrecta: surge de multiplicar $2$ por $\\frac{1}{3}$ al ver que se piden al menos $2$ semillas.",
+    "Incorrecta: resulta de calcular $1 - \\left(\\frac{2}{3}\\right)^3 = \\frac{19}{27}$, que es la probabilidad de que germine al menos $1$ semilla en vez de al menos $2$."
+  ],
+  "solution": "Que germinen al menos $2$ semillas significa que germinen exactamente $2$ o que germinen las $3$. La probabilidad de que una semilla no germine es $1 - \\frac{1}{3} = \\frac{2}{3}$.\n\n- **Exactamente $2$ semillas germinan:** hay $3$ maneras de elegir cuál semilla no germina, cada una con probabilidad $\\left(\\frac{1}{3}\\right)^2\\left(\\frac{2}{3}\\right) = \\frac{2}{27}$, por lo que:\n\n$$P(\\text{exactamente } 2) = 3 \\cdot \\frac{2}{27} = \\frac{6}{27}$$\n\n- **Las $3$ semillas germinan:**\n\n$$P(\\text{las } 3) = \\left(\\frac{1}{3}\\right)^3 = \\frac{1}{27}$$\n\nSumando ambos casos disjuntos:\n\n$$P(\\text{al menos } 2) = \\frac{6}{27} + \\frac{1}{27} = \\frac{7}{27}$$",
+  "hint": "Separa el evento en dos casos disjuntos: que germinen exactamente $2$ semillas (considerando todas las formas en que esto puede ocurrir) y que germinen las $3$.",
+  "check": {
+    "answer": "Rational(7,27)",
+    "options": [
+      "Rational(1,9)",
+      "Rational(7,27)",
+      "Rational(2,3)",
+      "Rational(19,27)"
+    ]
+  }
+}

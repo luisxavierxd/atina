@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $x$ que satisface la ecuación $\\frac{2}{3}x + 2 = \\frac{1}{6}x + 17$?",
+  "options": [
+    "$5$",
+    "$18$",
+    "$30$",
+    "$38$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resulta de multiplicar por $6$ solo los términos fraccionarios sin multiplicar los términos independientes ($4x + 2 = x + 17$, de donde $3x = 15$ y $x = 5$).",
+    "Resulta de sumar $\\frac{1}{6}x$ en lugar de restarlo al agrupar las incógnitas ($\\frac{5}{6}x = 15$, de donde $x = 18$).",
+    "Correcto. Al agrupar términos se obtiene $\\frac{2}{3}x - \\frac{1}{6}x = 17 - 2$, es decir, $\\frac{1}{2}x = 15$, de donde $x = 30$.",
+    "Resulta de sumar $2$ a $17$ en lugar de restarlo ($\\frac{1}{2}x = 19$, de donde $x = 38$)."
+  ],
+  "solution": "Agrupamos los términos con $x$ en el lado izquierdo y las constantes en el lado derecho:\n\n$$\\frac{2}{3}x - \\frac{1}{6}x = 17 - 2$$\n\nConvertimos $\\frac{2}{3}$ a sextos ($\\frac{4}{6}$) y simplificamos:\n\n$$\\frac{4}{6}x - \\frac{1}{6}x = 15$$\n\n$$\\frac{3}{6}x = 15$$\n\n$$\\frac{1}{2}x = 15$$\n\nMultiplicamos ambos lados por $2$:\n\n$$x = 30$$\n\nComprobación: $\\frac{2}{3}(30) + 2 = 22$ y $\\frac{1}{6}(30) + 17 = 22$.",
+  "hint": "Multiplica toda la ecuación por $6$ para eliminar los denominadores, sin olvidar los números enteros.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "5",
+      "18",
+      "30",
+      "38"
+    ]
+  }
+}

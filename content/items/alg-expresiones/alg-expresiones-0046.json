@@ -1,0 +1,29 @@
+{
+  "id": "alg-expresiones-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de la constante $c$ para que la expresión $x^2 + 5x + c$ sea un trinomio cuadrado perfecto?",
+  "answer": "25/4",
+  "accept": [
+    "6.25",
+    "50/8"
+  ],
+  "solution": "Un trinomio cuadrado perfecto con coeficiente principal $1$ tiene la forma:\n$$(x + k)^2 = x^2 + 2kx + k^2$$\n\nIgualando el coeficiente de $x$ con $5$:\n$$2k = 5 \\implies k = \\frac{5}{2}$$\n\nEntonces el término independiente es:\n$$c = k^2 = \\left(\\frac{5}{2}\\right)^2 = \\frac{25}{4} = 6.25$$",
+  "hint": "En un trinomio cuadrado perfecto de la forma $x^2 + bx + c$, el término $c$ es el cuadrado de la mitad de $b$.",
+  "check": {
+    "answer": "Rational(25,4)"
+  }
+}

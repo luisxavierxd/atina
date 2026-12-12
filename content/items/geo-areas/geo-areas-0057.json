@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Se desea impermeabilizar por dentro las cuatro paredes laterales y el fondo de una cisterna con forma de prisma rectangular que mide $5\\text{ m}$ de largo, $3\\text{ m}$ de ancho y $2\\text{ m}$ de profundidad, sin incluir la tapa superior. ¿Cuál es el área total que se impermeabilizará, en $\\text{m}^2$?",
+  "options": [
+    "$30$",
+    "$32$",
+    "$47$",
+    "$62$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Corresponde al volumen de la cisterna ($5 \\times 3 \\times 2 = 30$) en lugar de su área superficial.",
+    "Incorrecto. Incluye solamente las cuatro paredes laterales ($2(5 \\times 2) + 2(3 \\times 2) = 32$), olvidando sumar el fondo.",
+    "Correcto. El fondo mide $5 \\times 3 = 15\\text{ m}^2$ y las cuatro paredes suman $2(5 \\times 2) + 2(3 \\times 2) = 20 + 12 = 32\\text{ m}^2$, para un total de $15 + 32 = 47\\text{ m}^2$.",
+    "Incorrecto. Incluye también la tapa superior ($2(15) + 32 = 62$), es decir, el área total del prisma cerrado."
+  ],
+  "solution": "Sumamos el área de las cinco caras rectangulares que se van a impermeabilizar:\n\n- Fondo: $5 \\times 3 = 15\\text{ m}^2$\n- Dos paredes largas: $2 \\times (5 \\times 2) = 20\\text{ m}^2$\n- Dos paredes cortas: $2 \\times (3 \\times 2) = 12\\text{ m}^2$\n\nÁrea total:\n$$A = 15 + 20 + 12 = 47\\text{ m}^2$$",
+  "hint": "Identifica cuántas caras del prisma rectangular se van a cubrir y calcula el área de cada par de paredes y del fondo por separado.",
+  "check": {
+    "answer": "47",
+    "options": [
+      "30",
+      "32",
+      "47",
+      "62"
+    ]
+  }
+}

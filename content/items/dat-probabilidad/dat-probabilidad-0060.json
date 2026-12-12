@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una imprenta de Chihuahua, cada cartel pasa por dos procesos independientes: corte y barnizado. La probabilidad de que el corte salga perfecto es de $0.9$ y la de que el barnizado salga perfecto es de $0.8$. Si se elige un cartel al azar, ¿cuál es la probabilidad de que ambos procesos presenten defecto?",
+  "options": [
+    "$0.02$",
+    "$0.08$",
+    "$0.28$",
+    "$0.30$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: las probabilidades de defecto son $1 - 0.9 = 0.1$ y $1 - 0.8 = 0.2$; al ser independientes, la probabilidad de ambos defectos es $0.1 \\times 0.2 = 0.02$.",
+    "Incorrecta: proviene de tomar el complemento solo para el corte y multiplicarlo por la probabilidad de barnizado perfecto ($0.1 \\times 0.8 = 0.08$).",
+    "Incorrecta: resulta de calcular $1 - (0.9 \\times 0.8) = 0.28$, que es la probabilidad de que al menos uno presente defecto y no ambos.",
+    "Incorrecta: surge de sumar las probabilidades de defecto ($0.1 + 0.2 = 0.30$) en lugar de multiplicarlas."
+  ],
+  "solution": "Primero se hallan las probabilidades de defecto de cada proceso usando el evento complementario:\n\n$$P(\\text{corte con defecto}) = 1 - 0.9 = 0.1$$\n$$P(\\text{barnizado con defecto}) = 1 - 0.8 = 0.2$$\n\nComo los procesos son independientes, la probabilidad de que ambos presenten defecto es el producto:\n\n$$P(\\text{ambos con defecto}) = 0.1 \\times 0.2 = 0.02$$",
+  "hint": "Calcula primero la probabilidad de defecto de cada proceso por separado; ten cuidado de no confundir \"ambos con defecto\" con \"no ambos perfectos\".",
+  "check": {
+    "answer": "Rational(1,50)",
+    "options": [
+      "Rational(1,50)",
+      "Rational(2,25)",
+      "Rational(7,25)",
+      "Rational(3,10)"
+    ]
+  }
+}

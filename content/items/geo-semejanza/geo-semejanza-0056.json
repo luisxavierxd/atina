@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un vitralista en Zacatecas elabora dos piezas triangulares semejantes de vidrio cuyas áreas son $54\\text{ cm}^2$ y $150\\text{ cm}^2$. Si el contorno de la pieza pequeña requiere $36\\text{ cm}$ de cinta de cobre, ¿cuántos centímetros de cinta de cobre necesita en total para rodear el contorno de ambas piezas?",
+  "options": [
+    "$60\\text{ cm}$",
+    "$96\\text{ cm}$",
+    "$100\\text{ cm}$",
+    "$136\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Este valor corresponde únicamente al perímetro de la pieza grande ($36 \\times \\frac{5}{3} = 60\\text{ cm}$), sin sumar los $36\\text{ cm}$ de la pieza pequeña.",
+    "Correcto. La razón de áreas es $\\frac{150}{54} = \\frac{25}{9}$, así que la razón lineal es $\\frac{5}{3}$, el perímetro de la pieza grande es $36 \\times \\frac{5}{3} = 60\\text{ cm}$ y el total es $36 + 60 = 96\\text{ cm}$.",
+    "Incorrecto. Este resultado proviene de aplicar la razón de áreas ($\\frac{25}{9}$) directamente al perímetro ($36 \\times \\frac{25}{9} = 100$) y además omitir la suma del contorno pequeño.",
+    "Incorrecto. Este valor se obtiene al usar la razón de áreas ($\\frac{25}{9}$) en lugar de la razón de semejanza ($\\frac{5}{3}$) para calcular el perímetro mayor ($100\\text{ cm}$) y luego sumar $36\\text{ cm}$."
+  ],
+  "solution": "En dos figuras semejantes, la razón de sus áreas es igual al cuadrado de la razón de semejanza $k$:\n\n$$k^2 = \\frac{150}{54}$$\n\nSimplificamos la fracción dividiendo numerador y denominador entre $6$:\n\n$$k^2 = \\frac{25}{9} \\implies k = \\sqrt{\\frac{25}{9}} = \\frac{5}{3}$$\n\nLos perímetros están en la misma razón lineal $k = \\frac{5}{3}$, así que el contorno de la pieza grande mide:\n\n$$P_{\\text{grande}} = 36 \\times \\frac{5}{3} = 60\\text{ cm}$$\n\nFinalmente, sumamos ambos contornos para hallar el total de cinta requerida:\n\n$$P_{\\text{total}} = 36 + 60 = 96\\text{ cm}$$",
+  "hint": "Simplifica primero el cociente entre las dos áreas y recuerda que la razón de los perímetros es la raíz cuadrada de la razón de las áreas.",
+  "check": {
+    "answer": "96",
+    "options": [
+      "60",
+      "96",
+      "100",
+      "136"
+    ]
+  }
+}

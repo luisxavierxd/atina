@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la menor solución de la ecuación $3x^2 - 12x + 7 = 0$?",
+  "options": [
+    "$\\frac{6 - \\sqrt{15}}{3}$",
+    "$6 - \\sqrt{15}$",
+    "$\\frac{6 + \\sqrt{15}}{3}$",
+    "$6 + \\sqrt{15}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: por fórmula general, $x = \\frac{12 \\pm \\sqrt{60}}{6} = \\frac{6 \\pm \\sqrt{15}}{3}$, y la solución menor es $\\frac{6 - \\sqrt{15}}{3}$.",
+    "Incorrecta: resulta de usar $2$ en lugar de $2a = 6$ en el denominador de la fórmula general ($\\frac{12 - 2\\sqrt{15}}{2} = 6 - \\sqrt{15}$).",
+    "Incorrecta: corresponde a la solución mayor de la ecuación en vez de la menor.",
+    "Incorrecta: combina el uso erróneo de $2$ en lugar de $2a = 6$ en el denominador con la elección del signo positivo."
+  ],
+  "solution": "Identificamos los coeficientes: $a = 3$, $b = -12$ y $c = 7$. Calculamos el discriminante:\n\n$$\\Delta = (-12)^2 - 4(3)(7) = 144 - 84 = 60$$\n\nSimplificamos la raíz cuadrada del discriminante:\n\n$$\\sqrt{60} = \\sqrt{4 \\cdot 15} = 2\\sqrt{15}$$\n\nAplicamos la fórmula general:\n\n$$x = \\frac{12 \\pm 2\\sqrt{15}}{2(3)} = \\frac{12 \\pm 2\\sqrt{15}}{6} = \\frac{6 \\pm \\sqrt{15}}{3}$$\n\nLa menor de las dos soluciones es $x = \\frac{6 - \\sqrt{15}}{3}$.",
+  "hint": "Usa la fórmula general, simplifica $\\sqrt{60}$ extrayendo un factor cuadrado perfecto y divide numerador y denominador entre $2$.",
+  "check": {
+    "answer": "(6 - sqrt(15))/3",
+    "options": [
+      "(6 - sqrt(15))/3",
+      "6 - sqrt(15)",
+      "(6 + sqrt(15))/3",
+      "6 + sqrt(15)"
+    ]
+  }
+}

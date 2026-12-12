@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En una carrera de $5$ corredores se premia con medalla de oro, plata y bronce a los tres primeros lugares. ¿De cuántas maneras distintas pueden repartirse las medallas? Escribe el número.",
   "answer": "60",

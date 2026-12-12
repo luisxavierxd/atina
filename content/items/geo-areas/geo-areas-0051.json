@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un marco decorativo con forma de triángulo equilátero tiene lados que miden $8\\text{ cm}$ cada uno. ¿Cuál es el perímetro del marco, en centímetros?",
+  "options": [
+    "$16$",
+    "$24$",
+    "$32$",
+    "$64$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Resulta de multiplicar la medida del lado por $2$ ($2 \\times 8 = 16$) en lugar de considerar los $3$ lados del triángulo.",
+    "Correcto. Un triángulo equilátero tiene $3$ lados de igual longitud, por lo que su perímetro es $3 \\times 8 = 24\\text{ cm}$.",
+    "Incorrecto. Proviene de multiplicar el lado por $4$ ($4 \\times 8 = 32$), como si la figura fuera un cuadrado.",
+    "Incorrecto. Resulta de elevar el lado al cuadrado ($8^2 = 64$), lo cual corresponde al área de un cuadrado de lado $8\\text{ cm}$."
+  ],
+  "solution": "El perímetro de cualquier polígono es la suma de las longitudes de todos sus lados. Como el triángulo es equilátero, sus $3$ lados miden $8\\text{ cm}$ cada uno:\n\n$$P = 8 + 8 + 8 = 3 \\times 8 = 24\\text{ cm}$$",
+  "hint": "Recuerda cuántos lados iguales tiene un triángulo equilátero y súmalos.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "16",
+      "24",
+      "32",
+      "64"
+    ]
+  }
+}

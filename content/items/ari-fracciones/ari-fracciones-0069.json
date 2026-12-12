@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una panadería hay dos costales de harina: el costal menor contiene $\\frac{3}{7}$ de la masa del costal mayor. Si se pasan $5.4\\text{ kg}$ de harina del costal mayor al menor, ambos quedan con la misma masa. ¿Cuántos kilogramos de harina contenía inicialmente el costal mayor?",
+  "options": [
+    "$8.1$",
+    "$9.45$",
+    "$13.5$",
+    "$18.9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a la masa inicial del costal menor ($3 \\times 2.7 = 8.1\\text{ kg}$) en lugar de la masa inicial del costal mayor.",
+    "Incorrecta: proviene de suponer que la diferencia inicial entre los costales es $5.4\\text{ kg}$ en vez del doble ($10.8\\text{ kg}$), obteniendo $\\frac{4}{7}M = 5.4 \\implies M = 9.45$.",
+    "Incorrecta: representa la masa que queda en cada costal después del traspaso ($18.9 - 5.4 = 13.5\\text{ kg}$), no la masa inicial del costal mayor.",
+    "Correcta: al igualarse tras pasar $5.4\\text{ kg}$, la diferencia inicial es $2 \\times 5.4 = 10.8\\text{ kg}$, lo que equivale a $1 - \\frac{3}{7} = \\frac{4}{7}$ del costal mayor; por tanto, $\\frac{1}{7}$ equivale a $2.7\\text{ kg}$ y el costal mayor tenía $7 \\times 2.7 = 18.9\\text{ kg}$."
+  ],
+  "solution": "1. Sea $M$ la masa inicial del costal mayor; entonces el costal menor tiene $\\frac{3}{7}M$.\n\n2. Al pasar $5.4\\text{ kg}$ del mayor al menor, uno disminuye $5.4\\text{ kg}$ y el otro aumenta $5.4\\text{ kg}$. Para que queden iguales, la diferencia inicial entre ambos debe ser el doble de lo traspasado:\n\n$$M - \\frac{3}{7}M = 2 \\times 5.4 = 10.8\\text{ kg}$$\n\n3. Simplificamos la fracción y despejamos $M$:\n\n$$\\frac{4}{7}M = 10.8 \\implies \\frac{1}{7}M = \\frac{10.8}{4} = 2.7\\text{ kg}$$\n\n$$M = 7 \\times 2.7 = 18.9\\text{ kg}$$\n\nComprobación: el menor tenía $3 \\times 2.7 = 8.1\\text{ kg}$; al traspasar $5.4\\text{ kg}$, ambos quedan con $18.9 - 5.4 = 13.5\\text{ kg}$ y $8.1 + 5.4 = 13.5\\text{ kg}$.",
+  "hint": "Cuando una cantidad pasa de un costal a otro y ambos se igualan, la diferencia inicial entre ellos es el doble de la cantidad traspasada.",
+  "check": {
+    "answer": "Rational(189,10)",
+    "options": [
+      "Rational(81,10)",
+      "Rational(189,20)",
+      "Rational(27,2)",
+      "Rational(189,10)"
+    ]
+  }
+}

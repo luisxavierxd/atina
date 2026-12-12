@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una lancha recorre $60\\text{ km}$ a favor de la corriente de un río en $3$ horas. El viaje de regreso, recorriendo la misma distancia en contra de la corriente, le toma $5$ horas. Suponiendo que la rapidez de la lancha en aguas tranquilas y la rapidez de la corriente son constantes, ¿cuál es la rapidez de la corriente, en $\\text{km/h}$?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$12$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: del sistema $v + c = 20$ y $v - c = 12$ se obtiene $2c = 8$, por lo que la rapidez de la corriente es $4\\text{ km/h}$.",
+    "Este valor se obtiene al restar las rapideces ($20 - 12 = 8$) para hallar $2c$, pero olvidar dividir entre $2$.",
+    "Este resultado corresponde a la rapidez total en contra de la corriente ($60 \\div 5 = 12$), no a la rapidez de la corriente.",
+    "Este valor corresponde a la rapidez de la lancha en aguas tranquilas ($v = 16$), no a la rapidez de la corriente."
+  ],
+  "solution": "Sea $v$ la rapidez de la lancha en aguas tranquilas y $c$ la rapidez de la corriente (en $\\text{km/h}$).\n\nA favor de la corriente, la rapidez efectiva es $v + c$:\n\n$3(v + c) = 60 \\Rightarrow v + c = 20$\n\nEn contra de la corriente, la rapidez efectiva es $v - c$:\n\n$5(v - c) = 60 \\Rightarrow v - c = 12$\n\nRestamos la segunda ecuación a la primera para eliminar $v$:\n\n$(v + c) - (v - c) = 20 - 12$\n\n$2c = 8 \\Rightarrow c = 4$\n\nComprobación: $v = 20 - 4 = 16\\text{ km/h}$; a favor recorre $3(16 + 4) = 60\\text{ km}$ y en contra recorre $5(16 - 4) = 60\\text{ km}$.",
+  "hint": "Calcula primero la rapidez total de ida y la de regreso dividiendo la distancia entre el tiempo; luego expresa cada una como suma o resta de $v$ y $c$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "16"
+    ]
+  }
+}

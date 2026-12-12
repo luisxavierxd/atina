@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para un recital en un centro cultural de Morelia se acomodaron $180$ sillas en filas con la misma cantidad de asientos en cada una. Si el número de sillas por fila es $3$ más que el número de filas, ¿cuántas sillas hay en cada fila?",
+  "options": [
+    "$9$",
+    "$12$",
+    "$15$",
+    "$18$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Proviene de encontrar correctamente que hay $12$ filas, pero restar $3$ en lugar de sumarlo ($12 - 3 = 9$).",
+    "Corresponde al número de filas ($f = 12$), no al número de sillas por fila ($f + 3$).",
+    "Correcta. Si hay $f$ filas y $f + 3$ sillas por fila, entonces $f(f + 3) = 180$, lo que da $f = 12$ filas y $12 + 3 = 15$ sillas por fila.",
+    "Proviene de un error de signo al factorizar $f^2 + 3f - 180 = 0$ como $(f - 15)(f + 12) = 0$, tomando $f = 15$ filas y sumando $3$ para obtener $18$."
+  ],
+  "solution": "Sea $f$ el número de filas. Entonces hay $f + 3$ sillas en cada fila y el total de sillas cumple:\n\n$$f(f + 3) = 180$$\n$$f^2 + 3f - 180 = 0$$\n\nFactorizamos buscando dos números con producto $-180$ y suma $3$; son $15$ y $-12$:\n\n$$(f + 15)(f - 12) = 0$$\n\nComo el número de filas debe ser positivo, $f = 12$. Por lo tanto, el número de sillas por fila es:\n\n$$f + 3 = 12 + 3 = 15$$",
+  "hint": "Si llamas $f$ al número de filas, expresa el total de sillas como $f(f + 3) = 180$ y recuerda qué cantidad te pregunta el enunciado.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "9",
+      "12",
+      "15",
+      "18"
+    ]
+  }
+}

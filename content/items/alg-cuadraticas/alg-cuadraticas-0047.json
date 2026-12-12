@@ -1,0 +1,26 @@
+{
+  "id": "alg-cuadraticas-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si la ecuación cuadrática $x^2 + kx + (k + 3) = 0$ tiene exactamente una solución real y $k > 0$, ¿cuál es el valor de $k$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Una ecuación cuadrática $ax^2 + bx + c = 0$ tiene exactamente una solución real si y solo si su discriminante es igual a cero: $b^2 - 4ac = 0$.\n\nCon $a = 1$, $b = k$ y $c = k + 3$, planteamos:\n\n$$k^2 - 4(1)(k + 3) = 0$$\n\n$$k^2 - 4k - 12 = 0$$\n\nFactorizamos:\n\n$$(k - 6)(k + 2) = 0$$\n\nObtenemos $k = 6$ o $k = -2$. Como se indica que $k > 0$, el valor buscado es $k = 6$.",
+  "hint": "Iguala el discriminante $b^2 - 4ac$ a cero tomando $c = k + 3$; obtendrás una nueva ecuación cuadrática en $k$.",
+  "check": {
+    "answer": "6"
+  }
+}

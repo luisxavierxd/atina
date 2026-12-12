@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un banderín de tela tiene forma de triángulo isósceles. Si cada uno de los dos ángulos interiores iguales mide $72^\\circ$, ¿cuánto mide el tercer ángulo interior?",
+  "options": [
+    "$18^\\circ$",
+    "$36^\\circ$",
+    "$54^\\circ$",
+    "$108^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restar $72^\\circ$ a $90^\\circ$ en lugar de usar la suma total de $180^\\circ$ de los tres ángulos del triángulo.",
+    "Correcta. Los dos ángulos iguales suman $72^\\circ + 72^\\circ = 144^\\circ$, así que el tercer ángulo mide $180^\\circ - 144^\\circ = 36^\\circ$.",
+    "Tratar $72^\\circ$ como el ángulo desigual y calcular $\\frac{180^\\circ - 72^\\circ}{2} = 54^\\circ$.",
+    "Restar $72^\\circ$ una sola vez a $180^\\circ$ ($180^\\circ - 72^\\circ = 108^\\circ$), olvidando que hay dos ángulos iguales de $72^\\circ$."
+  ],
+  "solution": "La suma de los tres ángulos interiores de un triángulo es $180^\\circ$. Como dos ángulos miden $72^\\circ$ cada uno, su suma es:\n\n$$72^\\circ + 72^\\circ = 144^\\circ$$\n\nRestamos esta suma a $180^\\circ$ para encontrar el tercer ángulo:\n\n$$180^\\circ - 144^\\circ = 36^\\circ$$\n\nEl tercer ángulo interior mide **$36^\\circ$**.",
+  "hint": "Suma primero los dos ángulos iguales y resta el resultado a $180^\\circ$.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "18",
+      "36",
+      "54",
+      "108"
+    ]
+  }
+}

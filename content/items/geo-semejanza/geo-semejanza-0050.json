@@ -1,0 +1,28 @@
+{
+  "id": "geo-semejanza-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Se tiene una hoja rectangular de papel $ABCD$, con los vértices nombrados en orden consecutivo, donde $AB = 12\\text{ cm}$ y $BC = 13\\text{ cm}$. La hoja se dobla a lo largo de un segmento recto $AE$ (con el punto $E$ sobre el lado $CD$) de manera que el vértice $D$ coincide exactamente con un punto $F$ sobre el lado $BC$. ¿Cuál es la longitud, en centímetros, del segmento $DE$?",
+  "answer": "26/3",
+  "accept": [
+    "52/6",
+    "78/9"
+  ],
+  "solution": "En el rectángulo $ABCD$, los lados opuestos son iguales: $AD = BC = 13\\text{ cm}$ y $CD = AB = 12\\text{ cm}$.\n\n1. Al doblar a lo largo de $AE$, el triángulo $ADE$ se superpone exactamente con el triángulo $AFE$, por lo que $AF = AD = 13\\text{ cm}$, $FE = DE$ y $\\angle AFE = \\angle ADE = 90^\\circ$.\n2. En el triángulo rectángulo $ABF$, aplicamos el teorema de Pitágoras:\n$$BF = \\sqrt{AF^2 - AB^2} = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5\\text{ cm}$$\n3. Por lo tanto, el segmento restante en el lado $BC$ es:\n$$FC = BC - BF = 13 - 5 = 8\\text{ cm}$$\n4. En el punto $F$, los ángulos sobre la recta $BC$ suman $180^\\circ$ y $\\angle AFE = 90^\\circ$, así que $\\angle AFB + \\angle EFC = 90^\\circ$. Como en $\\triangle ABF$ también se cumple $\\angle AFB + \\angle BAF = 90^\\circ$, resulta $\\angle BAF = \\angle EFC$.\n5. Además $\\angle ABF = \\angle FCE = 90^\\circ$, por lo que $\\triangle ABF \\sim \\triangle FCE$ (criterio AA).\n6. Igualando razones de lados correspondientes (hipotenusa con hipotenusa y cateto opuesto a ángulos iguales):\n$$\\frac{FE}{AF} = \\frac{FC}{AB} \\implies \\frac{FE}{13} = \\frac{8}{12} = \\frac{2}{3} \\implies FE = \\frac{26}{3}\\text{ cm}$$\n7. Como $DE = FE$, concluimos que $DE = \\frac{26}{3}\\text{ cm}$.",
+  "hint": "El doblez conserva medidas: $AF = AD$, $FE = DE$ y $\\angle AFE = 90^\\circ$. Usa Pitágoras en $\\triangle ABF$ para hallar $FC$ y después aprovecha que $\\triangle ABF$ y $\\triangle FCE$ son semejantes.",
+  "check": {
+    "answer": "Rational(26,3)"
+  }
+}

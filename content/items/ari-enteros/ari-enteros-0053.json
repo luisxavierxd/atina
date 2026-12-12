@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Al descomponer el número $72$ en factores primos se obtiene $2^a \\times 3^b$. ¿Cuál es el valor de $a + b$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$17$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este resultado surge de factorizar incorrectamente $72$ como $2^2 \\times 3^2 = 36$, omitiendo un factor $2$.",
+    "Correcta. Como $72 = 8 \\times 9 = 2^3 \\times 3^2$, se tiene $a = 3$ y $b = 2$, por lo que $a + b = 3 + 2 = 5$.",
+    "Este resultado se obtiene al multiplicar los exponentes ($3 \\times 2 = 6$) en lugar de sumarlos.",
+    "Este resultado proviene de sumar las potencias $2^3 + 3^2 = 8 + 9 = 17$ en vez de los exponentes."
+  ],
+  "solution": "Descomponemos $72$ en sus factores primos:\n\n$$72 = 8 \\times 9 = 2^3 \\times 3^2$$\n\nDe aquí identificamos los exponentes $a = 3$ y $b = 2$. Finalmente, los sumamos:\n\n$$a + b = 3 + 2 = 5$$",
+  "hint": "Expresa $72$ como un producto de factores $2$ y $3$, y luego suma únicamente los exponentes.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "17"
+    ]
+  }
+}

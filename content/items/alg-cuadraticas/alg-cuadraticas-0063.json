@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la suma de las dos soluciones de la ecuación $x^2 + 7x + 10 = 0$?",
+  "options": [
+    "$-7$",
+    "$-3$",
+    "$7$",
+    "$10$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al factorizar $(x + 5)(x + 2) = 0$, las soluciones son $x = -5$ y $x = -2$, cuya suma es $-5 + (-2) = -7$.",
+    "Proviene de equivocarse en el signo de una de las soluciones y calcular $-5 + 2 = -3$.",
+    "Proviene de tomar directamente $5$ y $2$ de los factores $(x + 5)(x + 2) = 0$ sin cambiar el signo al despejar, sumando $5 + 2 = 7$.",
+    "Corresponde al producto de las soluciones ($c = 10$) en lugar de su suma."
+  ],
+  "solution": "Buscamos dos números que multiplicados den $10$ y sumados den $7$; esos números son $5$ y $2$. Factorizamos:\n\n$$(x + 5)(x + 2) = 0$$\n\nDe aquí las soluciones son $x = -5$ y $x = -2$. Su suma es:\n\n$$-5 + (-2) = -7$$\n\n(También se verifica con la relación de Vieta: la suma de las raíces es $-\\frac{b}{a} = -\\frac{7}{1} = -7$.)",
+  "hint": "Factoriza el trinomio en dos binomios, despeja cada solución con cuidado en el signo y luego súmalas.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "-3",
+      "7",
+      "10"
+    ]
+  }
+}

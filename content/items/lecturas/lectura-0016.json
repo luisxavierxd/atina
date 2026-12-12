@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q4: nota: La pregunta depende de la anterior (q3). Eso obliga a resolver las dos juntas y no permite que cada reactivo se responda por separado."
   },
   "passageId": "lectura-0016",
   "questions": [

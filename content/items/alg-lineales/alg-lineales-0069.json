@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una jornada de reforestación en Michoacán, tres brigadas plantaron un total de $196$ pinos. La segunda brigada plantó $16$ pinos más que la primera, y la tercera plantó el doble de pinos que la primera. ¿Cuántos pinos plantó la segunda brigada?",
+  "options": [
+    "$45$",
+    "$61$",
+    "$76$",
+    "$90$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Corresponde a los pinos que plantó la primera brigada ($x = 45$); faltó sumar $16$ para responder por la segunda brigada.",
+    "Correcto. De $x + (x + 16) + 2x = 196$ se obtiene $4x = 180$ y $x = 45$, por lo que la segunda brigada plantó $45 + 16 = 61$ pinos.",
+    "Resulta de omitir el término $x$ de la primera brigada al plantear $(x + 16) + 2x = 196$, obteniendo $x = 60$ y luego $60 + 16 = 76$.",
+    "Corresponde al número de pinos plantados por la tercera brigada ($2x = 90$) en lugar de la segunda."
+  ],
+  "solution": "Sea $x$ la cantidad de pinos que plantó la primera brigada. Entonces:\n\n- Primera brigada: $x$\n- Segunda brigada: $x + 16$\n- Tercera brigada: $2x$\n\nSumamos las tres cantidades e igualamos al total:\n\n$$x + (x + 16) + 2x = 196$$\n\n$$4x + 16 = 196$$\n\n$$4x = 180$$\n\n$$x = 45$$\n\nComo se pregunta por la segunda brigada, calculamos:\n\n$$x + 16 = 45 + 16 = 61$$\n\nComprobación: $45 + 61 + 90 = 196$.",
+  "hint": "Expresa lo que plantó cada una de las tres brigadas en términos de la primera y verifica al final por cuál brigada te preguntan.",
+  "check": {
+    "answer": "61",
+    "options": [
+      "45",
+      "61",
+      "76",
+      "90"
+    ]
+  }
+}

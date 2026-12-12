@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados.\n1. Sin embargo, los datos recientes sugieren que la tendencia podría revertirse.\n2. Durante décadas, se creyó que el consumo de energía crecería sin límite.\n3. Esta creencia sustentó la construcción de enormes plantas generadoras.\n4. En consecuencia, las ciudades se planearon pensando en un suministro ilimitado.",
   "options": [

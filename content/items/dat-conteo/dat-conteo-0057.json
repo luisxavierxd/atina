@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En la final de una competencia estatal de natación en Aguascalientes participan $7$ nadadores. Si no hay empates, ¿de cuántas maneras distintas pueden asignarse el primer y el segundo lugar?",
+  "options": [
+    "$13$",
+    "$21$",
+    "$42$",
+    "$49$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado se obtiene al sumar $7 + 6 = 13$ en lugar de multiplicar las opciones de cada posición.",
+    "Este resultado corresponde a calcular $\\binom{7}{2} = \\frac{7 \\times 6}{2} = 21$, ignorando que el orden entre primer y segundo lugar sí importa.",
+    "Correcto. Hay $7$ opciones para el primer lugar y, una vez asignado, quedan $6$ opciones para el segundo lugar, dando $7 \\times 6 = 42$ maneras.",
+    "Este resultado surge de calcular $7 \\times 7 = 49$, sin descontar al nadador que ya ocupó el primer lugar."
+  ],
+  "solution": "Como el primer lugar y el segundo lugar son posiciones distintas, el orden sí importa y un mismo nadador no puede ocupar ambos puestos:\n\n1. Para el primer lugar hay $7$ nadadores posibles.\n2. Para el segundo lugar quedan $6$ nadadores disponibles.\n\nPor el principio multiplicativo:\n$$7 \\times 6 = 42$$",
+  "hint": "Piensa primero cuántos nadadores pueden ganar el primer lugar y luego cuántos quedan disponibles para el segundo.",
+  "check": {
+    "answer": "42",
+    "options": [
+      "13",
+      "21",
+      "42",
+      "49"
+    ]
+  }
+}

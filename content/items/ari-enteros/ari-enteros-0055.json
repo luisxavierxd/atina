@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un faro del puerto de Mazatlán hay tres luces de señalización: la blanca parpadea cada $4$ segundos, la verde cada $6$ segundos y la roja cada $15$ segundos. Si las tres parpadean juntas en un instante dado, ¿cuántos segundos deben transcurrir para que vuelvan a coincidir las tres al mismo tiempo por primera vez?",
+  "options": [
+    "$30$",
+    "$60$",
+    "$120$",
+    "$360$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este resultado corresponde a $2 \\times 3 \\times 5 = 30$, que omite un factor $2$ necesario para que sea múltiplo de $4$.",
+    "Correcta. El mínimo común múltiplo de $4$, $6$ y $15$ es $2^2 \\times 3 \\times 5 = 60$ segundos.",
+    "Este resultado es un múltiplo común ($120$), pero no es el mínimo; suele obtenerse al no eliminar un factor común $2$ entre $4$ y $6$.",
+    "Este resultado proviene de multiplicar directamente los tres tiempos ($4 \\times 6 \\times 15 = 360$) sin buscar el mínimo común múltiplo."
+  ],
+  "solution": "Para saber cuándo volverán a coincidir las tres luces calculamos el mínimo común múltiplo de $4$, $6$ y $15$:\n\n- $4 = 2^2$\n- $6 = 2 \\times 3$\n- $15 = 3 \\times 5$\n\nTomamos cada factor primo con su mayor exponente:\n\n$$\\text{mcm}(4, 6, 15) = 2^2 \\times 3 \\times 5 = 4 \\times 15 = 60$$\n\nVolverán a coincidir después de $60$ segundos.",
+  "hint": "Busca el menor entero positivo que sea divisible al mismo tiempo entre $4$, $6$ y $15$.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "30",
+      "60",
+      "120",
+      "360"
+    ]
+  }
+}

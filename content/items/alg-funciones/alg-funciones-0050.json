@@ -1,0 +1,26 @@
+{
+  "id": "alg-funciones-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano, la gráfica de una función lineal $f$ con pendiente negativa pasa por el punto $(2, 6)$ y corta al eje $y$ en el punto $(0, q)$. Si el triángulo formado por esta gráfica y los ejes coordenados tiene un área de $25$ unidades cuadradas, ¿cuál es el mayor valor posible de $q$?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Escribimos la función como $f(x) = mx + q$, con $m < 0$. Como la gráfica pasa por $(2, 6)$:\n\n$$2m + q = 6 \\implies m = \\frac{6 - q}{2}$$\n\nLa condición $m < 0$ implica que $q > 6 > 0$.\n\nHallamos la intersección con el eje $x$ resolviendo $f(x) = 0$:\n\n$$mx + q = 0 \\implies x = -\\frac{q}{m} = -\\frac{q}{\\frac{6 - q}{2}} = \\frac{2q}{q - 6}$$\n\nComo $q > 6$, ambas intersecciones con los ejes son positivas y los catetos del triángulo rectángulo formado con los ejes miden $q$ y $\\frac{2q}{q - 6}$. Su área es $25$:\n\n$$\\frac{1}{2} \\cdot q \\cdot \\frac{2q}{q - 6} = 25 \\implies \\frac{q^2}{q - 6} = 25$$\n\nMultiplicamos por $q - 6$ y reordenamos:\n\n$$q^2 = 25q - 150 \\implies q^2 - 25q + 150 = 0$$\n\nFactorizamos:\n\n$$(q - 10)(q - 15) = 0$$\n\nLas soluciones son $q = 10$ y $q = 15$ (ambas cumplen $q > 6$, por lo que producen pendiente negativa). Por lo tanto, el mayor valor posible de $q$ es $15$.",
+  "hint": "Expresa la pendiente $m$ y la intersección con el eje $x$ en términos de $q$, y luego iguala a $25$ el área del triángulo rectángulo que se forma en el primer cuadrante.",
+  "check": {
+    "answer": "15"
+  }
+}

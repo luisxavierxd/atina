@@ -1,0 +1,26 @@
+{
+  "id": "alg-lineales-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $y - 7 = 8$, ¿cuál es el valor de $y$?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Para despejar $y$, sumamos $7$ en ambos lados de la ecuación:\n\n$$y - 7 + 7 = 8 + 7$$\n$$y = 15$$\n\nComprobación: $15 - 7 = 8$.",
+  "hint": "Despeja $y$ aplicando la operación inversa de restar $7$ en ambos lados de la igualdad.",
+  "check": {
+    "answer": "15"
+  }
+}

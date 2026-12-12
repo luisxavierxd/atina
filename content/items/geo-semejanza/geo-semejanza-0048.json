@@ -1,0 +1,28 @@
+{
+  "id": "geo-semejanza-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En el triángulo rectángulo $PQR$, el ángulo recto está en $Q$ y se traza la altura $QH$ hacia la hipotenusa $PR$, de manera que el punto $H$ queda sobre $PR$. Si $PQ = 10\\text{ cm}$ y $PH = 6\\text{ cm}$, ¿cuál es la longitud, en centímetros, del segmento $HR$?",
+  "answer": "32/3",
+  "accept": [
+    "64/6",
+    "96/9"
+  ],
+  "solution": "La altura $QH$ divide al triángulo rectángulo $PQR$ en dos triángulos rectángulos semejantes entre sí y al triángulo original.\n\n1. En el triángulo rectángulo $PQH$, aplicamos el teorema de Pitágoras para hallar $QH$:\n$$QH = \\sqrt{PQ^2 - PH^2} = \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\sqrt{64} = 8\\text{ cm}$$\n2. Como $\\angle QPH + \\angle PQH = 90^\\circ$ y $\\angle PQH + \\angle HQR = 90^\\circ$, se cumple $\\angle QPH = \\angle HQR$, por lo que $\\triangle PQH \\sim \\triangle QHR$.\n3. Establecemos la proporción entre los catetos correspondientes:\n$$\\frac{HR}{QH} = \\frac{QH}{PH} \\implies \\frac{HR}{8} = \\frac{8}{6}$$\n4. Despejamos $HR$:\n$$HR = \\frac{64}{6} = \\frac{32}{3}\\text{ cm}$$",
+  "hint": "Calcula primero la altura $QH$ con el teorema de Pitágoras en $\\triangle PQH$ y luego utiliza la semejanza entre $\\triangle PQH$ y $\\triangle QHR$.",
+  "check": {
+    "answer": "Rational(32,3)"
+  }
+}

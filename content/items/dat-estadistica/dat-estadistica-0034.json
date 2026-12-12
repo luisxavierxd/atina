@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0034",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Sofía midió el tiempo, en minutos, que tardó en caminar de su casa a la preparatoria en Oaxaca durante $5$ mañanas:\n\n$$19,\\; 26,\\; 14,\\; 24,\\; 17$$\n\n¿Cuál es el valor de la media aritmética de sus tiempos de traslado, en minutos?",
+  "answer": "20",
+  "accept": [],
+  "solution": "La media aritmética se obtiene sumando todos los datos y dividiendo entre el número total de datos ($5$).\n\n1. Sumamos los tiempos:\n$$19 + 26 + 14 + 24 + 17 = 100$$\n\n2. Dividimos entre $5$:\n$$\\text{Media} = \\frac{100}{5} = 20$$\n\nLa media aritmética es $20$.",
+  "hint": "Suma los cinco tiempos y divide el resultado entre $5$.",
+  "check": {
+    "answer": "20"
+  }
+}

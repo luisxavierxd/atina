@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de multiplicar $\\frac{3}{5} \\times \\frac{2}{7}$?",
+  "options": [
+    "$\\frac{6}{35}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{10}{21}$",
+    "$\\frac{21}{10}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al multiplicar fracciones se multiplican los numeradores entre sí ($3 \\times 2 = 6$) y los denominadores entre sí ($5 \\times 7 = 35$), lo que da $\\frac{6}{35}$.",
+    "Incorrecta: resulta de sumar numeradores ($3 + 2 = 5$) y sumar denominadores ($5 + 7 = 12$) en lugar de multiplicarlos.",
+    "Incorrecta: surge de multiplicar de forma cruzada colocando $5 \\times 2 = 10$ en el numerador y $3 \\times 7 = 21$ en el denominador.",
+    "Incorrecta: corresponde a dividir las fracciones en lugar de multiplicarlas ($\\frac{3}{5} \\div \\frac{2}{7} = \\frac{3 \\times 7}{5 \\times 2} = \\frac{21}{10}$)."
+  ],
+  "solution": "Para multiplicar dos fracciones, se multiplican los numeradores entre sí y los denominadores entre sí:\n\n$$\\frac{3}{5} \\times \\frac{2}{7} = \\frac{3 \\times 2}{5 \\times 7} = \\frac{6}{35}$$\n\nComo $6$ y $35$ no tienen factores comunes distintos de $1$, la fracción ya está simplificada.",
+  "hint": "Recuerda que en la multiplicación de fracciones se opera de manera directa: numerador por numerador y denominador por denominador.",
+  "check": {
+    "answer": "Rational(6,35)",
+    "options": [
+      "Rational(6,35)",
+      "Rational(5,12)",
+      "Rational(10,21)",
+      "Rational(21,10)"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de empaques se toma una lámina cuadrada de cartón, se recorta un cuadrado de $4\\text{ cm}$ de lado en cada una de sus cuatro esquinas y se doblan las pestañas hacia arriba para formar una caja abierta con un volumen de $324\\text{ cm}^3$. ¿Cuál era el área original de la lámina de cartón antes de los cortes, en $\\text{cm}^2$?",
+  "options": [
+    "$81$",
+    "$169$",
+    "$225$",
+    "$289$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Corresponde únicamente al área de la base de la caja ($324 \\div 4 = 81\\text{ cm}^2$), sin considerar las pestañas ni las esquinas recortadas.",
+    "Incorrecto. Proviene de sumar solo una vez el corte de $4\\text{ cm}$ al lado de la base ($9 + 4 = 13\\text{ cm}$) en lugar de sumarlo en ambos extremos, obteniendo $13^2 = 169\\text{ cm}^2$.",
+    "Incorrecto. Corresponde al área superficial de la caja abierta ya recortada ($81 + 4 \\times 9 \\times 4 = 225\\text{ cm}^2$), olvidando incluir los cuatro cuadrados de $4 \\times 4\\text{ cm}$ retirados de las esquinas.",
+    "Correcto. La base cuadrada de la caja tiene área $324 \\div 4 = 81\\text{ cm}^2$, es decir, lado $9\\text{ cm}$; al restituir los cortes de $4\\text{ cm}$ en cada extremo, el lado original era $9 + 2(4) = 17\\text{ cm}$ y su área era $17^2 = 289\\text{ cm}^2$."
+  ],
+  "solution": "1. Al doblar las pestañas hacia arriba, la altura de la caja coincide con el lado de los cuadrados recortados: $h = 4\\text{ cm}$.\n\n2. Como la lámina original era cuadrada y los cuatro recortes son iguales, la base de la caja también es cuadrada de lado $x$. A partir del volumen $V = x^2 h$:\n$$x^2(4) = 324 \\implies x^2 = \\frac{324}{4} = 81 \\implies x = 9\\text{ cm}$$\n\n3. Cada lado de la lámina original perdió $4\\text{ cm}$ en un extremo y $4\\text{ cm}$ en el otro, por lo que su longitud original era:\n$$L = x + 2(4) = 9 + 8 = 17\\text{ cm}$$\n\n4. El área original de la lámina cuadrada era:\n$$A = L^2 = 17^2 = 289\\text{ cm}^2$$",
+  "hint": "Encuentra primero el lado de la base cuadrada de la caja usando su altura de $4\\text{ cm}$, y ten en cuenta que cada lado de la lámina original se recortó por ambos extremos.",
+  "check": {
+    "answer": "289",
+    "options": [
+      "81",
+      "169",
+      "225",
+      "289"
+    ]
+  }
+}

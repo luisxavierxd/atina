@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el mínimo común múltiplo de $8$ y $12$?",
+  "answer": "24",
+  "accept": [],
+  "solution": "Listamos los primeros múltiplos positivos de cada número:\n\n- Múltiplos de $8$: $8, 16, 24, 32, \\dots$\n- Múltiplos de $12$: $12, 24, 36, \\dots$\n\nEl menor múltiplo que aparece en ambas listas es $24$, por lo que $\\text{mcm}(8, 12) = 24$.",
+  "hint": "Escribe los primeros múltiplos de $12$ y detente en el primero que también sea divisible entre $8$.",
+  "check": {
+    "answer": "24"
+  }
+}

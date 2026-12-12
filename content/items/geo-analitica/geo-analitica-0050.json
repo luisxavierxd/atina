@@ -1,0 +1,27 @@
+{
+  "id": "geo-analitica-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: La respuesta es una fracción no entera (≈17.33); es válida, pero conviene indicar el formato esperado."
+  },
+  "stem": "En el plano cartesiano, la recta $L_1$ pasa por el punto $P(5, 10)$ y es perpendicular a la recta $L_2$ dada por la ecuación $2x - 3y = 6$. ¿Cuál es el área del triángulo formado por las rectas $L_1$, $L_2$ y el eje $x$?",
+  "answer": "52/3",
+  "accept": [],
+  "solution": "Primero hallamos la pendiente de $L_2$:\n$$2x - 3y = 6 \\implies y = \\frac{2}{3}x - 2 \\implies m_2 = \\frac{2}{3}$$\nComo $L_1$ es perpendicular a $L_2$, su pendiente es el recíproco negativo: $m_1 = -\\frac{3}{2}$.\nUsamos la forma punto-pendiente con $P(5, 10)$ para obtener la ecuación de $L_1$:\n$$y - 10 = -\\frac{3}{2}(x - 5) \\implies 2y - 20 = -3x + 15 \\implies 3x + 2y = 35$$\nAhora encontramos los cortes con el eje $x$ ($y = 0$) para determinar la base del triángulo:\n- En $L_2$: $2x = 6 \\implies x = 3$.\n- En $L_1$: $3x = 35 \\implies x = \\frac{35}{3}$.\nLa longitud de la base sobre el eje $x$ es:\n$$b = \\frac{35}{3} - 3 = \\frac{35 - 9}{3} = \\frac{26}{3}$$\nLa altura del triángulo respecto a esa base es la ordenada $y$ del punto de intersección entre $L_1$ y $L_2$. Resolvemos el sistema eliminando $x$:\n$$\\begin{cases} 6x - 9y = 18 \\\\ 6x + 4y = 70 \\end{cases}$$\nAl restar la primera ecuación de la segunda obtenemos $13y = 52$, de donde $y = 4$.\nFinalmente, calculamos el área del triángulo:\n$$\\text{Área} = \\frac{1}{2} \\cdot \\frac{26}{3} \\cdot 4 = \\frac{52}{3}$$",
+  "hint": "Encuentra primero la ecuación de $L_1$ usando la condición de perpendicularidad; luego halla los cortes de ambas rectas con el eje $x$ (para la base) y la coordenada $y$ de su intersección (para la altura).",
+  "check": {
+    "answer": "Rational(52,3)"
+  }
+}

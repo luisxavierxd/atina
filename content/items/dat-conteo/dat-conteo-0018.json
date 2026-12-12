@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "De $5$ hombres y $4$ mujeres se forma un comité de $4$ personas con al menos $2$ mujeres. ¿Cuántos comités son posibles?",
   "options": [

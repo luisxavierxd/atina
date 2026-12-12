@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $a \\neq 0$ y $b \\neq 0$, ¿a qué expresión equivale $\\frac{(2a^3b^{-1})^2}{8a^2b}$?",
+  "options": [
+    "$\\frac{a^4}{2b^3}$",
+    "$\\frac{a^4}{4b^3}$",
+    "$\\frac{a^4}{2b}$",
+    "$\\frac{a^3}{2b^3}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al elevar el numerador resulta $4a^6b^{-2}$; al dividir entre $8a^2b$ se obtiene $\\frac{4}{8}a^{6-2}b^{-2-1} = \\frac{1}{2}a^4b^{-3} = \\frac{a^4}{2b^3}$.",
+    "Paso omitido: se olvidó elevar el coeficiente $2$ al cuadrado, dividiendo $\\frac{2}{8} = \\frac{1}{4}$ en vez de $\\frac{4}{8} = \\frac{1}{2}$.",
+    "Error de signo en exponentes: al dividir $b^{-2}$ entre $b^1$ se sumó $-2 + 1 = -1$ en lugar de restar $-2 - 1 = -3$.",
+    "Error de ley de exponentes: se sumaron los exponentes en $(a^3)^2$ obteniendo $a^5$, lo cual llevó a $a^{5-2} = a^3$."
+  ],
+  "solution": "Primero aplicamos el exponente $2$ a cada factor del numerador:\n$$(2a^3b^{-1})^2 = 2^2 a^{3 \\cdot 2} b^{-1 \\cdot 2} = 4a^6b^{-2}$$\nAhora dividimos entre el denominador simplificando coeficientes y restando exponentes de bases iguales:\n$$\\frac{4a^6b^{-2}}{8a^2b^1} = \\frac{4}{8} a^{6-2} b^{-2-1} = \\frac{1}{2} a^4 b^{-3} = \\frac{a^4}{2b^3}$$",
+  "hint": "Eleva primero cada factor del numerador al cuadrado, incluido el coeficiente $2$, y después divide los términos con bases iguales.",
+  "check": {
+    "answer": "a**4/(2*b**3)",
+    "options": [
+      "a**4/(2*b**3)",
+      "a**4/(4*b**3)",
+      "a**4/(2*b)",
+      "a**3/(2*b**3)"
+    ]
+  }
+}

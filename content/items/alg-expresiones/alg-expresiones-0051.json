@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Al reducir los términos semejantes en la expresión $7y + 4z - 2y + 3z$, ¿qué expresión se obtiene?",
+  "options": [
+    "$5y + z$",
+    "$5y + 7z$",
+    "$9y + 7z$",
+    "$12yz$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se restó $3z$ de $4z$ en lugar de sumar ambos términos con $z$.",
+    "Correcta. Al agrupar los términos semejantes se obtiene $(7 - 2)y + (4 + 3)z = 5y + 7z$.",
+    "Incorrecta. Se sumaron $7y$ y $2y$ ignorando el signo negativo delante de $2y$.",
+    "Incorrecta. Se combinaron términos que no son semejantes sumando todos los coeficientes y juntando las variables."
+  ],
+  "solution": "Agrupamos los términos que tienen la misma variable:\n\n1. Para la variable $y$: $7y - 2y = (7 - 2)y = 5y$.\n2. Para la variable $z$: $4z + 3z = (4 + 3)z = 7z$.\n\nPor lo tanto, la expresión simplificada es $5y + 7z$.",
+  "hint": "Agrupa por separado los términos que contienen $y$ y los que contienen $z$, respetando el signo que precede a cada término.",
+  "check": {
+    "answer": "5*y + 7*z",
+    "options": [
+      "5*y + z",
+      "5*y + 7*z",
+      "9*y + 7*z",
+      "12*y*z"
+    ]
+  }
+}

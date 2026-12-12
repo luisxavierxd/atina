@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un museo de historia natural en Monterrey se restauraron $7$ fósiles distintos y se seleccionarán $3$ de ellos para llevarlos a una exposición itinerante. ¿Cuántos grupos distintos de $3$ fósiles se pueden formar?",
+  "options": [
+    "$35$",
+    "$70$",
+    "$105$",
+    "$210$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Como no importa el orden en que se eligen los fósiles, el número de grupos es $\\binom{7}{3} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35$.",
+    "Este resultado proviene de calcular $\\frac{7 \\times 6 \\times 5}{3} = 70$, dividiendo entre $3$ en lugar de $3! = 6$.",
+    "Este resultado surge de calcular $\\frac{7 \\times 6 \\times 5}{2} = 105$, dividiendo entre $2$ en lugar de $3! = 6$.",
+    "Este resultado se obtiene al calcular $7 \\times 6 \\times 5 = 210$, usando permutaciones como si el orden de selección importara."
+  ],
+  "solution": "Para formar un grupo de $3$ fósiles elegidos de entre $7$, el orden de selección no importa, por lo que usamos combinaciones:\n\n$$\\binom{7}{3} = \\frac{7 \\times 6 \\times 5}{3!} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1}$$\n\nSimplificando $3 \\times 2 = 6$ con el $6$ del numerador:\n$$7 \\times 5 = 35$$",
+  "hint": "El orden en que se escogen los $3$ fósiles no cambia el grupo formado; recuerda dividir entre el número de formas de ordenar $3$ elementos.",
+  "check": {
+    "answer": "35",
+    "options": [
+      "35",
+      "70",
+      "105",
+      "210"
+    ]
+  }
+}

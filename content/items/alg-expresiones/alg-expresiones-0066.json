@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la factorización de la expresión $8y^2 + 14y - 15$?",
+  "options": [
+    "$(4y + 3)(2y - 5)$",
+    "$(4y - 5)(2y + 3)$",
+    "$(4y + 5)(2y - 3)$",
+    "$(4y - 3)(2y + 5)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se invirtieron los signos de los términos constantes; al multiplicar resulta $8y^2 - 14y - 15$.",
+    "Incorrecta. Se intercambiaron el $3$ y el $5$ entre los binomios; al multiplicar se obtiene $8y^2 + 2y - 15$.",
+    "Incorrecta. Se intercambiaron los términos constantes y sus signos; al desarrollar resulta $8y^2 - 2y - 15$.",
+    "Correcta. Al desarrollar $(4y - 3)(2y + 5)$ se obtiene $8y^2 + 20y - 6y - 15 = 8y^2 + 14y - 15$."
+  ],
+  "solution": "Para factorizar $8y^2 + 14y - 15$, multiplicamos el coeficiente principal por el término independiente: $8(-15) = -120$.\n\nBuscamos dos números cuyo producto sea $-120$ y cuya suma sea $14$: esos números son $20$ y $-6$.\n\nReescribimos el término central y factorizamos por agrupación:\n\n$$8y^2 + 20y - 6y - 15 = 4y(2y + 5) - 3(2y + 5) = (4y - 3)(2y + 5)$$",
+  "hint": "Multiplica $8$ por $-15$ y busca dos números con ese producto que sumen $14$ para separar el término $14y$ y agrupar.",
+  "check": {
+    "answer": "(4*y - 3)*(2*y + 5)",
+    "options": [
+      "(4*y + 3)*(2*y - 5)",
+      "(4*y - 5)*(2*y + 3)",
+      "(4*y + 5)*(2*y - 3)",
+      "(4*y - 3)*(2*y + 5)"
+    ]
+  }
+}

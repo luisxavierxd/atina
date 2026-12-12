@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál de las siguientes expresiones es la factorización de $2x^2 + 7x - 15$?",
+  "options": [
+    "$(2x + 3)(x - 5)$",
+    "$(2x - 5)(x + 3)$",
+    "$(2x + 5)(x - 3)$",
+    "$(2x - 3)(x + 5)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Al invertir los signos de los términos independientes se obtiene $2x^2 - 7x - 15$, con $-7x$ en lugar de $+7x$.",
+    "Incorrecta. Al intercambiar la posición del $3$ y del $5$ el término lineal resulta $6x - 5x = x$, no $7x$.",
+    "Incorrecta. Al desarrollar este producto se obtiene $2x^2 - 6x + 5x - 15 = 2x^2 - x - 15$.",
+    "Correcta. Al desarrollar $(2x - 3)(x + 5)$ se obtiene $2x^2 + 10x - 3x - 15 = 2x^2 + 7x - 15$."
+  ],
+  "solution": "Factorizamos el trinomio $2x^2 + 7x - 15$ buscando dos números cuyo producto sea $2(-15) = -30$ y cuya suma sea $7$:\n\n1. Esos números son $10$ y $-3$, ya que $10(-3) = -30$ y $10 + (-3) = 7$.\n2. Reescribimos el término central y agrupamos:\n\n$$2x^2 + 10x - 3x - 15 = 2x(x + 5) - 3(x + 5)$$\n\n3. Extraemos el factor común $(x + 5)$:\n\n$$(2x - 3)(x + 5)$$",
+  "hint": "Busca dos números cuyo producto sea igual al producto de los coeficientes extremos, $2(-15) = -30$, y cuya suma sea $7$.",
+  "check": {
+    "answer": "(2*x - 3)*(x + 5)",
+    "options": [
+      "(2*x + 3)*(x - 5)",
+      "(2*x - 5)*(x + 3)",
+      "(2*x + 5)*(x - 3)",
+      "(2*x - 3)*(x + 5)"
+    ]
+  }
+}

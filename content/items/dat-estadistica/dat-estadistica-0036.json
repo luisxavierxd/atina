@@ -1,0 +1,32 @@
+{
+  "id": "dat-estadistica-0036",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una clínica comunitaria de Puebla se registró el número de consultas médicas que tuvieron $20$ familias a lo largo de un año, como se muestra en la tabla:\n\n| Consultas al año | Número de familias |\n| :---: | :---: |\n| $1$ | $3$ |\n| $2$ | $8$ |\n| $3$ | $5$ |\n| $4$ | $4$ |\n\n¿Cuál es el valor de la media aritmética del número de consultas por familia?",
+  "answer": "2.5",
+  "accept": [
+    "5/2",
+    "10/4",
+    "15/6",
+    "20/8",
+    "2.50"
+  ],
+  "solution": "Para calcular la media a partir de una tabla de frecuencias, multiplicamos cada cantidad de consultas por su número de familias, sumamos esos productos y dividimos entre el total de familias ($3 + 8 + 5 + 4 = 20$).\n\n1. Total de consultas:\n$$(1 \\times 3) + (2 \\times 8) + (3 \\times 5) + (4 \\times 4) = 3 + 16 + 15 + 16 = 50$$\n\n2. Media aritmética:\n$$\\text{Media} = \\frac{50}{20} = \\frac{5}{2} = 2.5$$\n\nLa media es $2.5$ consultas por familia.",
+  "hint": "Multiplica cada valor de consultas por el número de familias correspondiente, suma todos los productos y divide entre $20$.",
+  "check": {
+    "answer": "Rational(5,2)"
+  }
+}

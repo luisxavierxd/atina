@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0025",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "segmentId": "segmento-0025",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué enunciado debe eliminarse porque rompe la unidad temática del segmento?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecto: el enunciado (3) aporta información pertinente sobre el uso de bitácoras y su relación con ciencias naturales; aunque conviene integrarlo con (2), suprimirlo eliminaría contenido valioso.",
+        "Incorrecto: el enunciado (4) detalla qué cultivos y soportes se emplean durante el ciclo escolar, información directamente vinculada con el funcionamiento del huerto.",
+        "Correcto: el enunciado (5) desvía el tema hacia muros verdes artificiales en centros comerciales, una digresión ajena al contexto escolar y al propósito educativo del texto.",
+        "Incorrecto: el enunciado (7) cierra el párrafo al plantear una condición indispensable para dar continuidad al proyecto; el conector «Sin embargo» introduce un matiz necesario sin salirse del tema."
+      ],
+      "solution": "Eliminar el enunciado (5) devuelve la unidad temática al párrafo, ya que la referencia a centros comerciales y muros artificiales interrumpe la explicación sobre los huertos escolares.",
+      "hint": "Revisa qué enunciado introduce un lugar y una finalidad ajenos al cultivo educativo en la escuela.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál opción integra mejor los enunciados (2) y (3) evitando repeticiones y conservando el sentido original?",
+      "options": [
+        "(2) y (3): En estos espacios, los alumnos preparan la tierra y vigilan el crecimiento vegetal, aunque registran cada cambio en una bitácora para analizarlo en ciencias naturales.",
+        "(2) y (3): En estos espacios, los alumnos preparan la tierra, vigilan el crecimiento vegetal y registran cada cambio en una bitácora para analizarlo en ciencias naturales.",
+        "(2) y (3): En estos espacios, los alumnos vigilan el crecimiento vegetal y registran cada cambio en una bitácora para analizarlo en ciencias naturales.",
+        "(2) y (3): En estos espacios, los alumnos preparan la tierra para vigilar el crecimiento vegetal porque registran cada cambio en una bitácora de ciencias naturales."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecto: el conector «aunque» introduce una oposición inexistente entre vigilar el crecimiento de las plantas y registrar los cambios en una bitácora.",
+        "Correcto: coordina las tres acciones bajo un solo sujeto («los alumnos»), elimina la repetición innecesaria y conserva íntegro el sentido y la finalidad académica.",
+        "Incorrecto: omite la acción de preparar la tierra, por lo que pierde parte de la información del enunciado (2).",
+        "Incorrecto: el nexo «porque» altera la relación lógica al presentar el registro en bitácora como causa de preparar la tierra, además de omitir la idea de analizar los cambios."
+      ],
+      "solution": "La segunda opción une ambos enunciados mediante una serie verbal clara y fluida, suprime la repetición del sujeto y preserva todas las ideas originales sin distorsionar sus relaciones lógicas.",
+      "hint": "Comprueba que la versión integrada conserve todas las acciones de ambos enunciados y utilice nexos acordes con una relación de suma, no de contraste ni de causa.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué reescritura del enunciado (4) aplica correctamente la generalización para sustituir la enumeración sin perder precisión?",
+      "options": [
+        "(4): Durante el ciclo escolar, los grupos suelen cultivar diversas hortalizas en camas elevadas o recipientes reutilizados.",
+        "(4): Durante el ciclo escolar, los grupos suelen cultivar distintos seres vivos en camas elevadas o recipientes reutilizados.",
+        "(4): Durante el ciclo escolar, los grupos suelen cultivar cereales y leguminosas en camas elevadas o recipientes reutilizados.",
+        "(4): Durante el ciclo escolar, los grupos suelen cultivar lechuga, espinaca, acelga, rábano, zanahoria y demás cultivos en camas elevadas o recipientes reutilizados."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: sustituye los cinco casos enumerados por el término general preciso «diversas hortalizas», logrando mayor concisión sin alterar el significado ni el resto del enunciado.",
+        "Incorrecto: la expresión «distintos seres vivos» es demasiado amplia e imprecisa, pues incluye organismos que no corresponden a plantas de cultivo.",
+        "Incorrecto: cambia el sentido original, ya que ninguna de las especies enumeradas en (4) pertenece a los cereales ni a las leguminosas.",
+        "Incorrecto: no aplica la generalización porque conserva toda la enumeración original y únicamente añade una fórmula vaga al final."
+      ],
+      "solution": "Reemplazar la lista por «diversas hortalizas» sintetiza con exactitud la categoría botánica y agrícola a la que pertenecen todos los cultivos mencionados, mejorando la concisión del enunciado.",
+      "hint": "Busca un término incluyente que abarque exactamente los cinco cultivos nombrados sin resultar demasiado amplio ni pertenecer a otra categoría.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué reescritura del enunciado (6) aplica mejor la particularización para precisar las ideas generales sin cambiar su sentido?",
+      "options": [
+        "(6): Más allá de las asignaturas científicas, el trabajo en el huerto promueve conductas favorables y valores importantes para la vida escolar cotidiana.",
+        "(6): En lugar de cursar asignaturas científicas, el trabajo en el huerto enseña a turnarse el riego y a compartir herramientas entre compañeros.",
+        "(6): Más allá de las asignaturas científicas, el trabajo en el huerto requiere adquirir palas resistentes, mangueras flexibles y sustrato fértil cada semestre.",
+        "(6): Más allá de las asignaturas científicas, el trabajo en el huerto fomenta hábitos como el cuidado del agua y la alimentación saludable, además de la cooperación respetuosa entre compañeros."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecto: mantiene el mismo nivel de abstracción al sustituir unas expresiones vagas por otras similares («conductas favorables y valores importantes»), sin concretar ejemplos.",
+        "Incorrecto: aunque menciona acciones específicas, la frase «En lugar de cursar asignaturas científicas» contradice el sentido aditivo del enunciado original.",
+        "Incorrecto: introduce ejemplos concretos de herramientas e insumos, pero desplaza la idea central sobre los hábitos y actitudes para la convivencia diaria.",
+        "Correcto: conserva el alcance del enunciado original y concreta qué hábitos valiosos y qué actitudes de convivencia promueve el huerto escolar."
+      ],
+      "solution": "La cuarta opción ejemplifica de manera específica tanto los hábitos valiosos (cuidado del agua y alimentación saludable) como la actitud positiva para la convivencia (cooperación respetuosa), fortaleciendo la claridad sin alterar la intención original.",
+      "hint": "Identifica qué opción reemplaza las expresiones abstractas («hábitos valiosos y actitudes positivas») por ejemplos concretos coherentes con el resto del enunciado.",
+      "operation": "particularización"
+    }
+  ]
+}

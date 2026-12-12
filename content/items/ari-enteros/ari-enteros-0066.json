@@ -1,0 +1,45 @@
+{
+  "id": "ari-enteros-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es el mayor factor primo del número $114$?",
+  "options": [
+    "$3$",
+    "$19$",
+    "$38$",
+    "$57$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $3$ es un factor primo de $114$, pero no es el mayor, pues al dividir $114$ entre $2$ y entre $3$ queda un factor primo más grande.",
+    "Correcta: al factorizar $114 = 2 \\times 57 = 2 \\times 3 \\times 19$, los tres factores son primos y el mayor es $19$.",
+    "Incorrecta: $38 = 114 \\div 3$ es divisor de $114$, pero es un número compuesto ($38 = 2 \\times 19$), no primo.",
+    "Incorrecta: se obtiene al dividir $114 \\div 2 = 57$ y suponer erróneamente que $57$ es primo, cuando en realidad $57 = 3 \\times 19$."
+  ],
+  "solution": "Descomponemos $114$ en factores primos:\n\n1. Como $114$ es par, dividimos entre $2$: $114 \\div 2 = 57$.\n2. La suma de los dígitos de $57$ es $5 + 7 = 12$, que es múltiplo de $3$, así que dividimos entre $3$: $57 \\div 3 = 19$.\n3. El número $19$ es primo.\n\nPor lo tanto, $114 = 2 \\times 3 \\times 19$, y su mayor factor primo es $19$.",
+  "hint": "Divide $114$ entre $2$ y verifica si el cociente que obtienes es divisible entre $3$ antes de concluir que es primo.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "3",
+      "19",
+      "38",
+      "57"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-enteros-0044"
+  ]
+}

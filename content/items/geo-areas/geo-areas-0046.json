@@ -1,0 +1,26 @@
+{
+  "id": "geo-areas-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un carpintero en Monterrey recorta una tabla rectangular cuyo largo mide el triple de su ancho. Si el perímetro de la tabla es de $56\\text{ cm}$, ¿cuál es el área de la tabla, en centímetros cuadrados?",
+  "answer": "147",
+  "accept": [],
+  "solution": "Sea $a$ el ancho de la tabla; entonces su largo es $3a$.\n\nEl perímetro de un rectángulo es $P = 2(\\text{ancho} + \\text{largo})$, así que:\n$$2(a + 3a) = 56$$\n$$2(4a) = 56 \\Rightarrow 8a = 56 \\Rightarrow a = 7\\text{ cm}$$\n\nPor lo tanto, el largo mide $3(7) = 21\\text{ cm}$. Finalmente, calculamos el área:\n$$A = 7 \\times 21 = 147\\text{ cm}^2$$\n\nEl área de la tabla es $147$.",
+  "hint": "Representa el ancho con una variable $a$ y el largo como $3a$, plantea la ecuación del perímetro considerando los cuatro lados y luego calcula el área.",
+  "check": {
+    "answer": "147"
+  }
+}

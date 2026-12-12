@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuántos números enteros $n$ cumplen que la fracción $\\frac{n}{144}$ se encuentra estrictamente entre $\\frac{1}{6}$ y $\\frac{5}{8}$ y, al convertirla a decimal, tiene una expresión decimal finita (exacta)?",
+  "options": [
+    "$3$",
+    "$7$",
+    "$8$",
+    "$21$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: surge de exigir que el denominador reducido sea a lo sumo $8$ (es decir, que $n$ sea múltiplo de $18$: $36$, $54$ y $72$), olvidando que las fracciones con denominador $16$ también son decimales finitos.",
+    "Correcta: los límites equivalen a $\\frac{24}{144}$ y $\\frac{90}{144}$; como $144 = 2^4 \\times 3^2$, para que el decimal sea finito deben cancelarse todos los factores $3$, así que $n$ debe ser múltiplo de $9$ con $24 < n < 90$, lo que da $7$ valores ($27, 36, 45, 54, 63, 72, 81$).",
+    "Incorrecta: resulta de incluir el extremo superior $n = 90$ ($\\frac{90}{144} = \\frac{5}{8}$), ignorando que la fracción debe estar estrictamente entre ambos límites.",
+    "Incorrecta: proviene de pensar que basta con que $n$ sea múltiplo de $3$ en lugar de múltiplo de $9$, contando los $21$ múltiplos de $3$ entre $27$ y $87$."
+  ],
+  "solution": "1. Expresamos los límites con denominador $144$:\n\n$$\\frac{1}{6} = \\frac{24}{144}, \\qquad \\frac{5}{8} = \\frac{90}{144}$$\n\nPor lo tanto, el entero $n$ debe cumplir $24 < n < 90$.\n\n2. Descomponemos el denominador en factores primos:\n\n$$144 = 16 \\times 9 = 2^4 \\times 3^2$$\n\nUna fracción simplificada tiene expresión decimal finita si y solo si los únicos factores primos de su denominador son $2$ y $5$. Para eliminar por completo el factor $3^2 = 9$ del denominador, $n$ debe ser múltiplo de $9$.\n\n3. Listamos los múltiplos de $9$ estrictamente entre $24$ y $90$:\n\n$$27,\\ 36,\\ 45,\\ 54,\\ 63,\\ 72,\\ 81$$\n\nEn total hay $7$ valores enteros de $n$.",
+  "hint": "Expresa ambos límites con denominador $144$ y factoriza $144$ en primos: recuerda qué factores primos puede tener el denominador de una fracción irreducible para que su decimal sea finito.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "3",
+      "7",
+      "8",
+      "21"
+    ]
+  }
+}

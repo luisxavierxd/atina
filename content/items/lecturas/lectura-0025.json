@@ -9,10 +9,11 @@
     }
   ],
   "b": 0.52,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "passageId": "lectura-0025",
   "questions": [
@@ -173,5 +174,10 @@
       "solution": "Revisa el último párrafo del Texto B y compáralo con el último del A.",
       "hint": "La respuesta del Texto B reconoce el problema pero no acepta la conclusión."
     }
+  ],
+  "flags": [
+    "llm: q2: ambiguo según el revisor",
+    "llm: q2: nota: Falta la palabra objetivo en el enunciado («premiando»); la línea 17 contiene una oración completa con dos verbos («iguala» y «premiando»).",
+    "llm: q6: nota: Pequeño error de paralelismo en la opción A («Proponiendo espacios de estudio… y limitar la tarea» debería ser «Proponiendo espacios de estudio… y limitando la tarea»)."
   ]
 }

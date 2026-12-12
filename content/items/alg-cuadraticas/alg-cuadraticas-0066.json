@@ -1,0 +1,45 @@
+{
+  "id": "alg-cuadraticas-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es la solución mayor de la ecuación $x^2 + 6x + 4 = 0$?",
+  "options": [
+    "$-3 - \\sqrt{5}$",
+    "$-3 + \\sqrt{5}$",
+    "$-3 + 2\\sqrt{5}$",
+    "$3 + \\sqrt{5}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Corresponde a la solución menor de la ecuación (la que toma el signo negativo ante la raíz).",
+    "Correcta. Al aplicar la fórmula general se obtiene $x = \\frac{-6 \\pm \\sqrt{20}}{2} = \\frac{-6 \\pm 2\\sqrt{5}}{2} = -3 \\pm \\sqrt{5}$, cuya solución mayor es $-3 + \\sqrt{5}$.",
+    "Proviene de dividir $-6$ entre $2$ para obtener $-3$, pero olvidar dividir también $2\\sqrt{5}$ entre $2$.",
+    "Proviene de omitir el signo menos de $-b$ en la fórmula general y escribir $6$ en lugar de $-6$."
+  ],
+  "solution": "Aplicamos la fórmula general con $a = 1$, $b = 6$ y $c = 4$:\n\n$$x = \\frac{-6 \\pm \\sqrt{6^2 - 4(1)(4)}}{2(1)} = \\frac{-6 \\pm \\sqrt{36 - 16}}{2} = \\frac{-6 \\pm \\sqrt{20}}{2}$$\n\nSimplificamos el radical $\\sqrt{20} = \\sqrt{4 \\cdot 5} = 2\\sqrt{5}$ y dividimos ambos términos del numerador entre $2$:\n\n$$x = \\frac{-6 \\pm 2\\sqrt{5}}{2} = -3 \\pm \\sqrt{5}$$\n\nComo $-3 + \\sqrt{5} > -3 - \\sqrt{5}$, la solución mayor es $-3 + \\sqrt{5}$.",
+  "hint": "Usa la fórmula general, simplifica $\\sqrt{20}$ y recuerda dividir entre $2$ tanto la parte entera como el radical.",
+  "check": {
+    "answer": "-3 + sqrt(5)",
+    "options": [
+      "-3 - sqrt(5)",
+      "-3 + sqrt(5)",
+      "-3 + 2*sqrt(5)",
+      "3 + sqrt(5)"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-cuadraticas-0017"
+  ]
+}

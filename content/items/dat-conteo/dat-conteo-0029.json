@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0029",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para abrir un casillero escolar se asigna una clave formada por $1$ vocal (elegida entre A, E, I, O, U) seguida de $2$ dígitos distintos elegidos del conjunto $\\{1, 2, 3, 4\\}$. ¿Cuántas claves diferentes se pueden crear? Escribe el número.",
+  "answer": "60",
+  "accept": [],
+  "solution": "Contamos las opciones para cada posición de la clave:\n\n1. Primera posición (vocal): hay $5$ opciones (A, E, I, O, U).\n2. Segunda posición (primer dígito): hay $4$ opciones ($1, 2, 3$ o $4$).\n3. Tercera posición (segundo dígito, distinto del primero): quedan $3$ opciones.\n\nPor el principio multiplicativo:\n\n$$5 \\times 4 \\times 3 = 60$$\n\nSe pueden crear $60$ claves diferentes.",
+  "hint": "Cuenta las opciones posición por posición y recuerda que el segundo dígito no puede repetir al primero.",
+  "check": {
+    "answer": "60"
+  }
+}

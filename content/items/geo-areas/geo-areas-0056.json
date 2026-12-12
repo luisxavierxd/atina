@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un ventanal de un centro cultural está formado por un rectángulo de $4\\text{ m}$ de ancho por $3\\text{ m}$ de alto, coronado en su parte superior por un semicírculo cuyo diámetro coincide con el ancho del rectángulo. ¿Cuál es el área total del ventanal, en $\\text{m}^2$?",
+  "options": [
+    "$12 + 2\\pi$",
+    "$12 + 4\\pi$",
+    "$12 + 8\\pi$",
+    "$12 + 16\\pi$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. El rectángulo mide $4 \\times 3 = 12\\text{ m}^2$ y el semicírculo de radio $2\\text{ m}$ mide $\\frac{1}{2}\\pi(2^2) = 2\\pi\\text{ m}^2$, dando un total de $12 + 2\\pi\\text{ m}^2$.",
+    "Incorrecto. Se sumó el área de un círculo completo ($\\pi \\cdot 2^2 = 4\\pi$) sin dividir entre $2$ por tratarse de un semicírculo.",
+    "Incorrecto. Se utilizó el diámetro ($4\\text{ m}$) como si fuera el radio en la fórmula del semicírculo: $\\frac{1}{2}\\pi(4^2) = 8\\pi$.",
+    "Incorrecto. Se tomó el diámetro ($4\\text{ m}$) como radio y además se olvidó dividir entre $2$: $\\pi(4^2) = 16\\pi$."
+  ],
+  "solution": "Dividimos el ventanal en dos figuras:\n\n1. Área del rectángulo:\n$$A_{\\text{rect}} = 4 \\times 3 = 12\\text{ m}^2$$\n\n2. Área del semicírculo: como el diámetro mide $4\\text{ m}$, el radio es $r = \\frac{4}{2} = 2\\text{ m}$:\n$$A_{\\text{semi}} = \\frac{1}{2}\\pi r^2 = \\frac{1}{2}\\pi(2^2) = 2\\pi\\text{ m}^2$$\n\n3. Área total:\n$$A_{\\text{total}} = 12 + 2\\pi\\text{ m}^2$$",
+  "hint": "Determina primero el radio del semicírculo a partir del ancho del rectángulo y recuerda que es solo medio círculo.",
+  "check": {
+    "answer": "12 + 2*pi",
+    "options": [
+      "12 + 2*pi",
+      "12 + 4*pi",
+      "12 + 8*pi",
+      "12 + 16*pi"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "alg-cuadraticas-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de carpintería en Morelia se elabora un marco de madera de ancho uniforme $x$ centímetros alrededor de una fotografía rectangular de $10$ centímetros de ancho por $14$ centímetros de largo. Si el área total del conjunto (fotografía y marco) es de $320$ centímetros cuadrados, ¿cuál es el valor de $x$?",
+  "answer": "3",
+  "accept": [],
+  "solution": "Como el marco rodea los cuatro lados de la fotografía con un ancho de $x$ centímetros, cada dimensión aumenta en $2x$. Así, las dimensiones totales son $(10 + 2x)$ y $(14 + 2x)$ centímetros.\n\nPlanteamos la ecuación del área total:\n\n$$(10 + 2x)(14 + 2x) = 320$$\n\nDesarrollamos el producto:\n\n$$140 + 48x + 4x^2 = 320$$\n\n$$4x^2 + 48x - 180 = 0$$\n\nDividimos toda la ecuación entre $4$:\n\n$$x^2 + 12x - 45 = 0$$\n\nFactorizamos:\n\n$$(x + 15)(x - 3) = 0$$\n\nLas soluciones son $x = -15$ y $x = 3$. Como $x$ es una longitud positiva, resulta $x = 3$.",
+  "hint": "Recuerda que el marco agrega $x$ centímetros en cada extremo de cada lado, por lo que tanto el ancho como el largo aumentan en $2x$.",
+  "check": {
+    "answer": "3"
+  }
+}

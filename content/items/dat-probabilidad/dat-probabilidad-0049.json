@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0049",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el proceso de admisión de un conservatorio de música, un aspirante presenta de manera independiente una evaluación teórica y una práctica. La probabilidad de aprobar la evaluación teórica es de $\\frac{3}{4}$ y la de aprobar la evaluación práctica es de $\\frac{2}{3}$. ¿Cuál es la probabilidad de que apruebe ambas evaluaciones?",
+  "options": [
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{5}{7}$",
+    "$\\frac{11}{12}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Corresponde a la probabilidad de reprobar ambas evaluaciones ($\\frac{1}{4} \\cdot \\frac{1}{3} = \\frac{1}{12}$).",
+    "Correcta. Como las evaluaciones son independientes, se multiplican sus probabilidades: $\\frac{3}{4} \\cdot \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$.",
+    "Surge al sumar numeradores y denominadores por separado ($\\frac{3+2}{4+3}$) en lugar de multiplicar las fracciones.",
+    "Corresponde a la probabilidad de aprobar al menos una evaluación ($1 - \\frac{1}{12} = \\frac{11}{12}$)."
+  ],
+  "solution": "Como los resultados de ambas evaluaciones son independientes, la probabilidad de aprobar las dos es el producto de sus probabilidades individuales:\n$$P(T \\cap P) = \\frac{3}{4} \\cdot \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2}$$",
+  "hint": "Cuando dos eventos son independientes, la probabilidad de que ocurran ambos se obtiene multiplicando sus probabilidades.",
+  "check": {
+    "answer": "Rational(1,2)",
+    "options": [
+      "Rational(1,12)",
+      "Rational(1,2)",
+      "Rational(5,7)",
+      "Rational(11,12)"
+    ]
+  }
+}

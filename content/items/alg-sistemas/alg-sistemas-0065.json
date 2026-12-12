@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si el par $(x, y)$ es solución del siguiente sistema de ecuaciones:\n\n$4x + 3y = 5$\n\n$2x - y = 5$\n\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$-5$",
+    "$-1$",
+    "$1$",
+    "$2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este error ocurre al despejar mal la segunda ecuación como $y = 5 - 2x$ (perdiendo el signo negativo de $-y$), lo que lleva a $x = 5$ y $y = -5$.",
+    "Correcta: al eliminar $y$ se obtiene $10x = 20$, de donde $x = 2$, y al sustituir en $2(2) - y = 5$ resulta $y = -1$.",
+    "Este resultado proviene de llegar a $-y = 1$ en $4 - y = 5$ y olvidar cambiar el signo para despejar $y$.",
+    "Este es el valor de $x$, no el valor de $y$."
+  ],
+  "solution": "Multiplicamos la segunda ecuación por $3$ para igualar el coeficiente de $y$ con signo opuesto:\n\n$3(2x - y) = 3(5) \\Rightarrow 6x - 3y = 15$\n\nSumamos esta ecuación con la primera:\n\n$(4x + 3y) + (6x - 3y) = 5 + 15$\n\n$10x = 20 \\Rightarrow x = 2$\n\nSustituimos $x = 2$ en la segunda ecuación original:\n\n$2(2) - y = 5$\n\n$4 - y = 5$\n\n$-y = 1 \\Rightarrow y = -1$\n\nComprobación: $4(2) + 3(-1) = 8 - 3 = 5$ y $2(2) - (-1) = 4 + 1 = 5$.",
+  "hint": "Multiplica la segunda ecuación por $3$ y súmala con la primera para encontrar $x$; luego sustituye con cuidado de los signos.",
+  "check": {
+    "answer": "-1",
+    "options": [
+      "-5",
+      "-1",
+      "1",
+      "2"
+    ]
+  }
+}

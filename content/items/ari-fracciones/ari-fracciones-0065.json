@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para una práctica de laboratorio, Renata necesita $1.75$ litros de solución salina. Si ya preparó $\\frac{3}{5}$ de litro, ¿cuántos litros le faltan por preparar?",
+  "options": [
+    "$1.05$",
+    "$1.15$",
+    "$1.4$",
+    "$2.35$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: proviene de calcular $\\frac{3}{5}$ del total necesario ($1.75 \\times \\frac{3}{5} = 1.05$) en vez de restar $\\frac{3}{5}$ de litro.",
+    "Correcta: como $\\frac{3}{5} = 0.6$, la cantidad que falta es $1.75 - 0.6 = 1.15$ litros.",
+    "Incorrecta: resulta de convertir erróneamente $\\frac{3}{5}$ en $0.35$ usando sus cifras y restar $1.75 - 0.35 = 1.4$.",
+    "Incorrecta: se obtiene al sumar las dos cantidades ($1.75 + 0.6 = 2.35$) en lugar de restarlas."
+  ],
+  "solution": "1. Convertimos la fracción $\\frac{3}{5}$ a número decimal:\n\n$$\\frac{3}{5} = \\frac{6}{10} = 0.6$$\n\n2. Restamos lo que ya preparó del total requerido:\n\n$$1.75 - 0.60 = 1.15$$\n\nA Renata le faltan $1.15$ litros.",
+  "hint": "Convierte primero $\\frac{3}{5}$ a decimal para poder restarlo directamente de $1.75$.",
+  "check": {
+    "answer": "Rational(23,20)",
+    "options": [
+      "Rational(21,20)",
+      "Rational(23,20)",
+      "Rational(7,5)",
+      "Rational(47,20)"
+    ]
+  }
+}

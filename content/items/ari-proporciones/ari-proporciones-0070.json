@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una empacadora se procesa un lote de $240\\text{ kg}$ de jitomate fresco, cuyo peso corresponde en un $85\\%$ a agua y el resto a pulpa seca. Durante el secado solo se evapora agua, hasta que esta representa el $40\\%$ del peso final del producto. ¿Cuántos kilogramos de agua se evaporaron en el proceso?",
+  "options": [
+    "$60$",
+    "$108$",
+    "$180$",
+    "$204$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde al peso final del lote deshidratado ($60\\text{ kg}$), no a la cantidad de agua evaporada.",
+    "Incorrecta. Resulta de restar directamente los porcentajes de agua ($85\\% - 40\\% = 45\\%$) y aplicar ese porcentaje al peso inicial ($0.45 \\times 240 = 108$), ignorando que el $40\\%$ se calcula sobre el peso final.",
+    "Correcta. La pulpa seca permanece constante en $36\\text{ kg}$, lo que al final equivale al $60\\%$ del peso; así, el peso final es $\\frac{36}{0.60} = 60\\text{ kg}$ y se evaporaron $240 - 60 = 180\\text{ kg}$ de agua.",
+    "Incorrecta. Corresponde al total de agua que había inicialmente ($85\\%$ de $240 = 204\\text{ kg}$), como si se hubiera evaporado toda el agua."
+  ],
+  "solution": "La clave es que durante el secado la masa de **pulpa seca** no cambia.\n\n1. Calculamos la masa de pulpa seca al inicio. Como el $85\\%$ es agua, el $15\\%$ restante es pulpa seca:\n$$0.15 \\times 240 = 36\\text{ kg}$$\n\n2. Al terminar el secado, el agua representa el $40\\%$ del peso final $W$, por lo que esos mismos $36\\text{ kg}$ de pulpa seca representan el $60\\%$ de $W$:\n$$0.60\\,W = 36 \\implies W = \\frac{36}{0.60} = 60\\text{ kg}$$\n\n3. Como solo se perdió agua, la cantidad de agua evaporada es la diferencia entre el peso inicial y el peso final:\n$$240 - 60 = 180\\text{ kg}$$\n\nPor lo tanto, se evaporaron **$180$** kilogramos de agua.",
+  "hint": "Identifica qué componente del jitomate conserva exactamente el mismo peso antes y después del secado, y qué porcentaje representa al final.",
+  "check": {
+    "answer": "180",
+    "options": [
+      "60",
+      "108",
+      "180",
+      "204"
+    ]
+  }
+}

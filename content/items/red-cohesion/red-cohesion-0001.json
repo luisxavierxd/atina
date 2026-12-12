@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "llm: nota: Las opciones inician con mayúscula aunque el conector va después de punto y coma y debe escribirse en minúscula."
   },
   "stem": "Elige el conector que completa el enunciado: «Estudié toda la semana; ___, obtuve una buena calificación».",
   "options": [

@@ -1,0 +1,44 @@
+{
+  "id": "dat-conteo-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: Con dígitos {0,2,4,6,8}, la primera cifra no puede ser 0: 4·4·3 = 48."
+  },
+  "stem": "¿Cuántos números enteros de $3$ cifras distintas se pueden formar usando únicamente los dígitos del conjunto $\\{0, 2, 4, 6, 8\\}$?",
+  "options": [
+    "$48$",
+    "$60$",
+    "$100$",
+    "$125$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Las centenas no pueden ser $0$ ($4$ opciones), las decenas pueden incluir al $0$ pero no repetir la primera cifra ($4$ opciones), y las unidades tienen $3$ opciones: $4 \\times 4 \\times 3 = 48$.",
+    "Este resultado se obtiene al calcular $5 \\times 4 \\times 3 = 60$, permitiendo erróneamente que el $0$ ocupe la cifra de las centenas.",
+    "Este resultado proviene de calcular $4 \\times 5 \\times 5 = 100$, evitando el $0$ al inicio pero permitiendo que las cifras se repitan.",
+    "Este resultado resulta de calcular $5 \\times 5 \\times 5 = 125$, permitiendo tanto que el número empiece con $0$ como que se repitan cifras."
+  ],
+  "solution": "Para que sea un número entero de $3$ cifras, el dígito de las centenas no puede ser $0$:\n\n1. Centenas: puede ser $2, 4, 6$ u $8$, es decir, $4$ opciones.\n2. Decenas: ahora sí se puede usar el $0$, pero no el dígito elegido en las centenas; quedan $5 - 1 = 4$ opciones.\n3. Unidades: no se puede repetir ninguno de los dos dígitos ya usados; quedan $5 - 2 = 3$ opciones.\n\nPor el principio multiplicativo:\n$$4 \\times 4 \\times 3 = 48$$",
+  "hint": "Recuerda que un número de $3$ cifras no puede comenzar con $0$, pero el $0$ sí puede usarse en las decenas o en las unidades.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "48",
+      "60",
+      "100",
+      "125"
+    ]
+  }
+}

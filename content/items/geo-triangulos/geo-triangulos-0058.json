@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Una escalera eléctrica de un centro comercial sube en línea recta formando un ángulo de $30^\\circ$ con el piso horizontal y cubre una distancia horizontal de $6\\sqrt{3}\\text{ m}$. ¿Cuál es la longitud inclinada de la escalera eléctrica?",
+  "options": [
+    "$6\\text{ m}$",
+    "$12\\text{ m}$",
+    "$18\\text{ m}$",
+    "$12\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Hallar únicamente la altura vertical (cateto opuesto a $30^\\circ$, igual a $6\\text{ m}$) y olvidar multiplicarla por $2$ para obtener la hipotenusa.",
+    "Correcta. En un triángulo rectángulo $30^\\circ$-$60^\\circ$-$90^\\circ$, el cateto adyacente a $30^\\circ$ mide $k\\sqrt{3} = 6\\sqrt{3}\\text{ m}$, así que $k = 6\\text{ m}$ y la hipotenusa mide $2k = 12\\text{ m}$.",
+    "Multiplicar $6\\sqrt{3}$ por $\\sqrt{3}$ obteniendo $18\\text{ m}$, invirtiendo la relación entre los catetos y la hipotenusa.",
+    "Duplicar directamente $6\\sqrt{3}\\text{ m}$, confundiendo el cateto adyacente a $30^\\circ$ con el cateto opuesto a $30^\\circ$."
+  ],
+  "solution": "La escalera eléctrica, la distancia horizontal y la altura vertical forman un triángulo rectángulo notable $30^\\circ$-$60^\\circ$-$90^\\circ$, cuyos lados guardan la proporción $k : k\\sqrt{3} : 2k$.\n\nLa distancia horizontal es el cateto adyacente al ángulo de $30^\\circ$ (opuesto a $60^\\circ$), por lo que corresponde a $k\\sqrt{3}$:\n\n$$k\\sqrt{3} = 6\\sqrt{3} \\implies k = 6\\text{ m}$$\n\nLa longitud inclinada de la escalera es la hipotenusa, que mide $2k$:\n\n$$2k = 2(6) = 12\\text{ m}$$",
+  "hint": "Ubica en un triángulo notable $30^\\circ$-$60^\\circ$-$90^\\circ$ cuál lado corresponde a $k\\sqrt{3}$ y cuál a la hipotenusa $2k$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "12*sqrt(3)"
+    ]
+  }
+}

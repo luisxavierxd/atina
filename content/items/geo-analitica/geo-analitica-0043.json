@@ -1,0 +1,26 @@
+{
+  "id": "geo-analitica-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano coordenado de una plaza pública en Oaxaca, donde cada unidad representa $1\\text{ metro}$, un quiosco se localiza en el punto $(-2, 1)$ y una banca en el punto $(4, 9)$. ¿Cuál es la distancia en línea recta, en metros, entre el quiosco y la banca?",
+  "answer": "10",
+  "accept": [],
+  "solution": "Aplicamos la fórmula de la distancia entre los puntos $(-2, 1)$ y $(4, 9)$:\n$$d = \\sqrt{(4 - (-2))^2 + (9 - 1)^2}$$\nCalculamos cada diferencia:\n$$4 - (-2) = 6, \\qquad 9 - 1 = 8$$\nEntonces:\n$$d = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$$\nLa distancia entre el quiosco y la banca es de $10$ metros.",
+  "hint": "Aplica la fórmula de la distancia entre dos puntos cuidando el signo al restar la coordenada negativa.",
+  "check": {
+    "answer": "10"
+  }
+}

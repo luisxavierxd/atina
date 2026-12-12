@@ -1,0 +1,28 @@
+{
+  "id": "geo-triangulos-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Una tarjeta rectangular $ABCD$ tiene lados $AB = 6\\text{ cm}$ y $BC = 8\\text{ cm}$. La tarjeta se dobla en línea recta de manera que el vértice $A$ coincide exactamente con el vértice opuesto $C$, y el doblez corta al lado $BC$ en un punto $E$. ¿Cuántos centímetros mide el segmento $EC$?",
+  "answer": "25/4",
+  "accept": [
+    "6.25",
+    "50/8"
+  ],
+  "solution": "Al doblar la tarjeta para que el vértice $A$ coincida con $C$, el punto $E$ permanece sobre la línea del doblez, por lo que el segmento $AE$ se superpone exactamente con $EC$; es decir, $AE = EC$.\n\nSea $EC = x$. Como $E$ está sobre $BC$ y $BC = 8$, entonces $BE = 8 - x$.\n\nEn el triángulo rectángulo $ABE$ (con ángulo recto en $B$), aplicamos el teorema de Pitágoras:\n$$AB^2 + BE^2 = AE^2$$\n$$6^2 + (8 - x)^2 = x^2$$\n$$36 + 64 - 16x + x^2 = x^2$$\n$$100 = 16x$$\n$$x = \\frac{100}{16} = \\frac{25}{4} = 6.25.$$\n\nEl segmento $EC$ mide $\\frac{25}{4}\\text{ cm}$ (o $6.25\\text{ cm}$).",
+  "hint": "Como el doblez lleva el punto $A$ hasta el punto $C$, la distancia de $E$ a $A$ es igual a la distancia de $E$ a $C$. Aplica el teorema de Pitágoras en el triángulo rectángulo $ABE$.",
+  "check": {
+    "answer": "Rational(25,4)"
+  }
+}

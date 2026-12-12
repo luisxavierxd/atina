@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La gráfica de una función cuadrática $f$ es una parábola con vértice en el punto $(3, 14)$ que pasa por el punto $(1, 2)$. ¿En qué valor corta la gráfica de $f$ al eje $y$?",
+  "options": [
+    "$-13$",
+    "$-4$",
+    "$5$",
+    "$41$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Con la forma canónica $f(x) = a(x - 3)^2 + 14$ y el punto $(1, 2)$ se obtiene $a = -3$; al evaluar en $x = 0$ resulta $f(0) = -3(-3)^2 + 14 = -13$.",
+    "Se obtiene al modelar la gráfica como una recta que pasa por $(3, 14)$ y $(1, 2)$, obteniendo $y = 6x - 4$ y ordenada al origen $-4$.",
+    "Se obtiene al suponer que el coeficiente principal es $a = -1$ sin hallarlo con el punto $(1, 2)$, calculando $f(0) = -(-3)^2 + 14 = 5$.",
+    "Se obtiene por un error de signo al evaluar $-3(-3)^2$ como $+27$ (o al usar $a = 3$), resultando $27 + 14 = 41$."
+  ],
+  "solution": "1. Escribimos la función cuadrática en forma canónica usando el vértice $(h, k) = (3, 14)$:\n$$f(x) = a(x - 3)^2 + 14$$\n\n2. Sustituimos el punto $(1, 2)$ para hallar $a$:\n$$2 = a(1 - 3)^2 + 14$$\n$$2 = 4a + 14 \\Rightarrow 4a = -12 \\Rightarrow a = -3$$\n\n3. Así, $f(x) = -3(x - 3)^2 + 14$. El corte con el eje $y$ se obtiene al evaluar en $x = 0$:\n$$f(0) = -3(0 - 3)^2 + 14 = -3(9) + 14 = -27 + 14 = -13$$",
+  "hint": "Usa la forma canónica $f(x) = a(x - h)^2 + k$ con el vértice dado, determina $a$ con el otro punto y evalúa $f(0)$.",
+  "check": {
+    "answer": "-13",
+    "options": [
+      "-13",
+      "-4",
+      "5",
+      "41"
+    ]
+  }
+}

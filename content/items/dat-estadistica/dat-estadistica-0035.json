@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0035",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El siguiente pictograma muestra la cantidad de visitantes registrados en un museo comunitario de Zacatecas durante $5$ días. Cada símbolo $\\bullet$ representa $8$ visitantes.\n\n| Día | Visitantes (cada $\\bullet = 8$ personas) |\n| :--- | :--- |\n| Lunes | $\\bullet\\;\\bullet$ |\n| Martes | $\\bullet\\;\\bullet\\;\\bullet\\;\\bullet\\;\\bullet$ |\n| Miércoles | $\\bullet$ |\n| Jueves | $\\bullet\\;\\bullet\\;\\bullet\\;\\bullet\\;\\bullet$ |\n| Viernes | $\\bullet\\;\\bullet$ |\n\n¿Cuál es el valor de la media diaria de visitantes durante esos $5$ días?",
+  "answer": "24",
+  "accept": [],
+  "solution": "Primero contamos los símbolos de cada día y los multiplicamos por $8$ visitantes:\n- Lunes: $2 \\times 8 = 16$\n- Martes: $5 \\times 8 = 40$\n- Miércoles: $1 \\times 8 = 8$\n- Jueves: $5 \\times 8 = 40$\n- Viernes: $2 \\times 8 = 16$\n\nSumamos el total de visitantes:\n$$16 + 40 + 8 + 40 + 16 = 120$$\n\n(También se puede contar el total de símbolos: $2 + 5 + 1 + 5 + 2 = 15$, y multiplicar $15 \\times 8 = 120$.)\n\nDividimos entre los $5$ días:\n$$\\text{Media} = \\frac{120}{5} = 24$$\n\nLa media diaria es $24$ visitantes.",
+  "hint": "Cuenta el total de símbolos en los $5$ días, multiplícalo por $8$ y divide el resultado entre $5$.",
+  "check": {
+    "answer": "24"
+  }
+}

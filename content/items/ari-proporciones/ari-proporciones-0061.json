@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una florería se utilizan $12$ rosas para armar un ramo. Si un cliente encarga $4$ ramos iguales, ¿cuántas rosas se necesitan en total?",
+  "options": [
+    "$3$",
+    "$16$",
+    "$36$",
+    "$48$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se obtiene al dividir $12 \\div 4 = 3$ en lugar de multiplicar.",
+    "Incorrecta. Se obtiene al sumar $12 + 4 = 16$ en lugar de multiplicar las rosas por el número de ramos.",
+    "Incorrecta. Corresponde únicamente a $3$ ramos ($12 \\times 3 = 36$), faltando un ramo.",
+    "Correcta. Como cada ramo lleva $12$ rosas, para $4$ ramos se necesitan $12 \\times 4 = 48$ rosas."
+  ],
+  "solution": "La cantidad de rosas es directamente proporcional al número de ramos.\n\nSi $1$ ramo requiere $12$ rosas, entonces $4$ ramos requieren:\n\n$$12 \\times 4 = 48$$\n\nPor lo tanto, se necesitan **$48$** rosas.",
+  "hint": "Multiplica la cantidad de rosas que lleva un solo ramo por el total de ramos encargados.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "3",
+      "16",
+      "36",
+      "48"
+    ]
+  }
+}

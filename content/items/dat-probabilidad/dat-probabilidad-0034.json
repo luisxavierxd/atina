@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "De una baraja española de $40$ cartas (10 de cada palo) se sacan dos cartas sin reemplazo. ¿Cuál es la probabilidad de que ambas sean de oros? Escribe la respuesta como fracción simplificada.",
   "answer": "3/52",

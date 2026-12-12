@@ -1,0 +1,26 @@
+{
+  "id": "ari-proporciones-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una fábrica de calzado, la producción mensual de botas y la de tenis están en razón de $3:4$. Para el siguiente mes, la fábrica aumenta la producción de botas en $40\\%$ y reduce la de tenis en $5\\%$. ¿Qué porcentaje de la producción total del nuevo mes corresponderá a las botas? (Escribe únicamente el valor numérico del porcentaje, sin el símbolo $\\%$.)",
+  "answer": "52.5",
+  "accept": [],
+  "solution": "Como solo intervienen razones y porcentajes, elegimos valores convenientes que cumplan la razón $3:4$, por ejemplo $300$ pares de botas y $400$ pares de tenis.\n\n1. Calculamos la nueva producción de botas ($+40\\%$):\n$$300 \\times 1.40 = 420\\text{ pares}$$\n\n2. Calculamos la nueva producción de tenis ($-5\\%$):\n$$400 \\times 0.95 = 380\\text{ pares}$$\n\n3. Obtenemos la nueva producción total:\n$$420 + 380 = 800\\text{ pares}$$\n\n4. Calculamos el porcentaje que representan las botas en el nuevo total:\n$$\\frac{420}{800} \\times 100\\% = \\frac{420}{8}\\% = \\frac{105}{2}\\% = 52.5\\%$$\n\nLas botas corresponderán al $52.5\\%$ de la nueva producción total.",
+  "hint": "Asigna cantidades iniciales sencillas que guarden la razón $3:4$, como $300$ y $400$, aplica cada cambio porcentual y divide las botas nuevas entre el nuevo total.",
+  "check": {
+    "answer": "Rational(105, 2)"
+  }
+}

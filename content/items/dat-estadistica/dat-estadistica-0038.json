@@ -1,0 +1,32 @@
+{
+  "id": "dat-estadistica-0038",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una cooperativa cafetalera de Veracruz se registró el número de sacos de café entregados en una semana por $24$ productores:\n\n| Sacos de café | Número de productores |\n| :---: | :---: |\n| $2$ | $7$ |\n| $3$ | $5$ |\n| $4$ | $4$ |\n| $5$ | $6$ |\n| $6$ | $2$ |\n\n¿Cuál es el valor de la mediana del número de sacos de café entregados por productor?",
+  "answer": "3.5",
+  "accept": [
+    "7/2",
+    "14/4",
+    "21/6",
+    "28/8",
+    "3.50"
+  ],
+  "solution": "Como hay $24$ datos (un número par), al ordenarlos de menor a mayor la mediana es el promedio de los datos en las posiciones $12$ y $13$.\n\nCalculamos las frecuencias acumuladas:\n- $2$ sacos: $7$ productores (posiciones $1$ a $7$)\n- $3$ sacos: $7 + 5 = 12$ productores (posiciones $8$ a $12$)\n- $4$ sacos: $12 + 4 = 16$ productores (posiciones $13$ a $16$)\n\nEntonces:\n- El dato en la posición $12$ es $3$.\n- El dato en la posición $13$ es $4$.\n\nCalculamos el promedio de ambos:\n$$\\text{Mediana} = \\frac{3 + 4}{2} = \\frac{7}{2} = 3.5$$",
+  "hint": "Al ser $24$ datos ordenados, usa frecuencias acumuladas para identificar qué valores ocupan los lugares $12$ y $13$.",
+  "check": {
+    "answer": "Rational(7,2)"
+  }
+}

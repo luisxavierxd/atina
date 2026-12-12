@@ -1,0 +1,26 @@
+{
+  "id": "alg-lineales-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $5x - 7 = 2x + 11$, ¿cuál es el valor de $x$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Agrupamos los términos con $x$ en el lado izquierdo y las constantes en el lado derecho:\n\n$$5x - 2x = 11 + 7$$\n$$3x = 18$$\n\nDividimos ambos lados entre $3$:\n\n$$x = \\frac{18}{3} = 6$$\n\nComprobación: $5(6) - 7 = 23$ y $2(6) + 11 = 23$.",
+  "hint": "Reúne los términos que contienen $x$ de un solo lado de la igualdad y los números del otro.",
+  "check": {
+    "answer": "6"
+  }
+}

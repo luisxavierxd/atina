@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un taller de herrería en Toluca se cortan dos placas metálicas triangulares semejantes. Los lados de la placa pequeña miden $5\\text{ cm}$, $7\\text{ cm}$ y $9\\text{ cm}$. Si el lado más largo de la placa grande mide $27\\text{ cm}$, ¿cuál es el perímetro de la placa grande?",
+  "options": [
+    "$39\\text{ cm}$",
+    "$63\\text{ cm}$",
+    "$75\\text{ cm}$",
+    "$189\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Este resultado proviene de sumar la diferencia $27 - 9 = 18$ al perímetro de la placa pequeña ($21 + 18 = 39$), en lugar de multiplicar por la razón de semejanza.",
+    "Correcto. La razón de semejanza es $\\frac{27}{9} = 3$ y el perímetro de la placa pequeña es $5 + 7 + 9 = 21\\text{ cm}$, así que el perímetro de la grande es $21 \\times 3 = 63\\text{ cm}$.",
+    "Incorrecto. Este valor resulta de sumar $18\\text{ cm}$ a cada uno de los tres lados ($23 + 25 + 27 = 75$), confundiendo semejanza con un aumento aditivo constante.",
+    "Incorrecto. Este valor se obtiene al multiplicar el perímetro pequeño por $3^2 = 9$ ($21 \\times 9 = 189$), confundiendo la razón de perímetros con la razón de áreas."
+  ],
+  "solution": "Primero determinamos la razón de semejanza $k$ comparando los lados más largos de ambas placas:\n\n$$k = \\frac{27}{9} = 3$$\n\nEn triángulos semejantes, los perímetros guardan la misma razón $k$ que los lados. Calculamos el perímetro de la placa pequeña:\n\n$$P_{\\text{pequeña}} = 5 + 7 + 9 = 21\\text{ cm}$$\n\nMultiplicamos por la razón de semejanza:\n\n$$P_{\\text{grande}} = 21 \\times 3 = 63\\text{ cm}$$",
+  "hint": "Encuentra primero cuántas veces cabe el lado más largo de la placa pequeña en el de la grande; esa misma razón aplica al perímetro.",
+  "check": {
+    "answer": "63",
+    "options": [
+      "39",
+      "63",
+      "75",
+      "189"
+    ]
+  }
+}

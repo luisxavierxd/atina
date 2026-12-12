@@ -1,0 +1,26 @@
+{
+  "id": "geo-areas-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de vitrales en Puebla se corta una pieza de vidrio con forma de paralelogramo cuya base mide $9\\text{ cm}$ y su altura mide $5\\text{ cm}$. ¿Cuál es el área de la pieza, en centímetros cuadrados?",
+  "answer": "45",
+  "accept": [],
+  "solution": "El área $A$ de un paralelogramo se obtiene multiplicando su base $b$ por su altura $h$:\n$$A = b \\times h = 9 \\times 5 = 45\\text{ cm}^2$$\n\nPor lo tanto, el área de la pieza es $45$.",
+  "hint": "El área de un paralelogramo se calcula de la misma manera que la de un rectángulo: base por altura.",
+  "check": {
+    "answer": "45"
+  }
+}

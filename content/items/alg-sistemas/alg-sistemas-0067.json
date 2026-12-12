@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Dado el siguiente sistema de ecuaciones:\n\n$0.2x + 0.3y = 3.5$\n\n$0.4x - 0.5y = 1.5$\n\n¿Cuál es el valor de $x + 2y$?",
+  "options": [
+    "$2$",
+    "$15$",
+    "$20$",
+    "$25$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este error aparece al multiplicar por $10$ los coeficientes de $x$ y $y$ pero olvidar multiplicar los términos independientes ($3.5$ y $1.5$), obteniendo $x = 1$, $y = 0.5$ y $x + 2y = 2$.",
+    "Este resultado corresponde a calcular $x + y = 10 + 5 = 15$ en lugar de $x + 2y$.",
+    "Correcta: al multiplicar ambas ecuaciones por $10$ y resolver el sistema se obtiene $x = 10$ y $y = 5$, de modo que $x + 2y = 10 + 2(5) = 20$.",
+    "Este error resulta de calcular $2x + y = 2(10) + 5 = 25$, asignando el coeficiente $2$ a la variable equivocada."
+  ],
+  "solution": "Multiplicamos ambas ecuaciones completas por $10$ para trabajar con coeficientes enteros:\n\n$2x + 3y = 35$\n\n$4x - 5y = 15$\n\nMultiplicamos la primera ecuación por $2$:\n\n$4x + 6y = 70$\n\nRestamos la segunda ecuación:\n\n$(4x + 6y) - (4x - 5y) = 70 - 15$\n\n$11y = 55 \\Rightarrow y = 5$\n\nSustituimos $y = 5$ en $2x + 3y = 35$:\n\n$2x + 15 = 35 \\Rightarrow 2x = 20 \\Rightarrow x = 10$\n\nFinalmente, evaluamos la expresión solicitada:\n\n$x + 2y = 10 + 2(5) = 20$",
+  "hint": "Multiplica todos los términos de ambas ecuaciones por $10$ para eliminar los decimales antes de aplicar eliminación.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "2",
+      "15",
+      "20",
+      "25"
+    ]
+  }
+}

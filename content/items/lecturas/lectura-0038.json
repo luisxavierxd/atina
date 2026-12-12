@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0038",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "passageId": "lectura-0038",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es el propósito principal de la lectura?",
+      "options": [
+        "Demostrar que el hielo natural de montaña tenía mejor sabor y pureza que el producido en fábricas.",
+        "Criticar el cobro de impuestos municipales que provocó la desaparición de las cuadrillas de neveros.",
+        "Explicar cómo funcionó, qué relevancia tuvo y por qué desapareció el comercio de nieve en la sierra de Albar.",
+        "Describir la arquitectura de los pozos de piedra construidos en las zonas cálidas del valle de Mirasol."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: la preferencia por la pureza del hielo serrano aparece solo como la desconfianza inicial de algunos vecinos, no como la tesis del texto.",
+        "Incorrecta: el pago de la alcabala se menciona como un trámite habitual del traslado y no como la causa del fin del oficio.",
+        "Correcta: el artículo presenta el comercio de los neveros, detalla su método de almacenamiento y traslado, precisa sus usos principales y explica su reemplazo por el hielo mecánico.",
+        "Incorrecta: es demasiado parcial e imprecisa, pues los pozos se construían en las laderas altas y frías de Albar, no en las zonas cálidas del valle."
+      ],
+      "solution": "A lo largo de sus cinco párrafos, el texto expone en qué consistía el oficio de los neveros, cómo conservaban y transportaban la nieve, cuál era su importancia médica y alimentaria en Mirasol y por qué desapareció tras la llegada de la planta de hielo mecánico.",
+      "hint": "Observa el recorrido completo de los párrafos: qué presenta el primero y qué aspectos del oficio se desarrollan en los siguientes."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "En la línea 7, la palabra «articuló» se emplea con el sentido de",
+      "options": [
+        "«pronunció».",
+        "«vinculó».",
+        "«sustituyó».",
+        "«dividió»."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: aunque «articular» puede referirse a pronunciar palabras, ese sentido no corresponde a una red comercial entre dos regiones.",
+        "Correcta: el contexto habla de «una red organizada de trabajo estacional» que conectó o enlazó las cumbres frías con la economía de las tierras bajas.",
+        "Incorrecta: el comercio no reemplazó una región por otra, sino que estableció un intercambio entre ambas.",
+        "Incorrecta: sugiere separación, lo cual contradice la idea de una red que integra la sierra con el valle."
+      ],
+      "solution": "En la oración se afirma que la red de trabajo estacional «articuló las cumbres frías con la economía cotidiana de las tierras bajas», es decir, las vinculó de manera funcional.",
+      "hint": "Relee la frase completa en el primer párrafo y fija la atención en las palabras «red organizada» y «con la economía cotidiana»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "A partir de la lectura, se puede inferir que una interrupción prolongada del abasto de nieve durante el verano habría afectado principalmente",
+      "options": [
+        "la preparación de bebidas frías en las residencias acomodadas de Mirasol.",
+        "la recolección invernal de nieve realizada por las cuadrillas en las laderas altas.",
+        "el funcionamiento de la planta de hielo mecánico instalada en las afueras del valle.",
+        "la atención de la salud y la conservación de alimentos perecederos en el valle."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: aunque ese era uno de los usos, la lectura señala que durante mucho tiempo se sobrestimó su peso frente a otros destinos mayoritarios.",
+        "Incorrecta: invierte el orden temporal y causal, pues la recolección invernal ocurría antes de la temporada cálida para poder abastecer el verano.",
+        "Incorrecta: contradice el texto, ya que la planta mecánica producía hielo sin depender de las nevadas ni de los caminos de la sierra.",
+        "Correcta: si más de dos tercios del hielo registrado se destinaban a bajar fiebres, enfriar ungüentos medicinales y conservar pescado y lácteos, su falta habría impactado sobre todo el ámbito sanitario y el abasto de alimentos delicados."
+      ],
+      "solution": "Los registros revisados por la historiadora Beatriz Santoro muestran que la mayor parte de la nieve llegada a Mirasol cumplía fines médicos y de conservación alimentaria, por lo que una falta prolongada habría golpeado principalmente esos sectores.",
+      "hint": "Busca en el tercer párrafo qué usos concentraban la mayor proporción del volumen de nieve que llegaba a Mirasol."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 15–17: «cubrían la boca del pozo con vigas y tierra apelmazada, de modo que la carga resistiera los meses más secos»",
+        "Líneas 22–24: «Durante mucho tiempo se pensó que aquella nieve servía casi exclusivamente para preparar bebidas heladas en casas acomodadas.»",
+        "Líneas 26–28: «más de dos tercios del volumen registrado se destinaban a bajar fiebres, enfriar ungüentos medicinales y conservar pescado y productos lácteos en buen estado.»",
+        "Líneas 33–35: «Sin embargo, la fábrica producía barras uniformes todo el año, sin depender de las nevadas invernales ni de los caminos serranos»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: describe la técnica de sellado de los pozos para evitar el derretimiento, pero no indica quiénes utilizaban principalmente la nieve.",
+        "Incorrecta: presenta una creencia antigua que el propio párrafo desmiente a continuación.",
+        "Correcta: aporta el dato proporcional y concreto de que la gran mayoría del hielo se usaba en salud (fiebres y ungüentos) y en la conservación de alimentos perecederos (pescado y lácteos).",
+        "Incorrecta: explica las ventajas productivas de la fábrica mecánica frente al clima y los caminos, no las consecuencias de una falta de nieve en el valle."
+      ],
+      "solution": "La cita correcta respalda directamente la inferencia porque cuantifica («más de dos tercios») el destino mayoritario del hielo hacia usos médicos y la conservación de alimentos perecederos.",
+      "hint": "Elige el fragmento que indique con datos concretos en qué actividades se empleaba la mayor parte de la nieve.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Qué función cumple la mención de los «anillos de piedra» en la línea 40 dentro del último párrafo?",
+      "options": [
+        "Vincular un vestigio físico actual con la reflexión final sobre el ingenio técnico del pasado.",
+        "Explicar paso a paso cómo se revestían con calicanto los pozos antes de las tormentas de invierno.",
+        "Proponer la restauración turística de los senderos de la sierra de Albar para reactivar la economía local.",
+        "Demostrar que las lluvias de verano destruyeron las instalaciones de la planta de hielo mecánico."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el párrafo parte de las huellas visibles hoy en los senderos de Albar para presentarlas como «el rastro material de un ingenio colectivo» y cerrar con una valoración de las soluciones técnicas históricas.",
+        "Incorrecta: el procedimiento de construcción y compactación se trata en el segundo párrafo, no en el cierre del texto.",
+        "Incorrecta: el texto no plantea ninguna propuesta turística ni económica para la sierra en la actualidad.",
+        "Incorrecta: confunde un detalle del cuarto párrafo, donde las lluvias de verano afectaban los caminos serranos y no a la planta industrial."
+      ],
+      "solution": "En el último párrafo, los anillos de piedra que aún se ven en la montaña sirven como puente entre el presente y la conclusión del autor sobre el carácter cuidadoso y organizado de las técnicas del pasado.",
+      "hint": "Relee el último párrafo y observa cómo se relaciona la imagen actual de los senderos con la idea de la oración final."
+    }
+  ]
+}

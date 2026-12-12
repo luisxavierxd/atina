@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un carpintero traza un corte recto y diagonal a través de una tabla de madera cuyos dos bordes largos son paralelos. Si un par de ángulos alternos internos formados por la línea de corte y los bordes miden $(4x - 15)^\\circ$ y $(2x + 27)^\\circ$, ¿cuánto mide el ángulo suplementario a cada uno de estos ángulos?",
+  "options": [
+    "$21^\\circ$",
+    "$69^\\circ$",
+    "$111^\\circ$",
+    "$159^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Detenerse al encontrar el valor de $x = 21$ sin calcular la medida del ángulo ni su suplementario.",
+    "Calcular la medida de cada ángulo alterno interno ($4(21) - 15 = 69^\\circ$) y olvidar hallar su suplementario.",
+    "Correcta. Los ángulos alternos internos entre paralelas son iguales, así que $4x - 15 = 2x + 27 \\implies x = 21$; cada ángulo mide $69^\\circ$ y su suplementario mide $180^\\circ - 69^\\circ = 111^\\circ$.",
+    "Restar $x = 21$ a $180^\\circ$ ($180^\\circ - 21^\\circ = 159^\\circ$) en lugar de restar la medida del ángulo ($69^\\circ$)."
+  ],
+  "solution": "Como los dos bordes de la tabla son paralelos, los ángulos alternos internos que forma la línea de corte tienen la misma medida:\n\n$$4x - 15 = 2x + 27$$\n$$2x = 42$$\n$$x = 21$$\n\nSustituimos $x = 21$ para obtener la medida de cada ángulo alterno interno:\n\n$$2(21) + 27 = 42 + 27 = 69^\\circ$$\n\nPor último, calculamos su ángulo suplementario:\n\n$$180^\\circ - 69^\\circ = 111^\\circ$$\n\nEl ángulo suplementario mide **$111^\\circ$**.",
+  "hint": "Primero iguala las expresiones de los ángulos alternos internos para hallar $x$, calcula el ángulo y luego réstalo a $180^\\circ$.",
+  "check": {
+    "answer": "111",
+    "options": [
+      "21",
+      "69",
+      "111",
+      "159"
+    ]
+  }
+}

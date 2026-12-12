@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0050",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un club universitario de robótica hay $18$ mujeres y $12$ hombres. En el equipo de programación participan $6$ de esas mujeres y $3$ de esos hombres. Si se elige al azar a una persona del club, ¿cuál es la probabilidad de que no pertenezca al equipo de programación?",
+  "options": [
+    "$\\frac{3}{10}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{7}{10}$",
+    "$\\frac{3}{4}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la probabilidad de elegir a alguien que sí pertenece al equipo de programación ($\\frac{9}{30} = \\frac{3}{10}$).",
+    "Resulta de calcular la probabilidad considerando únicamente al grupo de mujeres ($\\frac{18-6}{18} = \\frac{12}{18} = \\frac{2}{3}$).",
+    "Correcta. De $30$ personas en el club, $9$ están en programación y $21$ no lo están; así, $\\frac{21}{30} = \\frac{7}{10}$.",
+    "Resulta de calcular la probabilidad considerando únicamente al grupo de hombres ($\\frac{12-3}{12} = \\frac{9}{12} = \\frac{3}{4}$)."
+  ],
+  "solution": "Calculamos primero el total de integrantes del club:\n$$18 + 12 = 30$$\nAhora determinamos cuántas personas pertenecen al equipo de programación:\n$$6 + 3 = 9$$\nEntonces, las personas que no pertenecen a ese equipo son:\n$$30 - 9 = 21$$\nLa probabilidad buscada es:\n$$P(\\text{no programación}) = \\frac{21}{30} = \\frac{7}{10}$$",
+  "hint": "Encuentra el total de personas en el club y resta el total de quienes sí están en el equipo de programación.",
+  "check": {
+    "answer": "Rational(7,10)",
+    "options": [
+      "Rational(3,10)",
+      "Rational(2,3)",
+      "Rational(7,10)",
+      "Rational(3,4)"
+    ]
+  }
+}

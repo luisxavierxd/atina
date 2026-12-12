@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0047",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Completa la oración con la opción correcta: «El jurado no premió la rapidez del prototipo, ___ su eficiencia energética».",
+  "options": [
+    "si no",
+    "sino que",
+    "pero",
+    "sino"
+  ],
+  "answer": 3,
+  "explanations": [
+    "«Si no» (en dos palabras) combina la conjunción condicional «si» y el adverbio «no»; introduce una condición negativa, no una contraposición.",
+    "«Sino que» se emplea únicamente cuando el elemento contrapuesto comienza con un verbo conjugado (por ejemplo, «sino que valoró su eficiencia»).",
+    "«Pero» no sustituye un elemento negado por otro sintagma nominal sin verbo; aquí se requiere una conjunción adversativa excluyente.",
+    "«Sino» es la conjunción adversativa adecuada para contraponer un concepto afirmativo a otro negado previamente cuando no sigue un verbo conjugado."
+  ],
+  "solution": "Se usa «sino» (en una palabra) tras una negación para sustituir o contraponer un elemento nominal o no verbal; solo se añade «que» («sino que») cuando introduce una oración con verbo conjugado.",
+  "hint": "Observa que la primera parte niega un elemento y la segunda lo sustituye directamente por otro sintagma nominal, sin agregar un nuevo verbo conjugado."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un número de cuatro cifras tiene la forma $52k6$, donde $k$ representa la cifra de las decenas. Si el número es divisible entre $9$, ¿cuál es el valor de $k$?",
+  "answer": "5",
+  "accept": [],
+  "solution": "Un número entero es divisible entre $9$ si y solo si la suma de sus cifras es múltiplo de $9$. Sumamos las cifras de $52k6$:\n\n$$5 + 2 + k + 6 = 13 + k$$\n\nComo $k$ es una cifra ($0 \\le k \\le 9$), la suma $13 + k$ está entre $13$ y $22$. El único múltiplo de $9$ en ese intervalo es $18$:\n\n$$13 + k = 18 \\implies k = 5$$\n\nComprobación: $5256 \\div 9 = 584$. Por lo tanto, $k = 5$.",
+  "hint": "Aplica el criterio de divisibilidad entre $9$: suma las cifras conocidas y determina qué dígito hace que el total sea múltiplo de $9$.",
+  "check": {
+    "answer": "5"
+  }
+}

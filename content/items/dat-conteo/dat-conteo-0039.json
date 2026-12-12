@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un examen de historia hay $2$ secciones: en la primera el estudiante debe elegir $2$ preguntas de $4$ disponibles, y en la segunda debe elegir $1$ pregunta de $3$ disponibles. ¿De cuántas maneras distintas puede seleccionar las preguntas que contestará?",
+  "options": [
+    "$7$",
+    "$9$",
+    "$12$",
+    "$18$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Se obtiene al sumar el total de preguntas disponibles en ambas secciones ($4 + 3 = 7$).",
+    "Se obtiene al sumar las opciones de cada sección ($6 + 3 = 9$) en lugar de multiplicarlas.",
+    "Se obtiene al multiplicar $4 \\times 3 = 12$, como si solo se eligiera $1$ pregunta en la primera sección.",
+    "Correcta: hay $\\binom{4}{2} = 6$ formas en la primera sección y $3$ en la segunda, por lo que en total hay $6 \\times 3 = 18$ maneras."
+  ],
+  "solution": "Dividimos el conteo en las dos secciones independientes:\n\n1. Primera sección (elegir $2$ de $4$ preguntas sin importar el orden):\n$$\\binom{4}{2} = \\frac{4 \\times 3}{2 \\times 1} = 6$$\n\n2. Segunda sección (elegir $1$ de $3$ preguntas):\n$$\\binom{3}{1} = 3$$\n\nPor el principio multiplicativo:\n$$6 \\times 3 = 18$$",
+  "hint": "Calcula por separado de cuántas maneras puede elegir las preguntas de cada sección y luego combina ambos resultados.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "7",
+      "9",
+      "12",
+      "18"
+    ]
+  }
+}

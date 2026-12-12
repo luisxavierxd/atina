@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un elevador de carga en una bodega de Monterrey tiene una capacidad máxima de $700$ kilogramos. Un operador que pesa $75$ kilogramos debe subir en él junto con cajas idénticas de $30$ kilogramos cada una. ¿Cuál es el mayor número de cajas que puede transportar en un solo viaje?",
+  "options": [
+    "$20$",
+    "$21$",
+    "$23$",
+    "$25$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. De $75 + 30c \\le 700$ se obtiene $30c \\le 625$, es decir, $c \\le 20.83...$, por lo que el mayor número entero de cajas es $20$.",
+    "Resulta de redondear $20.83...$ hacia arriba a $21$; sin embargo, $21$ cajas más el operador pesan $75 + 30(21) = 705$ kg, lo cual rebasa el límite.",
+    "Resulta de omitir el peso del operador y dividir $700$ entre $30$ ($23.33...$, tomando $23$ cajas).",
+    "Resulta de sumar $75$ a $700$ en lugar de restarlo ($775 \\div 30 = 25.83...$, tomando $25$ cajas)."
+  ],
+  "solution": "Sea $c$ el número de cajas. El peso total del operador y las $c$ cajas no debe exceder $700$ kilogramos:\n\n$$75 + 30c \\le 700$$\n\nRestamos $75$ en ambos lados:\n\n$$30c \\le 625$$\n\nDividimos entre $30$:\n\n$$c \\le \\frac{625}{30} = 20\\frac{5}{6} \\approx 20.83$$\n\nComo el número de cajas debe ser entero y no se puede rebasar la capacidad máxima, el mayor número posible es $20$.\n\nComprobación: con $20$ cajas el peso es $75 + 30(20) = 675 \\le 700$ kg; con $21$ cajas sería $705 > 700$ kg.",
+  "hint": "Plantea una desigualdad donde la suma del peso del operador y el de las cajas sea menor o igual a $700$, y redondea hacia abajo al entero.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "21",
+      "23",
+      "25"
+    ]
+  }
+}

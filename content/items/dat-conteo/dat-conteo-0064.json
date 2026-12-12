@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un congreso de ingeniería en San Luis Potosí se presentarán de manera consecutiva $4$ ponentes nacionales y $3$ ponentes extranjeros, todos distintos. Para equilibrar el programa, no puede haber dos ponentes extranjeros seguidos. ¿De cuántas maneras distintas puede ordenarse el programa de las $7$ conferencias?",
+  "options": [
+    "$144$",
+    "$576$",
+    "$1440$",
+    "$4320$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado proviene de calcular $4! \\times 3! = 144$, suponiendo que la única distribución válida es alternar estrictamente un nacional y un extranjero (N-E-N-E-N-E-N).",
+    "Este resultado aparece al calcular $4! \\times 4 \\times 3 \\times 2 = 576$, contando solo $4$ espacios en lugar de $5$ para ubicar a los ponentes extranjeros.",
+    "Correcto. Los $4$ ponentes nacionales se ordenan en $4! = 24$ formas, lo que deja $5$ espacios disponibles (incluyendo los extremos) donde los $3$ extranjeros se ubican en $5 \\times 4 \\times 3 = 60$ formas; así, $24 \\times 60 = 1440$.",
+    "Este resultado se obtiene al calcular $7! - 5! \\times 3! = 5040 - 720 = 4320$, restando al total únicamente los casos en que los $3$ extranjeros quedan juntos y omitiendo aquellos en que exactamente $2$ quedan seguidos."
+  ],
+  "solution": "Para garantizar que ningún par de ponentes extranjeros quede consecutivo, usamos el método de los espacios:\n\n1. Primero ordenamos a los $4$ ponentes nacionales ($N$):\n$$4! = 4 \\times 3 \\times 2 \\times 1 = 24$$\n\n2. Al colocarlos en fila se forman $5$ espacios posibles (entre ellos y en los extremos) donde pueden ir los ponentes extranjeros sin quedar juntos:\n$$\\_\\; N \\;\\_\\; N \\;\\_\\; N \\;\\_\\; N \\;\\_$$\n\n3. Ubicamos a los $3$ ponentes extranjeros distintos en $3$ de esos $5$ espacios (a lo sumo uno por espacio):\n$$5 \\times 4 \\times 3 = 60$$\n\n4. Por el principio multiplicativo, el total de programas posibles es:\n$$24 \\times 60 = 1440$$",
+  "hint": "Acomoda primero a los $4$ ponentes nacionales y cuenta cuántos espacios (incluyendo los extremos) quedan disponibles para intercalar a los $3$ extranjeros.",
+  "check": {
+    "answer": "1440",
+    "options": [
+      "144",
+      "576",
+      "1440",
+      "4320"
+    ]
+  }
+}

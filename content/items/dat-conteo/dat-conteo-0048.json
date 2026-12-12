@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0048",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una encuesta sobre servicios municipales en León consta de $3$ preguntas de respuesta «sí» o «no» y $2$ preguntas en las que se elige entre $3$ calificaciones (bajo, medio o alto). Si se deben responder todas las preguntas, ¿de cuántas maneras distintas puede quedar contestada la encuesta?",
+  "options": [
+    "$17$",
+    "$36$",
+    "$72$",
+    "$108$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al sumar las posibilidades de cada bloque ($2^3 + 3^2 = 8 + 9 = 17$) en lugar de multiplicarlas.",
+    "Incorrecta. Proviene de calcular $(3 \\times 2) \\times (2 \\times 3) = 6 \\times 6 = 36$, multiplicando el número de preguntas por el número de opciones en vez de elevar a una potencia.",
+    "Correcta. Las $3$ preguntas de $2$ opciones se responden de $2^3 = 8$ maneras y las $2$ preguntas de $3$ opciones de $3^2 = 9$ maneras; por el principio multiplicativo hay $8 \\times 9 = 72$ formas distintas.",
+    "Incorrecta. Resulta de intercambiar base y exponente en ambos bloques, calculando $3^3 \\times 2^2 = 27 \\times 4 = 108$."
+  ],
+  "solution": "Cada pregunta se contesta de manera independiente:\n\n1. Para las $3$ preguntas de «sí» o «no», cada una tiene $2$ opciones:\n$$2 \\times 2 \\times 2 = 2^3 = 8$$\n2. Para las $2$ preguntas con $3$ calificaciones, cada una tiene $3$ opciones:\n$$3 \\times 3 = 3^2 = 9$$\n3. Multiplicamos las formas de ambos bloques:\n$$8 \\times 9 = 72$$\n\nLa encuesta puede quedar contestada de $72$ maneras distintas.",
+  "hint": "Escribe cuántas opciones tiene cada una de las cinco preguntas y multiplica las cinco cantidades entre sí.",
+  "check": {
+    "answer": "72",
+    "options": [
+      "17",
+      "36",
+      "72",
+      "108"
+    ]
+  }
+}

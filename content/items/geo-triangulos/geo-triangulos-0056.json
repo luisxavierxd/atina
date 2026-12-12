@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un artesano corta una loseta cuadrada de talavera de $10\\text{ cm}$ de lado a lo largo de una de sus diagonales para obtener dos piezas triangulares iguales. ¿Cuál es el perímetro de cada pieza triangular?",
+  "options": [
+    "$10\\sqrt{2}\\text{ cm}$",
+    "$10 + 10\\sqrt{2}\\text{ cm}$",
+    "$20 + 5\\sqrt{2}\\text{ cm}$",
+    "$20 + 10\\sqrt{2}\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Calcular únicamente la longitud de la diagonal del cuadrado, olvidando sumar los dos lados de $10\\text{ cm}$ que forman la pieza.",
+    "Sumar solo uno de los lados de $10\\text{ cm}$ junto con la diagonal.",
+    "Dividir la diagonal $10\\sqrt{2}\\text{ cm}$ entre $2$, suponiendo erróneamente que al partir el cuadrado en dos piezas la diagonal también se divide a la mitad.",
+    "Correcta. Cada pieza es un triángulo rectángulo isósceles ($45^\\circ$-$45^\\circ$-$90^\\circ$) con catetos de $10\\text{ cm}$ e hipotenusa de $10\\sqrt{2}\\text{ cm}$, por lo que su perímetro es $10 + 10 + 10\\sqrt{2} = 20 + 10\\sqrt{2}\\text{ cm}$."
+  ],
+  "solution": "Al cortar un cuadrado de lado $10\\text{ cm}$ por una diagonal, se forman dos triángulos rectángulos isósceles ($45^\\circ$-$45^\\circ$-$90^\\circ$) cuyos catetos miden $10\\text{ cm}$.\n\nLa longitud de la diagonal (hipotenusa) es:\n\n$$d = 10\\sqrt{2}\\text{ cm}$$\n\nCada pieza triangular conserva dos lados del cuadrado y la diagonal completa como tercer lado, así que su perímetro es:\n\n$$P = 10 + 10 + 10\\sqrt{2} = 20 + 10\\sqrt{2}\\text{ cm}$$",
+  "hint": "La diagonal de un cuadrado forma un triángulo notable $45^\\circ$-$45^\\circ$-$90^\\circ$; suma los tres lados de una sola pieza triangular.",
+  "check": {
+    "answer": "20 + 10*sqrt(2)",
+    "options": [
+      "10*sqrt(2)",
+      "10 + 10*sqrt(2)",
+      "20 + 5*sqrt(2)",
+      "20 + 10*sqrt(2)"
+    ]
+  }
+}

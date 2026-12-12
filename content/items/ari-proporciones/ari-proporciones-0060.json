@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para instalar los paneles solares de una comunidad, $12$ ingenieros proyectan terminar la obra en $15$ días trabajando todos al mismo ritmo. Al concluir el quinto día, $4$ ingenieros son reasignados a otro proyecto, pero quienes permanecen aumentan su rendimiento diario en un $25\\%$. ¿Cuántos días en total tardaron en completar la instalación?",
+  "options": [
+    "$12$",
+    "$17$",
+    "$18$",
+    "$20$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Calcula correctamente los $12$ días necesarios para terminar la parte restante de la obra, pero olvida sumar los $5$ días ya trabajados.",
+    "Correcta. La obra total equivale a $12 \\times 15 = 180$ jornadas; en $5$ días se completan $60$ y restan $120$. Los $8$ ingenieros restantes con $25\\%$ más de rendimiento equivalen a $8 \\times 1.25 = 10$ ingenieros iniciales, por lo que terminan en $\\frac{120}{10} = 12$ días y el total es $5 + 12 = 17$ días.",
+    "Incorrecta. Aplica la capacidad del equipo reducido a toda la obra desde el inicio ($\\frac{180}{10} = 18$), ignorando que los primeros $5$ días trabajaron los $12$ ingenieros completos.",
+    "Incorrecta. Omite el aumento del $25\\%$ en el rendimiento diario, calculando $\\frac{120}{8} = 15$ días restantes más los $5$ iniciales ($20$ días)."
+  ],
+  "solution": "Medimos el trabajo total en jornadas-ingeniero al ritmo original:\n\n$$\\text{Trabajo total} = 12 \\times 15 = 180\\text{ jornadas}$$\n\nDurante los primeros $5$ días trabajan los $12$ ingenieros al ritmo original:\n\n$$\\text{Trabajo realizado} = 12 \\times 5 = 60\\text{ jornadas}$$\n\nPor lo tanto, el trabajo restante es:\n\n$$180 - 60 = 120\\text{ jornadas}$$\n\nAl retirarse $4$ ingenieros quedan $12 - 4 = 8$ ingenieros. Como cada uno aumenta su rendimiento diario en un $25\\%$, rinde como $1.25 = \\frac{5}{4}$ ingenieros originales:\n\n$$\\text{Rendimiento diario del equipo restante} = 8 \\times \\frac{5}{4} = 10\\text{ jornadas por día}$$\n\nEl tiempo para completar las $120$ jornadas restantes es:\n\n$$\\frac{120}{10} = 12\\text{ días}$$\n\nSumando los $5$ días iniciales, la instalación completa tomó:\n\n$$5 + 12 = 17\\text{ días}$$",
+  "hint": "Calcula cuántas jornadas de trabajo faltan después del quinto día y determina a cuántos ingenieros originales equivalen los $8$ restantes con el aumento del $25\\%$.",
+  "check": {
+    "answer": "17",
+    "options": [
+      "12",
+      "17",
+      "18",
+      "20"
+    ]
+  }
+}

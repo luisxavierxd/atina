@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0027",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un estante de la biblioteca escolar se acomodarán en fila $4$ libros diferentes: uno de Historia, uno de Biología, uno de Física y uno de Literatura. ¿De cuántas maneras distintas se pueden ordenar los $4$ libros? Escribe el número.",
+  "answer": "24",
+  "accept": [],
+  "solution": "El número de maneras de ordenar en fila $4$ objetos distintos es el factorial de $4$:\n\n- Para el primer lugar hay $4$ opciones.\n- Para el segundo lugar quedan $3$ opciones.\n- Para el tercer lugar quedan $2$ opciones.\n- Para el cuarto lugar queda $1$ opción.\n\n$$4! = 4 \\times 3 \\times 2 \\times 1 = 24$$\n\nLos libros se pueden ordenar de $24$ maneras distintas.",
+  "hint": "Piensa cuántas opciones hay para el primer lugar y cómo disminuye ese número en cada posición siguiente.",
+  "check": {
+    "answer": "24"
+  }
+}

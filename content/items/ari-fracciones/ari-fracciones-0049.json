@@ -1,0 +1,31 @@
+{
+  "id": "ari-fracciones-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una cubeta metálica llena de pintura hasta $\\frac{4}{5}$ de su capacidad pesa $3.95$ kilogramos. Cuando está llena hasta $\\frac{1}{5}$ de su capacidad, pesa $1.55$ kilogramos. ¿Cuántos kilogramos pesa la cubeta vacía?",
+  "answer": "0.75",
+  "accept": [
+    ".75",
+    "3/4",
+    "6/8",
+    "9/12"
+  ],
+  "solution": "1. Restamos ambos pesos para hallar cuánto pesa la pintura correspondiente a la diferencia de niveles:\n$3.95 - 1.55 = 2.4$ kilogramos.\nEsa pintura equivale a $\\frac{4}{5} - \\frac{1}{5} = \\frac{3}{5}$ de la capacidad de la cubeta.\n2. Calculamos cuánto pesa $\\frac{1}{5}$ de la pintura dividiendo entre $3$:\n$2.4 \\div 3 = 0.8$ kilogramos.\n3. Como la cubeta con $\\frac{1}{5}$ de pintura pesa $1.55$ kilogramos, restamos el peso de esa pintura:\n$1.55 - 0.8 = 0.75$ kilogramos.\nLa cubeta vacía pesa $0.75$ kilogramos (o $\\frac{3}{4}$).",
+  "hint": "La diferencia entre ambos pesos corresponde únicamente a la pintura agregada, sin incluir el peso de la cubeta.",
+  "check": {
+    "answer": "Rational(3,4)"
+  }
+}

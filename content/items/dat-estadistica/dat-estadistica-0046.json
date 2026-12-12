@@ -1,0 +1,29 @@
+{
+  "id": "dat-estadistica-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una ciclovía recreativa de Saltillo se registró el número de vueltas completas que dieron $24$ ciclistas un domingo por la mañana:\n\n| Número de vueltas | Número de ciclistas |\n| :---: | :---: |\n| $2$ | $3$ |\n| $3$ | $5$ |\n| $4$ | $4$ |\n| $5$ | $7$ |\n| $6$ | $5$ |\n\n¿Cuál es la mediana del número de vueltas completas que dieron los $24$ ciclistas?",
+  "answer": "4.5",
+  "accept": [
+    "9/2",
+    "18/4"
+  ],
+  "solution": "Como el total de ciclistas es $24$ (número par), la **mediana** es el promedio de los datos que ocupan las posiciones $12$ y $13$ al ordenarlos de menor a mayor.\n\nCalculamos las frecuencias acumuladas:\n- Hasta $2$ vueltas: $3$ ciclistas (posiciones $1$ a $3$).\n- Hasta $3$ vueltas: $3 + 5 = 8$ ciclistas (posiciones $4$ a $8$).\n- Hasta $4$ vueltas: $8 + 4 = 12$ ciclistas (posiciones $9$ a $12$).\n- Hasta $5$ vueltas: $12 + 7 = 19$ ciclistas (posiciones $13$ a $19$).\n\nPor lo tanto, el dato $12$ es $4$ y el dato $13$ es $5$. Su promedio es:\n$$\\frac{4 + 5}{2} = \\frac{9}{2} = 4.5$$\n\nLa mediana es **$4.5$** (o $\\frac{9}{2}$).",
+  "hint": "Usa frecuencias acumuladas para ubicar qué valores ocupan las posiciones $12$ y $13$ entre los $24$ ciclistas.",
+  "check": {
+    "answer": "Rational(9,2)"
+  }
+}

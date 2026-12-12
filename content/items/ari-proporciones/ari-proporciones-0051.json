@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un automóvil recorre $9$ kilómetros por cada litro de gasolina. ¿Cuántos litros de gasolina necesita para recorrer $36$ kilómetros?",
+  "options": [
+    "$4$",
+    "$27$",
+    "$45$",
+    "$324$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Como el automóvil recorre $9$ kilómetros por cada litro, se divide la distancia total entre el rendimiento: $\\frac{36}{9} = 4$ litros.",
+    "Incorrecta. Resulta de restar los datos ($36 - 9 = 27$) en lugar de dividir.",
+    "Incorrecta. Resulta de sumar los datos ($36 + 9 = 45$) en lugar de dividir.",
+    "Incorrecta. Resulta de multiplicar los datos ($36 \\times 9 = 324$) en lugar de dividir."
+  ],
+  "solution": "Como existe una proporción directa entre los litros de gasolina y los kilómetros recorridos, planteamos:\n\n$$\\text{Litros} = \\frac{36\\text{ km}}{9\\text{ km/L}} = 4\\text{ litros}$$\n\nPor lo tanto, el automóvil necesita **$4$ litros** de gasolina.",
+  "hint": "Piensa cuántas veces cabe $9$ kilómetros en $36$ kilómetros.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "27",
+      "45",
+      "324"
+    ]
+  }
+}

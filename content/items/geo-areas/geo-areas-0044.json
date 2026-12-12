@@ -1,0 +1,26 @@
+{
+  "id": "geo-areas-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un pisapapeles de vidrio tiene forma de prisma recto cuya base es un triángulo rectángulo con catetos de $6\\text{ cm}$ y $8\\text{ cm}$. Si la altura del prisma es de $10\\text{ cm}$, ¿cuál es su volumen, en centímetros cúbicos?",
+  "answer": "240",
+  "accept": [],
+  "solution": "Primero calculamos el área de la base triangular. Como es un triángulo rectángulo, sus catetos funcionan como base y altura:\n$$A_{\\text{base}} = \\frac{6 \\times 8}{2} = \\frac{48}{2} = 24\\text{ cm}^2$$\n\nDespués multiplicamos el área de la base por la altura del prisma para obtener el volumen $V$:\n$$V = A_{\\text{base}} \\times h = 24 \\times 10 = 240\\text{ cm}^3$$\n\nPor lo tanto, el volumen del pisapapeles es $240$.",
+  "hint": "Calcula primero el área del triángulo rectángulo que forma la base y luego multiplícala por la altura del prisma.",
+  "check": {
+    "answer": "240"
+  }
+}

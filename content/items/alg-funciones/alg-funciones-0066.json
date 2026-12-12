@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una planta purificadora de agua en León, un tanque inicia la jornada con $960$ litros y se vacía a ritmo constante para llenar garrafones. Al cabo de $4$ horas quedan $640$ litros en el tanque. Si el vaciado continúa al mismo ritmo, ¿después de cuántas horas desde el inicio de la jornada quedará completamente vacío el tanque?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$12$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Confunde los $640$ litros restantes con los litros vaciados en $4$ horas, obteniendo una rapidez de $160$ litros por hora y $\\frac{960}{160} = 6$.",
+    "Incorrecta. Calcula únicamente las horas adicionales necesarias para vaciar los $640$ litros restantes ($\\frac{640}{80} = 8$), sin contar las $4$ horas iniciales.",
+    "Correcta. En $4$ horas se vacían $960 - 640 = 320$ litros ($80$ litros por hora), por lo que $V(t) = 960 - 80t = 0$ da $t = 12$ horas.",
+    "Incorrecta. Suma nuevamente las $4$ horas ya transcurridas al tiempo total de vaciado ($12 + 4 = 16$)."
+  ],
+  "solution": "Calculamos cuántos litros se vaciaron durante las primeras $4$ horas:\n\n$$960 - 640 = 320\\text{ litros}$$\n\nComo el ritmo es constante, la rapidez de vaciado es:\n\n$$\\frac{320}{4} = 80\\text{ litros por hora}$$\n\nEl volumen de agua en función del tiempo $t$ (en horas) es $V(t) = 960 - 80t$. El tanque queda vacío cuando $V(t) = 0$:\n\n$$960 - 80t = 0 \\implies 80t = 960 \\implies t = \\frac{960}{80} = 12$$\n\nEl tanque quedará vacío después de $12$ horas desde el inicio de la jornada.",
+  "hint": "Determina primero cuántos litros se vaciaron en las primeras $4$ horas para obtener la rapidez de vaciado por hora.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ]
+  }
+}

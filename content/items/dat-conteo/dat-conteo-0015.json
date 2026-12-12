@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "De $7$ vecinos se elige un comité de $3$ personas. Ana y Beto son dos de ellos y no pueden estar juntos en el comité. ¿Cuántos comités son posibles?",
   "options": [

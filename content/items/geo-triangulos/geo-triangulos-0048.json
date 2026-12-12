@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un triángulo $ABC$, se ubica un punto $D$ sobre el lado $BC$ de modo que $AB = AD = DC$. Si el ángulo interior $\\angle BAC$ mide $111^\\circ$, ¿cuántos grados mide el ángulo interior $\\angle C$?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Sea $x$ la medida en grados del ángulo $\\angle C$.\n\n1. En el triángulo $ADC$, como $AD = DC$, los ángulos opuestos a esos lados son iguales: $\\angle DAC = \\angle C = x$.\n2. El ángulo $\\angle ADB$ es un ángulo exterior del triángulo $ADC$, por lo que es igual a la suma de los dos interiores no adyacentes:\n$$\\angle ADB = \\angle DAC + \\angle C = x + x = 2x.$$\n3. En el triángulo $ABD$, como $AB = AD$, se cumple $\\angle B = \\angle ADB = 2x$.\n4. En el triángulo completo $ABC$, la suma de los ángulos interiores es $180^\\circ$:\n$$\\angle BAC + \\angle B + \\angle C = 180^\\circ$$\n$$111 + 2x + x = 180$$\n$$3x = 69 \\implies x = 23.$$\n\nPor lo tanto, $\\angle C$ mide $23^\\circ$.",
+  "hint": "Llama $x$ al ángulo $\\angle C$ y expresa sucesivamente $\\angle DAC$, $\\angle ADB$ y $\\angle B$ en función de $x$ usando los dos triángulos isósceles.",
+  "check": {
+    "answer": "23"
+  }
+}

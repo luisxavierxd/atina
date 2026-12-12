@@ -1,0 +1,43 @@
+{
+  "id": "geo-analitica-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano, una recta tiene pendiente $\\frac{3}{2}$ y pasa por el punto $(4, -3)$. ¿Cuál es el área, en unidades cuadradas, del triángulo que forma esta recta con los ejes coordenados?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$27$",
+    "$54$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Proviene de un error de signo al plantear $y - 3 = \\frac{3}{2}(x - 4)$, lo que lleva a la recta $y = \\frac{3}{2}x - 3$, cortes en $(2, 0)$ y $(0, -3)$, y área $\\frac{2 \\times 3}{2} = 3$.",
+    "Incorrecta. Resulta de usar directamente las magnitudes de las coordenadas del punto $(4, -3)$ como catetos del triángulo: $\\frac{4 \\times 3}{2} = 6$.",
+    "Correcta. La ecuación es $y = \\frac{3}{2}x - 9$, cuyos cortes con los ejes son $(6, 0)$ y $(0, -9)$; el triángulo rectángulo tiene catetos $6$ y $9$, y área $\\frac{6 \\times 9}{2} = 27$.",
+    "Incorrecta. Halla correctamente las longitudes de los interceptos ($6$ y $9$), pero olvida dividir entre $2$ en la fórmula del área del triángulo ($6 \\times 9 = 54$)."
+  ],
+  "solution": "1. Escribimos la ecuación de la recta en forma punto-pendiente:\n\n$$y - (-3) = \\frac{3}{2}(x - 4) \\implies y + 3 = \\frac{3}{2}x - 6 \\implies y = \\frac{3}{2}x - 9$$\n\n2. Calculamos las intersecciones con los ejes:\n- Con el eje $y$ ($x = 0$): $y = -9$, que está a una distancia de $9$ unidades del origen.\n- Con el eje $x$ ($y = 0$): $0 = \\frac{3}{2}x - 9 \\implies x = 6$, a una distancia de $6$ unidades del origen.\n\n3. El triángulo formado con los ejes es rectángulo con catetos de longitudes $6$ y $9$:\n\n$$\\text{Área} = \\frac{6 \\times 9}{2} = 27$$",
+  "hint": "Encuentra primero la ecuación de la recta y sus puntos de corte con ambos ejes; las distancias de esos cortes al origen son los catetos del triángulo rectángulo.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "3",
+      "6",
+      "27",
+      "54"
+    ]
+  }
+}

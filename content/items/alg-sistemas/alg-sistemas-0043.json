@@ -1,0 +1,26 @@
+{
+  "id": "alg-sistemas-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$x + 3y = 22$\n$-x + 2y = 8$\n\n¿Cuál es el valor de $y$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Sumamos ambas ecuaciones miembro a miembro para eliminar la variable $x$:\n\n$(x + 3y) + (-x + 2y) = 22 + 8$\n$5y = 30$\n\nDividimos entre $5$:\n\n$y = 6$\n\nPor lo tanto, el valor de $y$ es $6$.",
+  "hint": "Observa que los coeficientes de $x$ son opuestos; suma las dos ecuaciones para eliminar $x$.",
+  "check": {
+    "answer": "6"
+  }
+}

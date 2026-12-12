@@ -1,0 +1,28 @@
+{
+  "id": "ari-fracciones-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El tanque de gasolina de una motocicleta tiene capacidad para $12.5$ litros. Si actualmente está lleno a $\\frac{3}{5}$ de su capacidad, ¿cuántos litros de gasolina contiene?",
+  "answer": "7.5",
+  "accept": [
+    "15/2"
+  ],
+  "solution": "Calculamos $\\frac{3}{5}$ de $12.5$ litros:\n1. Dividimos $12.5$ entre $5$: $12.5 \\div 5 = 2.5$ litros (esto equivale a $\\frac{1}{5}$ del tanque).\n2. Multiplicamos por $3$: $2.5 \\times 3 = 7.5$ litros.\nTambién puede resolverse convirtiendo $\\frac{3}{5} = 0.6$, de modo que $12.5 \\times 0.6 = 7.5$.\nEl tanque contiene $7.5$ litros de gasolina.",
+  "hint": "Primero calcula cuánto es $\\frac{1}{5}$ de $12.5$ dividiendo entre $5$, y luego multiplica por $3$.",
+  "check": {
+    "answer": "Rational(15,2)"
+  }
+}

@@ -9,10 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "passageId": "lectura-0018",
   "questions": [
@@ -147,5 +148,9 @@
       "solution": "En el cierre, el autor enlaza el catastro decimonónico con los mapas satelitales, censos digitales y tableros estadísticos actuales para mostrar que, pese al cambio tecnológico, persiste la tentación de confundir lo medible con toda la realidad social.",
       "hint": "Fíjate en el salto temporal con el que inicia el párrafo final y en lo que el autor afirma que los instrumentos modernos «heredan» del plano antiguo."
     }
+  ],
+  "flags": [
+    "llm: q4: nota: La opción B (líneas 18–19) descarta otras causas, pero la explicación positiva está en las líneas 19–21, por lo que C es la mejor evidencia. B podría atraer a algunos alumnos como distractor plausible. Además, la cita de C abarca las líneas 19–20 y no 19–21, así que el rango está ligeramente desfasa",
+    "llm: q5: sin respuesta del revisor"
   ]
 }

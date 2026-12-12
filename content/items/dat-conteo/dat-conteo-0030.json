@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0030",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para viajar de Puebla a Mérida en autobús hay dos opciones de escala: pasar por Veracruz o pasar por Oaxaca. Hay $3$ líneas distintas de Puebla a Veracruz y $5$ de Veracruz a Mérida; por otro lado, hay $2$ líneas distintas de Puebla a Oaxaca y $4$ de Oaxaca a Mérida. ¿Cuántos recorridos diferentes de ida se pueden elegir para ir de Puebla a Mérida usando alguna de estas dos escalas? Escribe el número.",
+  "answer": "23",
+  "accept": [],
+  "solution": "Calculamos primero los recorridos posibles para cada escala usando el principio multiplicativo:\n\n- Pasando por Veracruz: $3 \\times 5 = 15$ recorridos.\n- Pasando por Oaxaca: $2 \\times 4 = 8$ recorridos.\n\nComo los dos tipos de escala son mutuamente excluyentes, sumamos ambos resultados:\n\n$$15 + 8 = 23$$\n\nSe pueden elegir $23$ recorridos diferentes.",
+  "hint": "Calcula por separado cuántos recorridos hay con escala en Veracruz y cuántos con escala en Oaxaca, y luego suma ambos resultados.",
+  "check": {
+    "answer": "23"
+  }
+}

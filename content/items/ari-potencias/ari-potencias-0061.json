@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt[3]{64}$?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$16$",
+    "$32$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: buscamos un número que multiplicado por sí mismo tres veces dé $64$, y $4 \\cdot 4 \\cdot 4 = 64$.",
+    "Incorrecta: se obtiene al calcular la raíz cuadrada ($\\sqrt{64} = 8$) en lugar de la raíz cúbica.",
+    "Incorrecta: proviene de dividir $64$ entre $4$ o de elevar el resultado correcto al cuadrado ($4^2 = 16$).",
+    "Incorrecta: resulta de dividir $64$ entre $2$ en lugar de extraer la raíz cúbica."
+  ],
+  "solution": "La raíz cúbica de $64$ es el número $n$ tal que $n^3 = 64$.\n\nProbamos con enteros pequeños:\n- $3^3 = 3 \\cdot 3 \\cdot 3 = 27$\n- $4^3 = 4 \\cdot 4 \\cdot 4 = 64$\n\nPor lo tanto, $\\sqrt[3]{64} = 4$.",
+  "hint": "Busca un número entero pequeño que, al multiplicarlo por sí mismo tres veces, dé como resultado $64$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ]
+  }
+}

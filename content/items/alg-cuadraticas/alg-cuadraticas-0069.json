@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la suma de todos los valores reales de $k$ para los cuales la ecuación $\\frac{x^2 + 6x + k}{x - 1} = 0$ tiene exactamente una solución real?",
+  "options": [
+    "$-7$",
+    "$2$",
+    "$9$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Considera únicamente el valor $k = -7$, que hace que $x = 1$ sea raíz del numerador y quede excluida, pero omite el caso de raíz doble ($\\Delta = 0$).",
+    "Correcta. Hay dos casos: cuando el numerador tiene una sola raíz real ($\\Delta = 36 - 4k = 0 \\implies k = 9$, con solución única $x = -3 \\neq 1$) y cuando tiene dos raíces reales distintas pero una es el valor prohibido $x = 1$ ($1 + 6 + k = 0 \\implies k = -7$, quedando solo $x = -7$). La suma es $9 + (-7) = 2$.",
+    "Considera únicamente el caso en que el discriminante del numerador es cero ($k = 9$), sin notar que el denominador excluye $x = 1$ y crea un segundo valor válido de $k$.",
+    "Proviene de un error de signo al despejar $k$ en el caso $x = 1$ (obtener $k = 7$ en lugar de $k = -7$) y sumar $9 + 7 = 16$."
+  ],
+  "solution": "Para que la fracción sea $0$, el numerador debe ser $0$ y el denominador distinto de $0$, es decir, $x^2 + 6x + k = 0$ con la restricción $x \\neq 1$. Analizamos cuándo queda exactamente una solución real:\n\n1. **El numerador tiene una raíz doble distinta de $1$:**\n$$\\Delta = 6^2 - 4(1)(k) = 0 \\implies 36 - 4k = 0 \\implies k = 9$$\nCon $k = 9$, el numerador es $(x + 3)^2 = 0$, cuya única raíz es $x = -3 \\neq 1$. Por tanto, $k = 9$ cumple.\n\n2. **El numerador tiene dos raíces reales distintas y una de ellas es $x = 1$ (que queda excluida del dominio):**\nSustituimos $x = 1$ en el numerador:\n$$1^2 + 6(1) + k = 0 \\implies k = -7$$\nCon $k = -7$, el numerador es $x^2 + 6x - 7 = (x + 7)(x - 1) = 0$. Al excluir $x = 1$, la ecuación conserva únicamente la solución $x = -7$. Por tanto, $k = -7$ también cumple.\n\nSi $k > 9$ no hay soluciones reales, y para cualquier otro $k < 9$ con $k \\neq -7$ hay dos soluciones reales distintas de $1$. La suma de todos los valores válidos de $k$ es:\n\n$$9 + (-7) = 2$$",
+  "hint": "Una ecuación fraccionaria de este tipo puede tener una sola solución real de dos maneras: que el numerador tenga raíz doble o que tenga dos raíces y una de ellas anule el denominador.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "-7",
+      "2",
+      "9",
+      "16"
+    ]
+  }
+}

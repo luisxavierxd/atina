@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En una cuadrícula de calles, un repartidor va de la esquina inferior izquierda a la superior derecha avanzando sólo $4$ cuadras a la derecha y $3$ hacia arriba, en cualquier orden. ¿Cuántas rutas distintas hay?",
   "options": [

@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0031",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una florería se preparan arreglos eligiendo exactamente $2$ tipos distintos de flores entre $6$ disponibles y exactamente $2$ colores distintos de listón entre $4$ disponibles. ¿Cuántos arreglos diferentes se pueden formar? Escribe el número.",
+  "answer": "90",
+  "accept": [],
+  "solution": "Como el orden en que se eligen las flores o los listones no altera el arreglo, calculamos cada selección con combinaciones:\n\n- Formas de elegir $2$ tipos de flores entre $6$:\n$$\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$$\n\n- Formas de elegir $2$ colores de listón entre $4$:\n$$\\binom{4}{2} = \\frac{4 \\times 3}{2} = 6$$\n\nPor el principio multiplicativo, combinamos ambas elecciones:\n\n$$15 \\times 6 = 90$$\n\nSe pueden formar $90$ arreglos diferentes.",
+  "hint": "Usa combinaciones por separado para las flores y para los listones, y después multiplica ambos resultados.",
+  "check": {
+    "answer": "90"
+  }
+}

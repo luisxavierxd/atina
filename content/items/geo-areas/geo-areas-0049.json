@@ -1,0 +1,26 @@
+{
+  "id": "geo-areas-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de cartonería en Celaya se recorta una lámina con forma de sector circular de $10\\text{ cm}$ de radio y ángulo central de $216^\\circ$. Al unir los dos radios del borde recto sin traslapes se forma la superficie lateral de un cono circular recto. Si el volumen de este cono se expresa como $k\\pi\\text{ cm}^3$, ¿cuál es el valor de $k$?",
+  "answer": "96",
+  "accept": [],
+  "solution": "Primero determinamos qué fracción de un círculo completo representa el sector:\n$$\\frac{216^\\circ}{360^\\circ} = \\frac{3}{5}$$\n\nLa longitud del arco del sector de radio $R = 10\\text{ cm}$ es:\n$$L = \\frac{3}{5}(2\\pi R) = \\frac{3}{5}(20\\pi) = 12\\pi\\text{ cm}$$\n\nAl cerrar la lámina, este arco se convierte en la circunferencia de la base del cono, de radio $r$:\n$$2\\pi r = 12\\pi \\Rightarrow r = 6\\text{ cm}$$\n\nEl radio del sector pasa a ser la generatriz del cono ($g = 10\\text{ cm}$). Aplicando el teorema de Pitágoras, hallamos la altura $h$ del cono:\n$$h = \\sqrt{g^2 - r^2} = \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\sqrt{64} = 8\\text{ cm}$$\n\nPor último, calculamos el volumen del cono:\n$$V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi(6)^2(8) = \\frac{1}{3}\\pi(36)(8) = 96\\pi\\text{ cm}^3$$\n\nDe este modo, $k = 96$.",
+  "hint": "El arco del sector circular se convierte en el perímetro de la base del cono y el radio del sector se convierte en su generatriz; usa el teorema de Pitágoras para hallar la altura.",
+  "check": {
+    "answer": "96"
+  }
+}

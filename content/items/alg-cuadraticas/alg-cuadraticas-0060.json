@@ -1,0 +1,44 @@
+{
+  "id": "alg-cuadraticas-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: El distractor A (-7) sale de la ecuación en k pero no cumple la condición de raíces reales (discriminante negativo)."
+  },
+  "stem": "La ecuación cuadrática $x^2 + kx - (5k + 17) = 0$ tiene dos soluciones reales $r_1$ y $r_2$ que satisfacen $r_1^2 + r_2^2 = 13$. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$-7$",
+    "$-6$",
+    "$-4$",
+    "$-3$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: aunque $k = -7$ satisface la ecuación resultante $k^2 + 10k + 21 = 0$, produce $x^2 - 7x + 18 = 0$, cuyo discriminante es $-23 < 0$ y por tanto no tiene soluciones reales.",
+    "Incorrecta: resulta de igualar directamente el término independiente $-5k - 17$ a $13$, confundiendo $r_1 r_2$ con $r_1^2 + r_2^2$.",
+    "Incorrecta: proviene de omitir el factor $2$ en la identidad $r_1^2 + r_2^2 = (r_1 + r_2)^2 - 2r_1 r_2$, resolviendo $k^2 + 5k + 4 = 0$.",
+    "Correcta: de $k^2 + 10k + 21 = 0$ se obtienen $k = -3$ y $k = -7$; solo $k = -3$ da un discriminante positivo ($\\Delta = 17 > 0$), garantizando que $r_1$ y $r_2$ sean reales."
+  ],
+  "solution": "Por las relaciones entre coeficientes y raíces (fórmulas de Vieta) en $x^2 + kx - (5k + 17) = 0$:\n\n$$r_1 + r_2 = -k \\qquad \\text{y} \\qquad r_1 r_2 = -(5k + 17) = -5k - 17$$\n\nUsamos la identidad algebraica $r_1^2 + r_2^2 = (r_1 + r_2)^2 - 2r_1 r_2$:\n\n$$(-k)^2 - 2(-5k - 17) = 13$$\n$$k^2 + 10k + 34 = 13$$\n$$k^2 + 10k + 21 = 0$$\n$$(k + 3)(k + 7) = 0$$\n\nEsto arroja dos valores candidatos: $k = -3$ y $k = -7$. Verificamos la condición de que la ecuación original tenga soluciones reales ($\\Delta \\ge 0$):\n\n- Si $k = -3$: la ecuación es $x^2 - 3x - 2 = 0$, con $\\Delta = (-3)^2 - 4(1)(-2) = 17 > 0$. Sí tiene dos soluciones reales.\n- Si $k = -7$: la ecuación es $x^2 - 7x + 18 = 0$, con $\\Delta = (-7)^2 - 4(1)(18) = 49 - 72 = -23 < 0$. No tiene soluciones reales, por lo que se descarta.\n\nEn consecuencia, el único valor válido es $k = -3$.",
+  "hint": "Relaciona $r_1^2 + r_2^2$ con la suma $r_1 + r_2$ y el producto $r_1 r_2$ de las raíces, y al final comprueba el discriminante para cada valor de $k$ obtenido.",
+  "check": {
+    "answer": "-3",
+    "options": [
+      "-7",
+      "-6",
+      "-4",
+      "-3"
+    ]
+  }
+}

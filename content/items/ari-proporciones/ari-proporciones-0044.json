@@ -1,0 +1,26 @@
+{
+  "id": "ari-proporciones-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un vivero hay $84$ macetas en total, distribuidas entre suculentas y cactus a razón de $5:2$, respectivamente. ¿Cuántas macetas de suculentas hay en el vivero?",
+  "answer": "60",
+  "accept": [],
+  "solution": "1. Sumamos las partes de la razón para saber en cuántas partes iguales se divide el total:\n$$5 + 2 = 7\\text{ partes}$$\n\n2. Calculamos cuántas macetas corresponden a cada parte:\n$$\\frac{84}{7} = 12\\text{ macetas por parte}$$\n\n3. Como a las suculentas les corresponden $5$ partes:\n$$5 \\times 12 = 60$$\n\nHay $60$ macetas de suculentas en el vivero.",
+  "hint": "Suma los dos números de la razón para dividir el total de macetas en partes iguales.",
+  "check": {
+    "answer": "60"
+  }
+}

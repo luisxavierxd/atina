@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $1.65 - \\frac{2}{5}$?",
+  "options": [
+    "$1.25$",
+    "$1.40$",
+    "$1.61$",
+    "$2.05$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $\\frac{2}{5}$ equivale a $0.40$, y al restar $1.65 - 0.40$ se obtiene $1.25$.",
+    "Incorrecto: proviene de interpretar erróneamente $\\frac{2}{5}$ como $0.25$ y calcular $1.65 - 0.25 = 1.40$.",
+    "Incorrecto: resulta de convertir $\\frac{2}{5}$ a $0.4$, pero alinearlo mal en los centésimos como $0.04$ ($1.65 - 0.04 = 1.61$).",
+    "Incorrecto: se obtiene al sumar $1.65 + 0.40 = 2.05$ en lugar de restar."
+  ],
+  "solution": "Primero se convierte la fracción $\\frac{2}{5}$ a número decimal:\n\n$$\\frac{2}{5} = \\frac{4}{10} = 0.4 = 0.40$$\n\nLuego se efectúa la resta alineando el punto decimal:\n\n$$1.65 - 0.40 = 1.25$$",
+  "hint": "Convierte $\\frac{2}{5}$ a decimal (puedes escribirla con denominador $10$) antes de hacer la resta.",
+  "check": {
+    "answer": "Rational(5,4)",
+    "options": [
+      "Rational(5,4)",
+      "Rational(7,5)",
+      "Rational(161,100)",
+      "Rational(41,20)"
+    ]
+  }
+}

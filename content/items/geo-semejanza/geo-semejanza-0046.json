@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un artesano corta dos piezas triangulares semejantes de cerámica para un mosaico. El área de la pieza pequeña es de $18\\text{ cm}^2$ y el área de la pieza grande es de $50\\text{ cm}^2$. Si el lado más largo de la pieza pequeña mide $9\\text{ cm}$, ¿cuántos centímetros mide el lado más largo de la pieza grande?",
+  "answer": "15",
+  "accept": [],
+  "solution": "En figuras semejantes, la razón de sus áreas es igual al cuadrado de la razón de semejanza lineal $k$.\n\n1. Calculamos la razón de las áreas:\n$$k^2 = \\frac{50}{18} = \\frac{25}{9}$$\n2. Obtenemos la razón lineal sacando raíz cuadrada:\n$$k = \\sqrt{\\frac{25}{9}} = \\frac{5}{3}$$\n3. Multiplicamos el lado más largo de la pieza pequeña por $k$:\n$$L = 9 \\cdot \\frac{5}{3} = 15$$\n\nEl lado más largo de la pieza grande mide $15\\text{ cm}$.",
+  "hint": "Recuerda que la razón entre las áreas de dos triángulos semejantes equivale al cuadrado de la razón entre sus lados correspondientes.",
+  "check": {
+    "answer": "15"
+  }
+}

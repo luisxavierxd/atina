@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para una excursión escolar a Teotihuacán se compraron $4$ boletos de entrada del mismo precio. Por tarifa de estudiante, cada boleto tuvo un descuento de $12$ pesos y en total se pagaron $272$ pesos. ¿Cuál era el precio original, en pesos, de cada boleto?",
+  "options": [
+    "$56$",
+    "$68$",
+    "$71$",
+    "$80$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Resulta de dividir $272$ entre $4$ para obtener $68$ y luego restar $12$ en lugar de sumar el descuento ($68 - 12 = 56$).",
+    "Corresponde al precio con descuento de cada boleto ($272 \\div 4 = 68$), olvidando sumar los $12$ pesos del descuento para hallar el precio original.",
+    "Resulta de plantear $4p - 12 = 272$, aplicando el descuento una sola vez al total en lugar de a cada uno de los $4$ boletos ($284 \\div 4 = 71$).",
+    "Correcto. Al resolver $4(p - 12) = 272$ se obtiene $p - 12 = 68$, de donde el precio original es $p = 80$ pesos."
+  ],
+  "solution": "Sea $p$ el precio original de cada boleto. Con el descuento de $12$ pesos, cada boleto costó $p - 12$ pesos. Como se compraron $4$ boletos por un total de $272$ pesos, planteamos:\n\n$$4(p - 12) = 272$$\n\nDividimos ambos lados entre $4$:\n\n$$p - 12 = 68$$\n\nSumamos $12$ en ambos lados:\n\n$$p = 68 + 12 = 80$$\n\nEl precio original de cada boleto era de $80$ pesos.",
+  "hint": "Representa el precio rebajado de un boleto como $p - 12$ y multiplícalo por $4$.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "56",
+      "68",
+      "71",
+      "80"
+    ]
+  }
+}

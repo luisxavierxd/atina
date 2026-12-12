@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Ordena los enunciados para formar un párrafo coherente. 1. Después, localizó el pequeño orificio sumergiendo la cámara en una cubeta con agua. 2. Por último, volvió a colocar la llanta en su lugar y verificó que mantuviera el aire. 3. Al notar que la llanta de su bicicleta estaba ponchada, Mateo desmontó la rueda trasera. 4. Una vez seca la zona afectada, pegó un parche y esperó unos minutos a que se adhiriera bien.",
+  "options": [
+    "3, 1, 4, 2",
+    "3, 4, 1, 2",
+    "1, 3, 4, 2",
+    "3, 1, 2, 4"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: sigue el orden cronológico y cohesivo: primero se presenta el problema y se desmonta la rueda (3), después se busca el orificio en agua (1), una vez seca se parcha (4) y por último se reinstala (2).",
+    "Incorrecta: coloca el secado y el parche (4) antes de sumergir la cámara en agua para localizar el orificio (1).",
+    "Incorrecta: inicia con «Después» y habla de «la cámara» sin haber presentado antes a Mateo ni la llanta ponchada (3).",
+    "Incorrecta: coloca el cierre («Por último», 2) antes de pegar el parche en la cámara (4)."
+  ],
+  "solution": "El orden lógico se reconstruye mediante los marcadores temporales («Al notar», «Después», «Una vez seca», «Por último») y la secuencia causal de las acciones: 3, 1, 4, 2.",
+  "hint": "Busca qué enunciado presenta el problema inicial y observa a qué acción previa se refiere la expresión «Una vez seca»."
+}

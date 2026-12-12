@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q3: nota: La opción A se sostiene con el texto: Elena pide borrar las notas y luego se sorprende al descubrir quiénes las escribieron (líneas 40-43). La opción D es claramente falsa porque ella no sabía que su madre había escrito en el libro. La pregunta depende de la anterior en la numeración, pero q4 remite | llm: q4: nota: El fragmento D (líneas 42-43) es la mejor evidencia de que nadie, incluida Elena, había notado el diálogo. La opción B también muestra que pidió borrar las notas, pero"
   },
   "passageId": "lectura-0010",
   "questions": [

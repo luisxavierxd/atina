@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Selecciona la opción en la que se emplean correctamente las comas en el siguiente recado:",
+  "options": [
+    "Recuerda Daniela, que mañana debes entregar los documentos en la coordinación.",
+    "Recuerda, Daniela que mañana debes entregar los documentos en la coordinación.",
+    "Recuerda, Daniela, que mañana debes entregar los documentos en la coordinación.",
+    "Recuerda, Daniela, que mañana debes entregar, los documentos en la coordinación."
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: falta la coma de apertura antes del vocativo «Daniela».",
+    "Incorrecta: falta la coma de cierre después del vocativo «Daniela».",
+    "Correcta: el vocativo «Daniela», al aparecer en medio del enunciado, debe aislarse entre dos comas, y el resto de la oración no interrumpe la relación entre verbo y complemento.",
+    "Incorrecta: aunque el vocativo está bien delimitado, añade una coma indebida entre el verbo «entregar» y su complemento directo «los documentos»."
+  ],
+  "solution": "Según la Ortografía de la lengua española (RAE/ASALE), el vocativo —el nombre con que se llama o dirige el hablante a su interlocutor— debe escribirse entre dos comas cuando se intercala en medio del enunciado; además, no debe colocarse coma entre el verbo y su complemento directo.",
+  "hint": "Identifica el nombre de la persona a la que se dirige el mensaje y verifica que no se separen con coma el verbo y su objeto."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "alg-expresiones-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Al simplificar la expresión $\\frac{12t^3 + 20t^2}{4t^2}$ para $t \\neq 0$, se obtiene un binomio de la forma $at + b$. ¿Cuál es el valor de $a + b$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Dividimos cada término del numerador entre el monomio $4t^2$:\n$$\\frac{12t^3 + 20t^2}{4t^2} = \\frac{12t^3}{4t^2} + \\frac{20t^2}{4t^2} = 3t + 5$$\n\nDe la forma $at + b$ identificamos $a = 3$ y $b = 5$. Por lo tanto:\n$$a + b = 3 + 5 = 8$$",
+  "hint": "Separa la fracción en dos cocientes dividiendo cada término del numerador entre $4t^2$.",
+  "check": {
+    "answer": "8"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Dos rectas paralelas $\\ell_1$ y $\\ell_2$ son cortadas por una recta transversal. Si uno de los ángulos agudos que se forman en la intersección con $\\ell_1$ mide $54^\\circ$, ¿cuántos grados mide cualquiera de los ángulos obtusos que se forman en la intersección con $\\ell_2$?",
+  "answer": "126",
+  "accept": [],
+  "solution": "Cuando una transversal corta a dos rectas paralelas, todos los ángulos agudos que se forman tienen la misma medida y todos los ángulos obtusos son suplementarios a ellos.\n\nPor lo tanto, cada ángulo agudo en $\\ell_2$ mide $54^\\circ$, y cada ángulo obtuso mide:\n$$180^\\circ - 54^\\circ = 126^\\circ.$$",
+  "hint": "Recuerda que entre paralelas cortadas por una transversal, cualquier ángulo agudo y cualquier ángulo obtuso son suplementarios (suman $180^\\circ$).",
+  "check": {
+    "answer": "126"
+  }
+}

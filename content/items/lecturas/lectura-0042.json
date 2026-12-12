@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0042",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-datos",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "passageId": "lectura-0042",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "Según el Texto A, ¿qué factor provocó que el precio de la leña se duplicara en menos de cinco años?",
+      "options": [
+        "El aumento en la cantidad de hornos vecinales en los barrios obreros.",
+        "La reducción de los bosques de Loma Alta por la expansión agrícola.",
+        "La competencia de las nuevas tahonas que compraban la misma madera.",
+        "Las restricciones municipales sobre el abasto en la ciudad de Altavista."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto señala que los hornos vecinales disminuyeron de catorce a dos, no que aumentaron.",
+        "Correcta: el segundo párrafo afirma que la expansión agrícola redujo los bosques de los cerros de Loma Alta y eso duplicó el precio de la leña.",
+        "Incorrecta: las nuevas tahonas funcionaban con calderas de carbón mineral, no con leña de encino.",
+        "Incorrecta: los registros municipales solo se mencionan como fuente del número de hornos, no como causa de restricciones."
+      ],
+      "solution": "En el segundo párrafo del Texto A se indica explícitamente que, cuando la expansión agrícola redujo los bosques de los cerros de Loma Alta a comienzos de los años veinte, el precio de la leña se duplicó en menos de cinco años.",
+      "hint": "Busca en el segundo párrafo del Texto A el origen de la leña y qué ocurrió con ese lugar en los años veinte."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "En la línea 22 del Texto A, la palabra «consumía» se refiere principalmente a",
+      "options": [
+        "ingería",
+        "destruía",
+        "ocupaba",
+        "encarecía"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: «ingería» corresponde al sentido alimentario de consumir, que no aplica a un lapso de tiempo.",
+        "Incorrecta: «destruía» implica daño o aniquilación y no describe el uso del tiempo al esperar turno.",
+        "Correcta: llevar la masa y esperar turno en el horno vecinal «ocupaba» o requería una mañana completa cada semana.",
+        "Incorrecta: «encarecía» se relaciona con subir el precio, idea distinta al tiempo que invertían las familias."
+      ],
+      "solution": "El contexto describe el esfuerzo y el tiempo que tomaba usar el horno vecinal («Llevar la masa... y esperar turno... consumía una mañana entera»), por lo que «consumía» significa «ocupaba».",
+      "hint": "Lee completa la oración donde aparece la palabra y observa a qué sustantivo se refiere: «una mañana entera»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "En el Texto B, el autor inicia con la afirmación de la línea 27 con el propósito de",
+      "options": [
+        "reconocer un beneficio de las panaderías mecánicas antes de señalar sus desventajas.",
+        "demostrar que el precio del pan se mantuvo igual durante los años veinte.",
+        "negar que los hornos vecinales cerraran en la ciudad de Altavista.",
+        "describir el funcionamiento técnico de las calderas de carbón mineral."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el autor concede que las panaderías abarataron el pan y redujeron el esfuerzo doméstico para luego introducir, con «Sin embargo», lo que los barrios perdieron.",
+        "Incorrecta: la afirmación dice justo lo contrario, pues señala que las panaderías mecánicas abarataron el pan.",
+        "Incorrecta: el Texto B acepta que los hornos comunes se apagaron y analiza las consecuencias de ese hecho.",
+        "Incorrecta: la descripción técnica de amasadoras y calderas aparece en el Texto A, no al inicio del Texto B."
+      ],
+      "solution": "Al abrir con «Nadie niega que...» seguido de «Sin embargo...», el autor realiza una concesión inicial: acepta las ventajas prácticas de las panaderías mecánicas para matizar esa visión y exponer las pérdidas sociales y económicas.",
+      "hint": "Fíjate en la relación entre la primera oración del Texto B y el conector «Sin embargo» que le sigue."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "Según el Texto B, ¿qué puede inferirse sobre la ventaja del pan más barato que ofrecían las tahonas mecánicas?",
+      "options": [
+        "Nunca existió, porque el pan de las tahonas siempre fue más caro que el casero.",
+        "No era estable, pues dependía de que hubiera suficiente carbón para mantener bajos los precios.",
+        "Solo benefició a los encargados de los antiguos hornos de El Roble y La Noria.",
+        "Permitió que cada familia eligiera con libertad la mezcla de granos de su pan."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el primer párrafo del Texto B reconoce explícitamente que las panaderías mecánicas abarataron el pan.",
+        "Correcta: aunque en principio redujeron el costo, el tercer párrafo indica que los vecinos quedaron expuestos a alzas repentinas cada vez que escaseaba el carbón.",
+        "Incorrecta: el texto no afirma que los antiguos encargados de los hornos fueran los únicos beneficiados por el precio.",
+        "Incorrecta: esa libertad correspondía a cuando las familias amasaban en casa, no a las tahonas mecánicas."
+      ],
+      "solution": "El Texto B admite que las panaderías abarataron el pan, pero advierte que, al depender de cuatro dueños y del carbón, los vecinos sufrían subidas repentinas cuando ese combustible escaseaba; de ahí se infiere que el bajo precio no era estable.",
+      "hint": "Revisa el último párrafo del Texto B para ver qué ocurría con el precio del pan cuando faltaba combustible."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 27–29: «Nadie niega que las panaderías mecánicas instaladas en Altavista durante los años veinte abarataron el pan y redujeron el esfuerzo doméstico.»",
+        "Líneas 35–36: «el horno vecinal era mucho más que una instalación para cocer masa.»",
+        "Líneas 44–46: «Cuando cada familia amasaba en casa, elegía la mezcla de granos y aprovechaba restos de maíz o avena en épocas de escasez.»",
+        "Líneas 47–48: «los vecinos quedaron expuestos a subidas repentinas de precio cada vez que escaseaba el carbón.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: este fragmento solo reconoce el abaratamiento general del pan, pero no muestra que ese precio fuera inestable.",
+        "Incorrecta: trata sobre la función comunitaria del horno vecinal, no sobre el precio del pan en las tahonas.",
+        "Incorrecta: describe cómo las familias adaptaban los ingredientes al amasar en casa, sin referirse a los precios de las tahonas.",
+        "Correcta: demuestra directamente que los precios bajos no estaban garantizados, porque subían de golpe cuando faltaba carbón."
+      ],
+      "solution": "El fragmento «los vecinos quedaron expuestos a subidas repentinas de precio cada vez que escaseaba el carbón» respalda de forma directa la inferencia de que el precio bajo en las tahonas no era estable.",
+      "hint": "Busca en el tercer párrafo del Texto B la frase que relaciona el precio del pan con la disponibilidad de carbón.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿En qué discrepan principalmente el Texto A y el Texto B sobre el cierre de los hornos vecinales en Altavista?",
+      "options": [
+        "En la década en que surgieron las primeras panaderías mecánicas de la ciudad.",
+        "En la valoración de sus consecuencias: el Texto A destaca el alivio práctico y el Texto B subraya pérdidas sociales y de autonomía.",
+        "En la cantidad de hornos vecinales de ladrillo que operaban en Altavista en 1918.",
+        "En el tipo de combustible que empleaban las cuatro grandes tahonas del centro."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: ambos textos coinciden en ubicar la expansión de las panaderías mecánicas en los años veinte.",
+        "Correcta: el Texto A concluye que el cambio alivió el gasto y el cansancio diario, mientras que el Texto B sostiene que debilitó los lazos vecinales y la autonomía económica de los hogares.",
+        "Incorrecta: el Texto B no cuestiona la cifra de catorce hornos mencionada en los registros citados por el Texto A.",
+        "Incorrecta: los dos textos coinciden en que las cuatro tahonas del centro dependían del carbón."
+      ],
+      "solution": "Los dos textos parten de los mismos hechos básicos en Altavista, pero discrepan en su balance: el Texto A enfatiza el beneficio práctico para las familias trabajadoras y el Texto B resalta el costo social y la pérdida de autonomía.",
+      "hint": "Compara la conclusión final del Texto A con la conclusión final del Texto B."
+    }
+  ]
+}

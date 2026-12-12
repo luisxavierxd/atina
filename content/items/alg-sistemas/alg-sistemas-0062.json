@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$2x + y = 13$\n\n$x - y = 2$\n\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$11$",
+    "$15$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este es el valor de $y$ ($5 - 2 = 3$), no el valor de $x$ que pide el problema.",
+    "Correcta: al sumar ambas ecuaciones se elimina $y$ y queda $3x = 15$, de donde $x = 5$.",
+    "Este error ocurre al restar las ecuaciones como si $y$ se cancelara, calculando $2x - x = 13 - 2 = 11$.",
+    "Este valor resulta de sumar los términos independientes ($13 + 2 = 15$) y olvidar dividir entre $3$."
+  ],
+  "solution": "Sumamos miembro a miembro ambas ecuaciones para eliminar $y$:\n\n$(2x + y) + (x - y) = 13 + 2$\n\n$3x = 15$\n\nDividimos entre $3$:\n\n$x = \\frac{15}{3} = 5$\n\nComprobación: si $x = 5$, entonces $y = 5 - 2 = 3$, y en la primera ecuación $2(5) + 3 = 13$.",
+  "hint": "Observa que los coeficientes de $y$ son opuestos ($+1$ y $-1$). ¿Qué pasa si sumas las dos ecuaciones?",
+  "check": {
+    "answer": "5",
+    "options": [
+      "3",
+      "5",
+      "11",
+      "15"
+    ]
+  }
+}

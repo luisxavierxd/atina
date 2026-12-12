@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el mayor valor entero de $k$ para el cual la ecuación $2x^2 + 10x + (k - 3) = 0$ tiene dos soluciones reales distintas?",
+  "options": [
+    "$9$",
+    "$12$",
+    "$15$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: surge de distribuir con error de signo $-8(k - 3)$ como $-8k - 24$, obteniendo $76 - 8k > 0$ y $k < 9.5$.",
+    "Incorrecta: proviene de omitir el $-3$ en el término independiente al calcular $100 - 8k > 0$, lo que da $k < 12.5$.",
+    "Correcta: la condición $\\Delta > 0$ lleva a $124 - 8k > 0$, es decir, $k < 15.5$, cuyo mayor valor entero es $15$.",
+    "Incorrecta: redondea $15.5$ hacia arriba sin verificar que para $k = 16$ el discriminante es $-4 < 0$."
+  ],
+  "solution": "Para que una ecuación cuadrática tenga dos soluciones reales distintas, su discriminante debe ser estrictamente positivo ($\\Delta > 0$). Aquí $a = 2$, $b = 10$ y $c = k - 3$:\n\n$$\\Delta = 10^2 - 4(2)(k - 3) > 0$$\n$$100 - 8(k - 3) > 0$$\n$$100 - 8k + 24 > 0$$\n$$124 - 8k > 0$$\n$$124 > 8k \\Rightarrow k < \\frac{124}{8} = 15.5$$\n\nEl mayor entero estrictamente menor que $15.5$ es $k = 15$.",
+  "hint": "Plantea la desigualdad $b^2 - 4ac > 0$ tomando $c = k - 3$ completo y cuida los signos al quitar el paréntesis.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "9",
+      "12",
+      "15",
+      "16"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Sofía vuela un papalote con un hilo tenso de $15\\text{ m}$ de longitud. Si el papalote se encuentra exactamente arriba de un punto del suelo ubicado a $12\\text{ m}$ de distancia horizontal de la mano de Sofía, ¿a qué altura sobre el nivel de su mano está el papalote?",
+  "options": [
+    "$3\\text{ m}$",
+    "$6\\text{ m}$",
+    "$9\\text{ m}$",
+    "$27\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Restar directamente las longitudes ($15 - 12 = 3$) sin elevar al cuadrado.",
+    "Multiplicar por $2$ en lugar de elevar al cuadrado, obteniendo $2(15) - 2(12) = 30 - 24 = 6$.",
+    "Correcta. El hilo tenso es la hipotenusa de un triángulo rectángulo, así que la altura es $h = \\sqrt{15^2 - 12^2} = \\sqrt{225 - 144} = \\sqrt{81} = 9\\text{ m}$.",
+    "Sumar directamente ambas longitudes ($15 + 12 = 27$)."
+  ],
+  "solution": "La distancia horizontal ($12\\text{ m}$), la altura vertical ($h$) y el hilo tenso ($15\\text{ m}$) forman un triángulo rectángulo cuya hipotenusa es el hilo.\n\nPor el teorema de Pitágoras:\n\n$$h^2 + 12^2 = 15^2$$\n$$h^2 + 144 = 225$$\n$$h^2 = 225 - 144 = 81$$\n$$h = \\sqrt{81} = 9\\text{ m}$$\n\nEl papalote está a **$9\\text{ m}$** sobre el nivel de la mano de Sofía.",
+  "hint": "Identifica que el hilo tenso corresponde a la hipotenusa de un triángulo rectángulo y despeja el cateto vertical con Pitágoras.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "27"
+    ]
+  }
+}

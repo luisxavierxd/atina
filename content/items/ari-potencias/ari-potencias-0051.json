@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{144}$?",
+  "options": [
+    "$12$",
+    "$14$",
+    "$24$",
+    "$72$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $12 \\times 12 = 144$, por lo que la raíz cuadrada principal de $144$ es $12$.",
+    "Error de lectura: se tomaron los dos primeros dígitos de $144$, pero $14^2 = 196 \\neq 144$.",
+    "Error de cálculo: corresponde a duplicar la raíz correcta ($2 \\times 12 = 24$), pero $24^2 = 576$.",
+    "Error de operación: se dividió $144$ entre $2$ en lugar de buscar el número que multiplicado por sí mismo da $144$."
+  ],
+  "solution": "Buscamos el número positivo que multiplicado por sí mismo sea igual a $144$:\n$$12 \\times 12 = 144$$\nPor lo tanto, $\\sqrt{144} = 12$.",
+  "hint": "Piensa qué número entero positivo multiplicado por sí mismo da $144$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "12",
+      "14",
+      "24",
+      "72"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el menor número entero positivo $n$ tal que el producto $252n$ es el cubo de un número entero?",
+  "answer": "294",
+  "accept": [],
+  "solution": "Para que $252n$ sea el cubo de un número entero, todos los exponentes en su descomposición en factores primos deben ser múltiplos de $3$.\n\nFactorizamos $252$ en primos:\n\n$$252 = 2 \\times 126 = 2^2 \\times 63 = 2^2 \\times 3^2 \\times 7^1$$\n\nPara completar cada exponente al siguiente múltiplo de $3$ (es decir, $3$), el número $n$ debe contener al menos:\n- $2^{3-2} = 2^1$\n- $3^{3-2} = 3^1$\n- $7^{3-1} = 7^2 = 49$\n\nMultiplicamos estos factores para obtener el menor entero positivo $n$:\n\n$$n = 2 \\times 3 \\times 49 = 6 \\times 49 = 294$$\n\nComprobación: $252 \\times 294 = 2^3 \\times 3^3 \\times 7^3 = (2 \\times 3 \\times 7)^3 = 42^3$. Por lo tanto, $n = 294$.",
+  "hint": "Descompón $252$ en factores primos y recuerda que en todo cubo perfecto el exponente de cada factor primo debe ser múltiplo de $3$.",
+  "check": {
+    "answer": "294"
+  }
+}

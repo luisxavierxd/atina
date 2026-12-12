@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una papelería venden cuadernos en $3$ tamaños distintos y con $2$ tipos de hojas (raya o cuadrícula). Si Sofía compra un cuaderno eligiendo un tamaño y un tipo de hojas, ¿cuántas opciones distintas tiene?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$8$",
+    "$9$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se obtiene al sumar $3 + 2 = 5$ en lugar de multiplicar las opciones de ambas elecciones.",
+    "Correcta: por el principio multiplicativo, hay $3 \\times 2 = 6$ combinaciones posibles de tamaño y tipo de hojas.",
+    "Se obtiene al calcular $2^3 = 8$, elevando una cantidad a la otra en vez de multiplicarlas.",
+    "Se obtiene al calcular $3^2 = 9$, elevando el número de tamaños al cuadrado en vez de multiplicar $3 \\times 2$."
+  ],
+  "solution": "Para elegir un cuaderno, Sofía toma dos decisiones independientes:\n\n1. Elegir el tamaño: $3$ opciones.\n2. Elegir el tipo de hojas: $2$ opciones.\n\nPor el principio multiplicativo, el número total de opciones distintas es:\n$$3 \\times 2 = 6$$",
+  "hint": "Por cada uno de los $3$ tamaños disponibles, piensa cuántos tipos de hojas puede elegir Sofía.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "9"
+    ]
+  }
+}

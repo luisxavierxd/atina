@@ -1,0 +1,26 @@
+{
+  "id": "alg-funciones-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Al iniciar un viaje por carretera, un automóvil tiene $48$ litros de gasolina en el tanque. Después de recorrer $d$ kilómetros a velocidad constante, la cantidad de gasolina restante en litros está dada por la función $G(d) = 48 - 0.08d$. ¿Cuántos kilómetros ha recorrido el automóvil cuando le quedan $30$ litros de gasolina?",
+  "answer": "225",
+  "accept": [],
+  "solution": "Queremos encontrar el valor de $d$ para el cual $G(d) = 30$:\n\n$$48 - 0.08d = 30$$\n\nRestamos $30$ y sumamos $0.08d$ en ambos lados:\n\n$$18 = 0.08d$$\n\nEscribimos $0.08 = \\frac{8}{100}$ y despejamos $d$:\n\n$$d = \\frac{18}{0.08} = \\frac{1800}{8} = \\frac{900}{4} = 225$$\n\nEl automóvil ha recorrido $225$ kilómetros.",
+  "hint": "Iguala la expresión de $G(d)$ a $30$ y despeja $d$; para dividir entre $0.08$, puedes multiplicar numerador y denominador por $100$.",
+  "check": {
+    "answer": "225"
+  }
+}

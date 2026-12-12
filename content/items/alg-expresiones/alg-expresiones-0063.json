@@ -1,0 +1,45 @@
+{
+  "id": "alg-expresiones-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es la factorización de la expresión $q^2 + 3q - 28$?",
+  "options": [
+    "$(q + 7)(q - 4)$",
+    "$(q - 7)(q + 4)$",
+    "$(q - 7)(q - 4)$",
+    "$(q + 14)(q - 2)$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Los números $7$ y $-4$ cumplen que $7 + (-4) = 3$ y $(7)(-4) = -28$, por lo que $(q + 7)(q - 4) = q^2 + 3q - 28$.",
+    "Incorrecta. Se invirtieron los signos de los números; al desarrollar se obtiene $q^2 - 3q - 28$.",
+    "Incorrecta. Usar dos signos negativos produce un término constante positivo: $(q - 7)(q - 4) = q^2 - 11q + 28$.",
+    "Incorrecta. Aunque $(14)(-2) = -28$, la suma $14 + (-2) = 12$ no coincide con el coeficiente $+3$."
+  ],
+  "solution": "Buscamos dos números enteros $a$ y $b$ tales que su producto sea $-28$ y su suma sea $3$.\n\nProbando parejas de factores de $-28$ con el mayor en valor absoluto positivo:\n- $14$ y $-2$: $14 + (-2) = 12$\n- $7$ y $-4$: $7 + (-4) = 3$\n\nPor lo tanto, la factorización es:\n\n$$q^2 + 3q - 28 = (q + 7)(q - 4)$$",
+  "hint": "Busca dos números que multiplicados den $-28$ y sumados den $+3$.",
+  "check": {
+    "answer": "(q + 7)*(q - 4)",
+    "options": [
+      "(q + 7)*(q - 4)",
+      "(q - 7)*(q + 4)",
+      "(q - 7)*(q - 4)",
+      "(q + 14)*(q - 2)"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'q' en '(q + 7)*(q - 4)'"
+  ]
+}

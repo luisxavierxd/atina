@@ -1,0 +1,33 @@
+{
+  "id": "dat-probabilidad-0038",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un estante de una biblioteca municipal tiene $15$ libros en total, de los cuales $6$ son novelas y el resto son libros de divulgación científica. Si se toma un libro al azar, ¿cuál es la probabilidad de que no sea una novela? Escribe tu respuesta como fracción o decimal.",
+  "answer": "3/5",
+  "accept": [
+    "0.6",
+    ".6",
+    "0.60",
+    ".60",
+    "6/10",
+    "9/15"
+  ],
+  "solution": "Primero calculamos cuántos libros no son novelas:\\n$$15 - 6 = 9$$\\n\\nLuego dividimos entre el total de libros y simplificamos:\\n$$P(\\text{no novela}) = \\frac{9}{15} = \\frac{3}{5} = 0.6$$",
+  "hint": "Determina cuántos libros no son novelas restando $6$ del total de $15$, o resta $\\frac{6}{15}$ a $1$.",
+  "check": {
+    "answer": "Rational(3,5)"
+  }
+}

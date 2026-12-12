@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Para cuántos valores enteros de $k$ el dominio de la función real $f(x) = \\sqrt{2x^2 + kx + 18}$ es el conjunto de todos los números reales?",
+  "options": [
+    "$12$",
+    "$23$",
+    "$24$",
+    "$25$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Cuenta únicamente los enteros positivos de $1$ a $12$, omitiendo el $0$ y los valores negativos de $k$.",
+    "Incorrecta. Exige la condición estricta $\\Delta < 0$ en vez de $\\Delta \\le 0$, descartando $k = -12$ y $k = 12$ aunque $\\sqrt{0} = 0$ sí es un número real.",
+    "Incorrecta. Cuenta los $12$ enteros positivos y los $12$ enteros negativos, pero olvida incluir el valor $k = 0$.",
+    "Correcta. Como $2x^2 + kx + 18$ abre hacia arriba, es mayor o igual a cero para todo $x \\in \\mathbb{R}$ si y solo si $\\Delta = k^2 - 144 \\le 0$, es decir, $-12 \\le k \\le 12$, lo que da $25$ enteros."
+  ],
+  "solution": "El dominio de $f(x) = \\sqrt{2x^2 + kx + 18}$ es todo $\\mathbb{R}$ si y solo si el radicando satisface:\n\n$$2x^2 + kx + 18 \\ge 0 \\quad \\text{para todo } x \\in \\mathbb{R}$$\n\nLa gráfica de $g(x) = 2x^2 + kx + 18$ es una parábola que abre hacia arriba (pues $a = 2 > 0$). Para que nunca tome valores negativos, puede tocar el eje $x$ a lo sumo en un punto, lo cual ocurre si y solo si su discriminante cumple $\\Delta \\le 0$:\n\n$$\\Delta = k^2 - 4(2)(18) \\le 0$$\n$$k^2 - 144 \\le 0 \\implies k^2 \\le 144 \\implies -12 \\le k \\le 12$$\n\nContamos los enteros en el intervalo cerrado $[-12, 12]$: hay $12$ negativos, el $0$ y $12$ positivos, es decir:\n\n$$12 - (-12) + 1 = 25$$",
+  "hint": "Como el coeficiente de $x^2$ es positivo, la cuadrática será mayor o igual a cero para todo real $x$ si su gráfica no cruza por debajo del eje $x$. ¿Qué condición debe cumplir su discriminante?",
+  "check": {
+    "answer": "25",
+    "options": [
+      "12",
+      "23",
+      "24",
+      "25"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una planta potabilizadora de Hermosillo el agua pasa por dos filtros independientes en serie. La probabilidad de que el primer filtro retenga una impureza es de $\\frac{3}{4}$. Si la probabilidad de que una impureza no sea retenida por ninguno de los dos filtros es de $\\frac{1}{20}$, ¿cuál es la probabilidad de que el segundo filtro retenga la impureza?",
+  "options": [
+    "$\\frac{1}{15}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{14}{15}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: proviene de plantear $\\frac{3}{4} \\cdot p = \\frac{1}{20}$ sin usar las probabilidades complementarias de no retención.",
+    "Incorrecta: corresponde a despejar correctamente la probabilidad de que el segundo filtro no retenga la impureza ($1 - p = \\frac{1}{5}$), olvidando restarla de $1$.",
+    "Correcta: como el primer filtro no retiene con probabilidad $1 - \\frac{3}{4} = \\frac{1}{4}$, se cumple $\\frac{1}{4}(1 - p) = \\frac{1}{20}$, de donde $1 - p = \\frac{1}{5}$ y $p = \\frac{4}{5}$.",
+    "Incorrecta: surge de plantear $\\frac{3}{4}(1 - p) = \\frac{1}{20}$, omitiendo tomar el complemento para el primer filtro."
+  ],
+  "solution": "Sea $p$ la probabilidad de que el segundo filtro retenga la impureza. Entonces:\n\n- La probabilidad de que el primer filtro **no** la retenga es $1 - \\frac{3}{4} = \\frac{1}{4}$.\n- La probabilidad de que el segundo filtro **no** la retenga es $1 - p$.\n\nPor independencia, la probabilidad de que ninguno la retenga es el producto de ambas:\n\n$$\\frac{1}{4}(1 - p) = \\frac{1}{20}$$\n\nMultiplicando ambos lados por $4$:\n\n$$1 - p = \\frac{4}{20} = \\frac{1}{5} \\implies p = 1 - \\frac{1}{5} = \\frac{4}{5}$$",
+  "hint": "Expresa \"ninguno de los dos filtros la retiene\" como el producto de las probabilidades de que cada filtro falle en retenerla.",
+  "check": {
+    "answer": "Rational(4,5)",
+    "options": [
+      "Rational(1,15)",
+      "Rational(1,5)",
+      "Rational(4,5)",
+      "Rational(14,15)"
+    ]
+  }
+}

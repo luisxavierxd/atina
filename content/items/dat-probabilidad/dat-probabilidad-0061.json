@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un juego se tienen dos cajas, cada una con $5$ fichas numeradas del $1$ al $5$. Se extrae al azar una ficha de cada caja y se multiplican los dos números obtenidos. ¿Cuál es la probabilidad de que el producto sea par?",
+  "options": [
+    "$\\frac{4}{25}$",
+    "$\\frac{9}{25}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{16}{25}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: proviene de exigir que ambos números sean pares ($\\frac{2}{5} \\cdot \\frac{2}{5} = \\frac{4}{25}$), omitiendo los casos en que solo uno es par.",
+    "Incorrecta: corresponde a la probabilidad del evento complementario, es decir, que el producto sea impar ($\\frac{3}{5} \\cdot \\frac{3}{5} = \\frac{9}{25}$).",
+    "Incorrecta: surge de suponer que la probabilidad de obtener un producto par es igual a la probabilidad de sacar un número par en una sola caja ($\\frac{2}{5}$).",
+    "Correcta: el producto solo es impar si ambas fichas son impares ($\\frac{3}{5} \\cdot \\frac{3}{5} = \\frac{9}{25}$), por lo que la probabilidad de que sea par es $1 - \\frac{9}{25} = \\frac{16}{25}$."
+  ],
+  "solution": "En cada caja hay $3$ números impares ($1, 3, 5$) y $2$ números pares ($2, 4$). El producto de dos enteros es impar únicamente cuando ambos factores son impares. Como las extracciones son independientes:\n\n$$P(\\text{producto impar}) = \\frac{3}{5} \\cdot \\frac{3}{5} = \\frac{9}{25}$$\n\nUsando el evento complementario, se obtiene la probabilidad de que el producto sea par:\n\n$$P(\\text{producto par}) = 1 - \\frac{9}{25} = \\frac{16}{25}$$",
+  "hint": "Piensa en el evento complementario: ¿qué debe ocurrir con los dos números para que su producto sea impar?",
+  "check": {
+    "answer": "Rational(16,25)",
+    "options": [
+      "Rational(4,25)",
+      "Rational(9,25)",
+      "Rational(2,5)",
+      "Rational(16,25)"
+    ]
+  }
+}

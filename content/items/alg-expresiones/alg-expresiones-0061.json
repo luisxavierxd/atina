@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar la expresión $4(3k - 2)$?",
+  "options": [
+    "$7k - 8$",
+    "$12k - 2$",
+    "$12k + 8$",
+    "$12k - 8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se sumó $4 + 3 = 7$ en lugar de multiplicar $4 \\cdot 3 = 12$.",
+    "Incorrecta. Se multiplicó únicamente el primer término por $4$ y se omitió multiplicar $-2$ por $4$.",
+    "Incorrecta. Se cometió un error de signo al multiplicar $4(-2)$, escribiendo $+8$ en vez de $-8$.",
+    "Correcta. Al aplicar la propiedad distributiva se multiplica $4$ por cada término dentro del paréntesis: $4(3k) + 4(-2) = 12k - 8$."
+  ],
+  "solution": "Aplicamos la propiedad distributiva multiplicando el factor $4$ por cada término dentro del paréntesis:\n\n$$4(3k - 2) = 4(3k) - 4(2) = 12k - 8$$",
+  "hint": "Multiplica el $4$ por cada uno de los dos términos que están dentro del paréntesis, cuidando el signo del segundo término.",
+  "check": {
+    "answer": "12*k - 8",
+    "options": [
+      "7*k - 8",
+      "12*k - 2",
+      "12*k + 8",
+      "12*k - 8"
+    ]
+  }
+}

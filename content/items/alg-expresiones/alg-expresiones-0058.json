@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un centro deportivo de Mérida se construirá una alberca rectangular de $(2x + 1)$ metros de largo por $(x + 4)$ metros de ancho, rodeada por un andador de $2$ metros de ancho uniforme en sus cuatro lados, con $x > 0$. ¿Cuál expresión representa el área del andador en metros cuadrados?",
+  "options": [
+    "$6x + 14$",
+    "$12x + 20$",
+    "$12x + 36$",
+    "$12x + 44$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se sumó solo $2$ metros a cada dimensión en lugar de $4$, olvidando que el andador agrega $2$ metros en ambos extremos del largo y del ancho.",
+    "Incorrecta. Se multiplicó el perímetro de la alberca por $2$ metros de ancho, pero se omitieron los cuatro cuadrados de $2 \\times 2$ metros en las esquinas.",
+    "Correcta. Las dimensiones exteriores son $(2x + 5)$ y $(x + 8)$; al restar el área de la alberca del área total se obtiene $(2x^2 + 21x + 40) - (2x^2 + 9x + 4) = 12x + 36$.",
+    "Incorrecta. Al restar el área de la alberca no se cambió el signo del término independiente $+4$, sumando $40 + 4 = 44$ en lugar de restarlo."
+  ],
+  "solution": "El área del andador es la diferencia entre el área del rectángulo exterior (alberca más andador) y el área de la alberca.\n\n1. Como el andador mide $2\\text{ m}$ de cada lado, a cada dimensión se le suman $2 + 2 = 4\\text{ m}$:\n   - Largo exterior: $(2x + 1) + 4 = 2x + 5$\n   - Ancho exterior: $(x + 4) + 4 = x + 8$\n\n2. Calculamos el área total:\n\n$$(2x + 5)(x + 8) = 2x^2 + 16x + 5x + 40 = 2x^2 + 21x + 40$$\n\n3. Calculamos el área de la alberca:\n\n$$(2x + 1)(x + 4) = 2x^2 + 8x + x + 4 = 2x^2 + 9x + 4$$\n\n4. Restamos ambas áreas:\n\n$$(2x^2 + 21x + 40) - (2x^2 + 9x + 4) = 12x + 36$$",
+  "hint": "Recuerda que un borde de $2$ metros alrededor de todo el rectángulo aumenta tanto el largo como el ancho en $4$ metros en total; luego resta el área interior del área exterior.",
+  "check": {
+    "answer": "12*x + 36",
+    "options": [
+      "6*x + 14",
+      "12*x + 20",
+      "12*x + 36",
+      "12*x + 44"
+    ]
+  }
+}

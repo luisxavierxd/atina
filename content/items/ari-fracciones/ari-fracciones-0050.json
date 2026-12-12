@@ -1,0 +1,26 @@
+{
+  "id": "ari-fracciones-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el menor entero positivo $n$ para el cual existe un entero positivo $m$ tal que $\\frac{5}{12} < \\frac{m}{n} < \\frac{3}{7}$?",
+  "answer": "19",
+  "accept": [],
+  "solution": "Como $m$ y $n$ son enteros positivos, eliminamos los denominadores:\n1. De $\\frac{5}{12} < \\frac{m}{n}$ obtenemos $5n < 12m$; al ser ambos lados enteros, $12m - 5n \\ge 1$.\n2. De $\\frac{m}{n} < \\frac{3}{7}$ obtenemos $7m < 3n$; por lo tanto, $3n - 7m \\ge 1$.\n3. Para eliminar $m$, multiplicamos la primera desigualdad por $7$ y la segunda por $12$:\n$84m - 35n \\ge 7$\n$36n - 84m \\ge 12$\nAl sumar ambas desigualdades obtenemos $n \\ge 19$.\n4. Verificamos $n = 19$: necesitamos $5(19) < 12m$ y $7m < 3(19)$, es decir, $95 < 12m$ y $7m < 57$. El entero $m = 8$ cumple $95 < 96$ y $56 < 57$, de modo que $\\frac{5}{12} < \\frac{8}{19} < \\frac{3}{7}$.\nPor lo tanto, el menor valor posible de $n$ es $19$.",
+  "hint": "Quita los denominadores para escribir dos desigualdades entre enteros y recuerda que si un entero es estrictamente mayor que otro, su diferencia es al menos $1$.",
+  "check": {
+    "answer": "19"
+  }
+}

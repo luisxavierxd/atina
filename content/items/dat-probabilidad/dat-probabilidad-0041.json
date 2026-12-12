@@ -1,0 +1,29 @@
+{
+  "id": "dat-probabilidad-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de fotografía hay $20$ participantes: $8$ usan cámara digital y $12$ usan teléfono celular. Entre quienes usan cámara digital, $5$ eligieron el horario matutino; entre quienes usan teléfono celular, la mitad eligió el horario matutino. Todos los demás participantes asisten al horario vespertino. Si se elige al azar a un participante del taller, ¿cuál es la probabilidad de que asista al horario vespertino? Escribe tu respuesta como fracción o decimal.",
+  "answer": "9/20",
+  "accept": [
+    "0.45",
+    ".45"
+  ],
+  "solution": "Calculamos cuántos participantes eligieron el horario matutino:\\n- Con cámara digital: $5$\\n- Con teléfono celular: $\\frac{12}{2} = 6$\\n- Total en horario matutino: $5 + 6 = 11$\\n\\nPor complemento, el número de participantes en horario vespertino es:\\n$$20 - 11 = 9$$\\n\\nPor lo tanto, la probabilidad buscada es:\\n$$P(\\text{vespertino}) = \\frac{9}{20} = 0.45$$",
+  "hint": "Suma primero cuántos participantes asisten al horario matutino en ambos grupos y luego resta ese total de $20$.",
+  "check": {
+    "answer": "Rational(9,20)"
+  }
+}

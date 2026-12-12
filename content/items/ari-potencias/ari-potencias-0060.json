@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $2^{3n - 2} = 5$, ¿cuál es el valor de $8^{n + 1}$?",
+  "options": [
+    "$28$",
+    "$40$",
+    "$80$",
+    "$160$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error de ley de exponentes: se encontró correctamente $8^n = 20$, pero se calculó $8^{n+1}$ sumando $8$ ($20 + 8 = 28$) en vez de multiplicar por $8$.",
+    "Error de distribución en exponentes: se escribió $8^{n+1} = (2^3)^{n+1} = 2^{3n+1}$ olvidando multiplicar $3 \\cdot 1$, lo que llevó a $5 \\cdot 2^3 = 40$.",
+    "Error al despejar: se interpretó $2^{3n-2} = \\frac{2^{3n}}{2}$ en lugar de $\\frac{2^{3n}}{2^2}$, obteniendo $8^n = 10$ y luego $10 \\cdot 8 = 80$.",
+    "Correcta: de $\\frac{2^{3n}}{2^2} = 5$ se obtiene $2^{3n} = 20$, es decir $8^n = 20$; por lo tanto, $8^{n+1} = 8^n \\cdot 8 = 20 \\cdot 8 = 160$."
+  ],
+  "solution": "Reescribimos la ecuación dada usando las leyes de exponentes:\n$$2^{3n - 2} = \\frac{2^{3n}}{2^2} = 5 \\implies \\frac{2^{3n}}{4} = 5 \\implies 2^{3n} = 20$$\nComo $8 = 2^3$, observamos que $8^n = (2^3)^n = 2^{3n} = 20$. Ahora evaluamos $8^{n + 1}$:\n$$8^{n + 1} = 8^n \\cdot 8^1 = 20 \\cdot 8 = 160$$",
+  "hint": "Expresa $8$ como una potencia de $2$ y despeja $2^{3n}$ de la igualdad inicial sin intentar hallar el valor de $n$.",
+  "check": {
+    "answer": "160",
+    "options": [
+      "28",
+      "40",
+      "80",
+      "160"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Sea $n$ el menor entero positivo tal que el producto $540n$ es un cubo perfecto, y sea $m$ el menor entero positivo tal que el producto $540m$ es un cuadrado perfecto. ¿Cuál es el valor de $n + m$?",
+  "options": [
+    "$65$",
+    "$80$",
+    "$115$",
+    "$165$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Como $540 = 2^2 \\times 3^3 \\times 5$, se requiere $n = 2 \\times 5^2 = 50$ para cubo perfecto y $m = 3 \\times 5 = 15$ para cuadrado perfecto; así, $n + m = 50 + 15 = 65$.",
+    "Este resultado se obtiene al hallar correctamente $n = 50$, pero tomar $m = 2 \\times 3 \\times 5 = 30$ sin notar que $2^2$ ya tiene exponente par, dando $50 + 30 = 80$.",
+    "Este resultado surge de calcular $n = 2^2 \\times 5^2 = 100$ (elevando también el $2$ al cuadrado en vez de completar $2^2 \\cdot 2^1 = 2^3$) y sumar $100 + 15 = 115$.",
+    "Este resultado aparece al multiplicar innecesariamente $n$ por un factor $3$ ($n = 2 \\times 3 \\times 5^2 = 150$), obteniendo $150 + 15 = 165$."
+  ],
+  "solution": "Primero descomponemos $540$ en factores primos:\n\n$$540 = 54 \\times 10 = (2 \\times 3^3) \\times (2 \\times 5) = 2^2 \\times 3^3 \\times 5^1$$\n\n1. **Para que $540n$ sea un cubo perfecto**, todos los exponentes en su descomposición prima deben ser múltiplos de $3$:\n   - $2^2$ necesita un factor $2^1$ para llegar a $2^3$.\n   - $3^3$ ya tiene exponente múltiplo de $3$.\n   - $5^1$ necesita un factor $5^2$ para llegar a $5^3$.\n\n   Por tanto, el menor entero positivo $n$ es:\n   $$n = 2^1 \\times 5^2 = 2 \\times 25 = 50$$\n\n2. **Para que $540m$ sea un cuadrado perfecto**, todos los exponentes deben ser pares:\n   - $2^2$ ya tiene exponente par.\n   - $3^3$ necesita un factor $3^1$ para llegar a $3^4$.\n   - $5^1$ necesita un factor $5^1$ para llegar a $5^2$.\n\n   Por tanto, el menor entero positivo $m$ es:\n   $$m = 3^1 \\times 5^1 = 15$$\n\nFinalmente, sumamos ambos valores:\n\n$$n + m = 50 + 15 = 65$$",
+  "hint": "Descompón $540$ en factores primos: en un cubo perfecto todos los exponentes son múltiplos de $3$, y en un cuadrado perfecto todos son pares.",
+  "check": {
+    "answer": "65",
+    "options": [
+      "65",
+      "80",
+      "115",
+      "165"
+    ]
+  }
+}

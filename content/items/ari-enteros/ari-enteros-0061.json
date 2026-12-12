@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de la operación $-8 + 5$?",
+  "options": [
+    "$-13$",
+    "$-3$",
+    "$3$",
+    "$13$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al sumar los valores absolutos $8 + 5 = 13$ y conservar el signo negativo, como si ambos números fueran negativos.",
+    "Correcta: al sumar enteros de distinto signo se restan sus valores absolutos ($8 - 5 = 3$) y se conserva el signo del número con mayor valor absoluto ($-8$), obteniendo $-3$.",
+    "Incorrecta: se obtiene al restar $8 - 5 = 3$, pero olvidando conservar el signo negativo del número de mayor valor absoluto.",
+    "Incorrecta: se obtiene al ignorar el signo negativo del $-8$ y sumar $8 + 5 = 13$."
+  ],
+  "solution": "Para sumar dos números enteros con signos diferentes, se restan sus valores absolutos y se conserva el signo del número con mayor valor absoluto:\n\n$$|-8| - |5| = 8 - 5 = 3$$\n\nComo $|-8| > |5|$ y el $8$ es negativo, el resultado conserva el signo negativo:\n\n$$-8 + 5 = -3$$",
+  "hint": "Cuando sumas un número negativo y uno positivo, resta sus distancias al cero y quédate con el signo del número que está más lejos del cero.",
+  "check": {
+    "answer": "-3",
+    "options": [
+      "-13",
+      "-3",
+      "3",
+      "13"
+    ]
+  }
+}

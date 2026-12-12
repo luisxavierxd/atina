@@ -1,0 +1,26 @@
+{
+  "id": "alg-funciones-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La gráfica de la función lineal $p(x) = 3x - 18$ interseca al eje $x$ en el punto $(a, 0)$. ¿Cuál es el valor de $a$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Como el punto $(a, 0)$ pertenece a la gráfica de $p$, se cumple que $p(a) = 0$. Sustituimos en la expresión de la función:\n\n$$3a - 18 = 0$$\n\nSumamos $18$ en ambos lados y dividimos entre $3$:\n\n$$3a = 18 \\implies a = \\frac{18}{3} = 6$$\n\nPor lo tanto, el valor de $a$ es $6$.",
+  "hint": "Si el punto $(a, 0)$ está sobre la gráfica, entonces al evaluar la función en $x = a$ el resultado debe ser $0$.",
+  "check": {
+    "answer": "6"
+  }
+}

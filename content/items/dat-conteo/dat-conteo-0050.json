@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0050",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En la vitrina de una escuela en Chihuahua se acomodarán en fila $6$ trofeos distintos: uno de basquetbol, uno de ajedrez y $4$ de atletismo ganados en distintos torneos. Si el trofeo de basquetbol y el de ajedrez deben colocarse en los dos extremos de la fila (uno en cada extremo), ¿de cuántas maneras diferentes pueden ordenarse los $6$ trofeos?",
+  "options": [
+    "$8$",
+    "$24$",
+    "$26$",
+    "$48$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Proviene de multiplicar directamente $2 \\times 4 = 8$ sin calcular las permutaciones de los $4$ trofeos intermedios.",
+    "Incorrecta. Corresponde a $4! = 24$, ordenando bien los $4$ trofeos del centro pero olvidando que los trofeos de basquetbol y de ajedrez pueden intercambiar extremos.",
+    "Incorrecta. Resulta de sumar $4! + 2 = 26$ en lugar de multiplicar las $2$ maneras de acomodar los extremos por las $24$ ordenaciones de los trofeos centrales.",
+    "Correcta. Hay $2! = 2$ formas de ubicar los trofeos de basquetbol y ajedrez en los extremos, y $4! = 24$ formas de ordenar los $4$ trofeos de atletismo en el centro; en total son $2 \\times 24 = 48$ acomodos."
+  ],
+  "solution": "Atendemos primero la condición de los extremos y luego las posiciones centrales:\n\n1. **Extremos:** el trofeo de basquetbol puede ir a la izquierda y el de ajedrez a la derecha, o viceversa. Hay $2! = 2$ maneras.\n2. **Posiciones centrales:** los $4$ trofeos distintos de atletismo ocupan los $4$ lugares intermedios en cualquier orden, lo que da:\n$$4! = 4 \\times 3 \\times 2 \\times 1 = 24$$\n3. Por el principio multiplicativo:\n$$2 \\times 24 = 48$$\n\nLos $6$ trofeos pueden ordenarse de $48$ maneras diferentes.",
+  "hint": "Primero determina de cuántas maneras pueden ubicarse los dos trofeos en los extremos y luego cuenta de cuántas formas se ordenan los cuatro trofeos restantes en el centro.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "8",
+      "24",
+      "26",
+      "48"
+    ]
+  }
+}

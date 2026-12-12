@@ -1,0 +1,26 @@
+{
+  "id": "ari-proporciones-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un almacén de frutas, el número de cajas de manzanas y el número de cajas de peras están en razón de $7:3$. Después de vender $22$ cajas de manzanas y recibir $15$ cajas de peras, la nueva razón entre cajas de manzanas y cajas de peras es de $4:3$. ¿Cuántas cajas de manzanas había originalmente en el almacén?",
+  "answer": "98",
+  "accept": [],
+  "solution": "1. Representamos las cantidades originales usando un factor común $k$:\n- Cajas de manzanas: $7k$\n- Cajas de peras: $3k$\n\n2. Planteamos la proporción con las cantidades después de los cambios:\n$$\\frac{7k - 22}{3k + 15} = \\frac{4}{3}$$\n\n3. Multiplicamos de forma cruzada y resolvemos para $k$:\n$$3(7k - 22) = 4(3k + 15)$$\n$$21k - 66 = 12k + 60$$\n$$9k = 126$$\n$$k = \\frac{126}{9} = 14$$\n\n4. Calculamos el número original de cajas de manzanas:\n$$7k = 7 \\times 14 = 98$$\n\nOriginalmente había $98$ cajas de manzanas.",
+  "hint": "Expresa las cantidades originales como $7k$ y $3k$, aplica los cambios a cada una e iguala su razón a $\\frac{4}{3}$.",
+  "check": {
+    "answer": "98"
+  }
+}

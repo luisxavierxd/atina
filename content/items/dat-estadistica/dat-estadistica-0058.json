@@ -1,0 +1,44 @@
+{
+  "id": "dat-estadistica-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: El enunciado dice 'cuatrimestre', pero enero–abril son cuatro meses; el término correcto es 'cuatrimestre' (válido), aunque podría confundirse con 'trimestre'."
+  },
+  "stem": "En una gráfica de barras se muestra el consumo mensual de energía eléctrica, en kilowatts-hora ($\\text{kWh}$), de un taller de carpintería en Saltillo durante los primeros tres meses del año: la barra de enero marca $320$, la de febrero $290$ y la de marzo $350$. Para lograr un consumo promedio de $300\\text{ kWh}$ mensuales en el cuatrimestre de enero a abril, ¿cuántos $\\text{kWh}$ debe consumir el taller en abril?",
+  "options": [
+    "$240$",
+    "$280$",
+    "$300$",
+    "$320$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el consumo total permitido en $4$ meses es $300 \\times 4 = 1200\\text{ kWh}$; como en los primeros tres meses se acumularon $320 + 290 + 350 = 960\\text{ kWh}$, en abril deben consumirse $1200 - 960 = 240\\text{ kWh}$.",
+    "Incorrecta: $280$ resulta de restar una sola vez la diferencia entre el promedio actual ($320$) y la meta ($300$), calculando $300 - 20 = 280$ sin compensar el exceso de los tres meses anteriores.",
+    "Incorrecta: $300$ supone que en abril basta con consumir exactamente el promedio deseado, ignorando que el promedio previo ya supera los $300\\text{ kWh}$.",
+    "Incorrecta: $320$ es el promedio de los tres meses ya registrados ($\\frac{960}{3} = 320$), no el consumo requerido para abril."
+  ],
+  "solution": "1. Calculamos el consumo total necesario para tener un promedio de $300\\text{ kWh}$ durante $4$ meses:\n$$300 \\times 4 = 1200\\text{ kWh}$$\n\n2. Sumamos el consumo de los tres meses mostrados en la gráfica:\n$$320 + 290 + 350 = 960\\text{ kWh}$$\n\n3. Restamos el consumo acumulado al total del cuatrimestre:\n$$1200 - 960 = 240\\text{ kWh}$$\n\nPor lo tanto, el taller debe consumir $240\\text{ kWh}$ en abril.",
+  "hint": "Multiplica el promedio deseado por los $4$ meses para obtener el total del cuatrimestre y réstale lo consumido de enero a marzo.",
+  "check": {
+    "answer": "240",
+    "options": [
+      "240",
+      "280",
+      "300",
+      "320"
+    ]
+  }
+}

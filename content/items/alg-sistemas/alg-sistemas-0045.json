@@ -1,0 +1,26 @@
+{
+  "id": "alg-sistemas-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El perímetro de un jardín rectangular es de $68$ metros. Si el largo mide $6$ metros más que el ancho, ¿cuántos metros mide el largo del jardín?",
+  "answer": "20",
+  "accept": [],
+  "solution": "Sea $L$ el largo y $A$ el ancho del jardín, en metros. Planteamos el sistema de ecuaciones:\n\n$2L + 2A = 68$\n$L = A + 6$\n\nDividimos la primera ecuación entre $2$:\n\n$L + A = 34$\n\nSustituimos $L = A + 6$ en $L + A = 34$:\n\n$(A + 6) + A = 34$\n$2A + 6 = 34$\n$2A = 28$\n$A = 14$\n\nFinalmente, obtenemos el largo:\n\n$L = 14 + 6 = 20$\n\nEl largo del jardín mide $20$ metros.",
+  "hint": "Recuerda que el perímetro de un rectángulo es $2L + 2A = 68$ y expresa el largo en términos del ancho.",
+  "check": {
+    "answer": "20"
+  }
+}

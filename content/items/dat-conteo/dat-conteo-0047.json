@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0047",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un torneo escolar de voleibol en Saltillo participan $8$ equipos. En la primera fase, cada equipo debe jugar exactamente un partido contra cada uno de los demás equipos. ¿Cuántos partidos se disputarán en total en esa fase?",
+  "options": [
+    "$16$",
+    "$28$",
+    "$56$",
+    "$64$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Surge de multiplicar $8 \\times 2 = 16$, confundiendo los $2$ equipos que juegan cada partido con el total de encuentros que disputa cada equipo.",
+    "Correcta. Cada partido queda determinado al elegir $2$ equipos distintos de los $8$ sin importar el orden: $\\binom{8}{2} = \\frac{8 \\times 7}{2} = 28$.",
+    "Incorrecta. Corresponde a $8 \\times 7 = 56$ sin dividir entre $2$, lo cual cuenta cada partido dos veces (como si el partido de $A$ contra $B$ fuera distinto del de $B$ contra $A$).",
+    "Incorrecta. Resulta de calcular $8 \\times 8 = 64$, permitiendo que un equipo juegue contra sí mismo y además contando cada partido por duplicado."
+  ],
+  "solution": "Cada partido se forma eligiendo una pareja de $2$ equipos distintos entre los $8$ participantes, sin que importe el orden:\n\n1. Si cada uno de los $8$ equipos enfrenta a los otros $7$, obtenemos $8 \\times 7 = 56$ emparejamientos ordenados.\n2. Como cada partido involucra a $2$ equipos y se contó dos veces (una desde cada equipo), dividimos entre $2$:\n$$\\binom{8}{2} = \\frac{8 \\times 7}{2} = \\frac{56}{2} = 28$$\n\nSe disputarán $28$ partidos en total.",
+  "hint": "Primero calcula cuántos rivales enfrenta cada equipo, pero recuerda que el partido entre el equipo A y el equipo B es el mismo que entre B y A.",
+  "check": {
+    "answer": "28",
+    "options": [
+      "16",
+      "28",
+      "56",
+      "64"
+    ]
+  }
+}

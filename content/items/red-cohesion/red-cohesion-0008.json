@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados.\n1. Finalmente, se sirvió el pastel a los invitados.\n2. Primero, mezcló los ingredientes en un tazón.\n3. Después, vertió la masa en el molde y la metió al horno.\n4. Ana quería preparar un pastel para el cumpleaños de su madre.",
   "options": [

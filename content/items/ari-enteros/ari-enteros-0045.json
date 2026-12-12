@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de la expresión $45 \\div 5 + (-4) \\times (-7)$?",
+  "answer": "37",
+  "accept": [],
+  "solution": "Por jerarquía de operaciones, resolvemos primero la división y la multiplicación, y al final la suma:\n\n1. $45 \\div 5 = 9$\n2. $(-4) \\times (-7) = 28$ (el producto de dos números negativos es positivo)\n3. $9 + 28 = 37$\n\nEl valor de la expresión es $37$.",
+  "hint": "Realiza primero la división y la multiplicación tomando en cuenta la ley de los signos, y después suma ambos resultados.",
+  "check": {
+    "answer": "37"
+  }
+}

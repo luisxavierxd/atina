@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Desde un punto $A$ a nivel del suelo plano, la línea visual hacia la cima de una torre vertical forma un ángulo de $30^\\circ$ con el suelo. Al avanzar $30\\text{ m}$ en línea recta hacia la base de la torre hasta un punto $B$ del mismo suelo, la línea visual hacia la cima forma un ángulo de $60^\\circ$ con el suelo. ¿Cuál es la altura de la torre?",
+  "options": [
+    "$15\\text{ m}$",
+    "$10\\sqrt{3}\\text{ m}$",
+    "$15\\sqrt{2}\\text{ m}$",
+    "$15\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Calcular la distancia horizontal desde el punto $B$ hasta la base de la torre (cateto opuesto a $30^\\circ$, igual a $15\\text{ m}$) en lugar de la altura vertical.",
+    "Suponer que los $30\\text{ m}$ representan la distancia total desde $A$ hasta la base de la torre y dividir $30$ entre $\\sqrt{3}$, obteniendo $10\\sqrt{3}\\text{ m}$.",
+    "Aplicar la razón $\\sqrt{2}$ (del triángulo $45^\\circ$-$45^\\circ$-$90^\\circ$) en lugar de $\\sqrt{3}$ al multiplicar el cateto menor de $15\\text{ m}$.",
+    "Correcta. En el triángulo formado por $A$, $B$ y la cima, el ángulo en la cima mide $60^\\circ - 30^\\circ = 30^\\circ$, por lo que es isósceles y la distancia de $B$ a la cima mide $30\\text{ m}$; en el triángulo rectángulo $30^\\circ$-$60^\\circ$-$90^\\circ$, el cateto menor mide $15\\text{ m}$ y la altura mide $15\\sqrt{3}\\text{ m}$."
+  ],
+  "solution": "Llamemos $C$ a la base de la torre y $T$ a su cima.\n\n1. Consideremos el triángulo $\\triangle ABT$. El ángulo interior en $A$ mide $30^\\circ$ y el ángulo exterior en $B$ (es decir, $\\angle TBC$) mide $60^\\circ$. Por el teorema del ángulo exterior:\n\n$$\\angle ATB = 60^\\circ - 30^\\circ = 30^\\circ$$\n\n2. Como $\\angle TAB = \\angle ATB = 30^\\circ$, el triángulo $\\triangle ABT$ es isósceles, lo que implica que:\n\n$$BT = AB = 30\\text{ m}$$\n\n3. Ahora observemos el triángulo rectángulo $\\triangle BCT$, que es un triángulo notable $30^\\circ$-$60^\\circ$-$90^\\circ$ con hipotenusa $BT = 30\\text{ m}$ y $\\angle TBC = 60^\\circ$. El cateto menor (opuesto a $30^\\circ$) mide la mitad de la hipotenusa:\n\n$$BC = \\frac{30}{2} = 15\\text{ m}$$\n\nLa altura de la torre $CT$ es el cateto opuesto a $60^\\circ$, por lo tanto:\n\n$$CT = 15\\sqrt{3}\\text{ m}$$",
+  "hint": "Calcula los ángulos del triángulo formado por los puntos $A$, $B$ y la cima de la torre para descubrir que es isósceles; después usa el triángulo notable $30^\\circ$-$60^\\circ$-$90^\\circ$.",
+  "check": {
+    "answer": "15*sqrt(3)",
+    "options": [
+      "15",
+      "10*sqrt(3)",
+      "15*sqrt(2)",
+      "15*sqrt(3)"
+    ]
+  }
+}

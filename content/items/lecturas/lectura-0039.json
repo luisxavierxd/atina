@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0039",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-datos",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "passageId": "lectura-0039",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "Según el Texto A, ¿qué efecto tuvo la inauguración del ferrocarril de 1889 en el comercio de la región?",
+      "options": [
+        "Permitió enviar alimentos frescos y redujo el precio del traslado a menos de la mitad.",
+        "Triplicó el número de recuas que circulaban entre la villa de Encinalto y la costa.",
+        "Acortó el viaje hacia el puerto de Loma Alta a doce días durante la temporada seca.",
+        "Sustituyó por completo el comercio de café, sal y telas por el envío de grano."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el segundo párrafo señala que el precio del traslado cayó a menos de la mitad y que el tren permitió enviar fruta fresca y queso del valle.",
+        "Incorrecta: lo que se triplicó en los primeros cuatro años fue el volumen de grano enviado a la costa, no el número de recuas.",
+        "Incorrecta: doce días en época seca era lo que tardaban las recuas antes del tren; con el ferrocarril el recorrido duraba nueve horas.",
+        "Incorrecta: el texto indica que aumentó el envío de grano y se sumaron productos frescos, pero no afirma que desaparecieran el café, la sal o las telas."
+      ],
+      "solution": "El segundo párrafo del Texto A detalla que, tras la apertura del tren, el costo del traslado cayó a menos de la mitad y fue posible transportar fruta fresca y queso que antes se descomponían en el trayecto.",
+      "hint": "Revisa los datos numéricos y los productos mencionados en el segundo párrafo del Texto A."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "En el Texto A, la palabra «cubría» (línea 12) significa",
+      "options": [
+        "ocultaba.",
+        "protegía.",
+        "completaba.",
+        "financiaba."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: aunque «cubrir» puede significar tapar u ocultar, aquí se refiere a realizar un trayecto en cierto tiempo.",
+        "Incorrecta: el contexto no trata sobre resguardar la ruta, sino sobre la duración del viaje del convoy.",
+        "Correcta: en la expresión «cubría el mismo recorrido en apenas nueve horas», el verbo equivale a completar o realizar una distancia.",
+        "Incorrecta: aunque el pasaje habla de costos de transporte, en esa oración el sujeto es el convoy y el objeto es el recorrido, no un gasto."
+      ],
+      "solution": "El Texto A contrasta los días que tardaban las mulas con las nueve horas en que un convoy de carga realizaba o completaba el mismo trayecto.",
+      "hint": "Lee la oración completa donde aparece «cubría» y observa qué hace el convoy con el recorrido."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "En el Texto B, ¿con qué propósito menciona el autor a los pueblos altos (línea 27)?",
+      "options": [
+        "Para demostrar que las autoridades municipales carecían de fondos para ampliar la estación.",
+        "Para ejemplificar zonas de la sierra donde el tren no podía llegar por lo empinado del terreno.",
+        "Para señalar los únicos lugares donde los antiguos mesones del camino cerraron antes de 1895.",
+        "Para mostrar que los pobladores serranos se oponían a comerciar sus cosechas con la costa."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el autor explica que no hubo ramal por la inclinación de las pendientes, no por falta de recursos municipales.",
+        "Correcta: la mención ilustra concretamente las comunidades altas adonde la vía férrea no pudo extenderse debido a las pendientes.",
+        "Incorrecta: el cierre de mesones antes de 1895 se menciona en el Texto A, y no se restringe a esos dos pueblos.",
+        "Incorrecta: el mismo párrafo indica que las cosechas de la sierra sí bajaban a la estación para ser transportadas en tren."
+      ],
+      "solution": "En el primer párrafo del Texto B, Cuesta Blanca y Piedra Amarilla sirven como ejemplos concretos de comunidades serranas cuyas pendientes hacían imposible tender vías férreas.",
+      "hint": "Fíjate en la cláusula que sigue inmediatamente después de los nombres de esos dos pueblos en el Texto B."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "A partir del Texto B, ¿qué se puede inferir sobre un pequeño productor serrano que deseaba enviar poca mercancía?",
+      "options": [
+        "Pagaba una tarifa más baja en El Pedregal que los grandes comerciantes de grano.",
+        "Tuvo que esperar hasta la década de 1930 para vender su producción fuera de la sierra.",
+        "Prefería enviar su carga en recuas hasta la costa para no usar la estación ferroviaria.",
+        "No podía depender del servicio directo del tren para ese envío y requería a los arrieros."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: el texto no menciona descuentos especiales para productores pequeños en la estación; al contrario, indica que sus encargos no eran rentables para la empresa.",
+        "Incorrecta: en la década de 1930 llegaron los camiones, pero antes de esa fecha los productores sí movían sus productos mediante arrieros.",
+        "Incorrecta: el segundo párrafo señala que los arrieros abandonaron los viajes largos a la costa y trabajaron en circuitos cortos hacia la estación.",
+        "Correcta: dado que la compañía ferroviaria rechazaba los encargos pequeños por no llenar un vagón entero, quien enviaba poca carga necesitaba recurrir a los arrieros."
+      ],
+      "solution": "El Texto B explica que la compañía ferroviaria no aceptaba encargos pequeños por considerar poco rentable destinarles un vagón completo, por lo que los arrieros cubrían esa necesidad.",
+      "hint": "Busca en el segundo párrafo del Texto B cómo se repartían el trabajo el ferrocarril y los arrieros según el tamaño de la carga."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 28–29: «Sin mulas que bajaran las cosechas a la estación, el tren habría salido medio vacío.»",
+        "Líneas 33–34: «Así, el tren y la recua no fueron rivales absolutos, sino piezas complementarias de una misma red comercial.»",
+        "Líneas 35–37: «los arrieros resolvían el tramo más difícil y repartían encargos pequeños que la compañía ferroviaria rechazaba por considerar poco rentable asignarles un vagón entero.»",
+        "Líneas 39–41: «El arriero conocía a cada productor por su nombre, adelantaba dinero para semillas y traía noticias o cartas junto con la mercancía.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: esta cita muestra la importancia general de las mulas para abastecer al tren, pero no explica qué ocurría con los envíos pequeños.",
+        "Incorrecta: resume la complementariedad entre tren y recua, sin detallar por qué los envíos modestos quedaban fuera del servicio directo ferroviario.",
+        "Correcta: confirma directamente que la compañía del tren rechazaba los encargos pequeños por falta de rentabilidad y que los arrieros se encargaban de moverlos.",
+        "Incorrecta: describe los lazos personales, créditos y mensajes que sostenía el arriero, no las restricciones de la empresa ferroviaria frente a cargas pequeñas."
+      ],
+      "solution": "El fragmento del final del segundo párrafo del Texto B precisa que la compañía ferroviaria rechazaba los encargos pequeños al no resultar rentable asignarles un vagón entero, dejando esa tarea a los arrieros.",
+      "hint": "Elige la cita del Texto B que mencione explícitamente el tamaño de los encargos y la decisión de la compañía ferroviaria.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿En qué discrepan principalmente los argumentos del Texto A y del Texto B?",
+      "options": [
+        "El Texto A niega que el ferrocarril llegara en 1889, mientras que el Texto B sitúa su inauguración en ese año.",
+        "El Texto A sostiene que el tren desplazó casi de inmediato a la arriería, mientras que el Texto B afirma que esta se adaptó y convivió con él durante décadas.",
+        "El Texto A defiende la construcción de caminos de terracería en la sierra, mientras que el Texto B aboga por abrir ramales ferroviarios.",
+        "El Texto A atribuye el fin de las recuas a los camiones de 1930, mientras que el Texto B lo atribuye al cierre de los mesones antes de 1895."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: ambos textos coinciden en que el ferrocarril llegó a la región en 1889.",
+        "Correcta: el Texto A presenta el tren como el fin rápido y definitivo de la arriería, mientras que el Texto B argumenta que los arrieros ajustaron sus rutas y operaron junto al ferrocarril hasta los años treinta.",
+        "Incorrecta: ninguno de los textos formula propuestas sobre qué infraestructura debió construirse; ambos analizan hechos históricos.",
+        "Incorrecta: esta opción invierte y mezcla los argumentos de ambos pasajes."
+      ],
+      "solution": "Mientras el Texto A afirma que la arriería perdió su papel central casi de inmediato tras 1889, el Texto B rebate esa visión al mostrar que las recuas se reorientaron a rutas cortas y solo fueron desplazadas en la década de 1930.",
+      "hint": "Compara la conclusión del tercer párrafo del Texto A con la postura central que desarrolla todo el Texto B."
+    }
+  ]
+}

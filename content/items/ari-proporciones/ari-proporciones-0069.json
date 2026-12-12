@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una bodega, la razón entre las cajas de manzanas y las cajas de peras es de $3:5$. Después de recibir $20$ cajas de manzanas y vender $20$ cajas de peras, la razón pasa a ser de $7:5$. ¿Cuántas cajas de fruta había en total en la bodega al principio?",
+  "options": [
+    "$36$",
+    "$40$",
+    "$60$",
+    "$96$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Halla correctamente la constante $k = 12$, pero calcula únicamente las cajas iniciales de manzanas ($3 \\times 12 = 36$) en lugar del total.",
+    "Incorrecta. Compara directamente $3:5$ con $7:5$ suponiendo que ambas razones tienen la misma unidad, con lo que $7 - 3 = 4$ partes valdrían $20$ cajas ($1\\text{ parte} = 5$ y total $8 \\times 5 = 40$).",
+    "Incorrecta. Halla correctamente la constante $k = 12$, pero calcula únicamente las cajas iniciales de peras ($5 \\times 12 = 60$) en lugar del total.",
+    "Correcta. Al plantear $\\frac{3k + 20}{5k - 20} = \\frac{7}{5}$ se obtiene $k = 12$, de modo que el total inicial es $3k + 5k = 8(12) = 96$ cajas."
+  ],
+  "solution": "Representamos las cantidades iniciales usando una constante de proporcionalidad $k$:\n\n- Cajas iniciales de manzanas: $3k$\n- Cajas iniciales de peras: $5k$\n- Total inicial: $3k + 5k = 8k$\n\nTras recibir $20$ cajas de manzanas y vender $20$ cajas de peras, la nueva razón es $7:5$:\n\n$$\\frac{3k + 20}{5k - 20} = \\frac{7}{5}$$\n\nMultiplicamos en cruz y resolvemos para $k$:\n\n$$5(3k + 20) = 7(5k - 20)$$\n$$15k + 100 = 35k - 140$$\n$$100 + 140 = 35k - 15k$$\n$$240 = 20k \\implies k = 12$$\n\nPor lo tanto, el total de cajas al principio era:\n\n$$8k = 8(12) = 96$$\n\n*(Comprobación: al inicio había $36$ de manzanas y $60$ de peras; después hay $56$ y $40$, cuya razón es $\\frac{56}{40} = \\frac{7}{5}$.)*",
+  "hint": "Expresa las cajas iniciales como $3k$ y $5k$, plantea la proporción tras sumar $20$ a unas y restar $20$ a las otras, y recuerda que el total no cambia.",
+  "check": {
+    "answer": "96",
+    "options": [
+      "36",
+      "40",
+      "60",
+      "96"
+    ]
+  }
+}

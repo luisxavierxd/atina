@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Elige la opción que completa correctamente el enunciado según la norma culta: «Antes de firmar el contrato, la directora se cercioró ___ todas las cláusulas protegieran a los trabajadores».",
+  "options": [
+    "que",
+    "en que",
+    "a que",
+    "de que"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: suprimir la preposición «de» produce queísmo, un error frecuente por hipercorrección ante verbos que rigen esa preposición.",
+    "Incorrecta: el verbo «cerciorarse» no se construye con la preposición «en».",
+    "Incorrecta: el verbo «cerciorarse» no rige la preposición «a».",
+    "Correcta: «cerciorarse» exige un complemento de régimen introducido por la preposición «de» (cerciorarse de algo), que debe mantenerse ante la conjunción «que»."
+  ],
+  "solution": "El verbo pronominal «cerciorarse» rige la preposición «de» («cerciorarse de algo»). Cuando el complemento es una oración subordinada introducida por «que», la norma culta exige mantener la preposición («de que») para evitar el queísmo.",
+  "hint": "Sustituye toda la oración subordinada por el pronombre «eso» y observa qué preposición exige el verbo «cerciorarse»."
+}

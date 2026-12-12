@@ -1,0 +1,26 @@
+{
+  "id": "alg-cuadraticas-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Las ecuaciones cuadráticas $3x^2 - kx - 30 = 0$ y $3x^2 - 5x - 6k = 0$, donde $k$ es una constante real, tienen exactamente una solución en común. ¿Cuál es el valor de $k$?",
+  "answer": "13",
+  "accept": [],
+  "solution": "Sea $r$ la solución común a ambas ecuaciones. Entonces se cumplen simultáneamente:\n\n$$3r^2 - kr - 30 = 0$$\n$$3r^2 - 5r - 6k = 0$$\n\nRestamos la primera ecuación de la segunda para eliminar el término $3r^2$:\n\n$$(k - 5)r + (30 - 6k) = 0$$\n\nFactorizamos el factor común $(k - 5)$:\n\n$$(k - 5)r - 6(k - 5) = 0$$\n$$(k - 5)(r - 6) = 0$$\n\nAnalizamos las dos posibilidades:\n- Si $k = 5$, ambas ecuaciones se convierten en $3x^2 - 5x - 30 = 0$. Su discriminante es $\\Delta = (-5)^2 - 4(3)(-30) = 385 > 0$, por lo que tendrían dos soluciones distintas en común, contradiciendo que solo comparten una.\n- Por lo tanto, $k \\neq 5$ y necesariamente $r = 6$.\n\nSustituimos $r = 6$ en la primera ecuación:\n\n$$3(6)^2 - 6k - 30 = 0 \\implies 108 - 6k - 30 = 0 \\implies 6k = 78 \\implies k = 13$$\n\nVerificación: para $k = 13$, las ecuaciones son $(x - 6)(3x + 5) = 0$ y $(x - 6)(3x + 13) = 0$, cuya única solución en común es $x = 6$.",
+  "hint": "Llama $r$ a la solución común, sustitúyela en ambas ecuaciones y réstalas para eliminar $3r^2$; luego factoriza la expresión resultante y descarta el caso en que las dos ecuaciones sean idénticas.",
+  "check": {
+    "answer": "13"
+  }
+}

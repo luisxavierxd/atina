@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una cafetería de Xalapa se ofrece una bebida sorpresa eligiendo al azar e independientemente $1$ de $3$ tipos de café (americano, expreso o capuchino) y $1$ de $4$ tamaños (chico, mediano, grande o extra grande). ¿Cuál es la probabilidad de recibir una bebida que no sea expreso y que no sea de tamaño chico?",
+  "options": [
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{2}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Corresponde a la probabilidad de recibir un expreso de tamaño chico ($\\frac{1}{3} \\cdot \\frac{1}{4} = \\frac{1}{12}$).",
+    "Corresponde a la probabilidad de que no sea expreso pero sí sea de tamaño chico ($\\frac{2}{3} \\cdot \\frac{1}{4} = \\frac{1}{6}$).",
+    "Corresponde a la probabilidad de que sí sea expreso y no sea de tamaño chico ($\\frac{1}{3} \\cdot \\frac{3}{4} = \\frac{1}{4}$).",
+    "Correcta. Hay $2$ de $3$ tipos que no son expreso y $3$ de $4$ tamaños que no son chico; por independencia, $\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{1}{2}$."
+  ],
+  "solution": "Calculamos la probabilidad de cada condición por separado:\n- Que no sea expreso: quedan $2$ opciones de $3$, es decir, $\\frac{2}{3}$.\n- Que no sea tamaño chico: quedan $3$ opciones de $4$, es decir, $\\frac{3}{4}$.\n\nComo las elecciones son independientes, multiplicamos ambas probabilidades:\n$$P = \\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$$",
+  "hint": "Determina qué fracción de los tipos de café cumple la primera condición y qué fracción de los tamaños cumple la segunda; luego multiplica.",
+  "check": {
+    "answer": "Rational(1,2)",
+    "options": [
+      "Rational(1,12)",
+      "Rational(1,6)",
+      "Rational(1,4)",
+      "Rational(1,2)"
+    ]
+  }
+}

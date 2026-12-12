@@ -1,0 +1,43 @@
+{
+  "id": "geo-analitica-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano de una zona rural en Sonora, donde cada unidad representa $1\\text{ km}$, una carretera recta sigue la ecuación $x + y = 5$. Se instalará un puesto de auxilio en un punto $P$ sobre la carretera que quede a la misma distancia de dos poblados ubicados en $A(3, 2)$ y $B(7, 4)$. ¿A cuántos kilómetros del poblado $A$ quedará el puesto de auxilio?",
+  "options": [
+    "$\\sqrt{2}$",
+    "$3\\sqrt{2}$",
+    "$4\\sqrt{2}$",
+    "$5\\sqrt{2}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se obtiene al omitir el signo negativo de la pendiente perpendicular ($m = 2$ en lugar de $-2$), hallando la intersección $(4, 1)$ cuya distancia a $A$ es $\\sqrt{2}$.",
+    "Incorrecta. Surge de calcular el punto medio restando coordenadas ($M'(2, 1)$), lo que da la recta $2x + y = 5$, la intersección $(0, 5)$ y distancia a $A$ igual a $3\\sqrt{2}$.",
+    "Incorrecta. Cambia el signo de la pendiente de $AB$ sin invertirla ($m = -\\frac{1}{2}$), produciendo la recta $x + 2y = 11$, la intersección $(-1, 6)$ y distancia a $A$ igual a $4\\sqrt{2}$.",
+    "Correcta. La mediatriz de $AB$ es $2x + y = 13$; su intersección con $x + y = 5$ es $P(8, -3)$, y la distancia $PA$ es $\\sqrt{(8 - 3)^2 + (-3 - 2)^2} = \\sqrt{50} = 5\\sqrt{2}$."
+  ],
+  "solution": "El conjunto de puntos equidistantes de $A(3, 2)$ y $B(7, 4)$ es la mediatriz del segmento $AB$.\n\n1. Punto medio de $AB$:\n\n$$M = \\left(\\frac{3 + 7}{2}, \\frac{2 + 4}{2}\\right) = (5, 3)$$\n\n2. Pendiente de $AB$ y de su mediatriz:\n\n$$m_{AB} = \\frac{4 - 2}{7 - 3} = \\frac{2}{4} = \\frac{1}{2} \\implies m_{\\perp} = -2$$\n\n3. Ecuación de la mediatriz:\n\n$$y - 3 = -2(x - 5) \\implies y = -2x + 13 \\implies 2x + y = 13$$\n\n4. Intersecamos la mediatriz con la carretera $x + y = 5$. Restando ambas ecuaciones:\n\n$$(2x + y) - (x + y) = 13 - 5 \\implies x = 8$$\n\nSustituimos en $x + y = 5$: $y = 5 - 8 = -3$. Así, $P(8, -3)$.\n\n5. Calculamos la distancia de $P(8, -3)$ a $A(3, 2)$:\n\n$$PA = \\sqrt{(8 - 3)^2 + (-3 - 2)^2} = \\sqrt{5^2 + (-5)^2} = \\sqrt{50} = 5\\sqrt{2}$$\n\n(Se comprueba además que $PB = \\sqrt{(8 - 7)^2 + (-3 - 4)^2} = \\sqrt{1 + 49} = 5\\sqrt{2}$.)",
+  "hint": "Todo punto que equidista de $A$ y $B$ pertenece a la mediatriz del segmento $AB$; encuentra dónde corta esa recta a $x + y = 5$.",
+  "check": {
+    "answer": "5*sqrt(2)",
+    "options": [
+      "sqrt(2)",
+      "3*sqrt(2)",
+      "4*sqrt(2)",
+      "5*sqrt(2)"
+    ]
+  }
+}

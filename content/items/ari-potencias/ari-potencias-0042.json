@@ -1,0 +1,26 @@
+{
+  "id": "ari-potencias-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt[3]{125}$?",
+  "answer": "5",
+  "accept": [],
+  "solution": "Buscamos un número que elevado a la tercera potencia (multiplicado por sí mismo tres veces) dé $125$.\n\nProbamos con $5$:\n$$5^3 = 5 \\times 5 \\times 5 = 25 \\times 5 = 125$$\n\nPor lo tanto, $\\sqrt[3]{125} = 5$.",
+  "hint": "Busca un entero pequeño que al multiplicarse por sí mismo tres veces dé $125$.",
+  "check": {
+    "answer": "5"
+  }
+}

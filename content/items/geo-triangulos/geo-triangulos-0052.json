@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Los catetos de un triángulo rectángulo miden $3\\text{ cm}$ y $4\\text{ cm}$. ¿Cuál es la longitud de su hipotenusa?",
+  "options": [
+    "$5\\text{ cm}$",
+    "$7\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$25\\text{ cm}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Por el teorema de Pitágoras, $c = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5\\text{ cm}$.",
+    "Sumar directamente las longitudes de los catetos ($3 + 4 = 7$) en lugar de aplicar el teorema de Pitágoras.",
+    "Multiplicar las longitudes de los catetos ($3 \\times 4 = 12$).",
+    "Calcular $3^2 + 4^2 = 25$ y olvidar extraer la raíz cuadrada para obtener la hipotenusa."
+  ],
+  "solution": "Aplicamos el teorema de Pitágoras, $c^2 = a^2 + b^2$, donde $a = 3\\text{ cm}$ y $b = 4\\text{ cm}$:\n\n$$c^2 = 3^2 + 4^2 = 9 + 16 = 25$$\n\nExtraemos la raíz cuadrada:\n\n$$c = \\sqrt{25} = 5\\text{ cm}$$\n\nLa hipotenusa mide **$5\\text{ cm}$**.",
+  "hint": "Usa el teorema de Pitágoras ($c^2 = a^2 + b^2$) y no olvides sacar la raíz cuadrada al final.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "7",
+      "12",
+      "25"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-estadistica-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un laboratorio de agronomía en Colima se midió la altura de $10$ plantas de maíz y se obtuvo una media aritmética de $74\\text{ cm}$. Al retirar únicamente la planta más alta y la más baja para analizar el grupo central, la media de las $8$ plantas restantes resultó de $72\\text{ cm}$. Si el rango de las $10$ alturas originales era de $28\\text{ cm}$, ¿cuál era la altura, en centímetros, de la planta más alta?",
+  "options": [
+    "$82$",
+    "$88$",
+    "$96$",
+    "$110$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $82$ es el promedio de la planta más alta y la más baja ($\\frac{164}{2} = 82$), pero falta incorporar el dato del rango de $28\\text{ cm}$.",
+    "Incorrecta: $88$ surge de suponer erróneamente que la media original ($74$) está a la mitad entre los dos extremos y sumar la mitad del rango ($74 + \\frac{28}{2} = 88$).",
+    "Correcta: la suma de los dos extremos es $10(74) - 8(72) = 164$ y su diferencia es $28$; al resolver $M + m = 164$ y $M - m = 28$ se obtiene $M = \\frac{164 + 28}{2} = 96$.",
+    "Incorrecta: $110$ se obtiene al sumar el rango completo ($28$) al promedio de los extremos ($82 + 28 = 110$) en lugar de sumar únicamente la mitad del rango ($14$)."
+  ],
+  "solution": "Sean $M$ la altura de la planta más alta y $m$ la altura de la planta más baja.\n\n1. Calculamos la suma de las alturas de las $10$ plantas originales:\n$$10 \\times 74 = 740\\text{ cm}$$\n\n2. Calculamos la suma de las alturas de las $8$ plantas restantes:\n$$8 \\times 72 = 576\\text{ cm}$$\n\n3. La diferencia entre ambas sumas corresponde a la suma de las dos plantas retiradas ($M$ y $m$):\n$$M + m = 740 - 576 = 164$$\n\n4. El rango de las $10$ plantas originales nos da la diferencia entre $M$ y $m$:\n$$M - m = 28$$\n\n5. Sumamos ambas ecuaciones para hallar $M$:\n$$(M + m) + (M - m) = 164 + 28 \\implies 2M = 192 \\implies M = 96$$\n\n(Verificación: $m = 96 - 28 = 68$, y como $68 < 72 < 96$, es completamente consistente que las $8$ plantas intermedias promedien $72\\text{ cm}$.)\n\nPor lo tanto, la planta más alta medía $96\\text{ cm}$.",
+  "hint": "Encuentra primero cuánto suman juntas la planta más alta y la más baja usando las dos medias, y combina esa suma con el rango.",
+  "check": {
+    "answer": "96",
+    "options": [
+      "82",
+      "88",
+      "96",
+      "110"
+    ]
+  }
+}

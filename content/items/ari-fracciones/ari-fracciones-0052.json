@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de $0.3 \\times 0.5$?",
+  "options": [
+    "$0.015$",
+    "$0.15$",
+    "$0.8$",
+    "$1.5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: se recorrió el punto decimal tres lugares a la izquierda en lugar de dos.",
+    "Correcto: $3 \\times 5 = 15$ y, como entre los dos factores hay $2$ cifras decimales en total, el resultado es $0.15$.",
+    "Incorrecto: corresponde a sumar los números ($0.3 + 0.5 = 0.8$) en vez de multiplicarlos.",
+    "Incorrecto: se colocó solo una cifra decimal en el producto, omitiendo la segunda cifra decimal de los factores."
+  ],
+  "solution": "Primero se multiplican los números sin considerar el punto decimal:\n\n$$3 \\times 5 = 15$$\n\nDespués se cuenta el total de cifras decimales en los factores: $0.3$ tiene una y $0.5$ tiene una, es decir, $2$ cifras decimales en total. Al colocar el punto decimal dos lugares a la izquierda de $15$, se obtiene:\n\n$$0.3 \\times 0.5 = 0.15$$",
+  "hint": "Multiplica los números como si fueran enteros y cuenta cuántas cifras decimales tienen en total ambos factores.",
+  "check": {
+    "answer": "Rational(3,20)",
+    "options": [
+      "Rational(3,200)",
+      "Rational(3,20)",
+      "Rational(4,5)",
+      "Rational(3,2)"
+    ]
+  }
+}

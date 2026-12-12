@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un torneo de tiro con arco en Morelia, la probabilidad de que una competidora acierte en el centro del blanco en un disparo es de $\\frac{3}{8}$. ¿Cuál es la probabilidad de que no acierte en el centro en ese disparo?",
+  "options": [
+    "$\\frac{1}{8}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{5}{8}$",
+    "$\\frac{7}{8}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: proviene de considerar solo $1$ resultado desfavorable de $8$, en lugar de restar $\\frac{3}{8}$ a $1$.",
+    "Incorrecta: repite la probabilidad de acertar en el centro en vez de calcular la de su evento complementario.",
+    "Correcta: como no acertar es el evento complementario de acertar, su probabilidad es $1 - \\frac{3}{8} = \\frac{5}{8}$.",
+    "Incorrecta: resulta de restar $\\frac{1}{8}$ a $1$ en lugar de restar $\\frac{3}{8}$."
+  ],
+  "solution": "La suma de las probabilidades de un evento y su complemento es $1$. Por lo tanto:\n\n$$P(\\text{no acertar}) = 1 - P(\\text{acertar}) = 1 - \\frac{3}{8} = \\frac{8}{8} - \\frac{3}{8} = \\frac{5}{8}$$",
+  "hint": "Usa la regla del evento complementario: la probabilidad de que un evento no ocurra es $1$ menos la probabilidad de que ocurra.",
+  "check": {
+    "answer": "Rational(5,8)",
+    "options": [
+      "Rational(1,8)",
+      "Rational(3,8)",
+      "Rational(5,8)",
+      "Rational(7,8)"
+    ]
+  }
+}

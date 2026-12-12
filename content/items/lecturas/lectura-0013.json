@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q3: nota: Menor: la pregunta dice «cuarto párrafo», pero el pasaje de don Anselmo y las calles sin alumbrado y drenaje (líneas 28-36) es el cuarto bloque. Es correcto, pero conviene verificar que el formato de párrafos sea claro. | llm: q4: nota: Las líneas 32-35 citadas incluyen la frase de don Anselmo y la nota tachada sobre los patios compartidos, pero la mención de alumbrado y drenaje está en las líneas 35-36. La cita es adecuada como evidencia, aunque el rango podría ampliarse hasta la"
   },
   "passageId": "lectura-0013",
   "questions": [

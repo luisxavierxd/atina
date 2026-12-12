@@ -1,0 +1,29 @@
+{
+  "id": "ari-potencias-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $9^x \\cdot 27 = 3^{5x - 2}$, ¿cuál es el valor de $x$?",
+  "answer": "5/3",
+  "accept": [
+    "10/6",
+    "15/9"
+  ],
+  "solution": "1. Escribimos todas las bases como potencias de $3$, usando $9 = 3^2$ y $27 = 3^3$:\n$$(3^2)^x \\cdot 3^3 = 3^{5x - 2}$$\n\n2. Aplicamos potencia de una potencia y producto de potencias con igual base en el lado izquierdo:\n$$3^{2x} \\cdot 3^3 = 3^{5x - 2}$$\n$$3^{2x + 3} = 3^{5x - 2}$$\n\n3. Como las bases son iguales, igualamos los exponentes y despejamos $x$:\n$$2x + 3 = 5x - 2$$\n$$3 + 2 = 5x - 2x$$\n$$5 = 3x \\implies x = \\frac{5}{3}$$",
+  "hint": "Expresa $9$ y $27$ como potencias de $3$ para que ambos lados de la ecuación tengan la misma base y puedas igualar los exponentes.",
+  "check": {
+    "answer": "Rational(5,3)"
+  }
+}

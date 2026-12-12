@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0037",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un estudiante de bachillerato en Guadalajara necesita obtener un promedio exacto de $85$ puntos en $4$ exámenes parciales de Historia. Si en los primeros tres exámenes obtuvo $78$, $84$ y $90$ puntos, ¿cuál es la calificación exacta que debe obtener en el cuarto examen para lograr ese promedio?",
+  "answer": "88",
+  "accept": [],
+  "solution": "Para tener un promedio de $85$ puntos en $4$ exámenes, la suma total de las $4$ calificaciones debe ser:\n$$85 \\times 4 = 340$$\n\nLa suma de las primeras tres calificaciones es:\n$$78 + 84 + 90 = 252$$\n\nRestamos para encontrar la calificación faltante:\n$$340 - 252 = 88$$\n\nDebe obtener $88$ puntos en el cuarto examen.",
+  "hint": "Calcula primero cuál debe ser la suma total de las cuatro calificaciones para que su promedio sea $85$.",
+  "check": {
+    "answer": "88"
+  }
+}

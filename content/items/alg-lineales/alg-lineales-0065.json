@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el menor número entero $n$ que satisface la inecuación $2n - 6 > 10$?",
+  "options": [
+    "$3$",
+    "$8$",
+    "$9$",
+    "$17$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resulta de restar $6$ a $10$ en lugar de sumarlo ($2n > 4$, de donde $n > 2$ y el menor entero sería $3$).",
+    "Resulta de resolver $n > 8$ pero tomar el extremo $8$, sin notar que la desigualdad es estricta ($2(8) - 6 = 10$, que no es mayor que $10$).",
+    "Correcto. De $2n - 6 > 10$ se obtiene $2n > 16$ y $n > 8$, por lo que el menor entero que cumple la desigualdad es $9$.",
+    "Resulta de sumar $6$ para obtener $16$, pero olvidar dividir entre $2$ ($n > 16$, tomando el entero $17$)."
+  ],
+  "solution": "Sumamos $6$ en ambos lados de la inecuación:\n\n$$2n > 10 + 6$$\n\n$$2n > 16$$\n\nDividimos ambos lados entre $2$:\n\n$$n > 8$$\n\nComo la desigualdad es estricta, $n$ no puede ser $8$. El menor número entero mayor que $8$ es $9$.\n\nComprobación: $2(9) - 6 = 12 > 10$, mientras que $2(8) - 6 = 10$.",
+  "hint": "Despeja $n$ y recuerda que el símbolo $>$ excluye el valor extremo.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "3",
+      "8",
+      "9",
+      "17"
+    ]
+  }
+}

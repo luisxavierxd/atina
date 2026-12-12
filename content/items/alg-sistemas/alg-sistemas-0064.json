@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una papelería, un cuaderno cuesta el doble que un bolígrafo. Si Mariana compró $3$ cuadernos y $2$ bolígrafos y pagó $120$ pesos en total, ¿cuál es el precio, en pesos, de un cuaderno?",
+  "options": [
+    "$15$",
+    "$20$",
+    "$24$",
+    "$30$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este es el precio de un bolígrafo ($b = 15$); faltó multiplicarlo por $2$ para hallar el precio del cuaderno.",
+    "Este error surge al multiplicar $3 \\times 2 = 6$ y dividir $120 \\div 6 = 20$, olvidando sumar los $2$ bolígrafos.",
+    "Este valor se obtiene al dividir $120$ entre los $5$ artículos ($3 + 2$) como si todos costaran lo mismo.",
+    "Correcta: con $c = 2b$ y $3c + 2b = 120$ se llega a $8b = 120$, así que $b = 15$ y $c = 2(15) = 30$."
+  ],
+  "solution": "Sea $c$ el precio de un cuaderno y $b$ el precio de un bolígrafo. El enunciado se traduce en el sistema:\n\n$c = 2b$\n\n$3c + 2b = 120$\n\nSustituimos $c = 2b$ en la segunda ecuación:\n\n$3(2b) + 2b = 120$\n\n$6b + 2b = 120$\n\n$8b = 120$\n\n$b = \\frac{120}{8} = 15$\n\nComo un cuaderno cuesta el doble que un bolígrafo:\n\n$c = 2(15) = 30$\n\nComprobación: $3(30) + 2(15) = 90 + 30 = 120$ pesos.",
+  "hint": "Expresa el costo de los $3$ cuadernos en términos del precio de un bolígrafo y suma el costo de los $2$ bolígrafos.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "15",
+      "20",
+      "24",
+      "30"
+    ]
+  }
+}

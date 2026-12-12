@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para una función de teatro comunitario en Guanajuato se vendieron $41$ boletos en total, entre boletos de entrada general a $75$ pesos y boletos para estudiante a $50$ pesos. Si la recaudación total fue de $2500$ pesos, ¿cuántos boletos de entrada general se vendieron?",
+  "options": [
+    "$6$",
+    "$18$",
+    "$20$",
+    "$23$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Proviene de olvidar restar $x$ en los boletos de estudiante y plantear $75x + 50(41) = 2500$, lo que da $75x = 450$ y $x = 6$.",
+    "Correcta. Con $x$ boletos generales y $41 - x$ de estudiante, la ecuación $75x + 50(41 - x) = 2500$ da $25x = 450$, es decir, $x = 18$.",
+    "Incorrecta. Resulta de suponer que se vendió la misma cantidad de ambos tipos y resolver $75x + 50x = 2500$, lo que da $x = 20$.",
+    "Incorrecta. Corresponde a la cantidad de boletos para estudiante ($41 - 18 = 23$) en lugar de los boletos de entrada general."
+  ],
+  "solution": "Sea $x$ la cantidad de boletos de entrada general. Como se vendieron $41$ boletos en total, los boletos para estudiante son $41 - x$.\n\nLa recaudación total cumple:\n\n$$75x + 50(41 - x) = 2500$$\n\nDesarrollamos el paréntesis ($50 \\times 41 = 2050$):\n\n$$75x + 2050 - 50x = 2500$$\n$$25x = 2500 - 2050$$\n$$25x = 450$$\n$$x = \\frac{450}{25} = 18$$\n\nSe vendieron $18$ boletos de entrada general. Comprobación: $18(75) + 23(50) = 1350 + 1150 = 2500$.",
+  "hint": "Si llamas $x$ al número de boletos generales, los de estudiante serán $41 - x$; multiplica cada cantidad por su precio e iguala la suma a $2500$.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "6",
+      "18",
+      "20",
+      "23"
+    ]
+  }
+}

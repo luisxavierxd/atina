@@ -1,0 +1,26 @@
+{
+  "id": "alg-funciones-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una recta en el plano cartesiano tiene pendiente $m = \\frac{3}{4}$ y pasa por el punto $(8, 11)$. ¿Cuál es la ordenada al origen de esta recta?",
+  "answer": "5",
+  "accept": [],
+  "solution": "La ecuación de la recta en forma pendiente-ordenada al origen es $y = mx + b$, donde $m = \\frac{3}{4}$ y $b$ es la ordenada al origen:\n\n$$y = \\frac{3}{4}x + b$$\n\nSustituimos las coordenadas del punto $(8, 11)$:\n\n$$11 = \\frac{3}{4}(8) + b$$\n\n$$11 = 6 + b \\implies b = 11 - 6 = 5$$\n\nPor lo tanto, la ordenada al origen es $5$.",
+  "hint": "Usa la ecuación $y = mx + b$ con $m = \\frac{3}{4}$ y sustituye el punto conocido para despejar $b$.",
+  "check": {
+    "answer": "5"
+  }
+}

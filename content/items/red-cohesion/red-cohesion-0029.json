@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados.\n1. Por ello, los biólogos recomiendan conservar los humedales.\n2. Los humedales funcionan como filtros naturales del agua.\n3. Además, albergan a miles de especies de aves migratorias.\n4. Estos ecosistemas, sin embargo, han disminuido en las últimas décadas.",
   "options": [

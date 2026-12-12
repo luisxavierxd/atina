@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un recipiente con forma de prisma rectangular tiene una base interior de $12\\text{ cm}$ de largo por $9\\text{ cm}$ de ancho y contiene agua hasta una altura de $15\\text{ cm}$. Si se sumergen por completo $2$ cubos sólidos de acero de $6\\text{ cm}$ de arista cada uno sin que el agua se derrame, ¿qué altura alcanzará el nivel del agua, en centímetros?",
+  "options": [
+    "$4$",
+    "$19$",
+    "$21$",
+    "$27$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Corresponde únicamente al aumento en el nivel del agua ($432 \\div 108 = 4\\text{ cm}$), sin sumarlo a la altura inicial de $15\\text{ cm}$.",
+    "Correcto. Los $2$ cubos desplazan $2 \\times 6^3 = 432\\text{ cm}^3$ de agua; al dividir entre el área de la base ($12 \\times 9 = 108\\text{ cm}^2$), el nivel sube $4\\text{ cm}$ y alcanza $15 + 4 = 19\\text{ cm}$.",
+    "Incorrecto. Proviene de sumar directamente la arista de un cubo ($6\\text{ cm}$) a la altura inicial del agua ($15 + 6 = 21\\text{ cm}$).",
+    "Incorrecto. Resulta de sumar las aristas de ambos cubos ($12\\text{ cm}$) a la altura inicial ($15 + 12 = 27\\text{ cm}$)."
+  ],
+  "solution": "Al sumergir los cubos, el volumen de agua desplazado equivale al volumen total de los dos cubos:\n\n1. Volumen de los $2$ cubos:\n$$V_{\\text{cubos}} = 2 \\times 6^3 = 2 \\times 216 = 432\\text{ cm}^3$$\n\n2. Área de la base del recipiente:\n$$A_b = 12 \\times 9 = 108\\text{ cm}^2$$\n\n3. Incremento en la altura del agua ($\\Delta h$):\n$$\\Delta h = \\frac{V_{\\text{cubos}}}{A_b} = \\frac{432}{108} = 4\\text{ cm}$$\n\n4. Nueva altura del nivel del agua:\n$$h_{\\text{final}} = 15 + 4 = 19\\text{ cm}$$",
+  "hint": "El volumen que ocupan los dos cubos es igual al volumen del prisma de agua que se eleva sobre el nivel original.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "4",
+      "19",
+      "21",
+      "27"
+    ]
+  }
+}

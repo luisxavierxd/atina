@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un centro deportivo municipal de Chihuahua se registraron los puntajes de $15$ participantes en una prueba de tiro con arco mediante el siguiente diagrama de tallo y hojas (clave: $3 \\mid 1$ representa $31$ puntos):\n\n| Tallo | Hojas |\n| :---: | :--- |\n| $2$ | $5,\\; 8,\\; 9$ |\n| $3$ | $1,\\; 4,\\; 4,\\; 7,\\; 9$ |\n| $4$ | $0,\\; 2,\\; 5,\\; 6,\\; 8$ |\n| $5$ | $1,\\; 3$ |\n\nSi $M$ es la mediana y $R$ es el rango de los puntajes registrados, ¿cuál es el valor de $M - R$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Los $15$ puntajes ya están ordenados de menor a mayor en el diagrama:\n$$25, 28, 29, 31, 34, 34, 37, 39, 40, 42, 45, 46, 48, 51, 53$$\n\n1. **Mediana ($M$):** Como hay $15$ datos, la mediana ocupa la posición $\\frac{15 + 1}{2} = 8$. Contando desde el menor ($3$ datos en el tallo $2$ y $5$ en el tallo $3$), el octavo dato es $39$, así que $M = 39$.\n\n2. **Rango ($R$):** Es la diferencia entre el mayor y el menor puntaje:\n$$R = 53 - 25 = 28$$\n\n3. **Diferencia $M - R$:**\n$$M - R = 39 - 28 = 11$$\n\nEl valor de $M - R$ es **$11$**.",
+  "hint": "El diagrama ya muestra los $15$ puntajes en orden: busca el octavo dato para la mediana y resta el primero del último para el rango.",
+  "check": {
+    "answer": "11"
+  }
+}

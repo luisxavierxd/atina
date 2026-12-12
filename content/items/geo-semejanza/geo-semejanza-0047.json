@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Una cámara de vigilancia instalada en la fachada vertical de un edificio, a $14\\text{ m}$ sobre una calle horizontal, apunta a la parte más alta de un poste vertical ubicado a $20\\text{ m}$ de distancia horizontal de esa fachada. La línea de visión desde la cámara hasta la punta del poste forma un ángulo de depresión $\\theta$ con la horizontal, tal que $\\tan \\theta = \\frac{2}{5}$. ¿Cuál es la altura total del poste, en metros?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Trazamos una línea horizontal a la altura de la cámara ($14\\text{ m}$). El ángulo de depresión $\\theta$ se mide hacia abajo desde esa línea.\n\n1. Sea $d$ la diferencia vertical entre la cámara y la punta del poste. En el triángulo rectángulo formado, $d$ es el cateto opuesto a $\\theta$ y $20\\text{ m}$ es el cateto adyacente:\n$$\\tan \\theta = \\frac{d}{20} = \\frac{2}{5}$$\n2. Despejamos $d$:\n$$d = 20 \\cdot \\frac{2}{5} = 8\\text{ m}$$\n3. Como la punta del poste está $8\\text{ m}$ por debajo de la cámara, la altura total del poste es:\n$$14 - 8 = 6\\text{ m}$$",
+  "hint": "El ángulo de depresión indica que la punta del poste está más abajo que la cámara; calcula primero cuántos metros desciende la línea de visión y réstalos a $14\\text{ m}$.",
+  "check": {
+    "answer": "6"
+  }
+}

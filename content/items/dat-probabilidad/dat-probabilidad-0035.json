@@ -1,0 +1,32 @@
+{
+  "id": "dat-probabilidad-0035",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una ruleta de una feria escolar está dividida en $5$ sectores iguales numerados del $1$ al $5$. Si se gira una vez, ¿cuál es la probabilidad de que la flecha señale el número $3$? Escribe tu respuesta como fracción o decimal.",
+  "answer": "1/5",
+  "accept": [
+    "0.2",
+    ".2",
+    "0.20",
+    ".20",
+    "2/10"
+  ],
+  "solution": "La ruleta tiene $5$ resultados igualmente posibles ($1, 2, 3, 4, 5$) y solo $1$ resultado favorable (el número $3$).\\n\\nPor probabilidad clásica:\\n$$P(3) = \\frac{1}{5} = 0.2$$",
+  "hint": "Divide el número de sectores que tienen el número $3$ entre el total de sectores de la ruleta.",
+  "check": {
+    "answer": "Rational(1,5)"
+  }
+}

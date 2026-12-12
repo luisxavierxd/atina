@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$y = 4x + 3$\n\n$y = 15 - 2x$\n\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$6$",
+    "$11$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al igualar ambas expresiones para $y$ se obtiene $4x + 3 = 15 - 2x$, luego $6x = 12$ y $x = 2$.",
+    "Este error proviene de sumar $3$ en lugar de restarlo al trasponerlo: $6x = 15 + 3 = 18$, lo que da $x = 3$.",
+    "Este resultado se obtiene al restar $2x$ en lugar de sumarlo al trasponer $-2x$: $2x = 12$, de donde $x = 6$.",
+    "Este es el valor de $y$ ($4(2) + 3 = 11$), no el valor de $x$."
+  ],
+  "solution": "Como $y$ está despejada en ambas ecuaciones, aplicamos el método de igualación:\n\n$4x + 3 = 15 - 2x$\n\nAgrupamos los términos con $x$ a la izquierda y las constantes a la derecha:\n\n$4x + 2x = 15 - 3$\n\n$6x = 12$\n\n$x = \\frac{12}{6} = 2$\n\nComprobación: $y = 4(2) + 3 = 11$ y $y = 15 - 2(2) = 11$.",
+  "hint": "Iguala las dos expresiones que representan a $y$ y despeja $x$ cuidando los signos al cambiar términos de lado.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "11"
+    ]
+  }
+}

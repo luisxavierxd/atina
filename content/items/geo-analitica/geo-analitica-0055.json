@@ -1,0 +1,43 @@
+{
+  "id": "geo-analitica-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano, la recta que pasa por los puntos $A(-1, 5)$ y $B(5, k)$ es paralela a la recta $y = -\\frac{3}{2}x + 4$. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$-4$",
+    "$-1$",
+    "$9$",
+    "$14$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al igualar las pendientes se obtiene $\\frac{k - 5}{5 - (-1)} = -\\frac{3}{2}$, es decir, $\\frac{k - 5}{6} = -\\frac{3}{2}$, de donde $k - 5 = -9$ y $k = -4$.",
+    "Incorrecta. Se comete un error de signo en el denominador al calcular $5 - 1 = 4$ en vez de $5 - (-1) = 6$, resolviendo $\\frac{k - 5}{4} = -\\frac{3}{2} \\implies k = -1$.",
+    "Incorrecta. Usa la pendiente perpendicular $\\frac{2}{3}$ en lugar de la pendiente paralela $-\\frac{3}{2}$, resolviendo $\\frac{k - 5}{6} = \\frac{2}{3} \\implies k = 9$.",
+    "Incorrecta. Omite el signo negativo de la pendiente y resuelve $\\frac{k - 5}{6} = \\frac{3}{2}$, obteniendo $k = 14$."
+  ],
+  "solution": "Dos rectas paralelas tienen la misma pendiente. De la ecuación $y = -\\frac{3}{2}x + 4$, la pendiente es $m = -\\frac{3}{2}$.\n\nIgualamos la fórmula de la pendiente entre $A(-1, 5)$ y $B(5, k)$ a $-\\frac{3}{2}$:\n\n$$\\frac{k - 5}{5 - (-1)} = -\\frac{3}{2}$$\n\n$$\\frac{k - 5}{6} = -\\frac{3}{2}$$\n\nMultiplicamos ambos lados por $6$:\n\n$$k - 5 = -9 \\implies k = -9 + 5 = -4$$",
+  "hint": "Recuerda que las rectas paralelas comparten la misma pendiente; plantea la pendiente entre $A$ y $B$ e iguálala al coeficiente de $x$.",
+  "check": {
+    "answer": "-4",
+    "options": [
+      "-4",
+      "-1",
+      "9",
+      "14"
+    ]
+  }
+}

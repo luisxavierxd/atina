@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Con los dígitos $1,2,3,4,5$, sin repetir ninguno, ¿cuántos números impares de $3$ cifras se pueden formar?",
   "options": [

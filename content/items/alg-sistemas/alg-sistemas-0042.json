@@ -1,0 +1,26 @@
+{
+  "id": "alg-sistemas-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones:\n\n$2x + y = 23$\n$y = 5$\n\n¿Cuál es el valor de $x$?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Sustituimos $y = 5$ en la primera ecuación:\n\n$2x + 5 = 23$\n\nRestamos $5$ en ambos lados:\n\n$2x = 18$\n\nDividimos entre $2$:\n\n$x = 9$\n\nPor lo tanto, el valor de $x$ es $9$.",
+  "hint": "Sustituye $y = 5$ en la primera ecuación y luego despeja $x$.",
+  "check": {
+    "answer": "9"
+  }
+}

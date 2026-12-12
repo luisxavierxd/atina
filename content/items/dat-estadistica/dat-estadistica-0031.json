@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0031",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un equipo estudiantil de futbol en Toluca anotó las siguientes cantidades de goles en $7$ partidos de un torneo local:\n\n$$3,\\; 5,\\; 2,\\; 5,\\; 4,\\; 5,\\; 1$$\n\n¿Cuál es el valor de la moda del número de goles anotados por partido?",
+  "answer": "5",
+  "accept": [],
+  "solution": "La moda es el valor que aparece con mayor frecuencia en el conjunto de datos.\n\nContamos cuántas veces aparece cada número:\n- $1$: $1$ vez\n- $2$: $1$ vez\n- $3$: $1$ vez\n- $4$: $1$ vez\n- $5$: $3$ veces\n\nComo el $5$ es el dato que más se repite, la moda es $5$.",
+  "hint": "Identifica cuál es el número que aparece más veces en la lista.",
+  "check": {
+    "answer": "5"
+  }
+}

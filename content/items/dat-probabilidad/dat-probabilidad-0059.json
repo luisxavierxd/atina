@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Se tienen $16$ tarjetas numeradas del $1$ al $16$. Si se selecciona una tarjeta al azar, ¿cuál es la probabilidad de que el número obtenido no sea primo?",
+  "options": [
+    "$\\frac{3}{8}$",
+    "$\\frac{9}{16}$",
+    "$\\frac{5}{8}$",
+    "$\\frac{11}{16}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde a la probabilidad de que el número sí sea primo ($\\frac{6}{16} = \\frac{3}{8}$), en lugar del complemento pedido.",
+    "Incorrecta: proviene de considerar erróneamente al $1$ como número primo, contando $7$ primos y $9$ no primos.",
+    "Correcta: los números primos del $1$ al $16$ son $2, 3, 5, 7, 11$ y $13$ ($6$ en total), así que $10$ no son primos y la probabilidad es $\\frac{10}{16} = \\frac{5}{8}$.",
+    "Incorrecta: surge de omitir al $2$ como número primo por ser par, contando solo $5$ primos y $11$ no primos."
+  ],
+  "solution": "Los números primos entre $1$ y $16$ son $2, 3, 5, 7, 11$ y $13$ (recordando que $1$ no es primo y $2$ sí lo es). Hay $6$ números primos, por lo que la cantidad de números no primos es:\n\n$$16 - 6 = 10$$\n\nEntonces, la probabilidad buscada es:\n\n$$P(\\text{no primo}) = \\frac{10}{16} = \\frac{5}{8}$$",
+  "hint": "Haz la lista de los números primos del $1$ al $16$ con cuidado —recuerda si $1$ y $2$ son primos— y luego usa el complemento.",
+  "check": {
+    "answer": "Rational(5,8)",
+    "options": [
+      "Rational(3,8)",
+      "Rational(9,16)",
+      "Rational(5,8)",
+      "Rational(11,16)"
+    ]
+  }
+}

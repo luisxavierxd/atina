@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de óptica en León se aplica a unos lentes un recubrimiento de $6 \\times 10^{-7}\\text{ m}$ de grosor por capa. Si se colocan $50$ capas idénticas una sobre otra, ¿cuál es el grosor total, en metros, expresado en notación científica?",
+  "options": [
+    "$3 \\times 10^{-7}$",
+    "$3 \\times 10^{-6}$",
+    "$3 \\times 10^{-5}$",
+    "$3 \\times 10^{-4}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error de ajuste de exponente: al convertir $30 \\times 10^{-6}$ a notación científica se restó $1$ al exponente en lugar de sumar $1$.",
+    "Paso omitido: se obtuvo $30 \\times 10^{-6}$ y se eliminó el cero sin ajustar la potencia de $10$.",
+    "Correcta: $(6 \\times 10^{-7})(5 \\times 10^1) = 30 \\times 10^{-6} = (3 \\times 10^1) \\times 10^{-6} = 3 \\times 10^{-5}$.",
+    "Error de conversión: se escribió $50$ como $5 \\times 10^2$ en lugar de $5 \\times 10^1$, dando un exponente una unidad mayor."
+  ],
+  "solution": "Expresamos $50$ en notación científica como $5 \\times 10^1$ y multiplicamos por el grosor de cada capa:\n$$(6 \\times 10^{-7})(5 \\times 10^1) = (6 \\times 5) \\times 10^{-7 + 1} = 30 \\times 10^{-6}$$\nPara escribir el resultado en notación científica estándar, sustituimos $30 = 3 \\times 10^1$:\n$$(3 \\times 10^1) \\times 10^{-6} = 3 \\times 10^{1 - 6} = 3 \\times 10^{-5}\\text{ m}$$",
+  "hint": "Multiplica $6 \\times 10^{-7}$ por $5 \\times 10^1$ y recuerda ajustar el exponente al reescribir $30$ como $3 \\times 10^1$.",
+  "check": {
+    "answer": "Rational(3,100000)",
+    "options": [
+      "Rational(3,10000000)",
+      "Rational(3,1000000)",
+      "Rational(3,100000)",
+      "Rational(3,10000)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un triángulo rectángulo, el ángulo agudo $\\beta$ satisface que $\\cos \\beta = \\frac{12}{13}$. ¿Cuál es el valor de $\\tan \\beta$?",
+  "answer": "5/12",
+  "accept": [],
+  "solution": "1. Como $\\cos \\beta = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}} = \\frac{12}{13}$, podemos asignar $12$ al cateto adyacente y $13$ a la hipotenusa (o cualquier múltiplo positivo $12k$ y $13k$).\n2. Calculamos el cateto opuesto $a$ con el teorema de Pitágoras:\n$$a = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5$$\n3. Obtenemos la tangente de $\\beta$:\n$$\\tan \\beta = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}} = \\frac{5}{12}$$",
+  "hint": "Representa el cateto adyacente como $12$ y la hipotenusa como $13$, halla el cateto opuesto con el teorema de Pitágoras y calcula la tangente.",
+  "check": {
+    "answer": "Rational(5,12)"
+  }
+}

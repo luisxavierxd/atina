@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una recta transversal. Dos ángulos alternos internos miden $(3x + 14)^\\circ$ y $(5x - 10)^\\circ$. ¿Cuál es el valor de $x$?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Los ángulos alternos internos formados por dos rectas paralelas y una transversal son iguales, por lo que planteamos la ecuación:\n$$3x + 14 = 5x - 10$$\n\nDespejamos $x$:\n$$14 + 10 = 5x - 3x$$\n$$24 = 2x$$\n$$x = 12.$$\n\nComprobación: $3(12) + 14 = 50^\\circ$ y $5(12) - 10 = 50^\\circ$.",
+  "hint": "¿Qué relación de medida tienen dos ángulos alternos internos entre rectas paralelas? Plantea una ecuación con esa relación.",
+  "check": {
+    "answer": "12"
+  }
+}

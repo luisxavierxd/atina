@@ -1,0 +1,26 @@
+{
+  "id": "geo-analitica-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano de un malecón, donde cada unidad representa $1\\text{ metro}$, dos postes de alumbrado se ubican en los puntos $A(2, 5)$ y $B(9, 5)$. ¿Cuál es la distancia, en metros, entre los dos postes?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Usamos la fórmula de la distancia entre dos puntos $A(x_1, y_1)$ y $B(x_2, y_2)$:\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\nSustituimos $A(2, 5)$ y $B(9, 5)$:\n$$d = \\sqrt{(9 - 2)^2 + (5 - 5)^2} = \\sqrt{7^2 + 0^2} = \\sqrt{49} = 7$$\nTambién puede observarse directamente que ambos puntos tienen la misma ordenada ($y = 5$), por lo que la distancia es $|9 - 2| = 7$ metros.",
+  "hint": "Observa si los dos puntos comparten alguna coordenada; cuando están a la misma altura, la distancia es la diferencia positiva entre sus coordenadas en $x$.",
+  "check": {
+    "answer": "7"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$3x + 2y = 1$\n$x - 4y = 19$\n\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$-4$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al eliminar $y$ se halla $x = 3$; al sustituir en $3x + 2y = 1$ resulta $9 + 2y = 1$, por lo que $2y = -8$ y $y = -4$.",
+    "Incorrecta. Este valor corresponde a $x$ ($x = 3$) en lugar del valor de $y$ que pide la pregunta.",
+    "Incorrecta. Este resultado surge por un error de signo al despejar $y$ en $9 + 2y = 1$, escribiendo $2y = 9 - 1 = 8$ y obteniendo $y = 4$.",
+    "Incorrecta. Este valor se obtiene al sumar $9$ en lugar de restarlo en $9 + 2y = 1$, dando $2y = 10$ y $y = 5$."
+  ],
+  "solution": "Multiplicamos la primera ecuación por $2$ para igualar el coeficiente de $y$ con signos opuestos:\n\n$6x + 4y = 2$\n$x - 4y = 19$\n\nSumamos ambas ecuaciones:\n\n$7x = 21 \\implies x = 3$\n\nSustituimos $x = 3$ en la primera ecuación original:\n\n$3(3) + 2y = 1$\n$9 + 2y = 1$\n$2y = 1 - 9 = -8$\n$y = -4$\n\nComprobación: $3 - 4(-4) = 3 + 16 = 19$.",
+  "hint": "Multiplica la primera ecuación por $2$ para eliminar $y$ al sumarla con la segunda, y luego cuida los signos al despejar $y$.",
+  "check": {
+    "answer": "-4",
+    "options": [
+      "-4",
+      "3",
+      "4",
+      "5"
+    ]
+  }
+}

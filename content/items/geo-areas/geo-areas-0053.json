@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un salón de danza rectangular tiene un área de $72\\text{ m}^2$ y mide $8\\text{ m}$ de ancho. ¿Cuál es el perímetro del salón, en metros?",
+  "options": [
+    "$9$",
+    "$17$",
+    "$32$",
+    "$34$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Solo corresponde a la medida del largo ($72 \\div 8 = 9\\text{ m}$), sin haber calculado el perímetro.",
+    "Incorrecto. Resulta de sumar únicamente un largo y un ancho ($9 + 8 = 17\\text{ m}$), olvidando los otros dos lados del rectángulo.",
+    "Incorrecto. Proviene de multiplicar el ancho por $4$ ($4 \\times 8 = 32\\text{ m}$), suponiendo que el salón es cuadrado.",
+    "Correcto. El largo es $72 \\div 8 = 9\\text{ m}$, por lo que el perímetro es $2(9 + 8) = 34\\text{ m}$."
+  ],
+  "solution": "Primero encontramos el largo $L$ del rectángulo a partir del área $A = L \\times a$:\n\n$$L = \\frac{72}{8} = 9\\text{ m}$$\n\nLuego calculamos el perímetro sumando los cuatro lados:\n\n$$P = 2(L + a) = 2(9 + 8) = 2(17) = 34\\text{ m}$$",
+  "hint": "Usa el área y el ancho para determinar primero cuánto mide el largo del salón.",
+  "check": {
+    "answer": "34",
+    "options": [
+      "9",
+      "17",
+      "32",
+      "34"
+    ]
+  }
+}

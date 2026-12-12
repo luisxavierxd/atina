@@ -1,0 +1,31 @@
+{
+  "id": "dat-probabilidad-0037",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un concurso escolar hay $10$ sobres cerrados numerados del $1$ al $10$. Si se elige un sobre al azar, ¿cuál es la probabilidad de que tenga un número mayor que $7$? Escribe tu respuesta como fracción o decimal.",
+  "answer": "3/10",
+  "accept": [
+    "0.3",
+    ".3",
+    "0.30",
+    ".30"
+  ],
+  "solution": "Hay $10$ sobres en total. Los números mayores que $7$ son $8, 9$ y $10$, es decir, $3$ resultados favorables.\\n\\n$$P(\\text{mayor que } 7) = \\frac{3}{10} = 0.3$$",
+  "hint": "Cuenta cuáles números del $1$ al $10$ son estrictamente mayores que $7$ (sin incluir al $7$) y divide entre $10$.",
+  "check": {
+    "answer": "Rational(3,10)"
+  }
+}

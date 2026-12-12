@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una preparatoria hay $120$ estudiantes en el turno matutino y $80$ en el turno vespertino. Si el $60\\%$ del turno matutino y el $30\\%$ del turno vespertino participan en talleres deportivos, ¿qué porcentaje del total de estudiantes de la preparatoria participa en talleres deportivos?",
+  "options": [
+    "$42\\%$",
+    "$45\\%$",
+    "$48\\%$",
+    "$96\\%$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al intercambiar los porcentajes entre los turnos: $30\\%$ de $120$ es $36$ y $60\\%$ de $80$ es $48$, lo que daría $\\frac{84}{200} = 42\\%$.",
+    "Incorrecta. Resulta de promediar directamente los dos porcentajes ($\\frac{60\\% + 30\\%}{2} = 45\\%$) sin considerar que los turnos tienen distinto número de estudiantes.",
+    "Correcta. Participan $72$ estudiantes del turno matutino y $24$ del vespertino, es decir, $96$ de $200$ estudiantes en total, lo cual equivale al $48\\%$.",
+    "Incorrecta. Confunde la cantidad total de participantes ($96$ estudiantes) con el porcentaje respecto a los $200$ estudiantes."
+  ],
+  "solution": "Calculamos cuántos estudiantes participan en cada turno:\n\n- Turno matutino: $60\\%$ de $120 = 0.60 \\times 120 = 72$ estudiantes.\n- Turno vespertino: $30\\%$ de $80 = 0.30 \\times 80 = 24$ estudiantes.\n\nSumamos los participantes y el total de estudiantes:\n\n$$\\text{Participantes} = 72 + 24 = 96$$\n$$\\text{Total de estudiantes} = 120 + 80 = 200$$\n\nFinalmente, expresamos la razón como porcentaje:\n\n$$\\frac{96}{200} \\times 100\\% = \\frac{48}{100} \\times 100\\% = 48\\%$$\n\nPor lo tanto, participa el **$48\\%$** del total de estudiantes.",
+  "hint": "No promedies los porcentajes directamente porque los turnos tienen distinto tamaño; calcula cuántos estudiantes participan en cada turno.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "42",
+      "45",
+      "48",
+      "96"
+    ]
+  }
+}

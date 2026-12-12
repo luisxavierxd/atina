@@ -1,0 +1,45 @@
+{
+  "id": "alg-expresiones-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $2c^3 - 32c$?",
+  "options": [
+    "$2(c - 4)(c + 4)$",
+    "$2c(c - 4)^2$",
+    "$2c(c - 4)(c + 4)$",
+    "$2c(c - 8)(c + 8)$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se omitió extraer el factor común $c$; al desarrollar se obtiene $2c^2 - 32$ en lugar de $2c^3 - 32c$.",
+    "Incorrecta. Se confundió la diferencia de cuadrados $c^2 - 16$ con el cuadrado de una diferencia $(c - 4)^2 = c^2 - 8c + 16$.",
+    "Correcta. Primero se extrae el factor común $2c$ para obtener $2c(c^2 - 16)$ y después se factoriza la diferencia de cuadrados como $2c(c - 4)(c + 4)$.",
+    "Incorrecta. Al factorizar $c^2 - 16$ se dividió $16$ entre $2$ en vez de calcular su raíz cuadrada $\\sqrt{16} = 4$."
+  ],
+  "solution": "Primero extraemos el máximo factor común de ambos términos, que es $2c$:\n\n$$2c^3 - 32c = 2c(c^2 - 16)$$\n\nEl factor $c^2 - 16$ es una diferencia de cuadrados ($c^2 - 4^2$), por lo que se factoriza como $(c - 4)(c + 4)$. Así, la factorización completa es:\n\n$$2c^3 - 32c = 2c(c - 4)(c + 4)$$",
+  "hint": "Comienza sacando el máximo factor común numérico y literal; luego revisa si lo que queda dentro del paréntesis es una diferencia de cuadrados.",
+  "check": {
+    "answer": "2*c*(c - 4)*(c + 4)",
+    "options": [
+      "2*(c - 4)*(c + 4)",
+      "2*c*(c - 4)**2",
+      "2*c*(c - 4)*(c + 4)",
+      "2*c*(c - 8)*(c + 8)"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'c' en '2*c*(c - 4)*(c + 4)'"
+  ]
+}

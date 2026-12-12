@@ -1,0 +1,26 @@
+{
+  "id": "ari-potencias-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de electrónica en Guadalajara se corta una lámina cuadrada de silicio con un área de $8.1 \\times 10^{-5}$ metros cuadrados. ¿Cuál es la longitud de cada lado de la lámina en milímetros? (Considera que $1$ metro equivale a $10^3$ milímetros.)",
+  "answer": "9",
+  "accept": [],
+  "solution": "1. Para extraer la raíz cuadrada de manera directa, reescribimos el área con un exponente par:\n$$8.1 \\times 10^{-5} = 81 \\times 10^{-1} \\times 10^{-5} = 81 \\times 10^{-6}\\text{ m}^2$$\n\n2. El lado del cuadrado es la raíz cuadrada del área:\n$$L = \\sqrt{81 \\times 10^{-6}} = \\sqrt{81} \\cdot \\sqrt{10^{-6}} = 9 \\times 10^{-3}\\text{ metros}$$\n\n3. Convertimos de metros a milímetros multiplicando por $10^3$:\n$$L = (9 \\times 10^{-3}) \\times 10^3 = 9 \\times 10^0 = 9\\text{ milímetros}$$",
+  "hint": "Reescribe $8.1 \\times 10^{-5}$ de modo que el exponente de $10$ sea par antes de sacar la raíz cuadrada, y luego convierte el resultado de metros a milímetros.",
+  "check": {
+    "answer": "9"
+  }
+}

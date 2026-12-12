@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un dron de topografía se mantiene suspendido a $12\\text{ m}$ de altura sobre una avenida plana y recta. Desde el dron se observan dos postes de luz ubicados sobre la misma línea de la avenida, pero en lados opuestos respecto al punto directamente debajo del dron: uno con un ángulo de depresión de $45^\\circ$ y el otro con un ángulo de depresión de $30^\\circ$. ¿Cuál es la distancia entre los dos postes?",
+  "options": [
+    "$12(\\sqrt{3} - 1)\\text{ m}$",
+    "$(12 + 4\\sqrt{3})\\text{ m}$",
+    "$12\\sqrt{3}\\text{ m}$",
+    "$12(\\sqrt{3} + 1)\\text{ m}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Este valor resulta de restar las distancias horizontales ($12\\sqrt{3} - 12$), lo cual correspondería a postes ubicados del mismo lado del dron, no en lados opuestos.",
+    "Incorrecto. Este valor proviene de calcular $12\\tan 30^\\circ = 4\\sqrt{3}$ en vez de $\\frac{12}{\\tan 30^\\circ} = 12\\sqrt{3}$ al medir equivocadamente el ángulo de depresión desde la vertical.",
+    "Incorrecto. Este resultado corresponde únicamente a la distancia horizontal entre el punto bajo el dron y el poste visto a $30^\\circ$, olvidando sumar los $12\\text{ m}$ hacia el otro poste.",
+    "Correcto. Las distancias horizontales desde el punto bajo el dron a cada poste son $\\frac{12}{\\tan 45^\\circ} = 12\\text{ m}$ y $\\frac{12}{\\tan 30^\\circ} = 12\\sqrt{3}\\text{ m}$; al estar en lados opuestos, se suman y dan $12(\\sqrt{3} + 1)\\text{ m}$."
+  ],
+  "solution": "El ángulo de depresión se mide desde la línea horizontal que pasa por el dron hacia abajo. Por ángulos alternos internos con la avenida horizontal, los ángulos de elevación desde los postes hacia el dron son también de $45^\\circ$ y $30^\\circ$.\n\nSe forman dos triángulos rectángulos que comparten el cateto vertical de $12\\text{ m}$. Calculamos cada distancia horizontal respecto al punto directamente debajo del dron:\n\n- Para el poste visto a $45^\\circ$:\n$$\\tan 45^\\circ = \\frac{12}{d_1} \\implies d_1 = \\frac{12}{1} = 12\\text{ m}$$\n\n- Para el poste visto a $30^\\circ$:\n$$\\tan 30^\\circ = \\frac{12}{d_2} \\implies \\frac{1}{\\sqrt{3}} = \\frac{12}{d_2} \\implies d_2 = 12\\sqrt{3}\\text{ m}$$\n\nComo los postes están en lados opuestos sobre la misma recta, la distancia entre ellos es la suma:\n\n$$d_1 + d_2 = 12 + 12\\sqrt{3} = 12(\\sqrt{3} + 1)\\text{ m}$$",
+  "hint": "Recuerda que un ángulo de depresión se mide desde la horizontal; usa la tangente en cada triángulo rectángulo y verifica si las distancias horizontales deben sumarse o restarse.",
+  "check": {
+    "answer": "12*(sqrt(3) + 1)",
+    "options": [
+      "12*(sqrt(3) - 1)",
+      "12 + 4*sqrt(3)",
+      "12*sqrt(3)",
+      "12*(sqrt(3) + 1)"
+    ]
+  }
+}

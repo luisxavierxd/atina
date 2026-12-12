@@ -1,0 +1,26 @@
+{
+  "id": "geo-areas-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En la vitrina de una relojería en Pachuca se colocan dos discos metálicos circulares de $36\\text{ cm}$ y $9\\text{ cm}$ de radio, apoyados verticalmente sobre una misma repisa horizontal y tocándose exteriormente por sus bordes. En el espacio que queda entre ambos discos y la repisa se coloca un tercer disco circular más pequeño, tangente a la repisa y a los otros dos discos. Si el área de este tercer disco se expresa como $k\\pi\\text{ cm}^2$, ¿cuál es el valor de $k$?",
+  "answer": "16",
+  "accept": [],
+  "solution": "Cuando dos círculos de radios $R_1$ y $R_2$ son tangentes exteriormente y descansan sobre una misma recta horizontal, la distancia horizontal $d$ entre sus puntos de contacto con la recta forma un triángulo rectángulo con la línea que une sus centros (hipotenusa $R_1 + R_2$) y la diferencia de alturas de los centros ($|R_1 - R_2|$):\n$$d = \\sqrt{(R_1 + R_2)^2 - (R_1 - R_2)^2} = \\sqrt{4R_1 R_2} = 2\\sqrt{R_1 R_2}$$\n\nPara los dos discos mayores ($R_1 = 36$ y $R_2 = 9$), la distancia horizontal entre sus puntos de contacto con la repisa es:\n$$d_{12} = 2\\sqrt{36 \\cdot 9} = 2 \\cdot 6 \\cdot 3 = 36\\text{ cm}$$\n\nSea $r$ el radio del tercer disco. Como su punto de contacto con la repisa está entre los puntos de contacto de los dos discos mayores, la suma de las distancias horizontales hacia cada disco grande equivale a $d_{12}$:\n$$2\\sqrt{36r} + 2\\sqrt{9r} = 36$$\n$$12\\sqrt{r} + 6\\sqrt{r} = 36 \\Rightarrow 18\\sqrt{r} = 36 \\Rightarrow \\sqrt{r} = 2 \\Rightarrow r = 4\\text{ cm}$$\n\nEl área del tercer disco es:\n$$A = \\pi r^2 = \\pi(4)^2 = 16\\pi\\text{ cm}^2$$\n\nPor lo tanto, el valor de $k$ es $16$.",
+  "hint": "Usa el teorema de Pitágoras para expresar la distancia horizontal entre los puntos de apoyo de dos círculos tangentes de radios $R_1$ y $R_2$ sobre una misma recta, y suma las dos distancias del disco pequeño.",
+  "check": {
+    "answer": "16"
+  }
+}

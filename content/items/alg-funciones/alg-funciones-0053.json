@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la pendiente de la recta definida por la ecuación $6x + 3y = 15$?",
+  "options": [
+    "$-2$",
+    "$2$",
+    "$5$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al despejar $y$ se obtiene $3y = -6x + 15$, luego $y = -2x + 5$, cuya pendiente es el coeficiente de $x$, es decir, $-2$.",
+    "Se obtiene al pasar $6x$ al otro lado sin cambiar su signo ($3y = 6x + 15$, dando $m = 2$).",
+    "Corresponde a la ordenada al origen ($\\frac{15}{3} = 5$), no a la pendiente de la recta.",
+    "Se obtiene al tomar el coeficiente de $x$ directamente sin despejar $y$."
+  ],
+  "solution": "Escribimos la ecuación en la forma pendiente-ordenada $y = mx + b$ despejando $y$:\n$$6x + 3y = 15$$\n$$3y = -6x + 15$$\nDividimos toda la ecuación entre $3$:\n$$y = -2x + 5$$\nLa pendiente es el coeficiente de $x$, por lo tanto $m = -2$.",
+  "hint": "Despeja $y$ para expresar la recta en la forma $y = mx + b$ e identifica el valor de $m$.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-2",
+      "2",
+      "5",
+      "6"
+    ]
+  }
+}

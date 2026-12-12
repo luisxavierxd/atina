@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0041",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un polígono convexo tiene $9$ vértices. Si una diagonal es un segmento que une dos vértices no consecutivos, ¿cuántas diagonales tiene en total este polígono?",
+  "options": [
+    "$27$",
+    "$36$",
+    "$54$",
+    "$72$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: hay $\\binom{9}{2} = 36$ segmentos entre pares de vértices; al restar los $9$ lados del polígono quedan $36 - 9 = 27$ diagonales.",
+    "Se obtiene al calcular $\\binom{9}{2} = 36$, que cuenta todos los pares de vértices sin restar los $9$ lados del polígono.",
+    "Se obtiene al multiplicar $9 \\times 6 = 54$, contando las $6$ diagonales desde cada vértice sin dividir entre $2$ para evitar contar cada diagonal dos veces.",
+    "Se obtiene al calcular $9 \\times 8 = 72$, olvidando tanto excluir los lados como dividir entre $2$."
+  ],
+  "solution": "Cada par de vértices determina un segmento (lado o diagonal). El número total de pares de vértices es:\n$$\\binom{9}{2} = \\frac{9 \\times 8}{2} = 36$$\n\nDe estos $36$ segmentos, exactamente $9$ corresponden a los lados del polígono (que unen vértices consecutivos). Por lo tanto, el número de diagonales es:\n$$36 - 9 = 27$$\n\nTambién se puede verificar notando que desde cada uno de los $9$ vértices salen $9 - 3 = 6$ diagonales, y al dividir entre $2$ para no contar cada segmento dos veces resulta $\\frac{9 \\times 6}{2} = 27$.",
+  "hint": "Cuenta primero todos los segmentos posibles al unir pares de vértices y luego resta los segmentos que son lados del polígono.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "27",
+      "36",
+      "54",
+      "72"
+    ]
+  }
+}

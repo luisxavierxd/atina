@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0029",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "segmentId": "segmento-0029",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué enunciado debe eliminarse porque repite información ya presentada en el texto sin aportar datos nuevos?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecto. Aunque el enunciado (2) alude a la ausencia de veneno, introduce una idea nueva: las abejas emplean estrategias eficaces para defender su nido.",
+        "Incorrecto. El enunciado (4) aporta información necesaria sobre el motivo por el cual se mantiene la crianza tradicional de estas abejas.",
+        "Correcto. El enunciado (5) solo parafrasea lo ya dicho en (1) sobre la carencia de aguijón funcional para defender la colmena, además de romper la transición entre (4) y (6).",
+        "Incorrecto. El enunciado (6) introduce la función polinizadora de los meliponinos, indispensable para sustentar los enunciados (7) y (8)."
+      ],
+      "solution": "Eliminar el enunciado (5) depura el párrafo porque suprime una redundancia directa con el enunciado (1) y restablece el enlace lógico entre la producción de miel (4) y el papel ecológico de estas abejas (6).",
+      "hint": "Compara cada enunciado con el inicio del texto para identificar cuál reformula una idea ya establecida sin añadir información nueva.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál de las siguientes opciones particulariza adecuadamente la idea expresada en el enunciado (2)?",
+      "options": [
+        "(2): A pesar de esa desventaja aparente, dichos insectos protegen su nido recurriendo a diversos mecanismos biológicos altamente desarrollados para defenderse.",
+        "(2): A pesar de esa desventaja aparente, dichos insectos protegen su nido mordiendo a los intrusos con sus mandíbulas y empleando resinas vegetales pegajosas.",
+        "(2): A pesar de esa desventaja aparente, dichos insectos construyen panales horizontales de cera oscura donde almacenan polen fermentado durante todo el año.",
+        "(2): A pesar de esa desventaja aparente, dichos insectos protegen su nido inyectando pequeñas dosis de veneno con un aguijón oculto en el abdomen."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecto. Sustituye «estrategias eficaces» por «diversos mecanismos biológicos altamente desarrollados», una expresión igual de abstracta que no concreta ni ejemplifica.",
+        "Correcto. Concreta las «estrategias eficaces» con dos mecanismos reales y precisos —morder con las mandíbulas y usar resinas pegajosas— sin contradecir el resto del párrafo.",
+        "Incorrecto. Aunque aporta detalles concretos, cambia el foco hacia la arquitectura del panal y el almacenamiento de polen, dejando fuera la defensa del nido.",
+        "Incorrecto. Contradice directamente el enunciado (1), que establece que los meliponinos carecen de un aguijón funcional."
+      ],
+      "solution": "La opción correcta aplica la particularización al reemplazar la frase general «estrategias eficaces» por dos conductas defensivas específicas y coherentes con la ausencia de aguijón mencionada en (1).",
+      "hint": "Busca la opción que sustituya la expresión general «estrategias eficaces» por ejemplos concretos de defensa sin contradecir el enunciado (1).",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Cuál de las siguientes opciones integra mejor los enunciados (3) y (4) respetando la relación lógica entre sus ideas?",
+      "options": [
+        "(3) y (4): Debido a que sus colmenas producen mucha menos miel al año que las de la abeja europea, su crianza tradicional persiste en varias comunidades rurales por el valor medicinal de este producto.",
+        "(3) y (4): Sus colmenas producen mucha menos miel al año que las de la abeja europea; por consiguiente, su crianza tradicional persiste en varias comunidades rurales por el valor medicinal de este producto.",
+        "(3) y (4): Sus colmenas producen mucha menos miel al año que las de la abeja europea, aunque su crianza tradicional persiste en varias comunidades rurales a pesar del valor medicinal de este producto.",
+        "(3) y (4): Aunque sus colmenas producen mucha menos miel al año que las de la abeja europea, su crianza tradicional persiste en varias comunidades rurales por el valor medicinal de este producto."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecto. El conector causal «Debido a que» altera el sentido, pues sugiere que producir menos miel es la causa de que la crianza persista.",
+        "Incorrecto. El conector consecutivo «por consiguiente» presenta la vigencia de la crianza como resultado lógico de una baja producción de miel, lo cual contradice la relación original.",
+        "Incorrecto. Cambia el valor causal de «por el valor medicinal» por el concesivo «a pesar del valor medicinal», distorsionando la razón por la que continúa la crianza.",
+        "Correcto. El conector concesivo «Aunque» articula con precisión el contraste entre la menor producción de miel y la permanencia de la crianza gracias al valor medicinal del producto."
+      ],
+      "solution": "Unir (3) y (4) con el conector concesivo «Aunque» elimina la fragmentación entre dos oraciones breves y hace explícito que la menor cantidad de miel no impide la continuidad de su crianza tradicional.",
+      "hint": "Analiza si la menor producción de miel es causa, consecuencia o un obstáculo que se supera frente a la permanencia de la crianza tradicional.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál de las siguientes opciones sustituye la enumeración del enunciado (7) por una expresión general que conserva con precisión el sentido del texto?",
+      "options": [
+        "(7): Al recolectar polen y néctar, aseguran la fructificación de diversos cultivos agrícolas en distintas regiones.",
+        "(7): Al recolectar polen y néctar, aseguran la fructificación de múltiples árboles frutales nativos en distintas regiones.",
+        "(7): Al recolectar polen y néctar, aseguran la fructificación de casi toda la flora silvestre en distintas regiones.",
+        "(7): Al recolectar polen y néctar, aseguran la fructificación de numerosas hortalizas de ciclo corto en distintas regiones."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto. La expresión «diversos cultivos agrícolas» engloba con exactitud todas las especies enumeradas —tanto herbáceas como arbóreas— sin exagerar su alcance y mantiene el vínculo con el enunciado (8).",
+        "Incorrecto. Deja fuera plantas herbáceas como la calabaza, el chile y el jitomate, además de que el café no es un árbol frutal nativo de México.",
+        "Incorrecto. Sobregeneraliza al afirmar «casi toda» y cambia plantas cultivadas por «flora silvestre», alterando el sentido original.",
+        "Incorrecto. Solo abarca una parte de la lista y excluye especies perennes o arbóreas mencionadas, como el café, el achiote y el aguacate."
+      ],
+      "solution": "Sustituir la lista de seis especies por «diversos cultivos agrícolas» sintetiza la información mediante un hiperónimo exacto que incluye todos los casos citados sin distorsionar ni exagerar el alcance de la afirmación.",
+      "hint": "Verifica que la expresión elegida incluya a las seis plantas mencionadas en (7) sin dejar fuera ningún tipo ni exagerar el alcance de la afirmación.",
+      "operation": "generalización"
+    }
+  ]
+}

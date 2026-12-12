@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Sea $f(x) = mx + b$ una función lineal cuya gráfica tiene pendiente positiva. Si se cumple que $f(f(x)) = 4x + 12$ para todo número real $x$, ¿cuál es el valor de $f(3)$?",
+  "options": [
+    "$-18$",
+    "$10$",
+    "$12$",
+    "$18$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se obtiene al elegir la pendiente negativa $m = -2$ (ignorando que es positiva), lo que lleva a $b = -12$ y $f(3) = -2(3) - 12 = -18$.",
+    "Correcta. Como $f(f(x)) = m^2 x + b(m + 1) = 4x + 12$ y $m > 0$, se obtiene $m = 2$ y $3b = 12$, es decir, $b = 4$; así $f(3) = 2(3) + 4 = 10$.",
+    "Se obtiene al plantear $2b = 12$ (olvidando multiplicar $b$ por $m$ al componer), lo que da $b = 6$ y $f(3) = 2(3) + 6 = 12$.",
+    "Se obtiene al tomar $b = 12$ directamente del término independiente de $4x + 12$, calculando $f(3) = 2(3) + 12 = 18$."
+  ],
+  "solution": "1. Calculamos $f(f(x))$ sustituyendo $x$ por $mx + b$:\n$$f(f(x)) = m(mx + b) + b = m^2 x + mb + b = m^2 x + b(m + 1)$$\n\n2. Igualamos los coeficientes con $4x + 12$:\n- $m^2 = 4$. Como la pendiente es positiva ($m > 0$), resulta $m = 2$.\n- $b(m + 1) = 12 \\Rightarrow b(2 + 1) = 12 \\Rightarrow 3b = 12 \\Rightarrow b = 4$.\n\n3. Por lo tanto, $f(x) = 2x + 4$, y al evaluar en $x = 3$:\n$$f(3) = 2(3) + 4 = 10$$",
+  "hint": "Evalúa $f(mx + b)$ para obtener una expresión lineal en $x$, iguala sus coeficientes con $4x + 12$ y recuerda que $m > 0$.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "-18",
+      "10",
+      "12",
+      "18"
+    ]
+  }
+}

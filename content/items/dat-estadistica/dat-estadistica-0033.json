@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0033",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una biblioteca municipal de Mérida se registró el número de libros prestados diariamente durante $7$ días:\n\n$$14,\\; 9,\\; 18,\\; 12,\\; 21,\\; 15,\\; 10$$\n\n¿Cuál es el valor de la mediana de libros prestados por día?",
+  "answer": "14",
+  "accept": [],
+  "solution": "Para hallar la mediana, primero ordenamos los $7$ datos de menor a mayor:\n\n$$9,\\; 10,\\; 12,\\; 14,\\; 15,\\; 18,\\; 21$$\n\nComo hay $7$ datos (un número impar), la mediana es el valor ubicado exactamente en la cuarta posición:\n$$\\text{Mediana} = 14$$",
+  "hint": "Primero ordena los siete números de menor a mayor y ubica el que queda exactamente en el centro.",
+  "check": {
+    "answer": "14"
+  }
+}

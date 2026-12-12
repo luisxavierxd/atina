@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una panadería de Puebla, el costo de elaborar una charola de conchas es $(4n + 15)$ pesos y el de una charola de bolillos es $(2n - 7)$ pesos, con $n > 4$. ¿Cuál expresión representa cuántos pesos más cuesta elaborar la charola de conchas que la de bolillos?",
+  "options": [
+    "$2n + 22$",
+    "$2n + 8$",
+    "$6n + 8$",
+    "$6n + 22$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al restar los costos se obtiene $(4n + 15) - (2n - 7) = 4n + 15 - 2n + 7 = 2n + 22$.",
+    "Incorrecta. Se olvidó cambiar el signo de $-7$ al eliminar el paréntesis precedido por el signo menos, calculando $15 - 7 = 8$.",
+    "Incorrecta. Se sumaron ambos costos en lugar de restarlos: $(4n + 15) + (2n - 7) = 6n + 8$.",
+    "Incorrecta. Se sumaron los términos $4n$ y $2n$ en lugar de restarlos, aunque sí se cambió el signo de $-7$."
+  ],
+  "solution": "Para hallar cuántos pesos más cuesta la charola de conchas que la de bolillos, restamos el segundo costo al primero:\n\n$$(4n + 15) - (2n - 7)$$\n\n1. Distribuimos el signo negativo en el segundo paréntesis: $4n + 15 - 2n + 7$.\n2. Reducimos los términos semejantes: $(4n - 2n) + (15 + 7) = 2n + 22$.",
+  "hint": "Plantea la resta usando paréntesis y recuerda que el signo menos cambia el signo de cada término dentro del segundo paréntesis.",
+  "check": {
+    "answer": "2*n + 22",
+    "options": [
+      "2*n + 22",
+      "2*n + 8",
+      "6*n + 8",
+      "6*n + 22"
+    ]
+  }
+}

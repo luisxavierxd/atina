@@ -1,0 +1,29 @@
+{
+  "id": "alg-funciones-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano, la gráfica de la función lineal $f(x) = 2x - 3$ y la gráfica de la función cuadrática $g(x) = x^2 - 3x + c$ se intersecan en un único punto. ¿Cuál es el valor de $c$?",
+  "answer": "13/4",
+  "accept": [
+    "3.25",
+    "26/8"
+  ],
+  "solution": "Los puntos de intersección de ambas gráficas se obtienen al igualar $g(x) = f(x)$:\n\n$$x^2 - 3x + c = 2x - 3$$\n\nReordenamos en forma estándar de una ecuación cuadrática:\n\n$$x^2 - 5x + (c + 3) = 0$$\n\nPara que exista un único punto de intersección, esta ecuación debe tener exactamente una solución real, lo cual ocurre cuando su discriminante es igual a cero ($\\Delta = b^2 - 4ac = 0$):\n\n$$(-5)^2 - 4(1)(c + 3) = 0$$\n\n$$25 - 4c - 12 = 0 \\implies 13 - 4c = 0 \\implies c = \\frac{13}{4}$$\n\nPor lo tanto, el valor de $c$ es $\\frac{13}{4}$ (o $3.25$).",
+  "hint": "Iguala las dos funciones para formar una ecuación cuadrática y recuerda qué condición debe cumplir el discriminante para que haya una sola solución.",
+  "check": {
+    "answer": "Rational(13, 4)"
+  }
+}

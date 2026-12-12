@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuántos números enteros del $1$ al $100$ (inclusive) son múltiplos de $4$, pero NO son múltiplos de $6$?",
+  "options": [
+    "$9$",
+    "$17$",
+    "$21$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al restar todos los múltiplos de $6$ hasta $100$ ($16$ números) a los múltiplos de $4$ ($25 - 16 = 9$), descontando erróneamente números como $6$ o $18$ que nunca estuvieron entre los múltiplos de $4$.",
+    "Correcta: del $1$ al $100$ hay $25$ múltiplos de $4$, y los que además son múltiplos de $6$ son los múltiplos de $\\text{mcm}(4, 6) = 12$ (hay $8$); al descontarlos quedan $25 - 8 = 17$.",
+    "Incorrecta: se obtiene al multiplicar $4 \\times 6 = 24$ en lugar de hallar el $\\text{mcm}(4, 6) = 12$, descontando solo los $4$ múltiplos de $24$ ($25 - 4 = 21$).",
+    "Incorrecta: $25$ es el total de múltiplos de $4$ del $1$ al $100$, sin excluir los que también son múltiplos de $6$."
+  ],
+  "solution": "1. Contamos los múltiplos de $4$ entre $1$ y $100$:\n   $$100 \\div 4 = 25$$\n\n2. Un número que es múltiplo de $4$ y de $6$ al mismo tiempo debe ser múltiplo de $\\text{mcm}(4, 6) = 12$. Contamos los múltiplos de $12$ entre $1$ y $100$:\n   $$100 \\div 12 = 8 \\text{ con residuo } 4$$\n   Hay $8$ múltiplos de $12$ (desde $12$ hasta $96$).\n\n3. Restamos los múltiplos comunes al total de múltiplos de $4$:\n   $$25 - 8 = 17$$",
+  "hint": "Cuenta primero todos los múltiplos de $4$ hasta $100$ y luego descuenta solo aquellos que sean múltiplos de $4$ y de $6$ simultáneamente (usa el mcm).",
+  "check": {
+    "answer": "17",
+    "options": [
+      "9",
+      "17",
+      "21",
+      "25"
+    ]
+  }
+}

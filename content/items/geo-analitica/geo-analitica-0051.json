@@ -1,0 +1,43 @@
+{
+  "id": "geo-analitica-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un plano coordenado de topografía en Oaxaca, un dron vuela en línea recta desde el punto $P(1, -4)$ hasta el punto $Q(7, 10)$. Si toma una fotografía exactamente en el punto medio del trayecto, ¿cuál es la coordenada $y$ de ese punto?",
+  "options": [
+    "$-7$",
+    "$3$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al restar las ordenadas en lugar de sumarlas: $\\frac{-4 - 10}{2} = -7$.",
+    "Correcta. La ordenada del punto medio es el promedio de las coordenadas $y$: $y_M = \\frac{-4 + 10}{2} = \\frac{6}{2} = 3$.",
+    "Incorrecta. Corresponde a la coordenada $x$ del punto medio ($\\frac{1 + 7}{2} = 4$) en lugar de la coordenada $y$.",
+    "Incorrecta. Resulta de sumar las coordenadas $y$ ($-4 + 10 = 6$) y olvidar dividir entre $2$."
+  ],
+  "solution": "La fórmula para la coordenada $y$ del punto medio entre $P(x_1, y_1)$ y $Q(x_2, y_2)$ es:\n\n$$y_M = \\frac{y_1 + y_2}{2}$$\n\nSustituimos $y_1 = -4$ y $y_2 = 10$:\n\n$$y_M = \\frac{-4 + 10}{2} = \\frac{6}{2} = 3$$\n\nPor lo tanto, la coordenada $y$ del punto medio es $3$.",
+  "hint": "Recuerda que las coordenadas del punto medio de un segmento son el promedio aritmético de las coordenadas correspondientes de sus extremos.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-7",
+      "3",
+      "4",
+      "6"
+    ]
+  }
+}

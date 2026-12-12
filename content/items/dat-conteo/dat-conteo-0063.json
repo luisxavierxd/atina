@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Sobre un plano se trazan dos rectas paralelas. En la primera recta se marcan $4$ puntos distintos y en la segunda se marcan $5$ puntos distintos. ¿Cuántos triángulos diferentes se pueden formar usando tres de esos $9$ puntos como vértices?",
+  "options": [
+    "$60$",
+    "$70$",
+    "$74$",
+    "$84$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este resultado proviene de calcular $\\binom{4}{2} \\times \\binom{5}{2} = 6 \\times 10 = 60$, lo cual cuenta cuadriláteros ($2$ vértices en cada recta) en lugar de triángulos.",
+    "Correcto. Se suman los triángulos con $2$ vértices en la primera recta y $1$ en la segunda ($\\binom{4}{2} \\times 5 = 30$) más los de $1$ en la primera y $2$ en la segunda ($4 \\times \\binom{5}{2} = 40$), obteniendo $30 + 40 = 70$.",
+    "Este resultado surge de calcular $\\binom{9}{3} - \\binom{5}{3} = 84 - 10 = 74$, restando solo las ternas alineadas de la segunda recta y olvidando las de la primera.",
+    "Este resultado corresponde a calcular $\\binom{9}{3} = 84$, contando todas las ternas de puntos sin eliminar aquellas cuyos $3$ puntos están sobre una misma recta."
+  ],
+  "solution": "Tres puntos forman un triángulo si y solo si no son colineales, es decir, no pueden pertenecer los tres a la misma recta.\n\n**Método 1 (por casos):**\n- **Caso 1:** $2$ vértices en la recta de $4$ puntos y $1$ vértice en la recta de $5$ puntos:\n$$\\binom{4}{2} \\times 5 = 6 \\times 5 = 30$$\n- **Caso 2:** $1$ vértice en la recta de $4$ puntos y $2$ vértices en la recta de $5$ puntos:\n$$4 \\times \\binom{5}{2} = 4 \\times 10 = 40$$\n\nSumando ambos casos:\n$$30 + 40 = 70$$\n\n**Método 2 (por complemento):**\nDel total de ternas $\\binom{9}{3} = 84$ restamos las colineales en cada recta:\n$$84 - \\binom{4}{3} - \\binom{5}{3} = 84 - 4 - 10 = 70$$",
+  "hint": "Tres puntos sobre una misma recta no forman un triángulo; cuenta por separado cuántos vértices tomas de cada recta o resta las ternas colineales al total.",
+  "check": {
+    "answer": "70",
+    "options": [
+      "60",
+      "70",
+      "74",
+      "84"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-estadistica-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un cine comunitario de San Luis Potosí se registró el número de asistentes durante siete funciones: $20, 18, 26, 12, 19, 21, 10$. ¿Cuál es la mediana de asistentes por función?",
+  "options": [
+    "$12$",
+    "$16$",
+    "$18$",
+    "$19$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $12$ es el cuarto dato tal como aparece en la lista original, error cometido al no ordenar los datos primero.",
+    "Incorrecta: $16$ es el rango de los datos ($26 - 10 = 16$), no la mediana.",
+    "Incorrecta: $18$ es la media aritmética del conjunto ($\\frac{126}{7} = 18$), no la mediana.",
+    "Correcta: al ordenar los datos de menor a mayor ($10, 12, 18, 19, 20, 21, 26$), el valor que queda en la cuarta posición es $19$."
+  ],
+  "solution": "Para hallar la **mediana**, primero ordenamos los $7$ datos de menor a mayor:\n\n$$10, \\; 12, \\; 18, \\; \\mathbf{19}, \\; 20, \\; 21, \\; 26$$\n\nComo hay $7$ datos (una cantidad impar), la mediana es el valor ubicado en la posición $\\frac{7 + 1}{2} = 4$.\n\nEl cuarto dato de la lista ordenada es $19$.",
+  "hint": "Ordena primero las cantidades de menor a mayor y luego busca el valor que queda exactamente a la mitad.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "12",
+      "16",
+      "18",
+      "19"
+    ]
+  }
+}

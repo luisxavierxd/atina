@@ -1,0 +1,43 @@
+{
+  "id": "dat-estadistica-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de bicicletas en Toluca se registró el número de llantas reparadas cada día durante una semana: $4, 3, 7, 3, 9, 6, 3$. ¿Cuál es la moda de estos datos?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el valor $3$ aparece tres veces, más que cualquier otro dato del conjunto.",
+    "Incorrecta: $4$ corresponde a la mediana de los datos ordenados ($3, 3, 3, 4, 6, 7, 9$), no a la moda.",
+    "Incorrecta: $5$ es la media aritmética del conjunto ($\\frac{35}{7} = 5$), no el dato más frecuente.",
+    "Incorrecta: $6$ es el rango de los datos ($9 - 3 = 6$), no la moda."
+  ],
+  "solution": "La **moda** es el valor que se repite con mayor frecuencia en un conjunto de datos.\n\nContamos cuántas veces aparece cada número en $4, 3, 7, 3, 9, 6, 3$:\n- El $3$ aparece $3$ veces.\n- Los valores $4, 6, 7$ y $9$ aparecen $1$ vez cada uno.\n\nPor lo tanto, la moda es $3$.",
+  "hint": "Identifica cuál es el número que aparece más veces en la lista.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "geo-areas-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un mosaico decorativo tiene forma de rombo cuyas diagonales miden $10\\text{ cm}$ y $6\\text{ cm}$. ¿Cuál es el área del mosaico, en centímetros cuadrados?",
+  "answer": "30",
+  "accept": [],
+  "solution": "El área $A$ de un rombo se calcula multiplicando las longitudes de sus dos diagonales $D$ y $d$, y dividiendo el producto entre $2$:\n$$A = \\frac{D \\times d}{2} = \\frac{10 \\times 6}{2} = \\frac{60}{2} = 30\\text{ cm}^2$$\n\nPor lo tanto, el área del mosaico es $30$.",
+  "hint": "Usa la fórmula del área de un rombo a partir de sus diagonales y recuerda dividir el producto entre $2$.",
+  "check": {
+    "answer": "30"
+  }
+}

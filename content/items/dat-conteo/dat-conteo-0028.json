@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0028",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de lectura participan $5$ estudiantes. La profesora elegirá una pareja de $2$ estudiantes para que expongan juntos una reseña, sin asignar cargos distintos entre ellos. ¿Cuántas parejas diferentes se pueden formar? Escribe el número.",
+  "answer": "10",
+  "accept": [],
+  "solution": "Como los dos integrantes de la pareja no tienen cargos distintos, el orden en que se eligen no importa. Se trata de las combinaciones de $5$ elementos tomados de $2$ en $2$:\n\n$$\\binom{5}{2} = \\frac{5 \\times 4}{2 \\times 1} = \\frac{20}{2} = 10$$\n\nSe pueden formar $10$ parejas diferentes.",
+  "hint": "Como el orden en que eliges a las dos personas no cambia la pareja, recuerda dividir entre $2$ para no contar cada pareja dos veces.",
+  "check": {
+    "answer": "10"
+  }
+}

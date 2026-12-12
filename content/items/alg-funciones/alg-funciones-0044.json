@@ -1,0 +1,26 @@
+{
+  "id": "alg-funciones-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La gráfica de la función cuadrática $q(x) = x^2 - 3x + c$ pasa por el punto $(6, 29)$. ¿Cuál es el valor de $c$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Como la gráfica pasa por el punto $(6, 29)$, se cumple que $q(6) = 29$. Sustituimos $x = 6$ en la función:\n\n$$6^2 - 3(6) + c = 29$$\n\nRealizamos las operaciones:\n\n$$36 - 18 + c = 29 \\implies 18 + c = 29$$\n\nDespejamos $c$:\n\n$$c = 29 - 18 = 11$$\n\nPor lo tanto, el valor de $c$ es $11$.",
+  "hint": "Que la gráfica pase por $(6, 29)$ significa que al sustituir $x = 6$ el valor de $q(x)$ es $29$.",
+  "check": {
+    "answer": "11"
+  }
+}

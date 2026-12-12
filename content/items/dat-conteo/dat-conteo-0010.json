@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Una brigada de salud tiene $5$ enfermeras y $4$ enfermeros. ¿De cuántas maneras se puede formar un equipo con $2$ enfermeras y $1$ enfermero?",
   "options": [

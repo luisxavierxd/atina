@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la única solución de la ecuación $(x - 7)^2 = 0$?",
+  "options": [
+    "$-7$",
+    "$0$",
+    "$7$",
+    "$49$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Proviene de un error de signo al tomar directamente el $-7$ dentro del paréntesis en lugar de despejar $x - 7 = 0$.",
+    "Proviene de igualar $x$ al lado derecho de la ecuación sin considerar la resta dentro del paréntesis.",
+    "Correcta. Como un número elevado al cuadrado es cero solo si la base es cero, se cumple $x - 7 = 0$, de donde $x = 7$.",
+    "Proviene de elevar $7$ al cuadrado en lugar de extraer la raíz cuadrada en ambos lados."
+  ],
+  "solution": "Para que el cuadrado de una expresión sea igual a $0$, la expresión misma debe ser $0$:\n\n$$(x - 7)^2 = 0 \\implies x - 7 = 0 \\implies x = 7$$\n\nPor lo tanto, la única solución es $7$.",
+  "hint": "¿Qué valor debe tener la expresión dentro del paréntesis para que al elevarla al cuadrado dé $0$?",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-7",
+      "0",
+      "7",
+      "49"
+    ]
+  }
+}

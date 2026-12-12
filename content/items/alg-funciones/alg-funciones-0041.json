@@ -1,0 +1,26 @@
+{
+  "id": "alg-funciones-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La gráfica de la función lineal $f(x) = 4x + 7$ corta al eje $y$ en el punto $(0, k)$. ¿Cuál es el valor de $k$?",
+  "answer": "7",
+  "accept": [],
+  "solution": "El punto donde la gráfica de una función corta al eje $y$ corresponde a $x = 0$. Evaluamos la función en $x = 0$:\n\n$$f(0) = 4(0) + 7 = 7$$\n\nPor lo tanto, el punto de intersección es $(0, 7)$ y el valor de $k$ es $7$.",
+  "hint": "Recuerda que en cualquier punto sobre el eje $y$, la coordenada $x$ vale $0$.",
+  "check": {
+    "answer": "7"
+  }
+}

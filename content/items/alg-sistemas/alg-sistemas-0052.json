@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones y determina el valor de $a$:\n\n$3a + 2b = 20$\n$a - 2b = 4$",
+  "options": [
+    "$4$",
+    "$6$",
+    "$8$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este valor resulta de restar los términos independientes ($20 - 4 = 16$) en lugar de sumarlos, obteniendo $4a = 16$ y $a = 4$.",
+    "Correcta. Al sumar ambas ecuaciones se elimina $2b$, quedando $4a = 24$, por lo que $a = 6$.",
+    "Incorrecta. Este error surge al omitir el término $a$ de la segunda ecuación al sumar, obteniendo $3a = 24$ y $a = 8$.",
+    "Incorrecta. Este resultado se obtiene al restar $3a - a = 2a$ mientras se suman los lados derechos ($20 + 4 = 24$), dando $2a = 24$ y $a = 12$."
+  ],
+  "solution": "Observamos que los términos $+2b$ y $-2b$ tienen signos opuestos, por lo que sumamos ambas ecuaciones miembro a miembro:\n\n$(3a + 2b) + (a - 2b) = 20 + 4$\n\n$4a = 24$\n\nDividimos entre $4$:\n\n$a = \\frac{24}{4} = 6$\n\nComprobación: si $a = 6$, entonces $6 - 2b = 4 \\implies b = 1$, y $3(6) + 2(1) = 20$.",
+  "hint": "Fíjate en los coeficientes de $b$ en ambas ecuaciones: ¿qué sucede si sumas las dos ecuaciones directamente?",
+  "check": {
+    "answer": "6",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ]
+  }
+}

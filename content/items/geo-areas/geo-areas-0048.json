@@ -1,0 +1,26 @@
+{
+  "id": "geo-areas-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de diseño en Mérida se elabora un banderín con forma de triángulo cuya área total es de $75\\text{ cm}^2$. Para pintarlo en dos tonos, se traza una línea recta paralela a su base que divide la altura en dos segmentos: el segmento superior, medido desde el vértice opuesto a la base, mide $4\\text{ cm}$ y el segmento inferior mide $6\\text{ cm}$. ¿Cuál es el área, en centímetros cuadrados, de la región inferior del banderín?",
+  "answer": "63",
+  "accept": [],
+  "solution": "La altura total del triángulo es $H = 4 + 6 = 10\\text{ cm}$.\n\nComo la línea trazada es paralela a la base, el triángulo superior es semejante al triángulo completo, con razón de semejanza lineal:\n$$k = \\frac{4}{10} = \\frac{2}{5}$$\n\nLa razón entre las áreas de figuras semejantes es el cuadrado de la razón lineal, es decir, $k^2 = \\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$. Así, el área del triángulo superior es:\n$$A_{\\text{superior}} = \\frac{4}{25} \\times 75 = 4 \\times 3 = 12\\text{ cm}^2$$\n\nFinalmente, restamos esta área al área total para hallar el área de la región inferior:\n$$A_{\\text{inferior}} = 75 - 12 = 63\\text{ cm}^2$$\n\nPor lo tanto, el área de la región inferior es $63$.",
+  "hint": "El corte paralelo forma un triángulo superior semejante al triángulo original; recuerda que la razón entre sus áreas es el cuadrado de la razón entre sus alturas.",
+  "check": {
+    "answer": "63"
+  }
+}

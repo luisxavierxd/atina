@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Actualmente, la edad de Andrés es el cuádruple de la edad de su hija Lucía. Dentro de $7$ años, la edad de Andrés será el triple de la edad que tendrá Lucía en ese momento. ¿Cuál es la edad actual de Andrés, en años?",
+  "options": [
+    "$14$",
+    "$21$",
+    "$42$",
+    "$56$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este valor corresponde a la edad actual de Lucía ($L = 14$) y no a la de Andrés.",
+    "Incorrecta. Este resultado corresponde a la edad que tendrá Lucía dentro de $7$ años ($14 + 7 = 21$).",
+    "Incorrecta. Este valor se obtiene al multiplicar la edad actual de Lucía por $3$ (la razón futura) en lugar de $4$ ($3 \\times 14 = 42$).",
+    "Correcta. Al resolver $A = 4L$ y $A + 7 = 3(L + 7)$ se obtiene $L = 14$, por lo que la edad actual de Andrés es $A = 4(14) = 56$ años."
+  ],
+  "solution": "Sea $A$ la edad actual de Andrés y $L$ la edad actual de Lucía. Planteamos el sistema:\n\n$A = 4L$\n$A + 7 = 3(L + 7)$\n\nSustituimos $A = 4L$ en la segunda ecuación:\n\n$4L + 7 = 3L + 21$\n$4L - 3L = 21 - 7$\n$L = 14$\n\nAhora calculamos la edad actual de Andrés:\n\n$A = 4(14) = 56$\n\nComprobación: dentro de $7$ años, Andrés tendrá $63$ años y Lucía $21$, y se cumple que $63 = 3(21)$.",
+  "hint": "Recuerda sumar $7$ años a las edades de ambos personajes al plantear la segunda ecuación.",
+  "check": {
+    "answer": "56",
+    "options": [
+      "14",
+      "21",
+      "42",
+      "56"
+    ]
+  }
+}

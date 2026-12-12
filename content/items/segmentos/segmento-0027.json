@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0027",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "segmentId": "segmento-0027",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.7,
+      "stem": "¿Qué enunciado debe eliminarse porque se aleja del tema principal del texto?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el enunciado (2) explica cómo las comunidades seleccionan y guardan semillas de maíz nativo, lo cual es central para el tema.",
+        "Incorrecta: el enunciado (4) describe la resistencia de este cereal en distintas regiones y complementa la idea sobre su adaptación.",
+        "Correcta: el enunciado (5) habla del pan de trigo y el café en el desayuno, información ajena al maíz nativo.",
+        "Incorrecta: el enunciado (6) cierra el párrafo destacando por qué es importante proteger estas semillas tradicionales."
+      ],
+      "solution": "Eliminar el enunciado (5) mantiene la unidad temática del párrafo, ya que es la única oración que desvía la atención hacia otro alimento sin relación con el maíz nativo.",
+      "hint": "Revisa de qué trata cada oración y ubica cuál introduce un tema distinto al maíz nativo.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál opción integra mejor los enunciados (2) y (3) sin cambiar su sentido?",
+      "options": [
+        "(2) y (3): Las comunidades campesinas eligen cada año las mejores mazorcas para guardar sus semillas, aunque conservan granos adaptados a su clima y a su suelo.",
+        "(2) y (3): Las comunidades campesinas eligen cada año las mejores mazorcas para guardar sus semillas y así conservar granos adaptados a su clima y a su suelo.",
+        "(2) y (3): Las comunidades campesinas eligen cada año las mejores mazorcas porque su clima y su suelo no permiten guardar semillas.",
+        "(2) y (3): Las comunidades campesinas guardan cada año mazorcas de distintas regiones sin importar el clima ni el suelo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el conector «aunque» expresa oposición, cuando en el texto original el segundo enunciado es consecuencia del primero.",
+        "Correcta: une ambas oraciones con «y así conservar», lo que preserva toda la información y la relación de finalidad y resultado.",
+        "Incorrecta: altera el sentido original al afirmar que el clima y el suelo impiden guardar semillas.",
+        "Incorrecta: contradice la idea original al decir que no importan el clima ni el suelo y omite la selección de las mejores mazorcas."
+      ],
+      "solution": "La reescritura con «y así conservar» fusiona dos oraciones breves en una más fluida, evita la repetición innecesaria de estructura y conserva intacta la relación de consecuencia entre ambas acciones.",
+      "hint": "Fíjate en cómo se relacionan las acciones de (2) y (3) y verifica qué conector expresa resultado sin contradecir la idea original.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál opción sustituye la enumeración del enunciado (4) por un término general que conserva la idea original?",
+      "options": [
+        "(4): Este cereal crece en distintas regiones porque resiste condiciones climáticas adversas.",
+        "(4): Este cereal crece en distintas regiones porque resiste únicamente las heladas del invierno.",
+        "(4): Este cereal crece en distintas regiones porque resiste plagas de insectos y enfermedades del suelo.",
+        "(4): Este cereal crece en distintas regiones porque resiste cualquier tipo de herramienta agrícola."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: «condiciones climáticas adversas» engloba con precisión la sequía, las heladas, la lluvia intensa y los vientos fuertes.",
+        "Incorrecta: en lugar de generalizar, reduce la lista a un solo caso y agrega «únicamente», lo que restringe el sentido.",
+        "Incorrecta: cambia por completo la información al hablar de plagas y enfermedades que no aparecen en la enumeración.",
+        "Incorrecta: sustituye los fenómenos del clima por herramientas agrícolas, lo cual distorsiona el significado original."
+      ],
+      "solution": "Reemplazar la lista por «condiciones climáticas adversas» sintetiza todos los elementos mencionados en una expresión precisa y hace más conciso el enunciado (4).",
+      "hint": "Identifica qué tienen en común la sequía, las heladas, la lluvia intensa y los vientos fuertes.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál opción reescribe el enunciado (1) para añadir ejemplos concretos que ilustren la variedad del maíz nativo?",
+      "options": [
+        "(1): En México existen decenas de variedades de maíz nativo, pero todas tienen exactamente el mismo color y tamaño.",
+        "(1): En México existen muchos alimentos antiguos que se cultivan desde hace miles de años.",
+        "(1): En México existen decenas de variedades de maíz nativo, como el café y el arroz, que se cultivan desde hace miles de años.",
+        "(1): En México existen decenas de variedades de maíz nativo, como el azul, el rojo y el morado, que se cultivan desde hace miles de años."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: en vez de ejemplificar la variedad, la contradice al afirmar que todas las variedades son iguales.",
+        "Incorrecta: vuelve más general el enunciado al sustituir el maíz nativo por «muchos alimentos antiguos», sin dar ejemplos.",
+        "Incorrecta: incluye ejemplos erróneos porque el café y el arroz son otros cultivos, no variedades de maíz nativo.",
+        "Correcta: incorpora ejemplos pertinentes de maíz nativo («el azul, el rojo y el morado») que concretan y enriquecen la idea inicial."
+      ],
+      "solution": "Añadir «como el azul, el rojo y el morado» concreta el concepto general de «decenas de variedades de maíz nativo» con ejemplos claros y adecuados al tema.",
+      "hint": "Busca la opción que aporte casos reales de maíz nativo sin cambiar el tema ni contradecir la idea de diversidad.",
+      "operation": "particularización"
+    }
+  ]
+}

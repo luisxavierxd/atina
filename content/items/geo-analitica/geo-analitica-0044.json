@@ -1,0 +1,30 @@
+{
+  "id": "geo-analitica-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano, una recta está definida por la ecuación $3x - 2y = 14$. ¿Cuál es el valor de su pendiente?",
+  "answer": "3/2",
+  "accept": [
+    "1.5",
+    "6/4",
+    "9/6"
+  ],
+  "solution": "Despejamos $y$ para escribir la ecuación en la forma pendiente-ordenada al origen $y = mx + b$:\n$$3x - 2y = 14$$\n$$-2y = -3x + 14$$\nDividimos toda la ecuación entre $-2$:\n$$y = \\frac{3}{2}x - 7$$\nEl coeficiente de $x$ corresponde a la pendiente, por lo tanto $m = \\frac{3}{2}$ (o $1.5$).",
+  "hint": "Despeja $y$ para llevar la ecuación a la forma $y = mx + b$; el número que multiplica a $x$ es la pendiente.",
+  "check": {
+    "answer": "Rational(3,2)"
+  }
+}

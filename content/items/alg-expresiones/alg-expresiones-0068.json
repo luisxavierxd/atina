@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $x$ y $y$ son números reales tales que $x^2 + 4xy + 5y^2 - 10y + 25 = 0$, ¿cuál es el valor de $x + y$?",
+  "options": [
+    "$-15$",
+    "$-5$",
+    "$5$",
+    "$15$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se despejó $y = -5$ con error de signo a partir de $(y - 5)^2 = 0$ y luego se sumó con $x = -10$, obteniendo $-15$.",
+    "Correcta. Al separar $5y^2 = 4y^2 + y^2$ se obtiene $(x + 2y)^2 + (y - 5)^2 = 0$; como ambos cuadrados son no negativos, $y = 5$ y $x = -10$, así que $x + y = -5$.",
+    "Incorrecta. Se despejó $y = -5$ con signo erróneo de $(y - 5)^2 = 0$, lo que llevó a $x = -2(-5) = 10$ y a $x + y = 5$.",
+    "Incorrecta. Aunque se halló $y = 5$, se despejó $x = 2y = 10$ con signo incorrecto de $(x + 2y)^2 = 0$, obteniendo $10 + 5 = 15$."
+  ],
+  "solution": "Observamos que el término $5y^2$ puede separarse como $4y^2 + y^2$ para formar dos trinomios cuadrados perfectos:\n\n$$(x^2 + 4xy + 4y^2) + (y^2 - 10y + 25) = 0$$\n\nFactorizamos ambos trinomios:\n\n$$(x + 2y)^2 + (y - 5)^2 = 0$$\n\nComo $x$ y $y$ son números reales, el cuadrado de cualquier número real es mayor o igual que cero. Por lo tanto, la suma de dos cuadrados solo puede ser $0$ si cada base es $0$:\n\n$$y - 5 = 0 \\implies y = 5$$\n$$x + 2y = 0 \\implies x = -2(5) = -10$$\n\nPor último, calculamos:\n\n$$x + y = -10 + 5 = -5$$",
+  "hint": "Descompón $5y^2$ en $4y^2 + y^2$ para reescribir la ecuación como la suma de dos cuadrados perfectos igualada a cero.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-15",
+      "-5",
+      "5",
+      "15"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-estadistica-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una artesana de textiles en Chiapas anotó las horas que dedicó a tejer cada una de seis prendas: $21, 16, 4, 14, 7, 16$. ¿Cuál es la mediana del tiempo dedicado por prenda, en horas?",
+  "options": [
+    "$9$",
+    "$13$",
+    "$14$",
+    "$15$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $9$ resulta de promediar el tercer y cuarto dato de la lista sin ordenarla previamente ($\\frac{4 + 14}{2} = 9$).",
+    "Incorrecta: $13$ es la media aritmética de los seis datos ($\\frac{78}{6} = 13$), no la mediana.",
+    "Incorrecta: $14$ es únicamente el menor de los dos valores centrales; faltó promediarlo con $16$.",
+    "Correcta: al ordenar los datos ($4, 7, 14, 16, 16, 21$), los dos valores centrales son $14$ y $16$, cuyo promedio es $\\frac{14 + 16}{2} = 15$."
+  ],
+  "solution": "1. Ordenamos los $6$ tiempos de menor a mayor:\n$$4, \\; 7, \\; \\mathbf{14}, \\; \\mathbf{16}, \\; 16, \\; 21$$\n\n2. Como el número de datos es par ($6$), la mediana es el promedio de los dos valores centrales (posiciones $3$ y $4$):\n$$\\text{Mediana} = \\frac{14 + 16}{2} = \\frac{30}{2} = 15$$\n\nPor lo tanto, la mediana es $15$ horas.",
+  "hint": "Ordena los seis números de menor a mayor y calcula el promedio de los dos valores que queden en medio.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "9",
+      "13",
+      "14",
+      "15"
+    ]
+  }
+}

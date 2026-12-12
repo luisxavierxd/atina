@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una sala de cine tiene $50$ butacas en total. Si en una función se ocupó el $20\\%$ de las butacas, ¿cuántas butacas quedaron ocupadas?",
+  "options": [
+    "$10$",
+    "$20$",
+    "$30$",
+    "$40$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. El $20\\%$ de $50$ es $\\frac{20}{100} \\times 50 = 10$ butacas ocupadas.",
+    "Incorrecta. Confunde el valor del porcentaje ($20\\%$) directamente con la cantidad de butacas.",
+    "Incorrecta. Se obtiene al restar $50 - 20 = 30$ en lugar de calcular el porcentaje.",
+    "Incorrecta. Corresponde al $80\\%$ de las butacas ($50 - 10 = 40$), es decir, las butacas que quedaron vacías."
+  ],
+  "solution": "Calculamos el $20\\%$ de $50$ butacas:\n\n$$\\frac{20}{100} \\times 50 = \\frac{1{,}000}{100} = 10$$\n\nTambién puede verse como la quinta parte de $50$, ya que $20\\% = \\frac{1}{5}$ y $\\frac{50}{5} = 10$.\n\nPor lo tanto, quedaron ocupadas **$10$** butacas.",
+  "hint": "Recuerda que el $20\\%$ equivale a la fracción $\\frac{20}{100}$, o bien a una quinta parte del total.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ]
+  }
+}

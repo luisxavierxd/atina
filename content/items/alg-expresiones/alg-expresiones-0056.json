@@ -1,0 +1,45 @@
+{
+  "id": "alg-expresiones-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál de las siguientes expresiones es la factorización de $9w^2 - 24w + 16$?",
+  "options": [
+    "$(3w - 4)^2$",
+    "$(3w + 4)^2$",
+    "$(3w - 4)(3w + 4)$",
+    "$(9w - 4)^2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Como $(3w)^2 = 9w^2$, $4^2 = 16$ y $-2(3w)(4) = -24w$, es el trinomio cuadrado perfecto $(3w - 4)^2$.",
+    "Incorrecta. El signo positivo dentro del binomio genera $+24w$ en el término lineal, no $-24w$.",
+    "Incorrecta. Corresponde a una diferencia de cuadrados cuyo desarrollo es $9w^2 - 16$, sin término lineal y con signo negativo en el $16$.",
+    "Incorrecta. No se extrajo la raíz cuadrada del coeficiente $9$; el desarrollo de $(9w - 4)^2$ es $81w^2 - 72w + 16$."
+  ],
+  "solution": "Verificamos si $9w^2 - 24w + 16$ es un trinomio cuadrado perfecto de la forma $a^2 - 2ab + b^2 = (a - b)^2$:\n\n1. Raíz cuadrada del primer término: $\\sqrt{9w^2} = 3w$.\n2. Raíz cuadrada del último término: $\\sqrt{16} = 4$.\n3. Doble producto de ambas raíces: $2(3w)(4) = 24w$, que coincide con el término central.\n\nComo el término central es negativo, la factorización es $(3w - 4)^2$.",
+  "hint": "Revisa si el primer y el último término tienen raíz cuadrada exacta y comprueba si el doble de su producto coincide con el término central.",
+  "check": {
+    "answer": "(3*w - 4)**2",
+    "options": [
+      "(3*w - 4)**2",
+      "(3*w + 4)**2",
+      "(3*w - 4)*(3*w + 4)",
+      "(9*w - 4)**2"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'w' en '(3*w - 4)**2'"
+  ]
+}

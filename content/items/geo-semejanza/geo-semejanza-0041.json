@@ -1,0 +1,30 @@
+{
+  "id": "geo-semejanza-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una bodega se coloca una rampa recta de madera que forma un ángulo agudo $\\alpha$ con el piso horizontal. La rampa alcanza una altura vertical de $2\\text{ m}$ y su base horizontal mide $5\\text{ m}$. ¿Cuál es el valor de $\\tan \\alpha$?",
+  "answer": "2/5",
+  "accept": [
+    "0.4",
+    ".4",
+    "4/10"
+  ],
+  "solution": "La rampa, la altura vertical y la base horizontal forman un triángulo rectángulo.\n\n1. Respecto al ángulo $\\alpha$, el cateto opuesto es la altura vertical ($2\\text{ m}$) y el cateto adyacente es la base horizontal ($5\\text{ m}$).\n2. Por definición de tangente:\n$$\\tan \\alpha = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}} = \\frac{2}{5} = 0.4$$",
+  "hint": "Recuerda que la tangente de un ángulo agudo en un triángulo rectángulo es la razón entre el cateto opuesto y el cateto adyacente.",
+  "check": {
+    "answer": "Rational(2,5)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $2x^2 - 9x = 5$?",
+  "options": [
+    "$\\frac{1}{2}$",
+    "$1$",
+    "$5$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de invertir los signos al factorizar como $(2x - 1)(x + 5) = 0$ y elegir $x = \\frac{1}{2}$.",
+    "Incorrecta: combina un error de signo en la factorización con olvidar dividir entre $2$ al despejar $2x - 1 = 0$.",
+    "Correcta: al reescribir como $2x^2 - 9x - 5 = 0$ y factorizar como $(2x + 1)(x - 5) = 0$, la solución positiva es $x = 5$.",
+    "Incorrecta: se obtiene al aplicar la fórmula general dividiendo entre $2$ en lugar de $2a = 4$, calculando $\\frac{9 + 11}{2} = 10$."
+  ],
+  "solution": "Llevamos la ecuación a su forma estándar:\n\n$$2x^2 - 9x - 5 = 0$$\n\nFactorizamos buscando dos números cuyo producto sea $2(-5) = -10$ y cuya suma sea $-9$; dichos números son $-10$ y $1$:\n\n$$2x^2 - 10x + x - 5 = 0$$\n$$2x(x - 5) + 1(x - 5) = 0$$\n$$(2x + 1)(x - 5) = 0$$\n\nIgualamos cada factor a cero:\n\n$$2x + 1 = 0 \\Rightarrow x = -\\frac{1}{2}$$\n$$x - 5 = 0 \\Rightarrow x = 5$$\n\nLa solución positiva es $x = 5$.",
+  "hint": "Iguala la ecuación a cero primero; luego factoriza o usa la fórmula general cuidando que el denominador sea $2a$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "Rational(1,2)",
+      "1",
+      "5",
+      "10"
+    ]
+  }
+}

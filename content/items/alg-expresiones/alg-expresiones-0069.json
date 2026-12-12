@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $m$ es un número real tal que $m^2 - 4m + 1 = 0$, ¿cuál es el valor de $m^3 + \\frac{1}{m^3}$?",
+  "options": [
+    "$52$",
+    "$60$",
+    "$64$",
+    "$76$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al dividir entre $m$ se obtiene $m + \\frac{1}{m} = 4$, y al elevar al cubo resulta $m^3 + \\frac{1}{m^3} = 4^3 - 3(4) = 64 - 12 = 52$.",
+    "Incorrecta. Al despejar de $\\left(m + \\frac{1}{m}\\right)^3 = 64$ se restó solo $4$ en lugar de $3(4) = 12$ (o bien se usó $m^2 + \\frac{1}{m^2} = 16$ en vez de $14$).",
+    "Incorrecta. Se aplicó la regla falsa $(a + b)^3 = a^3 + b^3$, elevando $4^3 = 64$ sin restar el término $3\\left(m + \\frac{1}{m}\\right)$.",
+    "Incorrecta. Se sumó $3(4) = 12$ en lugar de restarlo al despejar $m^3 + \\frac{1}{m^3}$, calculando $64 + 12 = 76$."
+  ],
+  "solution": "Primero notamos que $m \\neq 0$, pues al sustituir $m = 0$ en $m^2 - 4m + 1 = 0$ se obtiene $1 = 0$. (Además el discriminante es $(-4)^2 - 4(1)(1) = 12 > 0$, por lo que $m$ es real.)\n\nDividimos toda la ecuación entre $m$:\n\n$$m - 4 + \\frac{1}{m} = 0 \\implies m + \\frac{1}{m} = 4$$\n\nElevamos ambos lados al cubo usando $(a + b)^3 = a^3 + b^3 + 3ab(a + b)$:\n\n$$\\left(m + \\frac{1}{m}\\right)^3 = m^3 + \\frac{1}{m^3} + 3\\left(m \\cdot \\frac{1}{m}\\right)\\left(m + \\frac{1}{m}\\right)$$\n\nSustituimos $m + \\frac{1}{m} = 4$:\n\n$$4^3 = m^3 + \\frac{1}{m^3} + 3(1)(4)$$\n$$64 = m^3 + \\frac{1}{m^3} + 12$$\n$$m^3 + \\frac{1}{m^3} = 64 - 12 = 52$$",
+  "hint": "Verifica que $m \\neq 0$, divide toda la ecuación entre $m$ para encontrar el valor de $m + \\frac{1}{m}$ y luego eleva al cubo.",
+  "check": {
+    "answer": "52",
+    "options": [
+      "52",
+      "60",
+      "64",
+      "76"
+    ]
+  }
+}

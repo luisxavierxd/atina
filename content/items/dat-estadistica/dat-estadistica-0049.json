@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un laboratorio de física de Tampico se midió la masa, en gramos, de $5$ piezas metálicas y todos los resultados fueron números enteros positivos. Se sabe que la moda única es $18$, la mediana es $21$, el rango es $14$ y la media aritmética es $23$. Si las $5$ masas se ordenan de menor a mayor, ¿cuál es la masa, en gramos, de la cuarta pieza?",
+  "answer": "26",
+  "accept": [],
+  "solution": "Denotemos las $5$ masas ordenadas de menor a mayor como $x_1 \\le x_2 \\le x_3 \\le x_4 \\le x_5$.\n\n1. Como la mediana es $21$, el dato central es $x_3 = 21$.\n2. Como la moda única es $18$ y $18 < 21$, el valor $18$ debe aparecer al menos dos veces antes de $x_3$. Al haber solo dos posiciones menores o iguales que $x_3$, necesariamente $x_1 = 18$ y $x_2 = 18$.\n3. Como el rango es $14$ y el valor mínimo es $x_1 = 18$, el valor máximo es:\n$$x_5 = 18 + 14 = 32$$\n4. Como la media aritmética es $23$, la suma de las $5$ masas es $5 \\times 23 = 115$. Despejamos $x_4$:\n$$18 + 18 + 21 + x_4 + 32 = 115$$\n$$89 + x_4 = 115 \\implies x_4 = 26$$\n\nVerificamos que en $(18, 18, 21, 26, 32)$ la moda única es $18$, la mediana es $21$, el rango es $14$ y la media es $23$. La masa de la cuarta pieza es **$26$**.",
+  "hint": "Ordena las $5$ masas y reflexiona sobre qué posiciones deben ocupar las repeticiones de la moda $18$ sabiendo que la mediana es $21$.",
+  "check": {
+    "answer": "26"
+  }
+}

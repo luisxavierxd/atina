@@ -1,0 +1,26 @@
+{
+  "id": "ari-potencias-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un tanque de agua en una escuela de Querétaro almacena $4.5 \\times 10^2$ litros. ¿Cuál es la capacidad del tanque en litros?",
+  "answer": "450",
+  "accept": [],
+  "solution": "Calculamos primero el valor de la potencia de diez:\n$$10^2 = 100$$\n\nAhora multiplicamos por $4.5$ (lo que equivale a recorrer el punto decimal dos lugares hacia la derecha):\n$$4.5 \\times 100 = 450$$\n\nLa capacidad del tanque es de $450$ litros.",
+  "hint": "Multiplicar por $10^2$ equivale a multiplicar por $100$, o a recorrer el punto decimal dos lugares a la derecha.",
+  "check": {
+    "answer": "450"
+  }
+}

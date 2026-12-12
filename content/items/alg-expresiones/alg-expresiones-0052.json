@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la factorización de la expresión $t^2 - 49$?",
+  "options": [
+    "$(t - 7)^2$",
+    "$(t - 49)(t + 1)$",
+    "$(t - 7)(t + 7)$",
+    "$(t + 7)^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Confunde la diferencia de cuadrados con el cuadrado de una diferencia, cuyo desarrollo es $t^2 - 14t + 49$.",
+    "Incorrecta. No se extrajo la raíz cuadrada de $49$; al desarrollar este producto se obtiene $t^2 - 48t - 49$.",
+    "Correcta. La expresión es una diferencia de cuadrados $t^2 - 7^2$, que se factoriza como el producto de binomios conjugados $(t - 7)(t + 7)$.",
+    "Incorrecta. Usa signo positivo en ambos factores, lo cual desarrolla a $t^2 + 14t + 49$."
+  ],
+  "solution": "Identificamos que $t^2 - 49$ es una diferencia de cuadrados de la forma $a^2 - b^2 = (a - b)(a + b)$:\n\n1. La raíz cuadrada de $t^2$ es $t$.\n2. La raíz cuadrada de $49$ es $7$.\n\nEntonces, $t^2 - 49 = t^2 - 7^2 = (t - 7)(t + 7)$.",
+  "hint": "Recuerda la identidad para factorizar una diferencia de cuadrados: $a^2 - b^2 = (a - b)(a + b)$.",
+  "check": {
+    "answer": "(t - 7)*(t + 7)",
+    "options": [
+      "(t - 7)**2",
+      "(t - 49)*(t + 1)",
+      "(t - 7)*(t + 7)",
+      "(t + 7)**2"
+    ]
+  }
+}

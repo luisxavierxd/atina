@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un disco decorativo de cerámica tiene un radio exterior de $5\\text{ cm}$ y una perforación circular concéntrica de $3\\text{ cm}$ de radio. ¿Cuál es el área de la superficie de cerámica de una de sus caras, en $\\text{cm}^2$?",
+  "options": [
+    "$4\\pi$",
+    "$16\\pi$",
+    "$34\\pi$",
+    "$64\\pi$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Resulta de restar los radios antes de elevar al cuadrado: $\\pi(5 - 3)^2 = 4\\pi$.",
+    "Correcto. Al área del círculo exterior se le resta el área de la perforación: $\\pi(5^2) - \\pi(3^2) = 25\\pi - 9\\pi = 16\\pi\\text{ cm}^2$.",
+    "Incorrecto. Proviene de sumar las áreas de ambos círculos en lugar de restarlas: $25\\pi + 9\\pi = 34\\pi$.",
+    "Incorrecto. Resulta de sumar los radios y elevar el resultado al cuadrado: $\\pi(5 + 3)^2 = 64\\pi$."
+  ],
+  "solution": "La superficie de cerámica corresponde a una corona circular, cuya área se obtiene restando el área del círculo interior ($r = 3\\text{ cm}$) al área del círculo exterior ($R = 5\\text{ cm}$):\n\n$$A = \\pi R^2 - \\pi r^2 = \\pi(5^2) - \\pi(3^2) = 25\\pi - 9\\pi = 16\\pi\\text{ cm}^2$$",
+  "hint": "Calcula por separado el área del círculo grande y la del hueco circular antes de restarlas.",
+  "check": {
+    "answer": "16*pi",
+    "options": [
+      "4*pi",
+      "16*pi",
+      "34*pi",
+      "64*pi"
+    ]
+  }
+}

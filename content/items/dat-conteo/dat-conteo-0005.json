@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En un torneo escolar participan $5$ equipos y cada par de equipos se enfrenta exactamente una vez. ¿Cuántos partidos se juegan?",
   "options": [

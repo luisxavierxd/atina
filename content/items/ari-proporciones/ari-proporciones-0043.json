@@ -1,0 +1,26 @@
+{
+  "id": "ari-proporciones-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un autobús viaja entre dos ciudades a una velocidad constante de $80\\text{ km/h}$ y tarda $3$ horas en hacer el recorrido. Si en el viaje de regreso mantiene una velocidad constante de $60\\text{ km/h}$, ¿cuántas horas tardará en completar el mismo recorrido?",
+  "answer": "4",
+  "accept": [],
+  "solution": "A distancia fija, la velocidad y el tiempo son inversamente proporcionales.\n\n1. Calculamos la distancia entre las dos ciudades:\n$$d = 80 \\times 3 = 240\\text{ km}$$\n\n2. Dividimos esa misma distancia entre la nueva velocidad:\n$$t = \\frac{240}{60} = 4\\text{ horas}$$\n\nEl autobús tardará $4$ horas en regresar.",
+  "hint": "Primero calcula la distancia total del viaje y luego divídela entre la velocidad de regreso.",
+  "check": {
+    "answer": "4"
+  }
+}

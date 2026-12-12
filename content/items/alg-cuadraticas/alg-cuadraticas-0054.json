@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El cuadrado de un número positivo excede en $54$ al triple de ese mismo número. ¿Cuál es ese número?",
+  "options": [
+    "$6$",
+    "$9$",
+    "$18$",
+    "$27$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: proviene de plantear con error de signo $x^2 + 3x - 54 = 0$, cuya solución positiva es $6$.",
+    "Correcta: la ecuación $x^2 - 3x - 54 = 0$ se factoriza como $(x - 9)(x + 6) = 0$, por lo que el número positivo es $9$.",
+    "Incorrecta: se obtiene al ignorar el término cuadrático y resolver únicamente $3x = 54$.",
+    "Incorrecta: resulta de confundir $x^2$ con $x$ y resolver la ecuación lineal $3x - x = 54$."
+  ],
+  "solution": "Sea $x > 0$ el número buscado. El enunciado se traduce como:\n\n$$x^2 = 3x + 54$$\n\nPasamos todos los términos al lado izquierdo:\n\n$$x^2 - 3x - 54 = 0$$\n\nFactorizamos buscando dos números que multiplicados den $-54$ y sumados den $-3$ (son $-9$ y $6$):\n\n$$(x - 9)(x + 6) = 0$$\n\nLas soluciones son $x = 9$ y $x = -6$. Como el número es positivo, la respuesta es $9$.\n\nComprobación: $9^2 = 81$ y $3(9) + 54 = 27 + 54 = 81$.",
+  "hint": "Representa el número con $x$, escribe la igualdad entre $x^2$ y $3x + 54$, y lleva todos los términos a un mismo lado.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "6",
+      "9",
+      "18",
+      "27"
+    ]
+  }
+}

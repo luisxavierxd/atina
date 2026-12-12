@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una galería de arte en Oaxaca se colgarán en línea recta, sobre una misma pared, $4$ pinturas distintas al óleo y $3$ grabados distintos. Si se decide que no puede quedar ningún par de grabados juntos, ¿de cuántas maneras diferentes pueden acomodarse las $7$ obras?",
+  "options": [
+    "$144$",
+    "$240$",
+    "$1440$",
+    "$4320$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde a $4! \\times 3! = 24 \\times 6 = 144$, que coloca los grabados solo en los $3$ espacios interiores entre las pinturas y omite los dos extremos de la línea.",
+    "Incorrecta. Proviene de calcular $4! \\times \\binom{5}{3} = 24 \\times 10 = 240$, eligiendo $3$ de los $5$ espacios disponibles para los grabados pero olvidando multiplicarlo por $3! = 6$ porque los grabados son distintos.",
+    "Correcta. Las $4$ pinturas al óleo se ordenan de $4! = 24$ maneras y generan $5$ espacios posibles (incluyendo los extremos) para ubicar los $3$ grabados distintos sin que se junten: $5 \\times 4 \\times 3 = 60$ formas; en total hay $24 \\times 60 = 1440$ acomodos.",
+    "Incorrecta. Resulta de calcular $7! - 5! \\times 3! = 5040 - 720 = 4320$, lo cual solo excluye los acomodos donde los $3$ grabados quedan todos juntos y deja sin descontar aquellos donde exactamente $2$ grabados quedan juntos."
+  ],
+  "solution": "Para garantizar que ningún par de grabados quede junto, primero acomodamos las pinturas al óleo y luego insertamos los grabados en los espacios que quedan entre ellas y en los extremos:\n\n1. **Ordenar las $4$ pinturas distintas al óleo:**\n$$4! = 4 \\times 3 \\times 2 \\times 1 = 24$$\n2. **Identificar los espacios disponibles para los grabados:** al colocar las $4$ pinturas ($O$), se forman $5$ espacios posibles (`_ O _ O _ O _ O _`). Si cada grabado ocupa un espacio distinto, nunca habrá dos grabados juntos.\n3. **Ubicar los $3$ grabados distintos en $3$ de esos $5$ espacios:** el primer grabado tiene $5$ espacios disponibles, el segundo $4$ y el tercero $3$:\n$$5 \\times 4 \\times 3 = 60$$\n(Equivalentemente, $\\binom{5}{3} \\times 3! = 10 \\times 6 = 60$.)\n4. **Total de acomodos:**\n$$24 \\times 60 = 1440$$",
+  "hint": "Coloca primero las cuatro pinturas al óleo y observa cuántos espacios (incluyendo los dos extremos) quedan disponibles para insertar los tres grabados distintos sin que dos coincidan en el mismo espacio.",
+  "check": {
+    "answer": "1440",
+    "options": [
+      "144",
+      "240",
+      "1440",
+      "4320"
+    ]
+  }
+}

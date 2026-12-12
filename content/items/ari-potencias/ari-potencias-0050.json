@@ -1,0 +1,26 @@
+{
+  "id": "ari-potencias-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $3^a = 5$ y $9^b = 2$, ¿cuál es el valor de $\\frac{\\sqrt[3]{27^{2a}}}{3^{2b + 1}}$?",
+  "answer": "25/6",
+  "accept": [],
+  "solution": "No es necesario calcular $a$ ni $b$; expresamos el numerador y el denominador en términos de $3^a$ y $9^b$.\n\n1. En el numerador usamos $27 = 3^3$:\n$$27^{2a} = (3^3)^{2a} = 3^{6a}$$\nAl tomar la raíz cúbica dividimos el exponente entre $3$:\n$$\\sqrt[3]{3^{6a}} = 3^{\\frac{6a}{3}} = 3^{2a} = (3^a)^2$$\nSustituimos $3^a = 5$:\n$$(3^a)^2 = 5^2 = 25$$\n\n2. En el denominador separamos la suma en el exponente y usamos $3^2 = 9$:\n$$3^{2b + 1} = 3^{2b} \\cdot 3^1 = (3^2)^b \\cdot 3 = 9^b \\cdot 3$$\nSustituimos $9^b = 2$:\n$$9^b \\cdot 3 = 2 \\cdot 3 = 6$$\n\n3. Dividimos ambos resultados:\n$$\\frac{\\sqrt[3]{27^{2a}}}{3^{2b + 1}} = \\frac{25}{6}$$",
+  "hint": "No intentes despejar $a$ ni $b$. Reescribe $27$ como potencia de $3$ para expresar el numerador usando $3^a$, y separa $3^{2b+1}$ para hacer aparecer $9^b$.",
+  "check": {
+    "answer": "Rational(25,6)"
+  }
+}

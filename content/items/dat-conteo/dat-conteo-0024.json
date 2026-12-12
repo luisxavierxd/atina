@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Se eligen $3$ personas de un grupo de $4$ hombres y $5$ mujeres para una comisión, de modo que haya al menos un hombre. ¿Cuántas comisiones distintas hay? Escribe el número.",
   "answer": "74",

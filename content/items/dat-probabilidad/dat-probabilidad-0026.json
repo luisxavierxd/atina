@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Se lanzan dos dados comunes y se sabe que la suma es $8$. ¿Cuál es la probabilidad de que ambos dados muestren números pares?",
   "options": [

@@ -1,0 +1,26 @@
+{
+  "id": "ari-proporciones-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una verdulería, $3$ kilogramos de jitomate cuestan $42$ pesos. Si el precio por kilogramo es constante, ¿cuántos pesos cuestan $6$ kilogramos de jitomate?",
+  "answer": "84",
+  "accept": [],
+  "solution": "El costo es directamente proporcional a la cantidad de jitomate.\n\nComo $6$ kilogramos es exactamente el doble de $3$ kilogramos ($\\frac{6}{3} = 2$), el precio también se duplica:\n\n$$42 \\times 2 = 84$$\n\nTambién se puede hallar el precio por kilogramo ($\\frac{42}{3} = 14$ pesos) y multiplicar por $6$: $14 \\times 6 = 84$ pesos.",
+  "hint": "Compara $6$ kilogramos con $3$ kilogramos para ver por cuánto debes multiplicar el precio.",
+  "check": {
+    "answer": "84"
+  }
+}

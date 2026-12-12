@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La gráfica de una función lineal $f$ pasa por los puntos $(2, 13)$ y $(5, 4)$. ¿Cuál es el valor de $f(7)$?",
+  "options": [
+    "$-5$",
+    "$-2$",
+    "$1$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de restar nuevamente $9$ a $4$ sin notar que de $x = 5$ a $x = 7$ solo aumentan $2$ unidades y no $3$.",
+    "Correcta. La pendiente es $m = \\frac{4 - 13}{5 - 2} = -3$, por lo que $f(x) = -3x + 19$ y $f(7) = -3(7) + 19 = -2$.",
+    "Incorrecta. Se obtiene al restar la pendiente una sola vez desde $f(5)$ ($4 - 3 = 1$), lo que corresponde a $f(6)$.",
+    "Incorrecta. Surge de usar una pendiente positiva ($+3$) en lugar de negativa al avanzar de $x = 5$ a $x = 7$: $4 + 2(3) = 10$."
+  ],
+  "solution": "Primero calculamos la pendiente $m$ de la función lineal con los puntos $(2, 13)$ y $(5, 4)$:\n\n$$m = \\frac{4 - 13}{5 - 2} = \\frac{-9}{3} = -3$$\n\nCon la forma $f(x) = -3x + b$ y el punto $(2, 13)$ hallamos $b$:\n\n$$13 = -3(2) + b \\implies b = 13 + 6 = 19$$\n\nFinalmente evaluamos en $x = 7$:\n\n$$f(7) = -3(7) + 19 = -21 + 19 = -2$$",
+  "hint": "Calcula primero la pendiente entre los dos puntos dados para saber cuánto cambia $f(x)$ por cada unidad que aumenta $x$.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-5",
+      "-2",
+      "1",
+      "10"
+    ]
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-medium",
-    "batch": "2026-12-12-g64y"
+    "batch": "2026-12-12-g64y",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una feria escolar hay una urna con $3$ boletos rojos y $5$ boletos azules. Si se saca un boleto al azar, ¿cuál es la probabilidad de que sea azul?",
   "options": [

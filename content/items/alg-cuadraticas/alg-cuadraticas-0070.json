@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Las ecuaciones cuadráticas $2x^2 + 2px + 15 = 0$ y $2x^2 + 10x + 3p = 0$ tienen exactamente una solución real en común. ¿Cuál es el valor de $p$?",
+  "options": [
+    "$-\\frac{13}{2}$",
+    "$\\frac{3}{2}$",
+    "$5$",
+    "$\\frac{13}{2}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al restar ambas ecuaciones se obtiene $(p - 5)(2x - 3) = 0$. El caso $p = 5$ produce ecuaciones sin soluciones reales ($\\Delta = -20 < 0$), por lo que la solución común es $x = \\frac{3}{2}$, y al sustituirla resulta $p = -\\frac{13}{2}$.",
+    "Corresponde al valor de la solución real en común ($x = \\frac{3}{2}$), no al valor del parámetro $p$.",
+    "Proviene de elegir $p = 5$ del factor $(p - 5) = 0$ sin verificar que para $p = 5$ ambas ecuaciones se vuelven $2x^2 + 10x + 15 = 0$, cuyo discriminante es negativo y no tiene soluciones reales.",
+    "Proviene de un error de signo al despejar $3p + \\frac{39}{2} = 0$, o al tomar $x = -\\frac{3}{2}$ en lugar de $x = \\frac{3}{2}$."
+  ],
+  "solution": "Sea $x$ la solución real común a ambas ecuaciones:\n\n$$2x^2 + 2px + 15 = 0$$\n$$2x^2 + 10x + 3p = 0$$\n\nRestamos la segunda ecuación de la primera para eliminar $2x^2$:\n\n$$(2p - 10)x + (15 - 3p) = 0$$\n$$2(p - 5)x - 3(p - 5) = 0$$\n$$(p - 5)(2x - 3) = 0$$\n\nAnalizamos los dos casos:\n\n- Si $p = 5$, ambas ecuaciones son $2x^2 + 10x + 15 = 0$, cuyo discriminante es $\\Delta = 10^2 - 4(2)(15) = 100 - 120 = -20 < 0$; por lo tanto no tienen ninguna solución real y se descarta $p = 5$.\n- Por consiguiente, debe cumplirse $2x - 3 = 0$, de donde la solución común es $x = \\frac{3}{2}$.\n\nSustituimos $x = \\frac{3}{2}$ en la primera ecuación:\n\n$$2\\left(\\frac{3}{2}\\right)^2 + 2p\\left(\\frac{3}{2}\\right) + 15 = 0$$\n$$\\frac{9}{2} + 3p + 15 = 0$$\n$$3p = -\\frac{39}{2} \\implies p = -\\frac{13}{2}$$\n\nComprobación: para $p = -\\frac{13}{2}$, las ecuaciones son $(2x - 3)(x - 5) = 0$ y $(2x - 3)(2x + 13) = 0$, que efectivamente comparten una única solución real, $x = \\frac{3}{2}$.",
+  "hint": "Resta una ecuación de la otra para eliminar $2x^2$, factoriza el resultado y verifica si ambos casos producen realmente soluciones reales.",
+  "check": {
+    "answer": "Rational(-13,2)",
+    "options": [
+      "Rational(-13,2)",
+      "Rational(3,2)",
+      "5",
+      "Rational(13,2)"
+    ]
+  }
+}

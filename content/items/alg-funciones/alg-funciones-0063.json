@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la pendiente de la recta cuya ecuación es $5x + 2y = 14$?",
+  "options": [
+    "$-\\frac{5}{2}$",
+    "$-\\frac{2}{5}$",
+    "$\\frac{5}{2}$",
+    "$7$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al despejar $y$ se obtiene $y = -\\frac{5}{2}x + 7$, donde el coeficiente de $x$ es la pendiente $-\\frac{5}{2}$.",
+    "Incorrecta. Se obtiene al invertir el cociente de los coeficientes y calcular $-\\frac{2}{5}$ en lugar de $-\\frac{5}{2}$.",
+    "Incorrecta. Proviene de olvidar cambiar el signo de $5x$ al pasarlo al otro lado de la igualdad.",
+    "Incorrecta. Este número es la ordenada al origen ($\\frac{14}{2} = 7$), no la pendiente de la recta."
+  ],
+  "solution": "Escribimos la ecuación en la forma pendiente-ordenada al origen $y = mx + b$ despejando $y$:\n\n$$5x + 2y = 14$$\n$$2y = -5x + 14$$\n$$y = -\\frac{5}{2}x + 7$$\n\nEl coeficiente de $x$ es la pendiente, por lo que $m = -\\frac{5}{2}$.",
+  "hint": "Despeja $y$ para llevar la ecuación a la forma $y = mx + b$ e identifica el coeficiente $m$.",
+  "check": {
+    "answer": "-Rational(5,2)",
+    "options": [
+      "-Rational(5,2)",
+      "-Rational(2,5)",
+      "Rational(5,2)",
+      "7"
+    ]
+  }
+}

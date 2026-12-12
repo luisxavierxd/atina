@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un vivero en Xochimilco tiene un terreno rectangular de $54\\text{ m}$ de largo por $36\\text{ m}$ de ancho y lo divide en parcelas cuadradas iguales del mayor tamaño posible, sin que sobre terreno. ¿Cuántas parcelas cuadradas se obtienen en total?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$18$",
+    "$24$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este resultado se obtiene al hallar correctamente $3$ parcelas a lo largo y $2$ a lo ancho, pero sumarlas ($3 + 2 = 5$) en lugar de multiplicarlas.",
+    "Correcta. El lado mayor posible es $\\text{mcd}(54, 36) = 18\\text{ m}$, por lo que caben $54 \\div 18 = 3$ parcelas a lo largo y $36 \\div 18 = 2$ a lo ancho; en total $3 \\times 2 = 6$ parcelas.",
+    "Este valor corresponde a la longitud en metros del lado de cada parcela cuadrada ($\\text{mcd}(54, 36) = 18$), no a la cantidad de parcelas.",
+    "Este resultado proviene de usar un divisor común menor, $9\\text{ m}$, obteniendo $6 \\times 4 = 24$ parcelas, lo cual no cumple con el mayor tamaño posible."
+  ],
+  "solution": "Para dividir el terreno en parcelas cuadradas del mayor tamaño posible sin que sobre espacio, el lado de cada parcela debe ser el máximo común divisor de $54$ y $36$:\n\n- $54 = 2 \\times 3^3$\n- $36 = 2^2 \\times 3^2$\n\nEntonces:\n\n$$\\text{mcd}(54, 36) = 2 \\times 3^2 = 18\\text{ m}$$\n\nCalculamos cuántas parcelas caben en cada dirección:\n\n- A lo largo: $54 \\div 18 = 3$\n- A lo ancho: $36 \\div 18 = 2$\n\nEl número total de parcelas cuadradas es:\n\n$$3 \\times 2 = 6$$",
+  "hint": "Primero determina el lado máximo de cada parcela con el máximo común divisor de $54$ y $36$, y después calcula cuántas caben a lo largo y a lo ancho.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "5",
+      "6",
+      "18",
+      "24"
+    ]
+  }
+}

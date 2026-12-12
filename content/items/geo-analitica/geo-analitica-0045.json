@@ -1,0 +1,26 @@
+{
+  "id": "geo-analitica-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de cerámica en Puebla, el costo total $y$ (en pesos) de producir $x$ tazas artesanales sigue una relación lineal. Producir $20$ tazas cuesta $650$ pesos y producir $50$ tazas cuesta $1250$ pesos. Al representar esta relación como una recta en el plano cartesiano, ¿cuál es el valor de su ordenada al origen?",
+  "answer": "250",
+  "accept": [],
+  "solution": "La información nos da dos puntos sobre la recta: $(20, 650)$ y $(50, 1250)$.\nPrimero calculamos la pendiente $m$:\n$$m = \\frac{1250 - 650}{50 - 20} = \\frac{600}{30} = 20$$\nUsamos la forma $y = mx + b$ con $m = 20$ y el punto $(20, 650)$:\n$$650 = 20(20) + b$$\n$$650 = 400 + b \\implies b = 250$$\nComprobamos con el segundo punto: $20(50) + 250 = 1000 + 250 = 1250$. Por lo tanto, la ordenada al origen es $250$.",
+  "hint": "Expresa los dos datos como puntos $(x, y)$, halla primero la pendiente de la recta y luego usa uno de los puntos para encontrar el término constante $b$ en $y = mx + b$.",
+  "check": {
+    "answer": "250"
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Se lanza una moneda justa $5$ veces. ¿Cuál es la probabilidad de obtener exactamente $2$ águilas? Escribe la respuesta como fracción.",
   "answer": "5/16",

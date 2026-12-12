@@ -1,0 +1,26 @@
+{
+  "id": "alg-lineales-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $\\frac{w}{3} - 4 = 5$, ¿cuál es el valor de $w$?",
+  "answer": "27",
+  "accept": [],
+  "solution": "Primero sumamos $4$ en ambos lados de la ecuación:\n\n$$\\frac{w}{3} = 5 + 4$$\n$$\\frac{w}{3} = 9$$\n\nDespués multiplicamos ambos lados por $3$:\n\n$$w = 9 \\times 3 = 27$$\n\nComprobación: $\\frac{27}{3} - 4 = 9 - 4 = 5$.",
+  "hint": "Primero aísla el término $\\frac{w}{3}$ sumando $4$ a ambos lados y luego despeja $w$.",
+  "check": {
+    "answer": "27"
+  }
+}

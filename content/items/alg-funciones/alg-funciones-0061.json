@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La gráfica de la función lineal $h(x) = 9 - 4x$ corta al eje $y$ en el punto $(0, k)$. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$-4$",
+    "$4$",
+    "$5$",
+    "$9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este valor corresponde a la pendiente de la recta ($-4$), no a su intersección con el eje $y$.",
+    "Incorrecta. Proviene de tomar el coeficiente de $x$ sin su signo negativo en lugar del término independiente.",
+    "Incorrecta. Se obtiene al evaluar $h(1) = 9 - 4(1) = 5$ en vez de evaluar en $x = 0$.",
+    "Correcta. El corte con el eje $y$ ocurre cuando $x = 0$, por lo que $k = h(0) = 9 - 4(0) = 9$."
+  ],
+  "solution": "Para hallar el punto donde la gráfica corta al eje $y$, evaluamos la función en $x = 0$:\n\n$$k = h(0) = 9 - 4(0) = 9 - 0 = 9$$\n\nPor lo tanto, el valor de $k$ es $9$.",
+  "hint": "Todo punto sobre el eje $y$ tiene coordenada $x = 0$; sustituye ese valor en la expresión de $h(x)$.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "-4",
+      "4",
+      "5",
+      "9"
+    ]
+  }
+}

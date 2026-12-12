@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0040",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "passageId": "lectura-0040",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "En la línea 5, la palabra «apremio» significa:",
+      "options": [
+        "cuidado",
+        "urgencia",
+        "desgano",
+        "temor"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: aunque acomodar un atril suele hacerse con atención, la frase siguiente indica rapidez, no minuciosidad.",
+        "Correcta: el texto aclara inmediatamente que Sofía estaba «decidida a no perder ni un segundo», lo que confirma el sentido de prisa o urgencia.",
+        "Incorrecta: contradice la actitud entusiasta y resuelta de Sofía en su primer ensayo oficial.",
+        "Incorrecta: el contexto inmediato se refiere a no perder tiempo, no a sentir miedo al preparar su lugar."
+      ],
+      "solution": "La aclaración «decidida a no perder ni un segundo» muestra que «apremio» alude a la prisa o urgencia con que Sofía se preparó.",
+      "hint": "Lee lo que se dice justo después de la coma en esa misma oración."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "Cuando el maestro Nicolás detiene el ensayo, ¿qué se puede inferir acerca de Sofía?",
+      "options": [
+        "Cree que cometió un error de notas y todavía no advierte que el problema es tocar aislada del grupo.",
+        "Reconoce de inmediato que tocó demasiado fuerte y espera una oportunidad para disculparse.",
+        "Siente alivio porque el ritmo del vals le resultaba demasiado rápido para seguirlo.",
+        "Sospecha que el director piensa retirarle su lugar en la banda municipal."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: al esperar un regaño por haberse equivocado de nota, Sofía demuestra que atribuye la pausa a un fallo técnico y aún no nota su falta de integración con la banda.",
+        "Incorrecta: solo después de escuchar en silencio y oír al maestro comprende que tocaba demasiado fuerte y sin atender a los demás.",
+        "Incorrecta: lejos de sentir alivio, se tensa al apretar el clarinete; además, no se atrasaba en el vals, sino que se adelantaba.",
+        "Incorrecta: exagera la situación, pues el texto únicamente señala que esperaba una llamada de atención por una nota errónea."
+      ],
+      "solution": "Al detenerse la música, Sofía espera un regaño por una nota equivocada, lo cual permite inferir que aún no percibe que el verdadero problema era su falta de escucha colectiva.",
+      "hint": "Fíjate en la reacción física y en el pensamiento de Sofía justo cuando la música se detiene en el tercer párrafo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 3–4: «Era su primer ensayo oficial con la banda municipal y quería demostrar que merecía la silla que le habían confiado.»",
+        "Líneas 12–13: «Mantuvo la mirada fija en su partitura, sin voltear hacia sus compañeros de fila.»",
+        "Líneas 18–20: «Sofía apretó el clarinete contra su pecho, segura de que recibiría un regaño por haberse equivocado de nota.»",
+        "Líneas 32–33: «Sofía asintió despacio, mirando por primera vez las partituras vecinas como partes de una conversación.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: explica la motivación inicial de Sofía al llegar al ensayo, pero no su reacción cuando el director lo interrumpe.",
+        "Incorrecta: describe cómo tocaba Sofía antes de la pausa, sin revelar qué pensó al detenerse la música.",
+        "Correcta: muestra directamente que, al parar el ensayo, Sofía asumió que la reprenderían por una nota equivocada, no por tocar desconectada del conjunto.",
+        "Incorrecta: corresponde a un momento posterior, cuando ya ha escuchado y comprendido la explicación del maestro."
+      ],
+      "solution": "La cita muestra explícitamente que Sofía creía que el regaño sería «por haberse equivocado de nota», evidenciando que todavía no identificaba su falta de integración.",
+      "hint": "Busca la oración del tercer párrafo que describe qué esperaba Sofía al instante en que se interrumpió el vals.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "En la línea 29, ¿con qué propósito compara el maestro Nicolás a la banda con un telar?",
+      "options": [
+        "Para sugerir que ensayar en grupo requiere tantas horas de trabajo como tejer una prenda.",
+        "Para indicar que los músicos mayores deben cubrir los errores de los integrantes más jóvenes.",
+        "Para explicar que cada instrumento debe mantener exactamente el mismo volumen durante toda la pieza.",
+        "Para mostrar que la música en conjunto logra su armonía cuando todos los instrumentos se equilibran y se apoyan entre sí."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: interpreta de manera superficial la imagen del telar, pues el maestro no habla de la duración de los ensayos.",
+        "Incorrecta: distorsiona la metáfora, ya que el apoyo entre los hilos es recíproco y no se refiere a jerarquías de edad.",
+        "Incorrecta: contradice la idea de matiz y las palabras del director sobre cuidar el volumen y respetar las pausas.",
+        "Correcta: la imagen de las hebras que se sostienen sin tirar en exceso ilustra que la melodía depende del equilibrio y la cooperación entre todos los músicos."
+      ],
+      "solution": "Nicolás desarrolla la metáfora explicando que, si alguien jala demasiado su hebra, la tela se arruga, mientras que el cuidado del volumen y las pausas permite que la melodía se abra.",
+      "hint": "Lee la oración que sigue inmediatamente a la comparación con el telar en el cuarto párrafo."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué transformación experimenta Sofía entre el ensayo del jueves y la presentación del domingo?",
+      "options": [
+        "Pasa de querer sobresalir por encima de los demás a valorar la escucha y la armonía del trabajo compartido.",
+        "Deja de sentirse nerviosa ante el público porque memoriza por completo la partitura del vals.",
+        "Comprende que el clarinete debe tocarse siempre en voz baja para no molestar a las flautas.",
+        "Decide ceder el protagonismo a las trompetas porque considera que los metales son más importantes."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: al principio busca que su clarinete domine sobre todos, pero el domingo respira al compás de su compañera y descubre que formar parte de una armonía vale más que brillar sola.",
+        "Incorrecta: el relato no menciona miedo al público ni que Sofía memorizara la partitura.",
+        "Incorrecta: generaliza de forma errónea; Sofía suaviza su tono en pasajes serenos, pero también lo eleva cuando los metales le ceden espacio.",
+        "Incorrecta: contradice el aprendizaje final, donde ningún instrumento domina por importancia, sino que dialogan en equilibrio."
+      ],
+      "solution": "Mientras el jueves Sofía quería que su sonido sobresaliera por encima de todos, el domingo deja de buscar su propia voz aislada y valora pertenecer a la armonía común.",
+      "hint": "Compara lo que piensa Sofía al final del primer párrafo con lo que comprende en las últimas líneas del texto."
+    }
+  ]
+}

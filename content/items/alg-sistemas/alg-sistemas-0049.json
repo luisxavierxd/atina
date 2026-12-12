@@ -1,0 +1,29 @@
+{
+  "id": "alg-sistemas-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El siguiente sistema de ecuaciones en las variables $x$ y $y$ no tiene solución, donde $k$ es una constante:\n\n$(k - 1)x - 14 = -6y$\n$4x + 9y = 15$\n\n¿Cuál es el valor de $k$?",
+  "answer": "11/3",
+  "accept": [
+    "22/6",
+    "33/9"
+  ],
+  "solution": "Reescribimos la primera ecuación en la forma estándar $ax + by = c$:\n\n$(k - 1)x + 6y = 14$\n$4x + 9y = 15$\n\nPara que un sistema lineal $2 \\times 2$ no tenga solución, los coeficientes de $x$ y $y$ deben ser proporcionales, pero sin mantener esa proporción con los términos independientes:\n\n$\\frac{k - 1}{4} = \\frac{6}{9} \\neq \\frac{14}{15}$\n\nComo $\\frac{6}{9} = \\frac{2}{3} = \\frac{10}{15} \\neq \\frac{14}{15}$, la condición sobre los términos independientes se cumple. Resolvemos la proporción:\n\n$\\frac{k - 1}{4} = \\frac{2}{3}$\n$k - 1 = \\frac{8}{3}$\n$k = \\frac{8}{3} + 1 = \\frac{11}{3}$\n\nPor lo tanto, el valor de $k$ es $\\frac{11}{3}$.",
+  "hint": "Acomoda primero ambas ecuaciones en la forma $ax + by = c$. Un sistema lineal no tiene solución cuando los coeficientes de $x$ y $y$ son proporcionales, pero los términos independientes no.",
+  "check": {
+    "answer": "Rational(11,3)"
+  }
+}

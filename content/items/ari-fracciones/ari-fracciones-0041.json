@@ -1,0 +1,26 @@
+{
+  "id": "ari-fracciones-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $\\frac{3}{5} \\times 10$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Multiplicamos el numerador por $10$ y dividimos entre $5$:\n$\\frac{3}{5} \\times 10 = \\frac{3 \\times 10}{5} = \\frac{30}{5} = 6$\nEl valor es $6$.",
+  "hint": "Multiplica el numerador por $10$ y después divide el resultado entre el denominador.",
+  "check": {
+    "answer": "6"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $x^2 - 5x - 14 = 0$?",
+  "options": [
+    "$2$",
+    "$5$",
+    "$7$",
+    "$14$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: aparece al factorizar con los signos invertidos como $(x + 7)(x - 2) = 0$ y tomar $x = 2$.",
+    "Incorrecta: toma el opuesto del coeficiente lineal sin factorizar ni resolver la ecuación.",
+    "Correcta: al factorizar se obtiene $(x - 7)(x + 2) = 0$, cuyas soluciones son $x = 7$ y $x = -2$; la positiva es $7$.",
+    "Incorrecta: confunde el valor absoluto del término independiente con la raíz de la ecuación."
+  ],
+  "solution": "Buscamos dos números cuyo producto sea $-14$ y cuya suma sea $-5$. Esos números son $-7$ y $2$:\n\n$$(x - 7)(x + 2) = 0$$\n\nIgualamos cada factor a cero:\n\n$$x - 7 = 0 \\Rightarrow x = 7$$\n$$x + 2 = 0 \\Rightarrow x = -2$$\n\nLa solución positiva es $x = 7$.",
+  "hint": "Factoriza el trinomio buscando dos enteros que multiplicados den $-14$ y sumados den $-5$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "2",
+      "5",
+      "7",
+      "14"
+    ]
+  }
+}

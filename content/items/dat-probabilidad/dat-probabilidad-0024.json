@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc"
+    "batch": "2026-12-12-jg4n-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Se elige una urna al azar lanzando una moneda. La urna A tiene $2$ bolas rojas y $2$ blancas; la urna B tiene $3$ rojas y $1$ blanca. Después se saca una bola de la urna elegida. ¿Cuál es la probabilidad de que sea roja?",
   "options": [

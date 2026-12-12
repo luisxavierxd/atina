@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuántos números primos hay entre $30$ y $50$?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Los únicos números primos entre $30$ y $50$ son $31$, $37$, $41$, $43$ y $47$, es decir, $5$ números.",
+    "Este resultado aparece al contar erróneamente un número compuesto impar como primo, por ejemplo $39 = 3 \\times 13$ o $49 = 7 \\times 7$.",
+    "Este resultado se obtiene al incluir dos impares compuestos como si fueran primos (por ejemplo, $39$ y $49$).",
+    "Este resultado surge de descartar únicamente los pares y los múltiplos de $5$, sin verificar que $33$, $39$ y $49$ son compuestos."
+  ],
+  "solution": "Todos los números pares entre $30$ y $50$ son divisibles entre $2$, por lo que solo revisamos los números impares:\n\n- $31$: primo.\n- $33 = 3 \\times 11$: compuesto.\n- $35 = 5 \\times 7$: compuesto.\n- $37$: primo.\n- $39 = 3 \\times 13$: compuesto.\n- $41$: primo.\n- $43$: primo.\n- $45 = 5 \\times 9$: compuesto.\n- $47$: primo.\n- $49 = 7 \\times 7$: compuesto.\n\nEn total hay $5$ números primos entre $30$ y $50$.",
+  "hint": "Descarta primero los números pares y los que terminan en $5$; luego revisa cuáles de los impares restantes son divisibles entre $3$ o entre $7$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "alg-cuadraticas-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $x$ que satisface la ecuación $4x^2 - 12x + 9 = 0$?",
+  "answer": "3/2",
+  "accept": [
+    "1.5",
+    "1.50",
+    "6/4",
+    "9/6",
+    "12/8"
+  ],
+  "solution": "Observamos que el lado izquierdo es un trinomio cuadrado perfecto, pues $(2x)^2 = 4x^2$, $3^2 = 9$ y $-2(2x)(3) = -12x$:\n\n$$(2x - 3)^2 = 0$$\n\nEntonces $2x - 3 = 0$, de donde:\n\n$$x = \\frac{3}{2} = 1.5$$\n\n(También se obtiene con la fórmula general: $x = \\frac{12 \\pm \\sqrt{144 - 144}}{8} = \\frac{12}{8} = \\frac{3}{2}$).",
+  "hint": "Verifica si el trinomio es un cuadrado perfecto o calcula su discriminante en la fórmula general.",
+  "check": {
+    "answer": "Rational(3,2)"
+  }
+}

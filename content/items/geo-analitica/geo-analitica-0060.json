@@ -1,0 +1,43 @@
+{
+  "id": "geo-analitica-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano, existen dos rectas distintas que pasan por el punto $(3, 4)$ y forman con los ejes coordenados un triángulo en el primer cuadrante cuya área es $27$. ¿Cuál es la suma de las pendientes de estas dos rectas?",
+  "options": [
+    "$-\\frac{26}{3}$",
+    "$-6$",
+    "$-\\frac{10}{3}$",
+    "$-\\frac{15}{8}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Surge de desarrollar $(4 - 3m)^2$ con error de signo como $9m^2 + 24m + 16$, obteniendo $9m^2 + 78m + 16 = 0$ y suma de pendientes $-\\frac{78}{9} = -\\frac{26}{3}$.",
+    "Incorrecta. Omite el término cruzado $-24m$ al expandir $(4 - 3m)^2$, lo que produce $9m^2 + 54m + 16 = 0$ y suma de pendientes $-\\frac{54}{9} = -6$.",
+    "Correcta. Al expresar los interceptos en términos de $m$ e igualar el área a $27$ resulta $9m^2 + 30m + 16 = 0$, cuyas raíces son $-\\frac{2}{3}$ y $-\\frac{8}{3}$ y cuya suma es $-\\frac{10}{3}$.",
+    "Incorrecta. Intercambia las coordenadas del punto al plantear $y - 3 = m(x - 4)$, obteniendo $16m^2 + 30m + 9 = 0$ y suma de pendientes $-\\frac{30}{16} = -\\frac{15}{8}$."
+  ],
+  "solution": "1. Una recta que pasa por $(3, 4)$ con pendiente $m$ tiene ecuación:\n\n$$y - 4 = m(x - 3) \\implies y = mx + (4 - 3m)$$\n\nPara formar un triángulo en el primer cuadrante, ambos interceptos deben ser positivos, lo que implica $m < 0$.\n\n2. Hallamos los cortes con los ejes:\n- Ordenada al origen ($x = 0$): $b = 4 - 3m > 0$.\n- Abscisa al origen ($y = 0$): $a = \\frac{3m - 4}{m} > 0$.\n\n3. Imponemos que el área del triángulo rectángulo sea $27$:\n\n$$\\frac{1}{2} \\cdot (4 - 3m) \\cdot \\left(\\frac{3m - 4}{m}\\right) = 27$$\n\nComo $(4 - 3m)(3m - 4) = -(3m - 4)^2$, multiplicamos ambos lados por $2m$:\n\n$$-(9m^2 - 24m + 16) = 54m$$\n\n$$9m^2 + 30m + 16 = 0$$\n\n4. Factorizamos la cuadrática: $(3m + 2)(3m + 8) = 0$, de modo que $m_1 = -\\frac{2}{3}$ y $m_2 = -\\frac{8}{3}$ (o directamente por relaciones de Vieta, $m_1 + m_2 = -\\frac{30}{9}$). La suma es:\n\n$$-\\frac{2}{3} + \\left(-\\frac{8}{3}\\right) = -\\frac{10}{3}$$",
+  "hint": "Escribe la recta en forma punto-pendiente en función de $m$, expresa los cortes con ambos ejes en términos de $m$ y sustitúyelos en la fórmula del área del triángulo.",
+  "check": {
+    "answer": "Rational(-10,3)",
+    "options": [
+      "Rational(-26,3)",
+      "-6",
+      "Rational(-10,3)",
+      "Rational(-15,8)"
+    ]
+  }
+}

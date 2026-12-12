@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuántos dígitos tiene el número entero que resulta de calcular $4^9 \\cdot 5^{13}$?",
+  "options": [
+    "$13$",
+    "$14$",
+    "$15$",
+    "$18$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde únicamente a la cantidad de ceros de $10^{13}$, olvidando contar los dos dígitos del factor $32$.",
+    "Incorrecta: se obtiene al sumar solo $1$ al exponente de $10^{13}$ (como si $32$ tuviera un solo dígito) o al tomar directamente el exponente $14$ de $3.2 \\times 10^{14}$.",
+    "Correcta: $4^9 \\cdot 5^{13} = 2^{18} \\cdot 5^{13} = 2^5 \\cdot (2 \\cdot 5)^{13} = 32 \\cdot 10^{13}$, que consta de $32$ seguido de $13$ ceros, es decir, $2 + 13 = 15$ dígitos.",
+    "Incorrecta: resulta de tomar el mayor exponente ($2^{18}$) como la cantidad total de dígitos del producto."
+  ],
+  "solution": "Reescribimos $4^9$ en base $2$ para agrupar factores de $2$ y $5$ en potencias de $10$:\n\n$$4^9 \\cdot 5^{13} = (2^2)^9 \\cdot 5^{13} = 2^{18} \\cdot 5^{13}$$\n\nSeparamos $2^{18} = 2^5 \\cdot 2^{13}$ para igualar el exponente de $5^{13}$:\n\n$$2^5 \\cdot 2^{13} \\cdot 5^{13} = 32 \\cdot (2 \\cdot 5)^{13} = 32 \\cdot 10^{13}$$\n\nEl número $32 \\cdot 10^{13}$ se escribe con los $2$ dígitos de $32$ seguidos de $13$ ceros:\n\n$$2 + 13 = 15\\text{ dígitos}$$",
+  "hint": "Expresa $4^9$ como potencia de $2$ y agrupa la mayor cantidad posible de pares $2 \\cdot 5 = 10$ para contar fácilmente los ceros y las cifras iniciales.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "18"
+    ]
+  }
+}

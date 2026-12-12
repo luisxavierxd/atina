@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $5^{-2}$?",
+  "options": [
+    "$-25$",
+    "$-10$",
+    "$-\\frac{1}{25}$",
+    "$\\frac{1}{25}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error de concepto: se calculó $5^2 = 25$ y se puso signo negativo al resultado debido al signo del exponente.",
+    "Error de operación: se multiplicó la base por el exponente ($5 \\times (-2) = -10$) en lugar de aplicar la definición de potencia negativa.",
+    "Error de signo: se invirtió correctamente la potencia a $\\frac{1}{5^2}$, pero se mantuvo el signo negativo del exponente en la fracción.",
+    "Correcta: un exponente negativo indica el recíproco de la potencia con exponente positivo, así que $5^{-2} = \\frac{1}{5^2} = \\frac{1}{25}$."
+  ],
+  "solution": "Por la definición de exponente negativo, $a^{-n} = \\frac{1}{a^n}$ para $a \\neq 0$:\n$$5^{-2} = \\frac{1}{5^2} = \\frac{1}{25}$$",
+  "hint": "Un exponente negativo no hace negativo al número, sino que toma el recíproco de la potencia positiva.",
+  "check": {
+    "answer": "Rational(1,25)",
+    "options": [
+      "-25",
+      "-10",
+      "Rational(-1,25)",
+      "Rational(1,25)"
+    ]
+  }
+}

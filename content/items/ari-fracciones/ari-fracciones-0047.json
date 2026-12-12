@@ -1,0 +1,29 @@
+{
+  "id": "ari-fracciones-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una oficina de mensajería se pesan cuatro paquetes pequeños cuyos pesos, en kilogramos, son $\\frac{3}{4}$, $0.68$, $\\frac{4}{5}$ y $0.72$. ¿Cuál es la diferencia, en kilogramos, entre el paquete más pesado y el más ligero?",
+  "answer": "0.12",
+  "accept": [
+    ".12",
+    "3/25"
+  ],
+  "solution": "1. Convertimos las fracciones a decimales:\n$\\frac{3}{4} = 0.75$ y $\\frac{4}{5} = 0.80$.\n2. Ordenamos los cuatro pesos de menor a mayor:\n$0.68 < 0.72 < 0.75 < 0.80$.\n3. Restamos el peso menor al mayor:\n$0.80 - 0.68 = 0.12$\nLa diferencia entre el paquete más pesado y el más ligero es $0.12$ kilogramos (o $\\frac{3}{25}$).",
+  "hint": "Expresa las fracciones como números decimales para ordenar los cuatro pesos de menor a mayor.",
+  "check": {
+    "answer": "Rational(3,25)"
+  }
+}

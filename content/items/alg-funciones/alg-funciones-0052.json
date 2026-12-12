@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La gráfica de la función lineal $f(x) = 3x + b$ pasa por el punto $(2, 11)$. ¿Cuál es el valor de la ordenada al origen $b$?",
+  "options": [
+    "$-5$",
+    "$5$",
+    "$9$",
+    "$17$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se obtiene al restar en orden inverso al despejar $b$: $6 - 11 = -5$.",
+    "Correcta. Al sustituir $x = 2$ y $f(2) = 11$ se obtiene $3(2) + b = 11$, es decir, $6 + b = 11$, por lo que $b = 5$.",
+    "Se obtiene al omitir la multiplicación por $3$ y resolver $2 + b = 11$.",
+    "Se obtiene al sumar $6$ en lugar de restarlo: $11 + 6 = 17$."
+  ],
+  "solution": "Como el punto $(2, 11)$ pertenece a la gráfica, se cumple que $f(2) = 11$. Sustituimos en la regla de la función:\n$$3(2) + b = 11$$\n$$6 + b = 11$$\nRestamos $6$ en ambos lados:\n$$b = 5$$",
+  "hint": "Si un punto $(x_0, y_0)$ está en la gráfica de $f$, entonces se cumple que $f(x_0) = y_0$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-5",
+      "5",
+      "9",
+      "17"
+    ]
+  }
+}

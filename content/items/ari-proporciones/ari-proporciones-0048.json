@@ -1,0 +1,28 @@
+{
+  "id": "ari-proporciones-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Durante la temporada alta, un hotel de playa aumenta su tarifa por noche en un $60\\%$. Al terminar la temporada alta, ¿en qué porcentaje debe reducir esa nueva tarifa para regresar exactamente a la tarifa original? (Escribe únicamente el valor numérico del porcentaje, sin el símbolo $\\%$.)",
+  "answer": "37.5",
+  "accept": [
+    "75/2"
+  ],
+  "solution": "Como el porcentaje de reducción no depende de la tarifa inicial, podemos suponer una tarifa original de $100$ pesos.\n\n1. Con un aumento del $60\\%$, la tarifa de temporada alta es:\n$$100 + 60 = 160\\text{ pesos}$$\n\n2. Para volver a $100$ pesos, se debe reducir la tarifa en $60$ pesos respecto a la base de $160$ pesos:\n$$\\frac{60}{160} = \\frac{6}{16} = \\frac{3}{8}$$\n\n3. Convertimos esa fracción a porcentaje:\n$$\\frac{3}{8} \\times 100\\% = \\frac{300}{8}\\% = \\frac{75}{2}\\% = 37.5\\%$$\n\nDebe reducir la nueva tarifa en $37.5\\%$.",
+  "hint": "Supón que la tarifa original es de $100$ pesos y calcula qué fracción de la tarifa aumentada representa la rebaja necesaria.",
+  "check": {
+    "answer": "Rational(75, 2)"
+  }
+}

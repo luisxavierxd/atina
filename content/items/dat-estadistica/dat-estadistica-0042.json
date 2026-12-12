@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una panadería artesanal de Morelia se registró la cantidad de roscas vendidas durante $5$ días de una semana:\n\n| Día | Roscas vendidas |\n| :--- | :---: |\n| Lunes | $14$ |\n| Martes | $23$ |\n| Miércoles | $18$ |\n| Jueves | $31$ |\n| Viernes | $19$ |\n\n¿Cuál es el rango del número de roscas vendidas en esos $5$ días?",
+  "answer": "17",
+  "accept": [],
+  "solution": "El **rango** es la diferencia entre el valor máximo y el valor mínimo del conjunto de datos.\n\n1. Valor máximo: $31$ (jueves).\n2. Valor mínimo: $14$ (lunes).\n3. Restamos ambos valores:\n$$31 - 14 = 17$$\n\nPor lo tanto, el rango es **$17$**.",
+  "hint": "Ubica la mayor y la menor cantidad de roscas vendidas en la tabla y calcula su diferencia.",
+  "check": {
+    "answer": "17"
+  }
+}

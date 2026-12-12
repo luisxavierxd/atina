@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0043",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "passageId": "lectura-0043",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "En la línea 14, la palabra «exánime» se emplea para indicar que una oración traducida puede resultar",
+      "options": [
+        "incompleta por la omisión de vocablos clave.",
+        "incomprensible por faltas de ortografía.",
+        "desprovista de vitalidad rítmica y expresiva.",
+        "excesivamente breve frente al texto original."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es incorrecta porque el texto señala expresamente que la oración «puede conservar todos sus equivalentes léxicos», por lo que no se han omitido vocablos.",
+        "Es incorrecta porque el párrafo no trata sobre normas ortográficas, sino sobre el ritmo, el acento y la cadencia del lenguaje.",
+        "Es correcta porque «exánime» (sin aliento o sin vida) se usa en sentido figurado para describir una frase que, pese a conservar sus equivalentes de diccionario, pierde la fuerza de su prosodia y su cadencia.",
+        "Es incorrecta porque el ejemplo inmediato muestra que un calco descuidado tiende a «estirar la cadencia», no a acortar en exceso la oración."
+      ],
+      "solution": "En el segundo párrafo se contrapone la conservación de los equivalentes léxicos con la pérdida de la prosodia y la cadencia; por ello, «exánime» alude a una oración sin vigor rítmico ni expresivo.",
+      "hint": "Revisa en el segundo párrafo qué elemento falla cuando se conservan todas las equivalencias del diccionario pero cambia la sintaxis."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "En la línea 30, la metáfora sirve principalmente para destacar",
+      "options": [
+        "el equilibrio delicado que exige evitar dos excesos opuestos.",
+        "la precariedad económica que padecen quienes traducen literatura.",
+        "la necesidad de preferir siempre la fidelidad literal al original.",
+        "la facilidad con que el lector abandona obras escritas en otros idiomas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Es correcta porque la imagen de la «cornisa estrecha» cierra la exposición de dos peligros contrarios —la asimilación excesiva y la literalidad rígida— entre los cuales debe mantenerse el traductor.",
+        "Es incorrecta porque el pasaje alude a un dilema estilístico y cultural del oficio, no a condiciones económicas o laborales.",
+        "Es incorrecta porque el texto critica precisamente «la literalidad que asfixia la lectura» como una de las dos tentaciones que empobrecen el resultado.",
+        "Es incorrecta porque el sujeto de la metáfora es el traductor y la dificultad de su labor, no la impaciencia del lector."
+      ],
+      "solution": "La metáfora resume el cierre del tercer párrafo: entre «la asimilación que suprime la diferencia» y «la literalidad que asfixia la lectura», el traductor debe sostener un equilibrio precario.",
+      "hint": "Observa las dos posturas extremas que se describen en la misma oración justo antes de la metáfora."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "A partir del cuarto párrafo, puede inferirse que para el autor una buena traducción",
+      "options": [
+        "logra neutralizar toda pérdida mediante una equivalencia precisa entre idiomas.",
+        "suprime las marcas de origen del texto para integrarlo sin fricciones a la cultura receptora.",
+        "deforma la lengua receptora con tal de reproducir fielmente la arquitectura del original.",
+        "sostiene una tensión fecunda entre conservar la alteridad del original y atender la música propia."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es incorrecta porque el autor propone abandonar «la metáfora mercantil del intercambio exacto» y admite que algo inevitablemente se extravía.",
+        "Es incorrecta porque borrar los rasgos de procedencia equivale a exigir al huésped que olvide su acento, postura que el párrafo descarta.",
+        "Es incorrecta porque forzar la lengua de llegada corresponde a «derrumbar las paredes» para imitar el hogar del visitante, lo cual el autor también rechaza.",
+        "Es correcta porque la analogía de la hospitalidad y su aplicación a la «versión afortunada» muestran que el acierto consiste en preservar la huella del origen sin sacrificar la sonoridad del idioma que acoge al texto."
+      ],
+      "solution": "El cuarto párrafo compara la traducción con recibir a un huésped: una versión lograda respeta tanto la procedencia extraña de la obra como la música del idioma que la recibe.",
+      "hint": "Analiza cómo se corresponde la imagen del huésped en casa con lo que se afirma enseguida sobre una «versión afortunada»."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 31–32: «Acaso convenga abandonar la metáfora mercantil del intercambio exacto y pensar la traducción como un acto de hospitalidad.»",
+        "Líneas 36–38: «Del mismo modo, una versión afortunada no oculta la procedencia del texto ni renuncia a la música del idioma que lo acoge.»",
+        "Líneas 38–40: «Acepta que algo inevitablemente se extravía en el tránsito y que esa pérdida obliga a reinventar el equilibrio.»",
+        "Líneas 41–42: «Lejos de ser un fracaso, la imperfección de toda traducción explica por qué las obras antiguas continúan renaciendo.»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es incorrecta porque introduce la comparación con la hospitalidad, pero aún no especifica los dos aspectos que debe conciliar una buena traducción.",
+        "Es correcta porque expresa directamente que una versión lograda mantiene visibles tanto la procedencia del texto original como la musicalidad de la lengua receptora.",
+        "Es incorrecta porque se enfoca en la pérdida inevitable durante el paso de un idioma a otro, no en la conciliación entre alteridad y sonoridad propia.",
+        "Es incorrecta porque pertenece al párrafo final y explica la vigencia histórica de las retraducciones, no las cualidades de una buena versión señaladas en la pregunta anterior."
+      ],
+      "solution": "La segunda cita respalda de manera directa la inferencia de la pregunta anterior al unir explícitamente el respeto por la procedencia del texto con el cuidado de la música del idioma receptor.",
+      "hint": "Busca en el cuarto párrafo la oración que traslada la metáfora del huésped directamente al resultado de una traducción.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál de las siguientes afirmaciones expresa mejor la idea central del texto?",
+      "options": [
+        "Los diccionarios resultan insuficientes porque las obras antiguas carecen de equivalentes léxicos en las lenguas actuales.",
+        "Una obra literaria solo preserva su valor estético cuando se traduce con estricta fidelidad a la sintaxis del idioma de partida.",
+        "Traducir es una labor provisional e imperfecta que, al acoger lo ajeno sin borrarlo, mantiene vivo el diálogo entre lenguas.",
+        "Cada época debe adaptar las obras extranjeras con modismos locales para eliminar cualquier dificultad durante la lectura."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es incorrecta porque reduce el argumento a un detalle parcial y erróneo: el texto señala que incluso cuando existen equivalentes léxicos, los diccionarios no resuelven la prosodia.",
+        "Es incorrecta porque contradice la crítica del tercer párrafo a la literalidad rígida que genera giros torpes y asfixia la lectura.",
+        "Es correcta porque integra los ejes del ensayo: la traducción no traslada sentidos intactos ni concluye de forma definitiva, sino que acoge la diferencia con hospitalidad y sostiene la memoria común entre lenguas.",
+        "Es incorrecta porque propone la «domesticación» con modismos locales, justamente la primera tentación que el autor reprueba en el tercer párrafo."
+      ],
+      "solution": "A lo largo de los cinco párrafos, el autor descarta la equivalencia mecánica, define la traducción como hospitalidad ante una pérdida inevitable y concluye que su carácter provisional sostiene la memoria compartida entre lenguas.",
+      "hint": "Considera el recorrido completo del ensayo: desde la crítica al traslado mecánico hasta el papel cultural que se le atribuye a la traducción en el párrafo final."
+    }
+  ]
+}

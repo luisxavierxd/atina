@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de relojería en Pachuca se mide un resorte cuyo diámetro es de $6.2 \\times 10^{-3}\\text{ m}$. ¿Cómo se expresa esta medida, en metros, en forma decimal?",
+  "options": [
+    "$0.00062$",
+    "$0.0062$",
+    "$0.062$",
+    "$6\\,200$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: corresponde a $6.2 \\times 10^{-4}$; proviene de agregar tres ceros después del punto decimal en lugar de recorrer el punto tres lugares a la izquierda.",
+    "Correcta: el exponente $-3$ indica recorrer el punto decimal tres lugares hacia la izquierda, lo que da $0.0062$.",
+    "Incorrecta: corresponde a $6.2 \\times 10^{-2}$, al recorrer el punto decimal solo dos lugares a la izquierda.",
+    "Incorrecta: resulta de ignorar el signo negativo del exponente y recorrer el punto decimal tres lugares hacia la derecha ($6.2 \\times 10^3$)."
+  ],
+  "solution": "Para convertir $6.2 \\times 10^{-3}$ a forma decimal, el exponente $-3$ indica que el punto decimal debe recorrerse $3$ lugares hacia la izquierda:\n\n$$6.2 \\times 10^{-3} = \\frac{6.2}{1\\,000} = 0.0062$$\n\nPor lo tanto, el diámetro es $0.0062\\text{ m}$.",
+  "hint": "Un exponente negativo en la potencia de $10$ indica cuántos lugares debes recorrer el punto decimal hacia la izquierda.",
+  "check": {
+    "answer": "Rational(31, 5000)",
+    "options": [
+      "Rational(31, 50000)",
+      "Rational(31, 5000)",
+      "Rational(31, 500)",
+      "6200"
+    ]
+  }
+}

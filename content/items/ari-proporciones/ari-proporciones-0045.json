@@ -1,0 +1,28 @@
+{
+  "id": "ari-proporciones-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un puente peatonal que mide $72$ metros de largo se representa en una maqueta construida a escala $1:500$. ¿Cuántos centímetros mide el puente en la maqueta?",
+  "answer": "14.4",
+  "accept": [
+    "72/5"
+  ],
+  "solution": "1. Convertimos la longitud real de metros a centímetros (como $1\\text{ m} = 100\\text{ cm}$):\n$$72\\text{ m} = 72 \\times 100\\text{ cm} = 7\\,200\\text{ cm}$$\n\n2. Aplicamos la escala $1:500$ dividiendo entre $500$:\n$$\\frac{7\\,200}{500} = \\frac{72}{5} = 14.4\\text{ cm}$$\n\nEl puente mide $14.4$ centímetros en la maqueta.",
+  "hint": "Primero convierte los metros a centímetros y después divide esa medida entre el factor de la escala.",
+  "check": {
+    "answer": "Rational(72, 5)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0049",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una casa de cultura en Toluca ofrece $6$ talleres vespertinos distintos: pintura, teatro, guitarra, cerámica, fotografía y danza. Si un estudiante decide inscribirse a $1$ o a $2$ talleres diferentes este semestre, ¿de cuántas maneras distintas puede elegir su inscripción?",
+  "options": [
+    "$21$",
+    "$30$",
+    "$36$",
+    "$90$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Hay $6$ maneras de elegir $1$ taller y $\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$ maneras de elegir $2$ talleres distintos sin importar el orden; al ser casos excluyentes se suman: $6 + 15 = 21$.",
+    "Incorrecta. Corresponde a $6 \\times 5 = 30$, es decir, contar únicamente el caso de $2$ talleres considerando el orden y omitir la opción de inscribirse a $1$ solo taller.",
+    "Incorrecta. Resulta de sumar $6 + 6 \\times 5 = 36$, olvidando dividir entre $2$ al contar las parejas de talleres porque el orden de elección no importa.",
+    "Incorrecta. Se obtiene al multiplicar $6 \\times 15 = 90$, aplicando el principio multiplicativo a dos casos que no ocurren a la vez y que deben sumarse."
+  ],
+  "solution": "Dividimos el conteo en dos casos mutuamente excluyentes:\n\n1. **Elegir $1$ taller:**\n$$\\binom{6}{1} = 6$$\n2. **Elegir $2$ talleres distintos** (sin importar el orden):\n$$\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$$\n3. Como el estudiante elige una opción o la otra, sumamos ambos resultados:\n$$6 + 15 = 21$$\n\nHay $21$ maneras distintas de elegir la inscripción.",
+  "hint": "Separa el problema en dos casos: inscribirse a un solo taller o inscribirse a dos talleres (sin que importe el orden), y luego decide si debes sumar o multiplicar los resultados.",
+  "check": {
+    "answer": "21",
+    "options": [
+      "21",
+      "30",
+      "36",
+      "90"
+    ]
+  }
+}

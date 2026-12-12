@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para una exposición de arquitectura se construye la maqueta de una torre de $45$ metros de altura a una escala de $1:150$. ¿Cuántos centímetros mide la torre en la maqueta?",
+  "options": [
+    "$0.3$",
+    "$3$",
+    "$30$",
+    "$300$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Es el resultado de dividir $\\frac{45}{150} = 0.3$, que corresponde a la altura en metros, sin convertirla a centímetros.",
+    "Incorrecta. Multiplica la medida en metros ($0.3\\text{ m}$) por $10$ en lugar de por $100$ al convertir a centímetros.",
+    "Correcta. Al convertir $45\\text{ m} = 4\\,500\\text{ cm}$ y dividir entre el factor de escala $150$, se obtiene $\\frac{4\\,500}{150} = 30\\text{ cm}$.",
+    "Incorrecta. Convierte los metros a milímetros multiplicando $0.3$ por $1\\,000$ en lugar de por $100$."
+  ],
+  "solution": "Primero convertimos la altura real de metros a centímetros, recordando que $1\\text{ m} = 100\\text{ cm}$:\n\n$$45\\text{ m} = 45 \\times 100\\text{ cm} = 4\\,500\\text{ cm}$$\n\nComo la escala es $1:150$, cada $150\\text{ cm}$ reales corresponden a $1\\text{ cm}$ en la maqueta:\n\n$$\\text{Altura en maqueta} = \\frac{4\\,500}{150} = \\frac{450}{15} = 30\\text{ cm}$$",
+  "hint": "Convierte primero los $45$ metros a centímetros antes de aplicar la escala $1:150$.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "Rational(3,10)",
+      "3",
+      "30",
+      "300"
+    ]
+  }
+}

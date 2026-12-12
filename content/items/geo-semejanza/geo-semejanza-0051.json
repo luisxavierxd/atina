@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un taller de carpintería en Guadalajara se fabrican dos escuadras triangulares semejantes. Cada lado de la escuadra grande mide el triple que el lado correspondiente de la escuadra pequeña. Si el lado más corto de la escuadra pequeña mide $4\\text{ cm}$, ¿cuánto mide el lado correspondiente de la escuadra grande?",
+  "options": [
+    "$7\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$9\\text{ cm}$",
+    "$12\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Este valor resulta de sumar $4 + 3 = 7$ en lugar de multiplicar por la razón de semejanza.",
+    "Incorrecto. Este valor corresponde al doble ($4 \\times 2 = 8$), no al triple de la medida dada.",
+    "Incorrecto. Este valor se obtiene al calcular $3^2 = 9$ y olvidar multiplicar por la longitud del lado ($4\\text{ cm}$).",
+    "Correcto. Como los triángulos son semejantes con razón $3$, el lado correspondiente mide $4 \\times 3 = 12\\text{ cm}$."
+  ],
+  "solution": "En dos triángulos semejantes, cada lado del triángulo mayor se obtiene multiplicando su lado correspondiente del triángulo menor por la razón de semejanza $k$.\n\nAquí $k = 3$ y el lado más corto de la escuadra pequeña mide $4\\text{ cm}$, por lo que:\n\n$$L = 4 \\times 3 = 12\\text{ cm}$$",
+  "hint": "Cuando un triángulo es semejante a otro con factor de escala $3$, ¿qué operación debes aplicar a la longitud de cada lado?",
+  "check": {
+    "answer": "12",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "12"
+    ]
+  }
+}

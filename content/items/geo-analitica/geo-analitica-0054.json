@@ -1,0 +1,43 @@
+{
+  "id": "geo-analitica-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un taller de impresión en Guadalajara cobra una cuota fija por preparación de diseño más un precio constante por cada cartel impreso. Por un pedido de $20$ carteles cobra $350$ pesos y por uno de $50$ carteles cobra $650$ pesos. ¿Cuál de las siguientes expresiones representa el costo total $y$, en pesos, de un pedido de $x$ carteles?",
+  "options": [
+    "$15x + 50$",
+    "$10x + 350$",
+    "$150x + 10$",
+    "$10x + 150$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Surge de calcular el costo por cartel dividiendo $650 - 350 = 300$ entre $20$ en lugar de entre $50 - 20 = 30$.",
+    "Incorrecta. Calcula correctamente la pendiente ($10$), pero usa el costo del pedido de $20$ carteles ($350$) como si fuera la cuota fija.",
+    "Incorrecta. Intercambia los papeles de la pendiente ($10$) y la ordenada al origen ($150$) en la expresión $mx + b$.",
+    "Correcta. La pendiente es $m = \\frac{650 - 350}{50 - 20} = 10$ y la cuota fija es $b = 350 - 10(20) = 150$, dando $10x + 150$."
+  ],
+  "solution": "Representamos los pedidos como dos puntos en el plano: $(20, 350)$ y $(50, 650)$.\n\n1. Calculamos el costo por cartel (la pendiente $m$):\n\n$$m = \\frac{650 - 350}{50 - 20} = \\frac{300}{30} = 10$$\n\n2. Hallamos la cuota fija (ordenada al origen $b$) usando el punto $(20, 350)$ en $y = mx + b$:\n\n$$350 = 10(20) + b \\implies 350 = 200 + b \\implies b = 150$$\n\nPor lo tanto, el costo total en función de $x$ es $10x + 150$.",
+  "hint": "Modela los dos pedidos como puntos $(x, y)$, encuentra primero el costo por cada cartel adicional y después calcula la cuota fija.",
+  "check": {
+    "answer": "10*x + 150",
+    "options": [
+      "15*x + 50",
+      "10*x + 350",
+      "150*x + 10",
+      "10*x + 150"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0040",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una escuela preparatoria de León, los alumnos de dos grupos, A y B, presentaron un examen de diagnóstico con calificaciones de $0$ a $100$. El promedio del grupo A fue $60$, el del grupo B fue $75$ y el promedio de todos los alumnos juntos fue $69$. Después, un alumno del grupo B que obtuvo $95$ puntos fue reasignado al grupo A, con lo cual el promedio del grupo A subió a $65$. ¿Cuál es el nuevo promedio del grupo B después de la reasignación?",
+  "answer": "72.5",
+  "accept": [],
+  "solution": "Sean $a$ y $b$ las cantidades iniciales de alumnos en los grupos A y B, respectivamente.\n\n1. Relacionamos $a$ y $b$ mediante el promedio combinado:\n$$\\frac{60a + 75b}{a + b} = 69$$\n$$60a + 75b = 69a + 69b \\implies 6b = 9a \\implies b = \\frac{3}{2}a$$\n\n2. Al pasar al alumno de $95$ puntos al grupo A, el grupo A queda con $a + 1$ alumnos y suma de calificaciones $60a + 95$. Como su nuevo promedio es $65$:\n$$\\frac{60a + 95}{a + 1} = 65$$\n$$60a + 95 = 65a + 65 \\implies 30 = 5a \\implies a = 6$$\n\n3. Obtenemos la cantidad inicial de alumnos en el grupo B:\n$$b = \\frac{3}{2}(6) = 9$$\n\n4. Calculamos el nuevo promedio del grupo B al retirar al alumno de $95$ puntos:\n- Suma inicial del grupo B: $9 \\times 75 = 675$\n- Nueva suma del grupo B: $675 - 95 = 580$\n- Nuevo número de alumnos en el grupo B: $9 - 1 = 8$\n\n$$\\text{Nuevo promedio de B} = \\frac{580}{8} = \\frac{145}{2} = 72.5$$",
+  "hint": "Usa primero el promedio combinado para hallar la proporción entre el número de alumnos de A y B; luego utiliza el cambio de promedio del grupo A para encontrar cuántos alumnos tenía cada grupo.",
+  "check": {
+    "answer": "Rational(145,2)"
+  }
+}

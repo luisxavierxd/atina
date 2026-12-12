@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $r_1$ y $r_2$ son las dos soluciones reales de la ecuación $2x^2 - 5x - 1 = 0$, ¿cuál es el valor de $r_1^2 + r_2^2$?",
+  "options": [
+    "$\\frac{21}{4}$",
+    "$\\frac{25}{4}$",
+    "$\\frac{27}{4}$",
+    "$\\frac{29}{4}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Proviene de un error de signo al sustituir $r_1 r_2 = -\\frac{1}{2}$ en la identidad, calculando $\\frac{25}{4} - 1 = \\frac{21}{4}$ en lugar de sumar $1$.",
+    "Proviene de confundir $r_1^2 + r_2^2$ con $(r_1 + r_2)^2 = \\left(\\frac{5}{2}\\right)^2 = \\frac{25}{4}$, omitiendo el término $-2r_1 r_2$.",
+    "Proviene de olvidar el factor $2$ en el doble producto y calcular $(r_1 + r_2)^2 - r_1 r_2 = \\frac{25}{4} + \\frac{1}{2} = \\frac{27}{4}$.",
+    "Correcta. Por las relaciones de Vieta, $r_1 + r_2 = \\frac{5}{2}$ y $r_1 r_2 = -\\frac{1}{2}$, así que $r_1^2 + r_2^2 = (r_1 + r_2)^2 - 2r_1 r_2 = \\frac{25}{4} - 2\\left(-\\frac{1}{2}\\right) = \\frac{29}{4}$."
+  ],
+  "solution": "Verificamos que las soluciones son reales: $\\Delta = (-5)^2 - 4(2)(-1) = 33 > 0$. En lugar de calcular los radicales, usamos las fórmulas de Vieta para $ax^2 + bx + c = 0$ con $a = 2$, $b = -5$ y $c = -1$:\n\n$$r_1 + r_2 = -\\frac{b}{a} = \\frac{5}{2}, \\qquad r_1 r_2 = \\frac{c}{a} = -\\frac{1}{2}$$\n\nUsamos la identidad $(r_1 + r_2)^2 = r_1^2 + 2r_1 r_2 + r_2^2$, despejando $r_1^2 + r_2^2$:\n\n$$r_1^2 + r_2^2 = (r_1 + r_2)^2 - 2r_1 r_2 = \\left(\\frac{5}{2}\\right)^2 - 2\\left(-\\frac{1}{2}\\right) = \\frac{25}{4} + 1 = \\frac{29}{4}$$",
+  "hint": "No hace falta hallar $r_1$ y $r_2$ por separado: expresa $r_1^2 + r_2^2$ en términos de $r_1 + r_2$ y $r_1 r_2$.",
+  "check": {
+    "answer": "Rational(29,4)",
+    "options": [
+      "Rational(21,4)",
+      "Rational(25,4)",
+      "Rational(27,4)",
+      "Rational(29,4)"
+    ]
+  }
+}

@@ -9,10 +9,11 @@
     }
   ],
   "b": 0.38,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "passageId": "lectura-0024",
   "questions": [
@@ -147,5 +148,9 @@
       "solution": "Resta los dos años que da el texto.",
       "hint": "Localiza las fechas de la línea férrea y de la ley."
     }
+  ],
+  "flags": [
+    "llm: q2: ambiguo según el revisor",
+    "llm: q2: nota: Falta la palabra o expresión entrecomillada («someterse») en el enunciado: dice «línea 18 significa en el contexto» sin indicar qué palabra de la línea se evalúa."
   ]
 }

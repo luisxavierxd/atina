@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de la expresión $3 - \\dfrac{1}{2 - \\dfrac{1}{1 + \\frac{1}{2}}}$?",
+  "options": [
+    "$\\frac{3}{4}$",
+    "$1$",
+    "$\\frac{5}{3}$",
+    "$\\frac{9}{4}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto: corresponde únicamente al valor de la fracción compuesta $\\dfrac{1}{2 - \\frac{1}{1 + \\frac{1}{2}}} = \\frac{3}{4}$, olvidando restarla de $3$.",
+    "Incorrecto: se omitió tomar el recíproco de $\\frac{3}{2}$ en la parte inferior, calculando $2 - \\frac{3}{2} = \\frac{1}{2}$ y luego $3 - \\frac{1}{1/2} = 1$.",
+    "Incorrecto: se omitió tomar el recíproco de $\\frac{4}{3}$ en el penúltimo paso, haciendo $3 - \\frac{4}{3} = \\frac{5}{3}$.",
+    "Correcto: al simplificar de abajo hacia arriba se obtiene $1 + \\frac{1}{2} = \\frac{3}{2}$, luego $2 - \\frac{2}{3} = \\frac{4}{3}$, y finalmente $3 - \\frac{3}{4} = \\frac{9}{4}$."
+  ],
+  "solution": "Se simplifica la fracción paso a paso desde el denominador más interno hacia arriba:\n\n1. Suma inferior:\n$$1 + \\frac{1}{2} = \\frac{3}{2}$$\n\n2. Recíproco correspondiente:\n$$\\frac{1}{\\frac{3}{2}} = \\frac{2}{3}$$\n\n3. Resta intermedia:\n$$2 - \\frac{2}{3} = \\frac{6}{3} - \\frac{2}{3} = \\frac{4}{3}$$\n\n4. Segundo recíproco:\n$$\\frac{1}{\\frac{4}{3}} = \\frac{3}{4}$$\n\n5. Resta final:\n$$3 - \\frac{3}{4} = \\frac{12}{4} - \\frac{3}{4} = \\frac{9}{4}$$",
+  "hint": "Empieza resolviendo la suma más baja ($1 + \\frac{1}{2}$) y recuerda que dividir $1$ entre una fracción equivale a invertirla.",
+  "check": {
+    "answer": "Rational(9,4)",
+    "options": [
+      "Rational(3,4)",
+      "1",
+      "Rational(5,3)",
+      "Rational(9,4)"
+    ]
+  }
+}

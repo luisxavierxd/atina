@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un puesto de desayunos en Toluca venden $4$ tipos de tamal y $5$ sabores de atole. Si Sofía compra exactamente un tamal y un atole, ¿de cuántas maneras distintas puede elegir su desayuno?",
+  "options": [
+    "$9$",
+    "$10$",
+    "$16$",
+    "$20$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este resultado se obtiene al sumar $4 + 5 = 9$ en lugar de multiplicar las opciones de cada elección.",
+    "Este resultado surge al calcular $\\frac{4 \\times 5}{2} = 10$, dividiendo innecesariamente entre $2$ como si los dos productos fueran intercambiables.",
+    "Este resultado se obtiene al calcular $4 \\times 4 = 16$, usando dos veces la cantidad de tamales en lugar de multiplicar por los $5$ sabores de atole.",
+    "Correcto. Por el principio multiplicativo, para cada uno de los $4$ tipos de tamal hay $5$ sabores de atole, lo que da $4 \\times 5 = 20$ maneras distintas."
+  ],
+  "solution": "Para elegir el desayuno, Sofía toma dos decisiones independientes:\n\n1. Elegir un tamal: tiene $4$ opciones.\n2. Elegir un atole: tiene $5$ opciones.\n\nPor el principio multiplicativo, el total de elecciones distintas es:\n$$4 \\times 5 = 20$$",
+  "hint": "Por cada tipo de tamal que elijas, puedes acompañarlo con cualquiera de los sabores de atole disponibles.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "9",
+      "10",
+      "16",
+      "20"
+    ]
+  }
+}

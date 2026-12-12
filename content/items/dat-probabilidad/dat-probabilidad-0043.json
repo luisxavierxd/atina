@@ -1,0 +1,26 @@
+{
+  "id": "dat-probabilidad-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un candado de bicicleta tiene dos ruedas independientes, cada una numerada con los dígitos $1, 2, 3$ y $4$. Si se giran ambas ruedas al azar, ¿cuál es la probabilidad de que la suma de los dos dígitos obtenidos sea un número primo? Escribe tu respuesta como fracción.",
+  "answer": "9/16",
+  "accept": [],
+  "solution": "Como cada rueda tiene $4$ resultados posibles, hay $4 \\times 4 = 16$ parejas ordenadas igualmente probables.\\n\\nLas sumas posibles van de $2$ a $8$, y los números primos en ese rango son $2, 3, 5$ y $7$. Contamos las parejas $(a, b)$ que dan cada suma prima:\\n- Suma $2$: $(1,1)$ $\\rightarrow 1$ pareja\\n- Suma $3$: $(1,2), (2,1)$ $\\rightarrow 2$ parejas\\n- Suma $5$: $(1,4), (2,3), (3,2), (4,1)$ $\\rightarrow 4$ parejas\\n- Suma $7$: $(3,4), (4,3)$ $\\rightarrow 2$ parejas\\n\\nEn total hay $1 + 2 + 4 + 2 = 9$ casos favorables.\\n$$P(\\text{suma prima}) = \\frac{9}{16}$$",
+  "hint": "Hay $16$ combinaciones ordenadas posibles. Identifica qué números entre $2$ y $8$ son primos (recuerda que el $2$ es primo) y cuenta cuántas parejas dan esas sumas.",
+  "check": {
+    "answer": "Rational(9,16)"
+  }
+}

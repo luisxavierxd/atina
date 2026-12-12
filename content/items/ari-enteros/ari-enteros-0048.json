@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una ferretería de Monterrey, los tornillos se venden en bolsas de $28$ piezas y las tuercas en bolsas de $40$ piezas. Un técnico necesita comprar bolsas de ambos productos para tener exactamente la misma cantidad de tornillos que de tuercas, usando la menor cantidad posible de bolsas. ¿Cuántas bolsas debe comprar en total?",
+  "answer": "17",
+  "accept": [],
+  "solution": "La menor cantidad positiva igual de tornillos y tuercas es el mínimo común múltiplo de $28$ y $40$.\n\nDescomponemos en factores primos:\n- $28 = 2^2 \\times 7$\n- $40 = 2^3 \\times 5$\n\nEntonces:\n\n$$\\text{mcm}(28, 40) = 2^3 \\times 5 \\times 7 = 8 \\times 35 = 280$$\n\nAhora calculamos cuántas bolsas de cada tipo necesita para reunir $280$ piezas:\n- Bolsas de tornillos: $280 \\div 28 = 10$\n- Bolsas de tuercas: $280 \\div 40 = 7$\n\nEn total debe comprar $10 + 7 = 17$ bolsas.",
+  "hint": "Calcula primero el mínimo común múltiplo de $28$ y $40$ para hallar la cantidad mínima de piezas de cada tipo, y luego divide para obtener el número de bolsas.",
+  "check": {
+    "answer": "17"
+  }
+}

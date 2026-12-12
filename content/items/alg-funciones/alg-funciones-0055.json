@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La temperatura $T(t)$, en grados Celsius, dentro de un invernadero en Sinaloa durante la madrugada se modela mediante la función $T(t) = t^2 - 8t + 22$, donde $t$ representa las horas transcurridas desde la medianoche ($0 \\le t \\le 6$). ¿Cuál es la temperatura mínima, en grados Celsius, que se registra en el invernadero?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$10$",
+    "$22$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Corresponde al tiempo $t = 4$ horas en el que ocurre el mínimo, no a la temperatura mínima $T(4)$.",
+    "Correcta. Como el coeficiente de $t^2$ es positivo, el mínimo está en el vértice $t = -\\frac{-8}{2(1)} = 4$ (dentro del intervalo) y $T(4) = 4^2 - 8(4) + 22 = 6$.",
+    "Se obtiene al evaluar la función en el extremo del intervalo $t = 6$ ($T(6) = 36 - 48 + 22 = 10$) en lugar de buscar el vértice.",
+    "Corresponde a la temperatura inicial a la medianoche, $T(0) = 22$, no al valor mínimo."
+  ],
+  "solution": "La función $T(t) = t^2 - 8t + 22$ es cuadrática con $a = 1 > 0$, por lo que su gráfica abre hacia arriba y alcanza su mínimo en el vértice.\n\n1. Hallamos la coordenada $t$ del vértice:\n$$t_v = -\\frac{b}{2a} = -\\frac{-8}{2(1)} = 4$$\nComo $4$ pertenece al intervalo $0 \\le t \\le 6$, el mínimo ocurre en $t = 4$.\n\n2. Evaluamos $T(4)$:\n$$T(4) = 4^2 - 8(4) + 22 = 16 - 32 + 22 = 6$$\nLa temperatura mínima es $6\\,^\\circ\\text{C}$.",
+  "hint": "Encuentra el vértice de la parábola con $t = -\\frac{b}{2a}$ y luego evalúa la función en ese tiempo.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "4",
+      "6",
+      "10",
+      "22"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de la expresión $15 - 30 \\div (4 - 9) + 2 \\times (-4)$?",
+  "options": [
+    "$-20$",
+    "$1$",
+    "$13$",
+    "$29$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado surge de ignorar la jerarquía de operaciones y operar de izquierda a derecha: $(15 - 30) \\div (-5) = 3$, luego $(3 + 2) \\times (-4) = -20$.",
+    "Este resultado se obtiene al cometer un error de signo en $15 - (-6)$ y calcular $15 - 6 - 8 = 1$.",
+    "Correcta. Al seguir la jerarquía se obtiene $15 - (-6) + (-8) = 15 + 6 - 8 = 13$.",
+    "Este resultado ocurre al omitir el signo negativo en $2 \\times (-4)$ y sumar $15 + 6 + 8 = 29$."
+  ],
+  "solution": "Aplicamos la jerarquía de operaciones paso a paso:\n\n1. Resolvemos el paréntesis: $4 - 9 = -5$.\n2. Efectuamos la división y la multiplicación:\n   $$30 \\div (-5) = -6 \\qquad \\text{y} \\qquad 2 \\times (-4) = -8$$\n3. Sustituimos en la expresión y realizamos las sumas y restas:\n   $$15 - (-6) + (-8) = 15 + 6 - 8 = 13$$",
+  "hint": "Resuelve primero el paréntesis, después la división y la multiplicación, y al final realiza las sumas y restas cuidando los signos.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "-20",
+      "1",
+      "13",
+      "29"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "alg-sistemas-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: Reactivo trivial, de sustitución directa."
+  },
+  "stem": "Dado el siguiente sistema de ecuaciones:\n\n$p = 6$\n\n$q = 2p - 3$\n\n¿Cuál es el valor de $q$?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$9$",
+    "$15$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado se obtiene al sustituir $p = 6$ pero olvidar multiplicar por $2$, calculando $6 - 3 = 3$.",
+    "Este resultado proviene de restar $3$ antes de multiplicar por $2$, es decir, $2(6 - 3) = 6$.",
+    "Correcta: al sustituir $p = 6$ en la segunda ecuación se obtiene $q = 2(6) - 3 = 12 - 3 = 9$.",
+    "Este resultado aparece al sumar $3$ en lugar de restarlo: $2(6) + 3 = 15$."
+  ],
+  "solution": "Sustituimos el valor $p = 6$ directamente en la segunda ecuación:\n\n$q = 2(6) - 3$\n\n$q = 12 - 3$\n\n$q = 9$",
+  "hint": "Reemplaza la letra $p$ por $6$ en la segunda ecuación y respeta el orden de las operaciones.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "15"
+    ]
+  }
+}

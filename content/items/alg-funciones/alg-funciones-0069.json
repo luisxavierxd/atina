@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuántos números enteros pertenecen al dominio de la función real $f(x) = \\frac{\\sqrt{5 - x}}{x^2 - 9} + \\sqrt{x + 2}$?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Impone desigualdades estrictas ($-2 < x < 5$), descartando los extremos $-2$ y $5$ a pesar de que $\\sqrt{0} = 0$ sí está definida, además de excluir $x = 3$.",
+    "Incorrecta. Resta los dos ceros del denominador ($3$ y $-3$) al total de $8$ enteros sin advertir que $-3$ ya estaba fuera de $[-2, 5]$, o cuenta solo $5 - (-2) = 7$ enteros en el intervalo y luego resta $1$.",
+    "Correcta. Las raíces exigen $-2 \\le x \\le 5$ (donde hay $8$ enteros) y el denominador exige $x \\neq \\pm 3$; como solo $x = 3$ cae en ese intervalo, quedan $8 - 1 = 7$ enteros.",
+    "Incorrecta. Considera únicamente las condiciones de las raíces cuadradas ($-2 \\le x \\le 5$) y olvida excluir $x = 3$, donde el denominador se anula."
+  ],
+  "solution": "Para que $f(x)$ esté definida en los números reales deben cumplirse simultáneamente tres condiciones:\n\n1. $5 - x \\ge 0 \\implies x \\le 5$\n2. $x + 2 \\ge 0 \\implies x \\ge -2$\n3. $x^2 - 9 \\neq 0 \\implies x \\neq 3$ y $x \\neq -3$\n\nLas dos primeras condiciones restringen $x$ al intervalo $[-2, 5]$, cuyos valores enteros son:\n\n$$\\{-2, -1, 0, 1, 2, 3, 4, 5\\}$$\n\nHay $8$ enteros en ese intervalo. Como $-3$ ya está fuera del intervalo, solo debemos excluir $x = 3$. Por lo tanto, quedan $8 - 1 = 7$ números enteros en el dominio.",
+  "hint": "Plantea por separado la condición de cada raíz cuadrada (radicando mayor o igual a cero) y la del denominador (distinto de cero), y luego haz una lista de los enteros válidos.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ]
+  }
+}

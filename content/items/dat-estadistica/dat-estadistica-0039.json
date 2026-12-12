@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0039",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un club de lectura escolar de Monterrey, $6$ estudiantes registraron cuántos libros leyeron durante un año. Cada estudiante leyó un número entero positivo de libros (al menos $1$). Se sabe que la media de los $6$ datos es $12$, la mediana es $11$ y la moda es única e igual a $9$. ¿Cuál es el mayor número de libros que pudo haber leído el estudiante que más leyó?",
+  "answer": "26",
+  "accept": [],
+  "solution": "Ordenemos las $6$ cantidades de menor a mayor: $x_1 \\le x_2 \\le x_3 \\le x_4 \\le x_5 \\le x_6$, donde cada $x_i$ es un entero con $x_i \\ge 1$.\n\n1. Como la media es $12$, la suma total es:\n$$x_1 + x_2 + x_3 + x_4 + x_5 + x_6 = 6 \\times 12 = 72$$\n\n2. Como la mediana es $11$:\n$$\\frac{x_3 + x_4}{2} = 11 \\implies x_3 + x_4 = 22$$\nAdemás, como $x_3 \\le x_4$, necesariamente $x_4 \\ge 11 > 9$, por lo que todas las apariciones del $9$ deben estar entre $x_1, x_2, x_3$.\n\n3. Para maximizar $x_6$, debemos minimizar $x_1 + x_2 + x_3 + x_4 + x_5 = 22 + x_1 + x_2 + x_5$. Como la moda es única e igual a $9$, el $9$ debe aparecer al menos $2$ veces:\n- Si $x_2 = x_3 = 9$, entonces $x_1$ puede tomar su mínimo valor entero positivo, $x_1 = 1$, y resulta $x_4 = 22 - 9 = 13$. Como el $9$ aparece solo $2$ veces y es la única moda, ningún otro valor puede repetirse; por tanto $x_5 > x_4 = 13$, así que el mínimo posible para $x_5$ es $14$. Con esto:\n$$x_1 + x_2 + x_3 + x_4 + x_5 = 1 + 9 + 9 + 13 + 14 = 46$$\n$$x_6 = 72 - 46 = 26$$\n- Si $x_1 = x_2 = 9$ y $x_3 \\ge 10$, entonces $x_4 \\ge 11$ y $x_5 \\ge 12$, dando una suma de al menos $9 + 9 + 22 + 12 = 52 > 46$.\n- Si $x_1 = x_2 = x_3 = 9$, entonces $x_4 = 13$ y $x_5 \\ge 13$, dando una suma de al menos $9 + 9 + 9 + 13 + 13 = 53 > 46$.\n\nVerificamos el conjunto $(1, 9, 9, 13, 14, 26)$: suma $72$ (media $12$), mediana $\\frac{9+13}{2}=11$ y moda única $9$. Por lo tanto, el valor máximo posible de $x_6$ es $26$.",
+  "hint": "Ordena los $6$ datos, usa la media para obtener su suma total y haz tan pequeños como sea posible los primeros cinco valores sin violar que la mediana sea $11$ ni que $9$ sea la única moda.",
+  "check": {
+    "answer": "26"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de alfarería de Tlaquepaque, $6$ artesanos pintaron las siguientes cantidades de platos en una jornada: $12, 7, 15, 9, 18, 10$. ¿Cuál es la mediana del número de platos pintados por artesano?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Para hallar la **mediana**, primero ordenamos los datos de menor a mayor:\n$$7,\\; 9,\\; 10,\\; 12,\\; 15,\\; 18$$\n\nComo hay $6$ datos (una cantidad par), la mediana es el promedio de los dos valores centrales, que ocupan las posiciones $3$ y $4$:\n$$\\frac{10 + 12}{2} = \\frac{22}{2} = 11$$\n\nLa mediana es **$11$**.",
+  "hint": "Ordena primero las $6$ cantidades de menor a mayor y obtén el promedio de los dos valores del centro.",
+  "check": {
+    "answer": "11"
+  }
+}

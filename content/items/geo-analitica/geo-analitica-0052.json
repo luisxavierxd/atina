@@ -1,0 +1,43 @@
+{
+  "id": "geo-analitica-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la ordenada al origen de la recta cuya ecuación es $3x - 5y + 15 = 0$?",
+  "options": [
+    "$-5$",
+    "$-3$",
+    "$3$",
+    "$15$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este valor es la abscisa al origen, obtenida al sustituir $y = 0$: $3x + 15 = 0 \\implies x = -5$.",
+    "Incorrecta. Proviene de sustituir $x = 0$ pero omitir el signo negativo del coeficiente de $y$, resolviendo $5y + 15 = 0 \\implies y = -3$.",
+    "Correcta. Al hacer $x = 0$ se tiene $-5y + 15 = 0$, de donde $5y = 15$ y $y = 3$.",
+    "Incorrecta. Corresponde a tomar directamente el término independiente de la ecuación sin despejar $y$."
+  ],
+  "solution": "La ordenada al origen es el valor de $y$ cuando $x = 0$. Sustituimos $x = 0$ en la ecuación de la recta:\n\n$$3(0) - 5y + 15 = 0$$\n\n$$-5y = -15$$\n\n$$y = \\frac{-15}{-5} = 3$$\n\nTambién puede comprobarse despejando $y$: $y = \\frac{3}{5}x + 3$, donde el término independiente es $3$.",
+  "hint": "La recta corta al eje vertical cuando $x = 0$; sustituye ese valor en la ecuación y despeja $y$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-5",
+      "-3",
+      "3",
+      "15"
+    ]
+  }
+}

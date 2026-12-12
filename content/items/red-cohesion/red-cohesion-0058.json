@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Determina la secuencia lógica de los siguientes enunciados para integrar un párrafo cohesionado. 1. Para contrarrestar este problema, diversos gobiernos locales han promovido la instalación de azoteas verdes y corredores arbolados. 2. Sin embargo, esa energía térmica no se disipa de inmediato al anochecer, sino que se libera lentamente durante la madrugada. 3. En las grandes metrópolis, el asfalto y el concreto acumulan una gran cantidad de calor solar a lo largo del día. 4. Tales medidas no solo moderan el microclima urbano, sino que también reducen el consumo eléctrico destinado al aire acondicionado. 5. Como resultado de esa liberación gradual, las zonas céntricas registran temperaturas nocturnas varios grados superiores a las de las áreas rurales vecinas, fenómeno conocido como isla de calor urbana.",
+  "options": [
+    "3, 2, 5, 1, 4",
+    "3, 5, 2, 1, 4",
+    "3, 2, 1, 4, 5",
+    "5, 3, 2, 1, 4"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el enunciado 3 introduce el calor acumulado; el 2 lo retoma con «esa energía térmica» y menciona su liberación lenta; el 5 enlaza con «esa liberación gradual» y define el fenómeno; el 1 plantea soluciones ante «este problema», y el 4 evalúa los beneficios de «Tales medidas».",
+    "Incorrecta: coloca el 5 antes del 2, dejando sin antecedente la expresión anafórica «esa liberación gradual».",
+    "Incorrecta: intercala las soluciones y sus beneficios (1 y 4) antes de nombrar el problema (5) y rompe la conexión inmediata con «esa liberación gradual».",
+    "Incorrecta: comienza con el enunciado 5, que remite a «esa liberación gradual» sin que haya sido mencionada previamente."
+  ],
+  "solution": "La cohesión del párrafo depende de las referencias anafóricas encadenadas: «calor solar» (3) → «esa energía térmica / se libera lentamente» (2) → «esa liberación gradual / fenómeno» (5) → «este problema / azoteas verdes y corredores arbolados» (1) → «Tales medidas» (4).",
+  "hint": "Rastrea a qué antecedente exacto apunta cada demostrativo («esa energía», «esa liberación», «este problema», «Tales medidas»)."
+}

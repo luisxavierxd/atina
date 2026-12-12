@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-medium",
-    "batch": "2026-12-12-g64y"
+    "batch": "2026-12-12-g64y",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Para una rifa escolar se colocan en una bolsa $12$ tarjetas numeradas del $1$ al $12$. Si se extrae una tarjeta al azar, ¿cuál es la probabilidad de que el número sea múltiplo de $4$?",
   "options": [

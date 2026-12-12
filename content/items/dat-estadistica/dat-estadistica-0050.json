@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una huerta de aguacates de Uruapan se cosecharon $7$ cajas cuyos pesos, en kilogramos, son números enteros positivos todos distintos entre sí. El promedio del peso de las $7$ cajas es de $24\\text{ kg}$ y la mediana es de $22\\text{ kg}$. Si la caja más liviana pesa $15\\text{ kg}$, ¿cuál es el mayor peso posible, en kilogramos, de la caja más pesada?",
+  "answer": "51",
+  "accept": [],
+  "solution": "Sean los $7$ pesos ordenados de menor a mayor $x_1 < x_2 < x_3 < x_4 < x_5 < x_6 < x_7$, donde todos son enteros positivos distintos.\n\n1. Como la media es $24\\text{ kg}$, la suma total de los $7$ pesos es:\n$$7 \\times 24 = 168\\text{ kg}$$\n\n2. Sabemos que $x_1 = 15$ y que la mediana es el cuarto valor, así que $x_4 = 22$.\n\n3. Para que $x_7$ sea lo más grande posible, los otros seis pesos deben ser lo más pequeños posible respetando el orden estricto entre enteros:\n- $x_1 = 15$\n- $x_2 = 16$\n- $x_3 = 17$\n- $x_4 = 22$\n- $x_5 = 23$\n- $x_6 = 24$\n\n4. La suma mínima de estos seis pesos es:\n$$15 + 16 + 17 + 22 + 23 + 24 = 48 + 69 = 117\\text{ kg}$$\n\n5. Por lo tanto, el mayor peso posible para la séptima caja es:\n$$x_7 = 168 - 117 = 51\\text{ kg}$$\n\nEl mayor peso posible de la caja más pesada es **$51$**.",
+  "hint": "Calcula primero la suma total de los $7$ pesos; para maximizar el mayor peso, elige los valores mínimos posibles para las otras seis cajas respetando que todos son enteros distintos y que el cuarto valor es $22$.",
+  "check": {
+    "answer": "51"
+  }
+}

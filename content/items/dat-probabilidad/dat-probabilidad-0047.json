@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0047",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La probabilidad de que un autobús llegue puntual a una estación en Guadalajara es de $0.84$. ¿Cuál es la probabilidad de que el autobús no llegue puntual?",
+  "options": [
+    "$0.16$",
+    "$0.26$",
+    "$0.42$",
+    "$0.84$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al ser eventos complementarios, la probabilidad de que no llegue puntual es $1 - 0.84 = 0.16$.",
+    "Proviene de un error en la resta decimal al olvidar el préstamo en la cifra de las décimas.",
+    "Resulta de dividir $0.84$ entre $2$ en lugar de restarlo de $1$.",
+    "Corresponde a la probabilidad original de que sí llegue puntual, sin calcular el complemento."
+  ],
+  "solution": "Los eventos «llegar puntual» y «no llegar puntual» son complementarios, por lo que sus probabilidades suman $1$:\n$$P(\\text{no puntual}) = 1 - P(\\text{puntual}) = 1 - 0.84 = 0.16$$",
+  "hint": "Recuerda que la probabilidad de un evento y la de su complemento siempre suman $1$.",
+  "check": {
+    "answer": "Rational(4,25)",
+    "options": [
+      "Rational(4,25)",
+      "Rational(13,50)",
+      "Rational(21,50)",
+      "Rational(21,25)"
+    ]
+  }
+}

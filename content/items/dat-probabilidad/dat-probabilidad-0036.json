@@ -1,0 +1,31 @@
+{
+  "id": "dat-probabilidad-0036",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Según el pronóstico del tiempo en Guadalajara, la probabilidad de que llueva hoy por la tarde es $0.3$. ¿Cuál es la probabilidad de que no llueva hoy por la tarde? Escribe tu respuesta como decimal o fracción.",
+  "answer": "0.7",
+  "accept": [
+    ".7",
+    "0.70",
+    ".70",
+    "7/10"
+  ],
+  "solution": "El evento «no llueva» es el complemento del evento «llueva». La suma de las probabilidades de dos eventos complementarios es $1$:\\n\\n$$P(\\text{no llueva}) = 1 - 0.3 = 0.7 = \\frac{7}{10}$$",
+  "hint": "Recuerda que la probabilidad de un evento y la de su complemento siempre suman $1$.",
+  "check": {
+    "answer": "Rational(7,10)"
+  }
+}

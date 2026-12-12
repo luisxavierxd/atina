@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El piso de un kiosco en una alameda tiene forma de hexágono regular con un perímetro de $36\\text{ m}$. ¿Cuál es el área del piso del kiosco, en $\\text{m}^2$?",
+  "options": [
+    "$9\\sqrt{3}$",
+    "$27\\sqrt{3}$",
+    "$54\\sqrt{3}$",
+    "$108\\sqrt{3}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Corresponde al área de uno solo de los $6$ triángulos equiláteros que forman el hexágono ($\\frac{6 \\cdot 3\\sqrt{3}}{2} = 9\\sqrt{3}$), sin multiplicar por $6$.",
+    "Incorrecto. Resulta de hallar el área de un triángulo rectángulo de catetos $3\\text{ m}$ y $3\\sqrt{3}\\text{ m}$ ($\\frac{9\\sqrt{3}}{2}$) y multiplicarla por $6$ en lugar de por $12$.",
+    "Correcto. Cada lado mide $36 \\div 6 = 6\\text{ m}$ y la apotema mide $\\sqrt{6^2 - 3^2} = 3\\sqrt{3}\\text{ m}$, por lo que el área es $\\frac{36 \\cdot 3\\sqrt{3}}{2} = 54\\sqrt{3}\\text{ m}^2$.",
+    "Incorrecto. Proviene de multiplicar el perímetro por la apotema ($36 \\cdot 3\\sqrt{3} = 108\\sqrt{3}$) olvidando dividir entre $2$."
+  ],
+  "solution": "1. Como el hexágono regular tiene $6$ lados iguales, cada lado mide:\n$$L = \\frac{36}{6} = 6\\text{ m}$$\n\n2. Al unir el centro con los vértices, el hexágono se divide en $6$ triángulos equiláteros de lado $6\\text{ m}$. La altura (apotema $a$) de cada triángulo se obtiene con el teorema de Pitágoras usando la mitad del lado ($3\\text{ m}$):\n$$a = \\sqrt{6^2 - 3^2} = \\sqrt{36 - 9} = \\sqrt{27} = 3\\sqrt{3}\\text{ m}$$\n\n3. El área del hexágono es:\n$$A = \\frac{P \\cdot a}{2} = \\frac{36 \\cdot 3\\sqrt{3}}{2} = 54\\sqrt{3}\\text{ m}^2$$",
+  "hint": "Descompón el hexágono regular en $6$ triángulos equiláteros iguales y usa el teorema de Pitágoras para encontrar la altura de uno de ellos.",
+  "check": {
+    "answer": "54*sqrt(3)",
+    "options": [
+      "9*sqrt(3)",
+      "27*sqrt(3)",
+      "54*sqrt(3)",
+      "108*sqrt(3)"
+    ]
+  }
+}

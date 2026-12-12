@@ -1,0 +1,26 @@
+{
+  "id": "ari-proporciones-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Al terminar de cenar en una taquería, la cuenta de Sofía fue de $200$ pesos. Si decidió dejar el $15\\%$ de la cuenta como propina, ¿cuántos pesos dejó de propina?",
+  "answer": "30",
+  "accept": [],
+  "solution": "Para calcular el $15\\%$ de $200$, multiplicamos $200$ por $\\frac{15}{100}$:\n\n$$200 \\times \\frac{15}{100} = 2 \\times 15 = 30$$\n\nSofía dejó $30$ pesos de propina.",
+  "hint": "Recuerda que $15\\%$ significa $15$ por cada $100$ pesos.",
+  "check": {
+    "answer": "30"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0032",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una estación meteorológica de Querétaro se registraron las siguientes temperaturas máximas, en grados Celsius, durante $5$ días:\n\n$$24,\\; 29,\\; 21,\\; 27,\\; 25$$\n\n¿Cuál es el valor del rango de estas temperaturas, en grados Celsius?",
+  "answer": "8",
+  "accept": [],
+  "solution": "El rango es la diferencia entre el valor máximo y el valor mínimo del conjunto de datos.\n\n- Valor máximo: $29$\n- Valor mínimo: $21$\n\nCalculamos la diferencia:\n$$\\text{Rango} = 29 - 21 = 8$$\n\nEl rango es $8$.",
+  "hint": "Localiza la temperatura más alta y la más baja, y calcula la resta entre ambas.",
+  "check": {
+    "answer": "8"
+  }
+}

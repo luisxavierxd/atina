@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de la expresión $14 - (-9)$?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Restar un número negativo equivale a sumar su opuesto positivo:\n\n$$14 - (-9) = 14 + 9 = 23$$\n\nEl valor de la expresión es $23$.",
+  "hint": "Recuerda que restar un número negativo equivale a sumar el mismo número con signo positivo.",
+  "check": {
+    "answer": "23"
+  }
+}

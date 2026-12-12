@@ -1,0 +1,43 @@
+{
+  "id": "geo-analitica-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un mapa coordenado de Yucatán, donde cada unidad representa $1\\text{ km}$, un cenote se ubica en $C(-1, 8)$ y una zona arqueológica en $Z(4, -4)$. ¿Cuál es la distancia en línea recta, en kilómetros, entre ambos lugares?",
+  "options": [
+    "$5$",
+    "$13$",
+    "$17$",
+    "$169$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al sumar las coordenadas en vez de restarlas ($4 + (-1) = 3$ y $-4 + 8 = 4$), calculando $\\sqrt{3^2 + 4^2} = 5$.",
+    "Correcta. Las diferencias son $4 - (-1) = 5$ y $-4 - 8 = -12$, por lo que $d = \\sqrt{5^2 + (-12)^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$.",
+    "Incorrecta. Resulta de sumar las distancias horizontal y vertical ($5 + 12 = 17$) sin aplicar el teorema de Pitágoras.",
+    "Incorrecta. Corresponde al cuadrado de la distancia ($5^2 + (-12)^2 = 169$) por olvidar extraer la raíz cuadrada final."
+  ],
+  "solution": "Aplicamos la fórmula de la distancia entre dos puntos:\n\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\n\nCon $C(-1, 8)$ y $Z(4, -4)$:\n\n$$d = \\sqrt{(4 - (-1))^2 + (-4 - 8)^2} = \\sqrt{5^2 + (-12)^2}$$\n\n$$d = \\sqrt{25 + 144} = \\sqrt{169} = 13$$\n\nLa distancia en línea recta es de $13\\text{ km}$.",
+  "hint": "Aplica la fórmula de la distancia entre dos puntos cuidando el signo al restar coordenadas negativas.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "5",
+      "13",
+      "17",
+      "169"
+    ]
+  }
+}

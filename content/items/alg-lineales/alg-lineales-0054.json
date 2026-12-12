@@ -1,0 +1,45 @@
+{
+  "id": "alg-lineales-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $\\frac{x}{3} - 2 = 5$?",
+  "options": [
+    "$9$",
+    "$13$",
+    "$17$",
+    "$21$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se restó $2$ a $5$ en lugar de sumarlo ($\\frac{x}{3} = 3$) y luego se multiplicó por $3$.",
+    "Incorrecta. Se multiplicó $5$ por $3$ ($15$) y después se restó $2$ en lugar de sumar y multiplicar por $3$.",
+    "Incorrecta. Se multiplicó $5$ por $3$ antes de despejar la fracción y luego se sumó $2$ sin multiplicarlo por $3$: $15 + 2 = 17$.",
+    "Correcta. Al sumar $2$ en ambos lados se obtiene $\\frac{x}{3} = 7$, y al multiplicar por $3$ resulta $x = 21$."
+  ],
+  "solution": "Primero sumamos $2$ en ambos lados para aislar el término con $x$:\n\n$$\\frac{x}{3} = 5 + 2$$\n$$\\frac{x}{3} = 7$$\n\nDespués multiplicamos ambos lados por $3$:\n\n$$x = 7 \\times 3 = 21$$\n\nComprobación: $\\frac{21}{3} - 2 = 7 - 2 = 5$.",
+  "hint": "Antes de multiplicar por $3$, suma $2$ en ambos lados para dejar sola la fracción $\\frac{x}{3}$.",
+  "check": {
+    "answer": "21",
+    "options": [
+      "9",
+      "13",
+      "17",
+      "21"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-lineales-0028"
+  ]
+}

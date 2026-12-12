@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una florería de Xochimilco hay $9$ variedades distintas de flores para armar un ramo que lleve exactamente $3$ variedades diferentes. Si un cliente pide que su ramo incluya forzosamente girasoles y que no lleve claveles, ¿de cuántas maneras distintas puede armarse el ramo?",
+  "options": [
+    "$21$",
+    "$28$",
+    "$35$",
+    "$42$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Los girasoles ya ocupan $1$ de las $3$ variedades del ramo y los claveles quedan descartados, así que se deben elegir $2$ variedades entre las $9 - 2 = 7$ restantes sin importar el orden: $\\binom{7}{2} = \\frac{7 \\times 6}{2} = 21$.",
+    "Incorrecta. Corresponde a $\\binom{8}{2} = 28$, lo que sucede cuando se descuenta solo una de las dos variedades condicionadas del total disponible.",
+    "Incorrecta. Resulta de calcular $\\binom{7}{3} = 35$, reduciendo bien el conjunto disponible a $7$ variedades pero eligiendo $3$ en vez de $2$ (olvidando que los girasoles ya ocupan un lugar).",
+    "Incorrecta. Proviene de calcular $7 \\times 6 = 42$, usando permutaciones en lugar de combinaciones, como si importara el orden en que se eligen las dos flores restantes."
+  ],
+  "solution": "Aplicamos primero las dos condiciones del cliente:\n\n1. Como los girasoles deben estar en el ramo, ya ocupan $1$ de los $3$ espacios; solo falta elegir $3 - 1 = 2$ variedades adicionales.\n2. Del total de $9$ variedades, retiramos tanto los girasoles (ya elegidos) como los claveles (excluidos), por lo que quedan $9 - 2 = 7$ variedades disponibles.\n3. Como el orden en que se eligen las flores del ramo no importa, usamos combinaciones:\n$$\\binom{7}{2} = \\frac{7 \\times 6}{2} = 21$$\n\nEl ramo puede armarse de $21$ maneras distintas.",
+  "hint": "Una vez que apartas los girasoles para el ramo y descartas los claveles, pregúntate cuántas variedades te quedan disponibles y cuántas te faltan por elegir.",
+  "check": {
+    "answer": "21",
+    "options": [
+      "21",
+      "28",
+      "35",
+      "42"
+    ]
+  }
+}

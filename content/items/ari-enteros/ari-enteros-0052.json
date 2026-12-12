@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de la operación $(-36) \\div (-4)$?",
+  "options": [
+    "$-40$",
+    "$-9$",
+    "$8$",
+    "$9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este resultado se obtiene al sumar $-36 + (-4) = -40$ en lugar de dividir.",
+    "Este resultado aparece al dividir bien $36 \\div 4 = 9$, pero aplicar mal la ley de los signos y dejar el resultado negativo.",
+    "Este resultado proviene de un error en la tabla del $4$, pues $4 \\times 8 = 32$ y no $36$.",
+    "Correcta. Al dividir dos números negativos el cociente es positivo, y $36 \\div 4 = 9$."
+  ],
+  "solution": "Por la ley de los signos, el cociente de dos números negativos es positivo:\n\n$$(-36) \\div (-4) = \\frac{36}{4} = 9$$",
+  "hint": "Recuerda la ley de los signos para la división: negativo entre negativo da positivo.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "-40",
+      "-9",
+      "8",
+      "9"
+    ]
+  }
+}

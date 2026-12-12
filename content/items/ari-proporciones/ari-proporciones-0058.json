@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Tras modernizar su maquinaria, una fábrica de mosaicos aumentó su producción diaria en un $25\\%$, alcanzando $1\\,200$ piezas al día. ¿Cuántas piezas al día producía antes de modernizar su maquinaria?",
+  "options": [
+    "$300$",
+    "$900$",
+    "$960$",
+    "$1\\,500$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Calcula únicamente el $25\\%$ de la producción actual ($0.25 \\times 1\\,200 = 300$).",
+    "Incorrecta. Resta el $25\\%$ de la producción actual ($1\\,200 - 300 = 900$), sin considerar que el $25\\%$ de aumento se aplicó sobre la producción inicial.",
+    "Correcta. La producción actual representa el $125\\%$ de la producción anterior, así que $1.25x = 1\\,200 \\implies x = \\frac{1\\,200}{1.25} = 960$ piezas.",
+    "Incorrecta. Suma el $25\\%$ a la producción actual ($1\\,200 + 300 = 1\\,500$) en lugar de hallar el valor previo al aumento."
+  ],
+  "solution": "Sea $x$ la producción diaria antes de modernizar la maquinaria. Al aumentar un $25\\%$, la nueva producción es el $125\\%$ de $x$:\n\n$$1.25x = 1\\,200$$\n\nExpresando $1.25$ como $\\frac{5}{4}$:\n\n$$\\frac{5}{4}x = 1\\,200 \\implies x = \\frac{1\\,200 \\times 4}{5} = 240 \\times 4 = 960$$\n\nAntes de modernizar su maquinaria producía **$960$ piezas** al día.",
+  "hint": "Recuerda que $1\\,200$ piezas no corresponden al $100\\%$ de la producción anterior, sino al $125\\%$.",
+  "check": {
+    "answer": "960",
+    "options": [
+      "300",
+      "900",
+      "960",
+      "1500"
+    ]
+  }
+}

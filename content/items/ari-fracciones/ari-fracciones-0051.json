@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de $\\frac{2}{9} + \\frac{4}{9}$?",
+  "options": [
+    "$\\frac{2}{9}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{8}{9}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: este resultado se obtiene al restar los numeradores ($\\frac{4-2}{9}$) en lugar de sumarlos.",
+    "Incorrecto: surge del error común de sumar tanto los numeradores como los denominadores ($\\frac{2+4}{9+9} = \\frac{6}{18} = \\frac{1}{3}$).",
+    "Correcto: como ambas fracciones tienen el mismo denominador, se suman los numeradores y se conserva el denominador: $\\frac{2+4}{9} = \\frac{6}{9}$, que al simplificar entre $3$ da $\\frac{2}{3}$.",
+    "Incorrecto: este valor aparece si se multiplican los numeradores ($\\frac{2 \\times 4}{9} = \\frac{8}{9}$) en vez de sumarlos."
+  ],
+  "solution": "Como las fracciones tienen el mismo denominador ($9$), se suman únicamente los numeradores y se conserva el denominador:\n\n$$\\frac{2}{9} + \\frac{4}{9} = \\frac{2 + 4}{9} = \\frac{6}{9}$$\n\nLuego se simplifica dividiendo numerador y denominador entre $3$:\n\n$$\\frac{6 \\div 3}{9 \\div 3} = \\frac{2}{3}$$",
+  "hint": "Cuando dos fracciones comparten el mismo denominador, suma solo los numeradores y recuerda simplificar el resultado.",
+  "check": {
+    "answer": "Rational(2,3)",
+    "options": [
+      "Rational(2,9)",
+      "Rational(1,3)",
+      "Rational(2,3)",
+      "Rational(8,9)"
+    ]
+  }
+}

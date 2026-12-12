@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de herrería en Monterrey se corta una escuadra metálica en forma de triángulo rectángulo cuya hipotenusa mide $17\\text{ cm}$. Si uno de los catetos mide $7\\text{ cm}$ más que el otro, ¿cuántos centímetros mide el cateto menor?",
+  "options": [
+    "$5$",
+    "$8$",
+    "$10$",
+    "$15$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: surge de sumar los catetos en lugar de aplicar el teorema de Pitágoras, planteando $x + (x + 7) = 17$.",
+    "Correcta: al resolver $x^2 + (x + 7)^2 = 17^2$ se llega a $x^2 + 7x - 120 = 0$, cuya solución positiva es $x = 8$.",
+    "Incorrecta: proviene de restar directamente $17 - 7 = 10$ sin usar la relación cuadrática entre los lados.",
+    "Incorrecta: corresponde a la medida del cateto mayor ($8 + 7 = 15$) en lugar del cateto menor solicitado."
+  ],
+  "solution": "Sea $x > 0$ la longitud del cateto menor; entonces el cateto mayor mide $x + 7$. Por el teorema de Pitágoras:\n\n$$x^2 + (x + 7)^2 = 17^2$$\n\nDesarrollamos el binomio al cuadrado:\n\n$$x^2 + x^2 + 14x + 49 = 289$$\n$$2x^2 + 14x - 240 = 0$$\n\nDividimos toda la ecuación entre $2$:\n\n$$x^2 + 7x - 120 = 0$$\n\nFactorizamos buscando dos números con producto $-120$ y suma $7$ (son $15$ y $-8$):\n\n$$(x + 15)(x - 8) = 0$$\n\nComo la longitud es positiva, $x = 8\\text{ cm}$.",
+  "hint": "Llama $x$ al cateto menor, expresa el otro como $x + 7$ y aplica el teorema de Pitágoras; recuerda desarrollar correctamente $(x + 7)^2$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "5",
+      "8",
+      "10",
+      "15"
+    ]
+  }
+}

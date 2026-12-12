@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0041",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 1.05,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "passageId": "lectura-0041",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "En la línea 4 del Texto A, el verbo «domesticar» se emplea con el sentido de",
+      "options": [
+        "acercar una obra compleja al ámbito cotidiano del público.",
+        "atenuar los rasgos ásperos de la obra hasta volverla uniforme.",
+        "simplificar la técnica interpretativa para facilitar su ejecución.",
+        "someter la partitura a reglas académicas ajenas a su época."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: alude a una asociación literal con lo «doméstico» o familiar, pero el contexto se refiere a un efecto sonoro, no a la divulgación al público.",
+        "Correcta: los dos puntos aclaran que el uso de cuerdas metálicas y diapasón estandarizado iguala los registros y disuelve las asperezas expresivas planeadas por el compositor.",
+        "Incorrecta: el texto no señala que los instrumentos modernos hagan más fácil tocar la partitura desde el punto de vista técnico.",
+        "Incorrecta: la pérdida de contrastes no se atribuye a normas académicas impuestas, sino a las propiedades acústicas de los instrumentos y la afinación modernos."
+      ],
+      "solution": "Tras los dos puntos, el autor explica qué significa «domesticar el discurso musical»: igualar los registros y disolver las asperezas expresivas, es decir, suavizar los contrastes hasta homogenizar la obra.",
+      "hint": "Lee la explicación que aparece inmediatamente después de los dos puntos en el primer párrafo del Texto A."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "En el último párrafo del Texto A, la concesión expresada en la línea 17 cumple principalmente la función de",
+      "options": [
+        "introducir una duda que debilita el valor de la grabación del Ensamble Alborada.",
+        "demostrar que la restauración pictórica es un método más fiable que la investigación musical.",
+        "reconocer un límite previsible para fortalecer la defensa de la interpretación historicista.",
+        "explicar por qué los músicos contemporáneos prefieren la comodidad de los instrumentos modernos."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el autor no contradice el ejemplo del párrafo anterior; al contrario, mantiene su tesis y limita el alcance de la objeción.",
+        "Incorrecta: la limpieza del barniz en un lienzo funciona como analogía explicativa, no como comparación para probar superioridad entre disciplinas.",
+        "Correcta: al admitir de antemano que no es posible escuchar como en el siglo XVIII, el autor anticipa una crítica frecuente y luego demuestra por qué esa limitación no invalida el valor del enfoque historicista.",
+        "Incorrecta: la frase trata sobre los límites perceptivos de cualquier oyente actual, no sobre las razones técnicas o laborales de los intérpretes."
+      ],
+      "solution": "El autor concede que ningún oyente actual puede recobrar el oído del siglo XVIII para neutralizar una objeción obvia y, enseguida («Sin embargo, admitir ese límite no vuelve inútil el esfuerzo»), reafirmar mediante una analogía que el enfoque historicista despeja hábitos que opacan la obra.",
+      "hint": "Observa qué conector sigue a esa afirmación en el último párrafo del Texto A y cómo retoma el autor su postura principal."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué conclusión respaldan directamente los resultados del estudio del Seminario de Estética Sonora de Miravalle en el Texto B?",
+      "options": [
+        "Declarar preferencia por el rigor histórico no garantizó que los oyentes reconocieran ni prefirieran esa versión a ciegas.",
+        "La mayoría de los asistentes habituales a conciertos desconoce qué instrumentos se utilizaban durante el siglo XVII.",
+        "Los instrumentos modernos poseen una calidad acústica intrínsecamente superior a la de los instrumentos de época.",
+        "Quienes no lograron identificar la versión historicista fueron exactamente los mismos que eligieron la grabación moderna."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: aunque el 74 % afirmó antes del ejercicio preferir el rigor histórico, en las audiciones a ciegas solo el 38 % identificó la versión historicista y el 61 % juzgó más expresiva la moderna.",
+        "Incorrecta: no distinguir una grabación en una prueba a ciegas no demuestra desconocimiento histórico sobre los instrumentos del siglo XVII.",
+        "Incorrecta: el texto señala que la versión moderna destacó por su libertad rítmica y el contraste dinámico del fraseo, no por una superioridad acústica inherente a los instrumentos.",
+        "Incorrecta: los porcentajes (62 % que no identificó la versión historicista y 61 % que prefirió la moderna) no permiten asegurar que ambos subgrupos coincidan de manera exacta."
+      ],
+      "solution": "El contraste entre el 74 % de preferencia declarada por el rigor histórico y los resultados a ciegas (solo 38 % de identificación y 61 % de preferencia por la grabación moderna) muestra una brecha entre lo que el público cree valorar y lo que percibe al escuchar sin etiquetas.",
+      "hint": "Compara el porcentaje registrado antes de la audición con los dos porcentajes obtenidos durante las pruebas a ciegas en el segundo párrafo del Texto B."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "A partir del Texto B, ¿qué se infiere sobre el intento de reproducir las condiciones materiales de una obra antigua?",
+      "options": [
+        "Carece de utilidad académica porque los tratados históricos ya no ofrecen información aplicable.",
+        "Resulta inevitablemente parcial, pues las circunstancias actuales de recepción siguen mediando la escucha.",
+        "Provoca rechazo inmediato entre los asistentes habituales a conciertos antes de oír las interpretaciones.",
+        "Impide que los músicos desarrollen contraste dinámico o libertad rítmica en cualquier repertorio."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: contradice el tercer párrafo, donde se afirma explícitamente que los datos no descalifican el estudio de los tratados antiguos ni la investigación histórica.",
+        "Correcta: el texto muestra que, aun empleando instrumentos y afinación antiguos, la interpretación ocurre en espacios modernos y ante oyentes moldeados por la cultura sonora digital, por lo que no puede restituir por completo el contexto original.",
+        "Incorrecta: contradice el estudio citado, ya que inicialmente el 74 % de los asistentes expresó preferencia por el rigor histórico.",
+        "Incorrecta: generaliza indebidamente un resultado de una grabación específica y convierte una diferencia de enfoque en una imposibilidad absoluta."
+      ],
+      "solution": "En el último párrafo del Texto B se señala que, incluso usando cuerdas de tripa y diapasón grave, la ejecución sucede en auditorios silenciosos y ante un público formado por la grabación digital; de ello se infiere que la reconstrucción del pasado siempre queda mediada por la recepción contemporánea.",
+      "hint": "Revisa el último párrafo del Texto B para identificar qué factores del presente permanecen activos incluso cuando se usan instrumentos de época."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 26–27: «cuanto más se acerque una ejecución a los medios materiales de su época, más fiel resultará al espíritu de la obra.»",
+        "Líneas 37–38: «en audiciones a ciegas solo el 38 % identificó la versión historicista, y el 61 % eligió como más expresiva la grabación moderna»",
+        "Líneas 40–41: «Estos datos no descalifican el estudio de los tratados antiguos ni el valor de investigar cómo se tocaba en otros siglos»",
+        "Líneas 43–45: «Incluso cuando un ensamble toca con cuerdas de tripa y diapasón grave, actúa en auditorios silenciosos ante un público formado por la grabación digital.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: resume la premisa historicista que el autor del Texto B presenta inicialmente para luego refutarla.",
+        "Incorrecta: muestra la dificultad para identificar la versión historicista y la preferencia por la moderna, pero no explica por qué las condiciones actuales median toda ejecución.",
+        "Incorrecta: aclara que la crítica no niega el valor de la investigación histórica, lo que descarta una de las opciones erróneas de la pregunta anterior pero no fundamenta la correcta.",
+        "Correcta: evidencia directamente que, pese a replicar herramientas materiales del pasado, el recinto y la formación auditiva del público siguen perteneciendo al presente."
+      ],
+      "solution": "El cuarto fragmento demuestra que la reproducción material nunca opera en el vacío histórico, porque tanto el auditorio silencioso como un público educado por la grabación digital condicionan la experiencia de escucha.",
+      "hint": "Busca en el último párrafo del Texto B la oración que contrasta el uso de instrumentos antiguos con el entorno y el público contemporáneos.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué enunciado describe con mayor precisión la relación entre los argumentos del Texto A y del Texto B?",
+      "options": [
+        "Ambos desestiman el valor de consultar tratados antiguos, pero discrepan sobre el uso de instrumentos modernos en concierto.",
+        "Ambos coinciden en que la interpretación historicista vuelve la música una pieza de museo, aunque el Texto A defiende ese propósito.",
+        "El Texto A defiende la reconstrucción histórica como vía para revelar contrastes estructurales, mientras que el Texto B cuestiona que ese método sea el criterio decisivo de valor artístico.",
+        "El Texto A sostiene que los oyentes actuales pueden recuperar la sensibilidad del siglo XVIII, mientras que el Texto B demuestra que esa meta es inalcanzable."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el Texto A respalda el uso de tratados de 1740 y el Texto B aclara explícitamente que no descalifica su estudio.",
+        "Incorrecta: el Texto A rechaza de manera expresa que la interpretación historicista persiga «una nostalgia de museo».",
+        "Correcta: sintetiza con exactitud el desacuerdo central sin distorsionar las posturas: el Texto A valora la recuperación de condiciones acústicas como parte estructural de la obra y el Texto B se opone a convertir esa reconstrucción material en medida suprema de calidad.",
+        "Incorrecta: tergiversa el Texto A, pues en su último párrafo el autor reconoce abiertamente que ningún oyente actual puede recobrar el oído del siglo XVIII."
+      ],
+      "solution": "Mientras el Texto A sostiene que los instrumentos y la afinación históricos revelan tensiones y contrastes propios de la estructura de la obra, el Texto B advierte que la reconstrucción material no debe erigirse en criterio supremo de calidad frente al diálogo vivo con la sensibilidad actual.",
+      "hint": "Identifica la tesis central de cada texto y verifica qué concesiones hacen ambos autores para descartar las opciones que caricaturizan alguna de las dos posturas."
+    }
+  ]
+}

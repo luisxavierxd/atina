@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Dadas las funciones $p(x) = 3x - 10$ y $q(x) = x^2 + 1$, ¿cuál es el valor de $p(q(2))$?",
+  "options": [
+    "$-1$",
+    "$5$",
+    "$17$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de olvidar el cuadrado en $q(2)$, calculando $2 + 1 = 3$ y luego $p(3) = 3(3) - 10 = -1$.",
+    "Correcta. Primero se evalúa $q(2) = 2^2 + 1 = 5$ y después $p(5) = 3(5) - 10 = 5$.",
+    "Incorrecta. Se obtiene al invertir el orden de la composición y calcular $q(p(2)) = q(-4) = (-4)^2 + 1 = 17$.",
+    "Incorrecta. Proviene de sumar $10$ en lugar de restarlo al evaluar $p(5)$: $3(5) + 10 = 25$."
+  ],
+  "solution": "Para evaluar la composición $p(q(2))$, comenzamos por la función interior $q(2)$:\n\n$$q(2) = 2^2 + 1 = 4 + 1 = 5$$\n\nAhora sustituimos este resultado en $p(x)$:\n\n$$p(q(2)) = p(5) = 3(5) - 10 = 15 - 10 = 5$$",
+  "hint": "Evalúa primero la función que está adentro, $q(2)$, y usa ese número como entrada para $p$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-1",
+      "5",
+      "17",
+      "25"
+    ]
+  }
+}

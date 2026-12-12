@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La mensualidad de un curso de natación cuesta $600$ pesos. Si una estudiante recibe una beca del $15\\%$ de descuento sobre la mensualidad, ¿cuántos pesos pagará al mes?",
+  "options": [
+    "$90$",
+    "$510$",
+    "$585$",
+    "$690$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Corresponde únicamente al monto del descuento ($15\\%$ de $600 = 90$), omitiendo restarlo del precio original.",
+    "Correcta. El $15\\%$ de $600$ pesos es $90$ pesos; al restar ese descuento se pagan $600 - 90 = 510$ pesos.",
+    "Incorrecta. Resta $15$ pesos directamente ($600 - 15 = 585$) en lugar de calcular el $15\\%$.",
+    "Incorrecta. Suma el monto del descuento al precio original ($600 + 90 = 690$) en lugar de restarlo."
+  ],
+  "solution": "Primero calculamos el descuento del $15\\%$ sobre $600$ pesos:\n\n$$\\text{Descuento} = \\frac{15}{100} \\times 600 = 15 \\times 6 = 90\\text{ pesos}$$\n\nLuego restamos el descuento a la mensualidad original:\n\n$$\\text{Pago mensual} = 600 - 90 = 510\\text{ pesos}$$",
+  "hint": "Calcula primero el $10\\%$ y el $5\\%$ de $600$ para hallar el descuento, y después réstalo a la mensualidad.",
+  "check": {
+    "answer": "510",
+    "options": [
+      "90",
+      "510",
+      "585",
+      "690"
+    ]
+  }
+}

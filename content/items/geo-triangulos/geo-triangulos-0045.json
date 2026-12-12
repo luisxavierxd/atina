@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un banderín decorativo para una feria en Oaxaca tiene forma de triángulo equilátero y su altura mide $6\\sqrt{3}\\text{ cm}$. ¿Cuántos centímetros mide el perímetro del banderín?",
+  "answer": "36",
+  "accept": [],
+  "solution": "Al trazar la altura de un triángulo equilátero de lado $\\ell$, este se divide en dos triángulos rectángulos notables de $30^\\circ$-$60^\\circ$-$90^\\circ$, donde la hipotenusa mide $\\ell$, el cateto menor mide $\\frac{\\ell}{2}$ y la altura (opuesta al ángulo de $60^\\circ$) mide $\\frac{\\ell\\sqrt{3}}{2}$.\n\nIgualamos con la altura dada:\n$$\\frac{\\ell\\sqrt{3}}{2} = 6\\sqrt{3} \\implies \\frac{\\ell}{2} = 6 \\implies \\ell = 12\\text{ cm}.$$\n\nComo los tres lados son iguales, el perímetro es:\n$$P = 3 \\times 12 = 36\\text{ cm}.$$",
+  "hint": "La altura de un triángulo equilátero lo divide en dos triángulos notables de $30^\\circ$-$60^\\circ$-$90^\\circ$. Obtén primero la longitud de un lado y luego calcula el perímetro.",
+  "check": {
+    "answer": "36"
+  }
+}

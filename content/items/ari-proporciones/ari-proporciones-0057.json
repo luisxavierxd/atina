@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una librería, el precio de una enciclopedia infantil bajó de $150$ pesos a $120$ pesos. ¿Qué porcentaje de descuento se aplicó?",
+  "options": [
+    "$20\\%$",
+    "$25\\%$",
+    "$30\\%$",
+    "$80\\%$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La rebaja fue de $150 - 120 = 30$ pesos, y respecto al precio original equivale a $\\frac{30}{150} \\times 100\\% = 20\\%$.",
+    "Incorrecta. Divide la rebaja entre el precio final en lugar del precio original: $\\frac{30}{120} \\times 100\\% = 25\\%$.",
+    "Incorrecta. Confunde la disminución en pesos ($150 - 120 = 30$) con el porcentaje de descuento.",
+    "Incorrecta. Calcula el porcentaje del precio original que se paga ($\\frac{120}{150} \\times 100\\% = 80\\%$) en lugar del porcentaje descontado."
+  ],
+  "solution": "Primero encontramos el monto del descuento en pesos:\n\n$$150 - 120 = 30\\text{ pesos}$$\n\nDespués calculamos qué porcentaje representa esa rebaja respecto al precio original ($150$ pesos):\n\n$$\\frac{30}{150} \\times 100\\% = \\frac{1}{5} \\times 100\\% = 20\\%$$",
+  "hint": "Calcula primero cuántos pesos bajó el precio y divide esa diferencia entre el precio original.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "80"
+    ]
+  }
+}

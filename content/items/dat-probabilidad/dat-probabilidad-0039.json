@@ -1,0 +1,36 @@
+{
+  "id": "dat-probabilidad-0039",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un partido de fútbol, la probabilidad de que Mateo anote un penal es $\\frac{3}{4}$ y la probabilidad de que Sofía anote su penal es $\\frac{2}{3}$. Si ambos tiros son independientes, ¿cuál es la probabilidad de que los dos anoten? Escribe tu respuesta como fracción o decimal.",
+  "answer": "1/2",
+  "accept": [
+    "0.5",
+    ".5",
+    "0.50",
+    ".50",
+    "2/4",
+    "3/6",
+    "4/8",
+    "5/10",
+    "6/12"
+  ],
+  "solution": "Como ambos eventos son independientes, la probabilidad de que ocurran los dos es el producto de sus probabilidades individuales:\\n\\n$$P(\\text{ambos anoten}) = \\frac{3}{4} \\times \\frac{2}{3} = \\frac{6}{12} = \\frac{1}{2} = 0.5$$",
+  "hint": "Cuando dos eventos son independientes, la probabilidad de que ambos sucedan se obtiene multiplicando sus probabilidades.",
+  "check": {
+    "answer": "Rational(1,2)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un plano se trazan dos rectas paralelas: sobre la primera recta se marcan $5$ puntos distintos y sobre la segunda se marcan $3$ puntos distintos. ¿Cuántos triángulos diferentes se pueden formar usando $3$ de esos $8$ puntos como vértices?",
+  "options": [
+    "$30$",
+    "$45$",
+    "$46$",
+    "$56$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Cuenta solo los triángulos con $2$ vértices en la primera recta y $1$ en la segunda ($\\binom{5}{2} \\times 3 = 30$), olvidando los que tienen $1$ vértice en la primera recta y $2$ en la segunda.",
+    "Correcta. De los $\\binom{8}{3} = 56$ grupos de $3$ puntos se descartan los tríos colineales: $\\binom{5}{3} = 10$ sobre la primera recta y $\\binom{3}{3} = 1$ sobre la segunda, dando $56 - 10 - 1 = 45$ triángulos.",
+    "Incorrecta. Resulta de restar los $10$ tríos alineados de la primera recta ($56 - 10 = 46$), pero olvidar que los $3$ puntos de la segunda recta también son colineales y no forman un triángulo.",
+    "Incorrecta. Corresponde a $\\binom{8}{3} = 56$, sin descartar los grupos de $3$ puntos que quedan sobre una misma recta."
+  ],
+  "solution": "Para formar un triángulo se necesitan $3$ puntos que no estén sobre una misma recta. Podemos resolverlo de dos maneras:\n\n**Método 1 (por complemento):**\n1. Total de formas de elegir $3$ puntos de los $8$:\n$$\\binom{8}{3} = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$$\n2. Grupos de $3$ puntos colineales en la primera recta:\n$$\\binom{5}{3} = \\frac{5 \\times 4}{2} = 10$$\n3. Grupos de $3$ puntos colineales en la segunda recta:\n$$\\binom{3}{3} = 1$$\n4. Triángulos válidos:\n$$56 - 10 - 1 = 45$$\n\n**Método 2 (por casos):**\n- $2$ vértices en la primera recta y $1$ en la segunda: $\\binom{5}{2} \\times \\binom{3}{1} = 10 \\times 3 = 30$.\n- $1$ vértice en la primera recta y $2$ en la segunda: $\\binom{5}{1} \\times \\binom{3}{2} = 5 \\times 3 = 15$.\n- Total: $30 + 15 = 45$.",
+  "hint": "Recuerda que tres puntos sobre una misma recta no forman un triángulo; puedes elegir dos vértices en una recta y uno en la otra, o bien restar los tríos alineados del total de combinaciones.",
+  "check": {
+    "answer": "45",
+    "options": [
+      "30",
+      "45",
+      "46",
+      "56"
+    ]
+  }
+}

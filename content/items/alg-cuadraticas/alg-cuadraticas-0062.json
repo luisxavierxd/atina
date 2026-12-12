@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $2x^2 = 72$, ¿cuál es la solución positiva de la ecuación?",
+  "options": [
+    "$-6$",
+    "$6$",
+    "$18$",
+    "$36$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es una solución válida de la ecuación, pero es negativa y el enunciado pide la solución positiva.",
+    "Correcta. Al dividir ambos lados entre $2$ se obtiene $x^2 = 36$, cuya solución positiva es $x = 6$.",
+    "Proviene de despejar $x^2 = 36$ y luego dividir $36$ entre $2$ en lugar de extraer la raíz cuadrada.",
+    "Proviene de dividir $72$ entre $2$ para obtener $x^2 = 36$ y olvidar extraer la raíz cuadrada."
+  ],
+  "solution": "Primero dividimos ambos lados de la ecuación entre $2$:\n\n$$x^2 = \\frac{72}{2} = 36$$\n\nAl extraer la raíz cuadrada se obtienen $x = 6$ y $x = -6$. Como se pide la solución positiva, la respuesta es $6$.",
+  "hint": "Despeja primero $x^2$ dividiendo ambos lados entre $2$, y después calcula la raíz cuadrada positiva.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-6",
+      "6",
+      "18",
+      "36"
+    ]
+  }
+}

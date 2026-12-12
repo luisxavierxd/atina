@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para integrar un comité cultural en una universidad de Veracruz se elige al azar e independientemente a un estudiante del grupo de danza y a uno del grupo de teatro. En danza hay $4$ mujeres y $6$ hombres; en teatro hay $3$ mujeres y $5$ hombres. ¿Cuál es la probabilidad de que ambos estudiantes elegidos sean mujeres?",
+  "options": [
+    "$\\frac{3}{20}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{7}{18}$",
+    "$\\frac{31}{40}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la probabilidad de elegir mujer en danza es $\\frac{4}{10} = \\frac{2}{5}$ y en teatro es $\\frac{3}{8}$; por independencia, el producto es $\\frac{2}{5} \\cdot \\frac{3}{8} = \\frac{3}{20}$.",
+    "Incorrecta: corresponde a la probabilidad de que ambos elegidos sean hombres ($\\frac{6}{10} \\cdot \\frac{5}{8} = \\frac{3}{8}$), o bien a tomar solo la probabilidad del grupo de teatro.",
+    "Incorrecta: surge de juntar ambos grupos en uno solo y dividir el total de mujeres entre el total de estudiantes ($\\frac{4 + 3}{10 + 8} = \\frac{7}{18}$).",
+    "Incorrecta: resulta de sumar las probabilidades individuales ($\\frac{2}{5} + \\frac{3}{8} = \\frac{31}{40}$) en lugar de multiplicarlas."
+  ],
+  "solution": "Se calcula la probabilidad de elegir a una mujer en cada grupo:\n\n- En danza hay $4 + 6 = 10$ estudiantes, así que $P(\\text{mujer en danza}) = \\frac{4}{10} = \\frac{2}{5}$.\n- En teatro hay $3 + 5 = 8$ estudiantes, así que $P(\\text{mujer en teatro}) = \\frac{3}{8}$.\n\nComo las elecciones son independientes, se multiplican ambas probabilidades:\n\n$$P(\\text{ambas mujeres}) = \\frac{2}{5} \\cdot \\frac{3}{8} = \\frac{6}{40} = \\frac{3}{20}$$",
+  "hint": "Calcula por separado la probabilidad de elegir mujer en cada grupo y aplica la regla del producto para eventos independientes.",
+  "check": {
+    "answer": "Rational(3,20)",
+    "options": [
+      "Rational(3,20)",
+      "Rational(3,8)",
+      "Rational(7,18)",
+      "Rational(31,40)"
+    ]
+  }
+}

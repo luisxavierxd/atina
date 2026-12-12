@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado simplificado de $\\frac{10}{\\sqrt{2}} - \\sqrt{8}$?",
+  "options": [
+    "$3$",
+    "$3\\sqrt{2}$",
+    "$7\\sqrt{2}$",
+    "$8\\sqrt{2}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: surge de pensar que al restar $5\\sqrt{2} - 2\\sqrt{2}$ se cancela $\\sqrt{2}$, dejando únicamente $5 - 2 = 3$.",
+    "Correcta: racionalizando $\\frac{10}{\\sqrt{2}} = 5\\sqrt{2}$ y simplificando $\\sqrt{8} = 2\\sqrt{2}$, resulta $5\\sqrt{2} - 2\\sqrt{2} = 3\\sqrt{2}$.",
+    "Incorrecta: proviene de sumar los radicales semejantes ($5\\sqrt{2} + 2\\sqrt{2} = 7\\sqrt{2}$) en lugar de restarlos.",
+    "Incorrecta: se obtiene al racionalizar $\\frac{10}{\\sqrt{2}}$ como $10\\sqrt{2}$ sin dividir entre $2$, calculando $10\\sqrt{2} - 2\\sqrt{2} = 8\\sqrt{2}$."
+  ],
+  "solution": "Primero racionalizamos el denominador de la primera fracción multiplicando numerador y denominador por $\\sqrt{2}$:\n\n$$\\frac{10}{\\sqrt{2}} = \\frac{10\\sqrt{2}}{\\sqrt{2} \\cdot \\sqrt{2}} = \\frac{10\\sqrt{2}}{2} = 5\\sqrt{2}$$\n\nLuego simplificamos $\\sqrt{8}$:\n\n$$\\sqrt{8} = \\sqrt{4 \\cdot 2} = 2\\sqrt{2}$$\n\nFinalmente, restamos los radicales semejantes:\n\n$$5\\sqrt{2} - 2\\sqrt{2} = 3\\sqrt{2}$$",
+  "hint": "Racionaliza la fracción multiplicando arriba y abajo por $\\sqrt{2}$, y simplifica $\\sqrt{8}$ para obtener radicales semejantes.",
+  "check": {
+    "answer": "3*sqrt(2)",
+    "options": [
+      "3",
+      "3*sqrt(2)",
+      "7*sqrt(2)",
+      "8*sqrt(2)"
+    ]
+  }
+}

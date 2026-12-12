@@ -1,0 +1,28 @@
+{
+  "id": "alg-cuadraticas-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es la solución mayor de la ecuación $x^2 + 24 = 11x$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Reescribimos la ecuación en forma general igualada a cero:\n\n$$x^2 - 11x + 24 = 0$$\n\nBuscamos dos números que sumen $-11$ y multipliquen $24$: son $-3$ y $-8$. Factorizamos:\n\n$$(x - 3)(x - 8) = 0$$\n\nLas soluciones son $x = 3$ y $x = 8$. Por lo tanto, la solución mayor es $8$.",
+  "hint": "Pasa todos los términos al mismo lado para igualar a cero y factoriza el trinomio.",
+  "check": {
+    "answer": "8"
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-cuadraticas-0004"
+  ]
+}

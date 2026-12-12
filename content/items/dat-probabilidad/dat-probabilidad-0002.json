@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-medium",
-    "batch": "2026-12-12-g64y"
+    "batch": "2026-12-12-g64y",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una caja de una panadería hay $4$ galletas de chocolate, $6$ de vainilla y $2$ de canela. Si se toma una galleta al azar, ¿cuál es la probabilidad de que **no** sea de chocolate?",
   "options": [

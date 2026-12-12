@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un terreno con forma de triángulo rectángulo en Hermosillo tiene un área de $336\\text{ m}^2$. Si uno de sus ángulos agudos $\\alpha$ cumple que $\\sin\\alpha = \\frac{7}{25}$, ¿cuánto mide el lado más largo del terreno?",
+  "options": [
+    "$25\\text{ m}$",
+    "$48\\text{ m}$",
+    "$50\\text{ m}$",
+    "$100\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Este valor toma directamente el denominador de $\\sin\\alpha = \\frac{7}{25}$ como la medida real de la hipotenusa, sin verificar que coincida con el área dada.",
+    "Incorrecto. Tras encontrar el factor de escala $k = 2$, este valor corresponde al cateto adyacente ($24 \\times 2 = 48\\text{ m}$) y no a la hipotenusa.",
+    "Correcto. Los lados son proporcionales a $7k$, $24k$ y $25k$; el área es $\\frac{(7k)(24k)}{2} = 84k^2 = 336$, de donde $k = 2$ y la hipotenusa mide $25(2) = 50\\text{ m}$.",
+    "Incorrecto. Este valor surge al despejar $k^2 = 4$ y olvidar extraer la raíz cuadrada, multiplicando $25$ por $4$ en lugar de por $2$."
+  ],
+  "solution": "Como $\\sin\\alpha = \\frac{7}{25}$, el cateto opuesto a $\\alpha$ y la hipotenusa pueden expresarse como $7k$ y $25k$, respectivamente, para algún factor $k > 0$.\n\nPor el teorema de Pitágoras, el cateto adyacente mide:\n\n$$\\sqrt{(25k)^2 - (7k)^2} = \\sqrt{625k^2 - 49k^2} = \\sqrt{576k^2} = 24k$$\n\nUsamos la fórmula del área del triángulo rectángulo:\n\n$$\\frac{(7k)(24k)}{2} = 336 \\implies 84k^2 = 336 \\implies k^2 = \\frac{336}{84} = 4$$\n\nComo $k > 0$, obtenemos $k = 2$. El lado más largo es la hipotenusa:\n\n$$25k = 25(2) = 50\\text{ m}$$",
+  "hint": "Expresa el cateto opuesto como $7k$ y la hipotenusa como $25k$; halla el otro cateto con el teorema de Pitágoras y utiliza el área para despejar $k$.",
+  "check": {
+    "answer": "50",
+    "options": [
+      "25",
+      "48",
+      "50",
+      "100"
+    ]
+  }
+}

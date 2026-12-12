@@ -1,0 +1,45 @@
+{
+  "id": "alg-expresiones-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $12p^3q^2 - 18p^2q^3$?",
+  "options": [
+    "$6p^2q^2(2q - 3p)$",
+    "$6p^2q^2(2p - 3q)$",
+    "$6p^2q^2(2p + 3q)$",
+    "$6p^2q^2(6p - 12q)$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se intercambiaron las variables $p$ y $q$ que quedan dentro del paréntesis; al desarrollar se obtiene $12p^2q^3 - 18p^3q^2$.",
+    "Correcta. El máximo factor común es $6p^2q^2$, y al dividir cada término entre él se obtiene $6p^2q^2(2p - 3q)$.",
+    "Incorrecta. Se cambió el signo de resta a suma dentro del paréntesis, lo que produciría $+18p^2q^3$.",
+    "Incorrecta. Se restó el factor común $6$ a los coeficientes $12$ y $18$ en lugar de dividirlos entre $6$."
+  ],
+  "solution": "Buscamos el máximo factor común de $12p^3q^2$ y $18p^2q^3$:\n\n1. El máximo común divisor de $12$ y $18$ es $6$.\n2. Para $p$, el menor exponente es $2$ ($p^2$). Para $q$, el menor exponente es $2$ ($q^2$).\n3. El factor común es $6p^2q^2$.\n\nDividimos cada término entre $6p^2q^2$:\n\n$$\\frac{12p^3q^2}{6p^2q^2} = 2p, \\qquad \\frac{-18p^2q^3}{6p^2q^2} = -3q$$\n\nPor tanto, la factorización completa es $6p^2q^2(2p - 3q)$.",
+  "hint": "Encuentra el máximo común divisor de los coeficientes y toma cada variable con el menor exponente con el que aparece en ambos términos.",
+  "check": {
+    "answer": "6*p**2*q**2*(2*p - 3*q)",
+    "options": [
+      "6*p**2*q**2*(2*q - 3*p)",
+      "6*p**2*q**2*(2*p - 3*q)",
+      "6*p**2*q**2*(2*p + 3*q)",
+      "6*p**2*q**2*(6*p - 12*q)"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'p' en '6*p**2*q**2*(2*p - 3*q)'"
+  ]
+}

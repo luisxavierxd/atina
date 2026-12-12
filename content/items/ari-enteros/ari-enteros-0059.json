@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Dos números enteros positivos tienen un máximo común divisor igual a $8$ y un mínimo común múltiplo igual a $120$. Si uno de los números es $24$, ¿cuál es el otro número?",
+  "options": [
+    "$5$",
+    "$15$",
+    "$32$",
+    "$40$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este resultado surge de dividir $120 \\div 24 = 5$, olvidando multiplicar por el máximo común divisor ($8$).",
+    "Este resultado se obtiene al dividir el mínimo común múltiplo entre el máximo común divisor ($120 \\div 8 = 15$) sin utilizar el número $24$.",
+    "Este resultado proviene de sumar $24 + 8 = 32$, confundiendo la relación multiplicativa entre los números con una suma.",
+    "Correcta. Como el producto de dos enteros positivos es igual al producto de su $\\text{mcd}$ por su $\\text{mcm}$, el otro número es $\\frac{8 \\times 120}{24} = 40$."
+  ],
+  "solution": "Para cualesquiera dos enteros positivos $a$ y $b$, se cumple la propiedad:\n\n$$a \\times b = \\text{mcd}(a, b) \\times \\text{mcm}(a, b)$$\n\nSustituimos $a = 24$, $\\text{mcd}(a, b) = 8$ y $\\text{mcm}(a, b) = 120$:\n\n$$24 \\times b = 8 \\times 120$$\n\nDespejamos $b$ simplificando antes de multiplicar:\n\n$$b = \\frac{8 \\times 120}{24} = \\frac{120}{3} = 40$$\n\nComprobación: $\\text{mcd}(24, 40) = 8$ y $\\text{mcm}(24, 40) = 120$. El otro número es $40$.",
+  "hint": "Recuerda que el producto de dos enteros positivos siempre es igual al producto de su $\\text{mcd}$ por su $\\text{mcm}$.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "5",
+      "15",
+      "32",
+      "40"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un edificio de oficinas en Guadalajara, la planta baja corresponde al nivel $0$ y los sótanos se numeran con enteros negativos. Si un elevador parte del nivel $-3$ y sube $8$ niveles, ¿en qué nivel se detiene?",
+  "options": [
+    "$-11$",
+    "$-5$",
+    "$5$",
+    "$11$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado se obtiene al restar $8$ en lugar de sumar: $-3 - 8 = -11$.",
+    "Este resultado proviene de calcular $8 - 3 = 5$ y conservar por error el signo negativo del nivel inicial.",
+    "Correcta. Al subir $8$ niveles desde $-3$ se realiza la suma $-3 + 8 = 5$.",
+    "Este resultado ocurre al sumar $3 + 8 = 11$ ignorando el signo negativo del nivel $-3$."
+  ],
+  "solution": "Subir niveles corresponde a sumar un entero positivo a la posición inicial:\n\n$$-3 + 8 = 5$$\n\nEl elevador se detiene en el nivel $5$.",
+  "hint": "Partir del nivel $-3$ y subir $8$ niveles equivale a sumar $8$ a $-3$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-11",
+      "-5",
+      "5",
+      "11"
+    ]
+  }
+}

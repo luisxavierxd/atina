@@ -1,0 +1,26 @@
+{
+  "id": "geo-analitica-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una recta en el plano cartesiano tiene la ecuación $y = 2x - 10$. Si la recta corta al eje $x$ en el punto $(a, 0)$, ¿cuál es el valor de $a$?",
+  "answer": "5",
+  "accept": [],
+  "solution": "Como el punto $(a, 0)$ pertenece a la recta, sustituimos $x = a$ y $y = 0$ en la ecuación $y = 2x - 10$:\n$$0 = 2a - 10$$\nSumamos $10$ en ambos lados y dividimos entre $2$:\n$$2a = 10 \\implies a = 5$$",
+  "hint": "Sustituye $y = 0$ en la ecuación de la recta y despeja el valor de $x$.",
+  "check": {
+    "answer": "5"
+  }
+}

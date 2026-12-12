@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la única solución de la ecuación $(x - 9)^2 = 0$?",
+  "options": [
+    "$-9$",
+    "$0$",
+    "$3$",
+    "$9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se obtiene al conservar el signo negativo del término $-9$ en lugar de despejar $x - 9 = 0$.",
+    "Incorrecta: confunde el cero del lado derecho de la ecuación con el valor de $x$.",
+    "Incorrecta: proviene de calcular $\\sqrt{9} = 3$ en vez de aplicar la raíz cuadrada a ambos lados de $(x - 9)^2 = 0$.",
+    "Correcta: si $(x - 9)^2 = 0$, entonces $x - 9 = 0$, por lo que la única solución es $x = 9$."
+  ],
+  "solution": "Para que el cuadrado de una expresión sea igual a cero, la expresión misma debe ser igual a cero:\n\n$$(x - 9)^2 = 0$$\n\nExtraemos raíz cuadrada en ambos lados:\n\n$$x - 9 = 0$$\n\nDespejamos $x$:\n\n$$x = 9$$\n\nComprobación: $(9 - 9)^2 = 0^2 = 0$.",
+  "hint": "Piensa qué valor debe tomar la expresión dentro del paréntesis para que su cuadrado sea cero.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "-9",
+      "0",
+      "3",
+      "9"
+    ]
+  }
+}

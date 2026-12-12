@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Las ecuaciones $3(2x - 1) - 4 = 2(x - 5) + 1$ y $7 - 6kx = 4x - 2$, donde $k$ es una constante, tienen exactamente la misma solución para $x$. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$-\\frac{11}{3}$",
+    "$-\\frac{7}{3}$",
+    "$\\frac{7}{3}$",
+    "$\\frac{11}{3}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. De la primera ecuación se obtiene $x = -\\frac{1}{2}$; al sustituirlo en la segunda resulta $7 + 3k = -4$, de donde $k = -\\frac{11}{3}$.",
+    "Incorrecta. Al sustituir $x = -\\frac{1}{2}$ en la segunda ecuación se cometió un error de signo en $4(-\\frac{1}{2}) = 2$, obteniendo $7 + 3k = 0$ y $k = -\\frac{7}{3}$.",
+    "Incorrecta. Se obtuvo $x = \\frac{1}{2}$ por un error de signo en la primera ecuación y, al sustituirlo en la segunda, resultó $7 - 3k = 0$, dando $k = \\frac{7}{3}$.",
+    "Incorrecta. Al sustituir $x = -\\frac{1}{2}$ se olvidó aplicar la ley de signos en $-6k(-\\frac{1}{2})$, escribiendo $7 - 3k = -4$ y obteniendo $k = \\frac{11}{3}$."
+  ],
+  "solution": "Primero resolvemos la primera ecuación para hallar $x$:\n\n$$3(2x - 1) - 4 = 2(x - 5) + 1$$\n$$6x - 3 - 4 = 2x - 10 + 1$$\n$$6x - 7 = 2x - 9$$\n$$6x - 2x = -9 + 7$$\n$$4x = -2$$\n$$x = -\\frac{1}{2}$$\n\nComo ambas ecuaciones tienen la misma solución, sustituimos $x = -\\frac{1}{2}$ en la segunda ecuación:\n\n$$7 - 6k\\left(-\\frac{1}{2}\\right) = 4\\left(-\\frac{1}{2}\\right) - 2$$\n$$7 + 3k = -2 - 2$$\n$$7 + 3k = -4$$\n$$3k = -11$$\n$$k = -\\frac{11}{3}$$\n\nComprobación: $7 - 6\\left(-\\frac{11}{3}\\right)\\left(-\\frac{1}{2}\\right) = 7 - 11 = -4$, igual que $4\\left(-\\frac{1}{2}\\right) - 2 = -4$.",
+  "hint": "Resuelve primero la ecuación que no contiene a $k$ para encontrar el valor exacto de $x$ y luego sustitúyelo en la segunda ecuación.",
+  "check": {
+    "answer": "Rational(-11,3)",
+    "options": [
+      "Rational(-11,3)",
+      "Rational(-7,3)",
+      "Rational(7,3)",
+      "Rational(11,3)"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0044",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Elige la versión mejor puntuada del siguiente aviso escolar:",
+  "options": [
+    "Estimados padres de familia, la junta comenzará a las ocho en punto.",
+    "Estimados padres de familia la junta comenzará a las ocho en punto.",
+    "Estimados padres de familia, la junta, comenzará a las ocho en punto.",
+    "Estimados padres de familia la junta, comenzará a las ocho en punto."
+  ],
+  "answer": 0,
+  "explanations": [
+    "Separa con coma el vocativo inicial («Estimados padres de familia») y mantiene unido el sujeto («la junta») con su verbo («comenzará»).",
+    "Omite la coma obligatoria que debe aislar el vocativo al inicio de la oración.",
+    "Introduce una coma incorrecta entre el sujeto («la junta») y el verbo («comenzará»).",
+    "Comete un doble error: omite la coma tras el vocativo y separa el sujeto del verbo mediante una coma."
+  ],
+  "solution": "Todo vocativo —la expresión con la que se llama o se dirige el mensaje al interlocutor— debe aislarse con coma; además, nunca debe colocarse una coma sencilla entre el sujeto y su verbo.",
+  "hint": "Recuerda que la expresión con la que nos dirigimos a alguien debe separarse con coma, pero nunca debe aislarse el sujeto de su verbo."
+}

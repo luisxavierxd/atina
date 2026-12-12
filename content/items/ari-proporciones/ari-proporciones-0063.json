@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un automóvil recorre $90$ kilómetros con $6$ litros de gasolina. Si mantiene el mismo rendimiento, ¿cuántos kilómetros recorrerá con $10$ litros de gasolina?",
+  "options": [
+    "$54$",
+    "$150$",
+    "$240$",
+    "$900$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de aplicar una regla de tres inversa ($\\frac{90 \\times 6}{10} = 54$) en lugar de directa.",
+    "Correcta. El rendimiento es $\\frac{90}{6} = 15$ kilómetros por litro, así que con $10$ litros recorre $15 \\times 10 = 150$ kilómetros.",
+    "Incorrecta. Se obtiene al sumar el recorrido inicial con el nuevo ($90 + 150 = 240$), como si se usaran $16$ litros en total.",
+    "Incorrecta. Resulta de multiplicar $90 \\times 10 = 900$ olvidando dividir entre los $6$ litros iniciales."
+  ],
+  "solution": "Como la distancia recorrida y los litros de gasolina son directamente proporcionales, calculamos primero el rendimiento por litro:\n\n$$\\frac{90\\text{ km}}{6\\text{ L}} = 15\\text{ km/L}$$\n\nLuego multiplicamos por $10$ litros:\n\n$$15 \\times 10 = 150\\text{ km}$$\n\nPor lo tanto, el automóvil recorrerá **$150$** kilómetros.",
+  "hint": "Encuentra primero cuántos kilómetros recorre el automóvil con un solo litro de gasolina.",
+  "check": {
+    "answer": "150",
+    "options": [
+      "54",
+      "150",
+      "240",
+      "900"
+    ]
+  }
+}

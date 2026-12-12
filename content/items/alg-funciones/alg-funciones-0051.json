@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $f(x) = 2x - 9$, ¿para qué valor de $x$ se cumple que $f(x) = 7$?",
+  "options": [
+    "$-1$",
+    "$5$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al restar $9$ en lugar de sumarlo: $2x = 7 - 9 = -2$, de donde $x = -1$.",
+    "Se obtiene al evaluar $f(7) = 2(7) - 9 = 5$ en vez de despejar $x$ en la ecuación $f(x) = 7$.",
+    "Correcta. Al plantear $2x - 9 = 7$, se suma $9$ a ambos lados para obtener $2x = 16$ y se divide entre $2$, resultando $x = 8$.",
+    "Se obtiene al sumar $7 + 9 = 16$ y olvidar dividir entre $2$."
+  ],
+  "solution": "Igualamos la expresión de la función a $7$:\n$$2x - 9 = 7$$\nSumamos $9$ en ambos miembros:\n$$2x = 16$$\nDividimos entre $2$:\n$$x = 8$$\nVerificación: $f(8) = 2(8) - 9 = 16 - 9 = 7$.",
+  "hint": "Sustituye $f(x)$ por $7$ para formar una ecuación lineal y despeja $x$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-1",
+      "5",
+      "8",
+      "16"
+    ]
+  }
+}

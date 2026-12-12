@@ -1,0 +1,28 @@
+{
+  "id": "ari-potencias-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es el valor de $(2^3)^2$?",
+  "answer": "64",
+  "accept": [],
+  "solution": "Por la ley de potencia de una potencia, $(a^m)^n = a^{m \\cdot n}$, multiplicamos los exponentes:\n\n$$(2^3)^2 = 2^{3 \\cdot 2} = 2^6 = 64$$\n\nTambién puede calcularse primero lo que está dentro del paréntesis: $2^3 = 8$, y después elevar al cuadrado: $8^2 = 64$.",
+  "hint": "Recuerda que al elevar una potencia a otra potencia los exponentes se multiplican, o bien calcula primero $2^3$ y luego elévalo al cuadrado.",
+  "check": {
+    "answer": "64"
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0006"
+  ]
+}

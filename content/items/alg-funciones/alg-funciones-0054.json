@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Dadas las funciones $f(x) = 2x + 3$ y $g(x) = x^2 - 1$, ¿cuál es el valor de $f(4) - g(2)$?",
+  "options": [
+    "$-8$",
+    "$6$",
+    "$8$",
+    "$14$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al intercambiar los valores de entrada y calcular $f(2) - g(4) = 7 - 15 = -8$.",
+    "Se obtiene al omitir los paréntesis al restar $g(2)$, calculando $11 - 2^2 - 1 = 6$.",
+    "Correcta. Como $f(4) = 2(4) + 3 = 11$ y $g(2) = 2^2 - 1 = 3$, resulta $f(4) - g(2) = 11 - 3 = 8$.",
+    "Se obtiene al sumar ambos resultados en lugar de restarlos: $11 + 3 = 14$."
+  ],
+  "solution": "Evaluamos cada función por separado:\n- $f(4) = 2(4) + 3 = 8 + 3 = 11$\n- $g(2) = 2^2 - 1 = 4 - 1 = 3$\n\nAhora restamos los resultados:\n$$f(4) - g(2) = 11 - 3 = 8$$",
+  "hint": "Calcula primero $f(4)$ y $g(2)$ por separado, y después resta el segundo resultado al primero.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-8",
+      "6",
+      "8",
+      "14"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una cafetería ofrecen dos tipos de combo para el desayuno: el combo ligero incluye $1$ bebida (entre $4$ opciones) y $1$ pan dulce (entre $5$ opciones); el combo completo incluye $1$ bebida (entre las mismas $4$ opciones) y $1$ platillo caliente (entre $3$ opciones). Si un cliente compra exactamente un combo, ¿cuántas elecciones distintas tiene?",
+  "options": [
+    "$12$",
+    "$16$",
+    "$32$",
+    "$60$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al contar únicamente el combo completo ($4 \\times 3 = 12$) o al sumar $4 + 5 + 3 = 12$.",
+    "Se obtiene al sumar en vez de multiplicar dentro de cada combo: $(4 + 5) + (4 + 3) = 16$.",
+    "Correcta: el combo ligero ofrece $4 \\times 5 = 20$ opciones y el completo $4 \\times 3 = 12$; como son excluyentes, en total hay $20 + 12 = 32$.",
+    "Se obtiene al multiplicar $4 \\times 5 \\times 3 = 60$, como si el cliente eligiera pan dulce y platillo caliente al mismo tiempo."
+  ],
+  "solution": "El cliente elige uno u otro combo (son casos mutuamente excluyentes):\n\n1. Combo ligero: $4 \\times 5 = 20$ elecciones.\n2. Combo completo: $4 \\times 3 = 12$ elecciones.\n\nPor el principio aditivo, el total de elecciones distintas es:\n$$20 + 12 = 32$$",
+  "hint": "Calcula primero cuántas opciones tiene cada tipo de combo por separado; como solo se compra uno de los dos, suma los resultados.",
+  "check": {
+    "answer": "32",
+    "options": [
+      "12",
+      "16",
+      "32",
+      "60"
+    ]
+  }
+}

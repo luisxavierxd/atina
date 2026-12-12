@@ -1,0 +1,43 @@
+{
+  "id": "geo-areas-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una caja para empacar dulces tradicionales tiene forma de prisma triangular recto. Su base es un triángulo de $10\\text{ cm}$ de base y $6\\text{ cm}$ de altura, y la longitud de la caja es de $15\\text{ cm}$. ¿Cuál es el volumen de la caja, en $\\text{cm}^3$?",
+  "options": [
+    "$150$",
+    "$300$",
+    "$450$",
+    "$900$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Proviene de dividir el volumen del prisma entre $3$ ($\\frac{30 \\times 15}{3} = 150$), aplicando por error la fórmula de una pirámide.",
+    "Incorrecto. Resulta de multiplicar las tres dimensiones y dividir entre $3$ ($\\frac{10 \\times 6 \\times 15}{3} = 300$), confundiendo el factor $\\frac{1}{2}$ del triángulo con el $\\frac{1}{3}$ de una pirámide.",
+    "Correcto. El área del triángulo base es $\\frac{10 \\times 6}{2} = 30\\text{ cm}^2$, y el volumen del prisma es $30 \\times 15 = 450\\text{ cm}^3$.",
+    "Incorrecto. Se obtiene al multiplicar $10 \\times 6 \\times 15 = 900$, omitiendo dividir entre $2$ al calcular el área de la base triangular."
+  ],
+  "solution": "El volumen de un prisma recto es el producto del área de su base ($A_b$) por su longitud o altura ($h$).\n\n1. Área de la base triangular:\n$$A_b = \\frac{10 \\times 6}{2} = 30\\text{ cm}^2$$\n\n2. Volumen del prisma:\n$$V = A_b \\times h = 30 \\times 15 = 450\\text{ cm}^3$$",
+  "hint": "Calcula primero el área del triángulo que forma la base y después multiplícala por la longitud de la caja.",
+  "check": {
+    "answer": "450",
+    "options": [
+      "150",
+      "300",
+      "450",
+      "900"
+    ]
+  }
+}

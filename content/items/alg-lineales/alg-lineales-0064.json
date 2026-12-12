@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $\\frac{x}{2} + 5 = 11$?",
+  "options": [
+    "$3$",
+    "$12$",
+    "$17$",
+    "$32$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de restar $5$ correctamente para obtener $\\frac{x}{2} = 6$, pero luego dividir $6$ entre $2$ en lugar de multiplicar por $2$.",
+    "Correcto. Primero se resta $5$ para obtener $\\frac{x}{2} = 6$ y después se multiplica por $2$, resultando $x = 12$.",
+    "Resulta de multiplicar por $2$ solo el término fraccionario y el lado derecho sin multiplicar el $5$ ($x + 5 = 22$, de donde $x = 17$).",
+    "Resulta de sumar $5$ en lugar de restarlo ($11 + 5 = 16$) y luego multiplicar por $2$."
+  ],
+  "solution": "Primero restamos $5$ en ambos lados de la ecuación:\n\n$$\\frac{x}{2} = 11 - 5$$\n\n$$\\frac{x}{2} = 6$$\n\nAhora multiplicamos ambos lados por $2$:\n\n$$x = 6 \\cdot 2 = 12$$\n\nComprobación: $\\frac{12}{2} + 5 = 6 + 5 = 11$.",
+  "hint": "Primero aísla el término $\\frac{x}{2}$ restando $5$ en ambos lados.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "3",
+      "12",
+      "17",
+      "32"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ari-potencias-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{3} \\cdot \\sqrt{27}$?",
+  "options": [
+    "$3\\sqrt{3}$",
+    "$\\sqrt{30}$",
+    "$9$",
+    "$81$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al simplificar únicamente $\\sqrt{27} = 3\\sqrt{3}$ y olvidar multiplicarlo por $\\sqrt{3}$.",
+    "Incorrecta: resulta de sumar los radicandos ($3 + 27 = 30$) en lugar de multiplicarlos.",
+    "Correcta: al multiplicar radicales del mismo índice se multiplican los radicandos, $\\sqrt{3 \\cdot 27} = \\sqrt{81} = 9$.",
+    "Incorrecta: proviene de multiplicar los radicandos ($3 \\cdot 27 = 81$) y olvidar extraer la raíz cuadrada."
+  ],
+  "solution": "Usamos la propiedad del producto de raíces cuadradas, $\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}$:\n\n$$\\sqrt{3} \\cdot \\sqrt{27} = \\sqrt{3 \\cdot 27} = \\sqrt{81} = 9$$\n\nEl valor de la expresión es $9$.",
+  "hint": "Puedes reunir el producto de dos raíces cuadradas bajo un mismo signo radical multiplicando los números de adentro.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "3*sqrt(3)",
+      "sqrt(30)",
+      "9",
+      "81"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0050"
+  ]
+}

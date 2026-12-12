@@ -1,0 +1,26 @@
+{
+  "id": "dat-estadistica-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un cineclub universitario de Guanajuato se registró cuántas películas vio cada asistente durante un festival de cuatro días. Los resultados se muestran en la tabla, donde $k$ representa el número de asistentes que vieron $4$ películas:\n\n| Películas vistas | Número de asistentes |\n| :---: | :---: |\n| $1$ | $5$ |\n| $2$ | $7$ |\n| $3$ | $4$ |\n| $4$ | $k$ |\n\nSi el promedio de películas vistas por todos los asistentes fue exactamente $2.5$, ¿cuál es el valor de $k$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Expresamos la suma total de películas vistas y el total de asistentes en términos de $k$:\n\n- Total de películas: $1(5) + 2(7) + 3(4) + 4k = 5 + 14 + 12 + 4k = 31 + 4k$.\n- Total de asistentes: $5 + 7 + 4 + k = 16 + k$.\n\nComo la media es $2.5 = \\frac{5}{2}$, planteamos la ecuación:\n$$\\frac{31 + 4k}{16 + k} = \\frac{5}{2}$$\n\nMultiplicamos en cruz y despejamos $k$:\n$$2(31 + 4k) = 5(16 + k)$$\n$$62 + 8k = 80 + 5k$$\n$$3k = 18 \\implies k = 6$$\n\nEl valor de $k$ es **$6$**.",
+  "hint": "Escribe tanto el total de películas vistas como el total de asistentes en función de $k$ e iguala su cociente a $2.5$.",
+  "check": {
+    "answer": "6"
+  }
+}

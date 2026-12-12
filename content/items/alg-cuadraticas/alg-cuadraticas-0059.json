@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una panadería artesanal en Morelia vende $80$ cajas de galletas al día cuando cobra $120$ pesos por caja. El dueño sabe que por cada aumento de $10$ pesos en el precio, vende $4$ cajas menos al día. Si desea obtener un ingreso diario exacto de $10\\,080$ pesos conservando el mayor número posible de cajas vendidas, ¿a qué precio, en pesos, debe vender cada caja?",
+  "options": [
+    "$126$",
+    "$140$",
+    "$160$",
+    "$180$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: divide $10\\,080$ entre las $80$ cajas iniciales ($126$ pesos), ignorando que al subir el precio disminuyen las cajas vendidas.",
+    "Correcta: al plantear $(120 + 10n)(80 - 4n) = 10\\,080$ se obtiene $n = 2$ o $n = 6$; el mayor volumen de ventas ($72$ cajas) corresponde a $n = 2$, es decir, $140$ pesos.",
+    "Incorrecta: corresponde al precio que maximiza el ingreso ($n = 4$, con el cual se obtienen $10\\,240$ pesos) en vez del ingreso exacto pedido.",
+    "Incorrecta: usa la otra solución válida de la ecuación ($n = 6$), pero con $180$ pesos solo se venden $56$ cajas en lugar de $72$."
+  ],
+  "solution": "Sea $n$ el número de aumentos de $10$ pesos aplicados al precio inicial. Entonces:\n\n- Precio por caja: $120 + 10n$\n- Cajas vendidas al día: $80 - 4n$\n\nIgualamos el ingreso al valor deseado:\n\n$$(120 + 10n)(80 - 4n) = 10\\,080$$\n\nFactorizamos $10$ del primer paréntesis y $4$ del segundo para simplificar:\n\n$$40(12 + n)(20 - n) = 10\\,080$$\n\nDividimos ambos lados entre $40$:\n\n$$(12 + n)(20 - n) = 252$$\n$$240 + 8n - n^2 = 252$$\n$$n^2 - 8n + 12 = 0$$\n$$(n - 2)(n - 6) = 0$$\n\nObtenemos dos soluciones: $n = 2$ (precio de $140$ pesos y $72$ cajas) y $n = 6$ (precio de $180$ pesos y $56$ cajas). Para conservar el mayor número de cajas vendidas se elige $n = 2$, por lo que cada caja debe costar $140$ pesos.",
+  "hint": "Expresa el precio como $120 + 10n$ y las cajas vendidas como $80 - 4n$; factoriza los múltiplos comunes antes de multiplicar los binomios.",
+  "check": {
+    "answer": "140",
+    "options": [
+      "126",
+      "140",
+      "160",
+      "180"
+    ]
+  }
+}

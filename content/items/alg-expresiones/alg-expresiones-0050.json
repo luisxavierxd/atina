@@ -1,0 +1,26 @@
+{
+  "id": "alg-expresiones-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $r$ y $s$ son números reales distintos tales que $r^2 + 3s = 10$ y $s^2 + 3r = 10$, ¿cuál es el valor de $r^3 + s^3$?",
+  "answer": "36",
+  "accept": [],
+  "solution": "Restamos la segunda ecuación de la primera:\n$$(r^2 + 3s) - (s^2 + 3r) = 10 - 10$$\n$$(r^2 - s^2) - 3(r - s) = 0$$\n\nFactorizamos la diferencia de cuadrados y luego el factor común $(r - s)$:\n$$(r - s)(r + s) - 3(r - s) = 0$$\n$$(r - s)(r + s - 3) = 0$$\n\nComo $r$ y $s$ son distintos, $r - s \\neq 0$, por lo que:\n$$r + s = 3$$\n\nAhora sumamos las dos ecuaciones originales:\n$$r^2 + s^2 + 3(r + s) = 20$$\n$$r^2 + s^2 + 3(3) = 20 \\implies r^2 + s^2 = 11$$\n\nUsamos el cuadrado de un binomio para hallar $rs$:\n$$(r + s)^2 = r^2 + 2rs + s^2 \\implies 3^2 = 11 + 2rs \\implies 2rs = -2 \\implies rs = -1$$\n\nFinalmente, factorizamos la suma de cubos:\n$$r^3 + s^3 = (r + s)(r^2 - rs + s^2) = 3\\left(11 - (-1)\\right) = 3(12) = 36$$",
+  "hint": "Resta las dos ecuaciones y factoriza $(r - s)$ para encontrar el valor de $r + s$; luego suma las ecuaciones para hallar $r^2 + s^2$ y $rs$.",
+  "check": {
+    "answer": "36"
+  }
+}

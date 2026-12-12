@@ -1,0 +1,44 @@
+{
+  "id": "dat-conteo-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: Pares con dígitos 1-5: la última cifra es 2 o 4 (2 opciones), por lo que 5·5·2 = 50."
+  },
+  "stem": "¿Cuántos números enteros pares de $3$ cifras se pueden formar usando únicamente los dígitos $1, 2, 3, 4$ y $5$, si se permite repetir dígitos?",
+  "options": [
+    "$24$",
+    "$50$",
+    "$75$",
+    "$125$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este resultado proviene de calcular $4 \\times 3 \\times 2 = 24$, suponiendo erróneamente que los dígitos no se pueden repetir.",
+    "Correcto. La cifra de las unidades debe ser $2$ o $4$ ($2$ opciones), mientras que las centenas y decenas tienen $5$ opciones cada una: $5 \\times 5 \\times 2 = 50$.",
+    "Este resultado se obtiene al calcular $5 \\times 5 \\times 3 = 75$, usando los $3$ dígitos impares ($1, 3, 5$) en la cifra de las unidades en lugar de los pares.",
+    "Este resultado resulta de calcular $5 \\times 5 \\times 5 = 125$, ignorando la condición de que el número debe ser par."
+  ],
+  "solution": "Un número entero es par si su cifra de las unidades es par. Entre los dígitos disponibles $\\{1, 2, 3, 4, 5\\}$, solo $2$ y $4$ son pares.\n\nComo se permite repetir dígitos:\n1. Centenas: $5$ opciones.\n2. Decenas: $5$ opciones.\n3. Unidades: $2$ opciones ($2$ o $4$).\n\nPor el principio multiplicativo:\n$$5 \\times 5 \\times 2 = 50$$",
+  "hint": "Atiende primero la condición de que el número sea par: ¿qué dígitos pueden ir en la cifra de las unidades?",
+  "check": {
+    "answer": "50",
+    "options": [
+      "24",
+      "50",
+      "75",
+      "125"
+    ]
+  }
+}

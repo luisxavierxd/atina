@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para una presentación cívica en una preparatoria de Mérida participan $40$ estudiantes de primer semestre y $56$ de segundo semestre. Se desea formar filas con la misma cantidad de estudiantes, sin mezclar semestres y sin que sobre nadie. Si cada fila debe tener la mayor cantidad posible de estudiantes, ¿cuántas filas se formarán en total?",
+  "options": [
+    "$7$",
+    "$8$",
+    "$12$",
+    "$24$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $7$ es únicamente el número de filas de segundo semestre ($56 \\div 8 = 7$), olvidando sumar las $5$ filas de primer semestre.",
+    "Incorrecta: $8$ es el $\\text{mcd}(40, 56)$, que corresponde a la cantidad de estudiantes en cada fila y no al número total de filas.",
+    "Correcta: el máximo número de estudiantes por fila es $\\text{mcd}(40, 56) = 8$; así se forman $40 \\div 8 = 5$ filas de primer semestre y $56 \\div 8 = 7$ de segundo, para un total de $5 + 7 = 12$ filas.",
+    "Incorrecta: se obtiene al usar un divisor común menor que el máximo (como $4$ estudiantes por fila), lo que da $40 \\div 4 + 56 \\div 4 = 10 + 14 = 24$ filas."
+  ],
+  "solution": "1. Para que cada fila tenga la mayor cantidad posible de estudiantes sin que sobre nadie ni se mezclen semestres, calculamos el máximo común divisor de $40$ y $56$:\n   - $40 = 2^3 \\times 5$\n   - $56 = 2^3 \\times 7$\n   - $\\text{mcd}(40, 56) = 2^3 = 8$ estudiantes por fila.\n\n2. Calculamos cuántas filas se forman con cada semestre:\n   - Primer semestre: $40 \\div 8 = 5$ filas.\n   - Segundo semestre: $56 \\div 8 = 7$ filas.\n\n3. Sumamos ambas cantidades: $5 + 7 = 12$ filas en total.",
+  "hint": "Primero determina cuántos estudiantes van en cada fila usando el máximo común divisor, y después calcula cuántas filas salen de cada grupo.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "7",
+      "8",
+      "12",
+      "24"
+    ]
+  }
+}

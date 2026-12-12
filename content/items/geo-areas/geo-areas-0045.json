@@ -1,0 +1,29 @@
+{
+  "id": "geo-areas-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una pizzería de Guadalajara se hornea una pizza circular de $10\\text{ cm}$ de radio y se divide en $8$ rebanadas iguales. Si el área de una rebanada se expresa como $k\\pi\\text{ cm}^2$, ¿cuál es el valor de $k$?",
+  "answer": "12.5",
+  "accept": [
+    "25/2",
+    "50/4"
+  ],
+  "solution": "Primero hallamos el área total de la pizza circular usando $A = \\pi r^2$ con $r = 10\\text{ cm}$:\n$$A_{\\text{total}} = \\pi (10)^2 = 100\\pi\\text{ cm}^2$$\n\nComo se divide en $8$ rebanadas iguales, el área de una rebanada es:\n$$A_{\\text{rebanada}} = \\frac{100\\pi}{8} = \\frac{25}{2}\\pi = 12.5\\pi\\text{ cm}^2$$\n\nAl comparar con $k\\pi$, obtenemos $k = 12.5$ (o $\\frac{25}{2}$).",
+  "hint": "Calcula el área total del círculo en términos de $\\pi$ y divídela entre el número de rebanadas.",
+  "check": {
+    "answer": "Rational(25,2)"
+  }
+}

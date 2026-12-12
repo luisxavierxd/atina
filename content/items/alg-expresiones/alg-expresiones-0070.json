@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Existe un único número real $k$ tal que, para todo número real $x$, la expresión $(x + 1)(x + 4)(x + 7)(x + 10) + k$ es igual al cuadrado de un polinomio cuadrático con coeficientes enteros. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$9$",
+    "$18$",
+    "$81$",
+    "$324$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Al completar el cuadrado en $u^2 + 18u + k$ se dividió $18 \\div 2 = 9$, pero se olvidó elevar ese resultado al cuadrado.",
+    "Incorrecta. Se tomó directamente la diferencia $28 - 10 = 18$ como el valor de $k$, sin dividir entre $2$ ni elevar al cuadrado.",
+    "Correcta. Al agrupar $(x + 1)(x + 10) = x^2 + 11x + 10$ y $(x + 4)(x + 7) = x^2 + 11x + 28$, con $u = x^2 + 11x + 10$ se obtiene $u^2 + 18u + k$, que es un cuadrado perfecto cuando $k = \\left(\\frac{18}{2}\\right)^2 = 81$.",
+    "Incorrecta. Se elevó al cuadrado el coeficiente $18$ sin dividirlo primero entre $2$, calculando $18^2 = 324$."
+  ],
+  "solution": "Reordenamos los factores para emparejar aquellos cuyos términos constantes suman lo mismo ($1 + 10 = 11$ y $4 + 7 = 11$):\n\n$$[(x + 1)(x + 10)][(x + 4)(x + 7)] + k = (x^2 + 11x + 10)(x^2 + 11x + 28) + k$$\n\nHacemos el cambio de variable $u = x^2 + 11x + 10$. Entonces $x^2 + 11x + 28 = u + 18$, y la expresión se transforma en:\n\n$$u(u + 18) + k = u^2 + 18u + k$$\n\nPara que $u^2 + 18u + k$ sea un trinomio cuadrado perfecto de la forma $(u + 9)^2$, debe cumplirse:\n\n$$k = \\left(\\frac{18}{2}\\right)^2 = 9^2 = 81$$\n\nCon $k = 81$, la expresión equivale a $(u + 9)^2 = (x^2 + 11x + 19)^2$, que es el cuadrado de un polinomio cuadrático con coeficientes enteros.",
+  "hint": "No multipliques de izquierda a derecha; empareja los binomios que producen el mismo término lineal $11x$ y realiza un cambio de variable.",
+  "check": {
+    "answer": "81",
+    "options": [
+      "9",
+      "18",
+      "81",
+      "324"
+    ]
+  }
+}

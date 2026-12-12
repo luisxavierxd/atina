@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0028",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "segmentId": "segmento-0028",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué enunciado debe eliminarse porque repite información ya expresada en el párrafo sin aportar datos nuevos?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el enunciado (2) introduce un beneficio cognitivo nuevo —procesar las ideas con mayor atención— que es necesario para desarrollar el tema.",
+        "Incorrecta: el enunciado (3) añade una ventaja distinta a la del (2), relacionada con la detección de frases confusas y pausas mal colocadas.",
+        "Correcta: el enunciado (4) reitera con otras palabras la misma idea planteada en (1) sin agregar información ni argumentos nuevos.",
+        "Incorrecta: el enunciado (5) incorpora un aspecto nuevo del tema, el fortalecimiento de la convivencia familiar, por lo que eliminarlo empobrecería el párrafo."
+      ],
+      "solution": "Eliminar el enunciado (4) suprime una reiteración innecesaria de la idea principal presentada en (1) y permite que el texto avance con fluidez hacia el beneficio expuesto en (5).",
+      "hint": "Compara cada enunciado con la idea principal de (1) para localizar cuál repite lo mismo con otras palabras.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál de las siguientes opciones integra de mejor manera los enunciados (2) y (3) sin repetir palabras innecesarias ni alterar el sentido?",
+      "options": [
+        "(2) y (3): Cuando una persona pronuncia cada palabra, procesa las ideas con mayor atención y detecta con facilidad frases confusas y pausas mal colocadas.",
+        "(2) y (3): Cuando una persona pronuncia cada palabra, procesa las ideas con mayor atención, aunque detecta con facilidad frases confusas y pausas mal colocadas.",
+        "(2) y (3): Cuando una persona detecta frases confusas y pausas mal colocadas, pronuncia cada palabra para procesar las ideas con mayor atención.",
+        "(2) y (3): Al pronunciar cada palabra, una persona procesa las ideas con mayor atención y evita escribir frases confusas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: une ambos enunciados en una sola oración fluida con la conjunción «y», elimina la repetición de «esa persona» y conserva íntegra toda la información.",
+        "Incorrecta: el conector «aunque» introduce una oposición que contradice la relación de suma entre ambos beneficios.",
+        "Incorrecta: invierte la relación lógica original, pues en el borrador pronunciar cada palabra permite detectar errores, y no al revés.",
+        "Incorrecta: altera el sentido al cambiar «detecta con facilidad» por «evita escribir» y omite la referencia a las pausas mal colocadas."
+      ],
+      "solution": "Esta integración elimina la repetición del sujeto entre (2) y (3), enlaza las dos acciones complementarias mediante un conector aditivo adecuado y mantiene intacto el significado original.",
+      "hint": "Revisa que la oración combinada suprima la repetición del sujeto, conserve la relación de suma entre las ideas y no omita ni invierta información.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué reescritura del enunciado (5) sustituye adecuadamente la enumeración final por un término general más preciso?",
+      "options": [
+        "(5): Asimismo, compartir una lectura en voz alta fortalece los lazos afectivos entre padres e hijos.",
+        "(5): Asimismo, compartir una lectura en voz alta fortalece los lazos afectivos entre todos los habitantes de una comunidad.",
+        "(5): Asimismo, compartir una lectura en voz alta fortalece los lazos afectivos entre los adultos mayores y los niños del hogar.",
+        "(5): Asimismo, compartir una lectura en voz alta fortalece los lazos afectivos entre los distintos integrantes de la familia."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: restringe el alcance solo a padres e hijos y deja fuera a abuelos, tíos, hermanos y primos.",
+        "Incorrecta: generaliza en exceso al incluir a toda la comunidad, lo que cambia el ámbito familiar del enunciado original.",
+        "Incorrecta: excluye a varios miembros de la enumeración original al limitarse únicamente a adultos mayores y niños.",
+        "Correcta: condensa toda la lista de parentescos en una expresión precisa que abarca exactamente a los miembros mencionados."
+      ],
+      "solution": "Reemplazar la enumeración por «los distintos integrantes de la familia» hace más ágil el enunciado (5) y agrupa de manera exacta a todos los parentescos citados sin recortar ni exceder el sentido.",
+      "hint": "Elige la expresión que englobe a todos los parentescos nombrados en (5) sin excluir a ninguno ni abarcar a personas ajenas a ese círculo.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál de las siguientes reescrituras particulariza mejor la idea general del enunciado (6) con detalles concretos y pertinentes?",
+      "options": [
+        "(6): Por último, esta práctica resulta sumamente útil para quienes deben comunicarse oralmente ante otras personas en diversos contextos.",
+        "(6): Por último, esta práctica mejora la entonación y el control de la respiración de quienes exponen un proyecto escolar o participan en un debate.",
+        "(6): Por último, esta práctica resulta beneficiosa para quienes redactan correos electrónicos formales o llenan formularios en silencio.",
+        "(6): Por último, esta práctica suele realizarse en auditorios amplios con micrófonos modernos y buena iluminación."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: mantiene el mismo nivel de vaguedad mediante sinónimos generales («sumamente útil», «diversos contextos») sin ofrecer ejemplos concretos.",
+        "Correcta: precisa en qué consiste la ayuda («entonación y control de la respiración») y da ejemplos concretos de expresión oral ante un público («proyecto escolar», «debate»).",
+        "Incorrecta: presenta ejemplos concretos, pero corresponden a escritura silenciosa y no a hablar frente a un público, por lo que cambian el sentido de (6).",
+        "Incorrecta: sustituye la idea principal del enunciado por detalles irrelevantes sobre el espacio físico donde se habla en público."
+      ],
+      "solution": "Esta reescritura sustituye expresiones imprecisas como «ayuda mucho» y «distintas situaciones» por habilidades orales específicas y situaciones concretas de exposición ante un público, lo que hace más informativo y convincente el cierre del párrafo.",
+      "hint": "Ubica las palabras demasiado amplias en (6) y selecciona la opción que las vuelva concretas sin desviarse del tema de hablar ante un público.",
+      "operation": "particularización"
+    }
+  ]
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados.\n1. Al terminar, guardó sus cuadernos en la mochila.\n2. Rosa llegó a su casa después de clases.\n3. Se sentó en el escritorio y resolvió la tarea de matemáticas.",
   "options": [

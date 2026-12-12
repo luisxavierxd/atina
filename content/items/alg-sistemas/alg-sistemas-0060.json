@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Los siguientes dos sistemas de ecuaciones tienen la misma solución $(x, y)$:\n\nSistema 1:\n$2x + 3y = 5$\n$x - 2y = 6$\n\nSistema 2:\n$ax + by = 11$\n$bx + ay = 3$\n\n¿Cuál es el valor de $a + b$?",
+  "options": [
+    "$\\frac{8}{5}$",
+    "$\\frac{8}{3}$",
+    "$\\frac{14}{5}$",
+    "$\\frac{14}{3}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este resultado se obtiene al restar las ecuaciones del segundo sistema en lugar de sumarlas ($5a - 5b = 8$), hallando $a - b = \\frac{8}{5}$ en vez de $a + b$.",
+    "Incorrecta. Este valor surge al sumar los lados izquierdos ($3a + 3b$) pero restar los lados derechos ($11 - 3 = 8$), dando $a + b = \\frac{8}{3}$.",
+    "Incorrecta. Este error ocurre al resolver el primer sistema con un error de signo obteniendo $y = 1$ en lugar de $y = -1$, lo que produce $4a + b = 11$ y $a + 4b = 3$, llevando a $5(a + b) = 14$ y $a + b = \\frac{14}{5}$.",
+    "Correcta. La solución del primer sistema es $(4, -1)$; al sustituirla en el segundo sistema resulta $4a - b = 11$ y $-a + 4b = 3$, cuya suma da $3(a + b) = 14$, por lo que $a + b = \\frac{14}{3}$."
+  ],
+  "solution": "Primero resolvemos el Sistema 1. Multiplicamos la segunda ecuación por $2$:\n\n$2x + 3y = 5$\n$2x - 4y = 12$\n\nRestamos la segunda ecuación de la primera:\n\n$(2x + 3y) - (2x - 4y) = 5 - 12$\n$7y = -7 \\implies y = -1$\n\nSustituimos $y = -1$ en $x - 2y = 6$:\n\n$x - 2(-1) = 6 \\implies x + 2 = 6 \\implies x = 4$\n\nAhora sustituimos $(x, y) = (4, -1)$ en el Sistema 2:\n\n$4a - b = 11$\n$-a + 4b = 3$\n\nSumamos ambas ecuaciones miembro a miembro:\n\n$(4a - a) + (-b + 4b) = 11 + 3$\n$3a + 3b = 14$\n$3(a + b) = 14$\n$a + b = \\frac{14}{3}$",
+  "hint": "Encuentra primero la solución $(x, y)$ del Sistema 1, sustitúyela en el Sistema 2 y observa qué ocurre si sumas las dos ecuaciones resultantes.",
+  "check": {
+    "answer": "Rational(14,3)",
+    "options": [
+      "Rational(8,5)",
+      "Rational(8,3)",
+      "Rational(14,5)",
+      "Rational(14,3)"
+    ]
+  }
+}

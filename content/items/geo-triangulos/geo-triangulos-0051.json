@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0051",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un triángulo rectángulo, uno de sus ángulos agudos mide $35^\\circ$. ¿Cuánto mide el otro ángulo agudo?",
+  "options": [
+    "$35^\\circ$",
+    "$45^\\circ$",
+    "$55^\\circ$",
+    "$145^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Suponer que ambos ángulos agudos miden lo mismo, lo cual solo ocurre en un triángulo rectángulo isósceles donde ambos miden $45^\\circ$.",
+    "Dividir $90^\\circ$ entre $2$ e ignorar que uno de los ángulos agudos mide $35^\\circ$.",
+    "Correcta. Como el ángulo recto mide $90^\\circ$ y la suma interior es $180^\\circ$, los dos ángulos agudos suman $90^\\circ$, por lo que el otro mide $90^\\circ - 35^\\circ = 55^\\circ$.",
+    "Restar $35^\\circ$ a $180^\\circ$ en lugar de restarlo a $90^\\circ$, olvidando descontar el ángulo recto."
+  ],
+  "solution": "La suma de los ángulos interiores de cualquier triángulo es $180^\\circ$. En un triángulo rectángulo, uno de los ángulos mide $90^\\circ$, por lo que los dos ángulos agudos son complementarios:\n\n$$90^\\circ - 35^\\circ = 55^\\circ$$\n\nEl otro ángulo agudo mide **$55^\\circ$**.",
+  "hint": "Recuerda que en un triángulo rectángulo los dos ángulos agudos siempre suman $90^\\circ$.",
+  "check": {
+    "answer": "55",
+    "options": [
+      "35",
+      "45",
+      "55",
+      "145"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de vitrales en San Luis Potosí se elaboran dos placas cuadradas de vidrio cuyos lados miden $a$ y $b$ centímetros, con $a > b$. Si la diferencia de sus áreas es $126$ centímetros cuadrados y la suma de sus perímetros es $72$ centímetros, ¿cuál es la diferencia, en centímetros, entre los perímetros de ambas placas?",
+  "options": [
+    "$7$",
+    "$14$",
+    "$28$",
+    "$49$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. El valor $7$ corresponde a la diferencia de los lados ($a - b$), pero se olvidó multiplicar por $4$ para hallar la diferencia de perímetros.",
+    "Incorrecta. Se multiplicó $a - b = 7$ por $2$ en lugar de por $4$.",
+    "Correcta. De $4a + 4b = 72$ se obtiene $a + b = 18$; luego $a^2 - b^2 = (a - b)(a + b) = 126$ da $a - b = 7$, por lo que $4a - 4b = 4(7) = 28$.",
+    "Incorrecta. Se elevó al cuadrado la diferencia $a - b = 7$ en lugar de multiplicarla por $4$."
+  ],
+  "solution": "Traducimos las condiciones del problema al lenguaje algebraico:\n1. La diferencia de las áreas es: $a^2 - b^2 = 126$.\n2. La suma de los perímetros es: $4a + 4b = 72$.\n\nFactorizamos el $4$ en la segunda ecuación para obtener $a + b$:\n\n$$4(a + b) = 72 \\implies a + b = \\frac{72}{4} = 18$$\n\nAhora factorizamos la diferencia de cuadrados en la primera ecuación:\n\n$$a^2 - b^2 = (a - b)(a + b) = 126$$\n\nSustituimos $a + b = 18$:\n\n$$18(a - b) = 126 \\implies a - b = \\frac{126}{18} = 7$$\n\nFinalmente, la diferencia entre los perímetros es:\n\n$$4a - 4b = 4(a - b) = 4(7) = 28$$",
+  "hint": "Factoriza $4$ en la suma de perímetros para hallar $a + b$ y usa la identidad $a^2 - b^2 = (a - b)(a + b)$.",
+  "check": {
+    "answer": "28",
+    "options": [
+      "7",
+      "14",
+      "28",
+      "49"
+    ]
+  }
+}

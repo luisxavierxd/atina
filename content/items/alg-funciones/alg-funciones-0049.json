@@ -1,0 +1,29 @@
+{
+  "id": "alg-funciones-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: El valor máximo no es entero (19.4). Es válido, pero conviene indicar el formato de respuesta."
+  },
+  "stem": "Sea $f$ una función cuadrática tal que $f(1) = f(7) = 5$ y $f(2) = 13$. ¿Cuál es el valor máximo que alcanza $f(x)$?",
+  "answer": "97/5",
+  "accept": [
+    "19.4"
+  ],
+  "solution": "Como $f(1) = f(7)$, por simetría de la parábola el eje de simetría pasa por el punto medio entre $x = 1$ y $x = 7$:\n\n$$h = \\frac{1 + 7}{2} = 4$$\n\nPor tanto, la función puede escribirse en forma vértice como $f(x) = a(x - 4)^2 + k$, donde $k$ es el valor del vértice.\n\nSustituimos las condiciones dadas:\n\n- Con $f(1) = 5$: $a(1 - 4)^2 + k = 5 \\implies 9a + k = 5$.\n- Con $f(2) = 13$: $a(2 - 4)^2 + k = 13 \\implies 4a + k = 13$.\n\nRestamos la segunda ecuación de la primera:\n\n$$5a = -8 \\implies a = -\\frac{8}{5}$$\n\nComo $a < 0$, la parábola abre hacia abajo y $k$ es efectivamente el valor máximo. Sustituimos $a = -\\frac{8}{5}$ en $4a + k = 13$:\n\n$$4\\left(-\\frac{8}{5}\\right) + k = 13 \\implies k = 13 + \\frac{32}{5} = \\frac{65 + 32}{5} = \\frac{97}{5}$$\n\nEl valor máximo de $f(x)$ es $\\frac{97}{5}$ (o $19.4$).",
+  "hint": "Usa la igualdad $f(1) = f(7)$ para hallar la coordenada $x$ del vértice por simetría y escribe la función en la forma $f(x) = a(x - h)^2 + k$.",
+  "check": {
+    "answer": "Rational(97, 5)"
+  }
+}

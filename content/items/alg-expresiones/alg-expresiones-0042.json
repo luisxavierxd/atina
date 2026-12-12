@@ -1,0 +1,26 @@
+{
+  "id": "alg-expresiones-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Al desarrollar el producto $(m - 4)(m + 4)$, se obtiene la expresión $m^2 - k$. ¿Cuál es el valor de $k$?",
+  "answer": "16",
+  "accept": [],
+  "solution": "El producto $(m - 4)(m + 4)$ corresponde a binomios conjugados, cuyo desarrollo es una diferencia de cuadrados:\n$$(m - 4)(m + 4) = m^2 - 4^2 = m^2 - 16$$\n\nAl comparar con $m^2 - k$, obtenemos $k = 16$.",
+  "hint": "Aplica el producto notable de binomios conjugados: $(a - b)(a + b) = a^2 - b^2$.",
+  "check": {
+    "answer": "16"
+  }
+}

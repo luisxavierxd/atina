@@ -1,0 +1,26 @@
+{
+  "id": "alg-sistemas-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones:\n\n$2x + 3y = 26$\n$x = 2y - 1$\n\n¿Cuál es el valor de $y$?",
+  "answer": "4",
+  "accept": [],
+  "solution": "Sustituimos $x = 2y - 1$ en la primera ecuación:\n\n$2(2y - 1) + 3y = 26$\n\nDesarrollamos el paréntesis y reducimos términos semejantes:\n\n$4y - 2 + 3y = 26$\n$7y - 2 = 26$\n\nSumamos $2$ en ambos lados:\n\n$7y = 28$\n\nDividimos entre $7$:\n\n$y = 4$\n\nPor lo tanto, el valor de $y$ es $4$.",
+  "hint": "Sustituye la expresión $2y - 1$ en lugar de $x$ dentro de la primera ecuación.",
+  "check": {
+    "answer": "4"
+  }
+}

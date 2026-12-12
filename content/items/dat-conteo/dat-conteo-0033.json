@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0033",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Se pintará un mural escolar dividido en $4$ franjas verticales consecutivas (de izquierda a derecha). Cada franja se pinta de un solo color elegido entre $4$ disponibles: rojo, azul, amarillo y verde. Se permite repetir colores en franjas no vecinas, pero dos franjas contiguas no pueden tener el mismo color. ¿De cuántas maneras distintas se puede pintar el mural? Escribe el número.",
+  "answer": "108",
+  "accept": [],
+  "solution": "Elegimos el color de cada franja de izquierda a derecha:\n\n1. Primera franja: se puede elegir cualquiera de los $4$ colores.\n2. Segunda franja: no puede repetir el color de la primera, así que hay $3$ opciones.\n3. Tercera franja: no puede repetir el color de la segunda (aunque sí puede usar el de la primera), así que hay $3$ opciones.\n4. Cuarta franja: no puede repetir el color de la tercera, así que hay $3$ opciones.\n\nPor el principio multiplicativo:\n\n$$4 \\times 3 \\times 3 \\times 3 = 4 \\times 27 = 108$$\n\nEl mural se puede pintar de $108$ maneras distintas.",
+  "hint": "Asigna colores de izquierda a derecha: después de la primera franja, cada nueva franja solo tiene prohibido el color de la franja inmediatamente anterior.",
+  "check": {
+    "answer": "108"
+  }
+}

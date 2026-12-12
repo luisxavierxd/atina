@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un sistema de riego en un rancho de Aguascalientes cuenta con dos bombas de agua que funcionan de manera independiente. Durante una jornada, la probabilidad de que falle la bomba $A$ es de $\\frac{1}{3}$ y la probabilidad de que falle la bomba $B$ es de $\\frac{1}{4}$. ¿Cuál es la probabilidad de que durante una jornada falle exactamente una de las dos bombas?",
+  "options": [
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{1}{2}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la probabilidad de que fallen ambas bombas al mismo tiempo ($\\frac{1}{3} \\cdot \\frac{1}{4} = \\frac{1}{12}$).",
+    "Considera únicamente el caso en que falla la bomba $A$ y funciona la $B$ ($\\frac{1}{3} \\cdot \\frac{3}{4} = \\frac{1}{4}$), omitiendo el caso inverso.",
+    "Correcta. Sumando los dos casos excluyentes (solo falla $A$ o solo falla $B$) se obtiene $\\frac{1}{3}\\cdot\\frac{3}{4} + \\frac{2}{3}\\cdot\\frac{1}{4} = \\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$.",
+    "Corresponde a la probabilidad de que falle al menos una bomba ($1 - \\frac{2}{3}\\cdot\\frac{3}{4} = \\frac{1}{2}$), lo cual incluye el caso en que fallan ambas."
+  ],
+  "solution": "Para que falle exactamente una bomba pueden ocurrir dos casos mutuamente excluyentes:\n\n1. Falla $A$ y no falla $B$:\n$$P(A \\cap B^c) = \\frac{1}{3} \\cdot \\left(1 - \\frac{1}{4}\\right) = \\frac{1}{3} \\cdot \\frac{3}{4} = \\frac{3}{12}$$\n\n2. No falla $A$ y falla $B$:\n$$P(A^c \\cap B) = \\left(1 - \\frac{1}{3}\\right) \\cdot \\frac{1}{4} = \\frac{2}{3} \\cdot \\frac{1}{4} = \\frac{2}{12}$$\n\nSumamos ambos resultados:\n$$P(\\text{exactamente una falla}) = \\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$$",
+  "hint": "Hay dos formas distintas de que falle exactamente una bomba: que falle solo $A$ o que falle solo $B$. Calcula cada probabilidad y súmalas.",
+  "check": {
+    "answer": "Rational(5,12)",
+    "options": [
+      "Rational(1,12)",
+      "Rational(1,4)",
+      "Rational(5,12)",
+      "Rational(1,2)"
+    ]
+  }
+}

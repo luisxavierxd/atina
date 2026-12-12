@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Para estimar el ancho de un canal de riego en Sinaloa sin cruzarlo, unos estudiantes marcan tres puntos colineales $P$, $O$ y $S$ (en ese orden) sobre una de las orillas rectas. En la orilla opuesta hay un árbol en un punto $R$ tal que $RS$ es perpendicular a la orilla y representa el ancho del canal. Desde $P$, los estudiantes caminan perpendicularmente a la orilla alejándose del canal hasta un punto $Q$ de modo que $Q$, $O$ y $R$ quedan en línea recta. Si $OP = 8\\text{ m}$, $PS = 28\\text{ m}$ y $PQ = 6\\text{ m}$, ¿cuál es el ancho $RS$ del canal?",
+  "options": [
+    "$15\\text{ m}$",
+    "$18\\text{ m}$",
+    "$21\\text{ m}$",
+    "$25\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Como $O$ está entre $P$ y $S$, se tiene $OS = 28 - 8 = 20\\text{ m}$. Por semejanza $\\triangle OPQ \\sim \\triangle OSR$, $\\frac{RS}{6} = \\frac{20}{8}$, de donde $RS = 15\\text{ m}$.",
+    "Incorrecto. Este valor surge de un error aditivo al sumar la diferencia $OS - OP = 12$ a la longitud $PQ = 6$, en vez de plantear una proporción.",
+    "Incorrecto. Este valor resulta de usar la distancia total $PS = 28\\text{ m}$ directamente en la proporción ($6 \\times \\frac{28}{8} = 21$), olvidando restar $OP = 8\\text{ m}$ para hallar $OS$.",
+    "Incorrecto. Este valor corresponde a la distancia oblicua $OR = 10 \\times \\frac{20}{8} = 25\\text{ m}$ (usando la hipotenusa $OQ = 10\\text{ m}$) en lugar del ancho perpendicular $RS$."
+  ],
+  "solution": "Como los puntos $P$, $O$ y $S$ son colineales en ese orden, la longitud del segmento $OS$ es:\n\n$$OS = PS - OP = 28 - 8 = 20\\text{ m}$$\n\nComparamos los triángulos $\\triangle OPQ$ y $\\triangle OSR$:\n\n- $\\angle OPQ = \\angle OSR = 90^\\circ$, ya que ambos segmentos $PQ$ y $RS$ son perpendiculares a la orilla.\n- $\\angle POQ = \\angle SOR$, por ser ángulos opuestos por el vértice (al estar $Q$, $O$ y $R$ alineados).\n\nPor el criterio AA, $\\triangle OPQ \\sim \\triangle OSR$. Por lo tanto, sus lados correspondientes son proporcionales:\n\n$$\\frac{RS}{PQ} = \\frac{OS}{OP} \\implies \\frac{RS}{6} = \\frac{20}{8} = \\frac{5}{2}$$\n\nDespejamos $RS$:\n\n$$RS = 6 \\times \\frac{5}{2} = 15\\text{ m}$$",
+  "hint": "Primero calcula la distancia $OS$ a partir de $PS$ y $OP$; luego identifica por qué los dos triángulos rectángulos que se tocan en $O$ son semejantes.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "15",
+      "18",
+      "21",
+      "25"
+    ]
+  }
+}

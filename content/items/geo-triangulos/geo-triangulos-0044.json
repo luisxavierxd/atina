@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un patio escolar rectangular en Monterrey mide $15\\text{ m}$ de ancho y la distancia en línea recta entre dos de sus esquinas opuestas es de $25\\text{ m}$. ¿Cuántos metros mide el largo del patio?",
+  "answer": "20",
+  "accept": [],
+  "solution": "El ancho, el largo $L$ y la diagonal del patio forman un triángulo rectángulo cuya hipotenusa mide $25\\text{ m}$. Aplicando el teorema de Pitágoras:\n$$15^2 + L^2 = 25^2$$\n$$225 + L^2 = 625$$\n$$L^2 = 625 - 225 = 400$$\n$$L = \\sqrt{400} = 20.$$\n\nEl largo del patio mide $20\\text{ m}$.",
+  "hint": "La diagonal divide al rectángulo en dos triángulos rectángulos. Identifica cuál medida corresponde a la hipotenusa y despeja el cateto desconocido.",
+  "check": {
+    "answer": "20"
+  }
+}

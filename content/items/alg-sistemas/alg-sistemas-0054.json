@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una huerta de Michoacán se cosecharon $52$ cajas en total entre aguacate y limón. Si se obtuvieron $8$ cajas más de aguacate que de limón, ¿cuántas cajas de limón se cosecharon?",
+  "options": [
+    "$22$",
+    "$26$",
+    "$30$",
+    "$44$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al plantear $a + l = 52$ y $a = l + 8$, se obtiene $2l + 8 = 52$, de donde $2l = 44$ y $l = 22$.",
+    "Incorrecta. Este valor resulta de dividir el total entre $2$ ($52 \\div 2 = 26$) sin tomar en cuenta la diferencia de $8$ cajas.",
+    "Incorrecta. Este número corresponde a las cajas de aguacate ($22 + 8 = 30$) en lugar de las cajas de limón.",
+    "Incorrecta. Este resultado se obtiene al restar $52 - 8 = 44$ y olvidar dividir entre $2$."
+  ],
+  "solution": "Sea $a$ el número de cajas de aguacate y $l$ el número de cajas de limón. Planteamos el sistema:\n\n$a + l = 52$\n$a = l + 8$\n\nSustituimos $a = l + 8$ en la primera ecuación:\n\n$(l + 8) + l = 52$\n$2l + 8 = 52$\n$2l = 44$\n$l = 22$\n\nPor lo tanto, se cosecharon $22$ cajas de limón (y $30$ de aguacate; $30 + 22 = 52$).",
+  "hint": "Expresa la cantidad de cajas de aguacate en términos de las cajas de limón y sustitúyela en la ecuación del total.",
+  "check": {
+    "answer": "22",
+    "options": [
+      "22",
+      "26",
+      "30",
+      "44"
+    ]
+  }
+}

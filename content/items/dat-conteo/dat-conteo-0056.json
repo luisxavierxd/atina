@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0056",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una imprenta de Saltillo fabrican etiquetas escolares en $3$ formas distintas, $2$ colores de fondo y $5$ estilos de letra. ¿Cuántos diseños distintos de etiqueta se pueden crear eligiendo una forma, un color de fondo y un estilo de letra?",
+  "options": [
+    "$10$",
+    "$15$",
+    "$25$",
+    "$30$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este resultado proviene de sumar $3 + 2 + 5 = 10$ en vez de aplicar el principio multiplicativo.",
+    "Este resultado aparece al calcular $3 \\times 5 = 15$, olvidando multiplicar por los $2$ colores de fondo.",
+    "Este resultado resulta de sumar primero $3 + 2 = 5$ y multiplicar después por $5$, en lugar de multiplicar las tres cantidades.",
+    "Correcto. Al multiplicar las opciones de las tres características independientes se obtiene $3 \\times 2 \\times 5 = 30$ diseños distintos."
+  ],
+  "solution": "Cada diseño queda definido por tres elecciones independientes:\n\n1. Forma: $3$ opciones.\n2. Color de fondo: $2$ opciones.\n3. Estilo de letra: $5$ opciones.\n\nAplicando el principio multiplicativo:\n$$3 \\times 2 \\times 5 = 30$$",
+  "hint": "Multiplica el número de opciones disponibles para cada una de las tres características de la etiqueta.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "10",
+      "15",
+      "25",
+      "30"
+    ]
+  }
+}

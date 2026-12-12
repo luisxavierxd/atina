@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de la operación $36 \\div 6 + 3 \\times 2$?",
+  "options": [
+    "$3$",
+    "$8$",
+    "$12$",
+    "$18$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al evaluar primero toda la expresión a la derecha de la división, calculando $36 \\div (6 + 3 \\times 2) = 36 \\div 12 = 3$.",
+    "Incorrecta: se obtiene al realizar la suma $6 + 3$ antes de dividir y multiplicar, calculando $36 \\div (6 + 3) \\times 2 = 4 \\times 2 = 8$.",
+    "Correcta: según la jerarquía de operaciones, primero se resuelven la división y la multiplicación ($36 \\div 6 = 6$ y $3 \\times 2 = 6$), y al final se suman: $6 + 6 = 12$.",
+    "Incorrecta: se obtiene al operar estrictamente de izquierda a derecha sin respetar la jerarquía: $((36 \\div 6) + 3) \\times 2 = 9 \\times 2 = 18$."
+  ],
+  "solution": "Aplicamos la jerarquía de operaciones (primero multiplicaciones y divisiones, después sumas y restas):\n\n1. Calculamos la división: $36 \\div 6 = 6$.\n2. Calculamos la multiplicación: $3 \\times 2 = 6$.\n3. Sumamos ambos resultados: $6 + 6 = 12$.",
+  "hint": "Recuerda que la división y la multiplicación tienen prioridad sobre la suma.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "3",
+      "8",
+      "12",
+      "18"
+    ]
+  }
+}

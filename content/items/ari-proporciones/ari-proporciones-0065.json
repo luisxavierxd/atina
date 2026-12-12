@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un refugio de animales tiene suficiente alimento para $15$ perros durante $12$ días, dando la misma ración diaria a cada uno. Si llegan $5$ perros más y se mantiene la misma ración diaria por perro, ¿para cuántos días alcanzará el alimento?",
+  "options": [
+    "$9$",
+    "$16$",
+    "$17$",
+    "$36$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Hay $15 \\times 12 = 180$ raciones diarias en total; al haber $15 + 5 = 20$ perros, el alimento alcanza para $\\frac{180}{20} = 9$ días.",
+    "Incorrecta. Resulta de aplicar una regla de tres directa ($\\frac{12 \\times 20}{15} = 16$), cuando a mayor número de perros deben corresponder menos días.",
+    "Incorrecta. Se obtiene al sumar los $5$ perros nuevos a los $12$ días ($12 + 5 = 17$).",
+    "Incorrecta. Divide las $180$ raciones únicamente entre los $5$ perros que llegaron ($\\frac{180}{5} = 36$), olvidando sumar los $15$ que ya estaban."
+  ],
+  "solution": "La cantidad de perros y los días que dura el alimento son inversamente proporcionales.\n\n1. Calculamos el total de raciones diarias disponibles:\n$$15 \\times 12 = 180\\text{ raciones}$$\n\n2. Calculamos el nuevo total de perros:\n$$15 + 5 = 20\\text{ perros}$$\n\n3. Dividimos el total de raciones entre los $20$ perros:\n$$\\frac{180}{20} = 9\\text{ días}$$\n\nPor lo tanto, el alimento alcanzará para **$9$** días.",
+  "hint": "Al llegar más perros, el mismo alimento durará menos días; calcula primero el total de raciones diarias disponibles.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "9",
+      "16",
+      "17",
+      "36"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "La gráfica de la función cuadrática $f(x) = x^2 + bx + c$ pasa por los puntos $(-1, 4)$ y $(5, 4)$. ¿Cuál es el valor mínimo de $f(x)$?",
+  "options": [
+    "$-5$",
+    "$-1$",
+    "$0$",
+    "$2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Por simetría, el vértice está en $x_v = \\frac{-1 + 5}{2} = 2$, así que $f(x) = (x - 2)^2 + k$; al sustituir $(5, 4)$ se obtiene $9 + k = 4$, de donde $k = -5$.",
+    "Incorrecta. Corresponde al término independiente $c = -1$ (la ordenada al origen $f(0)$), no al valor mínimo $f(2)$.",
+    "Incorrecta. Proviene de calcular mal el eje de simetría como $x_v = \\frac{5 - (-1)}{2} = 3$ y sustituir $(5, 4)$ en $(x - 3)^2 + k = 4$, obteniendo $k = 0$.",
+    "Incorrecta. Da la coordenada $x$ del vértice ($x_v = 2$) en lugar del valor mínimo que toma la función."
+  ],
+  "solution": "Como $f(-1) = 4$ y $f(5) = 4$ tienen la misma ordenada, por la simetría de la parábola la abscisa del vértice es el punto medio entre $-1$ y $5$:\n\n$$x_v = \\frac{-1 + 5}{2} = \\frac{4}{2} = 2$$\n\nDado que el coeficiente de $x^2$ es $1$, la función se puede escribir en forma de vértice como:\n\n$$f(x) = (x - 2)^2 + k$$\n\ndonde $k$ es el valor mínimo de $f(x)$. Sustituimos el punto $(5, 4)$:\n\n$$4 = (5 - 2)^2 + k \\implies 4 = 9 + k \\implies k = 4 - 9 = -5$$\n\nEl valor mínimo de $f(x)$ es $-5$.",
+  "hint": "Dos puntos de una parábola con la misma coordenada $y$ son simétricos respecto a su eje de simetría; usa esto para hallar la coordenada $x$ del vértice.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-5",
+      "-1",
+      "0",
+      "2"
+    ]
+  }
+}

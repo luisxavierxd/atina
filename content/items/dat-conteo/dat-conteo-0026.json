@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0026",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para diseñar el uniforme de un equipo escolar de voleibol se debe elegir $1$ color de playera entre $2$ opciones, $1$ modelo de short entre $3$ opciones y $1$ color de calcetas entre $3$ opciones. ¿Cuántos uniformes distintos se pueden formar? Escribe el número.",
+  "answer": "18",
+  "accept": [],
+  "solution": "Las tres elecciones son independientes, por lo que aplicamos el principio multiplicativo:\n\n$$2 \\times 3 \\times 3 = 18$$\n\nSe pueden formar $18$ uniformes distintos.",
+  "hint": "Aplica el principio multiplicativo usando el número de opciones de cada prenda.",
+  "check": {
+    "answer": "18"
+  }
+}

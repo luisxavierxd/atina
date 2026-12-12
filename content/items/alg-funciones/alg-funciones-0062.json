@@ -1,0 +1,43 @@
+{
+  "id": "alg-funciones-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El volumen de agua $V(t)$, en litros, que contiene un tinaco después de $t$ minutos de abrir una llave de llenado está dado por la función $V(t) = 120 + 15t$. ¿Cuántos litros de agua tendrá el tinaco al cabo de $6$ minutos?",
+  "options": [
+    "$90$",
+    "$141$",
+    "$210$",
+    "$810$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Solo calcula los litros que entran en $6$ minutos ($15 \\times 6 = 90$), olvidando sumar los $120$ litros iniciales.",
+    "Incorrecta. Resulta de sumar $120 + 15 + 6 = 141$ en lugar de multiplicar $15$ por $6$.",
+    "Correcta. Al sustituir $t = 6$ se obtiene $V(6) = 120 + 15(6) = 120 + 90 = 210$ litros.",
+    "Incorrecta. Surge de sumar primero $120 + 15 = 135$ y después multiplicar por $6$, rompiendo la jerarquía de operaciones."
+  ],
+  "solution": "Sustituimos $t = 6$ en la función $V(t) = 120 + 15t$:\n\n$$V(6) = 120 + 15(6) = 120 + 90 = 210$$\n\nAl cabo de $6$ minutos, el tinaco tendrá $210$ litros de agua.",
+  "hint": "Sustituye $t = 6$ en la fórmula y recuerda realizar la multiplicación antes de la suma.",
+  "check": {
+    "answer": "210",
+    "options": [
+      "90",
+      "141",
+      "210",
+      "810"
+    ]
+  }
+}

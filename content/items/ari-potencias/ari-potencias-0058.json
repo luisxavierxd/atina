@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de simplificar $\\frac{\\sqrt{50} + \\sqrt{18}}{\\sqrt{2}}$?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$8\\sqrt{2}$",
+    "$34$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error de simplificación: tras obtener $\\frac{8\\sqrt{2}}{\\sqrt{2}}$ se dividió $8$ entre $2$ en lugar de cancelar $\\sqrt{2}$ con $\\sqrt{2}$.",
+    "Correcta: $\\frac{\\sqrt{50}}{\\sqrt{2}} + \\frac{\\sqrt{18}}{\\sqrt{2}} = \\sqrt{25} + \\sqrt{9} = 5 + 3 = 8$.",
+    "Paso omitido: se simplificó el numerador como $5\\sqrt{2} + 3\\sqrt{2} = 8\\sqrt{2}$, pero se olvidó dividir entre $\\sqrt{2}$.",
+    "Error conceptual: se eliminaron los signos de raíz y se calculó $\\frac{50 + 18}{2} = 34$."
+  ],
+  "solution": "Separamos la fracción y aplicamos la propiedad $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$:\n$$\\frac{\\sqrt{50} + \\sqrt{18}}{\\sqrt{2}} = \\frac{\\sqrt{50}}{\\sqrt{2}} + \\frac{\\sqrt{18}}{\\sqrt{2}} = \\sqrt{\\frac{50}{2}} + \\sqrt{\\frac{18}{2}} = \\sqrt{25} + \\sqrt{9} = 5 + 3 = 8$$\nTambién se puede simplificar primero el numerador: $\\frac{5\\sqrt{2} + 3\\sqrt{2}}{\\sqrt{2}} = \\frac{8\\sqrt{2}}{\\sqrt{2}} = 8$.",
+  "hint": "Divide cada término del numerador entre $\\sqrt{2}$ usando la propiedad $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "4",
+      "8",
+      "8*sqrt(2)",
+      "34"
+    ]
+  }
+}

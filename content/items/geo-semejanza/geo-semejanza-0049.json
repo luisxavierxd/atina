@@ -1,0 +1,27 @@
+{
+  "id": "geo-semejanza-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un dron se mantiene inmóvil en el aire a una altura vertical $h$ sobre una cancha horizontal. Sobre el piso, en línea recta y del mismo lado del punto ubicado exactamente debajo del dron, hay dos sensores separados entre sí por $14\\text{ m}$. La línea recta desde el sensor más lejano hasta el dron forma con el piso un ángulo $\\alpha$ tal que $\\tan \\alpha = \\frac{1}{3}$, y la línea recta desde el sensor más cercano hasta el dron forma con el piso un ángulo $\\beta$ tal que $\\tan \\beta = \\frac{3}{5}$. ¿Cuál es la altura $h$ del dron, en metros?",
+  "answer": "10.5",
+  "accept": [
+    "21/2"
+  ],
+  "solution": "Sea $x$ la distancia horizontal desde el sensor más cercano hasta el punto en el piso directamente debajo del dron. Entonces el sensor más lejano está a una distancia horizontal de $x + 14$.\n\n1. Del triángulo rectángulo formado con el sensor más cercano:\n$$\\tan \\beta = \\frac{h}{x} = \\frac{3}{5} \\implies x = \\frac{5}{3}h$$\n2. Del triángulo rectángulo formado con el sensor más lejano:\n$$\\tan \\alpha = \\frac{h}{x + 14} = \\frac{1}{3} \\implies x + 14 = 3h$$\n3. Sustituimos $x = \\frac{5}{3}h$ en la segunda ecuación:\n$$\\frac{5}{3}h + 14 = 3h \\implies 14 = 3h - \\frac{5}{3}h = \\frac{4}{3}h$$\n4. Despejamos $h$:\n$$h = 14 \\cdot \\frac{3}{4} = \\frac{42}{4} = \\frac{21}{2} = 10.5$$\n\nLa altura del dron es $10.5\\text{ m}$.",
+  "hint": "Llama $x$ a la distancia horizontal del sensor más cercano al punto debajo del dron, expresa $x$ y $x + 14$ en función de $h$ usando ambas tangentes y resuelve la ecuación.",
+  "check": {
+    "answer": "Rational(21,2)"
+  }
+}

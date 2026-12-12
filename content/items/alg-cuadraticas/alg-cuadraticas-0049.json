@@ -1,0 +1,26 @@
+{
+  "id": "alg-cuadraticas-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el producto de todas las soluciones reales de la ecuación $(6x - x^2)^2 - 18(6x - x^2) + 77 = 0$?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Hacemos la sustitución $u = 6x - x^2$. La ecuación se convierte en una cuadrática en $u$:\n\n$$u^2 - 18u + 77 = 0$$\n\nFactorizamos buscando dos números que sumen $-18$ y multipliquen $77$:\n\n$$(u - 7)(u - 11) = 0$$\n\nDe aquí obtenemos dos casos para $x$:\n\n1. Si $6x - x^2 = 11$, entonces $x^2 - 6x + 11 = 0$. Su discriminante es $\\Delta = (-6)^2 - 4(1)(11) = 36 - 44 = -8 < 0$, por lo que no aporta soluciones reales.\n2. Si $6x - x^2 = 7$, entonces $x^2 - 6x + 7 = 0$. Su discriminante es $\\Delta = (-6)^2 - 4(1)(7) = 36 - 28 = 8 > 0$, por lo que tiene dos soluciones reales distintas ($3 + \\sqrt{2}$ y $3 - \\sqrt{2}$).\n\nPor las relaciones entre raíces y coeficientes (Vieta), el producto de las dos soluciones reales de $x^2 - 6x + 7 = 0$ es $\\frac{c}{a} = \\frac{7}{1} = 7$.",
+  "hint": "Sustituye $u = 6x - x^2$ para resolver primero para $u$, y luego verifica con el discriminante qué valores de $u$ producen realmente soluciones reales para $x$.",
+  "check": {
+    "answer": "7"
+  }
+}

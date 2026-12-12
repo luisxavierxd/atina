@@ -1,0 +1,26 @@
+{
+  "id": "ari-potencias-0045",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $\\frac{2^7 \\cdot 2^{-2}}{8}$?",
+  "answer": "4",
+  "accept": [],
+  "solution": "1. En el numerador aplicamos la ley del producto de potencias con la misma base ($a^m \\cdot a^n = a^{m+n}$):\n$$2^7 \\cdot 2^{-2} = 2^{7 + (-2)} = 2^5$$\n\n2. Expresamos $8$ como potencia de $2$, es decir, $8 = 2^3$, y aplicamos la ley del cociente:\n$$\\frac{2^5}{2^3} = 2^{5 - 3} = 2^2 = 4$$\n\n(También puede evaluarse $2^5 = 32$ y dividir $\\frac{32}{8} = 4$.)",
+  "hint": "Primero suma los exponentes en el numerador y después escribe $8$ como una potencia de $2$ para simplificar la división.",
+  "check": {
+    "answer": "4"
+  }
+}

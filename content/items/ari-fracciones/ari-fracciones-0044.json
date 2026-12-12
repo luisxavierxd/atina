@@ -1,0 +1,29 @@
+{
+  "id": "ari-fracciones-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una bolsa contiene $3.6$ kilogramos de frijol que se reparten en partes iguales en $8$ paquetes. ¿Cuántos kilogramos de frijol contiene cada paquete?",
+  "answer": "0.45",
+  "accept": [
+    ".45",
+    "9/20"
+  ],
+  "solution": "Dividimos el peso total entre el número de paquetes:\n$3.6 \\div 8 = \\frac{36}{10} \\div 8 = \\frac{36}{80}$\nSimplificamos dividiendo numerador y denominador entre $4$:\n$\\frac{36}{80} = \\frac{9}{20} = 0.45$\nCada paquete contiene $0.45$ kilogramos de frijol.",
+  "hint": "Divide el peso total del frijol entre el número de paquetes; puedes ayudarte convirtiendo $3.6$ a fracción.",
+  "check": {
+    "answer": "Rational(9,20)"
+  }
+}

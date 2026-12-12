@@ -1,0 +1,26 @@
+{
+  "id": "alg-expresiones-0044",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un vivero de Xochimilco, una cama de cultivo rectangular mide $(2x + 3)\\text{ m}$ de largo y $(x + 4)\\text{ m}$ de ancho, con $x > 0$. Si su área en metros cuadrados se expresa como $ax^2 + bx + c$, ¿cuál es el valor de $b$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "El área del rectángulo es el producto del largo por el ancho:\n$$(2x + 3)(x + 4) = 2x(x) + 2x(4) + 3(x) + 3(4)$$\n$$= 2x^2 + 8x + 3x + 12 = 2x^2 + 11x + 12$$\n\nAl comparar con $ax^2 + bx + c$, el coeficiente del término lineal es $b = 11$.",
+  "hint": "Multiplica el largo por el ancho aplicando la propiedad distributiva y agrupa los términos semejantes en $x$.",
+  "check": {
+    "answer": "11"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿A qué expresión equivale $(m^3)^4$?",
+  "options": [
+    "$m^7$",
+    "$m^{12}$",
+    "$m^{81}$",
+    "$12m$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error de ley de exponentes: se sumaron los exponentes ($3 + 4 = 7$) como si fuera un producto de potencias de igual base ($m^3 \\cdot m^4$).",
+    "Correcta: en la potencia de una potencia se conserva la base y se multiplican los exponentes, $(m^3)^4 = m^{3 \\cdot 4} = m^{12}$.",
+    "Error de operación: se calculó $3^4 = 81$ en lugar de multiplicar $3 \\times 4$.",
+    "Error conceptual: se multiplicaron los exponentes y el resultado se colocó como coeficiente multiplicando a $m$."
+  ],
+  "solution": "Aplicamos la ley de potencia de una potencia, $(a^p)^q = a^{p \\cdot q}$:\n$$(m^3)^4 = m^{3 \\cdot 4} = m^{12}$$",
+  "hint": "Recuerda qué operación se realiza con los exponentes cuando una potencia se eleva a otro exponente.",
+  "check": {
+    "answer": "m**12",
+    "options": [
+      "m**7",
+      "m**12",
+      "m**81",
+      "12*m"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "geo-analitica-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el plano cartesiano, la recta $L_1$ tiene ecuación $4x - 3y = 9$ y la recta $L_2$ tiene ecuación $kx + 8y = 5$. Si $L_1$ y $L_2$ son perpendiculares, ¿cuál es el valor de $k$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Obtenemos la pendiente de cada recta despejando $y$.\nPara $L_1$:\n$$4x - 3y = 9 \\implies 3y = 4x - 9 \\implies y = \\frac{4}{3}x - 3$$\nAsí, $m_1 = \\frac{4}{3}$.\nPara $L_2$:\n$$kx + 8y = 5 \\implies 8y = -kx + 5 \\implies y = -\\frac{k}{8}x + \\frac{5}{8}$$\nAsí, $m_2 = -\\frac{k}{8}$.\nComo las rectas son perpendiculares, el producto de sus pendientes es $-1$:\n$$\\frac{4}{3}\\left(-\\frac{k}{8}\\right) = -1 \\implies -\\frac{4k}{24} = -1 \\implies \\frac{k}{6} = 1 \\implies k = 6$$",
+  "hint": "Despeja $y$ en ambas ecuaciones para identificar sus pendientes y recuerda que dos rectas perpendiculares cumplen $m_1 \\cdot m_2 = -1$.",
+  "check": {
+    "answer": "6"
+  }
+}

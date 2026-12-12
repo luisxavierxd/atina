@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Un carpintero corta una ménsula de madera con forma de triángulo rectángulo para sostener una repisa. Sus catetos miden $8\\text{ cm}$ (vertical) y $15\\text{ cm}$ (horizontal), y su hipotenusa mide $17\\text{ cm}$. Si $\\theta$ es el ángulo agudo formado entre la hipotenusa y el cateto horizontal, ¿cuál es el valor de $\\sin\\theta$?",
+  "options": [
+    "$\\frac{8}{17}$",
+    "$\\frac{8}{15}$",
+    "$\\frac{15}{17}$",
+    "$\\frac{17}{8}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. El seno de un ángulo agudo es el cociente entre su cateto opuesto ($8\\text{ cm}$) y la hipotenusa ($17\\text{ cm}$), es decir, $\\frac{8}{17}$.",
+    "Incorrecto. Esta fracción corresponde a $\\tan\\theta = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}}$, no a $\\sin\\theta$.",
+    "Incorrecto. Esta fracción corresponde a $\\cos\\theta = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}}$, al usar el cateto horizontal en el numerador.",
+    "Incorrecto. Esta fracción invierte la razón del seno al dividir la hipotenusa entre el cateto opuesto ($\\csc\\theta$)."
+  ],
+  "solution": "El ángulo $\\theta$ está formado por la hipotenusa ($17\\text{ cm}$) y el cateto horizontal ($15\\text{ cm}$), por lo que:\n\n- Cateto opuesto a $\\theta$: $8\\text{ cm}$\n- Cateto adyacente a $\\theta$: $15\\text{ cm}$\n- Hipotenusa: $17\\text{ cm}$\n\nPor definición de seno en un triángulo rectángulo:\n\n$$\\sin\\theta = \\frac{\\text{cateto opuesto}}{\\text{hipotenusa}} = \\frac{8}{17}$$",
+  "hint": "Identifica cuál de los dos catetos está frente al ángulo $\\theta$ y recuerda la definición de $\\sin\\theta$ en un triángulo rectángulo.",
+  "check": {
+    "answer": "Rational(8,17)",
+    "options": [
+      "Rational(8,17)",
+      "Rational(8,15)",
+      "Rational(15,17)",
+      "Rational(17,8)"
+    ]
+  }
+}

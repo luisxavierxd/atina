@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "llm: q2: nota: En el enunciado falta citar la expresión específica («se marchita») de la línea 23."
   },
   "passageId": "lectura-0021",
   "questions": [

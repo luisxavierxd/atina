@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un juego de mesa se lanza un dado común de $6$ caras (numeradas del $1$ al $6$) tres veces seguidas y se anota la secuencia de los $3$ resultados en el orden en que salen. ¿En cuántas secuencias posibles aparece algún número repetido (es decir, al menos dos lanzamientos muestran el mismo número)?",
+  "options": [
+    "$30$",
+    "$90$",
+    "$96$",
+    "$120$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde a $6 \\times 5 = 30$, eligiendo un número repetido y uno distinto sin considerar las $3$ posiciones posibles del número diferente ni las secuencias con los tres resultados iguales.",
+    "Incorrecta. Se obtiene al calcular $6 \\times 5 \\times 3 = 90$, que cuenta únicamente las secuencias con exactamente dos números iguales y omite las $6$ secuencias donde los tres lanzamientos muestran el mismo número.",
+    "Correcta. En total hay $6^3 = 216$ secuencias posibles, y las que tienen todos los resultados distintos son $6 \\times 5 \\times 4 = 120$; al restar se obtienen $216 - 120 = 96$ secuencias con algún número repetido.",
+    "Incorrecta. Equivale a $6 \\times 5 \\times 4 = 120$, que cuenta las secuencias donde los tres resultados son diferentes en lugar de restarlas del total."
+  ],
+  "solution": "Es más rápido usar el principio del complemento (restar al total las secuencias donde no se repite ningún número):\n\n1. **Total de secuencias posibles:** en cada uno de los $3$ lanzamientos hay $6$ resultados posibles:\n$$6^3 = 6 \\times 6 \\times 6 = 216$$\n2. **Secuencias con los $3$ resultados distintos:** hay $6$ opciones para el primero, $5$ para el segundo y $4$ para el tercero:\n$$6 \\times 5 \\times 4 = 120$$\n3. **Secuencias con al menos un número repetido:**\n$$216 - 120 = 96$$\n\n(Comprobación directa: hay $6$ secuencias con los $3$ números iguales y $6 \\times 5 \\times 3 = 90$ con exactamente $2$ iguales, lo que suma $6 + 90 = 96$.)",
+  "hint": "En lugar de separar todos los casos con repeticiones, calcula primero el total de secuencias posibles y réstale aquellas en las que los tres resultados son distintos.",
+  "check": {
+    "answer": "96",
+    "options": [
+      "30",
+      "90",
+      "96",
+      "120"
+    ]
+  }
+}

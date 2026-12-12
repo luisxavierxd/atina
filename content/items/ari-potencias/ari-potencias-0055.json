@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un taller de cerámica en Tlaquepaque se empacan piezas en cajas de madera con forma de cubo cuyo volumen es de $216\\text{ cm}^3$. ¿Cuál es el área, en centímetros cuadrados, de una de las caras de la caja?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$24$",
+    "$36$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Paso omitido: $6\\text{ cm}$ es la longitud de la arista ($\\sqrt[3]{216}$), pero faltó elevarla al cuadrado para obtener el área de una cara.",
+    "Error de operación: se multiplicó la longitud de la arista por $2$ ($6 \\times 2 = 12$) en lugar de elevarla al cuadrado.",
+    "Error de fórmula: se calculó el perímetro de una cara ($4 \\times 6 = 24$) en vez de su área.",
+    "Correcta: la arista del cubo mide $\\sqrt[3]{216} = 6\\text{ cm}$, por lo que el área de una cara cuadrada es $6^2 = 36\\text{ cm}^2$."
+  ],
+  "solution": "Primero hallamos la longitud $L$ de la arista del cubo usando la fórmula del volumen $V = L^3$:\n$$L = \\sqrt[3]{216} = 6\\text{ cm}$$\nCada cara del cubo es un cuadrado de lado $6\\text{ cm}$, así que su área es:\n$$A = L^2 = 6^2 = 36\\text{ cm}^2$$",
+  "hint": "Calcula primero cuánto mide una arista del cubo mediante una raíz cúbica y luego determina el área de un cuadrado con ese lado.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "6",
+      "12",
+      "24",
+      "36"
+    ]
+  }
+}

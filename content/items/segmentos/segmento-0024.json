@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0024",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "segmentId": "segmento-0024",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Qué enunciado debe eliminarse porque se desvía del tema central del texto?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecto. El enunciado (2) describe el papel tradicional de las bibliotecas públicas y sirve de base para contrastarlo con sus servicios actuales en (3).",
+        "Correcto. El enunciado (4) introduce información sobre oficinas de registro civil en edificios municipales, lo cual rompe la unidad temática sobre las bibliotecas públicas.",
+        "Incorrecto. El enunciado (6) presenta las carencias que enfrentan estos recintos y prepara directamente la propuesta de cierre en (7).",
+        "Incorrecto. El enunciado (7) ofrece una conclusión coherente que retoma la importancia de respaldar a las bibliotecas públicas para beneficio comunitario."
+      ],
+      "solution": "Eliminar el enunciado (4) mejora la coherencia global del párrafo, ya que la mención a oficinas de registro civil interrumpe sin justificación el desarrollo de los servicios que brindan las bibliotecas públicas entre (3) y (5).",
+      "hint": "Revisa qué enunciado introduce un asunto ajeno a las bibliotecas públicas y corta la continuidad entre los enunciados anterior y posterior.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué opción integra mejor los enunciados (2) y (3) para expresar con claridad el contraste entre el pasado y el presente de las bibliotecas públicas?",
+      "options": [
+        "(2) y (3): Antes, estos espacios se limitaban casi por completo al préstamo de libros impresos en salas silenciosas; por lo tanto, actualmente también ofrecen computadoras con internet, bases de datos y plataformas gratuitas de lectura digital.",
+        "(2) y (3): Aunque antes estos espacios se limitaban al préstamo de libros impresos en salas silenciosas, actualmente ya solo ofrecen computadoras con internet, bases de datos y plataformas gratuitas de lectura digital.",
+        "(2) y (3): Aunque antes estos espacios se limitaban casi por completo al préstamo de libros impresos en salas silenciosas, actualmente también ofrecen computadoras con internet, bases de datos y plataformas gratuitas de lectura digital.",
+        "(2) y (3): Antes estos espacios se limitaban casi por completo al préstamo de libros impresos en salas silenciosas, porque actualmente ofrecen computadoras con internet, bases de datos y plataformas gratuitas de lectura digital."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecto. El conector «por lo tanto» expresa una relación de consecuencia, no de contraste entre la función anterior y la oferta actual.",
+        "Incorrecto. Al sustituir «también» por «ya solo», se altera el sentido original y se afirma falsamente que ya no prestan libros impresos.",
+        "Correcto. El conector concesivo «Aunque» enlaza con fluidez el pasado y el presente, conserva intacta la información de ambos enunciados y mantiene la idea de ampliación de servicios.",
+        "Incorrecto. El conector causal «porque» produce una relación ilógica, pues la situación actual no puede ser la causa de lo que ocurría antes."
+      ],
+      "solution": "Unir (2) y (3) mediante el conector concesivo «Aunque» elimina la fragmentación entre dos oraciones breves y hace explícito el contraste entre la función tradicional y los servicios digitales actuales sin alterar el sentido.",
+      "hint": "Fíjate en la relación lógica entre (2) y (3) —un contraste en el tiempo sin que lo nuevo elimine lo anterior— y comprueba qué conector la expresa sin cambiar el significado.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "El autor desea sustituir la enumeración de actividades del enunciado (5) por una expresión más general que conserve el sentido original. ¿Qué reescritura logra mejor este propósito?",
+      "options": [
+        "(5): Además del acceso a materiales físicos y digitales, las bibliotecas públicas organizan diversas actividades culturales y de capacitación práctica para la comunidad.",
+        "(5): Además del acceso a materiales físicos y digitales, las bibliotecas públicas organizan exclusivamente eventos literarios infantiles.",
+        "(5): Además del acceso a materiales físicos y digitales, las bibliotecas públicas imparten licenciaturas y certificaciones oficiales para la comunidad.",
+        "(5): Las bibliotecas públicas hacen muchas cosas variadas todo el tiempo para que asistan distintos visitantes."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto. La expresión «diversas actividades culturales y de capacitación práctica» engloba con precisión tanto las propuestas recreativas y artísticas como los talleres y asesorías mencionadas originalmente.",
+        "Incorrecto. Reduce indebidamente el alcance de la enumeración, pues excluye el cine, los talleres de cómputo y las asesorías en línea, y restringe el público a los niños.",
+        "Incorrecto. Distorsiona el sentido del enunciado al atribuir a las bibliotecas programas académicos formales que no corresponden a los ejemplos listados.",
+        "Incorrecto. Elimina el enlace cohesivo con el enunciado previo y recurre a una formulación vaga y coloquial que empobrece la precisión informativa del texto."
+      ],
+      "solution": "La reescritura elegida condensa la enumeración en una categoría abarcadora y precisa que respeta tanto la vertiente cultural como la formativa de los ejemplos, manteniendo el registro formal y la cohesión del párrafo.",
+      "hint": "Verifica que el término general incluya todos los tipos de actividades enlistados en (5) sin agregar información inexistente ni caer en expresiones demasiado vagas.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "El enunciado (6) señala de manera muy general que las bibliotecas enfrentan «carencias importantes». ¿Qué reescritura particulariza mejor esta idea con ejemplos concretos y pertinentes?",
+      "options": [
+        "(6): Sin embargo, muchos de estos recintos en México enfrentan diversas dificultades relevantes y problemas significativos que limitan el alcance y la calidad de su labor cotidiana.",
+        "(6): Sin embargo, muchos de estos recintos en México carecen de cafeterías de especialidad y estacionamientos subterráneos, lo que limita el alcance y la calidad de su labor cotidiana.",
+        "(6): Sin embargo, muchos de estos recintos en México cuentan con amplios presupuestos, colecciones renovadas y equipos modernos que fortalecen su labor cotidiana.",
+        "(6): Sin embargo, muchos de estos recintos en México enfrentan carencias como presupuesto insuficiente, acervos desactualizados y fallas en la conexión a internet, lo que limita el alcance y la calidad de su labor cotidiana."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecto. Solo sustituye «carencias importantes» por sinónimos igualmente abstractos («dificultades relevantes y problemas significativos»), por lo que no particulariza la idea.",
+        "Incorrecto. Introduce ejemplos irrelevantes que no corresponden a las necesidades esenciales ni a la función social de una biblioteca pública.",
+        "Incorrecto. Contradice el sentido adversativo de «Sin embargo» y rompe la coherencia con el enunciado (7), que pide fortalecer su financiamiento.",
+        "Correcto. Aporta ejemplos específicos, verosímiles y directamente ligados a los servicios descritos antes y a la necesidad de financiamiento planteada en (7)."
+      ],
+      "solution": "Especificar las carencias mediante ejemplos concretos como presupuesto insuficiente, acervos desactualizados y fallas en la conexión a internet da sustento preciso al diagnóstico y enlaza de forma natural con la conclusión del enunciado (7).",
+      "hint": "Busca la opción que reemplace la idea abstracta «carencias importantes» con ejemplos concretos acordes con la función de las bibliotecas públicas y con la conclusión en (7).",
+      "operation": "particularización"
+    }
+  ]
+}

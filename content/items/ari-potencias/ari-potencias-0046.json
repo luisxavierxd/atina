@@ -1,0 +1,29 @@
+{
+  "id": "ari-potencias-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un parque solar en Sonora, cada panel produce $4 \\times 10^2$ watts en hora pico. Si una sección cuenta con $6.5 \\times 10^3$ paneles, ¿cuántos megawatts produce esa sección en total? (Considera que $1$ megawatt equivale a $10^6$ watts.)",
+  "answer": "2.6",
+  "accept": [
+    "13/5",
+    "2.60"
+  ],
+  "solution": "1. Multiplicamos la producción de un panel por el número de paneles para obtener la producción total en watts:\n$$(4 \\times 10^2)(6.5 \\times 10^3) = (4 \\times 6.5) \\times 10^{2+3} = 26 \\times 10^5\\text{ watts}$$\n\n2. Para convertir watts a megawatts, dividimos entre $10^6$:\n$$\\frac{26 \\times 10^5}{10^6} = 26 \\times 10^{5-6} = 26 \\times 10^{-1} = 2.6$$\n\nLa sección produce $2.6$ megawatts en total.",
+  "hint": "Multiplica por separado los coeficientes y las potencias de $10$ para hallar los watts totales; al final divide entre $10^6$ para pasar a megawatts.",
+  "check": {
+    "answer": "Rational(13,5)"
+  }
+}

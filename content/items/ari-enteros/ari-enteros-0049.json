@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0049",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un terreno rectangular en Oaxaca mide $72\\text{ m}$ de largo y $45\\text{ m}$ de ancho. Se colocarán postes alrededor de todo su perímetro, incluyendo uno en cada esquina, de manera que la distancia entre postes consecutivos sea siempre la misma y la mayor posible. ¿Cuál es el número total de postes que se necesitan?",
+  "answer": "26",
+  "accept": [],
+  "solution": "Para colocar un poste en cada esquina con separaciones iguales y lo más grandes posibles, la distancia entre postes debe ser el máximo común divisor de $72$ y $45$.\n\nDescomponemos en factores primos:\n- $72 = 2^3 \\times 3^2$\n- $45 = 3^2 \\times 5$\n\nPor lo tanto:\n\n$$\\text{mcd}(72, 45) = 3^2 = 9\\text{ m}$$\n\nCalculamos el perímetro del terreno:\n\n$$P = 2 \\times (72 + 45) = 2 \\times 117 = 234\\text{ m}$$\n\nAl tratarse de un contorno cerrado, el número de postes es igual al número de tramos de $9\\text{ m}$:\n\n$$234 \\div 9 = 26$$\n\nSe necesitan $26$ postes en total.",
+  "hint": "Encuentra primero la mayor distancia posible entre dos postes usando el máximo común divisor de $72$ y $45$, y luego divide el perímetro total entre esa distancia.",
+  "check": {
+    "answer": "26"
+  }
+}

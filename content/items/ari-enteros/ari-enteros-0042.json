@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0042",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una maestra reparte $53$ lápices en partes iguales entre $7$ equipos, entregando la mayor cantidad entera posible a cada equipo. ¿Cuántos lápices sobran?",
+  "answer": "4",
+  "accept": [],
+  "solution": "Dividimos $53$ entre $7$ para saber cuántos lápices recibe cada equipo:\n\n$$7 \\times 7 = 49$$\n\nCada equipo recibe $7$ lápices y se reparten $49$ en total. Los lápices que sobran corresponden al residuo:\n\n$$53 - 49 = 4$$\n\nSobran $4$ lápices.",
+  "hint": "Busca el mayor múltiplo de $7$ que sea menor o igual que $53$ y calcula cuánto falta para llegar a $53$.",
+  "check": {
+    "answer": "4"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $2x^2 + 20 = 52$?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al despejar se obtiene $2x^2 = 32$, luego $x^2 = 16$, cuya solución positiva es $x = 4$.",
+    "Incorrecta: resulta de sumar $20$ a $52$ en lugar de restarlo ($2x^2 = 72$, $x^2 = 36$, $x = 6$).",
+    "Incorrecta: surge de obtener $x^2 = 16$ y dividir entre $2$ en lugar de extraer la raíz cuadrada.",
+    "Incorrecta: corresponde al valor de $x^2$ tras omitir el paso final de calcular la raíz cuadrada."
+  ],
+  "solution": "Restamos $20$ en ambos lados de la ecuación:\n\n$$2x^2 = 52 - 20 = 32$$\n\nDividimos entre $2$:\n\n$$x^2 = 16$$\n\nExtraemos la raíz cuadrada:\n\n$$x = \\pm 4$$\n\nComo se pide la solución positiva, la respuesta es $x = 4$.",
+  "hint": "Despeja primero $x^2$ pasando el $20$ y el $2$ al lado derecho antes de sacar la raíz cuadrada.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ]
+  }
+}

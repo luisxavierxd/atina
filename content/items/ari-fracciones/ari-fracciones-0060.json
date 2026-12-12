@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Dos jarras tienen distinta capacidad: la jarra $A$ tiene capacidad de $2.4$ litros y contiene agua hasta $\\frac{5}{6}$ de su capacidad; la jarra $B$ tiene capacidad de $3.6$ litros y contiene agua hasta $\\frac{1}{3}$ de su capacidad. Si se pasa agua de la jarra $A$ a la jarra $B$ hasta que ambas tengan la misma cantidad de litros, ¿qué fracción de la capacidad de la jarra $B$ quedará ocupada?",
+  "options": [
+    "$\\frac{4}{9}$",
+    "$\\frac{7}{12}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{8}{9}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: la jarra $A$ tiene $2.0$ litros y la jarra $B$ tiene $1.2$ litros; al igualarlas cada una queda con $1.6$ litros, que respecto a los $3.6$ litros de la jarra $B$ equivalen a $\\frac{1.6}{3.6} = \\frac{4}{9}$.",
+    "Incorrecto: surge de promediar directamente las fracciones iniciales ($\\frac{\\frac{5}{6} + \\frac{1}{3}}{2} = \\frac{7}{12}$), sin considerar que las jarras tienen distinta capacidad.",
+    "Incorrecto: se hallaron correctamente los $1.6$ litros finales por jarra, pero se dividió entre la capacidad de la jarra $A$ ($\\frac{1.6}{2.4} = \\frac{2}{3}$) en lugar de la jarra $B$.",
+    "Incorrecto: corresponde a dividir el total de agua ($3.2$ litros) entre la capacidad de la jarra $B$ ($\\frac{3.2}{3.6} = \\frac{8}{9}$), olvidando repartir el agua en partes iguales entre las dos jarras."
+  ],
+  "solution": "Primero se determina cuántos litros de agua contiene inicialmente cada jarra:\n\n- Jarra $A$: $\\frac{5}{6} \\times 2.4 = 5 \\times 0.4 = 2.0\\text{ litros}$.\n- Jarra $B$: $\\frac{1}{3} \\times 3.6 = 1.2\\text{ litros}$.\n\nEntre las dos jarras hay $2.0 + 1.2 = 3.2$ litros de agua. Para que ambas tengan la misma cantidad, cada una debe quedar con:\n\n$$3.2 \\div 2 = 1.6\\text{ litros}$$\n\nPor último, se calcula qué fracción de la capacidad de la jarra $B$ ($3.6$ litros) representan $1.6$ litros:\n\n$$\\frac{1.6}{3.6} = \\frac{16}{36} = \\frac{4}{9}$$",
+  "hint": "Calcula primero cuántos litros reales tiene cada jarra, iguala las cantidades en litros y al final expresa el resultado como fracción de la capacidad de la jarra $B$.",
+  "check": {
+    "answer": "Rational(4,9)",
+    "options": [
+      "Rational(4,9)",
+      "Rational(7,12)",
+      "Rational(2,3)",
+      "Rational(8,9)"
+    ]
+  }
+}

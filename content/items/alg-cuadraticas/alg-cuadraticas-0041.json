@@ -1,0 +1,26 @@
+{
+  "id": "alg-cuadraticas-0041",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $3x^2 + 5 = 53$ y $x > 0$, ¿cuál es el valor de $x$?",
+  "answer": "4",
+  "accept": [],
+  "solution": "Restamos $5$ en ambos lados de la ecuación:\n\n$$3x^2 = 53 - 5 = 48$$\n\nDividimos entre $3$:\n\n$$x^2 = \\frac{48}{3} = 16$$\n\nAl obtener la raíz cuadrada en ambos lados resulta $x = 4$ o $x = -4$. Como el enunciado indica que $x > 0$, el valor es $x = 4$.",
+  "hint": "Primero despeja $x^2$ restando $5$ y dividiendo entre $3$; luego calcula la raíz cuadrada positiva.",
+  "check": {
+    "answer": "4"
+  }
+}

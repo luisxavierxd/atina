@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0032",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Cinco amigos —Ana, Beto, Carla, Diego y Elena— se sentarán en una fila de $5$ butacas consecutivas de un auditorio. Si Ana y Beto deben quedar sentados juntos (en butacas contiguas), ¿de cuántas maneras distintas pueden acomodarse los $5$ amigos? Escribe el número.",
+  "answer": "48",
+  "accept": [],
+  "solution": "Consideramos a Ana y Beto como un solo bloque inseparable. Así, debemos ordenar $4$ elementos en la fila (el bloque de Ana y Beto, junto con Carla, Diego y Elena):\n\n$$4! = 4 \\times 3 \\times 2 \\times 1 = 24$$\n\nAdemás, dentro de su bloque, Ana y Beto pueden sentarse en $2$ órdenes distintos (Ana a la izquierda de Beto, o Beto a la izquierda de Ana):\n\n$$2! = 2$$\n\nPor el principio multiplicativo:\n\n$$24 \\times 2 = 48$$\n\nLos $5$ amigos pueden acomodarse de $48$ maneras distintas.",
+  "hint": "Agrupa a Ana y Beto como si fueran una sola persona para ordenarlos con los demás, y no olvides contar las dos formas en que pueden intercambiarse entre sí.",
+  "check": {
+    "answer": "48"
+  }
+}

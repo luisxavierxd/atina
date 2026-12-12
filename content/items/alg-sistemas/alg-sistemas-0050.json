@@ -1,0 +1,30 @@
+{
+  "id": "alg-sistemas-0050",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: Ninguno. Solución x=5, y=4, k=17/5=3.4. El resultado no es entero, pero es válido en respuesta abierta."
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones en las variables $x$ y $y$, donde $k$ es una constante:\n\n$4x - 3y = 8$\n$kx + 5y = 37$\n\nSi la solución $(x, y)$ del sistema también satisface la ecuación $x + 2y = 13$, ¿cuál es el valor de $k$?",
+  "answer": "3.4",
+  "accept": [
+    "17/5",
+    "3.40"
+  ],
+  "solution": "Como la solución $(x, y)$ cumple tanto $4x - 3y = 8$ como $x + 2y = 13$, resolvemos primero ese sistema:\n\n$4x - 3y = 8$\n$x + 2y = 13$\n\nMultiplicamos la segunda ecuación por $4$:\n\n$4x + 8y = 52$\n\nRestamos $4x - 3y = 8$ de $4x + 8y = 52$:\n\n$11y = 44$\n$y = 4$\n\nSustituimos $y = 4$ en $x + 2y = 13$:\n\n$x + 2(4) = 13$\n$x = 5$\n\nAhora sustituimos $x = 5$ y $y = 4$ en la ecuación $kx + 5y = 37$:\n\n$5k + 5(4) = 37$\n$5k + 20 = 37$\n$5k = 17$\n$k = \\frac{17}{5} = 3.4$\n\nPor lo tanto, el valor de $k$ es $3.4$ (o $\\frac{17}{5}$).",
+  "hint": "Forma primero un sistema de dos ecuaciones que no incluya a $k$ para encontrar $x$ y $y$, y luego sustituye esos valores en la ecuación con $k$.",
+  "check": {
+    "answer": "Rational(17,5)"
+  }
+}

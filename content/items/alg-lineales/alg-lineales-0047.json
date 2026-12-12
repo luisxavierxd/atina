@@ -1,0 +1,26 @@
+{
+  "id": "alg-lineales-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un montacargas soporta un peso máximo de $450$ kilogramos. Si ya lleva una máquina que pesa $130$ kilogramos y se desean cargar cajas de $25$ kilogramos cada una, ¿cuál es el mayor número de cajas completas que se pueden agregar sin exceder el límite?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Sea $c$ el número de cajas que se agregan. El peso total no debe superar $450$ kilogramos:\n\n$$130 + 25c \\le 450$$\n\nRestamos $130$ en ambos lados:\n\n$$25c \\le 320$$\n\nDividimos entre $25$:\n\n$$c \\le \\frac{320}{25} = 12.8$$\n\nComo solo se pueden cargar cajas completas, el mayor entero que no supera $12.8$ es $12$.\n\nComprobación: $130 + 25(12) = 430 \\le 450$, mientras que con $13$ cajas serían $455$ kilogramos.",
+  "hint": "Calcula cuánto peso disponible queda en el montacargas y plantea una inecuación con el peso de $c$ cajas; recuerda que $c$ debe ser entero sin pasarse del límite.",
+  "check": {
+    "answer": "12"
+  }
+}

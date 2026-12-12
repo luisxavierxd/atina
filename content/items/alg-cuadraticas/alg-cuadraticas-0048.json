@@ -1,0 +1,26 @@
+{
+  "id": "alg-cuadraticas-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una taquería en Mérida vende cada orden de cochinita en $60$ pesos y atiende en promedio a $80$ clientes al día. El dueño calcula que, por cada aumento de $5$ pesos en el precio de la orden, perderá $4$ clientes diarios. Si busca obtener un ingreso diario exacto de $5040$ pesos cobrando el mayor precio posible que logre esa meta, ¿cuál debe ser el precio, en pesos, de cada orden?",
+  "answer": "90",
+  "accept": [],
+  "solution": "Sea $n$ el número de aumentos de $5$ pesos al precio actual. Entonces:\n- Precio por orden: $60 + 5n$\n- Clientes diarios: $80 - 4n$\n\nEl ingreso diario es el producto de ambas cantidades:\n\n$$(60 + 5n)(80 - 4n) = 5040$$\n\nDesarrollamos el producto:\n\n$$4800 - 240n + 400n - 20n^2 = 5040$$\n\n$$-20n^2 + 160n + 4800 = 5040$$\n\nPasamos todo al mismo lado y dividimos entre $-20$:\n\n$$20n^2 - 160n + 240 = 0$$\n\n$$n^2 - 8n + 12 = 0$$\n\nFactorizamos:\n\n$$(n - 2)(n - 6) = 0$$\n\nEsto da $n = 2$ (precio de $60 + 5(2) = 70$ pesos con $72$ clientes) y $n = 6$ (precio de $60 + 5(6) = 90$ pesos con $56$ clientes). Como se pide el mayor precio posible, la respuesta es $90$.",
+  "hint": "Define una variable $n$ para el número de aumentos de $5$ pesos, expresa el precio y la cantidad de clientes en función de $n$ y encuentra ambas soluciones de la ecuación del ingreso.",
+  "check": {
+    "answer": "90"
+  }
+}

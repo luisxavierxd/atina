@@ -1,0 +1,26 @@
+{
+  "id": "alg-sistemas-0048",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En una tienda de ropa, el precio original de una chamarra y un pantalón juntos es de $1180$ pesos. Durante una promoción, la chamarra tiene un $20\\%$ de descuento y el pantalón un $10\\%$ de descuento, por lo que al comprar ambas prendas se pagan $990$ pesos en total. ¿Cuál es el precio original, en pesos, de la chamarra?",
+  "answer": "720",
+  "accept": [],
+  "solution": "Sea $c$ el precio original de la chamarra y $p$ el del pantalón. Con descuentos de $20\\%$ y $10\\%$, se paga el $80\\%$ ($0.8$) de la chamarra y el $90\\%$ ($0.9$) del pantalón:\n\n$c + p = 1180$\n$0.8c + 0.9p = 990$\n\nMultiplicamos la segunda ecuación por $10$ para trabajar con enteros:\n\n$8c + 9p = 9900$\n\nMultiplicamos la primera ecuación por $9$:\n\n$9c + 9p = 10620$\n\nRestamos la ecuación $8c + 9p = 9900$ de $9c + 9p = 10620$:\n\n$c = 10620 - 9900 = 720$\n\nEl precio original de la chamarra es de $720$ pesos.",
+  "hint": "Plantea una ecuación con la suma de los precios originales y otra usando el porcentaje que efectivamente se paga por cada prenda después del descuento.",
+  "check": {
+    "answer": "720"
+  }
+}

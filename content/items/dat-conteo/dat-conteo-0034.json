@@ -1,0 +1,26 @@
+{
+  "id": "dat-conteo-0034",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un club escolar de robótica hay $8$ estudiantes, entre los cuales hay dos hermanos: Mateo y Sofía. Se formará un equipo de $4$ integrantes y, además, se elegirá a uno de esos $4$ integrantes como capitán del equipo. Si Mateo y Sofía no pueden estar ambos en el equipo al mismo tiempo, ¿cuántos equipos distintos (considerando quién ocupa la capitanía) se pueden formar? Escribe el número.",
+  "answer": "220",
+  "accept": [],
+  "solution": "Dividimos el problema en dos pasos: primero contamos cuántos grupos válidos de $4$ integrantes se pueden formar y luego elegimos al capitán.\n\n**Paso 1: Contar grupos de $4$ integrantes sin que estén ambos hermanos.**\n\n- Total de grupos de $4$ personas elegidos entre $8$:\n$$\\binom{8}{4} = \\frac{8 \\times 7 \\times 6 \\times 5}{4 \\times 3 \\times 2 \\times 1} = 70$$\n\n- Grupos prohibidos (los que incluyen tanto a Mateo como a Sofía): como ellos ocupan $2$ lugares, faltan elegir $2$ personas entre las $6$ restantes:\n$$\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$$\n\n- Restamos para obtener los grupos válidos:\n$$70 - 15 = 55$$\n\n**Paso 2: Elegir al capitán del equipo.**\n\nEn cada uno de los $55$ grupos válidos hay $4$ opciones para elegir al capitán. Por el principio multiplicativo:\n\n$$55 \\times 4 = 220$$\n\nSe pueden formar $220$ equipos distintos.",
+  "hint": "Primero cuenta de cuántas maneras se pueden elegir los $4$ integrantes restando al total los grupos donde están ambos hermanos; al final multiplica por las opciones para elegir al capitán.",
+  "check": {
+    "answer": "220"
+  }
+}

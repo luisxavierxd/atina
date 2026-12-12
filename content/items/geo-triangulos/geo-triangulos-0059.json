@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0059",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Una pieza de vitral tiene forma de triángulo isósceles con un perímetro de $36\\text{ cm}$ y cuyo lado desigual (base) mide $10\\text{ cm}$. ¿Cuál es el área de esta pieza?",
+  "options": [
+    "$60\\text{ cm}^2$",
+    "$65\\text{ cm}^2$",
+    "$78\\text{ cm}^2$",
+    "$120\\text{ cm}^2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Cada lado igual mide $\\frac{36 - 10}{2} = 13\\text{ cm}$; la altura divide la base en dos mitades de $5\\text{ cm}$, por lo que $h = \\sqrt{13^2 - 5^2} = 12\\text{ cm}$ y el área es $\\frac{10 \\times 12}{2} = 60\\text{ cm}^2$.",
+    "Usar la longitud de uno de los lados iguales ($13\\text{ cm}$) como si fuera la altura: $\\frac{10 \\times 13}{2} = 65\\text{ cm}^2$.",
+    "Tomar uno de los lados iguales ($13\\text{ cm}$) como base al multiplicar por la altura de $12\\text{ cm}$: $\\frac{13 \\times 12}{2} = 78\\text{ cm}^2$.",
+    "Multiplicar la base por la altura ($10 \\times 12 = 120$) y olvidar dividir entre $2$."
+  ],
+  "solution": "Primero calculamos la longitud de cada uno de los dos lados iguales restando la base al perímetro y dividiendo entre $2$:\n\n$$\\ell = \\frac{36 - 10}{2} = \\frac{26}{2} = 13\\text{ cm}$$\n\nAl trazar la altura sobre la base de un triángulo isósceles, esta la divide en dos segmentos iguales de $\\frac{10}{2} = 5\\text{ cm}$, formando dos triángulos rectángulos con hipotenusa $13\\text{ cm}$ y cateto $5\\text{ cm}$.\n\nPor el teorema de Pitágoras, la altura $h$ es:\n\n$$h = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ cm}$$\n\nFinalmente, calculamos el área del triángulo:\n\n$$A = \\frac{10 \\times 12}{2} = 60\\text{ cm}^2$$",
+  "hint": "Obtén primero la longitud de los lados iguales con el perímetro y usa la mitad de la base junto con Pitágoras para encontrar la altura.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "60",
+      "65",
+      "78",
+      "120"
+    ]
+  }
+}

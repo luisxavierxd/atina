@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0043",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "Indica la secuencia que ordena correctamente los enunciados para describir un proceso:\n1. Finalmente, dejaron secar las hojas al sol hasta que quedaron firmes.\n2. Para hacer papel reciclado, los alumnos primero cortaron periódicos viejos en trozos pequeños.\n3. Después, remojaron los trozos en agua tibia y los licuaron hasta obtener una pulpa uniforme.\n4. A continuación, extendieron esa pulpa sobre una malla delgada para escurrir el exceso de líquido.",
+  "options": [
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4",
+    "2, 3, 4, 1"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Coloca el enunciado 4 («esa pulpa») antes del 3, que es donde se menciona por primera vez la obtención de la pulpa.",
+    "Comienza con «Después» y «los trozos» sin haber introducido antes el tema ni la acción de cortar el periódico.",
+    "Cierra con el paso intermedio («A continuación») después de «Finalmente», rompiendo el orden cronológico del proceso.",
+    "Sigue fielmente tanto los conectores temporales («primero», «Después», «A continuación», «Finalmente») como la continuidad referencial («trozos pequeños» -> «los trozos» -> «una pulpa» -> «esa pulpa»)."
+  ],
+  "solution": "El orden lógico es 2, 3, 4, 1: el enunciado 2 introduce el propósito y el primer paso; el 3 retoma «los trozos» y genera «una pulpa»; el 4 alude a «esa pulpa»; y el 1 concluye el proceso con «Finalmente».",
+  "hint": "Busca el enunciado que presenta el tema y sigue tanto los marcadores de tiempo como las palabras que retoman el paso anterior."
+}

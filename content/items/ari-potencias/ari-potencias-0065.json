@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Si $x > 0$ y $y > 0$, ¿cuál expresión es equivalente a $\\sqrt{45x^6y^2}$?",
+  "options": [
+    "$3x^3y\\sqrt{5}$",
+    "$3x^4y\\sqrt{5}$",
+    "$5x^3y\\sqrt{3}$",
+    "$9x^3y\\sqrt{5}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al factorizar $45 = 9 \\cdot 5$ y dividir los exponentes pares entre $2$, se obtiene $\\sqrt{9} \\cdot \\sqrt{x^6} \\cdot \\sqrt{y^2} \\cdot \\sqrt{5} = 3x^3y\\sqrt{5}$.",
+    "Incorrecta: se obtiene al restar $2$ al exponente de $x$ ($6 - 2 = 4$) en lugar de dividirlo entre $2$.",
+    "Incorrecta: proviene de intercambiar los factores dentro y fuera del radical al descomponer $45$.",
+    "Incorrecta: resulta de sacar el factor $9$ de la raíz sin extraerle su raíz cuadrada ($\\sqrt{9} = 3$)."
+  ],
+  "solution": "Factorizamos $45$ buscando el mayor cuadrado perfecto que lo divide ($45 = 9 \\cdot 5$) y separamos cada factor del radical:\n\n$$\\sqrt{45x^6y^2} = \\sqrt{9 \\cdot 5 \\cdot x^6 \\cdot y^2} = \\sqrt{9} \\cdot \\sqrt{x^6} \\cdot \\sqrt{y^2} \\cdot \\sqrt{5}$$\n\nComo $x > 0$ y $y > 0$, tenemos $\\sqrt{x^6} = x^{6/2} = x^3$ y $\\sqrt{y^2} = y$. Así:\n\n$$\\sqrt{45x^6y^2} = 3x^3y\\sqrt{5}$$",
+  "hint": "Descompón $45$ como producto de un cuadrado perfecto por otro número y recuerda que al sacar una potencia de una raíz cuadrada su exponente se divide entre $2$.",
+  "check": {
+    "answer": "3*x**3*y*sqrt(5)",
+    "options": [
+      "3*x**3*y*sqrt(5)",
+      "3*x**4*y*sqrt(5)",
+      "5*x**3*y*sqrt(3)",
+      "9*x**3*y*sqrt(5)"
+    ]
+  }
+}

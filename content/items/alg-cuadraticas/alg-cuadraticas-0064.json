@@ -1,0 +1,43 @@
+{
+  "id": "alg-cuadraticas-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el mayor valor de $x$ que satisface la ecuación $x^2 - 7x = 32 - 3x$?",
+  "options": [
+    "$-8$",
+    "$-4$",
+    "$4$",
+    "$8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Proviene de un error de signo al despejar el factor $(x - 8) = 0$.",
+    "Es una solución de la ecuación, pero es la menor de las dos y se pide el mayor valor.",
+    "Proviene de un error de signo al despejar el factor $(x + 4) = 0$ como $x = 4$.",
+    "Correcta. Al pasar todos los términos al lado izquierdo queda $x^2 - 4x - 32 = 0$, que se factoriza como $(x - 8)(x + 4) = 0$; las soluciones son $8$ y $-4$, y la mayor es $8$."
+  ],
+  "solution": "Reunimos todos los términos en el primer miembro:\n\n$$x^2 - 7x + 3x - 32 = 0$$\n$$x^2 - 4x - 32 = 0$$\n\nFactorizamos buscando dos números cuyo producto sea $-32$ y cuya suma sea $-4$; son $-8$ y $4$:\n\n$$(x - 8)(x + 4) = 0$$\n\nLas soluciones son $x = 8$ y $x = -4$. El mayor valor de $x$ es $8$.",
+  "hint": "Pasa todos los términos al mismo lado para igualar a cero y luego factoriza el trinomio resultante.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-8",
+      "-4",
+      "4",
+      "8"
+    ]
+  }
+}

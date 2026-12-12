@@ -1,0 +1,31 @@
+{
+  "id": "alg-funciones-0043",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El dominio de la función $f(x) = \\sqrt{2x - 9}$ es el intervalo $[k, \\infty)$. ¿Cuál es el valor de $k$?",
+  "answer": "9/2",
+  "accept": [
+    "4.5",
+    "18/4",
+    "27/6",
+    "36/8"
+  ],
+  "solution": "Para que la raíz cuadrada represente un número real, la expresión dentro del radical debe ser mayor o igual que cero:\n\n$$2x - 9 \\ge 0$$\n\nDespejamos $x$:\n\n$$2x \\ge 9 \\implies x \\ge \\frac{9}{2}$$\n\nAsí, el dominio de $f$ es $\\left[\\frac{9}{2}, \\infty\\right)$, por lo que el valor de $k$ es $\\frac{9}{2}$ (o $4.5$).",
+  "hint": "En los números reales, el radicando de una raíz cuadrada no puede ser negativo.",
+  "check": {
+    "answer": "Rational(9, 2)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "En un triángulo $PQR$, los ángulos interiores en $P$ y $Q$ miden $(2x + 12)^\\circ$ y $(x + 24)^\\circ$, respectivamente. Si el ángulo exterior en el vértice $R$ mide $126^\\circ$, ¿cuál es el valor de $x$?",
+  "options": [
+    "$6$",
+    "$30$",
+    "$48$",
+    "$54$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Tratar el ángulo exterior de $126^\\circ$ como si fuera el ángulo interior en $R$ y resolver $(2x + 12) + (x + 24) + 126 = 180$, lo que da $x = 6$.",
+    "Correcta. Un ángulo exterior de un triángulo es igual a la suma de los dos ángulos interiores no adyacentes: $(2x + 12) + (x + 24) = 126$, de donde $3x = 90$ y $x = 30$.",
+    "Igualar la suma de los ángulos en $P$ y $Q$ a $180^\\circ$ ($3x + 36 = 180$), omitiendo el ángulo interior en $R$.",
+    "Sumar $36$ a $126$ en lugar de restarlo al despejar ($3x = 126 + 36 = 162$), obteniendo $x = 54$."
+  ],
+  "solution": "Por el teorema del ángulo exterior, la medida del ángulo exterior en $R$ es igual a la suma de los dos ángulos interiores no adyacentes ($\\angle P$ y $\\angle Q$):\n\n$$(2x + 12) + (x + 24) = 126$$\n$$3x + 36 = 126$$\n$$3x = 126 - 36 = 90$$\n$$x = \\frac{90}{3} = 30$$\n\n(También se puede hallar el ángulo interior en $R$: $180^\\circ - 126^\\circ = 54^\\circ$, y plantear $3x + 36 + 54 = 180$, que lleva al mismo resultado).\n\nEl valor de $x$ es **$30$**.",
+  "hint": "Un ángulo exterior de un triángulo es suplementario con su ángulo interior adyacente y es igual a la suma de los otros dos ángulos interiores.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "6",
+      "30",
+      "48",
+      "54"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0046",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una banda juvenil de Veracruz grabará un disco corto con $4$ canciones distintas. ¿De cuántas maneras diferentes se puede elegir el orden en que aparecerán las $4$ canciones en el disco?",
+  "options": [
+    "$10$",
+    "$12$",
+    "$16$",
+    "$24$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se obtiene al sumar $4 + 3 + 2 + 1 = 10$ en lugar de multiplicar las opciones disponibles para cada pista.",
+    "Incorrecta. Resulta de multiplicar solo $4 \\times 3 = 12$, olvidando que después de elegir las dos primeras canciones todavía quedan $2$ maneras de ordenar las restantes.",
+    "Incorrecta. Proviene de multiplicar $4 \\times 4 = 16$, en lugar de disminuir en uno las opciones disponibles después de cada elección.",
+    "Correcta. Para la primera pista hay $4$ opciones, para la segunda $3$, para la tercera $2$ y para la cuarta $1$; en total existen $4! = 4 \\times 3 \\times 2 \\times 1 = 24$ órdenes distintos."
+  ],
+  "solution": "Como todas las canciones son distintas y ninguna se repite, contamos las opciones para cada lugar del disco:\n\n- Primer lugar: $4$ canciones posibles.\n- Segundo lugar: $3$ canciones restantes.\n- Tercer lugar: $2$ canciones restantes.\n- Cuarto lugar: $1$ canción restante.\n\nPor el principio multiplicativo:\n$$4! = 4 \\times 3 \\times 2 \\times 1 = 24$$",
+  "hint": "Cuenta cuántas canciones puedes poner en el primer lugar, cuántas quedan para el segundo y así sucesivamente hasta completar los cuatro lugares.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "10",
+      "12",
+      "16",
+      "24"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ari-fracciones-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "El medidor de gasolina de una camioneta marca $\\frac{1}{3}$ de tanque. Después de cargar $30$ litros, el medidor marca $\\frac{3}{4}$ de tanque. ¿Cuál es la capacidad total, en litros, del tanque de la camioneta?",
+  "options": [
+    "$40$",
+    "$54$",
+    "$72$",
+    "$90$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: se supuso que los $30$ litros equivalen a $\\frac{3}{4}$ del tanque ($30 \\div \\frac{3}{4} = 40$), ignorando que ya tenía $\\frac{1}{3}$.",
+    "Incorrecto: corresponde a los litros que hay en el tanque después de cargar ($\\frac{3}{4}$ de $72 = 54$), no a la capacidad total.",
+    "Correcto: los $30$ litros representan la diferencia $\\frac{3}{4} - \\frac{1}{3} = \\frac{5}{12}$ del tanque; por tanto, la capacidad total es $30 \\div \\frac{5}{12} = 72$ litros.",
+    "Incorrecto: se asumió que los $30$ litros representan $\\frac{1}{3}$ del tanque ($30 \\times 3 = 90$)."
+  ],
+  "solution": "Primero se calcula qué fracción del tanque corresponde a los $30$ litros cargados:\n\n$$\\frac{3}{4} - \\frac{1}{3} = \\frac{9}{12} - \\frac{4}{12} = \\frac{5}{12}$$\n\nSi $\\frac{5}{12}$ del tanque equivalen a $30$ litros, entonces $\\frac{1}{12}$ del tanque equivale a:\n\n$$30 \\div 5 = 6\\text{ litros}$$\n\nPor lo tanto, la capacidad total ($\\frac{12}{12}$) es:\n\n$$6 \\times 12 = 72\\text{ litros}$$",
+  "hint": "Resta las dos fracciones para saber qué parte del tanque representan exactamente los $30$ litros cargados.",
+  "check": {
+    "answer": "72",
+    "options": [
+      "40",
+      "54",
+      "72",
+      "90"
+    ]
+  }
+}

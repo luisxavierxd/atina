@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un estante de cocina hay $4$ frascos de especias distintos (canela, clavo, comino y orégano) que se colocarán en fila de izquierda a derecha. ¿De cuántas maneras distintas pueden ordenarse los $4$ frascos?",
+  "options": [
+    "$10$",
+    "$16$",
+    "$24$",
+    "$256$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al sumar $4 + 3 + 2 + 1 = 10$ en lugar de multiplicar las opciones de cada lugar.",
+    "Se obtiene al calcular $4 \\times 4 = 16$ en vez de usar el factorial $4!$.",
+    "Correcta: el número de ordenaciones de $4$ objetos distintos es $4! = 4 \\times 3 \\times 2 \\times 1 = 24$.",
+    "Se obtiene al calcular $4^4 = 256$, como si un mismo frasco pudiera colocarse repetido en varias posiciones."
+  ],
+  "solution": "Al colocar los $4$ frascos uno tras otro sin repetir ninguno:\n\n- Para el primer lugar hay $4$ opciones.\n- Para el segundo lugar quedan $3$ opciones.\n- Para el tercer lugar quedan $2$ opciones.\n- Para el último lugar queda $1$ opción.\n\nEl número total de ordenaciones es:\n$$4! = 4 \\times 3 \\times 2 \\times 1 = 24$$",
+  "hint": "Cuenta cuántas opciones quedan disponibles para cada posición a medida que vas colocando los frascos en la fila.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "10",
+      "16",
+      "24",
+      "256"
+    ]
+  }
+}

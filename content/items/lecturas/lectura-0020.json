@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc"
+    "batch": "2026-12-12-sue0-cc",
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "llm: q1: nota: Falta preposición y cita en el enunciado: dice «la expresión línea 5» en lugar de «la expresión de la línea 5» o «la expresión «mis huéspedes» (línea 5)». | llm: q4: nota: Falta artículo y cita en el enunciado: «En línea 13» debería ser «En la línea 13» y conviene citar «sólo estaba cansado de cargar con todo»."
   },
   "passageId": "lectura-0020",
   "questions": [

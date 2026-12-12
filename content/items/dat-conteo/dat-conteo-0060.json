@@ -1,0 +1,44 @@
+{
+  "id": "dat-conteo-0060",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: Con el anfitrión fijo en el primer turno quedan 5! = 120 órdenes. El distractor 720 es el total sin restricción."
+  },
+  "stem": "En un festival escolar de música en Pachuca se presentarán $6$ solistas, uno tras otro. Si el solista anfitrión debe abrir el evento en el primer turno, ¿de cuántas maneras distintas puede organizarse el orden de presentación de los $6$ participantes?",
+  "options": [
+    "$15$",
+    "$24$",
+    "$120$",
+    "$720$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado surge de sumar $5 + 4 + 3 + 2 + 1 = 15$ en lugar de multiplicar las opciones de los turnos restantes.",
+    "Este resultado corresponde a calcular $4! = 24$, descontando un participante de más al fijar el primer turno.",
+    "Correcto. Con el primer turno fijo para el anfitrión, los $5$ solistas restantes pueden ordenarse de $5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$ maneras.",
+    "Este resultado se obtiene al calcular $6! = 720$, ordenando a los $6$ participantes sin respetar que el anfitrión debe presentarse primero."
+  ],
+  "solution": "El primer turno ya está asignado al solista anfitrión ($1$ opción).\n\nLos $5$ solistas restantes pueden acomodarse en cualquier orden en los turnos $2, 3, 4, 5$ y $6$:\n$$1 \\times 5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$$\n\nPor lo tanto, hay $120$ órdenes distintos de presentación.",
+  "hint": "Como el primer lugar ya está decidido, solo necesitas contar de cuántas formas se ordenan los participantes restantes.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "15",
+      "24",
+      "120",
+      "720"
+    ]
+  }
+}

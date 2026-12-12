@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0052",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál de las siguientes desigualdades representa la solución de $x + 5 \\ge 12$?",
+  "options": [
+    "$x \\le 7$",
+    "$x \\le 17$",
+    "$x \\ge 7$",
+    "$x \\ge 17$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Aunque se restó $5$ correctamente, se invirtió el sentido de la desigualdad sin necesidad.",
+    "Incorrecta. Se sumó $5$ a $12$ en lugar de restarlo y además se invirtió el sentido de la desigualdad.",
+    "Correcta. Al restar $5$ en ambos lados se mantiene el sentido de la desigualdad y se obtiene $x \\ge 12 - 5$, es decir, $x \\ge 7$.",
+    "Incorrecta. Se sumó $5$ a $12$ en lugar de restarlo: $12 + 5 = 17$."
+  ],
+  "solution": "Restamos $5$ en ambos lados de la inecuación $x + 5 \\ge 12$:\n\n$$x \\ge 12 - 5$$\n$$x \\ge 7$$\n\nAl sumar o restar una misma cantidad en ambos lados, el sentido de la desigualdad no cambia.",
+  "hint": "Resta $5$ en ambos lados de la desigualdad; recuerda que restar un número no cambia el sentido del signo.",
+  "check": {
+    "answer": "x >= 7",
+    "options": [
+      "x <= 7",
+      "x <= 17",
+      "x >= 7",
+      "x >= 17"
+    ]
+  }
+}

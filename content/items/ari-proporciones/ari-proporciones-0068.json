@@ -1,0 +1,43 @@
+{
+  "id": "ari-proporciones-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Debido a una sequía, el precio por kilogramo de frijol aumentó un $25\\%$. Si una familia destina exactamente el mismo presupuesto mensual para comprar frijol, ¿en qué porcentaje disminuye la cantidad de kilogramos que puede adquirir?",
+  "options": [
+    "$20\\%$",
+    "$25\\%$",
+    "$75\\%$",
+    "$80\\%$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Si el precio pasa a ser $\\frac{5}{4}$ del original, con el mismo presupuesto se compra $\\frac{4}{5} = 80\\%$ de la cantidad inicial, lo que representa una disminución del $20\\%$.",
+    "Incorrecta. Supone erróneamente que un aumento del $25\\%$ en el precio provoca una reducción del mismo porcentaje en la cantidad comprada.",
+    "Incorrecta. Resta $100\\% - 25\\% = 75\\%$ y toma ese valor como el porcentaje de disminución.",
+    "Incorrecta. Calcula correctamente que ahora se adquiere el $80\\%$ de la cantidad original, pero confunde ese porcentaje con la disminución ($100\\% - 80\\% = 20\\%$)."
+  ],
+  "solution": "Sea $P$ el precio inicial por kilogramo y $Q$ la cantidad inicial que compra la familia, de modo que el presupuesto fijo es $G = P \\cdot Q$.\n\nAl aumentar el precio un $25\\%$, el nuevo precio es:\n\n$$P' = 1.25\\,P = \\frac{5}{4}P$$\n\nPara mantener el mismo presupuesto ($P' \\cdot Q' = P \\cdot Q$), la nueva cantidad $Q'$ debe cumplir:\n\n$$\\frac{5}{4}P \\cdot Q' = P \\cdot Q \\implies Q' = \\frac{4}{5}Q = 0.80\\,Q$$\n\nEsto significa que la familia compra ahora el $80\\%$ de la cantidad anterior, por lo que la disminución porcentual es:\n\n$$100\\% - 80\\% = 20\\%$$\n\n*(Comprobación con valores concretos: con $\\$100$ a $\\$20/\\text{kg}$ se compran $5\\text{ kg}$; si el precio sube $25\\%$ a $\\$25/\\text{kg}$, se compran $4\\text{ kg}$, es decir, $1\\text{ kg}$ menos de $5\\text{ kg}$, que es el $20\\%$.)*",
+  "hint": "Prueba con un ejemplo concreto, como un presupuesto de $\\$100$ y un precio inicial de $\\$20$ por kilogramo, y compara cuántos kilogramos se compran antes y después.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "25",
+      "75",
+      "80"
+    ]
+  }
+}

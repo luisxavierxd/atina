@@ -1,0 +1,43 @@
+{
+  "id": "ari-potencias-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Una caja de madera con forma de cubo, usada para enviar artesanías desde Oaxaca, tiene un volumen de $343\\text{ cm}^3$. ¿Cuál es el área, en $\\text{cm}^2$, de una de sus caras?",
+  "options": [
+    "$7$",
+    "$21$",
+    "$28$",
+    "$49$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde únicamente a la longitud de la arista del cubo ($\\sqrt[3]{343} = 7\\text{ cm}$), sin calcular el área de una cara.",
+    "Incorrecta: resulta de multiplicar la arista por $3$ ($7 \\cdot 3 = 21$) en lugar de elevarla al cuadrado.",
+    "Incorrecta: corresponde al perímetro de una cara cuadrada ($4 \\cdot 7 = 28\\text{ cm}$) en vez de su área.",
+    "Correcta: la arista del cubo mide $\\sqrt[3]{343} = 7\\text{ cm}$, así que cada cara cuadrada tiene un área de $7^2 = 49\\text{ cm}^2$."
+  ],
+  "solution": "Sea $a$ la longitud de cada arista del cubo. El volumen está dado por $V = a^3$, entonces:\n\n$$a^3 = 343 \\implies a = \\sqrt[3]{343} = 7\\text{ cm}$$\n\nCada cara del cubo es un cuadrado de lado $a = 7\\text{ cm}$, por lo que su área es:\n\n$$A = a^2 = 7^2 = 49\\text{ cm}^2$$",
+  "hint": "Primero obtén la medida de la arista del cubo extrayendo la raíz cúbica del volumen; luego calcula el área de una cara cuadrada.",
+  "check": {
+    "answer": "49",
+    "options": [
+      "7",
+      "21",
+      "28",
+      "49"
+    ]
+  }
+}

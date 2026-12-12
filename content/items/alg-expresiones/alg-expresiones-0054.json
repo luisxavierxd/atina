@@ -1,0 +1,43 @@
+{
+  "id": "alg-expresiones-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar y simplificar el producto $(3a - 2)(a + 5)$?",
+  "options": [
+    "$3a^2 - 10$",
+    "$3a^2 + 17a - 10$",
+    "$3a^2 + 13a + 10$",
+    "$3a^2 + 13a - 10$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Solo se multiplicaron los primeros términos y los últimos términos entre sí, omitiendo los productos cruzados.",
+    "Incorrecta. Al reducir el término lineal se sumó $15a + 2a$ en lugar de restar $2a$ por el signo negativo del $-2$.",
+    "Incorrecta. Se aplicó de forma errónea la ley de signos en $(-2)(5)$ al escribir $+10$ en lugar de $-10$.",
+    "Correcta. Al aplicar la propiedad distributiva resulta $3a^2 + 15a - 2a - 10 = 3a^2 + 13a - 10$."
+  ],
+  "solution": "Aplicamos la propiedad distributiva multiplicando cada término del primer binomio por cada término del segundo:\n\n$$(3a - 2)(a + 5) = 3a(a) + 3a(5) - 2(a) - 2(5)$$\n$$= 3a^2 + 15a - 2a - 10$$\n\nReducimos los términos semejantes ($15a - 2a = 13a$):\n\n$$3a^2 + 13a - 10$$",
+  "hint": "Multiplica cada término del primer binomio por los dos términos del segundo y luego combina los términos semejantes en $a$.",
+  "check": {
+    "answer": "3*a**2 + 13*a - 10",
+    "options": [
+      "3*a**2 - 10",
+      "3*a**2 + 17*a - 10",
+      "3*a**2 + 13*a + 10",
+      "3*a**2 + 13*a - 10"
+    ]
+  }
+}

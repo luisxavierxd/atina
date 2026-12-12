@@ -1,0 +1,43 @@
+{
+  "id": "dat-estadistica-0057",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un estacionamiento público de Chihuahua se registró durante una hora el número de pasajeros (incluyendo al conductor) en cada automóvil que ingresó:\n\n| Pasajeros por automóvil | Cantidad de automóviles |\n| :---: | :---: |\n| $1$ | $5$ |\n| $2$ | $4$ |\n| $3$ | $3$ |\n| $4$ | $2$ |\n| $5$ | $1$ |\n\n¿Cuál es la mediana del número de pasajeros por automóvil?",
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $1$ es la moda (el valor con mayor cantidad de automóviles), no la mediana.",
+    "Correcta: hay $15$ automóviles en total, por lo que la mediana ocupa la posición $8$; al acumular frecuencias ($5$ con $1$ pasajero y $4$ más con $2$ pasajeros), el octavo dato es $2$.",
+    "Incorrecta: $3$ es el valor central de la primera columna ($1, 2, 3, 4, 5$) sin tomar en cuenta las frecuencias.",
+    "Incorrecta: $4$ es la cantidad de automóviles en el renglón donde cae la mediana, en lugar del número de pasajeros."
+  ],
+  "solution": "1. Sumamos las frecuencias para obtener el total de automóviles:\n$$5 + 4 + 3 + 2 + 1 = 15$$\n\n2. Como hay $15$ datos, la mediana corresponde al dato en la posición:\n$$\\frac{15 + 1}{2} = 8$$\n\n3. Acumulamos las frecuencias desde el valor menor:\n- Con $1$ pasajero hay $5$ automóviles (posiciones $1$ a $5$).\n- Con $2$ pasajeros hay $4$ automóviles más, llegando a $5 + 4 = 9$ (posiciones $6$ a $9$).\n\nComo la posición $8$ está entre la $6$ y la $9$, la mediana es $2$ pasajeros.",
+  "hint": "Calcula primero el total de automóviles, determina qué posición ocupa el dato central y usa las frecuencias acumuladas para ubicarlo.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  }
+}

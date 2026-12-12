@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0058",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Al dividir un número entero positivo $n$ entre $12$, el cociente es $7$ y el residuo es $5$. ¿Cuál es el residuo al dividir $n$ entre $9$?",
+  "options": [
+    "$3$",
+    "$7$",
+    "$8$",
+    "$9$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado se obtiene al olvidar sumar el residuo inicial ($n = 12 \\times 7 = 84$); al dividir $84$ entre $9$ el residuo es $3$.",
+    "Este resultado proviene de restar el residuo en lugar de sumarlo ($n = 12 \\times 7 - 5 = 79$); al dividir $79$ entre $9$ el residuo es $7$.",
+    "Correcta. Se reconstruye $n = 12 \\times 7 + 5 = 89$, y como $89 = 9 \\times 9 + 8$, el residuo es $8$.",
+    "Este valor corresponde al cociente de dividir $89$ entre $9$, no al residuo."
+  ],
+  "solution": "Por el algoritmo de la división, un número es igual al divisor por el cociente más el residuo:\n\n$$n = 12 \\times 7 + 5 = 84 + 5 = 89$$\n\nAhora dividimos $89$ entre $9$. El mayor múltiplo de $9$ que no excede a $89$ es $9 \\times 9 = 81$, por lo que:\n\n$$89 = 9 \\times 9 + 8$$\n\nEl residuo al dividir $n$ entre $9$ es $8$.",
+  "hint": "Usa la relación $\\text{dividendo} = \\text{divisor} \\times \\text{cociente} + \\text{residuo}$ para encontrar primero el valor de $n$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "3",
+      "7",
+      "8",
+      "9"
+    ]
+  }
+}

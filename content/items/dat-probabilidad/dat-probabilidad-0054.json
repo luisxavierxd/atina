@@ -1,0 +1,43 @@
+{
+  "id": "dat-probabilidad-0054",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un vivero de Morelos se siembran una semilla de chile y una semilla de jitomate que germinan de manera independiente. La probabilidad de que germine la semilla de chile es $p$, y la probabilidad de que germine la semilla de jitomate es $3p$. Si la probabilidad de que al menos una de las dos semillas germine es de $\\frac{17}{25}$, ¿cuál es la probabilidad de que ambas germinen?",
+  "options": [
+    "$\\frac{1}{25}$",
+    "$\\frac{3}{25}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{8}{25}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de calcular $p^2 = \\left(\\frac{1}{5}\\right)^2$, olvidando que la probabilidad de la segunda semilla es $3p$.",
+    "Correcta. Al resolver $(1-p)(1-3p) = \\frac{8}{25}$ se obtiene $p = \\frac{1}{5}$, por lo que la probabilidad de que ambas germinen es $\\frac{1}{5} \\cdot \\frac{3}{5} = \\frac{3}{25}$.",
+    "Corresponde únicamente al valor de $p$ (que germine la semilla de chile), sin calcular el producto $p \\cdot 3p$.",
+    "Corresponde al evento complementario: la probabilidad de que ninguna de las dos semillas germine ($1 - \\frac{17}{25} = \\frac{8}{25}$)."
+  ],
+  "solution": "El complemento de «al menos una germine» es «ninguna germine», cuya probabilidad es:\n$$P(\\text{ninguna}) = 1 - \\frac{17}{25} = \\frac{8}{25}$$\nComo germinan de manera independiente:\n$$(1 - p)(1 - 3p) = \\frac{8}{25}$$\nDesarrollamos y multiplicamos por $25$:\n$$1 - 4p + 3p^2 = \\frac{8}{25} \\implies 75p^2 - 100p + 17 = 0$$\nAplicamos la fórmula general:\n$$p = \\frac{100 \\pm \\sqrt{100^2 - 4(75)(17)}}{150} = \\frac{100 \\pm \\sqrt{10000 - 5100}}{150} = \\frac{100 \\pm \\sqrt{4900}}{150} = \\frac{100 \\pm 70}{150}$$\nEsto da $p_1 = \\frac{30}{150} = \\frac{1}{5}$ y $p_2 = \\frac{170}{150} = \\frac{17}{15}$. Como $p$ y $3p$ son probabilidades, deben cumplir $0 \\le 3p \\le 1$, por lo que descartamos $\\frac{17}{15}$ y nos quedamos con $p = \\frac{1}{5}$ (y $3p = \\frac{3}{5}$).\n\nFinalmente, la probabilidad de que ambas germinen es:\n$$P(\\text{ambas}) = p \\cdot 3p = \\frac{1}{5} \\cdot \\frac{3}{5} = \\frac{3}{25}$$",
+  "hint": "Usa el evento complementario («ninguna germine») para plantear una ecuación cuadrática en $p$, elige la solución válida como probabilidad y luego calcula $p \\cdot 3p$.",
+  "check": {
+    "answer": "Rational(3,25)",
+    "options": [
+      "Rational(1,25)",
+      "Rational(3,25)",
+      "Rational(1,5)",
+      "Rational(8,25)"
+    ]
+  }
+}

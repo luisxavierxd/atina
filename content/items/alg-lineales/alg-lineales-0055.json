@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0055",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un mercado de Morelia, Sofía compró $4$ kilogramos de manzanas y $2$ kilogramos de peras. Cada kilogramo de peras cuesta $12$ pesos más que cada kilogramo de manzanas. Si pagó $252$ pesos en total, ¿cuántos pesos cuesta un kilogramo de manzanas?",
+  "options": [
+    "$34$",
+    "$38$",
+    "$40$",
+    "$50$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de intercambiar los precios y plantear $4(x + 12) + 2x = 252$, lo que da $6x = 204$ y $x = 34$.",
+    "Correcta. Al plantear $4x + 2(x + 12) = 252$ se obtiene $6x + 24 = 252$, de donde $6x = 228$ y $x = 38$.",
+    "Incorrecta. Se olvidó multiplicar el $12$ por $2$ al desarrollar el paréntesis, planteando $4x + 2x + 12 = 252$, lo que da $x = 40$.",
+    "Incorrecta. Corresponde al precio de un kilogramo de peras ($38 + 12 = 50$), no al de manzanas."
+  ],
+  "solution": "Sea $x$ el precio en pesos de un kilogramo de manzanas. Entonces un kilogramo de peras cuesta $x + 12$ pesos.\n\nEl costo total de la compra es:\n\n$$4x + 2(x + 12) = 252$$\n\nDesarrollamos el paréntesis y reducimos términos semejantes:\n\n$$4x + 2x + 24 = 252$$\n$$6x + 24 = 252$$\n$$6x = 252 - 24$$\n$$6x = 228$$\n$$x = \\frac{228}{6} = 38$$\n\nUn kilogramo de manzanas cuesta $38$ pesos. Comprobación: $4(38) + 2(50) = 152 + 100 = 252$.",
+  "hint": "Llama $x$ al precio del kilogramo de manzanas, expresa el precio del kilogramo de peras como $x + 12$ y suma el costo de los $4$ kg de manzanas más los $2$ kg de peras.",
+  "check": {
+    "answer": "38",
+    "options": [
+      "34",
+      "38",
+      "40",
+      "50"
+    ]
+  }
+}

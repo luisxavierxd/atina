@@ -1,0 +1,43 @@
+{
+  "id": "alg-lineales-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es el valor de $x$ que satisface la ecuación $-4x = 28$?",
+  "options": [
+    "$-7$",
+    "$7$",
+    "$24$",
+    "$32$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Al dividir ambos lados entre $-4$ se obtiene $x = \\frac{28}{-4} = -7$.",
+    "Resulta de dividir $28$ entre $4$ y olvidar el signo negativo del coeficiente $-4$.",
+    "Resulta de restar $4$ a $28$ en lugar de dividir entre $-4$.",
+    "Resulta de pasar $-4$ sumando al lado derecho ($28 + 4 = 32$), tratando una multiplicación como resta."
+  ],
+  "solution": "Dividimos ambos lados de la ecuación entre $-4$:\n\n$$\\frac{-4x}{-4} = \\frac{28}{-4}$$\n\n$$x = -7$$\n\nComprobación: $-4(-7) = 28$.",
+  "hint": "El número $-4$ multiplica a $x$; divide ambos lados entre $-4$ conservando su signo.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "7",
+      "24",
+      "32"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ari-enteros-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "¿Cuál es la suma de todos los divisores positivos del número $20$?",
+  "options": [
+    "$21$",
+    "$22$",
+    "$41$",
+    "$42$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se obtiene al sumar solo los divisores intermedios ($2 + 4 + 5 + 10 = 21$), omitiendo al $1$ y al propio $20$.",
+    "Incorrecta: se obtiene al olvidar incluir al propio número $20$ como divisor ($1 + 2 + 4 + 5 + 10 = 22$).",
+    "Incorrecta: se obtiene al olvidar incluir al $1$ como divisor ($2 + 4 + 5 + 10 + 20 = 41$).",
+    "Correcta: los divisores positivos de $20$ son $1, 2, 4, 5, 10$ y $20$, cuya suma es $1 + 2 + 4 + 5 + 10 + 20 = 42$."
+  ],
+  "solution": "Listamos todos los divisores positivos de $20$ formando parejas cuyo producto sea $20$:\n\n- $1 \\times 20 = 20$\n- $2 \\times 10 = 20$\n- $4 \\times 5 = 20$\n\nLos divisores positivos de $20$ son $1, 2, 4, 5, 10$ y $20$. Al sumarlos obtenemos:\n\n$$1 + 2 + 4 + 5 + 10 + 20 = 42$$",
+  "hint": "Encuentra todas las parejas de enteros positivos que multiplicados den $20$, sin olvidar el $1$ ni el propio $20$, y luego súmalos.",
+  "check": {
+    "answer": "42",
+    "options": [
+      "21",
+      "22",
+      "41",
+      "42"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dat-conteo-0043",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Para ingresar a una biblioteca digital, cada usuario crea una clave de $3$ letras usando únicamente las vocales $\\{A, E, I, O, U\\}$, pudiendo repetir letras. ¿Cuántas claves distintas contienen al menos una letra $A$?",
+  "options": [
+    "$25$",
+    "$48$",
+    "$61$",
+    "$75$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al fijar la letra $A$ únicamente en la primera posición ($1 \\times 5 \\times 5 = 25$).",
+    "Se obtiene al contar solo las claves que tienen exactamente una $A$ ($3 \\times 4 \\times 4 = 48$), omitiendo las que tienen dos o tres letras $A$.",
+    "Correcta: del total de $5^3 = 125$ claves posibles se restan las $4^3 = 64$ claves que no tienen ninguna $A$, lo que da $125 - 64 = 61$.",
+    "Se obtiene al elegir una posición para la $A$ y rellenar las otras dos con cualquiera de las $5$ vocales ($3 \\times 5^2 = 75$), lo que cuenta varias veces las claves con dos o tres letras $A$."
+  ],
+  "solution": "Usamos el conteo por complemento:\n\n1. Total de claves de $3$ letras con las $5$ vocales (permitiendo repetición):\n$$5 \\times 5 \\times 5 = 5^3 = 125$$\n\n2. Claves que **no** contienen la letra $A$ (usando solo $\\{E, I, O, U\\}$, es decir, $4$ vocales):\n$$4 \\times 4 \\times 4 = 4^3 = 64$$\n\n3. Claves con al menos una letra $A$:\n$$125 - 64 = 61$$\n\n(Verificación por casos: exactamente una $A$ da $3 \\times 4^2 = 48$; exactamente dos $A$ da $3 \\times 4 = 12$; tres $A$ da $1$; suma: $48 + 12 + 1 = 61$.)",
+  "hint": "En lugar de separar en varios casos, calcula primero cuántas claves existen en total y réstale cuántas no tienen ninguna letra $A$.",
+  "check": {
+    "answer": "61",
+    "options": [
+      "25",
+      "48",
+      "61",
+      "75"
+    ]
+  }
+}

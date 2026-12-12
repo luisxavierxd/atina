@@ -1,0 +1,26 @@
+{
+  "id": "ari-enteros-0047",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "Un productor de Sinaloa cosechó $150$ mangos y quiere empacarlos en cajas con la misma cantidad de piezas, de modo que cada caja tenga más de $12$ y menos de $20$ mangos, y no sobre ninguno. ¿Cuántos mangos debe colocar en cada caja?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Para que no sobre ningún mango, la cantidad de mangos por caja debe ser un divisor positivo de $150$.\n\nFactorizamos $150 = 2 \\times 3 \\times 5^2$. Sus divisores positivos son:\n\n$$1, 2, 3, 5, 6, 10, 15, 25, 30, 50, 75, 150$$\n\nEl único divisor mayor que $12$ y menor que $20$ es $15$ (se forman $150 \\div 15 = 10$ cajas). Debe colocar $15$ mangos en cada caja.",
+  "hint": "Que no sobre ningún mango significa que la cantidad por caja divide exactamente a $150$. Busca los divisores de $150$ que estén entre $12$ y $20$.",
+  "check": {
+    "answer": "15"
+  }
+}

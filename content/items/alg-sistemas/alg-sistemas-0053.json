@@ -1,0 +1,43 @@
+{
+  "id": "alg-sistemas-0053",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$x = 2y - 5$\n$x + 3y = 25$\n\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este valor aparece por un error de signo al pasar $-5$ restando al lado derecho ($5y = 25 - 5 = 20 \\implies y = 4$).",
+    "Incorrecta. Este resultado proviene de omitir el término $-5$ al sustituir, resolviendo $5y = 25 \\implies y = 5$.",
+    "Correcta. Al sustituir $x = 2y - 5$ en la segunda ecuación resulta $5y - 5 = 25$, de modo que $5y = 30$ y $y = 6$.",
+    "Incorrecta. Este valor corresponde a $x$ ($x = 2(6) - 5 = 7$) en lugar del valor de $y$ que solicita el problema."
+  ],
+  "solution": "Sustituimos $x = 2y - 5$ en la segunda ecuación:\n\n$(2y - 5) + 3y = 25$\n\nReducimos términos semejantes:\n\n$5y - 5 = 25$\n\nSumamos $5$ a ambos lados:\n\n$5y = 30$\n\nDividimos entre $5$:\n\n$y = 6$\n\nComprobación: $x = 2(6) - 5 = 7$, y $7 + 3(6) = 7 + 18 = 25$.",
+  "hint": "Como $x$ ya está despejada en la primera ecuación, sustituye esa expresión en la segunda ecuación para obtener una sola incógnita.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

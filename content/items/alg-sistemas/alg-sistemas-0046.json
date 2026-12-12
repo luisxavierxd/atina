@@ -1,0 +1,26 @@
+{
+  "id": "alg-sistemas-0046",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-medium"
+  },
+  "stem": "En un examen de $40$ preguntas, se otorgan $4$ puntos por cada respuesta correcta y se restan $2$ puntos por cada respuesta incorrecta. Si Sofía contestó todas las preguntas y obtuvo $106$ puntos en total, ¿cuántas preguntas contestó correctamente?",
+  "answer": "31",
+  "accept": [],
+  "solution": "Sea $c$ el número de respuestas correctas e $i$ el de respuestas incorrectas. Planteamos el sistema:\n\n$c + i = 40$\n$4c - 2i = 106$\n\nMultiplicamos la primera ecuación por $2$:\n\n$2c + 2i = 80$\n\nSumamos esta ecuación con la segunda para eliminar $i$:\n\n$(2c + 2i) + (4c - 2i) = 80 + 106$\n$6c = 186$\n$c = 31$\n\nSofía contestó correctamente $31$ preguntas.",
+  "hint": "Usa una ecuación para el total de preguntas ($c + i = 40$) y otra para el puntaje total considerando los puntos que se suman y los que se restan.",
+  "check": {
+    "answer": "31"
+  }
+}

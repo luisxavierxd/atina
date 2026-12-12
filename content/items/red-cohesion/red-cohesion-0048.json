@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0048",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-at5a"
+  },
+  "stem": "¿Cuál es el orden lógico de los siguientes enunciados para conformar un párrafo cohesionado?\n1. Esta diferencia térmica se debe, en gran parte, a que el asfalto y el concreto absorben la radiación solar durante el día y la liberan lentamente por la noche.\n2. En muchas metrópolis, la temperatura del centro suele ser varios grados más alta que la de las zonas rurales cercanas.\n3. Como respuesta a este problema, diversas ciudades han impulsado la creación de azoteas verdes y corredores arbolados.\n4. Dichas estrategias vegetales no solo refrescan el aire mediante la sombra y la evaporación, sino que también reducen el consumo eléctrico en climatización.",
+  "options": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 4, 1",
+    "2, 3, 1, 4"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Presenta el fenómeno (2), explica su causa retomando «Esta diferencia térmica» (1), expone la solución ante «este problema» (3) y detalla los beneficios de «Dichas estrategias vegetales» (4).",
+    "Empieza con «Esta diferencia térmica» sin haber mencionado previamente a qué diferencia de temperatura se refiere.",
+    "Ubica la explicación de la causa (1) después de las soluciones y sus beneficios (3 y 4), desconectando «Esta diferencia térmica» de su antecedente inmediato.",
+    "Interrumpe el vínculo entre las «azoteas verdes y corredores arbolados» (3) y su referencia directa «Dichas estrategias vegetales» (4) al intercalar la causa (1)."
+  ],
+  "solution": "La progresión temática adecuada es fenómeno (2) -> causa (1) -> solución (3) -> beneficios de la solución (4), garantizada por las anáforas «Esta diferencia térmica» (remite a 2), «este problema» (remite a 2-1) y «Dichas estrategias vegetales» (remite a 3).",
+  "hint": "Rastrea las referencias internas: expresiones como «Esta diferencia térmica» y «Dichas estrategias vegetales» deben aparecer justo después de aquello que nombran."
+}
