@@ -7,10 +7,11 @@
 //                              [--model gemini-4-neon-high] [--reviewer claude-sonnet-5-5-medium]
 //                              [--concurrency 3] [--commit]
 import { execFileSync, spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { batchId, parseArgs } from './agy.mjs';
+import { acquire } from './lock.mjs';
 import { plan, status } from './plan.mjs';
 import { generateMath } from './generate.mjs';
 import { makeMc, makePassage, makeSegment, setRun } from './generate-lr.mjs';
@@ -24,19 +25,14 @@ const MODEL = args.model ?? 'gemini-4-neon-high';
 const REVIEWER = args.reviewer ?? 'claude-sonnet-5-5-medium';
 const CONC = Number(args.concurrency ?? 3);
 const RUNS = join(ROOT, '.runs');
-const LOCK = join(RUNS, 'daily.lock');
+mkdirSync(RUNS, { recursive: true });
 const log = (...a) => console.log(`[${new Date().toISOString().slice(11, 16)}]`, ...a);
 
-// --- Candado: nunca dos corridas a la vez (uno viejo de más de 6 h se considera abandonado).
-mkdirSync(RUNS, { recursive: true });
-if (existsSync(LOCK) && Date.now() - Number(readFileSync(LOCK, 'utf8')) < 6 * 3600_000) {
-  log('ya hay una corrida en curso; salgo');
+// --- Candado: nunca dos escrituras del banco a la vez (corrida diaria o ingesta).
+if (!(await acquire(0))) {
+  log('ya hay una corrida o ingesta en curso; salgo');
   process.exit(0);
 }
-writeFileSync(LOCK, String(Date.now()));
-const release = () => rmSync(LOCK, { force: true });
-process.on('exit', release);
-process.on('SIGINT', () => process.exit(130));
 
 /** % restante de la ventana de 5 h y de la semana para un grupo de modelos de `agy usage`. */
 function usage(group) {

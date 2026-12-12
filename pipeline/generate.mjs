@@ -53,6 +53,11 @@ export async function generateMath(skillId, type, bs, batch, model = DEFAULT_MOD
     .replaceAll('{{AVOID}}', avoidList(have.filter((it) => it.type === type)))
     .replaceAll('{{SHAPE}}', SHAPES[type]);
   const raw = await askJson(prompt, model, '[');
+  return saveMath(skillId, type, raw, { model, batch });
+}
+
+/** Guarda reactivos de Matemáticas (salida cruda de un modelo) con ids nuevos, en draft. */
+export function saveMath(skillId, type, raw, source) {
   const dir = join(ROOT, 'content/items', skillId);
   mkdirSync(dir, { recursive: true });
   // El número se calcula justo antes de escribir (sin await entre medio): seguro con tareas en paralelo.
@@ -67,7 +72,7 @@ export async function generateMath(skillId, type, bs, batch, model = DEFAULT_MOD
       skills: [{ id: skillId, w: 1 }],
       b: typeof r.b === 'number' ? Math.max(-3, Math.min(3, r.b)) : 0,
       status: 'draft',
-      source: { model, batch },
+      source,
       ...(type === 'mc'
         ? { stem: r.stem, options: r.options, answer: r.answer, explanations: r.explanations, solution: r.solution, hint: r.hint, check: r.check }
         : { stem: r.stem, answer: String(r.answer), accept: (r.accept ?? []).map(String), solution: r.solution, hint: r.hint, check: r.check }),

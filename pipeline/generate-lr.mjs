@@ -134,6 +134,17 @@ export async function makePassage(bTarget) {
     AVOID: usedTitles('passages'),
   });
   const r = await askJson(prompt, MODEL, '{');
+  return savePassage(r, { kind: literary ? 'literario' : 'no literario', paired, topic });
+}
+
+/**
+ * Guarda una lectura y su set (salida cruda de un modelo). Calcula los números de línea a partir
+ * de las citas literales. `fallback` da tipo, forma y tema si la salida no los trae.
+ */
+export function savePassage(r, fallback = {}, source = { model: MODEL, batch: BATCH }) {
+  const kind = r.passage.kind === 'literario' || r.passage.kind === 'no literario' ? r.passage.kind : fallback.kind ?? 'no literario';
+  const paired = typeof r.passage.paired === 'boolean' ? r.passage.paired : !!fallback.paired;
+  const topic = fallback.topic ?? 'humanidades';
   const problems = [];
   const parts = r.passage.parts.map((p) => ({ label: p.label, lines: p.lines.map(String) }));
   const questions = r.questions.map((q) => toQuestion(q, parts, problems));
@@ -145,13 +156,13 @@ export async function makePassage(bTarget) {
   mkdirSync(idir, { recursive: true });
   const num = String(nextNum(idir, 'lectura-')).padStart(4, '0');
   const id = `lectura-${num}`;
-  const meta = { id, title: r.passage.title, topic: TOPICS.includes(r.passage.topic) ? r.passage.topic : topic, kind: literary ? 'literario' : 'no literario', paired, notes: r.passage.notes ?? {}, source: { model: MODEL, batch: BATCH } };
+  const meta = { id, title: r.passage.title, topic: TOPICS.includes(r.passage.topic) ? r.passage.topic : topic, kind, paired, notes: r.passage.notes ?? {}, source };
   const body = parts.map((p) => (p.label ? `## ${p.label}\n${p.lines.join('\n')}` : p.lines.join('\n'))).join('\n\n');
   writeFileSync(join(pdir, `${id}.md`), yamlFront(meta) + body + '\n');
   const item = {
     id, version: 1, type: 'passage-set', skills: [questions[0].skills[0]],
     b: +(questions.reduce((a, q) => a + q.b, 0) / questions.length).toFixed(2),
-    status: 'draft', source: { model: MODEL, batch: BATCH }, passageId: id, questions,
+    status: 'draft', source, passageId: id, questions,
     ...(problems.length ? { flags: problems.map((p) => `gen: ${p}`) } : {}),
   };
   writeFileSync(join(idir, `${id}.json`), JSON.stringify(item, null, 2) + '\n');
@@ -166,6 +177,11 @@ export async function makeSegment(bTarget) {
     AVOID: usedTitles('segments'),
   });
   const r = await askJson(prompt, MODEL, '{');
+  return saveSegment(r);
+}
+
+/** Guarda un segmento de Redacción y su set (salida cruda de un modelo). */
+export function saveSegment(r, source = { model: MODEL, batch: BATCH }) {
   const problems = [];
   const questions = r.questions.map((q) => toQuestion(q, null, problems));
   const n = r.segment.sentences.length;
@@ -176,11 +192,11 @@ export async function makeSegment(bTarget) {
   mkdirSync(idir, { recursive: true });
   const id = `segmento-${String(nextNum(idir, 'segmento-')).padStart(4, '0')}`;
   const body = r.segment.sentences.map((s, i) => `(${i + 1}) ${s}`).join('\n');
-  writeFileSync(join(sdir, `${id}.md`), yamlFront({ id, title: r.segment.title, source: { model: MODEL, batch: BATCH } }) + body + '\n');
+  writeFileSync(join(sdir, `${id}.md`), yamlFront({ id, title: r.segment.title, source }) + body + '\n');
   const item = {
     id, version: 1, type: 'segment-set', skills: [{ id: 'red-operaciones', w: 1 }],
     b: +(questions.reduce((a, q) => a + q.b, 0) / questions.length).toFixed(2),
-    status: 'draft', source: { model: MODEL, batch: BATCH }, segmentId: id, questions,
+    status: 'draft', source, segmentId: id, questions,
     ...(problems.length ? { flags: problems.map((p) => `gen: ${p}`) } : {}),
   };
   writeFileSync(join(idir, `${id}.json`), JSON.stringify(item, null, 2) + '\n');
@@ -197,12 +213,17 @@ export async function makeMc(skillId, bs) {
     AVOID: avoidList(prev),
   });
   const raw = await askJson(prompt, MODEL, '[');
+  return saveMcItems(skillId, raw);
+}
+
+/** Guarda reactivos sueltos de Lectura y Redacción (salida cruda de un modelo). */
+export function saveMcItems(skillId, raw, source = { model: MODEL, batch: BATCH }) {
   const dir = join(ROOT, 'content/items', skillId);
   mkdirSync(dir, { recursive: true });
   let num = nextNum(dir, `${skillId}-`);
   for (const r of raw) {
     const id = `${skillId}-${String(num++).padStart(4, '0')}`;
-    const item = { id, version: 1, type: 'mc', skills: [{ id: skillId, w: 1 }], b: Math.max(-3, Math.min(3, Number(r.b) || 0)), status: 'draft', source: { model: MODEL, batch: BATCH }, stem: r.stem, options: r.options, answer: r.answer, explanations: r.explanations, solution: r.solution, hint: r.hint };
+    const item = { id, version: 1, type: 'mc', skills: [{ id: skillId, w: 1 }], b: Math.max(-3, Math.min(3, Number(r.b) || 0)), status: 'draft', source, stem: r.stem, options: r.options, answer: r.answer, explanations: r.explanations, solution: r.solution, hint: r.hint };
     writeFileSync(join(dir, `${id}.json`), JSON.stringify(item, null, 2) + '\n');
   }
   return `${skillId} +${raw.length}`;

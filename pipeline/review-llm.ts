@@ -13,6 +13,10 @@ import { loadContent } from './content-lib';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = parseArgs(process.argv.slice(2)) as Record<string, string>;
 const MODEL = args.model ?? 'claude-sonnet-5-5-medium';
+/** Revisor alterno: un reactivo nunca lo revisa la misma familia de modelos que lo generó. */
+const ALT = args['alt-model'] ?? 'gemini-4-hydrogen-medium';
+const family = (m: string) => (/claude/i.test(m) ? 'claude' : /gemini/i.test(m) ? 'gemini' : m);
+const reviewerFor = (generator: string) => (family(generator) === family(MODEL) ? ALT : MODEL);
 const LIMIT = Number(args.limit ?? 10_000);
 const CONC = Number(args.concurrency ?? 4);
 const L = ['A', 'B', 'C', 'D'];
@@ -37,13 +41,13 @@ function mcBlock(id: string, stem: string, options: string[]) {
   return `### ${id}\n${stem}\n${options.map((o, i) => `${L[i]}) ${o}`).join('\n')}`;
 }
 
-async function reviewSingles(batch: Json[]) {
+async function reviewSingles(batch: Json[], model: string) {
   const body = batch.map((it) => (it.type === 'grid' ? `### ${it.id} (respuesta abierta: escribe el número)\n${it.stem}` : mcBlock(it.id, it.stem, it.options))).join('\n\n');
-  const res: Json[] = await askJson(`${HEADER}\n\n${body}`, MODEL, '[');
+  const res: Json[] = await askJson(`${HEADER}\n\n${body}`, model, '[');
   return res;
 }
 
-async function reviewSet(it: Json) {
+async function reviewSet(it: Json, model: string) {
   let text = '';
   if (it.type === 'passage-set') {
     const p = content.passages[it.passageId];
@@ -54,7 +58,7 @@ async function reviewSet(it: Json) {
     text = `SEGMENTO «${s.meta.title}»:\n` + s.sentences.map((x, i) => `(${i + 1}) ${x}`).join('\n');
   }
   const qs = it.questions.map((q: Json) => mcBlock(`${it.id}:${q.qid}`, q.stem, q.options)).join('\n\n');
-  const res: Json[] = await askJson(`${HEADER}\n\n${text}\n\nPREGUNTAS:\n\n${qs}`, MODEL, '[');
+  const res: Json[] = await askJson(`${HEADER}\n\n${text}\n\nPREGUNTAS:\n\n${qs}`, model, '[');
   return res;
 }
 
@@ -75,31 +79,39 @@ const sets = pending.filter((it) => it.type === 'passage-set' || it.type === 'se
 const tasks: (() => Promise<string>)[] = [];
 let flagged = 0, ok = 0;
 
-for (let i = 0; i < singles.length; i += 8) {
-  const batch = singles.slice(i, i + 8).map((x) => load(x.id));
+// Lotes de 8 agrupados por revisor (según la familia del generador).
+const byReviewer = new Map<string, typeof singles>();
+for (const it of singles) {
+  const r = reviewerFor(it.source.model);
+  byReviewer.set(r, [...(byReviewer.get(r) ?? []), it]);
+}
+for (const [reviewer, group] of byReviewer)
+  for (let i = 0; i < group.length; i += 8) {
+  const batch = group.slice(i, i + 8).map((x) => load(x.id));
   tasks.push(async () => {
-    const res = await reviewSingles(batch);
+    const res = await reviewSingles(batch, reviewer);
     for (const it of batch) {
       const r = res.find((x) => x.id === it.id);
       const probs = judge(it.type === 'mc' ? L[it.answer] : null, it.type === 'grid' ? [it.answer, it.accept ?? []] : null, r);
-      apply(it, probs);
+      apply(it, probs, reviewer);
     }
-    return `lote ${i / 8 + 1}`;
+    return `${reviewer} lote ${i / 8 + 1}`;
   });
 }
 for (const s of sets) {
   tasks.push(async () => {
     const it = load(s.id);
-    const res = await reviewSet(it);
+    const reviewer = reviewerFor(it.source.model);
+    const res = await reviewSet(it, reviewer);
     const probs = it.questions.flatMap((q: Json) => judge(L[q.answer], null, res.find((x) => x.id === `${it.id}:${q.qid}`)).map((p) => `${q.qid}: ${p}`));
-    apply(it, probs);
-    return it.id;
+    apply(it, probs, reviewer);
+    return `${it.id} (${reviewer})`;
   });
 }
 
-function apply(it: Json, probs: string[]) {
+function apply(it: Json, probs: string[], reviewer: string) {
   const hard = probs.filter((p) => !p.includes('nota:'));
-  it.source = { ...it.source, reviewer: MODEL };
+  it.source = { ...it.source, reviewer };
   if (hard.length) {
     it.flags = [...(it.flags ?? []).filter((f: string) => !f.startsWith('llm:')), ...probs.map((p) => `llm: ${p}`)];
     it.status = 'draft';
