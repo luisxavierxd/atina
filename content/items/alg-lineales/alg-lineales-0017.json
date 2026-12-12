@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un técnico en reparación de bicicletas cobra $180$ pesos por visita a domicilio más $65$ pesos por cada hora de trabajo. Si un cliente dispone de un presupuesto máximo de $500$ pesos, ¿cuál es el número máximo de horas completas que puede contratar al técnico?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$7$",
+    "$10$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. De la inecuación $180 + 65x \\le 500$ se obtiene $65x \\le 320$, es decir, $x \\le \\frac{320}{65} \\approx 4.92$, por lo que el máximo de horas completas es $4$.",
+    "Incorrecta. Resulta de redondear $\\frac{320}{65} \\approx 4.92$ al entero más cercano ($5$), pero $5$ horas cuestan $180 + 65(5) = 505$ pesos y exceden el presupuesto.",
+    "Incorrecta. Resulta de omitir el cargo fijo de $180$ pesos y dividir directamente $500 \\div 65 \\approx 7.69$, tomando $7$ horas.",
+    "Incorrecta. Resulta de sumar $180$ al presupuesto en lugar de restarlo ($680 \\div 65 \\approx 10.46$), tomando $10$ horas."
+  ],
+  "solution": "Sea $x$ el número de horas completas de trabajo. El costo total no debe rebasar los $500$ pesos:\n\n$$180 + 65x \\le 500$$\n\nRestamos $180$ en ambos lados:\n$$65x \\le 320$$\n\nDividimos entre $65$:\n$$x \\le \\frac{320}{65} = \\frac{64}{13} \\approx 4.92$$\n\nComo se piden horas completas y $5$ horas costarían $180 + 325 = 505$ pesos (más que el presupuesto), el máximo posible es $4$ horas.",
+  "hint": "Plantea una inecuación con el cargo fijo más el costo por hora y verifica que el número entero de horas no rebase los $500$ pesos.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "10"
+    ]
+  }
+}

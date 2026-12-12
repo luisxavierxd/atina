@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0030",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una bodega de granos de Jalisco se vendió el lunes $\\frac{2}{5}$ del maíz almacenado, el martes se vendió $\\frac{1}{4}$ de lo que quedaba y el miércoles se vendieron $18$ toneladas más. Si al terminar el miércoles aún quedaba en la bodega $0.3$ de la cantidad inicial de maíz, ¿cuántas toneladas de maíz había al principio?",
+  "options": [
+    "$60$",
+    "$72$",
+    "$120$",
+    "$360$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: surge de suponer que las $18$ toneladas vendidas el miércoles equivalen directamente al $0.3$ del total inicial ($18 \\div 0.3 = 60$).",
+    "Incorrecta: proviene de calcular bien que entre lunes y martes se vendió $\\frac{11}{20}$ del maíz, pero confundir esa fracción vendida con la fracción que quedaba y resolver $(\\frac{11}{20} - \\frac{6}{20})T = 18 \\Rightarrow T = 72$.",
+    "Correcta: después del martes queda $\\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20}$ del total; al restar el $0.3 = \\frac{6}{20}$ final se deduce que $\\frac{3}{20}$ del total son $18$ toneladas, por lo que el total es $18 \\times \\frac{20}{3} = 120$ toneladas.",
+    "Incorrecta: error clásico de restar $\\frac{1}{4}$ al total original en lugar de aplicarlo al sobrante del lunes ($1 - \\frac{2}{5} - \\frac{1}{4} = \\frac{7}{20}$), lo que lleva a $(\\frac{7}{20} - \\frac{6}{20})T = 18 \\Rightarrow T = 360$."
+  ],
+  "solution": "Representemos con $T$ las toneladas iniciales de maíz y calculemos qué fracción del total queda al final de cada día:\n\n1. **Lunes:** se vende $\\frac{2}{5}$ de $T$, por lo que queda:\n\n$$1 - \\frac{2}{5} = \\frac{3}{5} \\text{ de } T$$\n\n2. **Martes:** se vende $\\frac{1}{4}$ de lo que quedaba, así que permanece $\\frac{3}{4}$ de esa cantidad:\n\n$$\\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20} \\text{ de } T$$\n\n3. **Miércoles:** después de vender $18$ toneladas, queda $0.3 = \\frac{3}{10} = \\frac{6}{20}$ de $T$. Por lo tanto, la diferencia entre lo que había al iniciar el miércoles y lo que quedó al finalizarlo corresponde a las $18$ toneladas vendidas:\n\n$$\\left(\\frac{9}{20} - \\frac{6}{20}\\right)T = 18 \\implies \\frac{3}{20}T = 18$$\n\n4. Despejamos $T$:\n\n$$T = 18 \\times \\frac{20}{3} = 6 \\times 20 = 120$$\n\nAl principio había $120$ toneladas de maíz.",
+  "hint": "Calcula qué fracción del total original quedaba en la bodega al terminar el martes y compárala con la fracción equivalente a $0.3$ para saber a qué fracción corresponden las $18$ toneladas.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "60",
+      "72",
+      "120",
+      "360"
+    ]
+  }
+}

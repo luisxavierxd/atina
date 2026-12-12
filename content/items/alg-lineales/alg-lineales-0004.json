@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0004",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el mayor número entero $k$ que satisface la inecuación $2k + 5 \\le 27$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Resolvemos la inecuación despejando $k$. Primero restamos $5$ en ambos lados:\n\n$$2k \\le 27 - 5$$\n\n$$2k \\le 22$$\n\nAhora dividimos entre $2$ (como es positivo, el sentido de la desigualdad se conserva):\n\n$$k \\le 11$$\n\nComo la desigualdad incluye la igualdad ($\\le$), el mayor número entero que la satisface es $11$.\n\nComprobación: $2(11) + 5 = 27 \\le 27$, mientras que para $k = 12$ se obtiene $2(12) + 5 = 29 > 27$.",
+  "hint": "Despeja $k$ igual que en una ecuación lineal y revisa si el valor límite está incluido por el símbolo $\\le$.",
+  "check": {
+    "answer": "11"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, $3$ cuadernos y $1$ marcador cuestan $110$ pesos, mientras que $1$ cuaderno y $1$ marcador cuestan $50$ pesos. ¿Cuál es el precio, en pesos, de un cuaderno?",
+  "options": [
+    "$20$",
+    "$25$",
+    "$30$",
+    "$60$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error de variable: corresponde al precio del marcador ($50 - 30 = 20$), no al del cuaderno.",
+    "Suposición incorrecta: resulta de dividir $50$ pesos entre $2$ asumiendo que el cuaderno y el marcador tienen el mismo precio.",
+    "Correcta: al restar $c + m = 50$ de $3c + m = 110$ se obtiene $2c = 60$, por lo que cada cuaderno cuesta $30$ pesos.",
+    "Paso omitido: se restó $110 - 50 = 60$, que equivale al precio de $2$ cuadernos, sin dividir entre $2$."
+  ],
+  "solution": "1. Sea $c$ el precio de un cuaderno y $m$ el de un marcador:\n$$3c + m = 110$$\n$$c + m = 50$$\n2. Restamos la segunda ecuación de la primera para eliminar $m$:\n$$(3c + m) - (c + m) = 110 - 50$$\n$$2c = 60$$\n3. Dividimos entre $2$:\n$$c = 30$$\n4. Verificación: $m = 50 - 30 = 20$; además, $3(30) + 20 = 110$.",
+  "hint": "Plantea dos ecuaciones y compara la diferencia de precio entre ambas compras para cancelar el costo del marcador.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "60"
+    ]
+  }
+}

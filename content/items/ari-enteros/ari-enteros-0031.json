@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0031",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En la madrugada, la temperatura en Creel, Chihuahua, era de $-4$ grados Celsius. Al mediodía, la temperatura subió $11$ grados Celsius. ¿Cuál fue la temperatura al mediodía, en grados Celsius?",
+  "options": [
+    "$-15$",
+    "$-7$",
+    "$7$",
+    "$15$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de restar $11$ en lugar de sumar ($-4 - 11 = -15$).",
+    "Incorrecta: resulta de hallar la diferencia entre $11$ y $4$, pero conservar erróneamente el signo negativo.",
+    "Correcta: al partir de $-4$ y subir $11$ grados, se calcula $-4 + 11 = 7$.",
+    "Incorrecta: resulta de ignorar el signo negativo de $-4$ y sumar $4 + 11 = 15$."
+  ],
+  "solution": "Como la temperatura subió, sumamos $11$ a la temperatura inicial:\n\n$$-4 + 11 = 7$$\n\nAl mediodía la temperatura fue de $7$ grados Celsius.",
+  "hint": "Subir en la escala de temperatura equivale a sumar un número positivo al valor inicial.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-15",
+      "-7",
+      "7",
+      "15"
+    ]
+  }
+}

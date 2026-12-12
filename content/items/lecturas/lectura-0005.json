@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0005",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0005",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "En la línea 15, la palabra «volcar» se emplea con el sentido de",
+      "options": [
+        "derramar accidentalmente una carga por falta de equilibrio.",
+        "transformar radicalmente el formato técnico de los registros digitales.",
+        "transferir de manera indiscriminada una gran cantidad de información.",
+        "almacenar de forma definitiva archivos históricos en discos externos."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: recoge la acepción física y literal del verbo, incompatible con el envío de datos por una red.",
+        "Incorrecta: el contexto no describe una conversión de formato; de hecho, especifica que los datos se envían «sin filtro».",
+        "Correcta: en la oración se refiere a enviar masivamente datos sin depuración hacia servidores distantes, saturando las redes.",
+        "Incorrecta: el fragmento habla de transmisión continua hacia servidores remotos, no de guardado definitivo en discos locales."
+      ],
+      "solution": "Al mencionar que «volcar volúmenes masivos de datos sin filtro hacia servidores distantes satura las redes troncales», el autor usa «volcar» en sentido figurado para indicar el envío masivo e indiscriminado de información.",
+      "hint": "Fíjate en las palabras que acompañan a «volcar» en esa oración: «sin filtro» y «hacia servidores distantes»."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "De acuerdo con el estudio del CETA descrito en el tercer párrafo, ¿cuál fue el efecto de depurar los datos mediante nodos locales?",
+      "options": [
+        "Disminuyeron tanto el tráfico enviado a la nube como el gasto energético por transmisión, sin perder precisión.",
+        "Se eliminó por completo la necesidad de mantener servidores centrales en las plantas analizadas.",
+        "Aumentó en un 64 % la capacidad de las máquinas para detectar fallas mecánicas en tiempo real.",
+        "Se redujo en casi un tercio el consumo eléctrico total de cada fábrica participante."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el texto señala que el tráfico hacia la nube cayó un 64 % y el gasto energético por transmisión bajó casi un tercio, sin pérdida de precisión al detectar fallas.",
+        "Incorrecta: contradice el cierre del tercer párrafo, donde se indica que los resúmenes y alertas inusuales se seguían remitiendo al servidor central.",
+        "Incorrecta: tergiversa el dato; el 64 % corresponde a la reducción del tráfico enviado a la nube, no a un incremento en la detección de fallas.",
+        "Incorrecta: generaliza indebidamente el hallazgo; la reducción de casi un tercio se refiere solo al gasto energético asociado a la transmisión, no al consumo total de la fábrica."
+      ],
+      "solution": "El tercer párrafo reporta que, al instalar nodos locales que depuraban las lecturas en tiempo real, «el tráfico enviado a la nube cayó un 64 % y el gasto energético por transmisión bajó casi un tercio, sin pérdida de precisión al detectar fallas mecánicas».",
+      "hint": "Revisa con cuidado qué magnitud corresponde a cada cifra en el tercer párrafo y cuál es el alcance exacto de cada reducción."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "A partir del cuarto párrafo, se puede inferir que adoptar el procesamiento en el borde sin una planificación adecuada podría",
+      "options": [
+        "impedir que los servidores centrales ejecuten auditorías o análisis de largo plazo.",
+        "incrementar la latencia por encima de los niveles propios de las redes troncales actuales.",
+        "obligar a las industrias medianas a duplicar el consumo de agua para enfriar sus sensores.",
+        "generar nuevos riesgos de seguridad informática y un mayor impacto ambiental por desechos tecnológicos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: el texto no sugiere que los nodos locales impidan el trabajo analítico de los servidores centrales.",
+        "Incorrecta: contradice el propósito del procesamiento en el borde, que precisamente reduce la latencia al calcular cerca del origen.",
+        "Incorrecta: atribuye a los sensores locales una característica que el primer párrafo vincula con los grandes centros de datos.",
+        "Correcta: si se multiplican equipos pequeños sin mantenimiento riguroso, aumentan las brechas de ciberseguridad y la acumulación de residuos electrónicos por su corta vida útil."
+      ],
+      "solution": "El cuarto párrafo advierte que desplegar muchos equipos locales sin un plan estricto de mantenimiento expone los sistemas a intrusiones y acelera la generación de basura electrónica cuando los aparatos quedan inutilizables en pocos años.",
+      "hint": "Busca en la segunda mitad del cuarto párrafo las consecuencias negativas que el autor contrapone a las ventajas de un gran centro de datos."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 33–34: «Descentralizar el cálculo no vuelve obsoleta la nube, sino que exige repartir mejor las tareas.»",
+        "Líneas 38–40: «multiplicar equipos pequeños sin un plan riguroso de mantenimiento abre brechas de ciberseguridad y acelera la acumulación de residuos electrónicos»",
+        "Líneas 34–36: «Los nodos locales poseen memoria limitada y resultan más difíciles de actualizar o blindar contra intrusiones cuando se dispersan por cientos de puntos físicos.»",
+        "Líneas 36–38: «Un gran centro de datos puede resguardarse bajo estrictos controles de seguridad y refrigerarse con sistemas de alta eficiencia»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: esta oración plantea la complementariedad entre nube y borde, pero no menciona riesgos de seguridad ni impacto ambiental.",
+        "Correcta: vincula directamente la falta de planificación («sin un plan riguroso de mantenimiento») con los riesgos informáticos («brechas de ciberseguridad») y los desechos tecnológicos («residuos electrónicos»).",
+        "Incorrecta: es parcialmente relevante porque alude a la dificultad de proteger los nodos contra intrusiones, pero omite la condición de falta de mantenimiento y el problema de los residuos electrónicos.",
+        "Incorrecta: describe las fortalezas de un centro de datos centralizado, no las consecuencias de adoptar el borde sin planificación."
+      ],
+      "solution": "La cita seleccionada respalda de forma directa y completa la inferencia de la pregunta anterior al conectar la ausencia de un plan de mantenimiento con las brechas de ciberseguridad y la acumulación de residuos electrónicos.",
+      "hint": "Elige el fragmento que mencione tanto la falta de planificación como los dos tipos de problemas señalados en la respuesta anterior.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál de las siguientes afirmaciones resume mejor la tesis principal del artículo?",
+      "options": [
+        "El procesamiento en el borde sustituirá pronto a los centros de datos debido al alto consumo de agua y electricidad de la nube.",
+        "Los resultados en la manufactura mediana demuestran que la ciberseguridad es el único obstáculo para descentralizar internet.",
+        "Las limitaciones de la computación en la nube hacen necesario combinarla equilibradamente con el procesamiento en el borde, reconociendo el costo físico de los datos.",
+        "La latencia en las redes troncales impide operar sensores urbanos y vehículos conectados mientras no se renueve toda la fibra óptica."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: exagera la postura del autor, quien afirma explícitamente que descentralizar el cálculo no vuelve obsoleta la nube.",
+        "Incorrecta: reduce el texto a un solo ejemplo y pasa por alto otras limitaciones mencionadas, como la memoria limitada y los residuos electrónicos.",
+        "Correcta: integra los límites del modelo centralizado, la propuesta de arquitecturas híbridas entre nube y borde, y la conclusión sobre el costo material de la infraestructura digital.",
+        "Incorrecta: introduce una solución ausente en la lectura, pues el autor no propone sustituir toda la fibra óptica sino distribuir mejor el procesamiento."
+      ],
+      "solution": "A lo largo del artículo, el autor expone los costos y límites de la nube, matiza el alcance del procesamiento en el borde y concluye que el reto consiste en articular arquitecturas híbridas asumiendo el costo material de cada megabyte trasladado.",
+      "hint": "Observa cómo el último párrafo integra los problemas planteados al inicio con las advertencias del cuarto párrafo."
+    }
+  ]
+}

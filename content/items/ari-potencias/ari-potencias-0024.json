@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la forma simplificada de $\\sqrt{75}$?",
+  "options": [
+    "$3\\sqrt{5}$",
+    "$5\\sqrt{3}$",
+    "$5\\sqrt{15}$",
+    "$25\\sqrt{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este resultado proviene de invertir el factor que sale de la raíz y el que permanece dentro; en realidad $3\\sqrt{5} = \\sqrt{45}$.",
+    "Correcta. Al descomponer $75 = 25 \\cdot 3$ y extraer la raíz cuadrada del cuadrado perfecto $25$, se obtiene $\\sqrt{25 \\cdot 3} = 5\\sqrt{3}$.",
+    "Incorrecta. Este error surge al factorizar $75 = 5 \\cdot 15$ y sacar el $5$ fuera de la raíz sin requerir que esté al cuadrado.",
+    "Incorrecta. Este resultado se obtiene al factorizar $75 = 25 \\cdot 3$ pero sacar el $25$ fuera de la raíz sin calcular su raíz cuadrada."
+  ],
+  "solution": "Buscamos el mayor cuadrado perfecto que divida a $75$, que es $25$:\n1. Reescribimos el radicando: $\\sqrt{75} = \\sqrt{25 \\cdot 3}$.\n2. Separamos el producto de raíces: $\\sqrt{25} \\cdot \\sqrt{3}$.\n3. Como $\\sqrt{25} = 5$, obtenemos $5\\sqrt{3}$.",
+  "hint": "Expresa $75$ como el producto de un cuadrado perfecto y otro número entero.",
+  "check": {
+    "answer": "5*sqrt(3)",
+    "options": [
+      "3*sqrt(5)",
+      "5*sqrt(3)",
+      "5*sqrt(15)",
+      "25*sqrt(3)"
+    ]
+  }
+}

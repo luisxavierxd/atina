@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $6m^2 - 9m$?",
+  "options": [
+    "$3m(2m - 3)$",
+    "$3m(2m - 9)$",
+    "$3m(2m + 3)$",
+    "$3m^2(2 - 3m)$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. El máximo factor común de $6m^2$ y $9m$ es $3m$; al dividir cada término entre $3m$ se obtiene $2m - 3$.",
+    "Incorrecta. Se divide $6m^2$ entre $3m$, pero en el segundo término se olvida dividir $9$ entre $3$.",
+    "Incorrecta. Se cambia indebidamente el signo negativo del segundo término por un signo positivo dentro del paréntesis.",
+    "Incorrecta. Se extrae $m^2$ aunque el segundo término solo tiene $m$, generando un resultado que al desarrollarse da $6m^2 - 9m^3$."
+  ],
+  "solution": "Buscamos el máximo factor común de $6m^2$ y $-9m$:\n\n1. El máximo común divisor de $6$ y $9$ es $3$.\n2. La potencia común de menor exponente de la variable es $m$.\n3. Dividimos cada término entre $3m$: $\\frac{6m^2}{3m} = 2m$ y $\\frac{-9m}{3m} = -3$.\n\nAsí, $6m^2 - 9m = 3m(2m - 3)$.",
+  "hint": "Identifica el mayor divisor común de $6$ y $9$, junto con la menor potencia de $m$ que aparece en ambos términos.",
+  "check": {
+    "answer": "3*m*(2*m - 3)",
+    "options": [
+      "3*m*(2*m - 3)",
+      "3*m*(2*m - 9)",
+      "3*m*(2*m + 3)",
+      "3*m**2*(2 - 3*m)"
+    ]
+  }
+}

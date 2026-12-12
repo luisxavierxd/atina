@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una tienda de deportes, unos tenis tienen un descuento del $20\\%$ y se venden en $680$ pesos. ¿Cuál era su precio original antes del descuento?",
+  "options": [
+    "$544$ pesos",
+    "$700$ pesos",
+    "$816$ pesos",
+    "$850$ pesos"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de restar el $20\\%$ de $680$ ($680 - 136 = 544$), aplicando el descuento por segunda vez en lugar de recuperar el precio original.",
+    "Incorrecta. Resulta de sumar $20$ pesos directamente a $680$ ($680 + 20 = 700$), confundiendo el porcentaje con una cantidad fija en pesos.",
+    "Incorrecta. Resulta de calcular el $20\\%$ del precio rebajado ($136$) y sumarlo ($680 + 136 = 816$), pero el $20\\%$ se aplicó sobre el precio original y no sobre $680$.",
+    "Correcta. Al descontar el $20\\%$, el cliente paga el $80\\%$ del precio original; por lo tanto, $\\frac{680}{0.80} = 850$ pesos."
+  ],
+  "solution": "Sea $P$ el precio original de los tenis. Si tienen un $20\\%$ de descuento, el precio de venta corresponde al $100\\% - 20\\% = 80\\%$ del precio original:\n\n$$0.80P = 680$$\n\nDespejamos $P$:\n\n$$P = \\frac{680}{0.80} = \\frac{6{,}800}{8} = 850$$\n\nEl precio original era de **$850$ pesos**.",
+  "hint": "Identifica qué porcentaje del precio original representan los $680$ pesos, en lugar de sumar el $20\\%$ de $680$.",
+  "check": {
+    "answer": "850",
+    "options": [
+      "544",
+      "700",
+      "816",
+      "850"
+    ]
+  }
+}

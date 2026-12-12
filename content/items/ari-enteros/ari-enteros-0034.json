@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $2(3 - 8) - 3^2$?",
+  "options": [
+    "$-19$",
+    "$-16$",
+    "$-11$",
+    "$1$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: se evalúa $3 - 8 = -5$, luego $2(-5) = -10$ y $3^2 = 9$; finalmente $-10 - 9 = -19$.",
+    "Incorrecta: resulta de evaluar $3^2$ como $3 \\times 2 = 6$, obteniendo $-10 - 6 = -16$.",
+    "Incorrecta: resulta de multiplicar $2$ solo por $3$ sin distribuir al $-8$, calculando $6 - 8 - 9 = -11$.",
+    "Incorrecta: resulta de cambiar el signo dentro del paréntesis ($8 - 3 = 5$), obteniendo $2(5) - 9 = 1$."
+  ],
+  "solution": "Seguimos la jerarquía de operaciones paso a paso:\n\n1. Paréntesis: $3 - 8 = -5$.\n2. Potencia: $3^2 = 9$.\n3. Multiplicación: $2(-5) = -10$.\n4. Resta final: $-10 - 9 = -19$.\n\nEl valor de la expresión es $-19$.",
+  "hint": "Resuelve primero la resta dentro del paréntesis y recuerda que $3^2$ significa $3 \\times 3$.",
+  "check": {
+    "answer": "-19",
+    "options": [
+      "-19",
+      "-16",
+      "-11",
+      "1"
+    ]
+  }
+}

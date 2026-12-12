@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { buildUnits, pickToday, pickTopic, unitP, type SelectContext } from '../../engine/selector';
+import { buildUnits, pickChallengeSet, pickToday, pickTopic, unitP, type SelectContext } from '../../engine/selector';
 import { buildReview, isBlocked } from '../../engine/review';
 import { mulberry32 } from '../../engine/rng';
 import type { AnswerEvent, EngineItem } from '../../engine/types';
@@ -116,5 +116,18 @@ describe('selector', () => {
       seen.add(p.unit.id);
       c.used.add(p.unit.id);
     }
+  });
+});
+
+describe('selector: habilidades dentro de sets', () => {
+  it('por tema encuentra una habilidad que sólo aparece en preguntas de un set', () => {
+    const items = bank().map((i) => (i.id === 'p1-q2' ? { ...i, skills: [{ id: 'evid', w: 1 }] } : i));
+    const c = ctx({ units: buildUnits(items), allowed: new Set(['evid']) });
+    expect(pickTopic(c)!.unit.id).toBe('p1');
+  });
+  it('reto de cierre junta 5 preguntas de la habilidad', () => {
+    const c = ctx();
+    const units = pickChallengeSet(c, 'b');
+    expect(units.reduce((a, u) => a + u.items.filter((i) => i.skills[0].id === 'b').length, 0)).toBe(5);
   });
 });

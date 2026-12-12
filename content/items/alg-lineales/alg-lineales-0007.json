@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0007",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un autobús recorre la ruta de Querétaro a Guadalajara. En la primera hora avanza $\\frac{1}{4}$ del trayecto total, en la segunda hora avanza $\\frac{2}{5}$ del trayecto total y todavía le faltan $126$ kilómetros para llegar. ¿De cuántos kilómetros es el trayecto total?",
+  "answer": "360",
+  "accept": [],
+  "solution": "Sea $d$ la distancia total del trayecto en kilómetros. Planteamos la ecuación:\n\n$$\\frac{1}{4}d + \\frac{2}{5}d + 126 = d$$\n\nSumamos las fracciones usando denominador común $20$:\n\n$$\\frac{5}{20}d + \\frac{8}{20}d + 126 = d$$\n\n$$\\frac{13}{20}d + 126 = d$$\n\nRestamos $\\frac{13}{20}d$ en ambos lados:\n\n$$126 = d - \\frac{13}{20}d = \\frac{7}{20}d$$\n\nDespejamos $d$:\n\n$$d = \\frac{126 \\cdot 20}{7} = 18 \\cdot 20 = 360$$\n\nComprobación: $\\frac{1}{4}(360) + \\frac{2}{5}(360) + 126 = 90 + 144 + 126 = 360$.",
+  "hint": "Suma las fracciones recorridas en las dos primeras horas y determina qué fracción del trayecto corresponde a los $126$ kilómetros restantes.",
+  "check": {
+    "answer": "360"
+  }
+}

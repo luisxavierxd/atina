@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0022",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$x + y = 14$\n$x - y = 6$\n\n¿Cuál es el valor de $x$?",
+  "answer": "10",
+  "accept": [],
+  "solution": "Sumamos ambas ecuaciones término a término para eliminar $y$:\n\n$(x + y) + (x - y) = 14 + 6$\n\n$2x = 20$\n\nDividimos entre $2$:\n\n$x = \\frac{20}{2} = 10$\n\nComprobación: con $x = 10$, de la primera ecuación se obtiene $y = 4$, y en la segunda $10 - 4 = 6$. Por lo tanto, $x = 10$.",
+  "hint": "Observa que los coeficientes de $y$ son opuestos; suma ambas ecuaciones para eliminar $y$.",
+  "check": {
+    "answer": "10"
+  }
+}

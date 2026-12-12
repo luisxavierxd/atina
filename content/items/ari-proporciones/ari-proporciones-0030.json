@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0030",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una jornada comunitaria, $6$ voluntarios tardan $10$ horas en pintar la barda de una escuela primaria trabajando al mismo ritmo. Si participan $15$ voluntarios trabajando al mismo ritmo, ¿cuántas horas tardarán en pintar la misma barda?",
+  "answer": "4",
+  "accept": [],
+  "solution": "El número de voluntarios y el tiempo requerido son inversamente proporcionales, por lo que su producto permanece constante:\n\n$$6 \\times 10 = 15 \\times t$$\n\n$$60 = 15t$$\n\n$$t = \\frac{60}{15} = 4$$\n\nLos $15$ voluntarios tardarán $4$ horas en pintar la barda.",
+  "hint": "A mayor número de voluntarios, menor es el tiempo necesario; plantea una regla de tres inversa manteniendo constante el producto de voluntarios por horas.",
+  "check": {
+    "answer": "4"
+  }
+}

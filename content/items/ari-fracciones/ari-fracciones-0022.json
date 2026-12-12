@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, Sofía paga con un billete de $50$ pesos unos cuadernos que cuestan $34.75$ pesos. ¿Cuántos pesos debe recibir de cambio?",
+  "options": [
+    "$15.25$",
+    "$15.75$",
+    "$16.25$",
+    "$16.75$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al restar $50.00 - 34.75$ se obtiene exactamente $15.25$ pesos.",
+    "Incorrecta: surge al restar $50 - 35 = 15$ y conservar los $.75$ en lugar de calcular el complemento a un peso ($1.00 - 0.75 = 0.25$).",
+    "Incorrecta: ocurre al restar $50 - 34 = 16$ olvidando descontar el peso que se pidió prestado para restar los $0.75$.",
+    "Incorrecta: resulta de restar solo los enteros ($50 - 34 = 16$) y copiar la parte decimal $.75$ sin restarla."
+  ],
+  "solution": "Escribimos $50$ con dos cifras decimales para alinear el punto decimal y restamos:\n\n$$50.00 - 34.75$$\n\nPodemos descomponer la resta en dos pasos sencillos:\n1. Restamos $34$ a $50$: $50 - 34 = 16$.\n2. Restamos $0.75$ a $16$: $16.00 - 0.75 = 15.25$.\n\nPor lo tanto, Sofía debe recibir $15.25$ pesos de cambio.",
+  "hint": "Primero resta la parte entera ($34$) y después quita $0.75$ al resultado.",
+  "check": {
+    "answer": "Rational(61,4)",
+    "options": [
+      "Rational(61,4)",
+      "Rational(63,4)",
+      "Rational(65,4)",
+      "Rational(67,4)"
+    ]
+  }
+}

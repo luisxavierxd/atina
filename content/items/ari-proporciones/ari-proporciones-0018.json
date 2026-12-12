@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El plano de un parque comunitario está dibujado a escala $1:400$. Si un andador mide $5\\text{ cm}$ en el plano, ¿cuántos metros mide en la realidad?",
+  "options": [
+    "$20\\text{ m}$",
+    "$80\\text{ m}$",
+    "$200\\text{ m}$",
+    "$2000\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La longitud real es $5 \\times 400 = 2000\\text{ cm}$, y al dividir entre $100$ se obtienen $20\\text{ m}$.",
+    "Incorrecta. Resulta de dividir $400 \\div 5 = 80$ en lugar de multiplicar por el factor de escala.",
+    "Incorrecta. Se obtiene al dividir $2000\\text{ cm}$ entre $10$ en lugar de entre $100$ al convertir centímetros a metros.",
+    "Incorrecta. Corresponde a multiplicar $5 \\times 400 = 2000$, pero olvidando convertir de centímetros a metros."
+  ],
+  "solution": "La escala $1:400$ indica que $1\\text{ cm}$ en el plano equivale a $400\\text{ cm}$ en la realidad.\n1. Multiplicamos la medida del plano por $400$:\n$$5\\text{ cm} \\times 400 = 2000\\text{ cm}$$\n2. Convertimos de centímetros a metros sabiendo que $1\\text{ m} = 100\\text{ cm}$:\n$$\\frac{2000}{100} = 20\\text{ m}$$\nEl andador mide **$20\\text{ m}$** en la realidad.",
+  "hint": "Multiplica primero la medida del plano por $400$ para obtener centímetros reales y después convierte a metros.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "80",
+      "200",
+      "2000"
+    ]
+  }
+}

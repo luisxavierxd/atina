@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, Valeria compró $4$ cuadernos del mismo precio y le aplicaron un descuento de $20$ pesos sobre el total de su compra. Si pagó $116$ pesos, ¿cuál es el precio original, en pesos, de cada cuaderno?",
+  "options": [
+    "$24$",
+    "$29$",
+    "$34$",
+    "$49$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de restar el descuento de $20$ pesos al pago final en lugar de sumarlo: $\\frac{116 - 20}{4} = 24$.",
+    "Incorrecta. Resulta de dividir $116$ entre $4$ ($29$) sin tomar en cuenta el descuento de $20$ pesos.",
+    "Correcta. Al plantear $4x - 20 = 116$ se suma $20$ en ambos lados para obtener $4x = 136$, y al dividir entre $4$ resulta $x = 34$.",
+    "Incorrecta. Resulta de dividir $116$ entre $4$ ($29$) y luego sumar los $20$ pesos completos sin dividirlos entre los $4$ cuadernos ($29 + 20 = 49$)."
+  ],
+  "solution": "Sea $x$ el precio original de cada cuaderno. El costo de los $4$ cuadernos menos el descuento de $20$ pesos es igual a $116$ pesos:\n\n$$4x - 20 = 116$$\n\nSumamos $20$ en ambos lados:\n$$4x = 136$$\n\nDividimos entre $4$:\n$$x = \\frac{136}{4} = 34$$\n\nComprobación: $4(34) - 20 = 136 - 20 = 116$.",
+  "hint": "Antes de dividir entre los $4$ cuadernos, calcula cuánto habría pagado Valeria sin el descuento.",
+  "check": {
+    "answer": "34",
+    "options": [
+      "24",
+      "29",
+      "34",
+      "49"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0020",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para todo $x \\neq 4$ y $x \\neq -4$, la expresión $\\frac{3x^2 + kx - 20}{x^2 - 16}$ se simplifica a una expresión de la forma $\\frac{ax + b}{x + 4}$, donde $a$, $b$ y $k$ son enteros. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$-17$",
+    "$-7$",
+    "$7$",
+    "$17$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de suponer el numerador como $(x - 4)(3x - 5) = 3x^2 - 17x + 20$, sin verificar que el término independiente debe ser $-20$.",
+    "Correcta. Como $x^2 - 16 = (x - 4)(x + 4)$ y el denominador final es $x + 4$, el factor $(x - 4)$ debe cancelar; así $3x^2 + kx - 20 = (x - 4)(3x + 5) = 3x^2 - 7x - 20$, de donde $k = -7$.",
+    "Incorrecta. Se canceló el factor equivocado $(x + 4)$ en lugar de $(x - 4)$, usando $(x + 4)(3x - 5) = 3x^2 + 7x - 20$.",
+    "Incorrecta. Resulta de expandir $(x + 4)(3x + 5) = 3x^2 + 17x + 20$, equivocando tanto el factor que se cancela como el signo del término independiente."
+  ],
+  "solution": "1. Factorizamos el denominador como diferencia de cuadrados:\n$$x^2 - 16 = (x - 4)(x + 4)$$\n\n2. Para que la fracción se simplifique a $\\frac{ax + b}{x + 4}$, el factor $(x - 4)$ debe cancelarse, es decir:\n$$3x^2 + kx - 20 = (ax + b)(x - 4)$$\n\n3. Desarrollamos el lado derecho:\n$$(ax + b)(x - 4) = ax^2 + (b - 4a)x - 4b$$\n\n4. Igualamos coeficientes con $3x^2 + kx - 20$:\n- $a = 3$\n- $-4b = -20 \\Rightarrow b = 5$\n- $k = b - 4a = 5 - 4(3) = 5 - 12 = -7$",
+  "hint": "Factoriza el denominador $x^2 - 16$ para identificar qué factor debe cancelarse con el numerador, y luego determina el otro factor del numerador a partir de $3x^2$ y $-20$.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-17",
+      "-7",
+      "7",
+      "17"
+    ]
+  }
+}

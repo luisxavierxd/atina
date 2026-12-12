@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0004",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0004",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En la línea 6, la palabra «desvaída» significa más aproximadamente",
+      "options": [
+        "derramada",
+        "desteñida",
+        "espesa",
+        "brillante"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. «Derramada» alude a tinta que se regó o manchó el papel, no a una escritura debilitada por el paso de los años.",
+        "Correcta. El contexto señala que la tinta perdió intensidad «por el paso de las décadas» y que «apenas dejaban distinguir» la letra, lo que corresponde a algo desteñido o pálido.",
+        "Incorrecta. «Espesa» describe una sustancia densa o cargada, lo contrario de una tinta casi borrada por el tiempo.",
+        "Incorrecta. «Brillante» sugiere viveza e intensidad, lo cual contradice la idea de una caligrafía difícil de leer."
+      ],
+      "solution": "El texto indica que la tinta se debilitó «por el paso de las décadas» y que las hojas «apenas dejaban distinguir» la caligrafía; por ello, «desvaída» significa desteñida o apagada.",
+      "hint": "Observa cómo describe la segunda parte de la oración el estado de la caligrafía después de varias décadas."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "En la línea 17, la descripción del río como «un gigante furioso de lodo y ramas» que «devoró» la pasarela sirve principalmente para",
+      "options": [
+        "resaltar la fuerza destructiva y violenta de la inundación.",
+        "explicar el origen legendario del nombre de Santa Clara del Río.",
+        "mostrar que los habitantes habían descuidado el mantenimiento de la pasarela.",
+        "indicar que el río permaneció desbordado durante todo el año de 1842."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. La metáfora del «gigante furioso» y el verbo «devoró» personifican la corriente para enfatizar su magnitud y la rapidez con que destruyó la pasarela.",
+        "Incorrecta. El texto no relata ninguna leyenda sobre el origen del nombre del poblado, sino un episodio de inundación.",
+        "Incorrecta. La destrucción de la pasarela se atribuye a la fuerza extraordinaria de la creciente tras tres días de lluvia, no al descuido de los vecinos.",
+        "Incorrecta. La narración aclara que el cauce creció durante tres días y arrasó la pasarela en una sola noche, no durante todo el año."
+      ],
+      "solution": "Comparar el río crecido con un «gigante furioso» capaz de «devorar» la pasarela en una sola noche transmite de manera expresiva la violencia y el poder destructivo de la inundación.",
+      "hint": "Piensa en la sensación que producen palabras como «gigante», «furioso» y «devoró» al describir la crecida del agua."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué se puede inferir acerca de la intención del antiguo escribano al redactar el cuaderno?",
+      "options": [
+        "Quería convencer a la capital de que el pueblo no necesitaba recursos públicos.",
+        "Pretendía mostrar que la construcción avanzó siempre sin conflictos ni tropiezos.",
+        "Deseaba destacar únicamente a las autoridades que dirigieron el cabildo.",
+        "Buscaba dejar un registro veraz de la obra, incluyendo los obstáculos enfrentados."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Aunque los vecinos actuaron ante la tardanza de la capital, no hay indicios de que el cuaderno se escribiera para rechazar ayudas externas.",
+        "Incorrecta. Esto contradice el relato, pues el cuaderno incluía expresamente desacuerdos y retrasos durante la obra.",
+        "Incorrecta. El cuaderno enumeraba a herreros, panaderas, cocineras y niños del pueblo, no solo a las autoridades.",
+        "Correcta. Al consignar tanto la inauguración del puente como las discusiones por el gasto y las semanas perdidas por la lluvia, el escribano mostró interés en dejar un testimonio honesto."
+      ],
+      "solution": "El relato señala que el escribano registró la inauguración del puente junto con las discusiones por el gasto y las semanas perdidas por la lluvia, lo que permite inferir que deseaba dejar un testimonio fiel y sin adornos.",
+      "hint": "Revisa el cuarto párrafo para notar qué clase de hechos decidió anotar el escribano además del término de la obra."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 8–9: «Para ella, la historia vivía solo en los libros escolares llenos de fechas, batallas y generales lejanos.»",
+        "Líneas 14–16: «Aquel verano de lluvias incesantes, el cauce creció durante tres días seguidos hasta desbordar las huertas cercanas.»",
+        "Líneas 34–35: «El escribano anotó la inauguración del puente en 1844, pero también las discusiones por el gasto y las semanas perdidas por la lluvia.»",
+        "Líneas 39–40: «Cuando Clara reconoció el nombre de su bisabuela entre las cocineras, levantó la vista con un asombro distinto.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. Este fragmento describe la idea inicial de Clara sobre la historia, no la manera de escribir del antiguo escribano.",
+        "Incorrecta. Esta cita detalla el origen de la inundación de 1842, pero no menciona qué registró el escribano en el cuaderno.",
+        "Correcta. Demuestra directamente que el escribano documentó tanto el logro final como los conflictos y retrasos, respaldando su intención de dejar un registro veraz.",
+        "Incorrecta. Este fragmento muestra la reacción emocional de Clara al encontrar a su bisabuela, no el propósito del escribano."
+      ],
+      "solution": "La cita sobre las anotaciones del escribano prueba que incluyó tanto la inauguración de 1844 como las discusiones y retrasos, lo que sustenta su intención de narrar la obra con veracidad.",
+      "hint": "Busca en el cuarto párrafo la oración que menciona directamente al escribano y lo que decidió incluir en el cuaderno.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Cuál es la idea principal que transmite el relato?",
+      "options": [
+        "Los archivos municipales deben trasladarse a la capital para evitar que se deterioren.",
+        "La historia también se construye con el esfuerzo cotidiano y la memoria de las comunidades comunes.",
+        "Los puentes de piedra resisten mejor las inundaciones que las pasarelas de madera.",
+        "Los libros escolares son inútiles porque solo mencionan batallas y personajes famosos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El texto nunca propone trasladar el archivo; al contrario, Clara pide copiar las páginas para resguardar esa memoria en el propio pueblo.",
+        "Correcta. A partir del cuaderno de 1842 y del cambio de mirada de Clara, el relato resalta que la historia abarca el trabajo colectivo de las personas comunes y merece conservarse.",
+        "Incorrecta. Aunque la nueva construcción sustituyó a la pasarela de madera, ese hecho es un detalle de la trama y no el mensaje central.",
+        "Incorrecta. El relato amplía la noción de historia que tenía Clara, pero no afirma que los libros escolares carezcan de valor."
+      ],
+      "solution": "Desde el desinterés inicial de Clara hasta su decisión de copiar el cuaderno antiguo, toda la narración gira en torno a reconocer que el esfuerzo colectivo y la memoria de la gente común forman parte esencial de la historia.",
+      "hint": "Compara lo que Clara pensaba sobre la historia al comienzo del relato con lo que descubre en el último párrafo."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $x \\neq 0$, ¿a qué expresión equivale $\\frac{x^9}{x^3}$?",
+  "options": [
+    "$x^3$",
+    "$x^6$",
+    "$x^{12}$",
+    "$x^{27}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Proviene de dividir los exponentes ($9 \\div 3 = 3$) en lugar de restarlos.",
+    "Correcta. Al dividir potencias con la misma base se conserva la base y se restan los exponentes: $x^{9-3} = x^6$.",
+    "Incorrecta. Resulta de sumar los exponentes ($9 + 3 = 12$), que es la regla para multiplicar potencias de igual base y no para dividirlas.",
+    "Incorrecta. Se obtiene al multiplicar los exponentes ($9 \\times 3 = 27$), lo cual corresponde a una potencia de una potencia."
+  ],
+  "solution": "Aplicamos la ley del cociente de potencias con la misma base, $\\frac{a^m}{a^n} = a^{m-n}$:\n\n$$\\frac{x^9}{x^3} = x^{9 - 3} = x^6$$",
+  "hint": "Cuando divides dos potencias que tienen la misma base, conserva la base y resta el exponente del denominador al del numerador.",
+  "check": {
+    "answer": "x**6",
+    "options": [
+      "x**3",
+      "x**6",
+      "x**12",
+      "x**27"
+    ]
+  }
+}

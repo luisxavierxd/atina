@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0035",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una cuadrilla de $12$ albañiles puede levantar una barda en $20$ días, trabajando todos al mismo ritmo y la misma cantidad de horas diarias. Después de trabajar $5$ días juntos, $4$ albañiles se retiran y los restantes aumentan en $25\\%$ sus horas diarias de trabajo hasta concluir la obra. ¿Cuántos días en total tomó levantar toda la barda?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Expresamos la obra total en jornadas-albañil originales:\n\n$$12 \\times 20 = 240\\text{ jornadas-albañil}$$\n\nEn los primeros $5$ días, los $12$ albañiles completan:\n\n$$12 \\times 5 = 60\\text{ jornadas-albañil}$$\n\nQuedan pendientes:\n\n$$240 - 60 = 180\\text{ jornadas-albañil}$$\n\nSe retiran $4$ albañiles, así que continúan $12 - 4 = 8$ albañiles. Como aumentan en $25\\%$ sus horas diarias, cada uno rinde $1.25 = \\frac{5}{4}$ de una jornada original por día. El avance diario del grupo es:\n\n$$8 \\times \\frac{5}{4} = 10\\text{ jornadas-albañil por día}$$\n\nLos días necesarios para terminar la parte restante son:\n\n$$\\frac{180}{10} = 18\\text{ días}$$\n\nSumando los $5$ días iniciales, el tiempo total fue:\n\n$$5 + 18 = 23\\text{ días}$$",
+  "hint": "Calcula cuántas jornadas-albañil quedan pendientes tras los primeros $5$ días, ajusta el rendimiento diario de los $8$ albañiles restantes por el aumento del $25\\%$ y al final suma los $5$ días iniciales.",
+  "check": {
+    "answer": "23"
+  }
+}

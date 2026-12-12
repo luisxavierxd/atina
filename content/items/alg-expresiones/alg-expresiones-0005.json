@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El área de un terreno rectangular en Morelos está dada por $x^2 - 5x - 24$ metros cuadrados, con $x > 8$. ¿Cuál de las siguientes factorizaciones representa el producto de su largo por su ancho?",
+  "options": [
+    "$(x - 6)(x + 4)$",
+    "$(x + 8)(x - 3)$",
+    "$(x - 8)(x + 3)$",
+    "$(x - 8)(x - 3)$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: aunque $(-6)(4) = -24$, su suma es $-6 + 4 = -2$, por lo que corresponde a $x^2 - 2x - 24$.",
+    "Incorrecta: se invirtieron los signos de los números, ya que $8 + (-3) = +5$, lo que corresponde a $x^2 + 5x - 24$.",
+    "Correcta: los números $-8$ y $3$ cumplen $(-8)(3) = -24$ y $-8 + 3 = -5$, así que $x^2 - 5x - 24 = (x - 8)(x + 3)$.",
+    "Incorrecta: ambos factores tienen signo negativo, lo cual da producto positivo $(-8)(-3) = +24$ y suma $-11$, es decir, $x^2 - 11x + 24$."
+  ],
+  "solution": "Para factorizar el trinomio $x^2 - 5x - 24$ en la forma $(x + p)(x + q)$, buscamos dos enteros $p$ y $q$ tales que:\n\n$$p \\cdot q = -24 \\quad \\text{y} \\quad p + q = -5$$\n\nComo el producto es negativo, tienen signos opuestos; como la suma es negativa, el de mayor valor absoluto es negativo. Probando divisores de $24$, encontramos $p = -8$ y $q = 3$, pues $(-8)(3) = -24$ y $-8 + 3 = -5$.\n\nPor lo tanto:\n\n$$x^2 - 5x - 24 = (x - 8)(x + 3)$$",
+  "hint": "Busca dos números enteros cuyo producto sea $-24$ y cuya suma sea $-5$.",
+  "check": {
+    "answer": "(x - 8)*(x + 3)",
+    "options": [
+      "(x - 6)*(x + 4)",
+      "(x + 8)*(x - 3)",
+      "(x - 8)*(x + 3)",
+      "(x - 8)*(x - 3)"
+    ]
+  }
+}

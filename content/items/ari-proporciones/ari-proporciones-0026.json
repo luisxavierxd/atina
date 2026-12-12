@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0026",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para preparar $2$ litros de agua de jamaica en una fonda se utilizan $3$ cucharadas de azúcar. Si se conserva la misma proporción, ¿cuántas cucharadas de azúcar se necesitan para preparar $8$ litros de agua de jamaica?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Como la cantidad de azúcar es directamente proporcional a los litros de agua, planteamos la proporción:\n\n$$\\frac{3}{2} = \\frac{x}{8}$$\n\nDespejamos $x$:\n\n$$x = \\frac{3 \\times 8}{2} = \\frac{24}{2} = 12$$\n\nTambién se puede notar que $8$ litros es $4$ veces $2$ litros, por lo que se requieren $3 \\times 4 = 12$ cucharadas de azúcar.",
+  "hint": "Identifica cuántas veces cabe $2$ en $8$ y multiplica por ese mismo factor la cantidad de cucharadas de azúcar.",
+  "check": {
+    "answer": "12"
+  }
+}

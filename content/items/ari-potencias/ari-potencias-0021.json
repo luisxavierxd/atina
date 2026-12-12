@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0021",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $2^5$?",
+  "options": [
+    "$7$",
+    "$10$",
+    "$25$",
+    "$32$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este resultado se obtiene al sumar la base y el exponente ($2 + 5 = 7$) en lugar de multiplicar la base por sí misma.",
+    "Incorrecta. Este resultado surge al multiplicar la base por el exponente ($2 \\cdot 5 = 10$) en lugar de calcular la potencia.",
+    "Incorrecta. Este resultado corresponde a intercambiar la base y el exponente, calculando $5^2 = 25$.",
+    "Correcta. La potencia $2^5$ indica multiplicar el $2$ por sí mismo cinco veces: $2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32$."
+  ],
+  "solution": "Para evaluar $2^5$, multiplicamos la base $2$ por sí misma $5$ veces:\n\n$2^5 = 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32$",
+  "hint": "Recuerda que el exponente indica cuántas veces se multiplica la base por sí misma, no un número por el cual multiplicar la base.",
+  "check": {
+    "answer": "32",
+    "options": [
+      "7",
+      "10",
+      "25",
+      "32"
+    ]
+  }
+}

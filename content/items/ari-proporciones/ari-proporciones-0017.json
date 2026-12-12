@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una panadería, $3$ piezas de pan dulce cuestan $24$ pesos. Si todas las piezas tienen el mismo precio, ¿cuánto cuestan $5$ piezas?",
+  "options": [
+    "$15$ pesos",
+    "$26$ pesos",
+    "$32$ pesos",
+    "$40$ pesos"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Surge de multiplicar $3 \\times 5 = 15$ sin considerar el costo de $24$ pesos.",
+    "Incorrecta. Proviene de sumar la diferencia de piezas ($5 - 3 = 2$) directamente al precio ($24 + 2 = 26$).",
+    "Incorrecta. Corresponde al costo de $4$ piezas ($24 + 8 = 32$), es decir, sumar el precio de una sola pieza adicional en lugar de dos.",
+    "Correcta. Cada pieza cuesta $\\frac{24}{3} = 8$ pesos, por lo que $5$ piezas cuestan $5 \\times 8 = 40$ pesos."
+  ],
+  "solution": "Primero calculamos el precio unitario de cada pieza de pan:\n$$\\frac{24}{3} = 8\\text{ pesos}$$\nLuego multiplicamos por $5$ piezas:\n$$5 \\times 8 = 40\\text{ pesos}$$\nLas $5$ piezas cuestan **$40$ pesos**.",
+  "hint": "Calcula primero cuánto cuesta una sola pieza de pan dulce y después multiplica por $5$.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "15",
+      "26",
+      "32",
+      "40"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0025",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El área de un terreno rectangular en un ejido está dada, en metros cuadrados, por la expresión $x^2 - 3x - 28$, con $x > 7$. ¿Cuál de las siguientes factorizaciones representa el área como el producto de su largo por su ancho?",
+  "options": [
+    "$(x + 7)(x - 4)$",
+    "$(x - 7)(x + 4)$",
+    "$(x - 7)(x - 4)$",
+    "$(x - 14)(x + 2)$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Al desarrollar $(x + 7)(x - 4)$ se obtiene $x^2 + 3x - 28$, con el signo invertido en el término lineal.",
+    "Correcta. Los números $-7$ y $+4$ cumplen $(-7)(4) = -28$ y $-7 + 4 = -3$, por lo que $x^2 - 3x - 28 = (x - 7)(x + 4)$.",
+    "Incorrecta. Al tomar ambos números negativos se obtiene $(-7)(-4) = +28$ y $-7 - 4 = -11$, es decir, $x^2 - 11x + 28$.",
+    "Incorrecta. Aunque $(-14)(2) = -28$, su suma es $-12$ y no $-3$, lo que corresponde a $x^2 - 12x - 28$."
+  ],
+  "solution": "Para factorizar el trinomio $x^2 - 3x - 28$, buscamos dos números cuyo producto sea $-28$ y cuya suma sea $-3$:\n\n1. Como el producto es negativo, un número debe ser positivo y el otro negativo.\n2. Como la suma es $-3$, el número de mayor valor absoluto debe ser negativo.\n3. Probando divisores de $28$: $-7 \\cdot 4 = -28$ y $-7 + 4 = -3$.\n\nPor tanto, $x^2 - 3x - 28 = (x - 7)(x + 4)$.",
+  "hint": "Busca dos números enteros que multiplicados den $-28$ y sumados den $-3$.",
+  "check": {
+    "answer": "(x - 7)*(x + 4)",
+    "options": [
+      "(x + 7)*(x - 4)",
+      "(x - 7)*(x + 4)",
+      "(x - 7)*(x - 4)",
+      "(x - 14)*(x + 2)"
+    ]
+  }
+}

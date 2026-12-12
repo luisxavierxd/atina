@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0011",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $2^5$?",
+  "answer": "32",
+  "accept": [],
+  "solution": "Para calcular $2^5$, multiplicamos la base $2$ por sí misma $5$ veces:\n\n$$2^5 = 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2$$\n\nCalculando paso a paso:\n- $2 \\cdot 2 = 4$\n- $4 \\cdot 2 = 8$\n- $8 \\cdot 2 = 16$\n- $16 \\cdot 2 = 32$\n\nPor lo tanto, el valor es $32$.",
+  "hint": "Recuerda que el exponente indica cuántas veces se multiplica la base por sí misma, no es una multiplicación entre la base y el exponente.",
+  "check": {
+    "answer": "32"
+  }
+}

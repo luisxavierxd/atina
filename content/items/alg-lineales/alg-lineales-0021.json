@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0021",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $3x = 18$?",
+  "options": [
+    "$6$",
+    "$15$",
+    "$21$",
+    "$54$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al dividir ambos lados de la ecuación entre $3$, se obtiene $x = \\frac{18}{3} = 6$.",
+    "Incorrecta. Este resultado aparece al restar $3$ a $18$ ($18 - 3 = 15$) en lugar de dividir entre $3$.",
+    "Incorrecta. Este resultado aparece al sumar $3$ a $18$ ($18 + 3 = 21$) en lugar de dividir entre $3$.",
+    "Incorrecta. Este resultado aparece al multiplicar $18$ por $3$ ($18 \\cdot 3 = 54$) en lugar de dividir entre $3$."
+  ],
+  "solution": "Para despejar $x$ en la ecuación $3x = 18$, dividimos ambos lados entre $3$:\n\n$$x = \\frac{18}{3} = 6$$\n\nComprobación: $3(6) = 18$.",
+  "hint": "Observa qué operación está haciendo el $3$ con la $x$ y aplica la operación inversa en ambos lados.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "15",
+      "21",
+      "54"
+    ]
+  }
+}

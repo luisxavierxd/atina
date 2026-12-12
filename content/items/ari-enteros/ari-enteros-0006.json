@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una terminal de autobuses en Puebla, la ruta A sale cada $12$ minutos y la ruta B cada $18$ minutos. Si ambas rutas salieron juntas a las $6{:}00$ a.m., ¿cuántas veces volverán a salir al mismo tiempo entre las $6{:}01$ a.m. y las $9{:}30$ a.m.?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$35$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el mínimo común múltiplo de $12$ y $18$ es $36$ minutos; en los $210$ minutos que van de las $6{:}00$ a las $9{:}30$, caben $5$ múltiplos positivos de $36$ ($36, 72, 108, 144$ y $180$).",
+    "Incorrecta: incluye la salida inicial de las $6{:}00$ a.m., aunque la pregunta pide las veces que volverán a coincidir a partir de las $6{:}01$ a.m.",
+    "Incorrecta: resulta de sumar los intervalos ($12 + 18 = 30$ minutos) en lugar de hallar el mínimo común múltiplo, obteniendo $210 \\div 30 = 7$.",
+    "Incorrecta: se obtiene al calcular el máximo común divisor ($6$ minutos) en lugar del mínimo común múltiplo y dividir $210 \\div 6 = 35$."
+  ],
+  "solution": "Primero determinamos cada cuántos minutos coinciden ambas salidas mediante el mínimo común múltiplo (mcm) de $12$ y $18$:\n\n- $12 = 2^2 \\times 3$\n- $18 = 2 \\times 3^2$\n\n$$\\text{mcm}(12, 18) = 2^2 \\times 3^2 = 4 \\times 9 = 36\\text{ minutos}$$\n\nAhora calculamos los minutos transcurridos desde las $6{:}00$ a.m. hasta las $9{:}30$ a.m.:\n\n$$3\\text{ horas y }30\\text{ minutos} = 3 \\times 60 + 30 = 210\\text{ minutos}$$\n\nDividimos $210$ entre $36$: $36 \\times 5 = 180$ y $36 \\times 6 = 216 > 210$.\n\nLas salidas simultáneas posteriores a las $6{:}00$ a.m. ocurren a los $36$, $72$, $108$, $144$ y $180$ minutos (es decir, a las $6{:}36$, $7{:}12$, $7{:}48$, $8{:}24$ y $9{:}00$ a.m.), lo que da un total de $5$ veces.",
+  "hint": "Calcula cada cuántos minutos coinciden usando el mínimo común múltiplo de $12$ y $18$, y luego conviértelo al total de minutos que hay de las $6{:}00$ a las $9{:}30$ a.m.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "35"
+    ]
+  }
+}

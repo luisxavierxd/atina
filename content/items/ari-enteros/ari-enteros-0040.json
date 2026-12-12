@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos enteros positivos $a$ y $b$ cumplen que $\\text{mcd}(a, b) = 15$ y $\\text{mcm}(a, b) = 180$. Si ninguno de los dos números es múltiplo del otro, ¿cuál es el valor de $a + b$?",
+  "options": [
+    "$105$",
+    "$120$",
+    "$165$",
+    "$195$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: escribiendo $a = 15x$ y $b = 15y$ con $\\text{mcd}(x, y) = 1$, se obtiene $xy = 12$; el único par válido que evita múltiplos entre sí es $(3, 4)$, que da $45 + 60 = 105$.",
+    "Incorrecta: resulta de usar la factorización $12 = 2 \\times 6$ ($a = 30$, $b = 90$), olvidando que $2$ y $6$ no son primos entre sí (su $\\text{mcd}$ sería $30$, no $15$).",
+    "Incorrecta: resulta de restar el $\\text{mcd}$ al $\\text{mcm}$ ($180 - 15 = 165$).",
+    "Incorrecta: resulta de usar $a = 15$ y $b = 180$ ($15 + 180 = 195$), ignorando la condición de que ninguno puede ser múltiplo del otro."
+  ],
+  "solution": "Como $\\text{mcd}(a, b) = 15$, podemos escribir:\n\n$$a = 15x, \\qquad b = 15y$$\n\ndonde $x$ y $y$ son enteros positivos primos entre sí ($\\text{mcd}(x, y) = 1$).\n\nUsando la relación del mínimo común múltiplo:\n\n$$\\text{mcm}(a, b) = 15xy = 180 \\implies xy = \\frac{180}{15} = 12$$\n\nAnalizamos todas las factorizaciones de $12$ en dos enteros positivos:\n\n- $1 \\times 12$: da $a = 15$ y $b = 180$, pero $180$ es múltiplo de $15$ (descartado).\n- $2 \\times 6$: $\\text{mcd}(2, 6) = 2 \\neq 1$, por lo que $\\text{mcd}(30, 90) = 30 \\neq 15$ (descartado).\n- $3 \\times 4$: $\\text{mcd}(3, 4) = 1$, lo que da $a = 15(3) = 45$ y $b = 15(4) = 60$. Ninguno es múltiplo del otro, $\\text{mcd}(45, 60) = 15$ y $\\text{mcm}(45, 60) = 180$.\n\nPor lo tanto:\n\n$$a + b = 45 + 60 = 105$$",
+  "hint": "Expresa $a = 15x$ y $b = 15y$ donde $x$ y $y$ no tengan divisores comunes mayores que $1$, y determina cuánto vale $xy$.",
+  "check": {
+    "answer": "105",
+    "options": [
+      "105",
+      "120",
+      "165",
+      "195"
+    ]
+  }
+}

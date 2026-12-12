@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un listón mide $\\frac{5}{6}$ de metro. Si se corta un tramo de $\\frac{1}{4}$ de metro para hacer un adorno, ¿cuántos metros de listón quedan?",
+  "options": [
+    "$\\frac{7}{12}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{13}{12}$",
+    "$2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: usando denominador común $12$, se tiene $\\frac{5}{6} - \\frac{1}{4} = \\frac{10}{12} - \\frac{3}{12} = \\frac{7}{12}$.",
+    "Incorrecta: se obtiene al restar solo los numeradores ($5 - 1 = 4$) y conservar el denominador mayor ($6$), simplificando $\\frac{4}{6} = \\frac{2}{3}$.",
+    "Incorrecta: resulta de sumar las fracciones ($\\frac{5}{6} + \\frac{1}{4} = \\frac{13}{12}$) en vez de restarlas.",
+    "Incorrecta: proviene de restar numeradores y denominadores por separado ($\\frac{5-1}{6-4} = \\frac{4}{2} = 2$)."
+  ],
+  "solution": "Debemos calcular la diferencia $\\frac{5}{6} - \\frac{1}{4}$.\n\n1. El mínimo común múltiplo de $6$ y $4$ es $12$.\n2. Convertimos ambas fracciones a doceavos:\n\n$$\\frac{5}{6} = \\frac{10}{12}, \\qquad \\frac{1}{4} = \\frac{3}{12}$$\n\n3. Restamos los numeradores:\n\n$$\\frac{10}{12} - \\frac{3}{12} = \\frac{7}{12}$$\n\nQuedan $\\frac{7}{12}$ de metro de listón.",
+  "hint": "Busca el mínimo común múltiplo de $6$ y $4$ para expresar ambas fracciones con el mismo denominador antes de restar.",
+  "check": {
+    "answer": "Rational(7,12)",
+    "options": [
+      "Rational(7,12)",
+      "Rational(2,3)",
+      "Rational(13,12)",
+      "2"
+    ]
+  }
+}

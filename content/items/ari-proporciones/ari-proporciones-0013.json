@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano de un terreno dibujado a escala $1:250$, un jardín rectangular mide $4$ cm de largo y $2.4$ cm de ancho. ¿Cuál es el área real del jardín en metros cuadrados?",
+  "options": [
+    "$9.6\\text{ m}^2$",
+    "$24\\text{ m}^2$",
+    "$32\\text{ m}^2$",
+    "$60\\text{ m}^2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Corresponde al área en el plano ($4 \\times 2.4 = 9.6$) sin aplicar la escala.",
+    "Incorrecta. Resulta de multiplicar el área del plano ($9.6$) por $2.5$ una sola vez ($9.6 \\times 2.5 = 24$), olvidando escalar tanto el largo como el ancho.",
+    "Incorrecta. Corresponde al perímetro real del jardín ($2(10 + 6) = 32\\text{ m}$) en lugar de su área.",
+    "Correcta. Como $1\\text{ cm}$ equivale a $250\\text{ cm} = 2.5\\text{ m}$, el largo real es $4 \\times 2.5 = 10\\text{ m}$ y el ancho real es $2.4 \\times 2.5 = 6\\text{ m}$; así, el área es $10 \\times 6 = 60\\text{ m}^2$."
+  ],
+  "solution": "1. Interpretamos la escala $1:250$ en metros: $1\\text{ cm}$ en el plano equivale a $250\\text{ cm} = 2.5\\text{ m}$ en la realidad.\n\n2. Calculamos las dimensiones reales del jardín:\n- Largo real: $4 \\times 2.5 = 10\\text{ m}$\n- Ancho real: $2.4 \\times 2.5 = 6\\text{ m}$\n\n3. Calculamos el área real:\n$$A = 10 \\times 6 = 60\\text{ m}^2$$\n\nEl área real del jardín es de **$60\\text{ m}^2$**.",
+  "hint": "Convierte primero el largo y el ancho a metros reales por separado, y después calcula el área del rectángulo.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "Rational(48,5)",
+      "24",
+      "32",
+      "60"
+    ]
+  }
+}

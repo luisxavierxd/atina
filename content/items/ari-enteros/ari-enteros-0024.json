@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el mínimo común múltiplo (mcm) de $12$ y $18$?",
+  "options": [
+    "$6$",
+    "$30$",
+    "$36$",
+    "$216$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error de concepto: se calculó el máximo común divisor (mcd) de $12$ y $18$ en lugar del mínimo común múltiplo.",
+    "Error al sumar $12 + 18 = 30$, valor que no es múltiplo de $12$ ni de $18$.",
+    "Correcta. Al factorizar, $12 = 2^2 \\times 3$ y $18 = 2 \\times 3^2$, por lo que $\\text{mcm}(12, 18) = 2^2 \\times 3^2 = 36$.",
+    "Error al multiplicar directamente $12 \\times 18 = 216$; aunque es un múltiplo común, no es el menor."
+  ],
+  "solution": "Descomponemos ambos números en factores primos:\n\n$$12 = 2^2 \\times 3$$\n$$18 = 2 \\times 3^2$$\n\nTomamos cada factor primo con su mayor exponente:\n\n$$\\text{mcm}(12, 18) = 2^2 \\times 3^2 = 4 \\times 9 = 36$$",
+  "hint": "Escribe los primeros múltiplos de $12$ y de $18$, o usa su descomposición en factores primos tomando los mayores exponentes.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "6",
+      "30",
+      "36",
+      "216"
+    ]
+  }
+}

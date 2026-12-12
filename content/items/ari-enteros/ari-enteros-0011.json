@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0011",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "A las 6:00 a. m., la temperatura en Toluca era de $-4\\,^{\\circ}\\text{C}$. Al mediodía, la temperatura había subido $17\\,^{\\circ}\\text{C}$. ¿Cuál era la temperatura al mediodía, en grados Celsius?",
+  "answer": "13",
+  "accept": [],
+  "solution": "Para encontrar la temperatura al mediodía, sumamos el aumento a la temperatura inicial:\n\n$$-4 + 17 = 13$$\n\nLa temperatura al mediodía era de $13\\,^{\\circ}\\text{C}$.",
+  "hint": "Suma el aumento de temperatura al valor negativo inicial.",
+  "check": {
+    "answer": "13"
+  }
+}

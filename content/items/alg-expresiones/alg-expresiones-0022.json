@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar la expresión $-3x(2x - 5)$?",
+  "options": [
+    "$-6x^2 - 15x$",
+    "$-6x^2 - 5$",
+    "$-6x + 15$",
+    "$-6x^2 + 15x$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Al multiplicar $(-3x)(-5)$ se conserva el signo negativo en lugar de aplicar la regla de los signos (menos por menos da más).",
+    "Incorrecta. Solo se multiplica $-3x$ por $2x$ y se omite distribuir $-3x$ al segundo término $-5$.",
+    "Incorrecta. Se multiplica el binomio únicamente por $-3$, omitiendo el factor $x$ en ambos términos.",
+    "Correcta. Al aplicar la propiedad distributiva: $(-3x)(2x) = -6x^2$ y $(-3x)(-5) = 15x$, lo que da $-6x^2 + 15x$."
+  ],
+  "solution": "Aplicamos la propiedad distributiva multiplicando $-3x$ por cada término dentro del paréntesis:\n\n1. Primer término: $(-3x)(2x) = -6x^2$.\n2. Segundo término: $(-3x)(-5) = +15x$.\n\nAl juntar ambos resultados se obtiene $-6x^2 + 15x$.",
+  "hint": "Multiplica $-3x$ por cada uno de los dos términos del paréntesis, cuidando tanto la ley de los signos como los exponentes de $x$.",
+  "check": {
+    "answer": "-6*x**2 + 15*x",
+    "options": [
+      "-6*x**2 - 15*x",
+      "-6*x**2 - 5",
+      "-6*x + 15",
+      "-6*x**2 + 15*x"
+    ]
+  }
+}

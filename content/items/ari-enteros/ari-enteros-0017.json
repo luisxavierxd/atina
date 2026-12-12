@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0017",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuántos divisores positivos del número $90$ son números pares?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Factorizamos $90$ en números primos:\n\n$$90 = 2^1 \\times 3^2 \\times 5^1$$\n\nTodo divisor positivo de $90$ tiene la forma $2^a \\times 3^b \\times 5^c$, con $a \\in \\{0, 1\\}$, $b \\in \\{0, 1, 2\\}$ y $c \\in \\{0, 1\\}$.\n\nPara que el divisor sea par, debe incluir el factor $2$, por lo que $a = 1$ ($1$ opción). Para $b$ hay $3$ opciones y para $c$ hay $2$ opciones:\n\n$$1 \\times 3 \\times 2 = 6$$\n\nTambién podemos verificarlo listando todos los divisores positivos de $90$: $1, 2, 3, 5, 6, 9, 10, 15, 18, 30, 45, 90$. Los pares son $2, 6, 10, 18, 30$ y $90$, es decir, $6$ divisores.",
+  "hint": "Encuentra primero la factorización prima de $90$ o haz pares de factores cuyo producto sea $90$, y luego cuenta solo los pares.",
+  "check": {
+    "answer": "6"
+  }
+}

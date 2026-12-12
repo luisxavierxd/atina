@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un artesano en Oaxaca tiene $48$ alebrijes y $72$ vasijas de barro negro. Quiere armar el mayor número posible de cajas iguales, de modo que todas tengan la misma cantidad de alebrijes y la misma cantidad de vasijas, sin que sobre ninguna pieza. ¿Cuántas piezas en total contendrá cada caja?",
+  "options": [
+    "$5$",
+    "$10$",
+    "$15$",
+    "$24$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el mayor número de cajas es $\\text{mcd}(48, 72) = 24$, por lo que cada caja lleva $48 \\div 24 = 2$ alebrijes y $72 \\div 24 = 3$ vasijas, es decir, $2 + 3 = 5$ piezas.",
+    "Incorrecta: resulta de formar $12$ cajas en vez de $24$, obteniendo $4 + 6 = 10$ piezas por caja.",
+    "Incorrecta: resulta de formar $8$ cajas en vez de $24$, obteniendo $6 + 9 = 15$ piezas por caja.",
+    "Incorrecta: $24$ es el número máximo de cajas que se pueden armar, no la cantidad de piezas dentro de cada caja."
+  ],
+  "solution": "Primero encontramos el mayor número posible de cajas iguales, que corresponde al $\\text{mcd}(48, 72)$:\n\n- $48 = 2^4 \\times 3$\n- $72 = 2^3 \\times 3^2$\n- $\\text{mcd}(48, 72) = 2^3 \\times 3 = 24$ cajas.\n\nAhora calculamos cuántas piezas de cada tipo van en cada caja:\n\n- Alebrijes por caja: $48 \\div 24 = 2$\n- Vasijas por caja: $72 \\div 24 = 3$\n\nEn total, cada caja contendrá $2 + 3 = 5$ piezas.",
+  "hint": "Calcula primero el máximo número de cajas usando el $\\text{mcd}$ y luego divide cada cantidad de piezas entre ese número de cajas.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "24"
+    ]
+  }
+}

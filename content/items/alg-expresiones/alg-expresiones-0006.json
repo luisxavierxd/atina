@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la expresión simplificada equivalente a $(x + 4)(x - 4) - (x - 3)^2$?",
+  "options": [
+    "$-6x - 25$",
+    "$6x - 25$",
+    "$-6x - 7$",
+    "$6x - 7$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se desarrolló $(x - 3)^2$ como $x^2 + 6x + 9$, lo que al restar produce $-6x - 25$.",
+    "Correcta: $(x^2 - 16) - (x^2 - 6x + 9) = x^2 - 16 - x^2 + 6x - 9 = 6x - 25$.",
+    "Incorrecta: no se distribuyó el signo negativo a todos los términos del segundo paréntesis, dejando $-6x + 9$ sin cambiar de signo y obteniendo $-6x - 7$.",
+    "Incorrecta: se cambió el signo de $-6x$ pero se olvidó cambiar el signo de $+9$, calculando $-16 + 9 = -7$."
+  ],
+  "solution": "Desarrollamos primero cada producto notable por separado:\n\n- Producto de binomios conjugados: $(x + 4)(x - 4) = x^2 - 16$.\n- Cuadrado de un binomio: $(x - 3)^2 = x^2 - 6x + 9$.\n\nSustituimos ambos resultados manteniendo los paréntesis para no cometer errores de signo:\n\n$$(x^2 - 16) - (x^2 - 6x + 9) = x^2 - 16 - x^2 + 6x - 9$$\n\nReducimos términos semejantes:\n\n$$(x^2 - x^2) + 6x + (-16 - 9) = 6x - 25$$",
+  "hint": "Desarrolla primero $(x + 4)(x - 4)$ y $(x - 3)^2$ dentro de paréntesis, y luego distribuye el signo menos a los tres términos del segundo desarrollo.",
+  "check": {
+    "answer": "6*x - 25",
+    "options": [
+      "-6*x - 25",
+      "6*x - 25",
+      "-6*x - 7",
+      "6*x - 7"
+    ]
+  }
+}

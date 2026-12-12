@@ -56,9 +56,13 @@ export function unitP(ctx: Pick<SelectContext, 'state'>, u: Unit): number {
   return s / u.items.length;
 }
 
+/** Todas las habilidades que evalúa una unidad (en un set, las de cada pregunta). */
+export const unitSkills = (u: Unit): Set<SkillId> => new Set(u.items.flatMap((it) => it.skills.map((s) => s.id)));
+const hasSkill = (u: Unit, s: SkillId) => u.items.some((it) => it.skills.some((k) => k.id === s));
+
 function eligible(ctx: SelectContext, u: Unit): boolean {
   if (ctx.used.has(u.id)) return false;
-  if (ctx.allowed && !ctx.allowed.has(u.skill)) return false;
+  if (ctx.allowed && ![...unitSkills(u)].some((s) => ctx.allowed!.has(s))) return false;
   return !u.items.some((it) => isBlocked(ctx.review, it.id, ctx.now));
 }
 
@@ -76,7 +80,8 @@ function weightedPick<T>(xs: T[], w: (x: T) => number, rng: () => number): T | u
 
 /** Habilidad débil: probabilidad ∝ peso en el examen · e^(−μ/τ). */
 function pickSkill(ctx: SelectContext, candidates: Unit[], tau = 0.6): SkillId | undefined {
-  const skills = [...new Set(candidates.map((u) => u.skill))];
+  let skills = [...new Set(candidates.flatMap((u) => [...unitSkills(u)]))];
+  if (ctx.allowed) skills = skills.filter((s) => ctx.allowed!.has(s));
   return weightedPick(skills, (s) => (ctx.skillWeight[s] ?? 1) * Math.exp(-muOf(ctx, s) / tau), ctx.rng);
 }
 
@@ -105,7 +110,7 @@ export function pickToday(ctx: SelectContext): Selection | null {
   const candidates = fresh.length ? fresh : pool;
   const skill = pickSkill(ctx, candidates)!;
   const target = challenge ? TARGET.challenge : TARGET.mid;
-  const unit = closestTo(ctx, candidates.filter((u) => u.skill === skill), target)!;
+  const unit = closestTo(ctx, candidates.filter((u) => hasSkill(u, skill)), target)!;
   return { unit, bucket: challenge ? 'challenge' : 'weak' };
 }
 
@@ -116,26 +121,42 @@ export function pickTopic(ctx: SelectContext): Selection | null {
   const fresh = pool.filter((u) => !u.items.some((it) => ctx.review.cards.has(it.id)));
   const candidates = fresh.length ? fresh : pool;
   const skill = pickSkill(ctx, candidates)!;
-  return { unit: closestTo(ctx, candidates.filter((u) => u.skill === skill), TARGET.mid)!, bucket: 'topic' };
+  return { unit: closestTo(ctx, candidates.filter((u) => hasSkill(u, skill)), TARGET.mid)!, bucket: 'topic' };
 }
 
 /** Diagnóstico: máxima información (P ≈ 0.5) en la habilidad más incierta (σ alta). */
 export function pickDiagnostic(ctx: SelectContext): Selection | null {
-  const pool = ctx.units.filter((u) => eligible(ctx, u) && u.items.length === 1);
+  const pool = ctx.units.filter((u) => eligible(ctx, u));
   if (pool.length === 0) return null;
-  const skills = [...new Set(pool.map((u) => u.skill))];
+  const skills = [...new Set(pool.flatMap((u) => [...unitSkills(u)]))];
   const sigma = (s: SkillId) => ctx.state[s]?.sigma ?? 1;
   const maxSigma = Math.max(...skills.map(sigma));
   const top = skills.filter((s) => sigma(s) >= maxSigma - 1e-9);
   const skill = weightedPick(top, (s) => ctx.skillWeight[s] ?? 1, ctx.rng)!;
-  return { unit: closestTo(ctx, pool.filter((u) => u.skill === skill), TARGET.closing)!, bucket: 'diagnostic' };
+  // Prefiere reactivos sueltos (más rápidos); usa un set sólo si la habilidad no tiene sueltos.
+  const withSkill = pool.filter((u) => hasSkill(u, skill));
+  const singles = withSkill.filter((u) => u.items.length === 1);
+  return { unit: closestTo(ctx, singles.length ? singles : withSkill, TARGET.closing)!, bucket: 'diagnostic' };
 }
 
-/** Reto de cierre: 5 reactivos sueltos de b alto (P ≈ 0.5) de una habilidad. */
+/**
+ * Reto de cierre (G2): reactivos de b alto (P ≈ 0.5) hasta juntar `n` preguntas de la habilidad.
+ * Los sets entran completos, pero sólo cuentan sus preguntas de esa habilidad.
+ */
 export function pickChallengeSet(ctx: SelectContext, skill: SkillId, n = 5): Unit[] {
+  const ofSkill = (u: Unit) => u.items.filter((it) => it.skills.some((k) => k.id === skill));
   const pool = ctx.units
-    .filter((u) => u.skill === skill && u.items.length === 1 && !ctx.used.has(u.id))
-    .map((u) => ({ u, d: Math.abs(unitP(ctx, u) - TARGET.closing) }))
+    .filter((u) => !ctx.used.has(u.id) && ofSkill(u).length > 0)
+    .map((u) => ({ u, d: Math.abs(unitP(ctx, u) - TARGET.closing) + (u.items.length > 1 ? 0.05 : 0) }))
     .sort((a, b) => a.d - b.d);
-  return pool.slice(0, n).map((x) => x.u);
+  const out: Unit[] = [];
+  let count = 0;
+  for (const { u } of pool) {
+    if (count >= n) break;
+    const k = ofSkill(u).length;
+    if (count + k > n + 2) continue;
+    out.push(u);
+    count += k;
+  }
+  return out;
 }

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para $x \\neq \\frac{1}{2}$ y $x \\neq -\\frac{1}{2}$, ¿cuál es la forma simplificada de la expresión $\\frac{2x^2 - 5x - 3}{4x^2 - 1}$?",
+  "options": [
+    "$\\frac{x - 3}{2x + 1}$",
+    "$\\frac{x + 3}{2x - 1}$",
+    "$\\frac{x + 3}{2x + 1}$",
+    "$\\frac{x - 3}{2x - 1}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: al simplificar se canceló equivocadamente $(2x - 1)$ en lugar de $(2x + 1)$, dejando el factor incorrecto en el denominador.",
+    "Incorrecta: se cometió un error de signo en el término constante del numerador al factorizarlo.",
+    "Incorrecta: se factorizó el numerador con los signos invertidos como $(2x - 1)(x + 3)$ (que equivale a $2x^2 + 5x - 3$) y luego se canceló $(2x - 1)$.",
+    "Correcta: al factorizar se obtiene $\\frac{(2x + 1)(x - 3)}{(2x + 1)(2x - 1)}$; cancelando el factor común $(2x + 1)$ queda $\\frac{x - 3}{2x - 1}$."
+  ],
+  "solution": "Factorizamos el numerador y el denominador por separado.\n\nPara el numerador $2x^2 - 5x - 3$, buscamos dos números cuyo producto sea $2(-3) = -6$ y cuya suma sea $-5$; esos números son $-6$ y $1$:\n\n$$2x^2 - 6x + x - 3 = 2x(x - 3) + 1(x - 3) = (2x + 1)(x - 3)$$\n\nPara el denominador $4x^2 - 1$, aplicamos diferencia de cuadrados:\n\n$$4x^2 - 1 = (2x)^2 - 1^2 = (2x + 1)(2x - 1)$$\n\nSustituimos en la fracción y cancelamos el factor común $(2x + 1)$, válido pues $x \\neq -\\frac{1}{2}$:\n\n$$\\frac{(2x + 1)(x - 3)}{(2x + 1)(2x - 1)} = \\frac{x - 3}{2x - 1}$$",
+  "hint": "Factoriza el numerador como producto de dos binomios y el denominador como una diferencia de cuadrados para cancelar el factor común.",
+  "check": {
+    "answer": "(x - 3)/(2*x - 1)",
+    "options": [
+      "(x - 3)/(2*x + 1)",
+      "(x + 3)/(2*x - 1)",
+      "(x + 3)/(2*x + 1)",
+      "(x - 3)/(2*x - 1)"
+    ]
+  }
+}

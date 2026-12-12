@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el sistema de ecuaciones:\n\n$3x + 2y = 21$\n\n$x - y = -3$\n\n¿cuál es el valor de $y$?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$10$",
+    "$30$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error de variable: corresponde al valor de $x$ ($x = 3$) en lugar del valor de $y$.",
+    "Correcta: al multiplicar la segunda ecuación por $3$ se obtiene $3x - 3y = -9$; al restarla de la primera resulta $5y = 30$, de donde $y = 6$.",
+    "Error al escalar: al multiplicar $x - y = -3$ por $3$ se omitió multiplicar $-y$, quedando $3x - y = -9$; al restar de la primera se obtuvo $3y = 30$ y $y = 10$.",
+    "Paso omitido: se llegó a $5y = 30$, pero se olvidó dividir entre $5$ (o se cometió un error de signo obteniendo $y = 30$)."
+  ],
+  "solution": "1. Multiplicamos la segunda ecuación por $3$ para igualar el coeficiente de $x$:\n$$3(x - y) = 3(-3) \\implies 3x - 3y = -9$$\n2. Restamos esta ecuación de la primera:\n$$(3x + 2y) - (3x - 3y) = 21 - (-9)$$\n$$5y = 30$$\n3. Dividimos entre $5$:\n$$y = 6$$\n4. Verificación: de $x - 6 = -3$ se tiene $x = 3$, y $3(3) + 2(6) = 9 + 12 = 21$.",
+  "hint": "Multiplica la segunda ecuación por $3$ para eliminar $x$, o despeja $x$ en la segunda ecuación y sustitúyela en la primera.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "3",
+      "6",
+      "10",
+      "30"
+    ]
+  }
+}

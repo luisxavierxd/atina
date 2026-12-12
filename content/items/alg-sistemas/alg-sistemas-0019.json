@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una cooperativa produjo dos lotes de café, uno de variedad arábica y otro de variedad robusta, con un costo total de producción de $10\\,000$ pesos entre ambos. Al venderlos, obtuvo una ganancia del $20\\%$ sobre el costo del lote de arábica y del $35\\%$ sobre el costo del lote de robusta, logrando una ganancia total de $2\\,600$ pesos. ¿Cuál fue el precio de venta, en pesos, del lote de café arábica?",
+  "options": [
+    "$4\\,000$",
+    "$5\\,400$",
+    "$6\\,000$",
+    "$7\\,200$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error: encontró el costo de producción del lote de café robusta ($4\\,000$ pesos) en lugar del precio de venta del lote de arábica.",
+    "Error: calculó el precio de venta del lote de café robusta ($4\\,000 + 35\\%$ de $4\\,000 = 5\\,400$) en lugar del lote de arábica.",
+    "Error: obtuvo correctamente el costo de producción del lote de arábica ($6\\,000$ pesos), pero olvidó sumar la ganancia del $20\\%$ para obtener el precio de venta.",
+    "Correcta: el sistema da $a = 6\\,000$ y $r = 4\\,000$; al sumar el $20\\%$ de ganancia ($1\\,200$ pesos) al costo del lote de arábica, su precio de venta es $7\\,200$ pesos."
+  ],
+  "solution": "Sea $a$ el costo de producción del lote de arábica y $r$ el del lote de robusta. Planteamos el sistema:\n\n$a + r = 10\\,000$\n\n$0.20a + 0.35r = 2\\,600$\n\nMultiplicamos la segunda ecuación por $20$ para trabajar con enteros:\n\n$4a + 7r = 52\\,000$\n\nMultiplicamos la primera ecuación por $7$:\n\n$7a + 7r = 70\\,000$\n\nRestamos la ecuación $4a + 7r = 52\\,000$ de $7a + 7r = 70\\,000$:\n\n$3a = 18\\,000 \\implies a = 6\\,000$\n\nEntonces $r = 10\\,000 - 6\\,000 = 4\\,000$.\n\nComprobación de la ganancia: $20\\%$ de $6\\,000$ es $1\\,200$, y $35\\%$ de $4\\,000$ es $1\\,400$; la suma es $1\\,200 + 1\\,400 = 2\\,600$ pesos.\n\nPor último, calculamos el precio de venta del lote de arábica sumando su costo y su ganancia:\n\n$6\\,000 + 1\\,200 = 7\\,200$ pesos.",
+  "hint": "Primero usa un sistema de ecuaciones para hallar el costo de producción de cada lote; después recuerda que el precio de venta incluye la ganancia.",
+  "check": {
+    "answer": "7200",
+    "options": [
+      "4000",
+      "5400",
+      "6000",
+      "7200"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "alg-expresiones-0040",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $u$ y $v$ son números reales que satisfacen la igualdad $u^2 - 6uv + 13v^2 - 20v + 25 = 0$, ¿cuál es el valor de $u$?",
+  "answer": "7.5",
+  "accept": [
+    "15/2",
+    "7.50",
+    "30/4",
+    "45/6",
+    "60/8"
+  ],
+  "solution": "Se separa el término $13v^2$ como $9v^2 + 4v^2$ para formar dos trinomios cuadrados perfectos:\n\n$$(u^2 - 6uv + 9v^2) + (4v^2 - 20v + 25) = 0$$\n\nAl factorizar cada paréntesis se obtiene:\n\n$$(u - 3v)^2 + (2v - 5)^2 = 0$$\n\nComo $u$ y $v$ son números reales, el cuadrado de cualquier expresión real es mayor o igual que cero. Para que la suma de dos cuadrados sea cero, cada uno debe ser igual a cero:\n\n$$2v - 5 = 0 \\implies v = \\frac{5}{2}$$\n\n$$u - 3v = 0 \\implies u = 3v = 3\\left(\\frac{5}{2}\\right) = \\frac{15}{2} = 7.5$$",
+  "hint": "Descompón $13v^2$ en dos términos de manera que toda la expresión pueda reescribirse como la suma de dos binomios al cuadrado igualada a cero.",
+  "check": {
+    "answer": "Rational(15,2)"
+  }
+}

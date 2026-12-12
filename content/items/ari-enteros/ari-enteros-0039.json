@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una cooperativa de café en Chiapas hay entre $250$ y $300$ bolsas de café. Si las bolsas se agrupan de $6$ en $6$, de $8$ en $8$ o de $9$ en $9$, siempre sobran $5$ bolsas. Si en lugar de eso se agrupan de $11$ en $11$, ¿cuántas bolsas sobran?",
+  "options": [
+    "$2$",
+    "$5$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de olvidar sumar las $5$ bolsas sobrantes y dividir $288$ entre $11$, cuyo residuo es $2$.",
+    "Incorrecta: supone erróneamente que el residuo de $5$ se mantiene al cambiar el tamaño del grupo a $11$.",
+    "Correcta: $\\text{mcm}(6, 8, 9) = 72$; el único número de la forma $72k + 5$ entre $250$ y $300$ es $288 + 5 = 293$, y al dividir $293$ entre $11$ sobran $7$ bolsas.",
+    "Incorrecta: resulta de restar $5$ en lugar de sumar ($288 - 5 = 283$), pues $283$ dividido entre $11$ deja residuo $8$."
+  ],
+  "solution": "Sea $N$ la cantidad total de bolsas. Como siempre sobran $5$ al dividir $N$ entre $6$, $8$ y $9$, el número $N - 5$ es múltiplo común de $6$, $8$ y $9$.\n\n1. Calculamos el mínimo común múltiplo:\n   - $6 = 2 \\times 3$, $8 = 2^3$, $9 = 3^2$.\n   - $\\text{mcm}(6, 8, 9) = 2^3 \\times 3^2 = 72$.\n\n2. Entonces $N = 72k + 5$ para algún entero positivo $k$. Buscamos el valor entre $250$ y $300$:\n   - Para $k = 3$: $72(3) + 5 = 221$ (menor que $250$).\n   - Para $k = 4$: $72(4) + 5 = 288 + 5 = 293$ (está entre $250$ y $300$).\n   - Para $k = 5$: $72(5) + 5 = 365$ (mayor que $300$).\n\n3. Dividimos $N = 293$ entre $11$:\n   $$293 = 11 \\times 26 + 7$$\n\nAl agrupar de $11$ en $11$ sobran $7$ bolsas.",
+  "hint": "Si restas $5$ al total de bolsas, obtienes un múltiplo común de $6$, $8$ y $9$; usa el $\\text{mcm}$ para hallar la cantidad exacta entre $250$ y $300$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "2",
+      "5",
+      "7",
+      "8"
+    ]
+  }
+}

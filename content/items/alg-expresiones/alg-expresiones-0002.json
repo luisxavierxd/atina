@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería de Guadalajara, un paquete escolar cuesta $(2a + 5)$ pesos y una caja de colores cuesta $(a - 2)$ pesos. Si Sofía compra $3$ paquetes escolares y $1$ caja de colores, ¿qué expresión representa el total que paga en pesos?",
+  "options": [
+    "$7a + 13$",
+    "$7a + 3$",
+    "$6a + 13$",
+    "$7a + 17$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el total es $3(2a + 5) + (a - 2) = 6a + 15 + a - 2 = 7a + 13$.",
+    "Incorrecta: al aplicar la propiedad distributiva se olvidó multiplicar el $3$ por $5$, obteniendo $6a + 5 + a - 2 = 7a + 3$.",
+    "Incorrecta: se olvidó sumar la $a$ correspondiente a la caja de colores, calculando solo $6a + 15 - 2 = 6a + 13$.",
+    "Incorrecta: se sumó $15 + 2 = 17$ en lugar de restar $15 - 2 = 13$."
+  ],
+  "solution": "Planteamos la expresión del costo total sumando $3$ paquetes escolares y $1$ caja de colores:\n\n$$3(2a + 5) + (a - 2)$$\n\nAplicamos la propiedad distributiva:\n\n$$6a + 15 + a - 2$$\n\nReducimos términos semejantes:\n\n$$(6a + a) + (15 - 2) = 7a + 13$$",
+  "hint": "Multiplica por $3$ ambos términos del precio del paquete escolar antes de sumar el precio de la caja de colores.",
+  "check": {
+    "answer": "7*a + 13",
+    "options": [
+      "7*a + 13",
+      "7*a + 3",
+      "6*a + 13",
+      "7*a + 17"
+    ]
+  }
+}

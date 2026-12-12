@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un carpintero tiene una placa cuadrada de madera de lado $(x + 6)\\text{ cm}$ y le recorta en una esquina un cuadrado de lado $4\\text{ cm}$. ¿Qué expresión representa el área, en $\\text{cm}^2$, de la placa que queda?",
+  "options": [
+    "$x^2 + 20$",
+    "$x^2 + 12x + 20$",
+    "$x^2 + 12x + 32$",
+    "$x^2 + 4x + 4$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se desarrolló $(x + 6)^2$ como $x^2 + 36$ omitiendo el doble producto $12x$, y luego se restó $16$.",
+    "Correcta. El área restante es $(x + 6)^2 - 4^2 = (x^2 + 12x + 36) - 16 = x^2 + 12x + 20$.",
+    "Incorrecta. Se restó el lado $4$ en lugar del área del cuadrado recortado ($4^2 = 16$).",
+    "Incorrecta. Se restaron primero las longitudes de los lados y luego se elevó al cuadrado: $(x + 6 - 4)^2 = (x + 2)^2 = x^2 + 4x + 4$."
+  ],
+  "solution": "1. El área original de la placa cuadrada es $(x + 6)^2$.\n2. El área del cuadrado recortado es $4^2 = 16$.\n3. Restamos ambas áreas y desarrollamos el binomio al cuadrado:\n$$(x + 6)^2 - 4^2 = (x^2 + 12x + 36) - 16 = x^2 + 12x + 20$$",
+  "hint": "Resta el área del cuadrado pequeño al área del cuadrado grande; recuerda calcular el área de cada uno antes de restar.",
+  "check": {
+    "answer": "x**2 + 12*x + 20",
+    "options": [
+      "x**2 + 20",
+      "x**2 + 12*x + 20",
+      "x**2 + 12*x + 32",
+      "x**2 + 4*x + 4"
+    ]
+  }
+}

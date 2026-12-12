@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $\\frac{2x - 1}{3} - \\frac{x + 2}{4} = 1$?",
+  "options": [
+    "$2$",
+    "$\\frac{11}{5}$",
+    "$3$",
+    "$\\frac{22}{5}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de no aplicar el signo negativo al $+2$ de la segunda fracción y escribir $8x - 4 - 3x + 6 = 12$, lo que da $5x = 10 \\implies x = 2$.",
+    "Incorrecta. Resulta de multiplicar el lado izquierdo por $12$, pero olvidar multiplicar el $1$ del lado derecho por $12$: $5x - 10 = 1 \\implies x = \\frac{11}{5}$.",
+    "Incorrecta. Resulta de multiplicar solo los términos con $x$ por $4$ y $3$, dejando sin multiplicar las constantes: $8x - 1 - 3x - 2 = 12 \\implies 5x = 15 \\implies x = 3$.",
+    "Correcta. Al multiplicar toda la ecuación por $12$ se obtiene $4(2x - 1) - 3(x + 2) = 12$, es decir, $5x - 10 = 12$, de donde $x = \\frac{22}{5}$."
+  ],
+  "solution": "Para eliminar los denominadores, multiplicamos ambos lados de la ecuación por el mínimo común múltiplo de $3$ y $4$, que es $12$:\n\n$$12\\left(\\frac{2x - 1}{3}\\right) - 12\\left(\\frac{x + 2}{4}\\right) = 12(1)$$\n$$4(2x - 1) - 3(x + 2) = 12$$\n\nDesarrollamos los paréntesis:\n$$8x - 4 - 3x - 6 = 12$$\n$$5x - 10 = 12$$\n\nSumamos $10$ en ambos lados y dividimos entre $5$:\n$$5x = 22$$\n$$x = \\frac{22}{5}$$",
+  "hint": "Multiplica todos los términos de ambos lados por el mínimo común múltiplo de los denominadores y cuida el signo menos delante de la segunda fracción.",
+  "check": {
+    "answer": "Rational(22,5)",
+    "options": [
+      "2",
+      "Rational(11,5)",
+      "3",
+      "Rational(22,5)"
+    ]
+  }
+}

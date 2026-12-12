@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $x$ y $y$ son números reales tales que $x - y = 4$ y $x^2 + y^2 = 22$, ¿cuál es el valor de $x^3 - y^3$?",
+  "options": [
+    "$76$",
+    "$88$",
+    "$100$",
+    "$112$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se cometió un error de signo en la factorización de la diferencia de cubos (o en el signo de $xy$), calculando $4(22 - 3) = 76$.",
+    "Incorrecta: se omitió el término $+xy$ al factorizar $x^3 - y^3$, calculando $(x - y)(x^2 + y^2) = 4(22) = 88$.",
+    "Correcta: de $(x - y)^2 = x^2 - 2xy + y^2$ se deduce $16 = 22 - 2xy \\Rightarrow xy = 3$; luego $x^3 - y^3 = (x - y)(x^2 + xy + y^2) = 4(22 + 3) = 100$.",
+    "Incorrecta: al despejar de $2xy = 6$ se olvidó dividir entre $2$, tomando $xy = 6$ y calculando $4(22 + 6) = 112$."
+  ],
+  "solution": "Primero hallamos el producto $xy$ usando el cuadrado de la diferencia:\n\n$$(x - y)^2 = x^2 - 2xy + y^2$$\n\nSustituimos $x - y = 4$ y $x^2 + y^2 = 22$:\n\n$$4^2 = 22 - 2xy \\implies 16 = 22 - 2xy \\implies 2xy = 6 \\implies xy = 3$$\n\nAhora factorizamos la diferencia de cubos:\n\n$$x^3 - y^3 = (x - y)(x^2 + xy + y^2)$$\n\nAgrupamos $x^2 + y^2$ y sustituimos los valores conocidos:\n\n$$x^3 - y^3 = 4(22 + 3) = 4(25) = 100$$",
+  "hint": "Primero utiliza $(x - y)^2$ para encontrar el valor de $xy$, y después factoriza $x^3 - y^3$ como una diferencia de cubos.",
+  "check": {
+    "answer": "100",
+    "options": [
+      "76",
+      "88",
+      "100",
+      "112"
+    ]
+  }
+}

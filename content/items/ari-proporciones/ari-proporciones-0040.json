@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un plano arquitectónico dibujado a escala $1:250$, un terreno rectangular mide $4\\text{ cm}$ de ancho por $6\\text{ cm}$ de largo. Si se construirá una casa que ocupará el $40\\%$ del área real del terreno, ¿cuántos metros cuadrados quedarán libres?",
+  "options": [
+    "$36\\text{ m}^2$",
+    "$60\\text{ m}^2$",
+    "$90\\text{ m}^2$",
+    "$110\\text{ m}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de hallar el área en el plano ($4 \\times 6 = 24\\text{ cm}^2$), multiplicarla por el factor lineal $2.5$ en lugar de $2.5^2$ para obtener $60\\text{ m}^2$, y luego calcular el $60\\%$ libre ($0.60 \\times 60 = 36$).",
+    "Incorrecta: se obtiene al calcular bien el área real ($150\\text{ m}^2$), pero tomar el $40\\%$ correspondiente a la zona construida ($0.40 \\times 150 = 60$) en vez del área que queda libre.",
+    "Correcta: las dimensiones reales son $4 \\times 250\\text{ cm} = 10\\text{ m}$ y $6 \\times 250\\text{ cm} = 15\\text{ m}$, lo que da un área real de $150\\text{ m}^2$; el $60\\%$ libre equivale a $0.60 \\times 150 = 90\\text{ m}^2$.",
+    "Incorrecta: proviene de calcular correctamente el área real ($150\\text{ m}^2$), pero restar $40$ directamente ($150 - 40 = 110$) en lugar de restar el $40\\%$ de $150$."
+  ],
+  "solution": "1. Convertimos las medidas del plano a medidas reales usando la escala $1:250$ (cada centímetro en el plano equivale a $250\\text{ cm} = 2.5\\text{ m}$ en la realidad):\n\n$$\\text{Ancho real} = 4 \\times 250\\text{ cm} = 1\\,000\\text{ cm} = 10\\text{ m}$$\n$$\\text{Largo real} = 6 \\times 250\\text{ cm} = 1\\,500\\text{ cm} = 15\\text{ m}$$\n\n2. Calculamos el área real del terreno:\n\n$$A = 10\\text{ m} \\times 15\\text{ m} = 150\\text{ m}^2$$\n\n3. Como la construcción ocupará el $40\\%$, quedará libre el $100\\% - 40\\% = 60\\%$ del terreno:\n\n$$A_{\\text{libre}} = 150 \\times \\frac{60}{100} = 90\\text{ m}^2$$\n\nQuedarán libres **$90\\text{ m}^2$**.",
+  "hint": "Convierte primero cada lado del rectángulo a metros reales usando la escala $1:250$ antes de calcular el área, y fíjate bien si el porcentaje que debes obtener corresponde a la parte construida o a la parte libre.",
+  "check": {
+    "answer": "90",
+    "options": [
+      "36",
+      "60",
+      "90",
+      "110"
+    ]
+  }
+}

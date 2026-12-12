@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0030",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $x$ y $y$ son números positivos tales que $x^3 y = 12$ y $x y^3 = 27$, ¿cuál es el valor de $xy$?",
+  "options": [
+    "$2\\sqrt{3}$",
+    "$3\\sqrt{2}$",
+    "$6$",
+    "$18$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este error surge al intercambiar el factor que sale de la raíz con el que queda dentro al simplificar $\\sqrt{18}$ o $\\sqrt[4]{2^2 \\cdot 3^4}$.",
+    "Correcta. Al multiplicar ambas ecuaciones se obtiene $(xy)^4 = 12 \\cdot 27 = 2^2 \\cdot 3^4$; como $x$ y $y$ son positivos, $xy = \\sqrt[4]{2^2 \\cdot 3^4} = 3\\sqrt{2}$.",
+    "Incorrecta. Este resultado aparece al extraer tanto el $2$ como el $3$ de $\\sqrt[4]{2^2 \\cdot 3^4}$ sin notar que el exponente del $2$ es $2$ y no $4$, obteniendo $2 \\cdot 3 = 6$.",
+    "Incorrecta. Este valor resulta de calcular $(xy)^2 = \\sqrt{324} = 18$ y olvidar extraer la raíz cuadrada una segunda vez para hallar $xy$."
+  ],
+  "solution": "En lugar de despejar $x$ y $y$ por separado, multiplicamos miembro a miembro las dos ecuaciones:\n1. $(x^3 y)(x y^3) = 12 \\cdot 27$\n2. Aplicamos leyes de exponentes del lado izquierdo y factorizamos en primos el lado derecho:\n$x^4 y^4 = (2^2 \\cdot 3)(3^3) = 2^2 \\cdot 3^4$\n3. Reescribimos como potencia de un producto: $(xy)^4 = 2^2 \\cdot 3^4$ (o bien $(xy)^4 = 324 = 18^2$).\n4. Como $x > 0$ y $y > 0$, se cumple que $xy > 0$. Extraemos la raíz cuarta:\n$xy = (2^2 \\cdot 3^4)^{\\frac{1}{4}} = 2^{\\frac{2}{4}} \\cdot 3^{\\frac{4}{4}} = 2^{\\frac{1}{2}} \\cdot 3 = 3\\sqrt{2}$.",
+  "hint": "Multiplica las dos ecuaciones entre sí para formar una potencia de $xy$, y usa la descomposición en factores primos para extraer la raíz sin necesidad de despejar $x$ ni $y$.",
+  "check": {
+    "answer": "3*sqrt(2)",
+    "options": [
+      "2*sqrt(3)",
+      "3*sqrt(2)",
+      "6",
+      "18"
+    ]
+  }
+}

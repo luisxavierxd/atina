@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0027",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un museo, la entrada para adulto cuesta $45$ pesos y la entrada para estudiante cuesta $20$ pesos. Un sábado se vendieron $60$ boletos en total y se recaudaron $2050$ pesos. ¿Cuántos boletos de adulto se vendieron ese día?",
+  "answer": "34",
+  "accept": [],
+  "solution": "Sea $a$ el número de boletos de adulto y $e$ el número de boletos de estudiante. Planteamos el sistema:\n\n$a + e = 60$\n$45a + 20e = 2050$\n\nMultiplicamos la primera ecuación por $20$ para igualar el coeficiente de $e$:\n\n$20a + 20e = 1200$\n\nRestamos esta ecuación de la segunda:\n\n$(45a + 20e) - (20a + 20e) = 2050 - 1200$\n\n$25a = 850$\n\n$a = \\frac{850}{25} = 34$\n\nComprobación: si $a = 34$, entonces $e = 60 - 34 = 26$, y $45(34) + 20(26) = 1530 + 520 = 2050$. Se vendieron $34$ boletos de adulto.",
+  "hint": "Plantea una ecuación para el total de boletos y otra para el dinero recaudado; luego elimina la variable de boletos de estudiante.",
+  "check": {
+    "answer": "34"
+  }
+}

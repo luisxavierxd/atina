@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0015",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una panadería en Puebla preparó $36$ conchas y $48$ cuernitos para armar bolsas idénticas, de modo que todas tengan la misma cantidad de conchas y la misma cantidad de cuernitos, sin que sobre ningún pan. ¿Cuál es el mayor número de bolsas que se pueden armar?",
+  "answer": "12",
+  "accept": [],
+  "solution": "El mayor número de bolsas idénticas corresponde al máximo común divisor de $36$ y $48$.\n\nDescomponemos ambos números en factores primos:\n- $36 = 2^2 \\times 3^2$\n- $48 = 2^4 \\times 3$\n\nTomamos los factores primos comunes con su menor exponente:\n\n$$\\text{mcd}(36, 48) = 2^2 \\times 3 = 4 \\times 3 = 12$$\n\nSe pueden armar como máximo $12$ bolsas (cada una con $3$ conchas y $4$ cuernitos).",
+  "hint": "Busca el número más grande que divida exactamente tanto a $36$ como a $48$.",
+  "check": {
+    "answer": "12"
+  }
+}

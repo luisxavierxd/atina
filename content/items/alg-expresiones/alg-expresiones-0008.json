@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $a + b = 8$ y $ab = 11$, ¿cuál es el valor de $(a - b)^2$?",
+  "options": [
+    "$20$",
+    "$42$",
+    "$53$",
+    "$108$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: como $(a - b)^2 = (a + b)^2 - 4ab$, al sustituir se obtiene $8^2 - 4(11) = 64 - 44 = 20$.",
+    "Incorrecta: se restó $2ab$ en lugar de $4ab$, calculando $a^2 + b^2 = 8^2 - 2(11) = 42$ en vez de $(a - b)^2$.",
+    "Incorrecta: se restó una sola vez $ab$, haciendo $8^2 - 11 = 53$.",
+    "Incorrecta: se sumó $4ab$ en lugar de restarlo, obteniendo $8^2 + 4(11) = 108$."
+  ],
+  "solution": "Comparamos el desarrollo de $(a + b)^2$ con el de $(a - b)^2$:\n\n$$(a + b)^2 = a^2 + 2ab + b^2$$\n$$(a - b)^2 = a^2 - 2ab + b^2$$\n\nRestando $4ab$ a $(a + b)^2$ obtenemos exactamente $(a - b)^2$:\n\n$$(a - b)^2 = (a + b)^2 - 4ab$$\n\nSustituimos $a + b = 8$ y $ab = 11$:\n\n$$(a - b)^2 = 8^2 - 4(11) = 64 - 44 = 20$$",
+  "hint": "Desarrolla $(a + b)^2$ y $(a - b)^2$ y observa cuántos términos $ab$ hay de diferencia entre ambos.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "42",
+      "53",
+      "108"
+    ]
+  }
+}

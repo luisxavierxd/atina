@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un laboratorio de biología en Guadalajara se analiza una muestra con $2.4 \\times 10^6$ bacterias por mililitro. Si un frasco contiene $5 \\times 10^{-2}$ mililitros de esa muestra, ¿cuántas bacterias hay en total en el frasco?",
+  "options": [
+    "$1.2 \\times 10^3$",
+    "$1.2 \\times 10^4$",
+    "$1.2 \\times 10^5$",
+    "$1.2 \\times 10^9$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Al ajustar $12 \\times 10^4$ a notación científica se restó $1$ al exponente en lugar de sumarlo, obteniendo $1.2 \\times 10^3$.",
+    "Incorrecta. Este resultado surge al reescribir $12$ como $1.2$ sin ajustar el exponente de $10^4$ para compensar el cambio.",
+    "Correcta. Multiplicando $(2.4 \\cdot 5) \\times 10^{6 + (-2)} = 12 \\times 10^4$, y al reescribir $12 = 1.2 \\times 10^1$ se obtiene $1.2 \\times 10^5$.",
+    "Incorrecta. Este error proviene de sumar $6 + 2 = 8$ ignorando el signo negativo del exponente $-2$, lo que lleva a $12 \\times 10^8 = 1.2 \\times 10^9$."
+  ],
+  "solution": "Multiplicamos la concentración por el volumen de la muestra:\n1. Agrupamos los coeficientes y las potencias de $10$: $(2.4 \\cdot 5) \\times (10^6 \\cdot 10^{-2})$.\n2. Calculamos $2.4 \\cdot 5 = 12$ y sumamos exponentes: $10^{6 + (-2)} = 10^4$, obteniendo $12 \\times 10^4$.\n3. Ajustamos a notación científica escribiendo $12 = 1.2 \\times 10^1$:\n$(1.2 \\times 10^1) \\times 10^4 = 1.2 \\times 10^{1+4} = 1.2 \\times 10^5$.",
+  "hint": "Multiplica los coeficientes entre sí y suma los exponentes de $10$ respetando sus signos; al final verifica que el coeficiente quede entre $1$ y $10$.",
+  "check": {
+    "answer": "120000",
+    "options": [
+      "1200",
+      "12000",
+      "120000",
+      "1200000000"
+    ]
+  }
+}

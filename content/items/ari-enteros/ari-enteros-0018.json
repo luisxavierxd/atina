@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0018",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuántos números enteros mayores que $40$ y menores que $300$ son divisibles entre $6$ y entre $9$ al mismo tiempo?",
+  "answer": "14",
+  "accept": [],
+  "solution": "Un número es divisible entre $6$ y entre $9$ al mismo tiempo si y solo si es múltiplo de su mínimo común múltiplo:\n\n$$\\text{mcm}(6, 9) = 18$$\n\nBuscamos los múltiplos de $18$ de la forma $18k$ que cumplan $40 < 18k < 300$:\n- El menor múltiplo de $18$ mayor que $40$ es $18 \\times 3 = 54$ (pues $18 \\times 2 = 36$).\n- El mayor múltiplo de $18$ menor que $300$ es $18 \\times 16 = 288$ (pues $18 \\times 17 = 306$).\n\nLos valores enteros de $k$ van desde $3$ hasta $16$. La cantidad total es:\n\n$$16 - 3 + 1 = 14$$",
+  "hint": "Primero calcula el mínimo común múltiplo de $6$ y $9$; luego cuenta cuántos de sus múltiplos caen entre $40$ y $300$.",
+  "check": {
+    "answer": "14"
+  }
+}

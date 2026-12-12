@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el desarrollo de la expresión $(2x - 5)^2$?",
+  "options": [
+    "$4x^2 - 25$",
+    "$4x^2 - 10x + 25$",
+    "$4x^2 - 20x + 25$",
+    "$2x^2 - 20x + 25$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se eleva cada término por separado conservando el signo menos, omitiendo el doble producto y el signo positivo de $(-5)^2$.",
+    "Incorrecta. En el término lineal solo se calcula $(2x)(-5) = -10x$, olvidando multiplicar por $2$.",
+    "Correcta. Aplicando $(a - b)^2 = a^2 - 2ab + b^2$ con $a = 2x$ y $b = 5$ se obtiene $(2x)^2 - 2(2x)(5) + 5^2 = 4x^2 - 20x + 25$.",
+    "Incorrecta. Al elevar $2x$ al cuadrado se eleva únicamente la variable $x$ y se olvida elevar el coeficiente $2$."
+  ],
+  "solution": "Usamos la regla del cuadrado de un binomio $(a - b)^2 = a^2 - 2ab + b^2$ con $a = 2x$ y $b = 5$:\n\n1. Cuadrado del primer término: $(2x)^2 = 4x^2$.\n2. Menos el doble producto de ambos términos: $-2(2x)(5) = -20x$.\n3. Cuadrado del segundo término: $(-5)^2 = 25$.\n\nPor lo tanto, $(2x - 5)^2 = 4x^2 - 20x + 25$.",
+  "hint": "Recuerda que $(a - b)^2$ produce tres términos: el cuadrado del primero, menos el doble producto del primero por el segundo, más el cuadrado del segundo.",
+  "check": {
+    "answer": "4*x**2 - 20*x + 25",
+    "options": [
+      "4*x**2 - 25",
+      "4*x**2 - 10*x + 25",
+      "4*x**2 - 20*x + 25",
+      "2*x**2 - 20*x + 25"
+    ]
+  }
+}

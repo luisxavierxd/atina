@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál de los siguientes números es un número primo?",
+  "options": [
+    "$21$",
+    "$27$",
+    "$33$",
+    "$37$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $21$ es compuesto porque $21 = 3 \\times 7$.",
+    "Incorrecta: $27$ es compuesto porque $27 = 3 \\times 9 = 3^3$.",
+    "Incorrecta: $33$ es compuesto porque $33 = 3 \\times 11$.",
+    "Correcta: $37$ solo tiene dos divisores positivos ($1$ y $37$), ya que no es divisible entre $2$, $3$ ni $5$."
+  ],
+  "solution": "Un número primo es un entero mayor que $1$ que solo es divisible entre $1$ y sí mismo. Revisamos cada opción:\n\n- $21 = 3 \\times 7$ (divisible entre $3$, no es primo).\n- $27 = 3 \\times 9$ (divisible entre $3$, no es primo).\n- $33 = 3 \\times 11$ (divisible entre $3$, no es primo).\n- Para $37$, basta verificar divisibilidad por primos menores o iguales que $\\sqrt{37} \\approx 6.08$, es decir, $2$, $3$ y $5$. Como $37$ no es par, la suma de sus dígitos es $3 + 7 = 10$ (no es múltiplo de $3$) y no termina en $0$ ni en $5$, entonces $37$ es primo.",
+  "hint": "Recuerda el criterio de divisibilidad entre $3$: un número es divisible entre $3$ si la suma de sus dígitos es múltiplo de $3$.",
+  "check": {
+    "answer": "37",
+    "options": [
+      "21",
+      "27",
+      "33",
+      "37"
+    ]
+  }
+}

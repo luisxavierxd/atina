@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si el par $(x, y)$ es solución del siguiente sistema de ecuaciones:\n\n$3x + 2y = 5$\n\n$2x - 3y = 12$\n\n¿Cuál es el valor de $x + 2y$?",
+  "options": [
+    "$-2$",
+    "$-1$",
+    "$1$",
+    "$7$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error: encontró correctamente $y = -2$, pero dio este valor como respuesta en lugar de evaluar $x + 2y$.",
+    "Correcta: al resolver el sistema se obtiene $x = 3$ y $y = -2$, por lo que $x + 2y = 3 + 2(-2) = -1$.",
+    "Error: calculó $x + y = 3 + (-2) = 1$, olvidando multiplicar $y$ por $2$.",
+    "Error: ignoró el signo negativo de $y = -2$ al sustituir en la expresión y calculó $3 + 2(2) = 7$."
+  ],
+  "solution": "Para eliminar $y$, multiplicamos la primera ecuación por $3$ y la segunda por $2$:\n\n$9x + 6y = 15$\n\n$4x - 6y = 24$\n\nSumamos ambas ecuaciones:\n\n$13x = 39 \\implies x = 3$\n\nSustituimos $x = 3$ en la primera ecuación original:\n\n$3(3) + 2y = 5$\n\n$9 + 2y = 5 \\implies 2y = -4 \\implies y = -2$\n\nComprobación en la segunda ecuación: $2(3) - 3(-2) = 6 + 6 = 12$.\n\nFinalmente, evaluamos la expresión pedida:\n\n$x + 2y = 3 + 2(-2) = 3 - 4 = -1$.",
+  "hint": "Multiplica cada ecuación por un número adecuado para eliminar $y$, encuentra $x$ y $y$, y cuida los signos al evaluar $x + 2y$.",
+  "check": {
+    "answer": "-1",
+    "options": [
+      "-2",
+      "-1",
+      "1",
+      "7"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0013",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la suma de todos los números primos mayores que $10$ y menores que $20$?",
+  "answer": "60",
+  "accept": [],
+  "solution": "Analizamos los números enteros entre $10$ y $20$ para identificar cuáles solo tienen dos divisores positivos ($1$ y ellos mismos):\n\n- $11$: primo\n- $12, 14, 16, 18$: pares mayores que $2$, no son primos\n- $13$: primo\n- $15 = 3 \\times 5$: no es primo\n- $17$: primo\n- $19$: primo\n\nSumamos los números primos encontrados:\n\n$$11 + 13 + 17 + 19 = 60$$",
+  "hint": "Revisa los números impares entre $10$ y $20$ y verifica que ninguno sea múltiplo de $3$.",
+  "check": {
+    "answer": "60"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0038",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $m$ y $n$ son números reales tales que $m - n = 5$ y $mn = 3$, ¿cuál es el valor de $(m + n)^2$?",
+  "answer": "37",
+  "accept": [],
+  "solution": "Se eleva al cuadrado la igualdad $m - n = 5$:\n\n$$(m - n)^2 = m^2 - 2mn + n^2 = 25$$\n\nAl sustituir $mn = 3$, se despeja $m^2 + n^2$:\n\n$$m^2 + n^2 = 25 + 2(3) = 25 + 6 = 31$$\n\nAhora se desarrolla $(m + n)^2$ y se sustituyen los valores conocidos:\n\n$$(m + n)^2 = m^2 + 2mn + n^2 = (m^2 + n^2) + 2mn = 31 + 2(3) = 37$$\n\n(De forma directa también se cumple la identidad $(m + n)^2 = (m - n)^2 + 4mn = 5^2 + 4(3) = 37$.)",
+  "hint": "No intentes calcular $m$ y $n$ por separado; desarrolla $(m - n)^2$ y $(m + n)^2$ y relaciona ambos resultados usando el término $mn$.",
+  "check": {
+    "answer": "37"
+  }
+}

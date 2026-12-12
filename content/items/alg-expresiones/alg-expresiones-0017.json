@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para todo $x \\neq -2$ y $x \\neq 3$, ¿a qué expresión equivale $\\frac{x^2 - 9}{x^2 - x - 6}$?",
+  "options": [
+    "$\\frac{x - 3}{x - 2}$",
+    "$\\frac{x - 3}{x + 2}$",
+    "$\\frac{x + 3}{x - 2}$",
+    "$\\frac{x + 3}{x + 2}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se invirtieron los signos al factorizar el denominador como $(x + 3)(x - 2)$ y se canceló $x + 3$.",
+    "Incorrecta. Se factorizó erróneamente $x^2 - 9$ como $(x - 3)^2$ y luego se canceló un factor $x - 3$.",
+    "Incorrecta. Se factorizó el denominador con ambos signos negativos como $(x - 3)(x - 2)$, lo cual da $+6$ en lugar de $-6$.",
+    "Correcta. Al factorizar numerador y denominador resulta $\\frac{(x - 3)(x + 3)}{(x - 3)(x + 2)}$, y al cancelar $(x - 3)$ queda $\\frac{x + 3}{x + 2}$."
+  ],
+  "solution": "1. Factorizamos el numerador como diferencia de cuadrados:\n$$x^2 - 9 = (x - 3)(x + 3)$$\n\n2. Factorizamos el denominador buscando dos números que multiplicados den $-6$ y sumados den $-1$ (estos son $-3$ y $+2$):\n$$x^2 - x - 6 = (x - 3)(x + 2)$$\n\n3. Como $x \\neq 3$, cancelamos el factor común $(x - 3)$:\n$$\\frac{(x - 3)(x + 3)}{(x - 3)(x + 2)} = \\frac{x + 3}{x + 2}$$",
+  "hint": "Factoriza primero tanto el numerador (diferencia de cuadrados) como el denominador (trinomio) antes de simplificar el factor común.",
+  "check": {
+    "answer": "(x + 3)/(x + 2)",
+    "options": [
+      "(x - 3)/(x - 2)",
+      "(x - 3)/(x + 2)",
+      "(x + 3)/(x - 2)",
+      "(x + 3)/(x + 2)"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ari-proporciones-0033",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano arquitectónico de una vivienda trazado a escala $1:150$, un patio rectangular mide $2\\text{ cm}$ de ancho por $3\\text{ cm}$ de largo. ¿Cuál es el área real del patio en metros cuadrados?",
+  "answer": "13.5",
+  "accept": [
+    "27/2",
+    "54/4",
+    "81/6"
+  ],
+  "solution": "La escala $1:150$ indica que cada centímetro en el plano equivale a $150\\text{ cm} = 1.5\\text{ m}$ reales.\n\nCalculamos las dimensiones reales del patio:\n- Ancho real: $2 \\times 1.5\\text{ m} = 3\\text{ m}$\n- Largo real: $3 \\times 1.5\\text{ m} = 4.5\\text{ m}$\n\nEl área real del patio es:\n\n$$A = 3 \\times 4.5 = 13.5\\text{ m}^2$$\n\nTambién se puede expresar como $\\frac{27}{2}\\text{ m}^2$.",
+  "hint": "Convierte primero el ancho y el largo del plano a metros reales usando la escala $1:150$, y después multiplica ambas dimensiones.",
+  "check": {
+    "answer": "Rational(27,2)"
+  }
+}

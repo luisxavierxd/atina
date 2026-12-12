@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un vivero de Xochimilco se construye una jardinera de forma cuadrada con un área de $196\\text{ m}^2$. ¿Cuánto mide, en metros, cada lado de la jardinera?",
+  "options": [
+    "$14$",
+    "$16$",
+    "$49$",
+    "$98$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Como el área de un cuadrado es $l^2$, cada lado mide $\\sqrt{196} = 14$ metros, ya que $14 \\times 14 = 196$.",
+    "Incorrecta. Surge de estimar mal la raíz cuadrada fijándose en el último dígito, pues $16^2 = 256$ y no $196$.",
+    "Incorrecta. Resulta de dividir $196 \\div 4 = 49$, confundiendo el área del cuadrado con su perímetro.",
+    "Incorrecta. Proviene de dividir $196 \\div 2 = 98$, sacando la mitad del área en lugar de calcular su raíz cuadrada."
+  ],
+  "solution": "El área $A$ de un cuadrado de lado $l$ está dada por $A = l^2$. Sustituimos $A = 196$:\n\n$$l^2 = 196$$\n\nExtraemos la raíz cuadrada positiva:\n\n$$l = \\sqrt{196} = 14$$\n\nVerificación: $14 \\times 14 = 196$. Cada lado mide $14$ metros.",
+  "hint": "El área de un cuadrado se obtiene multiplicando la longitud de un lado por sí misma; busca el número positivo cuyo cuadrado sea $196$.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "14",
+      "16",
+      "49",
+      "98"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0025",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, todos los marcadores tienen el mismo precio. Diego compró $5$ marcadores y una carpeta de $30$ pesos; Lucía compró $1$ marcador y una caja de colores de $90$ pesos. Si ambos pagaron exactamente la misma cantidad, ¿cuántos pesos cuesta cada marcador?",
+  "options": [
+    "$10$",
+    "$15$",
+    "$20$",
+    "$30$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de sumar $x$ al lado izquierdo en lugar de restarlo ($6x = 60$, de donde $x = 10$).",
+    "Correcta. Al plantear $5x + 30 = x + 90$ y despejar se obtiene $4x = 60$, por lo que $x = 15$ pesos.",
+    "Incorrecta. Resulta de cometer dos errores de signo al despejar: sumar $x$ ($6x$) y sumar $30$ ($120$), dando $6x = 120$ y $x = 20$.",
+    "Incorrecta. Resulta de sumar $30$ a $90$ en lugar de restarlo ($4x = 120$, de donde $x = 30$)."
+  ],
+  "solution": "Sea $x$ el precio de cada marcador en pesos. Como ambos pagaron lo mismo, igualamos sus gastos:\n\n$$5x + 30 = x + 90$$\n\nRestamos $x$ y restamos $30$ en ambos lados:\n\n$$5x - x = 90 - 30$$\n$$4x = 60$$\n\nDividimos entre $4$:\n\n$$x = \\frac{60}{4} = 15$$\n\nComprobación: Diego pagó $5(15) + 30 = 105$ pesos y Lucía pagó $15 + 90 = 105$ pesos.",
+  "hint": "Escribe una expresión para el gasto de cada persona usando $x$ como el precio de un marcador e iguala ambas expresiones.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "30"
+    ]
+  }
+}

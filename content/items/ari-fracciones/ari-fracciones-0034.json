@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\frac{1.5}{0.25} - 0.5$?",
+  "options": [
+    "$0.1$",
+    "$1$",
+    "$4$",
+    "$5.5$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se produce al colocar mal el punto decimal en la división ($\\frac{1.5}{0.25} = 0.6$) y luego restar $0.5$.",
+    "Incorrecta: proviene de calcular bien $\\frac{1.5}{0.25} = 6$, pero restar $5$ enteros en lugar de $0.5$.",
+    "Incorrecta: ocurre al ignorar la jerarquía de operaciones y restar antes de dividir ($\\frac{1.5 - 0.5}{0.25} = \\frac{1}{0.25} = 4$).",
+    "Correcta: primero se efectúa la división $\\frac{1.5}{0.25} = 6$ y después se resta $0.5$, obteniendo $5.5$."
+  ],
+  "solution": "Por jerarquía de operaciones, primero se realiza la división. Multiplicando numerador y denominador por $100$ para eliminar decimales:\n\n$$\\frac{1.5}{0.25} = \\frac{150}{25} = 6$$\n\nFinalmente se resta $0.5$:\n\n$$6 - 0.5 = 5.5$$",
+  "hint": "Resuelve primero la división recorriendo el punto decimal dos lugares en el numerador y en el denominador.",
+  "check": {
+    "answer": "Rational(11,2)",
+    "options": [
+      "Rational(1,10)",
+      "1",
+      "4",
+      "Rational(11,2)"
+    ]
+  }
+}

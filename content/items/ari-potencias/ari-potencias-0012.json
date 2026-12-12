@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0012",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\frac{5^6}{5^4}$?",
+  "answer": "25",
+  "accept": [],
+  "solution": "Al dividir potencias con la misma base, se conserva la base y se restan los exponentes:\n\n$$\\frac{5^6}{5^4} = 5^{6-4} = 5^2$$\n\nFinalmente, calculamos la potencia:\n\n$$5^2 = 5 \\cdot 5 = 25$$\n\nPor lo tanto, el valor es $25$.",
+  "hint": "Aplica la ley de los exponentes para el cociente de potencias con la misma base antes de elevar el número.",
+  "check": {
+    "answer": "25"
+  }
+}

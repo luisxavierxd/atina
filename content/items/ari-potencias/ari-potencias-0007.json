@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un laboratorio de Guadalajara se analiza una muestra líquida que contiene $3.5 \\times 10^5$ bacterias por mililitro. Si un frasco tiene $4 \\times 10^2$ mililitros de esa muestra, ¿cuántas bacterias hay en total en el frasco?",
+  "options": [
+    "$1.4 \\times 10^4$",
+    "$1.4 \\times 10^6$",
+    "$1.4 \\times 10^7$",
+    "$1.4 \\times 10^8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se restan los exponentes ($5 - 2 = 3$) en vez de sumarlos, obteniendo $14 \\times 10^3 = 1.4 \\times 10^4$.",
+    "Incorrecta: tras obtener $14 \\times 10^7$, se resta $1$ al exponente en lugar de sumar $1$ al convertir $14$ en $1.4$.",
+    "Incorrecta: se escribe $1.4$ en lugar de $14$, pero se olvida aumentar en $1$ el exponente de $10^7$.",
+    "Correcta: $(3.5 \\cdot 4) \\times 10^{5+2} = 14 \\times 10^7$, y al ajustar a notación científica se obtiene $1.4 \\times 10^8$."
+  ],
+  "solution": "Multiplicamos la cantidad de bacterias por mililitro por el volumen total del frasco:\n$$(3.5 \\times 10^5)(4 \\times 10^2)$$\n\n1. Multiplicamos los coeficientes: $3.5 \\cdot 4 = 14$.\n2. Sumamos los exponentes de las potencias de $10$: $10^5 \\cdot 10^2 = 10^{5+2} = 10^7$.\n\nEsto da $14 \\times 10^7$. Como $14$ no es menor que $10$, ajustamos a notación científica escribiendo $14 = 1.4 \\times 10^1$:\n$$14 \\times 10^7 = (1.4 \\times 10^1) \\times 10^7 = 1.4 \\times 10^8$$",
+  "hint": "Multiplica los coeficientes por un lado y suma los exponentes de $10$ por otro; al final revisa si el coeficiente quedó entre $1$ y $10$.",
+  "check": {
+    "answer": "140000000",
+    "options": [
+      "14000",
+      "1400000",
+      "14000000",
+      "140000000"
+    ]
+  }
+}

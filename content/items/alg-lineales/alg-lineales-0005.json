@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0005",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, Valeria compró un cuaderno de $38$ pesos y $4$ plumas del mismo precio. Si en total pagó $94$ pesos, ¿cuál es el precio, en pesos, de cada pluma?",
+  "answer": "14",
+  "accept": [],
+  "solution": "Sea $p$ el precio en pesos de cada pluma. El gasto total se expresa con la ecuación:\n\n$$38 + 4p = 94$$\n\nRestamos $38$ en ambos lados:\n\n$$4p = 94 - 38$$\n\n$$4p = 56$$\n\nDividimos entre $4$:\n\n$$p = \\frac{56}{4} = 14$$\n\nCada pluma cuesta $14$ pesos. Comprobación: $38 + 4(14) = 38 + 56 = 94$.",
+  "hint": "Resta el costo del cuaderno al total pagado para saber cuánto costaron las $4$ plumas juntas.",
+  "check": {
+    "answer": "14"
+  }
+}

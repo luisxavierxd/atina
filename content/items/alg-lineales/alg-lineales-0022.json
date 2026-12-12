@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál de las siguientes desigualdades representa la solución de $x - 4 > 9$?",
+  "options": [
+    "$x < 5$",
+    "$x > 5$",
+    "$x < 13$",
+    "$x > 13$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de restar $4$ a $9$ ($9 - 4 = 5$) y además invertir el sentido de la desigualdad sin necesidad.",
+    "Incorrecta. Resulta de restar $4$ a $9$ ($9 - 4 = 5$) en lugar de sumar $4$ para despejar $x$.",
+    "Incorrecta. Se sumó correctamente $9 + 4 = 13$, pero se invirtió el signo de la desigualdad cuando no correspondía.",
+    "Correcta. Al sumar $4$ en ambos lados se obtiene $x > 9 + 4$, es decir, $x > 13$."
+  ],
+  "solution": "Para despejar $x$ en $x - 4 > 9$, sumamos $4$ en ambos lados de la desigualdad:\n\n$$x - 4 + 4 > 9 + 4$$\n$$x > 13$$\n\nComo solo se sumó un número, el sentido de la desigualdad se mantiene.",
+  "hint": "Suma el mismo número en ambos lados para dejar sola a la $x$; recuerda que sumar o restar no cambia el sentido de la desigualdad.",
+  "check": {
+    "answer": "x > 13",
+    "options": [
+      "x < 5",
+      "x > 5",
+      "x < 13",
+      "x > 13"
+    ]
+  }
+}

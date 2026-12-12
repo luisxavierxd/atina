@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un ciclista recorre una ruta de $36\\text{ km}$ en tres etapas. En la primera etapa recorre $\\frac{1}{4}$ del total, y en la segunda recorre $0.4$ del resto. ¿Cuántos kilómetros le faltan por recorrer en la tercera etapa?",
+  "options": [
+    "$10.8$",
+    "$12.6$",
+    "$16.2$",
+    "$19.8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: es la distancia recorrida en la segunda etapa ($0.4 \\times 27 = 10.8\\text{ km}$), omitiendo restarla para obtener lo que falta.",
+    "Incorrecta: proviene del error común de calcular $0.4$ sobre el total ($0.4 \\times 36 = 14.4$) en lugar de hacerlo sobre el resto ($36 - 9 - 14.4 = 12.6$).",
+    "Correcta: tras la primera etapa quedan $36 - 9 = 27\\text{ km}$; en la segunda recorre $0.4 \\times 27 = 10.8\\text{ km}$, así que faltan $27 - 10.8 = 16.2\\text{ km}$.",
+    "Incorrecta: representa la suma de las dos primeras etapas ($9 + 10.8 = 19.8\\text{ km}$) en lugar de la distancia pendiente."
+  ],
+  "solution": "Primero se calcula la distancia de la primera etapa y lo que queda por recorrer:\n\n$$\\text{Primera etapa: } \\frac{1}{4} \\times 36 = 9\\text{ km}$$\n$$\\text{Resto: } 36 - 9 = 27\\text{ km}$$\n\nEn la segunda etapa recorre $0.4$ del resto:\n\n$$\\text{Segunda etapa: } 0.4 \\times 27 = 10.8\\text{ km}$$\n\nFinalmente se resta esa distancia a los $27\\text{ km}$ restantes:\n\n$$\\text{Tercera etapa: } 27 - 10.8 = 16.2\\text{ km}$$",
+  "hint": "Calcula primero cuántos kilómetros quedan después de la primera etapa; el decimal $0.4$ se aplica sobre ese resto, no sobre los $36\\text{ km}$.",
+  "check": {
+    "answer": "Rational(81,5)",
+    "options": [
+      "Rational(54,5)",
+      "Rational(63,5)",
+      "Rational(81,5)",
+      "Rational(99,5)"
+    ]
+  }
+}

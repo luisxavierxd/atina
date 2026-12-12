@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la forma simplificada de la expresión $(x + 4)^2 - (x - 3)(x + 3)$?",
+  "options": [
+    "$8x + 25$",
+    "$8x + 7$",
+    "$4x + 25$",
+    "$2x^2 + 8x + 25$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al desarrollar $(x^2 + 8x + 16) - (x^2 - 9)$ y distribuir el signo menos se obtiene $x^2 + 8x + 16 - x^2 + 9 = 8x + 25$.",
+    "Incorrecta. Al eliminar el paréntesis de $-(x^2 - 9)$ no se cambia el signo de $-9$, calculando $16 - 9 = 7$.",
+    "Incorrecta. Se desarrolla erróneamente $(x + 4)^2$ como $x^2 + 4x + 16$, olvidando el factor $2$ en el término medio.",
+    "Incorrecta. En lugar de restar $x^2 - x^2 = 0$, se suman los términos cuadráticos obteniendo $2x^2$."
+  ],
+  "solution": "Desarrollamos cada producto notable por separado y después efectuamos la resta:\n\n1. Cuadrado de un binomio: $(x + 4)^2 = x^2 + 8x + 16$.\n2. Producto de binomios conjugados: $(x - 3)(x + 3) = x^2 - 9$.\n3. Restamos cuidando el cambio de signos:\n$$(x^2 + 8x + 16) - (x^2 - 9) = x^2 + 8x + 16 - x^2 + 9 = 8x + 25$$",
+  "hint": "Desarrolla primero cada producto notable dentro de su propio paréntesis y luego cambia el signo a todos los términos del segundo resultado.",
+  "check": {
+    "answer": "8*x + 25",
+    "options": [
+      "8*x + 25",
+      "8*x + 7",
+      "4*x + 25",
+      "2*x**2 + 8*x + 25"
+    ]
+  }
+}

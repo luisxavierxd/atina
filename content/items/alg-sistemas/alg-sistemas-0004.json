@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el sistema de ecuaciones:\n\n$y = 2x + 6$\n\n$x + y = 18$\n\n¿cuál es el valor de $x$?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$8$",
+    "$14$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: sustituyendo $y = 2x + 6$ en $x + y = 18$ se obtiene $3x + 6 = 18$, de donde $3x = 12$ y $x = 4$.",
+    "Paso omitido: se olvidó restar el $6$ y se resolvió $3x = 18$, obteniendo $x = 6$.",
+    "Error de signo: al despejar en $3x + 6 = 18$, se pasó el $6$ sumando ($3x = 24$) y se obtuvo $x = 8$.",
+    "Error de variable: corresponde al valor de $y$ ($y = 2(4) + 6 = 14$) en lugar del valor de $x$."
+  ],
+  "solution": "1. Sustituimos $y = 2x + 6$ en la segunda ecuación:\n$$x + (2x + 6) = 18$$\n2. Reducimos términos semejantes:\n$$3x + 6 = 18$$\n3. Restamos $6$ en ambos lados y dividimos entre $3$:\n$$3x = 12 \\implies x = 4$$\n4. Verificación: $y = 2(4) + 6 = 14$, y $4 + 14 = 18$.",
+  "hint": "Sustituye la expresión de $y$ de la primera ecuación dentro de la segunda ecuación.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "14"
+    ]
+  }
+}

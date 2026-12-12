@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0030",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para todo número real $x$, se cumple la identidad $(2x + k)^2 - (x + 3)^2 = 3x^2 + mx + 40$, donde $k$ y $m$ son constantes reales y $k < 0$. ¿Cuál es el valor de $m$?",
+  "options": [
+    "$-34$",
+    "$-22$",
+    "$-20$",
+    "$22$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al desarrollar se obtiene $3x^2 + (4k - 6)x + (k^2 - 9)$. De $k^2 - 9 = 40$ y $k < 0$ resulta $k = -7$, por lo que $m = 4(-7) - 6 = -34$.",
+    "Incorrecta. Se determina bien $k = -7$, pero al restar $(x + 3)^2$ se suma $+6x$ en lugar de restarlo, obteniendo $4(-7) + 6 = -22$.",
+    "Incorrecta. Al desarrollar $(2x + k)^2$ se omite el factor $2$ del doble producto (usando $2kx$ en lugar de $4kx$), lo que lleva a $2(-7) - 6 = -20$.",
+    "Incorrecta. Se ignora la condición $k < 0$ y se toma $k = 7$, obteniendo $m = 4(7) - 6 = 22$."
+  ],
+  "solution": "Desarrollamos el lado izquierdo de la identidad y comparamos coeficientes con el lado derecho:\n\n1. **Desarrollo del lado izquierdo:**\n$$(2x + k)^2 - (x + 3)^2 = (4x^2 + 4kx + k^2) - (x^2 + 6x + 9)$$\n$$= 3x^2 + (4k - 6)x + (k^2 - 9)$$\n\n2. **Igualación de términos independientes:**\nComo la igualdad vale para todo $x$ real, los coeficientes correspondientes deben ser iguales:\n$$k^2 - 9 = 40 \\implies k^2 = 49 \\implies k = 7 \\text{ o } k = -7$$\n\n3. **Uso de la condición $k < 0$:**\nDescartamos $k = 7$ y tomamos $k = -7$.\n\n4. **Cálculo de $m$ igualando los coeficientes de $x$:**\n$$m = 4k - 6 = 4(-7) - 6 = -28 - 6 = -34$$",
+  "hint": "Desarrolla ambos cuadrados en el lado izquierdo, agrupa por potencias de $x$ e iguala primero el término constante para hallar $k$ sin olvidar que $k < 0$.",
+  "check": {
+    "answer": "-34",
+    "options": [
+      "-34",
+      "-22",
+      "-20",
+      "22"
+    ]
+  }
+}

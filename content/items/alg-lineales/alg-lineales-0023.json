@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $3x - 6 = 15$, ¿cuál es el valor de $x$?",
+  "options": [
+    "$3$",
+    "$7$",
+    "$9$",
+    "$21$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de restar $6$ a $15$ en lugar de sumarlo ($3x = 9$, de donde $x = 3$).",
+    "Correcta. Primero se suma $6$ en ambos lados ($3x = 21$) y luego se divide entre $3$ para obtener $x = 7$.",
+    "Incorrecta. Resulta de restar $6$ a $15$ ($15 - 6 = 9$) y olvidar dividir entre $3$.",
+    "Incorrecta. Corresponde al valor de $3x$ ($15 + 6 = 21$), pues faltó dividir entre $3$ para hallar $x$."
+  ],
+  "solution": "Sumamos $6$ en ambos lados de la ecuación $3x - 6 = 15$:\n\n$$3x = 15 + 6$$\n$$3x = 21$$\n\nDividimos ambos lados entre $3$:\n\n$$x = \\frac{21}{3} = 7$$\n\nComprobación: $3(7) - 6 = 21 - 6 = 15$.",
+  "hint": "Primero elimina el término independiente sumando $6$ en ambos lados y después divide entre el coeficiente de $x$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "3",
+      "7",
+      "9",
+      "21"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dado el siguiente sistema de ecuaciones:\n\n$4x + 3y = 10$\n\n$2x + y = 2$\n\n¿Cuál es el valor de $x + y$?",
+  "options": [
+    "$-2$",
+    "$4$",
+    "$6$",
+    "$8$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error: encontró correctamente $x = -2$, pero dio este valor como respuesta sin sumarle $y$.",
+    "Correcta: al resolver el sistema se obtiene $x = -2$ y $y = 6$, cuya suma es $4$ (o bien, restando la segunda ecuación de la primera se llega a $2x + 2y = 8$, de donde $x + y = 4$).",
+    "Error: encontró correctamente $y = 6$, pero omitió sumarle el valor de $x$.",
+    "Error: restó las ecuaciones para llegar a $2x + 2y = 8$ y olvidó dividir entre $2$ (o ignoró el signo negativo de $x = -2$ y sumó $2 + 6 = 8$)."
+  ],
+  "solution": "**Método 1 (resolución completa):**\n\nDespejamos $y$ de la segunda ecuación: $y = 2 - 2x$.\n\nSustituimos en la primera ecuación:\n\n$4x + 3(2 - 2x) = 10$\n\n$4x + 6 - 6x = 10$\n\n$-2x = 4 \\implies x = -2$\n\nEntonces $y = 2 - 2(-2) = 2 + 4 = 6$.\n\nFinalmente, $x + y = -2 + 6 = 4$.\n\n**Método 2 (atajo por eliminación):**\n\nRestamos la segunda ecuación de la primera:\n\n$(4x + 3y) - (2x + y) = 10 - 2$\n\n$2x + 2y = 8 \\implies x + y = 4$.",
+  "hint": "Puedes despejar $y$ en la segunda ecuación y sustituir en la primera, o fijarte en qué ocurre si restas la segunda ecuación de la primera.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-2",
+      "4",
+      "6",
+      "8"
+    ]
+  }
+}

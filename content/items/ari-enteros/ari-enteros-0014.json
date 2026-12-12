@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0014",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de la expresión $6^2 - 4 \\times (11 - 6)$?",
+  "answer": "16",
+  "accept": [],
+  "solution": "Aplicamos la jerarquía de operaciones paso a paso:\n\n1. Paréntesis: $11 - 6 = 5$\n2. Potencia: $6^2 = 36$\n3. Multiplicación: $4 \\times 5 = 20$\n4. Resta: $36 - 20 = 16$\n\nEl valor de la expresión es $16$.",
+  "hint": "Resuelve primero la operación dentro del paréntesis y la potencia, luego multiplica y al final resta.",
+  "check": {
+    "answer": "16"
+  }
+}

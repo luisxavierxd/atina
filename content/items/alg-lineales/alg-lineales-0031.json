@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0031",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $x - 6 = 11$?",
+  "options": [
+    "$-17$",
+    "$-5$",
+    "$5$",
+    "$17$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se sumaron $11$ y $6$, pero se colocó erróneamente un signo negativo al resultado.",
+    "Incorrecta: se invirtió el orden de la resta al calcular $6 - 11 = -5$ en lugar de sumar $6$ a ambos lados.",
+    "Incorrecta: se restó $6$ a $11$ ($11 - 6 = 5$) en lugar de aplicar la operación inversa de la resta.",
+    "Correcta: al sumar $6$ en ambos lados de la ecuación se obtiene $x = 11 + 6 = 17$."
+  ],
+  "solution": "Para despejar $x$, aplicamos la operación inversa de restar $6$, que es sumar $6$ en ambos lados de la ecuación:\n\n$$x - 6 + 6 = 11 + 6$$\n\n$$x = 17$$\n\nComprobación: $17 - 6 = 11$.",
+  "hint": "Para aislar $x$, aplica en ambos lados de la igualdad la operación inversa de restar $6$.",
+  "check": {
+    "answer": "17",
+    "options": [
+      "-17",
+      "-5",
+      "5",
+      "17"
+    ]
+  }
+}

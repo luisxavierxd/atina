@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la expresión decimal equivalente a la fracción $\\frac{7}{20}$?",
+  "options": [
+    "$0.035$",
+    "$0.35$",
+    "$0.72$",
+    "$3.5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al colocar un cero de más después del punto decimal, confundiendo $\\frac{35}{100}$ con $\\frac{35}{1000}$.",
+    "Correcta: multiplicando numerador y denominador por $5$ se obtiene $\\frac{35}{100} = 0.35$.",
+    "Incorrecta: proviene de juntar los dígitos del numerador y del denominador ($7$ y $2$) después del punto decimal.",
+    "Incorrecta: se obtiene al dividir $7 \\div 2 = 3.5$ e ignorar el factor $10$ del denominador $20$."
+  ],
+  "solution": "Para convertir $\\frac{7}{20}$ a decimal sin hacer una división larga, buscamos una fracción equivalente con denominador $100$ multiplicando numerador y denominador por $5$:\n\n$$\\frac{7}{20} = \\frac{7 \\times 5}{20 \\times 5} = \\frac{35}{100}$$\n\nAl escribir $\\frac{35}{100}$ en forma decimal obtenemos $0.35$.",
+  "hint": "Multiplica el numerador y el denominador por un mismo número para que el denominador sea $100$.",
+  "check": {
+    "answer": "Rational(7,20)",
+    "options": [
+      "Rational(7,200)",
+      "Rational(7,20)",
+      "Rational(18,25)",
+      "Rational(7,2)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un carpintero en Oaxaca tiene dos listones de madera que miden $36$ cm y $48$ cm de largo. Desea cortarlos en tramos iguales de la mayor longitud posible, sin que sobre madera. ¿Cuánto debe medir cada tramo?",
+  "options": [
+    "$4$ cm",
+    "$6$ cm",
+    "$8$ cm",
+    "$12$ cm"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $4$ divide exactamente a $36$ y a $48$, pero no es la mayor longitud posible.",
+    "Incorrecta: $6$ también es divisor común de $36$ y $48$, pero existen divisores comunes más grandes.",
+    "Incorrecta: $8$ divide a $48$, pero no divide exactamente a $36$ ($36 \\div 8 = 4.5$), por lo que sobraría madera.",
+    "Correcta: el máximo común divisor de $36$ y $48$ es $12$, que permite cortar $3$ tramos del primer listón y $4$ del segundo sin sobrantes."
+  ],
+  "solution": "Para obtener tramos iguales de la mayor longitud posible sin sobrantes, buscamos el máximo común divisor (mcd) de $36$ y $48$.\n\nDescomponemos ambos números en factores primos:\n\n- $36 = 2^2 \\times 3^2$\n- $48 = 2^4 \\times 3$\n\nTomamos los factores primos comunes con su menor exponente:\n\n$$\\text{mcd}(36, 48) = 2^2 \\times 3 = 4 \\times 3 = 12$$\n\nPor lo tanto, cada tramo debe medir $12$ cm.",
+  "hint": "Buscas el mayor número entero que divida exactamente tanto a $36$ como a $48$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ]
+  }
+}

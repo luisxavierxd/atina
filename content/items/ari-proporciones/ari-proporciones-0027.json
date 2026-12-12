@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0027",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería hay $60$ cuadernos en un estante y el $25\\%$ de ellos son de cuadrícula chica. ¿Cuántos cuadernos de cuadrícula chica hay en el estante?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Calculamos el $25\\%$ de $60$ expresando el porcentaje como fracción:\n\n$$\\frac{25}{100} \\times 60 = \\frac{1}{4} \\times 60 = 15$$\n\nPor lo tanto, hay $15$ cuadernos de cuadrícula chica.",
+  "hint": "Recuerda que el $25\\%$ equivale a la cuarta parte de una cantidad.",
+  "check": {
+    "answer": "15"
+  }
+}

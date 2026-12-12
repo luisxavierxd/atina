@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0029",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $8^k + 8^k + 8^k + 8^k = 2^{38}$, ¿cuál es el valor de $k$?",
+  "options": [
+    "$12$",
+    "$18$",
+    "$33$",
+    "$36$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La suma de cuatro términos iguales es $4 \\cdot 8^k = 2^2 \\cdot (2^3)^k = 2^{3k+2}$; al igualar con $2^{38}$ se obtiene $3k + 2 = 38$, de donde $k = 12$.",
+    "Incorrecta. Este resultado surge al reescribir erróneamente $8$ como $2^2$ en lugar de $2^3$, lo que lleva a $2k + 2 = 38$ y $k = 18$.",
+    "Incorrecta. Este valor se obtiene al aplicar mal la potencia de una potencia como $(2^3)^k = 2^{k+3}$, planteando $2 + k + 3 = 38$, de donde $k = 33$.",
+    "Incorrecta. Este error ocurre al factorizar $4 = 2^2$ pero olvidar expresar $8^k$ en base $2$, resolviendo $k + 2 = 38$ para obtener $k = 36$."
+  ],
+  "solution": "Expresamos ambos lados de la ecuación como potencias de base $2$:\n1. Agrupamos la suma repetida como un producto: $8^k + 8^k + 8^k + 8^k = 4 \\cdot 8^k$.\n2. Reescribimos $4 = 2^2$ y $8 = 2^3$:\n$2^2 \\cdot (2^3)^k = 2^2 \\cdot 2^{3k} = 2^{3k + 2}$.\n3. Como las bases son iguales, igualamos los exponentes:\n$3k + 2 = 38 \\implies 3k = 36 \\implies k = 12$.",
+  "hint": "Convierte la suma de cuatro términos iguales en una multiplicación y expresa todos los números como potencias de base $2$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "12",
+      "18",
+      "33",
+      "36"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Para qué valor de la constante $k$ la ecuación $\\frac{2k - 3}{4}x + 6 = 3(x + 1) + x + 2k$ no tiene solución?",
+  "options": [
+    "$\\frac{3}{2}$",
+    "$\\frac{13}{2}$",
+    "$\\frac{15}{2}$",
+    "$\\frac{19}{2}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: este valor se obtiene al igualar los términos constantes ($6 = 3 + 2k$), lo que produce la solución única $x = 0$ en lugar de una ecuación sin solución.",
+    "Incorrecta: al despejar $2k - 3 = 16$ se restó $3$ en lugar de sumarlo, obteniendo $2k = 13$ y $k = \\frac{13}{2}$.",
+    "Incorrecta: al simplificar el lado derecho se omitió sumar el término $+x$, igualando erróneamente $\\frac{2k - 3}{4} = 3$ para obtener $k = \\frac{15}{2}$.",
+    "Correcta: al simplificar el lado derecho resulta $4x + 3 + 2k$; para que no haya solución, los coeficientes de $x$ deben ser iguales ($\\frac{2k - 3}{4} = 4 \\implies k = \\frac{19}{2}$) y los términos constantes distintos ($6 \\neq 3 + 19$)."
+  ],
+  "solution": "1. Simplificamos el lado derecho de la ecuación:\n\n$$3(x + 1) + x + 2k = 3x + 3 + x + 2k = 4x + (3 + 2k)$$\n\nAsí, la ecuación queda:\n\n$$\\frac{2k - 3}{4}x + 6 = 4x + (3 + 2k)$$\n\n2. Una ecuación lineal de la forma $ax + b = cx + d$ no tiene solución si y solo si los coeficientes de $x$ son iguales ($a = c$) y los términos constantes son distintos ($b \\neq d$).\n\nIgualamos los coeficientes de $x$:\n\n$$\\frac{2k - 3}{4} = 4$$\n\n$$2k - 3 = 16$$\n\n$$2k = 19 \\implies k = \\frac{19}{2}$$\n\n3. Verificamos que los términos constantes sean distintos para $k = \\frac{19}{2}$:\n\n$$3 + 2\\left(\\frac{19}{2}\\right) = 3 + 19 = 22 \\neq 6$$\n\nLa ecuación se reduce a $4x + 6 = 4x + 22$, que equivale a $6 = 22$ (contradicción), por lo que no tiene solución cuando $k = \\frac{19}{2}$.",
+  "hint": "Simplifica primero el lado derecho en la forma $cx + d$ y recuerda qué relación deben cumplir los coeficientes de $x$ y los términos constantes para que una ecuación lineal carezca de solución.",
+  "check": {
+    "answer": "Rational(19,2)",
+    "options": [
+      "Rational(3,2)",
+      "Rational(13,2)",
+      "Rational(15,2)",
+      "Rational(19,2)"
+    ]
+  }
+}

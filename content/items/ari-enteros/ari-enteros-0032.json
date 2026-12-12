@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de la operación $5 + 3 \\times 4$?",
+  "options": [
+    "$12$",
+    "$17$",
+    "$23$",
+    "$32$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: corresponde únicamente al producto $3 \\times 4 = 12$, omitiendo sumar el $5$.",
+    "Correcta: por jerarquía de operaciones se multiplica primero ($3 \\times 4 = 12$) y luego se suma $5$, obteniendo $17$.",
+    "Incorrecta: resulta de multiplicar $5 \\times 4 = 20$ y sumar $3$ al final.",
+    "Incorrecta: resulta de operar de izquierda a derecha sin respetar la jerarquía, haciendo $(5 + 3) \\times 4 = 32$."
+  ],
+  "solution": "De acuerdo con la jerarquía de operaciones, la multiplicación se realiza antes que la suma:\n\n1. Multiplicamos: $3 \\times 4 = 12$.\n2. Sumamos: $5 + 12 = 17$.\n\nEl resultado es $17$.",
+  "hint": "Recuerda que la multiplicación tiene prioridad sobre la suma.",
+  "check": {
+    "answer": "17",
+    "options": [
+      "12",
+      "17",
+      "23",
+      "32"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tinaco contiene $120$ litros de agua. Por la mañana se utiliza $\\frac{1}{4}$ del agua para lavar y por la tarde se ocupa $\\frac{2}{5}$ del agua que quedaba para regar el jardín. ¿Cuántos litros de agua quedan en el tinaco al final del día?",
+  "options": [
+    "$30$",
+    "$36$",
+    "$42$",
+    "$54$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde únicamente al agua usada en la mañana ($\\frac{1}{4}$ de $120 = 30$ litros).",
+    "Incorrecta: corresponde únicamente al agua utilizada por la tarde ($\\frac{2}{5}$ de $90 = 36$ litros), en lugar de lo que permanece en el tinaco.",
+    "Incorrecta: error común de calcular $\\frac{2}{5}$ sobre el total original de $120$ litros ($48$ litros) en vez de aplicarlo a los $90$ litros restantes, dando $120 - 30 - 48 = 42$.",
+    "Correcta: tras usar $30$ litros quedan $90$; luego se usan $\\frac{2}{5}$ de $90$, que son $36$ litros, y finalmente quedan $90 - 36 = 54$ litros."
+  ],
+  "solution": "Calculamos el agua paso a paso:\n\n1. Agua utilizada por la mañana:\n\n$$\\frac{1}{4} \\times 120 = 30 \\text{ litros}$$\n\nAgua que queda después de la mañana:\n\n$$120 - 30 = 90 \\text{ litros}$$\n\n2. Agua utilizada por la tarde ($\\frac{2}{5}$ de lo que quedaba):\n\n$$\\frac{2}{5} \\times 90 = 2 \\times 18 = 36 \\text{ litros}$$\n\n3. Agua que queda al final del día:\n\n$$90 - 36 = 54 \\text{ litros}$$",
+  "hint": "Ten cuidado: la fracción de la tarde ($\\frac{2}{5}$) se aplica al agua que quedó después de la mañana, no a los $120$ litros iniciales.",
+  "check": {
+    "answer": "54",
+    "options": [
+      "30",
+      "36",
+      "42",
+      "54"
+    ]
+  }
+}

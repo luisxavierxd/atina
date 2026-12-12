@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0031",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de cerámica, la razón entre el número de tazas y el número de platos producidos en un día es de $5$ a $3$. Si en total se produjeron $96$ piezas entre tazas y platos, ¿cuántas tazas más que platos se produjeron ese día?",
+  "answer": "24",
+  "accept": [],
+  "solution": "La razón $5:3$ divide la producción total en $5 + 3 = 8$ partes iguales.\n\nCada parte equivale a:\n\n$$\\frac{96}{8} = 12\\text{ piezas}$$\n\nCalculamos cuántas piezas de cada tipo se produjeron:\n- Tazas: $5 \\times 12 = 60$\n- Platos: $3 \\times 12 = 36$\n\nFinalmente, hallamos la diferencia:\n\n$$60 - 36 = 24$$\n\nSe produjeron $24$ tazas más que platos.",
+  "hint": "Suma las partes de la razón ($5 + 3$) para averiguar cuántas piezas corresponden a cada parte y al final resta la cantidad de platos a la de tazas.",
+  "check": {
+    "answer": "24"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería de Puebla, Camila compró $4$ cuadernos del mismo precio y una pluma de $20$ pesos. Si pagó $160$ pesos en total, ¿cuál fue el precio, en pesos, de cada cuaderno?",
+  "options": [
+    "$20$",
+    "$35$",
+    "$40$",
+    "$45$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se dividió el total entre $4$ ($160 \\div 4 = 40$) y luego se restaron $20$, lo cual equivale a descontar una pluma por cada cuaderno.",
+    "Correcta: la ecuación es $4x + 20 = 160$; al restar $20$ quedan $140$ pesos por los $4$ cuadernos y $140 \\div 4 = 35$.",
+    "Incorrecta: se dividió el pago total entre $4$ ($160 \\div 4 = 40$) sin restar antes el costo de la pluma.",
+    "Incorrecta: se sumaron los $20$ pesos al total en lugar de restarlos, obteniendo $(160 + 20) \\div 4 = 45$."
+  ],
+  "solution": "Sea $x$ el precio de cada cuaderno en pesos. El gasto total se representa mediante la ecuación:\n\n$$4x + 20 = 160$$\n\n1. Restamos $20$ en ambos lados:\n\n$$4x = 160 - 20 = 140$$\n\n2. Dividimos entre $4$:\n\n$$x = \\frac{140}{4} = 35$$\n\nCada cuaderno costó $35$ pesos.",
+  "hint": "Plantea una ecuación donde $x$ sea el precio de un cuaderno y descuenta primero el costo de la pluma del pago total.",
+  "check": {
+    "answer": "35",
+    "options": [
+      "20",
+      "35",
+      "40",
+      "45"
+    ]
+  }
+}

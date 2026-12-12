@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0028",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de la siguiente expresión?\n\n$$\\frac{1.2 - \\frac{3}{4}}{\\frac{2}{5} + 0.35}$$",
+  "options": [
+    "$\\frac{3}{5}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{5}{3}$",
+    "$\\frac{13}{5}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el numerador vale $1.2 - 0.75 = 0.45$ y el denominador vale $0.4 + 0.35 = 0.75$; al simplificar $\\frac{0.45}{0.75} = \\frac{45}{75}$ se obtiene $\\frac{3}{5}$.",
+    "Incorrecta: surge de confundir $\\frac{2}{5}$ con $0.25$ en lugar de $0.4$, obteniendo $\\frac{0.45}{0.25 + 0.35} = \\frac{0.45}{0.60} = \\frac{3}{4}$.",
+    "Incorrecta: proviene de invertir el cociente final y dividir el denominador entre el numerador ($\\frac{0.75}{0.45} = \\frac{5}{3}$).",
+    "Incorrecta: se obtiene al sumar en el numerador en lugar de restar ($\\frac{1.2 + 0.75}{0.75} = \\frac{1.95}{0.75} = \\frac{13}{5}$)."
+  ],
+  "solution": "Expresamos todos los términos como decimales exactos (o todos como fracciones con denominador $20$):\n\n- $\\frac{3}{4} = 0.75$\n- $\\frac{2}{5} = 0.4$\n\nCalculamos numerador y denominador por separado:\n\n$$\\text{Numerador: } 1.2 - 0.75 = 0.45$$\n\n$$\\text{Denominador: } 0.4 + 0.35 = 0.75$$\n\nAhora dividimos y simplificamos multiplicando arriba y abajo por $100$:\n\n$$\\frac{0.45}{0.75} = \\frac{45}{75} = \\frac{45 \\div 15}{75 \\div 15} = \\frac{3}{5}$$",
+  "hint": "Convierte todas las cantidades a un mismo formato (todo a decimales o todo a fracciones) antes de hacer la división final.",
+  "check": {
+    "answer": "Rational(3,5)",
+    "options": [
+      "Rational(3,5)",
+      "Rational(3,4)",
+      "Rational(5,3)",
+      "Rational(13,5)"
+    ]
+  }
+}

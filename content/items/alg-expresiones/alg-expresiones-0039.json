@@ -1,0 +1,28 @@
+{
+  "id": "alg-expresiones-0039",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $a$ y $b$ son números reales tales que $a - b = 4$ y $a^3 - b^3 = 84$, ¿cuál es el valor de $ab$?",
+  "answer": "5/3",
+  "accept": [
+    "10/6",
+    "15/9"
+  ],
+  "solution": "Primero se factoriza la diferencia de cubos:\n\n$$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$$\n\nSustituyendo $a - b = 4$ y $a^3 - b^3 = 84$:\n\n$$84 = 4(a^2 + ab + b^2) \\implies a^2 + ab + b^2 = 21$$\n\nPor otro lado, al elevar al cuadrado $a - b = 4$:\n\n$$a^2 - 2ab + b^2 = 16$$\n\nRestando la segunda ecuación de la primera:\n\n$$(a^2 + ab + b^2) - (a^2 - 2ab + b^2) = 21 - 16$$\n\n$$3ab = 5 \\implies ab = \\frac{5}{3}$$",
+  "hint": "Factoriza $a^3 - b^3$ como una diferencia de cubos y compara el trinomio resultante con el desarrollo de $(a - b)^2$.",
+  "check": {
+    "answer": "Rational(5,3)"
+  }
+}

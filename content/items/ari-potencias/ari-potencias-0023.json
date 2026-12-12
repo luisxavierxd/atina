@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{81} - 2^3 + 6^0$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$7$",
+    "$18$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al evaluar cada término se obtiene $\\sqrt{81} = 9$, $2^3 = 8$ y $6^0 = 1$, por lo que $9 - 8 + 1 = 2$.",
+    "Incorrecta. Este valor resulta de calcular $2^3$ como $2 \\cdot 3 = 6$, lo que da $9 - 6 + 1 = 4$.",
+    "Incorrecta. Este resultado ocurre al suponer que $6^0 = 6$ en lugar de $1$, obteniendo $9 - 8 + 6 = 7$.",
+    "Incorrecta. Este valor surge al sumar todos los resultados ($9 + 8 + 1 = 18$) ignorando el signo menos antes de $2^3$."
+  ],
+  "solution": "Evaluamos cada término por separado:\n1. $\\sqrt{81} = 9$\n2. $2^3 = 2 \\cdot 2 \\cdot 2 = 8$\n3. $6^0 = 1$ (todo número distinto de cero elevado a la potencia cero es $1$)\n\nSustituimos en la expresión:\n$9 - 8 + 1 = 1 + 1 = 2$",
+  "hint": "Calcula primero la raíz y cada potencia por separado; recuerda cuánto vale cualquier número distinto de cero elevado al exponente $0$.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "4",
+      "7",
+      "18"
+    ]
+  }
+}

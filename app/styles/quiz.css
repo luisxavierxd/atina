@@ -1,0 +1,220 @@
+/* =====================================================================
+   Quizzes, simulacro, semáforo y lanzador.
+   ===================================================================== */
+.quiz-list { display: grid; gap: var(--space-3); }
+.quiz-progress { margin: 0 0 var(--space-2); color: var(--text-muted); font-size: 0.85rem; }
+.quiz-actions { margin-top: var(--space-3); }
+
+.qcard, .problem {
+  display: grid; gap: var(--space-2); padding: var(--space-3);
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-card);
+}
+.qcard.is-seen { border-style: dashed; }
+.qcard__head { display: flex; justify-content: space-between; gap: var(--space-2); }
+.qcard__n { font-size: 0.8rem; color: var(--accent); letter-spacing: 0.04em; text-transform: uppercase; }
+.qcard__meta { font-size: 0.75rem; color: var(--text-muted); }
+.qcard__prompt p, .problem__statement p { margin: 0; }
+.qcard__why { padding: var(--space-2); border-radius: var(--radius); background: var(--page); border-left: 3px solid var(--accent); }
+/* La tarjeta del problema ya es la hoja: la figura va en un recuadro simple, sin margen de cuaderno. */
+.problem__figure { margin: 0; max-width: 640px; padding: 6px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.problem__figure svg { width: 100%; height: auto; display: block; }
+.problem__parts { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-3); }
+.part { display: grid; gap: var(--space-1); padding-top: var(--space-2); border-top: 1px dashed var(--line-strong); }
+.part__prompt { margin: 0; }
+.part__pts { color: var(--text-muted); font-size: 0.8rem; }
+
+.confirm { flex-basis: 100%; padding: var(--space-2); border: 1px solid var(--warn); background: var(--warn-bg); border-radius: var(--radius); }
+.confirm p { margin: 0 0 var(--space-1); color: var(--text); }
+
+/* ===== Resultados y semáforo ===== */
+.quiz-results { margin-top: var(--space-4); padding: var(--space-3); border: 1px solid var(--line-strong); border-radius: var(--radius-card); background: var(--panel); display: grid; gap: var(--space-2); scroll-margin-top: calc(var(--header-h) + 16px); }
+.quiz-results__title { margin: 0; font-size: 1.4rem; }
+.quiz-results h4 { margin: var(--space-2) 0 0; }
+.semaforo { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.semaforo__row {
+  display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(80px, 1fr) 3.5em 5.5em auto; gap: 10px; align-items: center;
+  padding: 8px 10px; border-radius: var(--radius); background: var(--page); border-left: 4px solid currentColor;
+}
+.semaforo__row--ok { color: var(--ok); }
+.semaforo__row--warn { color: var(--warn); }
+.semaforo__row--bad { color: var(--bad); }
+.semaforo__name { color: var(--text); font-size: 0.92rem; }
+.semaforo__bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.semaforo__fill { display: block; height: 100%; background: currentColor; }
+.semaforo__pct { color: var(--text); font-size: 0.85rem; text-align: right; }
+.semaforo__state { font: 700 0.85rem/1 var(--font-display); }
+.semaforo__row a { font-size: 0.85rem; }
+@media (max-width: 640px) {
+  .semaforo__row { grid-template-columns: 1fr auto auto; }
+  .semaforo__name { grid-column: 1 / -1; }
+}
+.breakdown { padding-left: 1.2rem; display: grid; gap: var(--space-2); }
+.breakdown p { margin: 0; }
+.breakdown__part { padding-left: var(--space-2); }
+.tag { font: 500 0.72rem/1 var(--font-mono); padding: 3px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+
+/* ===== Reloj ===== */
+.clock {
+  position: sticky; top: calc(var(--header-h) + 8px); z-index: 10;
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-2);
+  padding: 10px 14px; margin-bottom: var(--space-2);
+  background: var(--panel); border: 1px solid var(--line-strong); border-radius: var(--radius-card);
+}
+.clock__label { font: 500 0.75rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); }
+.clock__time { font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+.clock.is-over .clock__time { color: var(--warn); }
+.clock__note { color: var(--text-muted); font-size: 0.85rem; margin-right: auto; }
+.clock.is-off .clock__time { color: var(--text-muted); font-size: 0.95rem; }
+.sim-run__title { margin: var(--space-4) 0 var(--space-2); font-size: 1.3rem; }
+
+/* ===== Lanzador ===== */
+.launcher { display: grid; gap: var(--space-3); }
+.launcher__mode { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-2); }
+.mode-opt { display: flex; gap: 12px; align-items: flex-start; padding: var(--space-2); border: 1px solid var(--line-strong); border-radius: var(--radius-card); cursor: pointer; background: var(--page); }
+.mode-opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.mode-opt input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--accent); }
+.mode-opt small { display: block; color: var(--text-muted); font-size: 0.85rem; margin-top: 2px; }
+.launcher__presets { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.launcher__avail { margin: var(--space-1) 0 0; font-size: 0.88rem; }
+.launcher__courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-3); }
+.launcher__course { border: 1px solid var(--line); border-radius: var(--radius-card); padding: var(--space-2); margin: 0; min-width: 0; }
+.launcher__course legend { font: 700 1rem/1.2 var(--font-display); padding: 0 6px; }
+.launcher__group + .launcher__group { margin-top: var(--space-1); }
+.launcher__sessions { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+/* Ficha de sesión: casilla, número y dos palabras de qué trae (nadie recuerda qué es S07). */
+.sess-chip {
+  display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 8px; row-gap: 2px;
+  align-items: center; min-height: 44px; padding: 6px 10px;
+  border: 1px solid var(--line-strong); border-radius: var(--radius); cursor: pointer;
+}
+.sess-chip input { grid-row: 1 / span 2; }
+.sess-chip__n { font: 500 0.8rem/1 var(--font-mono); }
+.sess-chip__tag { font: 500 0.82rem/1.2 var(--font-body); color: inherit; }
+.history__actions { margin-top: var(--space-2); }
+.sess-chip:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.sess-chip input { accent-color: var(--accent); }
+.sess-chip.is-soon { border-style: dashed; color: var(--text-muted); cursor: not-allowed; }
+.launcher__go { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-2); }
+.launcher__go .lab-field { width: 180px; }
+.launcher__summary { margin: 0 auto 10px 0; color: var(--text-muted); font-size: 0.85rem; }
+
+
+
+.history { margin-top: var(--space-5); }
+.history h2 { font-size: 1.4rem; margin-bottom: var(--space-1); }
+.history h3 { font-size: 1.05rem; margin: var(--space-2) 0 var(--space-1); }
+.history__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.history__list li { padding: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); font-size: 0.9rem; }
+.history__row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 8px 12px; cursor: pointer; list-style: none; }
+.history__row::-webkit-details-marker { display: none; }
+.history__open { margin-left: auto; font-weight: 600; color: var(--accent); }
+.history__item[open] .history__open { color: var(--text-muted); }
+.history__item[open] > .history__row { border-bottom: 1px solid var(--line); }
+.history__row:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.history__detail { padding: 8px 12px 12px; }
+.history__detail .breakdown { margin: 0; }
+.quiz-page h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
+.quiz-sheet { padding-top: var(--space-3); }
+.quiz-results[hidden], .clock[hidden] { display: none; }
+
+/* ===== Lanzador por pasos: curso → tipo → temas → opciones ===== */
+.launcher__step + .launcher__step { border-top: 1px dashed var(--line-strong); padding-top: var(--space-3); }
+.launcher__step-title { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; margin: 0 0 var(--space-2); }
+.launcher__num {
+  display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: var(--on-accent); font-size: 0.85rem;
+}
+.launcher__cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-2); }
+.launcher__options { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-2); margin-bottom: var(--space-2); }
+.launcher__options .lab-field { width: 210px; }
+/* El menú de revisión lleva textos largos: se ensancha para no recortarlos. */
+.launcher__options .lab-field:has(select) { width: auto; min-width: 210px; max-width: 100%; }
+.launcher__options select.lab-input { width: auto; max-width: 100%; }
+.launcher__options > p { flex-basis: 100%; margin: 0; }
+.launcher__go { justify-content: space-between; }
+.launcher__stage > .verdict { margin-bottom: var(--space-2); }
+.launcher__step .lab-field__label { display: block; margin-top: var(--space-2); }
+
+/* ===== Respuesta correcta (quiz, examen y revisión) ===== */
+.qcard.is-ok { border-left: 4px solid var(--ok); }
+.qcard.is-partial { border-left: 4px solid var(--warn); }
+.qcard.is-bad { border-left: 4px solid var(--bad); }
+.qcard__right { margin: 0; padding: var(--space-2); border-radius: var(--radius); background: var(--page); border-left: 3px solid var(--ok); }
+
+/* Intentos del historial que se reabren en la página del examen */
+a.history__link { display: block; color: inherit; text-decoration: none; }
+a.history__link .history__row { cursor: pointer; }
+a.history__link:hover .history__open { text-decoration: underline; }
+a.history__link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--radius); }
+
+/* ===== Página del examen: preguntas a la izquierda; reloj y avance en su caja a la derecha ===== */
+.exam { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: var(--space-4); align-items: start; }
+.exam__col { display: grid; gap: var(--space-3); min-width: 0; }
+.exam__head h1 { font-size: clamp(1.5rem, 3vw, 2.1rem); margin: 0; }
+.exam__head .muted { margin: var(--space-1) 0 0; }
+.exam__main { display: grid; gap: var(--space-3); min-width: 0; }
+.exam__side {
+  position: sticky; top: calc(var(--header-h) + 12px); align-self: start; z-index: 6;
+  display: grid; gap: var(--space-2); padding: var(--space-2);
+  background: var(--panel); border: 1px solid var(--line-strong); border-radius: var(--radius-card);
+}
+.exam__side .clock { position: static; margin: 0; padding: 0 0 var(--space-2); border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }
+.exam__side .clock .confirm { margin-top: var(--space-1); }
+.exam__progress { margin: 0; font-size: 0.85rem; color: var(--text-muted); }
+.exam__actions { margin: 0; }
+.exam__actions .confirm { flex-basis: 100%; }
+.exam__end { justify-content: flex-end; }
+
+/* Temario en viñetas (como las fórmulas clave); al entregar lo reemplaza el semáforo. */
+.exam__label { margin: 0 0 6px; font: 500 0.72rem/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+.exam__topics { margin: 0; padding-left: 1.2rem; display: flex; flex-wrap: wrap; gap: 2px var(--space-5); font-size: 0.9rem; color: var(--text-muted); }
+.exam__topics li { padding-right: var(--space-1); }
+.exam__topics .mono { color: var(--accent); }
+.exam__topics-box { padding-bottom: var(--space-2); border-bottom: 1px dashed var(--line-strong); }
+.exam__topics-box .semaforo { margin-top: 4px; }
+
+.exam__results {
+  padding: var(--space-3); border: 1px solid var(--line-strong); border-left: 4px solid var(--accent);
+  border-radius: var(--radius-card); background: var(--panel); display: grid; gap: var(--space-1);
+}
+.exam__results[hidden] { display: none; }
+.exam__results p { margin: 0; }
+.exam__score strong { font: 800 2rem/1 var(--font-display); }
+.exam-empty { display: grid; gap: var(--space-2); max-width: 40rem; }
+.exam-empty h1 { font-size: 1.6rem; margin: 0; }
+.exam-empty p { margin: 0; }
+
+/* Aviso de tiempo: arriba, bajo el header. */
+.time-toast {
+  position: fixed; z-index: 60; top: calc(var(--header-h) + 10px); left: 50%; transform: translateX(-50%);
+  width: min(560px, calc(100vw - 24px)); display: flex; align-items: center; gap: var(--space-2);
+  padding: 12px 14px; border: 1px solid var(--warn); border-left-width: 5px; border-radius: var(--radius-card);
+  background: var(--warn-bg); color: var(--text); font-weight: 600; box-shadow: var(--shadow-panel);
+}
+.time-toast > span:nth-child(2) { flex: 1; }
+.time-toast__icon { color: var(--warn); font-size: 1.1rem; }
+.time-toast__close { background: none; border: 0; color: var(--text); font-size: 1.3rem; line-height: 1; cursor: pointer; min-width: 32px; min-height: 32px; border-radius: var(--radius); }
+.time-toast__close:focus-visible { outline: 2px solid var(--focus); }
+@media (prefers-reduced-motion: no-preference) {
+  .time-toast { animation: toast-in 220ms ease-out; }
+  @keyframes toast-in { from { opacity: 0; transform: translate(-50%, -8px); } to { opacity: 1; transform: translate(-50%, 0); } }
+}
+
+@media (max-width: 960px) {
+  .exam { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+  /* En móvil: título, resultado, la caja del reloj (fija arriba al bajar), temario y preguntas. */
+  .exam__col { display: contents; }
+  .exam__head { order: -4; }
+  .exam__results { order: -3; }
+  .exam__side { order: -2; top: calc(var(--header-h) + 4px); grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px var(--space-2); padding: 8px 10px; }
+  .exam__topics-box { order: -1; }
+  .exam__side .clock { grid-column: 1 / -1; padding-bottom: 6px; }
+  .exam__side .clock__label { display: none; }
+  .exam__side .clock .btn { padding: 4px 10px; min-height: 36px; }
+  /* Entregado: el avance arriba y los dos botones abajo, sin encimarse. */
+  .exam__side.is-done { grid-template-columns: minmax(0, 1fr); }
+  .exam__side.is-done .exam__actions { flex-wrap: wrap; }
+  .exam__side.is-done .exam__actions .btn { flex: 1 1 auto; }
+  /* El aviso va sobre el header para no tapar la caja del reloj. */
+  .time-toast { top: 6px; padding: 8px 10px; font-size: 0.88rem; }
+}

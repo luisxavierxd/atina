@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0021",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Ana, Beatriz y Carla aportan $200$, $350$ y $450$ pesos, respectivamente, para comprar ingredientes y vender tamales en una feria local. Si al final reparten una ganancia de $2400$ pesos de manera directamente proporcional a lo que aportó cada una, ¿cuánto recibe Beatriz?",
+  "options": [
+    "$480$ pesos",
+    "$800$ pesos",
+    "$840$ pesos",
+    "$1080$ pesos"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde a la parte de Ana: $\\frac{200}{1000} \\times 2400 = 480$ pesos.",
+    "Incorrecta. Se obtiene al dividir la ganancia en partes iguales ($2400 \\div 3 = 800$) sin tomar en cuenta las aportaciones.",
+    "Correcta. El total aportado es $1000$ pesos; Beatriz aportó $\\frac{350}{1000} = 35\\%$, por lo que recibe $0.35 \\times 2400 = 840$ pesos.",
+    "Incorrecta. Corresponde a la parte de Carla: $\\frac{450}{1000} \\times 2400 = 1080$ pesos."
+  ],
+  "solution": "1. Sumamos las aportaciones de las tres socias:\n$$200 + 350 + 450 = 1000\\text{ pesos}$$\n2. Calculamos la fracción que aportó Beatriz:\n$$\\frac{350}{1000} = \\frac{35}{100}$$\n3. Multiplicamos esa fracción por la ganancia total:\n$$\\frac{35}{100} \\times 2400 = 35 \\times 24 = 840\\text{ pesos}$$\nBeatriz recibe **$840$ pesos**.",
+  "hint": "Suma primero las tres aportaciones para saber qué fracción del total puso Beatriz.",
+  "check": {
+    "answer": "840",
+    "options": [
+      "480",
+      "800",
+      "840",
+      "1080"
+    ]
+  }
+}

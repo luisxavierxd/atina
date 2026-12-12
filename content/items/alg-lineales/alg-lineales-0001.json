@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0001",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $x + 9 = 17$, ¿cuál es el valor de $x$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Para despejar $x$, restamos $9$ en ambos lados de la ecuación:\n\n$$x + 9 - 9 = 17 - 9$$\n\n$$x = 8$$\n\nComprobación: $8 + 9 = 17$.",
+  "hint": "Aplica la operación inversa de sumar $9$ en ambos lados de la igualdad.",
+  "check": {
+    "answer": "8"
+  }
+}

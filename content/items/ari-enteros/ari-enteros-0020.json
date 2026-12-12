@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0020",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una bodega de libros en Guadalajara se cuentan los ejemplares de una colección. Si se acomodan en cajas de $6$ libros, sobran $5$; si se acomodan en cajas de $8$, sobran $7$; si se acomodan en cajas de $9$, sobran $8$. Sin embargo, si se acomodan en cajas de $7$, no sobra ningún libro. ¿Cuál es la menor cantidad posible de libros que puede haber en la bodega?",
+  "answer": "287",
+  "accept": [],
+  "solution": "Sea $N$ la cantidad de libros. Observamos que en los tres primeros acomodos siempre falta $1$ libro para completar una caja más:\n- Al dividir entre $6$ sobran $5$, luego $N + 1$ es múltiplo de $6$.\n- Al dividir entre $8$ sobran $7$, luego $N + 1$ es múltiplo de $8$.\n- Al dividir entre $9$ sobran $8$, luego $N + 1$ es múltiplo de $9$.\n\nPor lo tanto, $N + 1$ debe ser múltiplo de $\\text{mcm}(6, 8, 9)$:\n\n$$\\text{mcm}(6, 8, 9) = 2^3 \\times 3^2 = 72$$\n\nAsí, $N = 72k - 1$ para algún entero positivo $k$. Además, $N$ debe ser divisible entre $7$. Probamos los primeros valores de $k$:\n- $k = 1$: $N = 71 = 7 \\times 10 + 1$ (no es múltiplo de $7$)\n- $k = 2$: $N = 143 = 7 \\times 20 + 3$ (no es múltiplo de $7$)\n- $k = 3$: $N = 215 = 7 \\times 30 + 5$ (no es múltiplo de $7$)\n- $k = 4$: $N = 287 = 7 \\times 41$ (sí es múltiplo de $7$)\n\nLa menor cantidad posible de libros es $287$.",
+  "hint": "Fíjate en cuántos libros faltarían para que las cajas de $6$, $8$ y $9$ quedaran exactas; suma ese número al total $N$ y usa el mínimo común múltiplo.",
+  "check": {
+    "answer": "287"
+  }
+}

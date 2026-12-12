@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0036",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Al desarrollar y simplificar la expresión $(2x + 5)^2 - (2x - 3)(2x + 3)$, se obtiene un binomio de la forma $ax + b$. ¿Cuál es el valor de $b$?",
+  "answer": "34",
+  "accept": [],
+  "solution": "Primero se desarrolla cada producto notable por separado:\n\n1. Binomio al cuadrado:\n$$(2x + 5)^2 = 4x^2 + 2(2x)(5) + 25 = 4x^2 + 20x + 25$$\n\n2. Producto de binomios conjugados:\n$$(2x - 3)(2x + 3) = (2x)^2 - 3^2 = 4x^2 - 9$$\n\nAhora se realiza la resta cuidando el signo negativo frente al segundo paréntesis:\n\n$$(4x^2 + 20x + 25) - (4x^2 - 9) = 4x^2 + 20x + 25 - 4x^2 + 9 = 20x + 34$$\n\nPor lo tanto, el término constante es $b = 34$.",
+  "hint": "Desarrolla ambos productos notables dentro de paréntesis y recuerda que el signo menos afecta a todos los términos del segundo resultado.",
+  "check": {
+    "answer": "34"
+  }
+}

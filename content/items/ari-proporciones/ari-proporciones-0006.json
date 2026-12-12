@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, una libreta cuesta $40$ pesos. Si hoy tiene un descuento del $25\\%$, ¿de cuántos pesos es el descuento?",
+  "options": [
+    "$4$ pesos",
+    "$10$ pesos",
+    "$15$ pesos",
+    "$30$ pesos"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de calcular el $10\\%$ de $40$ pesos ($40 \\div 10 = 4$) en lugar del $25\\%$.",
+    "Correcta. El $25\\%$ equivale a la cuarta parte de una cantidad, y $\\frac{40}{4} = 10$ pesos.",
+    "Incorrecta. Resulta de restar el valor numérico del porcentaje al precio ($40 - 25 = 15$) en lugar de calcular el porcentaje.",
+    "Incorrecta. Corresponde al precio final después de restar el descuento ($40 - 10 = 30$), pero la pregunta pide únicamente el monto del descuento."
+  ],
+  "solution": "Para encontrar el descuento, calculamos el $25\\%$ de $40$ pesos:\n\n$$25\\% = \\frac{25}{100} = \\frac{1}{4}$$\n\nMultiplicamos el precio por $\\frac{1}{4}$:\n\n$$40 \\times \\frac{1}{4} = 10$$\n\nEl descuento es de **$10$ pesos**.",
+  "hint": "Recuerda que el $25\\%$ de cualquier cantidad equivale a dividirla entre $4$.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "4",
+      "10",
+      "15",
+      "30"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una obra de pavimentación, $6$ trabajadores tardan $12$ días en terminar un tramo de calle. Si se incorporan $3$ trabajadores más y todos trabajan al mismo ritmo, ¿cuántos días tardarán en terminar el mismo tramo?",
+  "options": [
+    "$8$ días",
+    "$9$ días",
+    "$18$ días",
+    "$24$ días"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: ahora hay $6 + 3 = 9$ trabajadores; al ser una proporción inversa, el producto trabajadores por días se mantiene constante ($6 \\times 12 = 72$), por lo que tardarán $\\frac{72}{9} = 8$ días.",
+    "Incorrecta: resulta de restar los $3$ trabajadores adicionales directamente a los $12$ días ($12 - 3 = 9$), usando una relación aditiva en lugar de proporcional inversa.",
+    "Incorrecta: se obtiene al sumar bien los $9$ trabajadores, pero aplicar una regla de tres directa ($\\frac{9 \\times 12}{6} = 18$) en vez de inversa.",
+    "Incorrecta: proviene de aplicar la proporción inversa usando solo los $3$ trabajadores que se incorporan ($\\frac{6 \\times 12}{3} = 24$) en lugar del total de $9$ trabajadores."
+  ],
+  "solution": "1. Determinamos el nuevo número total de trabajadores:\n\n$$6 + 3 = 9 \\text{ trabajadores}$$\n\n2. A mayor número de trabajadores, menor es el tiempo necesario para completar la misma obra; por lo tanto, se trata de una **proporción inversa**:\n\n$$6 \\times 12 = 9 \\times d$$\n\n3. Despejamos $d$:\n\n$$d = \\frac{72}{9} = 8$$\n\nTardarán **$8$ días** en terminar el tramo.",
+  "hint": "Primero calcula cuántos trabajadores hay en total y recuerda que, al haber más personas trabajando al mismo ritmo, el número de días debe disminuir en proporción inversa.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "9",
+      "18",
+      "24"
+    ]
+  }
+}

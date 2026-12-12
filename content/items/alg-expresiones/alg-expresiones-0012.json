@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Al simplificar la expresión $3(2a - 4) + 5a$, se obtiene:",
+  "options": [
+    "$11a - 12$",
+    "$11a - 4$",
+    "$10a - 12$",
+    "$a - 12$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al aplicar la propiedad distributiva resulta $6a - 12 + 5a$, y al reducir términos semejantes se obtiene $11a - 12$.",
+    "Incorrecta. Se multiplicó $3$ por $2a$, pero se omitió multiplicar $3$ por $-4$.",
+    "Incorrecta. Se sumó $3 + 2 = 5$ en lugar de multiplicar $3 \\cdot 2 = 6$, obteniendo $5a + 5a = 10a$.",
+    "Incorrecta. Se restó $6a - 5a = a$ en lugar de sumar $6a + 5a$."
+  ],
+  "solution": "1. Aplicamos la propiedad distributiva para eliminar el paréntesis:\n$$3(2a - 4) + 5a = 6a - 12 + 5a$$\n\n2. Sumamos los términos semejantes en $a$:\n$$(6a + 5a) - 12 = 11a - 12$$",
+  "hint": "Primero multiplica el $3$ por cada uno de los dos términos dentro del paréntesis y después junta los términos con $a$.",
+  "check": {
+    "answer": "11*a - 12",
+    "options": [
+      "11*a - 12",
+      "11*a - 4",
+      "10*a - 12",
+      "a - 12"
+    ]
+  }
+}

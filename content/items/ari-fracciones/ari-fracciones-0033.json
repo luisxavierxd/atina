@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de costura se tiene un rollo con $2\\frac{1}{4}$ metros de listón. Si se cortan tramos de $\\frac{3}{8}$ de metro cada uno, ¿cuántos tramos completos se obtienen?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$9$",
+    "$18$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de convertir $2\\frac{1}{4}$ a $\\frac{9}{4}$ y dividir únicamente los numeradores ($9 \\div 3 = 3$) sin considerar que los denominadores son distintos.",
+    "Correcta: $2\\frac{1}{4} = \\frac{9}{4}$, y al dividir $\\frac{9}{4} \\div \\frac{3}{8} = \\frac{9}{4} \\times \\frac{8}{3} = 6$ tramos.",
+    "Incorrecta: corresponde al número de cuartos de metro en el rollo ($\\frac{9}{4}$), sin dividir entre $\\frac{3}{8}$.",
+    "Incorrecta: equivale al total de octavos de metro en el rollo ($\\frac{18}{8}$), olvidando dividir entre el numerador $3$ de $\\frac{3}{8}$."
+  ],
+  "solution": "Primero se convierte el número mixto a fracción impropia:\n\n$$2\\frac{1}{4} = \\frac{2 \\times 4 + 1}{4} = \\frac{9}{4}$$\n\nDespués se divide la longitud total del listón entre la longitud de cada tramo:\n\n$$\\frac{9}{4} \\div \\frac{3}{8} = \\frac{9}{4} \\times \\frac{8}{3} = \\frac{72}{12} = 6$$\n\nSe obtienen $6$ tramos completos.",
+  "hint": "Convierte primero $2\\frac{1}{4}$ a una fracción impropia y luego divide entre $\\frac{3}{8}$ multiplicando por su recíproco.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "18"
+    ]
+  }
+}

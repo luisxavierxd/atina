@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0021",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de simplificar la expresión $5x + 3 - 2x + 4$?",
+  "options": [
+    "$3x - 1$",
+    "$3x + 7$",
+    "$7x + 7$",
+    "$10x$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se restan las constantes como $3 - 4 = -1$, aplicando erróneamente el signo negativo de $-2x$ al término $+4$.",
+    "Correcta. Al agrupar los términos semejantes se obtiene $(5x - 2x) + (3 + 4) = 3x + 7$.",
+    "Incorrecta. Se suman los coeficientes de $x$ como $5 + 2 = 7$, ignorando el signo negativo de $-2x$.",
+    "Incorrecta. Se combinan todos los números ($5 + 3 - 2 + 4 = 10$) como si todos fueran términos semejantes con la variable $x$."
+  ],
+  "solution": "Para simplificar la expresión, agrupamos los términos semejantes (los que tienen $x$ por un lado y las constantes por otro):\n\n1. Términos con $x$: $5x - 2x = 3x$.\n2. Términos constantes: $3 + 4 = 7$.\n\nPor lo tanto, la expresión simplificada es $3x + 7$.",
+  "hint": "Agrupa por separado los términos que contienen $x$ y los números independientes, respetando el signo que antecede a cada término.",
+  "check": {
+    "answer": "3*x + 7",
+    "options": [
+      "3*x - 1",
+      "3*x + 7",
+      "7*x + 7",
+      "10*x"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $4(x - 3) - 2(x - 1) = 6$?",
+  "options": [
+    "$-2$",
+    "$4$",
+    "$8$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Tras simplificar correctamente a $2x - 10 = 6$, se restó $10$ en lugar de sumarlo ($2x = -4 \\implies x = -2$).",
+    "Incorrecta. Resulta de omitir la multiplicación de los coeficientes sobre las constantes dentro de los paréntesis ($4x - 3 - 2x + 1 = 6 \\implies 2x = 8 \\implies x = 4$).",
+    "Correcta. Al desarrollar se obtiene $4x - 12 - 2x + 2 = 6$, que se reduce a $2x - 10 = 6$, luego $2x = 16$ y $x = 8$.",
+    "Incorrecta. Resulta de olvidar el cambio de signo al multiplicar $-2(-1)$ y escribir $4x - 12 - 2x - 2 = 6$, lo que lleva a $2x = 20 \\implies x = 10$."
+  ],
+  "solution": "Desarrollamos los paréntesis cuidando los signos:\n\n$$4x - 12 - 2x + 2 = 6$$\n\nReducimos términos semejantes:\n$$2x - 10 = 6$$\n\nSumamos $10$ en ambos lados:\n$$2x = 16$$\n\nDividimos entre $2$:\n$$x = 8$$\n\nComprobación: $4(8 - 3) - 2(8 - 1) = 4(5) - 2(7) = 20 - 14 = 6$.",
+  "hint": "Aplica la propiedad distributiva en ambos paréntesis y recuerda que el producto de dos números negativos es positivo.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-2",
+      "4",
+      "8",
+      "10"
+    ]
+  }
+}

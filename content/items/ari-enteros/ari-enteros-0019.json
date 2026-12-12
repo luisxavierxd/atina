@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0019",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos números enteros positivos $a$ y $b$, tales que ninguno es múltiplo del otro, tienen un máximo común divisor igual a $12$ y un mínimo común múltiplo igual a $336$. ¿Cuál es el valor de $a + b$?",
+  "answer": "132",
+  "accept": [],
+  "solution": "Como $\\text{mcd}(a, b) = 12$, podemos escribir $a = 12x$ y $b = 12y$, donde $x$ y $y$ son enteros positivos primos entre sí ($\\text{mcd}(x, y) = 1$).\n\nEntonces el mínimo común múltiplo es:\n\n$$\\text{mcm}(a, b) = 12xy = 336 \\implies xy = \\frac{336}{12} = 28$$\n\nComo $28 = 2^2 \\times 7$ y $\\text{mcd}(x, y) = 1$, las únicas parejas posibles para $\\{x, y\\}$ son $\\{1, 28\\}$ y $\\{4, 7\\}$ (la pareja $\\{2, 14\\}$ se descarta porque $\\text{mcd}(2, 14) = 2 \\neq 1$).\n\nLa pareja $\\{1, 28\\}$ produce $\\{a, b\\} = \\{12, 336\\}$, pero ahí $336$ es múltiplo de $12$, lo cual contradice el enunciado.\n\nPor tanto, $\\{x, y\\} = \\{4, 7\\}$, lo que da:\n- $a = 12 \\times 4 = 48$ y $b = 12 \\times 7 = 84$ (o en orden inverso).\n\nFinalmente:\n\n$$a + b = 48 + 84 = 132$$",
+  "hint": "Expresa $a = 12x$ y $b = 12y$ con $x$ y $y$ sin factores comunes mayores que $1$, y usa que $12xy = 336$.",
+  "check": {
+    "answer": "132"
+  }
+}

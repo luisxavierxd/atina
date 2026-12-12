@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $x$ y $y$ satisfacen el siguiente sistema de ecuaciones:\n\n$y = 3x + 4$\n\n$y = x + 10$\n\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$7$",
+    "$13$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al igualar las dos expresiones para $y$ se obtiene $3x + 4 = x + 10$, de donde $2x = 6$ y $x = 3$.",
+    "Error: planteó bien la igualación hasta llegar a $2x = 6$, pero olvidó dividir entre $2$.",
+    "Error: cometió un error de signo al trasladar el $4$ al lado derecho y calculó $2x = 10 + 4 = 14$, obteniendo $x = 7$.",
+    "Error: calculó correctamente $x = 3$, pero respondió el valor de $y$ ($y = 3 + 10 = 13$) en lugar del valor de $x$."
+  ],
+  "solution": "Como $y$ está despejada en ambas ecuaciones, usamos el método de igualación:\n\n$3x + 4 = x + 10$\n\nRestamos $x$ y $4$ en ambos lados:\n\n$3x - x = 10 - 4$\n\n$2x = 6$\n\n$x = 3$\n\nComprobación: $y = 3(3) + 4 = 13$ y $y = 3 + 10 = 13$.",
+  "hint": "Como ambas ecuaciones están despejadas para $y$, iguala los dos lados derechos y resuelve para $x$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "6",
+      "7",
+      "13"
+    ]
+  }
+}

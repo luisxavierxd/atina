@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Diego tiene $200$ pesos ahorrados y guarda $30$ pesos diarios, mientras que Sofía tiene $40$ pesos ahorrados y guarda $50$ pesos diarios. ¿Dentro de cuántos días tendrán ambos la misma cantidad de dinero?",
+  "options": [
+    "$2$",
+    "$8$",
+    "$10$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de sumar los ahorros diarios en lugar de restarlos al agrupar los términos con $x$: $80x = 160 \\implies x = 2$.",
+    "Correcta. Al igualar $50x + 40 = 30x + 200$ se obtiene $20x = 160$, de donde $x = 8$ días.",
+    "Incorrecta. Resulta de omitir los $40$ pesos iniciales de Sofía y resolver $50x = 30x + 200$, lo que da $x = 10$.",
+    "Incorrecta. Resulta de sumar las cantidades iniciales en lugar de restarlas: $20x = 200 + 40 = 240 \\implies x = 12$."
+  ],
+  "solution": "Sea $x$ el número de días transcurridos. El dinero de cada uno después de $x$ días es:\n\n- Diego: $200 + 30x$\n- Sofía: $40 + 50x$\n\nIgualamos ambas expresiones:\n$$50x + 40 = 30x + 200$$\n\nRestamos $30x$ y restamos $40$ en ambos lados:\n$$20x = 160$$\n\nDividimos entre $20$:\n$$x = \\frac{160}{20} = 8$$\n\nComprobación: en $8$ días, Diego tiene $200 + 30(8) = 440$ pesos y Sofía tiene $40 + 50(8) = 440$ pesos.",
+  "hint": "Escribe una expresión con $x$ para el ahorro de cada persona después de $x$ días e iguálalas.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "2",
+      "8",
+      "10",
+      "12"
+    ]
+  }
+}

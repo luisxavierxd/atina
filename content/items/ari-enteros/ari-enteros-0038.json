@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el número de cuatro dígitos $42d6$, la letra $d$ representa el dígito de las decenas. ¿Cuál es el mayor valor posible de $d$ para que el número sea divisible entre $12$?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$7$",
+    "$9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: con $d = 3$ el número $4236$ sí es divisible entre $12$, pero no es el mayor dígito posible.",
+    "Incorrecta: con $d = 6$ la suma de dígitos es $18$ (múltiplo de $3$), pero $66$ no es divisible entre $4$.",
+    "Incorrecta: con $d = 7$ el número termina en $76$ (múltiplo de $4$), pero la suma de dígitos es $19$, que no es múltiplo de $3$.",
+    "Correcta: con $d = 9$, la suma de dígitos es $4 + 2 + 9 + 6 = 21$ (múltiplo de $3$) y las últimas dos cifras forman $96 = 4 \\times 24$ (múltiplo de $4$), por lo que $4296$ es divisible entre $12$."
+  ],
+  "solution": "Un número es divisible entre $12$ si y solo si es divisible entre $3$ y entre $4$ (ya que $\\text{mcd}(3, 4) = 1$).\n\n1. **Divisibilidad entre $3$:** la suma de sus dígitos debe ser múltiplo de $3$:\n   $$4 + 2 + d + 6 = 12 + d$$\n   Como $12$ ya es múltiplo de $3$, $d$ debe ser múltiplo de $3$, así que $d \\in \\{0, 3, 6, 9\\}$.\n\n2. **Divisibilidad entre $4$:** las dos últimas cifras, $d6$, deben formar un múltiplo de $4$. Probando los valores anteriores:\n   - $06$: no es múltiplo de $4$.\n   - $36 = 4 \\times 9$: sí es múltiplo de $4$.\n   - $66$: no es múltiplo de $4$.\n   - $96 = 4 \\times 24$: sí es múltiplo de $4$.\n\nLos valores válidos son $3$ y $9$; el mayor es $d = 9$.",
+  "hint": "Para ser divisible entre $12$, el número debe cumplir a la vez los criterios de divisibilidad del $3$ y del $4$.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "3",
+      "6",
+      "7",
+      "9"
+    ]
+  }
+}

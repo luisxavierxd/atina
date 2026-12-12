@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0029",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una mochila escolar tiene un precio regular de $450$ pesos, pero durante una promoción cuenta con un descuento del $20\\%$. ¿Cuántos pesos debe pagar una persona por la mochila con el descuento aplicado?",
+  "answer": "360",
+  "accept": [],
+  "solution": "Primero calculamos el monto del descuento:\n\n$$20\\% \\text{ de } 450 = \\frac{20}{100} \\times 450 = \\frac{1}{5} \\times 450 = 90$$\n\nDespués restamos el descuento al precio regular:\n\n$$450 - 90 = 360$$\n\nSe deben pagar $360$ pesos por la mochila.",
+  "hint": "Calcula primero cuánto es el $20\\%$ de $450$ pesos y después réstalo al precio regular.",
+  "check": {
+    "answer": "360"
+  }
+}

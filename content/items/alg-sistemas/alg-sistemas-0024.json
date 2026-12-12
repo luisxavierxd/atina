@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0024",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$y = 2x + 3$\n$y = 5x - 12$\n\n¿Cuál es el valor de $x$?",
+  "answer": "5",
+  "accept": [],
+  "solution": "Como $y$ está despejada en ambas ecuaciones, aplicamos el método de igualación:\n\n$2x + 3 = 5x - 12$\n\nAgrupamos los términos con $x$ de un lado y las constantes del otro:\n\n$3 + 12 = 5x - 2x$\n\n$15 = 3x$\n\nDividimos entre $3$:\n\n$x = \\frac{15}{3} = 5$\n\nComprobación: $y = 2(5) + 3 = 13$ y $y = 5(5) - 12 = 13$. Por lo tanto, $x = 5$.",
+  "hint": "Como ambas expresiones son iguales a $y$, iguala los lados derechos y despeja $x$.",
+  "check": {
+    "answer": "5"
+  }
+}

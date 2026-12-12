@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0008",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Lucía vende bolsas de café artesanal a $160$ pesos cada una. Sus gastos fijos semanales son de $900$ pesos y producir cada bolsa le cuesta $85$ pesos. ¿Cuál es el menor número de bolsas que debe vender en una semana para obtener una ganancia mayor a $1500$ pesos?",
+  "answer": "33",
+  "accept": [],
+  "solution": "Sea $x$ el número de bolsas vendidas en la semana.\n\n- Ingresos: $160x$\n- Costos totales: $900 + 85x$\n- Ganancia: $160x - (900 + 85x) = 75x - 900$\n\nComo la ganancia debe ser estrictamente mayor a $1500$ pesos, planteamos la inecuación:\n\n$$75x - 900 > 1500$$\n\nSumamos $900$ en ambos lados:\n\n$$75x > 2400$$\n\nDividimos entre $75$:\n\n$$x > \\frac{2400}{75} = 32$$\n\nComo $x$ debe ser un entero estrictamente mayor que $32$, el menor número de bolsas es $33$.\n\nComprobación: con $32$ bolsas la ganancia es $75(32) - 900 = 1500$ pesos (no supera $1500$); con $33$ bolsas es $75(33) - 900 = 1575 > 1500$.",
+  "hint": "Calcula primero cuánto gana Lucía por cada bolsa antes de cubrir los gastos fijos y plantea una desigualdad estricta ($>$).",
+  "check": {
+    "answer": "33"
+  }
+}

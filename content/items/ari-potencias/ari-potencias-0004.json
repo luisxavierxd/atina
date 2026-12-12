@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una planta de ensamble electrónico en Tijuana se utiliza una lámina metálica con un espesor de $0.000075$ metros. ¿Cómo se expresa esta medida en notación científica?",
+  "options": [
+    "$7.5 \\times 10^{-6}$",
+    "$7.5 \\times 10^{-5}$",
+    "$7.5 \\times 10^{-4}$",
+    "$7.5 \\times 10^{5}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se cuentan seis posiciones al incluir el cero anterior al punto decimal o al recorrer el punto un lugar de más.",
+    "Correcta: el punto decimal se desplaza $5$ lugares hacia la derecha para quedar entre el $7$ y el $5$, lo cual corresponde al exponente $-5$.",
+    "Incorrecta: se cuentan solo los $4$ ceros posteriores al punto decimal y se omite el desplazamiento sobre el dígito $7$.",
+    "Incorrecta: tiene error de signo en el exponente; como $0.000075$ es menor que $1$, la potencia de $10$ debe llevar exponente negativo."
+  ],
+  "solution": "Para escribir $0.000075$ en notación científica ($a \\times 10^n$ con $1 \\le a < 10$), movemos el punto decimal hacia la derecha hasta ubicarlo justo después del primer dígito distinto de cero:\n$$0.000075 \\longrightarrow 7.5$$\n\nContamos los lugares desplazados: son $5$ posiciones hacia la derecha. Como el número original es menor que $1$, el exponente es negativo:\n$$0.000075 = 7.5 \\times 10^{-5}$$",
+  "hint": "Cuenta exactamente cuántos lugares debes mover el punto decimal hacia la derecha para obtener un número entre $1$ y $10$, y recuerda qué signo lleva el exponente cuando el número es menor que $1$.",
+  "check": {
+    "answer": "Rational(3,40000)",
+    "options": [
+      "Rational(3,400000)",
+      "Rational(3,40000)",
+      "Rational(3,4000)",
+      "750000"
+    ]
+  }
+}

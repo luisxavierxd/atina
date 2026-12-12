@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $-2 \\times (3 - 7) - (-3)^2 - 5$?",
+  "options": [
+    "$-22$",
+    "$-6$",
+    "$4$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: surge de cometer un error de signo en la multiplicación $-2 \\times (-4) = -8$, con lo que se obtiene $-8 - 9 - 5 = -22$.",
+    "Correcta: se evalúa $(3 - 7) = -4$, luego $-2 \\times (-4) = 8$ y $(-3)^2 = 9$; finalmente $8 - 9 - 5 = -6$.",
+    "Incorrecta: proviene de sumar el último término en lugar de restarlo ($8 - 9 + 5 = 4$).",
+    "Incorrecta: resulta de multiplicar los signos antes de elevar al cuadrado, cambiando $-(-3)^2$ por $+9$ para obtener $8 + 9 - 5 = 12$."
+  ],
+  "solution": "Aplicamos la jerarquía de operaciones paso a paso:\n\n1. Resolvemos el paréntesis: $3 - 7 = -4$.\n2. Calculamos la potencia: $(-3)^2 = (-3) \\times (-3) = 9$.\n3. Realizamos la multiplicación: $-2 \\times (-4) = 8$.\n4. Sustituimos en la expresión original y operamos de izquierda a derecha:\n\n$$8 - 9 - 5 = -1 - 5 = -6$$\n\nEl valor de la expresión es $-6$.",
+  "hint": "Evalúa primero $(3 - 7)$ y $(-3)^2$ por separado; recuerda que el exponente se aplica antes que el signo negativo que está fuera del paréntesis.",
+  "check": {
+    "answer": "-6",
+    "options": [
+      "-22",
+      "-6",
+      "4",
+      "12"
+    ]
+  }
+}

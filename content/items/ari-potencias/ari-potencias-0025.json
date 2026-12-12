@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0025",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para $x \\neq 0$, ¿cuál expresión es equivalente a $\\frac{(3x^2)^3}{9x^4}$?",
+  "options": [
+    "$\\frac{x^2}{3}$",
+    "$x^2$",
+    "$3x$",
+    "$3x^2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este resultado surge al olvidar elevar el coeficiente $3$ al cubo en el numerador, obteniendo $\\frac{3x^6}{9x^4} = \\frac{x^2}{3}$.",
+    "Incorrecta. Este error ocurre al calcular $3^3$ como $3 \\cdot 3 = 9$, lo que produce $\\frac{9x^6}{9x^4} = x^2$.",
+    "Incorrecta. Este valor resulta de sumar los exponentes en $(x^2)^3$ como $2 + 3 = 5$ en lugar de multiplicarlos, obteniendo $\\frac{27x^5}{9x^4} = 3x$.",
+    "Correcta. Al elevar el numerador se obtiene $(3x^2)^3 = 3^3 x^{2 \\cdot 3} = 27x^6$, y al dividir entre $9x^4$ resulta $\\frac{27}{9}x^{6-4} = 3x^2$."
+  ],
+  "solution": "Aplicamos las leyes de los exponentes paso a paso:\n1. Elevamos cada factor del numerador al cubo: $(3x^2)^3 = 3^3 \\cdot (x^2)^3 = 27x^{2 \\cdot 3} = 27x^6$.\n2. Dividimos coeficientes y restamos exponentes de la misma base:\n$\\frac{27x^6}{9x^4} = \\frac{27}{9}x^{6-4} = 3x^2$.",
+  "hint": "Recuerda que el exponente exterior $3$ afecta tanto al coeficiente $3$ como a la potencia $x^2$, y que al dividir potencias con la misma base se restan los exponentes.",
+  "check": {
+    "answer": "3*x**2",
+    "options": [
+      "x**2/3",
+      "x**2",
+      "3*x",
+      "3*x**2"
+    ]
+  }
+}

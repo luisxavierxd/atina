@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0021",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$x + y = 11$\n$y = 4$\n\n¿Cuál es el valor de $x$?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Sustituimos $y = 4$ en la primera ecuación:\n\n$x + 4 = 11$\n\nRestamos $4$ en ambos lados:\n\n$x = 11 - 4 = 7$\n\nComprobación: $7 + 4 = 11$. Por lo tanto, el valor de $x$ es $7$.",
+  "hint": "Sustituye directamente el valor conocido de $y$ en la primera ecuación y despeja $x$.",
+  "check": {
+    "answer": "7"
+  }
+}

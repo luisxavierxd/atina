@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de la operación $6 + 4 \\times (-3)$?",
+  "options": [
+    "$-30$",
+    "$-6$",
+    "$6$",
+    "$18$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error de jerarquía de operaciones: se sumó $6 + 4 = 10$ antes de multiplicar por $-3$.",
+    "Correcta. Por jerarquía de operaciones se multiplica primero $4 \\times (-3) = -12$, y después se calcula $6 + (-12) = -6$.",
+    "Error de signo al resolver $6 + (-12)$, dejando el resultado positivo en lugar de conservar el signo del número con mayor valor absoluto.",
+    "Error de signo en la multiplicación al tomar $4 \\times (-3)$ como $12$ positivo y sumar $6 + 12 = 18$."
+  ],
+  "solution": "Aplicamos la jerarquía de operaciones resolviendo primero la multiplicación:\n\n$$4 \\times (-3) = -12$$\n\nDespués sumamos con $6$:\n\n$$6 + (-12) = 6 - 12 = -6$$",
+  "hint": "Recuerda que la multiplicación se realiza antes que la suma y revisa la ley de los signos.",
+  "check": {
+    "answer": "-6",
+    "options": [
+      "-30",
+      "-6",
+      "6",
+      "18"
+    ]
+  }
+}

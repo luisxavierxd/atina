@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el desarrollo de la expresión $(2x - 5)^2$?",
+  "options": [
+    "$4x^2 - 10x + 25$",
+    "$4x^2 - 20x + 25$",
+    "$4x^2 - 25$",
+    "$4x^2 + 25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: en el término central se omitió multiplicar por $2$, calculando solo $-(2x)(5) = -10x$.",
+    "Correcta: aplicando $(a - b)^2 = a^2 - 2ab + b^2$ se obtiene $(2x)^2 - 2(2x)(5) + 5^2 = 4x^2 - 20x + 25$.",
+    "Incorrecta: se elevó cada término al cuadrado conservando el signo menos y se omitió el doble producto, confundiendo el binomio al cuadrado con una diferencia de cuadrados.",
+    "Incorrecta: se elevaron los dos términos al cuadrado, pero se omitió el término del doble producto $-20x$."
+  ],
+  "solution": "Usamos la fórmula del cuadrado de un binomio $(a - b)^2 = a^2 - 2ab + b^2$ con $a = 2x$ y $b = 5$:\n\n$$(2x - 5)^2 = (2x)^2 - 2(2x)(5) + 5^2$$\n\nCalculamos cada término:\n\n$$4x^2 - 20x + 25$$",
+  "hint": "Recuerda que elevar un binomio al cuadrado genera tres términos, incluyendo el doble producto del primero por el segundo.",
+  "check": {
+    "answer": "4*x**2 - 20*x + 25",
+    "options": [
+      "4*x**2 - 10*x + 25",
+      "4*x**2 - 20*x + 25",
+      "4*x**2 - 25",
+      "4*x**2 + 25"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál de los siguientes números se encuentra entre $\\frac{3}{5}$ y $\\frac{3}{4}$?",
+  "options": [
+    "$0.58$",
+    "$\\frac{2}{3}$",
+    "$0.78$",
+    "$\\frac{4}{5}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $0.58$ es menor que $\\frac{3}{5} = 0.60$; suele elegirse al confundir $\\frac{3}{5}$ con $0.35$ o $0.53$.",
+    "Correcta: $\\frac{3}{5} = 0.60$, $\\frac{3}{4} = 0.75$ y $\\frac{2}{3} = 0.\\overline{6}$, por lo que $0.60 < \\frac{2}{3} < 0.75$.",
+    "Incorrecta: $0.78$ es mayor que $\\frac{3}{4} = 0.75$; resulta de estimar mal el valor decimal de $\\frac{3}{4}$.",
+    "Incorrecta: $\\frac{4}{5} = 0.80$, que supera a $\\frac{3}{4} = 0.75$; surge al creer que sumar $1$ al numerador de $\\frac{3}{5}$ lo mantiene debajo de $\\frac{3}{4}$."
+  ],
+  "solution": "Se convierten los extremos del intervalo a forma decimal:\n\n$$\\frac{3}{5} = 0.60 \\qquad \\text{y} \\qquad \\frac{3}{4} = 0.75$$\n\nAhora se compara cada opción con el intervalo $(0.60, 0.75)$:\n\n- $0.58 < 0.60$\n- $\\frac{2}{3} = 0.666\\ldots$, que cumple $0.60 < 0.666\\ldots < 0.75$\n- $0.78 > 0.75$\n- $\\frac{4}{5} = 0.80 > 0.75$\n\nPor lo tanto, el único número comprendido entre $\\frac{3}{5}$ y $\\frac{3}{4}$ es $\\frac{2}{3}$.",
+  "hint": "Convierte $\\frac{3}{5}$ y $\\frac{3}{4}$ a decimales para comparar más fácilmente las cuatro opciones.",
+  "check": {
+    "answer": "Rational(2,3)",
+    "options": [
+      "Rational(29,50)",
+      "Rational(2,3)",
+      "Rational(39,50)",
+      "Rational(4,5)"
+    ]
+  }
+}

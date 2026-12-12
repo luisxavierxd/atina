@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la suma de todas las fracciones irreducibles con denominador $15$ que son mayores que $0.4$ y menores que $\\frac{7}{8}$?",
+  "options": [
+    "$\\frac{26}{15}$",
+    "$\\frac{31}{15}$",
+    "$\\frac{13}{5}$",
+    "$\\frac{14}{3}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: ocurre al omitir $\\frac{13}{15}$ por estimar mal el límite superior $\\frac{7}{8} = 0.875$ (pues $\\frac{13}{15} = 0.8\\overline{6} < 0.875$) y sumar solo $\\frac{7}{15} + \\frac{8}{15} + \\frac{11}{15} = \\frac{26}{15}$.",
+    "Incorrecta: proviene de exigir que el numerador sea primo y descartar $\\frac{8}{15}$ (aunque $\\gcd(8, 15) = 1$), sumando $\\frac{7}{15} + \\frac{11}{15} + \\frac{13}{15} = \\frac{31}{15}$.",
+    "Correcta: los numeradores enteros en el intervalo son del $7$ al $13$; al descartar los múltiplos de $3$ o $5$ ($9, 10, 12$), quedan $\\frac{7}{15}, \\frac{8}{15}, \\frac{11}{15}$ y $\\frac{13}{15}$, cuya suma es $\\frac{39}{15} = \\frac{13}{5}$.",
+    "Incorrecta: se obtiene al olvidar la condición de que las fracciones sean irreducibles y sumar todas las fracciones desde $\\frac{7}{15}$ hasta $\\frac{13}{15}$ ($\\frac{70}{15} = \\frac{14}{3}$)."
+  ],
+  "solution": "Se buscan los enteros $k$ tales que:\n\n$$0.4 < \\frac{k}{15} < \\frac{7}{8}$$\n\nAl multiplicar toda la desigualdad por $15$:\n\n- Límite inferior: $0.4 \\times 15 = 6$, por lo que $k > 6$, es decir, $k \\ge 7$.\n- Límite superior: $\\frac{7}{8} \\times 15 = \\frac{105}{8} = 13.125$, por lo que $k \\le 13$.\n\nAsí, los posibles numeradores son $7, 8, 9, 10, 11, 12$ y $13$. Para que $\\frac{k}{15}$ sea irreducible, $k$ no debe ser divisible entre $3$ ni entre $5$ (factores primos de $15$). Se descartan $9$, $10$ y $12$, y quedan:\n\n$$\\frac{7}{15}, \\quad \\frac{8}{15}, \\quad \\frac{11}{15}, \\quad \\frac{13}{15}$$\n\nFinalmente se suman y se simplifica el resultado:\n\n$$\\frac{7 + 8 + 11 + 13}{15} = \\frac{39}{15} = \\frac{13}{5}$$",
+  "hint": "Multiplica $0.4$ y $\\frac{7}{8}$ por $15$ para hallar los posibles numeradores enteros, y después descarta aquellos que compartan divisores con $15$ (múltiplos de $3$ o de $5$).",
+  "check": {
+    "answer": "Rational(13,5)",
+    "options": [
+      "Rational(26,15)",
+      "Rational(31,15)",
+      "Rational(13,5)",
+      "Rational(14,3)"
+    ]
+  }
+}

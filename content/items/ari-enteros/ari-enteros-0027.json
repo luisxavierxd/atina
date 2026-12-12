@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de carpintería en Oaxaca se tienen tres tablones de madera de $42\\text{ cm}$, $70\\text{ cm}$ y $98\\text{ cm}$ de largo. Se deben cortar en tramos iguales de la mayor longitud entera posible, sin desperdiciar madera. ¿Cuántos tramos se obtendrán en total?",
+  "options": [
+    "$14$",
+    "$15$",
+    "$30$",
+    "$105$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error al responder la longitud máxima de cada tramo ($\\text{mcd}(42, 70, 98) = 14\\text{ cm}$) en lugar de la cantidad total de tramos.",
+    "Correcta. Como $\\text{mcd}(42, 70, 98) = 14$, cada tramo mide $14\\text{ cm}$ y en total se obtienen $\\frac{42}{14} + \\frac{70}{14} + \\frac{98}{14} = 3 + 5 + 7 = 15$ tramos.",
+    "Error al usar $7\\text{ cm}$ como divisor común (omitiendo el factor $2$), obteniendo $6 + 10 + 14 = 30$ tramos.",
+    "Error al usar $2\\text{ cm}$ como divisor común (omitiendo el factor $7$), obteniendo $21 + 35 + 49 = 105$ tramos."
+  ],
+  "solution": "Para obtener tramos iguales de la mayor longitud posible sin desperdiciar madera, calculamos el máximo común divisor de $42$, $70$ y $98$:\n\n$$42 = 2 \\times 3 \\times 7$$\n$$70 = 2 \\times 5 \\times 7$$\n$$98 = 2 \\times 7^2$$\n\nLos factores primos comunes con menor exponente dan:\n\n$$\\text{mcd}(42, 70, 98) = 2 \\times 7 = 14\\text{ cm}$$\n\nAhora dividimos cada tablón entre $14\\text{ cm}$ para saber cuántos tramos salen:\n\n$$\\frac{42}{14} + \\frac{70}{14} + \\frac{98}{14} = 3 + 5 + 7 = 15$$",
+  "hint": "Calcula el máximo común divisor de las tres longitudes para hallar la medida de cada tramo, y luego determina cuántos tramos salen de cada tablón.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "14",
+      "15",
+      "30",
+      "105"
+    ]
+  }
+}

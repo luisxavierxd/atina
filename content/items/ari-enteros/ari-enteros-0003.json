@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de la operación $18 - 4 \\times 3 + 2$?",
+  "options": [
+    "$-2$",
+    "$4$",
+    "$8$",
+    "$44$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: surge de agrupar erróneamente la suma antes de multiplicar, calculando $18 - 4 \\times (3 + 2) = 18 - 20 = -2$.",
+    "Incorrecta: ocurre al sumar $12 + 2 = 14$ y restarlo todo de $18$, es decir, $18 - (12 + 2) = 4$, ignorando que el signo negativo solo afecta al $12$.",
+    "Correcta: siguiendo la jerarquía de operaciones, primero se multiplica ($4 \\times 3 = 12$) y luego se resuelve de izquierda a derecha: $18 - 12 + 2 = 6 + 2 = 8$.",
+    "Incorrecta: proviene de operar estrictamente de izquierda a derecha sin respetar la prioridad de la multiplicación: $(18 - 4) \\times 3 + 2 = 14 \\times 3 + 2 = 44$."
+  ],
+  "solution": "Por jerarquía de operaciones, primero realizamos la multiplicación y después las sumas y restas de izquierda a derecha:\n\n1. Multiplicamos: $4 \\times 3 = 12$.\n2. Sustituimos: $18 - 12 + 2$.\n3. Operamos de izquierda a derecha: $18 - 12 = 6$, y luego $6 + 2 = 8$.\n\nEl resultado es $8$.",
+  "hint": "Realiza primero la multiplicación antes de efectuar las restas y sumas de izquierda a derecha.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-2",
+      "4",
+      "8",
+      "44"
+    ]
+  }
+}

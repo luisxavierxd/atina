@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si el par $(x, y)$ es solución del sistema:\n\n$\\frac{x}{2} + \\frac{y}{3} = 1$\n\n$2x - 3y = 17$\n\n¿cuál es el valor de $x + y$?",
+  "options": [
+    "$-3$",
+    "$1$",
+    "$4$",
+    "$7$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Paso omitido: corresponde únicamente al valor de $y = -3$, sin sumarlo con $x$.",
+    "Correcta: al resolver el sistema se obtiene $x = 4$ y $y = -3$, por lo que $x + y = 4 + (-3) = 1$.",
+    "Paso omitido: corresponde únicamente al valor de $x = 4$, sin sumarlo con $y$.",
+    "Error de signo: se tomó $y = 3$ en lugar de $y = -3$ (o se calculó $x - y = 4 - (-3)$), obteniendo $7$."
+  ],
+  "solution": "1. Multiplicamos la primera ecuación por $6$ para eliminar denominadores:\n$$6\\left(\\frac{x}{2} + \\frac{y}{3}\\right) = 6(1) \\implies 3x + 2y = 6$$\n2. Ahora tenemos el sistema:\n$$3x + 2y = 6$$\n$$2x - 3y = 17$$\n3. Multiplicamos la primera ecuación por $3$ y la segunda por $2$ para eliminar $y$:\n$$9x + 6y = 18$$\n$$4x - 6y = 34$$\n4. Sumamos ambas ecuaciones:\n$$13x = 52 \\implies x = 4$$\n5. Sustituimos $x = 4$ en $3x + 2y = 6$:\n$$3(4) + 2y = 6 \\implies 2y = -6 \\implies y = -3$$\n6. Calculamos $x + y = 4 + (-3) = 1$.\n7. Verificación: $\\frac{4}{2} + \\frac{-3}{3} = 2 - 1 = 1$ y $2(4) - 3(-3) = 8 + 9 = 17$.",
+  "hint": "Elimina primero las fracciones multiplicando la primera ecuación por $6$, luego aplica el método de eliminación y al final suma $x$ con $y$.",
+  "check": {
+    "answer": "1",
+    "options": [
+      "-3",
+      "1",
+      "4",
+      "7"
+    ]
+  }
+}

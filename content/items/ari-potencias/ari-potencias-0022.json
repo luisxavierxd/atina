@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Durante una campaña de reforestación en Michoacán se plantaron $850\\,000$ pinos. ¿Cómo se expresa esta cantidad en notación científica?",
+  "options": [
+    "$8.5 \\times 10^{-5}$",
+    "$8.5 \\times 10^4$",
+    "$8.5 \\times 10^5$",
+    "$8.5 \\times 10^6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Un exponente negativo representa números menores que $1$ ($0.000085$), no una cantidad grande.",
+    "Incorrecta. Este error ocurre al contar únicamente los cuatro ceros del número y olvidar el dígito $5$ al mover el punto decimal.",
+    "Correcta. Al recorrer el punto decimal $5$ lugares hacia la izquierda desde el final de $850\\,000$, se obtiene $8.5 \\times 10^5$.",
+    "Incorrecta. Este resultado surge al usar como exponente el total de cifras del número ($6$) en lugar del número de lugares que se recorre el punto decimal ($5$)."
+  ],
+  "solution": "Para escribir $850\\,000$ en notación científica, colocamos el punto decimal después de la primera cifra distinta de cero, obteniendo $8.5$. Como el punto decimal se recorrió $5$ posiciones hacia la izquierda desde el extremo derecho, el exponente de $10$ es $5$:\n\n$850\\,000 = 8.5 \\times 10^5$",
+  "hint": "Cuenta cuántos lugares debes recorrer el punto decimal hacia la izquierda para dejar una sola cifra entera distinta de cero.",
+  "check": {
+    "answer": "850000",
+    "options": [
+      "Rational(85, 1000000)",
+      "85000",
+      "850000",
+      "8500000"
+    ]
+  }
+}

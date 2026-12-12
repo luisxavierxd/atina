@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0028",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuántos divisores enteros positivos tiene el número $72$?",
+  "options": [
+    "$6$",
+    "$7$",
+    "$10$",
+    "$12$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error al multiplicar directamente los exponentes de la factorización prima $72 = 2^3 \\times 3^2$ ($3 \\times 2 = 6$) sin sumar $1$ a cada uno.",
+    "Error al sumar $(3 + 1) + (2 + 1) = 7$ en lugar de multiplicar los factores.",
+    "Error al listar los divisores y olvidar incluir el $1$ y el propio $72$.",
+    "Correcta. Como $72 = 2^3 \\times 3^2$, la cantidad de divisores enteros positivos es $(3 + 1)(2 + 1) = 4 \\times 3 = 12$."
+  ],
+  "solution": "Factorizamos $72$ en números primos:\n\n$$72 = 8 \\times 9 = 2^3 \\times 3^2$$\n\nPara contar todos sus divisores enteros positivos, sumamos $1$ a cada exponente y multiplicamos:\n\n$$(3 + 1)(2 + 1) = 4 \\times 3 = 12$$\n\nEn efecto, sus divisores son $1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36$ y $72$.",
+  "hint": "Descompón $72$ en factores primos y usa los exponentes (sumando $1$ a cada uno) para contar todas las combinaciones posibles.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "7",
+      "10",
+      "12"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0035",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de carpintería en Puebla, se recorta un cuadrado de lado $x\\text{ cm}$ de una esquina de una lámina cuadrada de madera de lado $(x + 4)\\text{ cm}$. El área restante, en $\\text{cm}^2$, puede expresarse como $ax + b$. ¿Cuál es el valor de $a + b$?",
+  "answer": "24",
+  "accept": [],
+  "solution": "El área de la lámina original es $(x + 4)^2$ y el área del cuadrado recortado es $x^2$. Por lo tanto, el área restante es:\n\n$$(x + 4)^2 - x^2$$\n\nDesarrollando el binomio al cuadrado y simplificando:\n\n$$(x^2 + 8x + 16) - x^2 = 8x + 16$$\n\nAl comparar con $ax + b$, se identifica $a = 8$ y $b = 16$. Por último:\n\n$$a + b = 8 + 16 = 24$$",
+  "hint": "Plantea el área restante como la diferencia entre el área del cuadrado grande y la del cuadrado pequeño, desarrolla el producto notable y suma los coeficientes obtenidos.",
+  "check": {
+    "answer": "24"
+  }
+}

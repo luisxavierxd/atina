@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tinaco amaneció completamente lleno de agua. Durante el día se usó $\\frac{1}{3}$ de su capacidad para lavar ropa y $\\frac{2}{5}$ de su capacidad para regar el jardín. ¿Qué fracción de la capacidad total del tinaco quedó con agua al final del día?",
+  "options": [
+    "$\\frac{4}{15}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{5}{8}$",
+    "$\\frac{11}{15}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: se utilizó $\\frac{1}{3} + \\frac{2}{5} = \\frac{11}{15}$ de la capacidad total, por lo que quedó $1 - \\frac{11}{15} = \\frac{4}{15}$.",
+    "Incorrecta: se obtiene al suponer que los $\\frac{2}{5}$ se tomaron del agua restante en lugar de la capacidad total ($\\frac{2}{3} \\times \\frac{3}{5} = \\frac{2}{5}$).",
+    "Incorrecta: resulta de sumar numeradores y denominadores por separado ($\\frac{1+2}{3+5} = \\frac{3}{8}$) y restar ese valor de $1$.",
+    "Incorrecta: corresponde a la fracción total de agua utilizada ($\\frac{1}{3} + \\frac{2}{5} = \\frac{11}{15}$), no a la que quedó en el tinaco."
+  ],
+  "solution": "Como ambas fracciones se refieren a la capacidad total del tinaco, primero se suma lo que se utilizó:\n\n$$\\frac{1}{3} + \\frac{2}{5} = \\frac{5}{15} + \\frac{6}{15} = \\frac{11}{15}$$\n\nLuego se resta esa fracción al entero que representa el tinaco lleno:\n\n$$1 - \\frac{11}{15} = \\frac{15}{15} - \\frac{11}{15} = \\frac{4}{15}$$\n\nAl final del día quedó $\\frac{4}{15}$ de la capacidad total.",
+  "hint": "Suma primero las dos fracciones utilizadas usando un denominador común y después resta el resultado a $1$.",
+  "check": {
+    "answer": "Rational(4,15)",
+    "options": [
+      "Rational(4,15)",
+      "Rational(2,5)",
+      "Rational(5,8)",
+      "Rational(11,15)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una comunidad de la sierra de Chihuahua, la temperatura a la medianoche era de $-4$ °C y al amanecer descendió $7$ °C más. ¿Cuál fue la temperatura al amanecer?",
+  "options": [
+    "$-11$ °C",
+    "$-3$ °C",
+    "$3$ °C",
+    "$11$ °C"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: partir de $-4$ °C y descender $7$ °C corresponde a la operación $-4 - 7 = -11$ °C.",
+    "Incorrecta: resulta de restar los valores absolutos ($7 - 4 = 3$) y conservar el signo negativo, como si la temperatura hubiera subido $1$ °C en lugar de bajar $7$ °C.",
+    "Incorrecta: se obtiene al sumar $7$ en lugar de restarlo ($-4 + 7 = 3$), lo cual corresponde a un aumento de temperatura.",
+    "Incorrecta: resulta de sumar los valores absolutos ($4 + 7 = 11$) y omitir el signo negativo."
+  ],
+  "solution": "Como la temperatura inicial era de $-4$ °C y descendió $7$ °C, debemos restar $7$ a $-4$:\n\n$$-4 - 7 = -11$$\n\nPor lo tanto, la temperatura al amanecer fue de $-11$ °C.",
+  "hint": "Un descenso de temperatura se representa restando un número positivo (o sumando un número negativo) a la temperatura inicial.",
+  "check": {
+    "answer": "-11",
+    "options": [
+      "-11",
+      "-3",
+      "3",
+      "11"
+    ]
+  }
+}

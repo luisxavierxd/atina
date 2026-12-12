@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Al comprar una silla con un descuento del $20\\%$ sobre su precio original, se pagan $640$ pesos. Si en lugar de ese descuento el precio original hubiera tenido un aumento del $10\\%$, ¿cuánto habría costado la silla?",
+  "options": [
+    "$704$ pesos",
+    "$800$ pesos",
+    "$832$ pesos",
+    "$880$ pesos"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Proviene de aplicar el aumento del $10\\%$ directamente sobre el precio rebajado ($640 \\times 1.10 = 704$).",
+    "Incorrecta. Es el precio original de la silla ($640 \\div 0.80 = 800$), pero falta aplicarle el aumento del $10\\%$.",
+    "Incorrecta. Resulta de sumar los porcentajes ($20\\% + 10\\% = 30\\%$) y aplicar ese aumento sobre los $640$ pesos ($640 \\times 1.30 = 832$).",
+    "Correcta. Los $640$ pesos representan el $80\\%$ del precio original, que es $\\frac{640}{0.80} = 800$ pesos; al aumentarle $10\\%$ resulta $800 + 80 = 880$ pesos."
+  ],
+  "solution": "1. Como se aplicó un descuento del $20\\%$, los $640$ pesos corresponden al $80\\%$ del precio original $P$:\n$$0.80P = 640 \\implies P = \\frac{640}{0.80} = \\frac{6400}{8} = 800\\text{ pesos}$$\n2. Aplicamos un aumento del $10\\%$ sobre el precio original:\n$$800 + 0.10(800) = 800 + 80 = 880\\text{ pesos}$$\nLa silla habría costado **$880$ pesos**.",
+  "hint": "Primero encuentra el precio original considerando que $640$ pesos equivalen al $80\\%$ de dicho precio.",
+  "check": {
+    "answer": "880",
+    "options": [
+      "704",
+      "800",
+      "832",
+      "880"
+    ]
+  }
+}

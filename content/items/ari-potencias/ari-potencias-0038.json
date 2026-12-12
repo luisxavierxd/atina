@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $x \\neq 0$ y $y \\neq 0$, ¿a qué expresión equivale $\\left(\\frac{2x^{-1}y^3}{4x^2y^{-1}}\\right)^{-2}$?",
+  "options": [
+    "$\\frac{x^6}{4y^8}$",
+    "$\\frac{4x^6}{y^8}$",
+    "$\\frac{4x^2}{y^8}$",
+    "$\\frac{4x^6}{y^4}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Surge de elevar el coeficiente $\\frac{1}{2}$ a la potencia $2$ en lugar de $-2$, dejando el $4$ en el denominador en vez del numerador.",
+    "Correcta. Al simplificar el interior resulta $\\frac{1}{2}x^{-3}y^4$; al elevar cada factor a $-2$ se obtiene $\\left(\\frac{1}{2}\\right)^{-2}x^6y^{-8} = \\frac{4x^6}{y^8}$.",
+    "Incorrecta. Proviene de omitir el signo negativo en el exponente de $x^{-1}$ al dividir, calculando $1 - 2 = -1$ en lugar de $-1 - 2 = -3$, lo que luego da $(x^{-1})^{-2} = x^2$.",
+    "Incorrecta. Se obtiene al restar $3 - 1 = 2$ para el exponente de $y$ en lugar de $3 - (-1) = 4$, lo que conduce a $(y^2)^{-2} = y^{-4}$."
+  ],
+  "solution": "1. Simplificamos primero el cociente dentro del paréntesis:\n\n$$\\frac{2}{4} = \\frac{1}{2}, \\qquad \\frac{x^{-1}}{x^2} = x^{-1 - 2} = x^{-3}, \\qquad \\frac{y^3}{y^{-1}} = y^{3 - (-1)} = y^4$$\n\nLa expresión queda:\n\n$$\\left(\\frac{1}{2}x^{-3}y^4\\right)^{-2}$$\n\n2. Aplicamos el exponente $-2$ a cada factor:\n\n$$\\left(\\frac{1}{2}\\right)^{-2} (x^{-3})^{-2} (y^4)^{-2} = 2^2 \\cdot x^6 \\cdot y^{-8} = \\frac{4x^6}{y^8}$$",
+  "hint": "Simplifica primero la fracción dentro del paréntesis cuidando los signos al restar exponentes, y después aplica el exponente $-2$ a todos los factores, incluido el coeficiente numérico.",
+  "check": {
+    "answer": "4*x**6/y**8",
+    "options": [
+      "x**6/(4*y**8)",
+      "4*x**6/y**8",
+      "4*x**2/y**8",
+      "4*x**6/y**4"
+    ]
+  }
+}

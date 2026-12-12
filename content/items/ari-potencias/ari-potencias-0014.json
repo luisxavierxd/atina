@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0014",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una jornada de reforestación en Puebla se plantaron $9 \\times 10^4$ árboles en total, repartidos en partes iguales entre $3 \\times 10^2$ brigadas escolares. Si $n$ representa la cantidad de árboles que plantó cada brigada, ¿cuál es el valor de $n$?",
+  "answer": "300",
+  "accept": [],
+  "solution": "Para encontrar cuántos árboles plantó cada brigada, dividimos el total de árboles entre el número de brigadas:\n\n$$n = \\frac{9 \\times 10^4}{3 \\times 10^2}$$\n\nDividimos los coeficientes y restamos los exponentes de las potencias de $10$:\n\n$$n = \\frac{9}{3} \\times 10^{4-2} = 3 \\times 10^2 = 3 \\times 100 = 300$$\n\nPor lo tanto, el valor de $n$ es $300$.",
+  "hint": "Divide el total de árboles entre el número de brigadas operando por separado los coeficientes y las potencias de $10$.",
+  "check": {
+    "answer": "300"
+  }
+}

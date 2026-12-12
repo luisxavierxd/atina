@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0025",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de confección, $12$ costureras elaboran $54$ uniformes en $6$ días trabajando $9$ horas diarias. Se recibe un pedido de $108$ uniformes que debe entregarse en $8$ días con jornadas de $6$ horas diarias. Si todas trabajan al mismo ritmo individual, ¿cuántas costureras adicionales deben contratarse?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$15$",
+    "$27$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de ignorar la reducción de la jornada de $9$ a $6$ horas diarias ($12 \\times 2 \\times \\frac{6}{8} = 18$ costureras en total, y $18 - 12 = 6$).",
+    "Incorrecta. Proviene de duplicar el personal por ser el doble de uniformes sin ajustar por los cambios en días y horas diarias ($24 - 12 = 12$).",
+    "Correcta. Se requieren $27$ costureras en total para el nuevo pedido; como ya trabajan $12$ en el taller, deben contratarse $27 - 12 = 15$ adicionales.",
+    "Incorrecta. Es el número total de costureras necesarias para cumplir el pedido, pero olvida restar las $12$ que ya laboran en el taller."
+  ],
+  "solution": "1. Calculamos cuántas horas-costurera requiere un solo uniforme:\n$$\\frac{12 \\times 6 \\times 9}{54} = \\frac{12 \\times 54}{54} = 12\\text{ horas-costurera por uniforme}$$\n2. Calculamos el total de horas-costurera necesarias para $108$ uniformes:\n$$108 \\times 12\\text{ horas-costurera}$$\n3. Cada costurera aportará $8 \\times 6 = 48$ horas en el nuevo pedido. Por lo tanto, el total de costureras necesarias es:\n$$\\frac{108 \\times 12}{48} = \\frac{108}{4} = 27\\text{ costureras}$$\n4. Restamos las $12$ costureras que ya están en el taller:\n$$27 - 12 = 15$$\nDeben contratarse **$15$** costureras adicionales.",
+  "hint": "Calcula cuántas horas de trabajo de una costurera toma confeccionar un uniforme y no olvides que el problema pregunta por las costureras adicionales.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "6",
+      "12",
+      "15",
+      "27"
+    ]
+  }
+}

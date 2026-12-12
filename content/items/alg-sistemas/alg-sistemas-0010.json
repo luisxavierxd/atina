@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Para qué valor de $k$ el siguiente sistema de ecuaciones no tiene solución?\n\n$(k - 1)x + 3y = 6$\n\n$4x + (k + 3)y = 12$",
+  "options": [
+    "$-5$",
+    "$-3$",
+    "$1$",
+    "$3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: para $k = -5$ el sistema resulta $-6x + 3y = 6$ y $4x - 2y = 12$, que equivalen a $2x - y = -2$ y $2x - y = 6$; al ser contradictorias, no tiene solución.",
+    "Error de signo al factorizar (o condición errónea): resulta de factorizar incorrectamente $k^2 + 2k - 15$ como $(k - 5)(k + 3) = 0$ o de igualar $k + 3 = 0$, pero con $k = -3$ el sistema tiene solución única $(3, 6)$.",
+    "Condición errónea: surge de igualar $k - 1 = 0$ pensando que anular el coeficiente de $x$ elimina la solución; sin embargo, con $k = 1$ el sistema tiene solución única $(1, 2)$.",
+    "Trampa de condición: $k = 3$ cumple la proporcionalidad de los coeficientes de $x$ y $y$, pero produce $2x + 3y = 6$ y $4x + 6y = 12$, donde una ecuación es múltiplo exacto de la otra y el sistema tiene infinitas soluciones."
+  ],
+  "solution": "1. Un sistema $2 \\times 2$ no tiene solución cuando los coeficientes de $x$ y $y$ son proporcionales, pero los términos independientes no guardan esa misma razón:\n$$\\frac{k - 1}{4} = \\frac{3}{k + 3} \\neq \\frac{6}{12}$$\n2. Resolvemos la igualdad multiplicando en cruz:\n$$(k - 1)(k + 3) = 12$$\n$$k^2 + 2k - 3 = 12$$\n$$k^2 + 2k - 15 = 0$$\n$$(k + 5)(k - 3) = 0$$\n3. Obtenemos dos candidatos: $k = -5$ y $k = 3$.\n4. Verificamos la razón con el término independiente $\\frac{6}{12} = \\frac{1}{2}$:\n   - Si $k = 3$: $\\frac{3 - 1}{4} = \\frac{2}{4} = \\frac{1}{2}$, que coincide con $\\frac{6}{12}$; el sistema tiene infinitas soluciones.\n   - Si $k = -5$: $\\frac{-5 - 1}{4} = -\\frac{3}{2} \\neq \\frac{1}{2}$; el sistema es inconsistente y no tiene solución.\n5. Por lo tanto, $k = -5$.",
+  "hint": "Para que el sistema no tenga solución, las rectas deben ser paralelas pero distintas: iguala la razón de los coeficientes de $x$ y $y$, y verifica que no coincida con la razón de los términos constantes.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-5",
+      "-3",
+      "1",
+      "3"
+    ]
+  }
+}

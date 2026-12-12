@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0016",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una terminal de autobuses, la ruta A sale cada $15$ minutos, la ruta B cada $20$ minutos y la ruta C cada $24$ minutos. Si las tres rutas salieron juntas a las 7:00 a. m., ¿cuántos minutos deben transcurrir como mínimo para que vuelvan a salir juntas?",
+  "answer": "120",
+  "accept": [],
+  "solution": "El tiempo mínimo para que coincidan nuevamente es el mínimo común múltiplo de $15$, $20$ y $24$.\n\nDescomponemos cada número en factores primos:\n- $15 = 3 \\times 5$\n- $20 = 2^2 \\times 5$\n- $24 = 2^3 \\times 3$\n\nTomamos todos los factores primos con su mayor exponente:\n\n$$\\text{mcm}(15, 20, 24) = 2^3 \\times 3 \\times 5 = 8 \\times 3 \\times 5 = 120$$\n\nDeben transcurrir como mínimo $120$ minutos.",
+  "hint": "Necesitas el mínimo común múltiplo de los tres intervalos de salida.",
+  "check": {
+    "answer": "120"
+  }
+}

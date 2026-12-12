@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $x$ que satisface la ecuación $3x - 6 = 15$?",
+  "options": [
+    "$3$",
+    "$7$",
+    "$11$",
+    "$21$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de restar $6$ a $15$ en lugar de sumarlo y luego dividir entre $3$: $\\frac{15 - 6}{3} = 3$.",
+    "Correcta. Al sumar $6$ en ambos lados se obtiene $3x = 21$, y al dividir entre $3$ resulta $x = 7$.",
+    "Incorrecta. Resulta de dividir solo el $15$ entre $3$ ($5$) y después sumar $6$ sin haber dividido el $6$ entre $3$ ($5 + 6 = 11$).",
+    "Incorrecta. Resulta de sumar $6$ a $15$ para obtener $3x = 21$, pero omitir el paso final de dividir entre $3$."
+  ],
+  "solution": "Resolvemos la ecuación en dos pasos:\n\n1. Sumamos $6$ en ambos lados:\n$$3x = 15 + 6$$\n$$3x = 21$$\n\n2. Dividimos ambos lados entre $3$:\n$$x = \\frac{21}{3} = 7$$\n\nComprobación: $3(7) - 6 = 21 - 6 = 15$.",
+  "hint": "Primero elimina el $-6$ sumando $6$ en ambos lados y después despeja $x$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "3",
+      "7",
+      "11",
+      "21"
+    ]
+  }
+}

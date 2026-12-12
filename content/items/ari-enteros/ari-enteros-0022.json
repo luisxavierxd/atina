@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál de los siguientes números es un número primo?",
+  "options": [
+    "$21$",
+    "$23$",
+    "$25$",
+    "$33$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error al suponer que es primo solo por ser impar; en realidad es compuesto porque $21 = 3 \\times 7$.",
+    "Correcta. Un número primo mayor que $1$ solo es divisible entre $1$ y sí mismo, y $23$ cumple esa condición.",
+    "Error al pasar por alto que todo número mayor que $5$ terminado en $5$ es múltiplo de $5$; $25 = 5 \\times 5$.",
+    "Error al no verificar la divisibilidad entre $3$ o entre $11$; es compuesto porque $33 = 3 \\times 11$."
+  ],
+  "solution": "Revisamos si cada número tiene divisores distintos de $1$ y de sí mismo:\n\n- $21 = 3 \\times 7$ (compuesto)\n- $23$ no es divisible entre $2$, $3$ ni $5$, y como $5^2 = 25 > 23$, es primo.\n- $25 = 5 \\times 5$ (compuesto)\n- $33 = 3 \\times 11$ (compuesto)\n\nPor lo tanto, el número primo es $23$.",
+  "hint": "Verifica cuáles de los números pueden escribirse como producto de dos enteros mayores que $1$.",
+  "check": {
+    "answer": "23",
+    "options": [
+      "21",
+      "23",
+      "25",
+      "33"
+    ]
+  }
+}

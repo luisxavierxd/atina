@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0016",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\frac{\\sqrt{72} + \\sqrt{18}}{\\sqrt{2}}$?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Simplificamos cada radical del numerador descomponiendo los radicandos en un cuadrado perfecto por $2$:\n\n- $\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$\n- $\\sqrt{18} = \\sqrt{9 \\cdot 2} = 3\\sqrt{2}$\n\nSumamos los radicales semejantes y dividimos entre $\\sqrt{2}$:\n\n$$\\frac{6\\sqrt{2} + 3\\sqrt{2}}{\\sqrt{2}} = \\frac{9\\sqrt{2}}{\\sqrt{2}} = 9$$\n\n(De forma equivalente, $\\frac{\\sqrt{72}}{\\sqrt{2}} + \\frac{\\sqrt{18}}{\\sqrt{2}} = \\sqrt{36} + \\sqrt{9} = 6 + 3 = 9$.)",
+  "hint": "Simplifica $\\sqrt{72}$ y $\\sqrt{18}$ expresándolos como múltiplos de $\\sqrt{2}$, o divide cada término del numerador entre $\\sqrt{2}$.",
+  "check": {
+    "answer": "9"
+  }
+}

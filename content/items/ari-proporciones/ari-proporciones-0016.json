@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un grupo de $40$ estudiantes de secundaria, el $25\\%$ participa en el taller de ajedrez. ¿Cuántos estudiantes participan en ese taller?",
+  "options": [
+    "$8$",
+    "$10$",
+    "$15$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al dividir $40 \\div 5 = 8$, lo cual corresponde al $20\\%$ y no al $25\\%$.",
+    "Correcta. El $25\\%$ equivale a $\\frac{1}{4}$, y $\\frac{1}{4}$ de $40$ es $10$.",
+    "Incorrecta. Resulta de restar $40 - 25 = 15$ en lugar de calcular el $25\\%$ de $40$.",
+    "Incorrecta. Toma directamente el número del porcentaje como si fuera la cantidad de estudiantes."
+  ],
+  "solution": "El $25\\%$ representa la cuarta parte de un total:\n$$\\frac{25}{100} \\times 40 = \\frac{1}{4} \\times 40 = 10$$\nPor lo tanto, participan **$10$** estudiantes en el taller de ajedrez.",
+  "hint": "Recuerda que el $25\\%$ de una cantidad equivale a su cuarta parte.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "8",
+      "10",
+      "15",
+      "25"
+    ]
+  }
+}

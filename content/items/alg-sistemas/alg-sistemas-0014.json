@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Considere el siguiente sistema de ecuaciones:\n\n$2x + y = 15$\n\n$x - 2y = 5$\n\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$1$",
+    "$4$",
+    "$5$",
+    "$7$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error: encontró el valor de $y$ ($y = 1$) en lugar del valor de $x$.",
+    "Error: multiplicó por $2$ el lado izquierdo de la primera ecuación, pero olvidó multiplicar el $15$, obteniendo $5x = 15 + 5 = 20$ y $x = 4$.",
+    "Error: multiplicó bien la primera ecuación por $2$ ($4x + 2y = 30$), pero restó los términos independientes ($30 - 5 = 25$) en lugar de sumarlos, obteniendo $x = 5$.",
+    "Correcta: al multiplicar la primera ecuación por $2$ resulta $4x + 2y = 30$; al sumarla con $x - 2y = 5$ se obtiene $5x = 35$, así que $x = 7$."
+  ],
+  "solution": "Multiplicamos la primera ecuación por $2$ para igualar el coeficiente de $y$ con signo opuesto:\n\n$2(2x + y) = 2(15)$\n\n$4x + 2y = 30$\n\nSumamos esta ecuación con la segunda ($x - 2y = 5$):\n\n$(4x + 2y) + (x - 2y) = 30 + 5$\n\n$5x = 35$\n\n$x = 7$\n\nComprobación: $2(7) + y = 15 \\implies y = 1$, y en la segunda ecuación $7 - 2(1) = 5$.",
+  "hint": "Multiplica toda la primera ecuación por $2$ para eliminar $y$ al sumarla con la segunda.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "1",
+      "4",
+      "5",
+      "7"
+    ]
+  }
+}

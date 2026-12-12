@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un museo, el boleto de adulto cuesta $90$ pesos y el de estudiante cuesta $50$ pesos. Durante una mañana se vendieron $40$ boletos en total y se recaudaron $3{,}080$ pesos. ¿Cuántos boletos de adulto se vendieron?",
+  "options": [
+    "$13$",
+    "$20$",
+    "$22$",
+    "$27$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error de variable: corresponde a la cantidad de boletos de estudiante ($40 - 27 = 13$) en lugar de los boletos de adulto.",
+    "Suposición incorrecta: proviene de dividir los $40$ boletos en partes iguales ($40 \\div 2 = 20$) sin usar la recaudación.",
+    "Error de planteamiento: resulta de dividir la recaudación total entre la suma de los dos precios ($3{,}080 \\div (90 + 50) = 22$).",
+    "Correcta: del sistema $a + e = 40$ y $90a + 50e = 3{,}080$ se obtiene $40a = 1{,}080$, por lo que se vendieron $27$ boletos de adulto."
+  ],
+  "solution": "1. Sea $a$ el número de boletos de adulto y $e$ el de estudiante:\n$$a + e = 40$$\n$$90a + 50e = 3{,}080$$\n2. Multiplicamos la primera ecuación por $50$:\n$$50a + 50e = 2{,}000$$\n3. Restamos esta ecuación de la segunda:\n$$(90a + 50e) - (50a + 50e) = 3{,}080 - 2{,}000$$\n$$40a = 1{,}080$$\n4. Dividimos entre $40$:\n$$a = \\frac{1{,}080}{40} = 27$$\n5. Verificación: $e = 40 - 27 = 13$, y $90(27) + 50(13) = 2{,}430 + 650 = 3{,}080$.",
+  "hint": "Plantea una ecuación para el total de boletos y otra para el dinero recaudado; luego elimina la variable correspondiente a los boletos de estudiante.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "13",
+      "20",
+      "22",
+      "27"
+    ]
+  }
+}

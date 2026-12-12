@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una terminal de autobuses en Puebla, la ruta A sale cada $12$ minutos y la ruta B sale cada $18$ minutos. Si ambas rutas salieron juntas a las 8:00 a. m., ¿en cuántos minutos volverán a salir juntas por primera vez?",
+  "options": [
+    "$6$",
+    "$24$",
+    "$30$",
+    "$36$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $6$ es el máximo común divisor de $12$ y $18$, no el tiempo hasta la siguiente coincidencia.",
+    "Incorrecta: $24$ es múltiplo de $12$ ($12 \\times 2$), pero no es múltiplo de $18$.",
+    "Incorrecta: resulta de sumar los dos intervalos ($12 + 18 = 30$), pero $30$ no es múltiplo de $12$ ni de $18$.",
+    "Correcta: el tiempo buscado es el mínimo común múltiplo de $12$ y $18$, que es $36$ minutos."
+  ],
+  "solution": "Para saber cuándo volverán a coincidir por primera vez, calculamos el mínimo común múltiplo ($\\text{mcm}$) de $12$ y $18$:\n\n- $12 = 2^2 \\times 3$\n- $18 = 2 \\times 3^2$\n\nTomamos todos los factores primos con su mayor exponente:\n\n$$\\text{mcm}(12, 18) = 2^2 \\times 3^2 = 4 \\times 9 = 36$$\n\nVolverán a salir juntas en $36$ minutos.",
+  "hint": "Busca el menor número positivo que sea múltiplo tanto de $12$ como de $18$.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "6",
+      "24",
+      "30",
+      "36"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0026",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$3x + 2y = 23$\n$x + 4y = 21$\n\n¿Cuál es el valor de $y$?",
+  "answer": "4",
+  "accept": [],
+  "solution": "Para eliminar $x$, multiplicamos la segunda ecuación por $3$:\n\n$3x + 12y = 63$\n\nRestamos la primera ecuación ($3x + 2y = 23$) de esta nueva ecuación:\n\n$(3x + 12y) - (3x + 2y) = 63 - 23$\n\n$10y = 40$\n\n$y = \\frac{40}{10} = 4$\n\nComprobación: sustituyendo $y = 4$ en $x + 4y = 21$ obtenemos $x = 5$; en la primera ecuación, $3(5) + 2(4) = 15 + 8 = 23$. El valor de $y$ es $4$.",
+  "hint": "Multiplica la segunda ecuación por $3$ para igualar el coeficiente de $x$ y luego resta las ecuaciones.",
+  "check": {
+    "answer": "4"
+  }
+}

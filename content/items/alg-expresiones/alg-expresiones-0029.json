@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0029",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $a$ y $b$ son números reales tales que $a + b = 5$ y $a^2 + b^2 = 19$, ¿cuál es el valor de $a^3 + b^3$?",
+  "options": [
+    "$65$",
+    "$80$",
+    "$95$",
+    "$110$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. De $(a + b)^2 = a^2 + 2ab + b^2$ se obtiene $25 - 19 = 6$ y se olvida dividir entre $2$, tomando $ab = 6$ para calcular $5(19 - 6) = 65$.",
+    "Correcta. Primero se halla $ab = \\frac{(a + b)^2 - (a^2 + b^2)}{2} = \\frac{25 - 19}{2} = 3$; luego $a^3 + b^3 = (a + b)(a^2 - ab + b^2) = 5(19 - 3) = 80$.",
+    "Incorrecta. Se aproxima $a^3 + b^3$ como $(a + b)(a^2 + b^2) = 5 \\cdot 19 = 95$, omitiendo el término $-ab$ en la factorización de la suma de cubos.",
+    "Incorrecta. Se usa un signo equivocado en la factorización de la suma de cubos, calculando $(a + b)(a^2 + ab + b^2) = 5(19 + 3) = 110$."
+  ],
+  "solution": "No es necesario calcular $a$ y $b$ por separado; basta combinar dos productos notables:\n\n1. **Hallar el producto $ab$:**\n$$(a + b)^2 = a^2 + 2ab + b^2$$\nSustituimos $a + b = 5$ y $a^2 + b^2 = 19$:\n$$5^2 = 19 + 2ab \\implies 25 - 19 = 2ab \\implies 2ab = 6 \\implies ab = 3$$\n\n2. **Factorizar la suma de cubos:**\n$$a^3 + b^3 = (a + b)(a^2 - ab + b^2) = (a + b)[(a^2 + b^2) - ab]$$\n\n3. **Sustituir los valores conocidos:**\n$$a^3 + b^3 = 5(19 - 3) = 5(16) = 80$$",
+  "hint": "Eleva al cuadrado la ecuación $a + b = 5$ para despejar el valor de $ab$, y después aplica la factorización de una suma de cubos.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "65",
+      "80",
+      "95",
+      "110"
+    ]
+  }
+}

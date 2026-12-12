@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un mapa con escala $1:400{,}000$, la distancia real en línea recta entre dos ciudades es de $28$ kilómetros. ¿Cuántos centímetros separan a estas ciudades en el mapa?",
+  "options": [
+    "$0.07$ cm",
+    "$0.7$ cm",
+    "$7$ cm",
+    "$70$ cm"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de convertir los $28$ kilómetros únicamente a metros ($28{,}000$) y dividir entre $400{,}000$ sin pasarlos a centímetros.",
+    "Incorrecta. Resulta de considerar $1\\text{ km} = 10{,}000\\text{ cm}$ en lugar de $100{,}000\\text{ cm}$, faltando un factor de $10$.",
+    "Correcta. Como $1\\text{ km} = 100{,}000\\text{ cm}$, la distancia real es de $2{,}800{,}000\\text{ cm}$; al dividir entre $400{,}000$ se obtienen $7\\text{ cm}$.",
+    "Incorrecta. Resulta de considerar $1\\text{ km} = 1{,}000{,}000\\text{ cm}$ en lugar de $100{,}000\\text{ cm}$, agregando un cero de más en la conversión."
+  ],
+  "solution": "La escala $1:400{,}000$ indica que $1\\text{ cm}$ en el mapa representa $400{,}000\\text{ cm}$ reales.\n\n1. Convertimos $28\\text{ km}$ a centímetros (recordando que $1\\text{ km} = 1{,}000\\text{ m}$ y $1\\text{ m} = 100\\text{ cm}$, así que $1\\text{ km} = 100{,}000\\text{ cm}$):\n$$28 \\times 100{,}000 = 2{,}800{,}000\\text{ cm}$$\n\n2. Dividimos entre el factor de escala:\n$$\\frac{2{,}800{,}000}{400{,}000} = \\frac{28}{4} = 7$$\n\nLas ciudades están separadas por **$7$ cm** en el mapa.",
+  "hint": "Convierte primero los $28$ kilómetros a centímetros (o expresa a cuántos kilómetros equivale $1$ centímetro del mapa) antes de dividir.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "Rational(7,100)",
+      "Rational(7,10)",
+      "7",
+      "70"
+    ]
+  }
+}

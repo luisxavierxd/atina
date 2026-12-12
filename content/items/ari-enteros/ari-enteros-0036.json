@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la suma de todos los factores primos distintos de $180$?",
+  "options": [
+    "$3$",
+    "$10$",
+    "$11$",
+    "$15$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $3$ es la cantidad de factores primos distintos ($2$, $3$ y $5$), pero el reactivo pide su suma.",
+    "Correcta: como $180 = 2^2 \\times 3^2 \\times 5$, sus factores primos distintos son $2$, $3$ y $5$, cuya suma es $2 + 3 + 5 = 10$.",
+    "Incorrecta: resulta de incluir el $1$ como si fuera primo ($1 + 2 + 3 + 5 = 11$); el $1$ no es número primo.",
+    "Incorrecta: resulta de sumar los factores primos con repetición ($2 + 2 + 3 + 3 + 5 = 15$)."
+  ],
+  "solution": "Descomponemos $180$ en factores primos:\n\n$$180 = 18 \\times 10 = (2 \\times 3^2) \\times (2 \\times 5) = 2^2 \\times 3^2 \\times 5$$\n\nLos factores primos distintos de $180$ son $2$, $3$ y $5$ (el número $1$ no es primo). Al sumarlos:\n\n$$2 + 3 + 5 = 10$$",
+  "hint": "Obtén la factorización prima de $180$ y suma cada número primo una sola vez, recordando que $1$ no es primo.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "3",
+      "10",
+      "11",
+      "15"
+    ]
+  }
+}

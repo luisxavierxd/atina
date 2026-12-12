@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0023",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones:\n\n$y = 3x$\n$x + y = 20$\n\n¿Cuál es el valor de $y$?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Sustituimos $y = 3x$ en la segunda ecuación:\n\n$x + 3x = 20$\n\n$4x = 20$\n\n$x = \\frac{20}{4} = 5$\n\nAhora calculamos $y$ usando la primera ecuación:\n\n$y = 3(5) = 15$\n\nComprobación: $5 + 15 = 20$ y $15 = 3(5)$. El valor de $y$ es $15$.",
+  "hint": "Sustituye $y = 3x$ en la segunda ecuación para hallar $x$, y luego no olvides calcular $y$.",
+  "check": {
+    "answer": "15"
+  }
+}

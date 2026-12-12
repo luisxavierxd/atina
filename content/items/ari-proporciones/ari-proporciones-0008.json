@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un salón de clases hay $12$ mujeres y $18$ hombres. ¿Cuál es la razón entre el número de mujeres y el total de estudiantes del salón?",
+  "options": [
+    "$\\frac{2}{5}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{2}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. El total de estudiantes es $12 + 18 = 30$, por lo que la razón de mujeres respecto al total es $\\frac{12}{30} = \\frac{2}{5}$.",
+    "Incorrecta. Corresponde a la razón entre el número de hombres y el total de estudiantes ($\\frac{18}{30} = \\frac{3}{5}$).",
+    "Incorrecta. Corresponde a la razón entre mujeres y hombres ($\\frac{12}{18} = \\frac{2}{3}$), omitiendo sumar ambos grupos para obtener el total.",
+    "Incorrecta. Corresponde a la razón entre hombres y mujeres ($\\frac{18}{12} = \\frac{3}{2}$), invirtiendo las cantidades y omitiendo el total."
+  ],
+  "solution": "1. Calculamos el total de estudiantes en el salón:\n$$12 + 18 = 30$$\n\n2. Formamos la razón entre mujeres y el total de estudiantes, y simplificamos dividiendo numerador y denominador entre $6$:\n$$\\frac{12}{30} = \\frac{12 \\div 6}{30 \\div 6} = \\frac{2}{5}$$\n\nLa razón es **$\\frac{2}{5}$**.",
+  "hint": "Antes de formar la fracción, asegúrate de sumar mujeres y hombres para obtener el total de estudiantes.",
+  "check": {
+    "answer": "Rational(2,5)",
+    "options": [
+      "Rational(2,5)",
+      "Rational(3,5)",
+      "Rational(2,3)",
+      "Rational(3,2)"
+    ]
+  }
+}

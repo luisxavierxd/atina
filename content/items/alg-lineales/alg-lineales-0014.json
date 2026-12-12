@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el mayor número entero $x$ que satisface la inecuación $4x - 8 \\le 20$?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$6$",
+    "$7$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de restar $8$ a $20$ en lugar de sumarlo y luego dividir entre $4$: $\\frac{20 - 8}{4} = 3$.",
+    "Incorrecta. Resulta de dividir $20$ entre $4$ omitiendo sumar el $8$.",
+    "Incorrecta. Aunque se haya despejado $x \\le 7$, aquí se excluye el $7$ como si la desigualdad fuera estricta ($x < 7$).",
+    "Correcta. Al sumar $8$ en ambos lados se obtiene $4x \\le 28$ y, al dividir entre $4$, resulta $x \\le 7$; como la desigualdad incluye la igualdad, el mayor entero es $7$."
+  ],
+  "solution": "Despejamos $x$ en la inecuación:\n\n1. Sumamos $8$ en ambos lados:\n$$4x \\le 20 + 8$$\n$$4x \\le 28$$\n\n2. Dividimos ambos lados entre $4$ (como es positivo, el sentido de la desigualdad se conserva):\n$$x \\le 7$$\n\nEl mayor número entero menor o igual que $7$ es $7$.",
+  "hint": "Despeja $x$ igual que en una ecuación lineal y presta atención a si el símbolo $\\le$ incluye o no al valor límite.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

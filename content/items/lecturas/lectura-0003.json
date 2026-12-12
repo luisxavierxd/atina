@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0003",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0003",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "En la línea 10, la palabra «densidad» se refiere principalmente a",
+      "options": [
+        "la solidez estructural de los muros más antiguos.",
+        "la acumulación compleja de capas y etapas temporales.",
+        "la dificultad técnica para interpretar un documento.",
+        "la concentración demográfica en los centros históricos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: alude a un sentido físico de compacidad material, pero en el primer párrafo el término califica el pasado acumulado del inmueble y no su resistencia constructiva.",
+        "Correcta: el párrafo describe al monumento como un palimpsesto donde conviven añadidos, reparaciones y usos sucesivos acumulados por generaciones; esa riqueza de estratos temporales constituye su «densidad histórica».",
+        "Incorrecta: aprovecha otra acepción figurada de «denso» (oscuro o difícil de entender), pero el pasaje contrapone esa densidad a una «ficción estética», no a la claridad de un texto.",
+        "Incorrecta: remite al uso estadístico o poblacional del término, ajeno al contraste entre una fecha congelada y la superposición histórica de un edificio."
+      ],
+      "solution": "En el primer párrafo se compara al monumento con un palimpsesto arquitectónico que reúne añadidos, reparaciones y usos sucesivos; por ello, «densidad histórica» designa la acumulación compleja de capas temporales frente a una «ficción estética» de una sola fecha.",
+      "hint": "Revisa la metáfora del palimpsesto justo antes de la expresión citada en el primer párrafo y observa a qué se contrapone."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "A partir de los datos del estudio del Seminario de Conservación Patrimonial de Valdebruma, ¿qué conclusión resulta mejor sustentada?",
+      "options": [
+        "Casi el 40% de los ciento cuarenta inmuebles estudiados carecía por completo de planos originales.",
+        "Las reconstrucciones integrales provocaron una disminución en la llegada de visitantes a los inmuebles.",
+        "Conservar visibles los cambios históricos demostró ser la causa principal del aumento del turismo regional.",
+        "La búsqueda de unidad estilística frecuentemente recurrió a suposiciones y coincidió con un menor incremento de visitantes."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: comete dos imprecisiones, pues «casi cuatro de cada diez» se refiere a los casos dentro del 68% que retiró añadidos (no al total de ciento cuarenta) y el texto indica que los planos estaban «incompletos», no ausentes por completo.",
+        "Incorrecta: contradice los datos, ya que en los inmuebles con reconstrucciones integrales el flujo de visitantes no disminuyó, sino que creció un 9%.",
+        "Incorrecta: convierte una diferencia porcentual observada (17% frente a 9%) en una relación causal demostrada y la extrapola indebidamente a todo el turismo regional.",
+        "Correcta: refleja con precisión que en el 68% se retiraron añadidos buscando unidad estilística, que en casi cuatro de cada diez de esos casos hubo conjeturas por planos incompletos y que las reconstrucciones integrales registraron un alza de visitantes menor (9% frente a 17%)."
+      ],
+      "solution": "El segundo párrafo muestra que al buscar «unidad estilística» los restauradores recurrieron con frecuencia a conjeturas (en casi cuatro de cada diez de esos proyectos) y que las reconstrucciones integrales se asociaron con un crecimiento de visitantes menor (9%) que los inmuebles que mantuvieron visibles sus cambios (17%).",
+      "hint": "Fíjate con cuidado en qué grupo sirve de referencia para cada proporción y en si los porcentajes de visitantes indican caída o crecimiento."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "Según el tercer párrafo, ¿qué efecto cultural tiene el modelo de restauración que busca fachadas pulcras y sin cicatrices?",
+      "options": [
+        "Impide que técnicas legítimas como la anastilosis puedan aplicarse en edificios con valor turístico.",
+        "Atenúa el carácter crítico del monumento al convertirlo en una experiencia pasiva y complaciente para el público.",
+        "Sustituye por completo las campañas institucionales por iniciativas privadas de promoción comercial.",
+        "Garantiza que el público comprenda mejor el deterioro material al presentar una imagen más ordenada."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto no afirma que la anastilosis deje de aplicarse, sino que se distorsiona al utilizarse para fabricar escenografías pulcras.",
+        "Correcta: se infiere que al eliminar las marcas de conflicto y cambio, el monumento pierde su fuerza cuestionadora y pasa a ofrecer un consumo estético cómodo que evita incomodar al visitante.",
+        "Incorrecta: el párrafo menciona conjuntamente el turismo fotogénico y las campañas institucionales, sin plantear que estas sean desplazadas por empresas privadas.",
+        "Incorrecta: afirma lo opuesto, pues ese enfoque fabrica escenografías en lugar de explicar el deterioro y resta legibilidad al pasado."
+      ],
+      "solution": "El tercer párrafo señala que, al suprimir la legibilidad de un pasado conflictivo y cambiante, el edificio deja de interpelar a quien lo observa y se reduce a un decorado dócil pensado para confirmar una nostalgia cómoda.",
+      "hint": "Concéntrate en la parte final del tercer párrafo, donde se explica qué se pierde en la relación entre el edificio y quien lo observa."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 6–8: «Todo monumento duradero funciona como un palimpsesto arquitectónico donde conviven añadidos, reparaciones y usos sucesivos»",
+        "Líneas 31–33: «Una fachada uniforme, libre de cicatrices y reparaciones heterogéneas, circula con mayor facilidad como emblema comercial»",
+        "Líneas 38–40: «el edificio deja de interpelar al observador y se convierte en un decorado dócil, diseñado para confirmar una nostalgia cómoda y sin sobresaltos.»",
+        "Líneas 48–50: «Cuando una grieta estabilizada o un muro recrecido en otra centuria se integran de manera inteligible, el patrimonio deja de fingir una juventud perpetua»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: describe la naturaleza acumulativa de los monumentos históricos en el primer párrafo, pero no aborda el efecto cultural de las fachadas pulcras sobre el público.",
+        "Incorrecta: explica por qué las fachadas uniformes resultan atractivas desde el punto de vista comercial, no cómo modifican la experiencia crítica del observador.",
+        "Correcta: demuestra directamente que el monumento pierde su capacidad de interpelar al espectador y se vuelve un «decorado dócil» orientado a una «nostalgia cómoda y sin sobresaltos».",
+        "Incorrecta: expone las ventajas de la conservación estratigráfica en el último párrafo, no las consecuencias del modelo purista analizado en la pregunta anterior."
+      ],
+      "solution": "El fragmento del tercer párrafo que afirma que «el edificio deja de interpelar al observador y se convierte en un decorado dócil, diseñado para confirmar una nostalgia cómoda y sin sobresaltos» respalda de forma directa la idea de que el monumento pierde su dimensión crítica y se vuelve una experiencia complaciente.",
+      "hint": "Busca en el tercer párrafo la oración que describe directamente cómo cambia el vínculo entre el edificio restaurado y el observador.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué función argumentativa cumple la afirmación que inicia en la línea 42?",
+      "options": [
+        "Anticipa y descarta una posible objeción para delimitar el alcance de la postura defendida.",
+        "Concede que el purismo estilístico es indispensable para asegurar la solidez física de los monumentos.",
+        "Introduce una contradicción con los hallazgos del estudio de Valdebruma para matizar el tono crítico.",
+        "Resume los argumentos económicos que explican el éxito comercial de las fachadas uniformes."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: antes de proponer la conservación estratigráfica, el texto se adelanta al reproche de que oponerse al purismo equivaldría a tolerar el deterioro o la ruina, precisando así los límites de su tesis.",
+        "Incorrecta: afirma precisamente que se puede rechazar el purismo sin renunciar a la estabilidad estructural, por lo que no lo considera indispensable.",
+        "Incorrecta: la afirmación no contradice el estudio de Valdebruma, sino que da paso a una alternativa práctica coherente con los resultados expuestos antes.",
+        "Incorrecta: el aspecto económico y comercial corresponde al tercer párrafo; la oración señalada no lo sintetiza, sino que abre la propuesta final."
+      ],
+      "solution": "Al declarar que rechazar el purismo estilístico no supone defender el abandono ni comprometer la estabilidad estructural, el texto neutraliza de antemano una interpretación extrema de su postura y prepara la exposición de la conservación estratigráfica.",
+      "hint": "Observa cómo la primera oración del último párrafo aclara lo que la postura del texto NO defiende antes de presentar su propuesta."
+    }
+  ]
+}

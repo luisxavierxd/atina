@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0031",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $3^4$?",
+  "options": [
+    "$12$",
+    "$27$",
+    "$64$",
+    "$81$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de multiplicar la base por el exponente ($3 \\times 4 = 12$) en lugar de multiplicar la base por sí misma cuatro veces.",
+    "Incorrecta. Corresponde a $3^3 = 3 \\times 3 \\times 3 = 27$, al multiplicar la base solo tres veces en lugar de cuatro.",
+    "Incorrecta. Se obtiene al intercambiar la base y el exponente y calcular $4^3 = 4 \\times 4 \\times 4 = 64$.",
+    "Correcta. El exponente $4$ indica que la base $3$ se multiplica por sí misma cuatro veces: $3 \\times 3 \\times 3 \\times 3 = 81$."
+  ],
+  "solution": "Por definición de potencia, el exponente indica cuántas veces se multiplica la base por sí misma:\n\n$$3^4 = 3 \\times 3 \\times 3 \\times 3 = 9 \\times 9 = 81$$",
+  "hint": "Recuerda que el exponente indica cuántas veces debes multiplicar la base $3$ por sí misma, no un número por el cual multiplicarla.",
+  "check": {
+    "answer": "81",
+    "options": [
+      "12",
+      "27",
+      "64",
+      "81"
+    ]
+  }
+}

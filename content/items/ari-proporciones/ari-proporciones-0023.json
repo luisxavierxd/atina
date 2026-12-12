@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una tienda, una bicicleta recibe un primer descuento del $25\\%$. Al pagar en caja se aplica un segundo descuento sobre el precio ya rebajado, de modo que el descuento total acumulado equivale al $40\\%$ del precio original. ¿De qué porcentaje fue el segundo descuento?",
+  "options": [
+    "$15\\%$",
+    "$20\\%$",
+    "$25\\%$",
+    "$30\\%$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al restar directamente los porcentajes ($40\\% - 25\\% = 15\\%$), sin tomar en cuenta que el segundo descuento se aplica sobre el precio ya rebajado.",
+    "Correcta. Si el precio original es $100$, tras el primer descuento queda en $75$ y el precio final es $60$; la rebaja adicional de $15$ sobre $75$ es $\\frac{15}{75} = 20\\%$.",
+    "Incorrecta. Surge de dividir la rebaja adicional entre el precio final ($\\frac{15}{60} = 25\\%$) en lugar de dividirla entre el precio tras el primer descuento.",
+    "Incorrecta. Resulta de calcular el $40\\%$ del $75\\%$ restante ($0.40 \\times 75 = 30\\%$)."
+  ],
+  "solution": "Supongamos que el precio original de la bicicleta es de $100$ pesos.\n1. Después del primer descuento del $25\\%$, el precio queda en:\n$$100 - 25 = 75\\text{ pesos}$$\n2. Como el descuento total acumulado es del $40\\%$, el precio final es:\n$$100 - 40 = 60\\text{ pesos}$$\n3. El segundo descuento redujo el precio de $75$ a $60$ pesos, es decir, $15$ pesos sobre una base de $75$ pesos:\n$$\\frac{15}{75} = \\frac{1}{5} = 0.20 = 20\\%$$\nEl segundo descuento fue del **$20\\%$**.",
+  "hint": "Supón un precio original de $100$ pesos, calcula el precio después del primer descuento y el precio final, y compara la reducción adicional con el precio intermedio.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "30"
+    ]
+  }
+}

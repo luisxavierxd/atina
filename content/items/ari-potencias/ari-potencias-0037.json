@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un parque solar en Sonora genera $3.6 \\times 10^8$ watts de potencia en un día soleado. Si una vivienda promedio demanda $4.5 \\times 10^3$ watts en hora pico, ¿qué expresión en notación científica representa cuántas viviendas como esa puede abastecer simultáneamente el parque solar?",
+  "options": [
+    "$8 \\times 10^4$",
+    "$1.25 \\times 10^5$",
+    "$8 \\times 10^5$",
+    "$8 \\times 10^6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al dividir $\\frac{3.6 \\times 10^8}{4.5 \\times 10^3}$ se obtiene $0.8 \\times 10^5$, que al ajustarse a notación científica equivale a $8 \\times 10^4$.",
+    "Incorrecta. Proviene de invertir la división de los coeficientes ($\\frac{4.5}{3.6} = 1.25$) manteniendo el exponente $8 - 3 = 5$.",
+    "Incorrecta. Se obtiene al llegar a $0.8 \\times 10^5$ y cambiar $0.8$ por $8$ sin restar $1$ al exponente de $10$.",
+    "Incorrecta. Resulta de sumar $1$ al exponente en lugar de restarlo al transformar $0.8 \\times 10^5$ a notación científica."
+  ],
+  "solution": "1. Planteamos el cociente entre la potencia total generada y la demanda de una vivienda:\n\n$$\\frac{3.6 \\times 10^8}{4.5 \\times 10^3} = \\left(\\frac{3.6}{4.5}\\right) \\times 10^{8 - 3}$$\n\n2. Simplificamos la fracción de los coeficientes y restamos los exponentes:\n\n$$\\frac{3.6}{4.5} = \\frac{36}{45} = \\frac{4}{5} = 0.8$$\n\n$$0.8 \\times 10^5$$\n\n3. Ajustamos a notación científica escribiendo $0.8 = 8 \\times 10^{-1}$:\n\n$$(8 \\times 10^{-1}) \\times 10^5 = 8 \\times 10^{5 - 1} = 8 \\times 10^4$$",
+  "hint": "Divide los coeficientes por un lado y las potencias de $10$ por el otro; si el coeficiente queda menor que $1$, ajusta el exponente al mover el punto decimal.",
+  "check": {
+    "answer": "80000",
+    "options": [
+      "80000",
+      "125000",
+      "800000",
+      "8000000"
+    ]
+  }
+}

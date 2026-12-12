@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el desarrollo de la expresión $(m - 4)^2$?",
+  "options": [
+    "$m^2 - 16$",
+    "$m^2 + 16$",
+    "$m^2 - 8m - 16$",
+    "$m^2 - 8m + 16$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se elevó cada término al cuadrado conservando el signo menos y se omitió el doble producto.",
+    "Incorrecta. Se omitió el término central $-2(m)(4) = -8m$ del cuadrado del binomio.",
+    "Incorrecta. Se dejó negativo el último término, olvidando que $(-4)^2 = +16$.",
+    "Correcta. Aplicando $(a - b)^2 = a^2 - 2ab + b^2$ con $a = m$ y $b = 4$, se obtiene $m^2 - 8m + 16$."
+  ],
+  "solution": "Usamos la fórmula del cuadrado de un binomio, $(a - b)^2 = a^2 - 2ab + b^2$:\n\n$$(m - 4)^2 = m^2 - 2(m)(4) + (-4)^2 = m^2 - 8m + 16$$",
+  "hint": "Recuerda que elevar un binomio al cuadrado significa multiplicarlo por sí mismo: $(m - 4)(m - 4)$, lo cual genera tres términos.",
+  "check": {
+    "answer": "m**2 - 8*m + 16",
+    "options": [
+      "m**2 - 16",
+      "m**2 + 16",
+      "m**2 - 8*m - 16",
+      "m**2 - 8*m + 16"
+    ]
+  }
+}

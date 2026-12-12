@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0029",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El número de cinco dígitos $6a41b$ (donde $a$ y $b$ representan dígitos del $0$ al $9$) es divisible entre $36$. ¿Cuál es el valor de $a + b$?",
+  "options": [
+    "$7$",
+    "$13$",
+    "$15$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al ser divisible entre $4$, $1b$ debe ser $12$ o $16$ ($b \\in \\{2, 6\\}$). Al ser divisible entre $9$, $11 + a + b$ es múltiplo de $9$; como $13 \\le 11 + a + b \\le 26$, necesariamente $11 + a + b = 18$, de modo que $a + b = 7$.",
+    "Error al aplicar divisibilidad entre $4$ y entre $3$ (en vez de $9$), obteniendo $b = 6$ y $a = 7$ ($67416$ es múltiplo de $12$, pero no de $36$).",
+    "Error al tomar los dígitos máximos compatibles con la divisibilidad entre $4$ ($a = 9$ y $b = 6$, cuya suma es $15$) sin comprobar la divisibilidad entre $9$.",
+    "Error al exigir solo que el número sea par y divisible entre $9$ (en vez de divisible entre $4$), usando $b = 8$ y $a = 8$ ($68418$ no es divisible entre $4$)."
+  ],
+  "solution": "Como $36 = 4 \\times 9$ y $\\text{mcd}(4, 9) = 1$, el número $6a41b$ debe ser divisible simultáneamente entre $4$ y entre $9$.\n\n1. **Divisibilidad entre $4$:** las dos últimas cifras, $1b$, deben formar un múltiplo de $4$. Los únicos posibles son $12$ y $16$, por lo que $b = 2$ o $b = 6$.\n2. **Divisibilidad entre $9$:** la suma de los dígitos debe ser múltiplo de $9$:\n\n$$6 + a + 4 + 1 + b = 11 + a + b$$\n\nComo $0 \\le a \\le 9$ y $b \\in \\{2, 6\\}$, se cumple que:\n\n$$11 + 0 + 2 \\le 11 + a + b \\le 11 + 9 + 6 \\implies 13 \\le 11 + a + b \\le 26$$\n\nEl único múltiplo de $9$ en ese intervalo es $18$, por lo tanto:\n\n$$11 + a + b = 18 \\implies a + b = 7$$\n\n(Los números válidos son $65412$ y $61416$, y en ambos casos $a + b = 7$.)",
+  "hint": "Un número es divisible entre $36$ si y solo si es divisible entre $4$ y entre $9$ a la vez. Usa primero el criterio del $4$ para restringir los valores posibles de $b$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "7",
+      "13",
+      "15",
+      "16"
+    ]
+  }
+}

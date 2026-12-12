@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $a$ es un entero positivo tal que el número $N = 2^3 \\times 3^a \\times 5$ tiene exactamente $32$ divisores positivos, ¿cuántos divisores positivos tiene el número $15N$?",
+  "options": [
+    "$36$",
+    "$60$",
+    "$64$",
+    "$128$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de sumar los $4$ divisores de $15$ a los $32$ divisores de $N$ ($32 + 4 = 36$), en lugar de actualizar los exponentes en la factorización prima.",
+    "Correcta: de $(3 + 1)(a + 1)(1 + 1) = 32$ se obtiene $a = 3$; al multiplicar por $15 = 3 \\times 5$ queda $15N = 2^3 \\times 3^4 \\times 5^2$, que tiene $(3 + 1)(4 + 1)(2 + 1) = 60$ divisores positivos.",
+    "Incorrecta: surge de duplicar los divisores ($32 \\times 2 = 64$) tratando a $15$ como si fuera un número primo nuevo distinto de $2$, $3$ y $5$.",
+    "Incorrecta: proviene de multiplicar los divisores de $15$ por los de $N$ ($4 \\times 32 = 128$), propiedad que solo vale cuando ambos números son primos relativos, lo cual no ocurre aquí porque comparten los factores $3$ y $5$."
+  ],
+  "solution": "Cuando un entero positivo se expresa en factores primos distintos como $p_1^{e_1} \\times p_2^{e_2} \\times \\dots \\times p_k^{e_k}$, su cantidad de divisores positivos es $(e_1 + 1)(e_2 + 1) \\cdots (e_k + 1)$.\n\n1. Para $N = 2^3 \\times 3^a \\times 5^1$, el número de divisores positivos es:\n\n$$(3 + 1)(a + 1)(1 + 1) = 4(a + 1)(2) = 8(a + 1)$$\n\nIgualamos a $32$ y despejamos $a$:\n\n$$8(a + 1) = 32 \\implies a + 1 = 4 \\implies a = 3$$\n\n2. Factorizamos $15 = 3 \\times 5$ y multiplicamos por $N$:\n\n$$15N = (3 \\times 5) \\times (2^3 \\times 3^3 \\times 5) = 2^3 \\times 3^4 \\times 5^2$$\n\n3. Calculamos el número de divisores positivos de $15N$:\n\n$$(3 + 1)(4 + 1)(2 + 1) = 4 \\times 5 \\times 3 = 60$$\n\nPor lo tanto, $15N$ tiene $60$ divisores positivos.",
+  "hint": "Usa la fórmula del número de divisores a partir de los exponentes de la factorización prima para encontrar primero el valor de $a$, y luego factoriza $15$ como $3 \\times 5$ para obtener los nuevos exponentes de $15N$.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "36",
+      "60",
+      "64",
+      "128"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $3x = 24$?",
+  "options": [
+    "$8$",
+    "$21$",
+    "$27$",
+    "$72$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al dividir ambos lados de la ecuación entre $3$ se obtiene $x = \\frac{24}{3} = 8$.",
+    "Incorrecta. Este resultado se obtiene al restar $3$ a $24$ en lugar de dividir entre $3$ ($24 - 3 = 21$).",
+    "Incorrecta. Este resultado se obtiene al sumar $3$ a $24$ en lugar de dividir entre $3$ ($24 + 3 = 27$).",
+    "Incorrecta. Este resultado se obtiene al multiplicar $24$ por $3$ en lugar de dividir entre $3$ ($24 \\times 3 = 72$)."
+  ],
+  "solution": "Para despejar $x$ en la ecuación $3x = 24$, dividimos ambos lados entre $3$:\n\n$$x = \\frac{24}{3} = 8$$\n\nComprobación: $3(8) = 24$.",
+  "hint": "El $3$ está multiplicando a la $x$; aplica la operación inversa en ambos lados de la ecuación.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "21",
+      "27",
+      "72"
+    ]
+  }
+}

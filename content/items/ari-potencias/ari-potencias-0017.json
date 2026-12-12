@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0017",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un laboratorio de materiales en la Ciudad de México se analizan fibras textiles cuyo diámetro es de $1.5 \\times 10^{-3}\\text{ mm}$. Si se colocan $k$ fibras idénticas una junto a la otra, sin espacios entre ellas, hasta cubrir un ancho total de $3.6 \\times 10^{-1}\\text{ mm}$, ¿cuál es el valor de $k$?",
+  "answer": "240",
+  "accept": [],
+  "solution": "La cantidad de fibras $k$ se obtiene dividiendo el ancho total entre el diámetro de una fibra:\n\n$$k = \\frac{3.6 \\times 10^{-1}}{1.5 \\times 10^{-3}}$$\n\n1. Dividimos los coeficientes:\n$$\\frac{3.6}{1.5} = \\frac{36}{15} = \\frac{12}{5} = 2.4$$\n\n2. Aplicamos la ley de exponentes para el cociente, cuidando los signos:\n$$\\frac{10^{-1}}{10^{-3}} = 10^{-1 - (-3)} = 10^{-1 + 3} = 10^2$$\n\n3. Multiplicamos ambos resultados:\n$$k = 2.4 \\times 10^2 = 240$$\n\nPor lo tanto, el valor de $k$ es $240$.",
+  "hint": "Divide el ancho total entre el diámetro de una fibra y ten cuidado al restar un exponente negativo en las potencias de $10$.",
+  "check": {
+    "answer": "240"
+  }
+}

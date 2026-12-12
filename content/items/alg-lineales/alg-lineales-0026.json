@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el conjunto solución de la inecuación $5 - 2x \\ge 13$?",
+  "options": [
+    "$x \\le -9$",
+    "$x \\ge -9$",
+    "$x \\le -4$",
+    "$x \\ge -4$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se invirtió correctamente la desigualdad, pero se sumó $5$ a $13$ ($-2x \\ge 18$) en lugar de restarlo.",
+    "Incorrecta. Se sumó $5$ a $13$ en lugar de restarlo y además se olvidó invertir el signo de la desigualdad al dividir entre $-2$.",
+    "Correcta. Al restar $5$ queda $-2x \\ge 8$; al dividir entre $-2$ se invierte el sentido de la desigualdad y se obtiene $x \\le -4$.",
+    "Incorrecta. Se restó $5$ correctamente ($-2x \\ge 8$), pero se olvidó invertir el sentido de la desigualdad al dividir entre un número negativo."
+  ],
+  "solution": "Restamos $5$ en ambos lados de $5 - 2x \\ge 13$:\n\n$$-2x \\ge 13 - 5$$\n$$-2x \\ge 8$$\n\nDividimos ambos lados entre $-2$. Como dividimos entre un número negativo, invertimos el sentido de la desigualdad:\n\n$$x \\le \\frac{8}{-2}$$\n$$x \\le -4$$\n\nComprobación con $x = -5$: $5 - 2(-5) = 15 \\ge 13$ (verdadero).",
+  "hint": "Despeja el término con $x$ restando $5$ y recuerda qué ocurre con el signo de la desigualdad cuando divides entre un número negativo.",
+  "check": {
+    "answer": "x <= -4",
+    "options": [
+      "x <= -9",
+      "x >= -9",
+      "x <= -4",
+      "x >= -4"
+    ]
+  }
+}

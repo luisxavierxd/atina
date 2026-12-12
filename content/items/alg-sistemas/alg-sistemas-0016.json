@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, Sofía pagó $84$ pesos por $2$ cuadernos y $1$ pluma. Si cada cuaderno cuesta $24$ pesos más que una pluma, ¿cuál es el precio, en pesos, de un cuaderno?",
+  "options": [
+    "$12$",
+    "$20$",
+    "$36$",
+    "$54$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error: encontró el precio de una pluma ($12$ pesos) en lugar del precio de un cuaderno.",
+    "Error: al resolver $3c - 24 = 84$, restó $24$ en lugar de sumarlo ($3c = 60$, de donde $c = 20$).",
+    "Correcta: al plantear $2c + p = 84$ y $p = c - 24$, resulta $3c - 24 = 84$, por lo que $3c = 108$ y $c = 36$.",
+    "Error: omitió que Sofía compró $2$ cuadernos y resolvió $c + p = 84$ con $c - p = 24$, obteniendo $2c = 108$ y $c = 54$."
+  ],
+  "solution": "Sea $c$ el precio de un cuaderno y $p$ el precio de una pluma. El enunciado se traduce en el sistema:\n\n$2c + p = 84$\n\n$c = p + 24$\n\nDe la segunda ecuación despejamos $p = c - 24$ y sustituimos en la primera:\n\n$2c + (c - 24) = 84$\n\n$3c - 24 = 84$\n\n$3c = 108$\n\n$c = 36$\n\nComprobación: si el cuaderno cuesta $36$ pesos, la pluma cuesta $36 - 24 = 12$ pesos, y $2(36) + 12 = 72 + 12 = 84$ pesos.",
+  "hint": "Asigna una letra al precio del cuaderno y otra al de la pluma, escribe dos ecuaciones y sustituye una en la otra.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "12",
+      "20",
+      "36",
+      "54"
+    ]
+  }
+}

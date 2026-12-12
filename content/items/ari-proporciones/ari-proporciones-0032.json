@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0032",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Después de un aumento del $15\\%$ sobre su precio original, una bicicleta se vende actualmente en $920$ pesos. Si una clienta utiliza un cupón que descuenta el $10\\%$ sobre el precio actual, ¿cuántos pesos más pagará respecto al precio original antes del aumento?",
+  "answer": "28",
+  "accept": [],
+  "solution": "Sea $P_0$ el precio original antes del aumento. Como $920$ pesos incluye un incremento del $15\\%$, representa el $115\\%$ de $P_0$:\n\n$$1.15\\,P_0 = 920 \\implies P_0 = \\frac{920}{1.15} = \\frac{92000}{115} = 800$$\n\nEl precio original era de $800$ pesos.\n\nAhora aplicamos el descuento del $10\\%$ sobre el precio actual ($920$ pesos):\n\n$$\\text{Descuento} = 0.10 \\times 920 = 92$$\n\n$$\\text{Precio con cupón} = 920 - 92 = 828$$\n\nLa diferencia respecto al precio original es:\n\n$$828 - 800 = 28$$\n\nPagará $28$ pesos más que el precio original.",
+  "hint": "Recuerda que $920$ pesos equivale al $115\\%$ del precio original; calcula primero el precio original y por separado el precio con el cupón del $10\\%$.",
+  "check": {
+    "answer": "28"
+  }
+}

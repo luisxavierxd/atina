@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un horno de microondas tiene un precio de lista de $1{,}500$ pesos. Durante una venta nocturna se le aplica un $20\\%$ de descuento, y sobre el precio ya rebajado se otorga un $15\\%$ de descuento adicional por pagar en efectivo. ¿Cuál es el precio final del horno de microondas al pagar en efectivo?",
+  "options": [
+    "$480$ pesos",
+    "$975$ pesos",
+    "$1{,}020$ pesos",
+    "$1{,}200$ pesos"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde al descuento total acumulado ($300 + 180 = 480$ pesos) y no al precio final por pagar.",
+    "Incorrecta. Resulta de sumar ambos porcentajes ($20\\% + 15\\% = 35\\%$) y restar el $35\\%$ de $1{,}500$ ($1{,}500 - 525 = 975$), sin considerar que el segundo descuento se aplica sobre el precio ya rebajado.",
+    "Correcta. Tras el primer descuento del $20\\%$ ($300$ pesos) el precio queda en $1{,}200$ pesos; el $15\\%$ adicional sobre $1{,}200$ es $180$ pesos, dando un precio final de $1{,}200 - 180 = 1{,}020$ pesos.",
+    "Incorrecta. Corresponde al precio después de aplicar únicamente el primer descuento del $20\\%$, omitiendo el descuento adicional del $15\\%$."
+  ],
+  "solution": "Aplicamos los descuentos de manera sucesiva:\n\n1. Primer descuento ($20\\%$ de $1{,}500$):\n$$1{,}500 \\times 0.20 = 300$$\nPrecio tras el primer descuento:\n$$1{,}500 - 300 = 1{,}200\\text{ pesos}$$\n\n2. Segundo descuento ($15\\%$ sobre $1{,}200$):\n$$1{,}200 \\times 0.15 = 120 + 60 = 180$$\n\n3. Precio final:\n$$1{,}200 - 180 = 1{,}020\\text{ pesos}$$\n\nEl precio final es de **$1{,}020$ pesos**.",
+  "hint": "Los descuentos sucesivos no se suman directamente: calcula primero el precio después del $20\\%$ y aplica el $15\\%$ sobre ese nuevo precio.",
+  "check": {
+    "answer": "1020",
+    "options": [
+      "480",
+      "975",
+      "1020",
+      "1200"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0029",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una cafetería mezcla dos tipos de grano de café: uno de $180$ pesos por kilogramo y otro de $260$ pesos por kilogramo. Si se desean preparar $20$ kg de mezcla con un costo de $212$ pesos por kilogramo, ¿cuántos kilogramos del café de $260$ pesos se deben utilizar?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Sea $x$ la cantidad en kilogramos del café de $180$ pesos y $y$ la cantidad en kilogramos del café de $260$ pesos.\n\nLa cantidad total de mezcla es $20$ kg y su costo total es $20 \\cdot 212 = 4240$ pesos. Planteamos el sistema:\n\n$x + y = 20$\n$180x + 260y = 4240$\n\nDividimos la segunda ecuación entre $20$ para simplificar:\n\n$9x + 13y = 212$\n\nMultiplicamos la primera ecuación por $9$:\n\n$9x + 9y = 180$\n\nRestamos ambas ecuaciones:\n\n$(9x + 13y) - (9x + 9y) = 212 - 180$\n\n$4y = 32$\n\n$y = \\frac{32}{4} = 8$\n\nComprobación: $x = 12$ y $y = 8$ suman $20$ kg, y $180(12) + 260(8) = 2160 + 2080 = 4240 = 20(212)$. Se deben utilizar $8$ kilogramos.",
+  "hint": "Plantea una ecuación para el peso total y otra para el costo total de los $20$ kg de mezcla; simplifica la segunda ecuación dividiendo entre $20$.",
+  "check": {
+    "answer": "8"
+  }
+}

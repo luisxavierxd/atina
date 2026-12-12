@@ -1,0 +1,28 @@
+{
+  "id": "alg-lineales-0010",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Para qué valor de la constante $k$ la ecuación en $x$, $3(kx - 2) + 4x = 7x - \\frac{1}{2}(4 - kx)$, no tiene solución?",
+  "answer": "6/5",
+  "accept": [
+    "1.2",
+    "1.20"
+  ],
+  "solution": "Desarrollamos ambos lados de la ecuación para agrupar los términos con $x$ y los términos constantes:\n\nLado izquierdo:\n$$3kx - 6 + 4x = (3k + 4)x - 6$$\n\nLado derecho:\n$$7x - 2 + \\frac{k}{2}x = \\left(7 + \\frac{k}{2}\\right)x - 2$$\n\nPasamos los términos con $x$ al lado izquierdo y las constantes al lado derecho:\n\n$$\\left(3k + 4 - 7 - \\frac{k}{2}\\right)x = -2 + 6$$\n\n$$\\left(\\frac{5}{2}k - 3\\right)x = 4$$\n\nUna ecuación lineal de la forma $Ax = B$ con $B \\neq 0$ no tiene solución si y solo si el coeficiente de $x$ es cero ($A = 0$):\n\n$$\\frac{5}{2}k - 3 = 0$$\n\n$$\\frac{5}{2}k = 3$$\n\n$$k = \\frac{6}{5} = 1.2$$\n\nComprobación: cuando $k = \\frac{6}{5}$, la ecuación queda $\\frac{38}{5}x - 6 = \\frac{38}{5}x - 2$, que lleva a $-6 = -2$ y no tiene solución.",
+  "hint": "Agrupa todos los términos con $x$ en un lado y las constantes en el otro; recuerda qué debe cumplirse en $Ax = B$ para que no exista ningún valor de $x$ que satisfaga la igualdad.",
+  "check": {
+    "answer": "Rational(6,5)"
+  }
+}

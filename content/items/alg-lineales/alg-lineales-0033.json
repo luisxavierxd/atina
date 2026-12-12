@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $5x - 10 = 15$, ¿cuál es el valor de $x$?",
+  "options": [
+    "$1$",
+    "$3$",
+    "$5$",
+    "$25$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se restó $10$ a $15$ en lugar de sumarlo, obteniendo $5x = 5$ y $x = 1$.",
+    "Incorrecta: se dividió $15$ entre $5$ omitiendo el término $-10$ de la ecuación.",
+    "Correcta: primero se suma $10$ en ambos lados para obtener $5x = 25$, y luego se divide entre $5$, resultando $x = 5$.",
+    "Incorrecta: se sumó $10$ correctamente para llegar a $5x = 25$, pero faltó dividir entre $5$."
+  ],
+  "solution": "1. Sumamos $10$ en ambos lados de la ecuación:\n\n$$5x - 10 + 10 = 15 + 10$$\n\n$$5x = 25$$\n\n2. Dividimos ambos lados entre $5$:\n\n$$x = \\frac{25}{5} = 5$$\n\nComprobación: $5(5) - 10 = 25 - 10 = 15$.",
+  "hint": "Primero elimina el término constante $-10$ sumando $10$ en ambos lados y después despeja $x$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "25"
+    ]
+  }
+}

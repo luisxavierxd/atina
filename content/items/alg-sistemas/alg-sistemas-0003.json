@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$y = 3x - 4$\n\n$y = x + 8$\n\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Doble error de signo: al igualar $3x - 4 = x + 8$, se pasó $x$ sumando ($4x$) y $-4$ restando ($8 - 4 = 4$), dando $4x = 4$ y $x = 1$.",
+    "Error de signo en el término constante: se pasó $-4$ restando al lado derecho ($8 - 4 = 4$), obteniendo $2x = 4$ y $x = 2$.",
+    "Error de signo en la incógnita: se pasó $x$ sumando al lado izquierdo ($3x + x = 4x$), obteniendo $4x = 12$ y $x = 3$.",
+    "Correcta: al igualar ambas expresiones para $y$ se obtiene $3x - 4 = x + 8$, luego $2x = 12$ y por tanto $x = 6$."
+  ],
+  "solution": "1. Como ambas ecuaciones están despejadas para $y$, igualamos sus lados derechos:\n$$3x - 4 = x + 8$$\n2. Restamos $x$ y sumamos $4$ en ambos lados:\n$$3x - x = 8 + 4$$\n$$2x = 12$$\n3. Dividimos entre $2$:\n$$x = 6$$\n4. Verificación: $y = 3(6) - 4 = 14$ y $y = 6 + 8 = 14$.",
+  "hint": "Como $y$ está despejada en ambas ecuaciones, usa el método de igualación para obtener una ecuación con solo $x$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una cooperativa cafetalera de Veracruz hay $84$ paquetes de café de altura, $126$ de café descafeinado y $168$ de café orgánico. Se quieren armar cajas idénticas usando todos los paquetes, de modo que cada caja contenga la misma cantidad de cada tipo y se obtenga el mayor número posible de cajas. ¿Cuántos paquetes en total tendrá cada caja?",
+  "options": [
+    "$9$",
+    "$18$",
+    "$21$",
+    "$42$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el mayor número de cajas es $\\text{mcd}(84, 126, 168) = 42$, por lo que cada caja tendrá $2$ paquetes de café de altura, $3$ de descafeinado y $4$ de orgánico, es decir, $2 + 3 + 4 = 9$ paquetes.",
+    "Incorrecta: se obtiene al usar un divisor común menor ($21$ cajas en lugar de $42$), lo que produce $4 + 6 + 8 = 18$ paquetes por caja.",
+    "Incorrecta: corresponde a un divisor común de las tres cantidades ($21$), pero no al número de paquetes por caja ni al máximo número de cajas.",
+    "Incorrecta: $42$ es el mayor número de cajas que se pueden armar, no la cantidad de paquetes que contiene cada caja."
+  ],
+  "solution": "El número máximo de cajas idénticas que se pueden armar corresponde al máximo común divisor de $84$, $126$ y $168$.\n\nFactorizamos cada cantidad en números primos:\n\n- $84 = 2^2 \\times 3 \\times 7$\n- $126 = 2 \\times 3^2 \\times 7$\n- $168 = 2^3 \\times 3 \\times 7$\n\nTomamos los factores comunes con su menor exponente:\n\n$$\\text{mcd}(84, 126, 168) = 2 \\times 3 \\times 7 = 42\\text{ cajas}$$\n\nAhora dividimos cada tipo de café entre las $42$ cajas para saber cuántos paquetes van en cada una:\n\n- Café de altura: $84 \\div 42 = 2$\n- Café descafeinado: $126 \\div 42 = 3$\n- Café orgánico: $168 \\div 42 = 4$\n\nSumamos los paquetes por caja: $2 + 3 + 4 = 9$.",
+  "hint": "Primero halla el mayor número de cajas posibles mediante el máximo común divisor, y luego calcula cuántos paquetes de cada tipo caben en una sola caja.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "9",
+      "18",
+      "21",
+      "42"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0021",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En la cámara frigorífica de un mercado, la temperatura inicial es de $-4\\,^\\circ\\text{C}$. Si la temperatura desciende $9\\,^\\circ\\text{C}$ más, ¿cuál es la temperatura final, en grados Celsius?",
+  "options": [
+    "$-13$",
+    "$-5$",
+    "$5$",
+    "$13$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Como la temperatura inicial es $-4\\,^\\circ\\text{C}$ y desciende $9\\,^\\circ\\text{C}$, se calcula $-4 - 9 = -13$.",
+    "Error al restar los valores absolutos ($9 - 4 = 5$) y colocar el signo negativo, en lugar de sumar dos cantidades con el mismo signo.",
+    "Error al sumar $9$ en lugar de restarlo ($-4 + 9 = 5$), confundiendo un descenso con un aumento de temperatura.",
+    "Error al sumar $4 + 9 = 13$ y olvidar conservar el signo negativo."
+  ],
+  "solution": "Descender $9\\,^\\circ\\text{C}$ significa restar $9$ a la temperatura inicial:\n\n$$-4 - 9 = -13$$\n\nLa temperatura final es $-13\\,^\\circ\\text{C}$.",
+  "hint": "Cuando una temperatura negativa desciende aún más, el resultado se vuelve más negativo.",
+  "check": {
+    "answer": "-13",
+    "options": [
+      "-13",
+      "-5",
+      "5",
+      "13"
+    ]
+  }
+}

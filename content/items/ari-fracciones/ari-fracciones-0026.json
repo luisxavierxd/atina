@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una modista tiene un rollo con $3\\frac{1}{2}$ metros de tela. Si utiliza $\\frac{3}{4}$ de metro para confeccionar cada mantel y elabora $3$ manteles, ¿cuántos metros de tela le sobran?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{5}{4}$",
+    "$2$",
+    "$\\frac{11}{4}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al convertir mal el número mixto $3\\frac{1}{2}$ como $\\frac{3+2}{2} = \\frac{5}{2}$ y restar $\\frac{5}{2} - \\frac{9}{4} = \\frac{1}{4}$.",
+    "Correcta: $3\\frac{1}{2} = \\frac{7}{2} = \\frac{14}{4}$ y en los $3$ manteles se usan $3 \\times \\frac{3}{4} = \\frac{9}{4}$, por lo que sobran $\\frac{14}{4} - \\frac{9}{4} = \\frac{5}{4}$ metros.",
+    "Incorrecta: surge de sumar $3 + 3 = 6$ en el numerador en lugar de multiplicar $3 \\times 3 = 9$, calculando $\\frac{14}{4} - \\frac{6}{4} = \\frac{8}{4} = 2$.",
+    "Incorrecta: proviene de omitir la multiplicación por $3$ manteles y restar solo $\\frac{3}{4}$: $\\frac{14}{4} - \\frac{3}{4} = \\frac{11}{4}$."
+  ],
+  "solution": "1. Convertimos la cantidad inicial de tela a fracción impropia y luego a cuartos:\n\n$$3\\frac{1}{2} = \\frac{3 \\times 2 + 1}{2} = \\frac{7}{2} = \\frac{14}{4}$$\n\n2. Calculamos la tela empleada en los $3$ manteles:\n\n$$3 \\times \\frac{3}{4} = \\frac{9}{4}$$\n\n3. Restamos la tela usada a la tela inicial:\n\n$$\\frac{14}{4} - \\frac{9}{4} = \\frac{5}{4}$$\n\nLe sobran $\\frac{5}{4}$ de metro de tela.",
+  "hint": "Primero convierte $3\\frac{1}{2}$ a fracción impropia y calcula cuánta tela requieren en total los $3$ manteles.",
+  "check": {
+    "answer": "Rational(5,4)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(5,4)",
+      "2",
+      "Rational(11,4)"
+    ]
+  }
+}

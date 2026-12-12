@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una bolsa contiene $0.35\\text{ kg}$ de almendras. ¿Qué fracción irreducible de kilogramo representa esta cantidad?",
+  "options": [
+    "$\\frac{7}{50}$",
+    "$\\frac{7}{25}$",
+    "$\\frac{7}{20}$",
+    "$\\frac{3}{5}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: ocurre al dividir el numerador de $\\frac{35}{100}$ entre $5$, pero dividir el denominador entre $2$.",
+    "Incorrecta: ocurre al dividir el numerador de $\\frac{35}{100}$ entre $5$, pero dividir el denominador entre $4$.",
+    "Correcta: $0.35$ equivale a $\\frac{35}{100}$, y al dividir ambos términos entre $5$ se obtiene la fracción irreducible $\\frac{7}{20}$.",
+    "Incorrecta: proviene de escribir directamente los dígitos decimales $3$ y $5$ como numerador y denominador."
+  ],
+  "solution": "El número decimal $0.35$ se lee como treinta y cinco centésimos, por lo que se escribe como fracción con denominador $100$:\n\n$$0.35 = \\frac{35}{100}$$\n\nPara obtener la fracción irreducible, se dividen el numerador y el denominador entre su máximo común divisor, que es $5$:\n\n$$\\frac{35 \\div 5}{100 \\div 5} = \\frac{7}{20}$$",
+  "hint": "Escribe $0.35$ como una fracción con denominador $100$ y simplifica dividiendo ambos números entre $5$.",
+  "check": {
+    "answer": "Rational(7,20)",
+    "options": [
+      "Rational(7,50)",
+      "Rational(7,25)",
+      "Rational(7,20)",
+      "Rational(3,5)"
+    ]
+  }
+}

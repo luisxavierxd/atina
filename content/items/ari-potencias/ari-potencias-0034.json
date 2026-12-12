@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tanque de una planta purificadora en Monterrey almacena $125{,}000$ litros de agua. Si se llenan $3$ tanques iguales, ¿cómo se expresa el total de litros en notación científica?",
+  "options": [
+    "$3.75 \\times 10^3$",
+    "$3.75 \\times 10^4$",
+    "$1.25 \\times 10^5$",
+    "$3.75 \\times 10^5$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se obtiene al colocar como exponente solo la cantidad de ceros ($3$) sin contar las dos cifras decimales que también recorrió el punto.",
+    "Incorrecta. Resulta de recorrer el punto decimal cuatro lugares hacia la izquierda en lugar de cinco.",
+    "Incorrecta. Corresponde a expresar en notación científica la capacidad de un solo tanque ($125{,}000$), olvidando multiplicar por $3$.",
+    "Correcta. El volumen total es $3 \\times 125{,}000 = 375{,}000$ litros; al recorrer el punto decimal $5$ lugares a la izquierda se obtiene $3.75 \\times 10^5$."
+  ],
+  "solution": "1. Calculamos el total de agua en los $3$ tanques:\n\n$$3 \\times 125{,}000 = 375{,}000\\text{ litros}$$\n\n2. Escribimos $375{,}000$ en notación científica recorriendo el punto decimal $5$ lugares hacia la izquierda para dejar una sola cifra distinta de cero antes del punto:\n\n$$375{,}000 = 3.75 \\times 10^5$$",
+  "hint": "Primero calcula el total de litros de los $3$ tanques y después cuenta cuántos lugares se recorre el punto decimal para obtener un número entre $1$ y $10$.",
+  "check": {
+    "answer": "375000",
+    "options": [
+      "3750",
+      "37500",
+      "125000",
+      "375000"
+    ]
+  }
+}

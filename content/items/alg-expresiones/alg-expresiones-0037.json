@@ -1,0 +1,31 @@
+{
+  "id": "alg-expresiones-0037",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Al factorizar y simplificar la expresión $\\frac{6x^2 + 7x - 3}{9x^2 - 1}$, para $x \\neq \\frac{1}{3}$ y $x \\neq -\\frac{1}{3}$, se obtiene la fracción $\\frac{ax + b}{3x + 1}$. ¿Cuál es el valor de $\\frac{b}{a}$?",
+  "answer": "3/2",
+  "accept": [
+    "1.5",
+    "1.50",
+    "6/4",
+    "9/6",
+    "12/8"
+  ],
+  "solution": "Primero se factoriza el denominador como una diferencia de cuadrados:\n\n$$9x^2 - 1 = (3x - 1)(3x + 1)$$\n\nDespués se factoriza el trinomio del numerador buscando dos números cuyo producto sea $6(-3) = -18$ y cuya suma sea $7$; dichos números son $9$ y $-2$:\n\n$$6x^2 + 7x - 3 = 6x^2 + 9x - 2x - 3 = 3x(2x + 3) - 1(2x + 3) = (3x - 1)(2x + 3)$$\n\nAl sustituir en la fracción y cancelar el factor común $(3x - 1)$ (válido porque $x \\neq \\frac{1}{3}$):\n\n$$\\frac{(3x - 1)(2x + 3)}{(3x - 1)(3x + 1)} = \\frac{2x + 3}{3x + 1}$$\n\nSe obtiene $a = 2$ y $b = 3$, por lo que $\\frac{b}{a} = \\frac{3}{2}$ (o $1.5$).",
+  "hint": "Factoriza el denominador como diferencia de cuadrados; uno de sus factores te ayudará a factorizar el numerador y simplificar la fracción.",
+  "check": {
+    "answer": "Rational(3,2)"
+  }
+}

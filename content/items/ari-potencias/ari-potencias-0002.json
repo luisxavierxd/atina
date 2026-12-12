@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Qué expresión resulta al simplificar $x^4 \\cdot x^3$?",
+  "options": [
+    "$x^7$",
+    "$x^{12}$",
+    "$2x^7$",
+    "$2x^{12}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al multiplicar potencias con la misma base, se conserva la base y se suman los exponentes: $x^{4+3} = x^7$.",
+    "Incorrecta: se multiplican los exponentes ($4 \\cdot 3 = 12$) en lugar de sumarlos.",
+    "Incorrecta: se suman las bases como si fueran términos semejantes ($1 + 1 = 2$) además de sumar los exponentes.",
+    "Incorrecta: se combinan dos errores: sumar los coeficientes implícitos para obtener $2$ y multiplicar los exponentes ($4 \\cdot 3 = 12$)."
+  ],
+  "solution": "Aplicamos la ley del producto de potencias con la misma base, $a^m \\cdot a^n = a^{m+n}$:\n$$x^4 \\cdot x^3 = x^{4+3} = x^7$$",
+  "hint": "Cuando multiplicas dos potencias que tienen la misma base, piensa qué operación se hace con los exponentes.",
+  "check": {
+    "answer": "x**7",
+    "options": [
+      "x**7",
+      "x**12",
+      "2*x**7",
+      "2*x**12"
+    ]
+  }
+}

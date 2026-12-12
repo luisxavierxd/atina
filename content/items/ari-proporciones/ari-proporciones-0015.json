@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un comerciante fija el precio de lista de una lámpara aumentándole un $40\\%$ sobre su costo de compra. Al venderla, ofrece un descuento sobre el precio de lista y aun así obtiene una ganancia neta del $12\\%$ sobre el costo de compra. ¿Qué porcentaje de descuento ofreció sobre el precio de lista?",
+  "options": [
+    "$20\\%$",
+    "$25\\%$",
+    "$28\\%$",
+    "$30\\%$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Si el costo es $100$, el precio de lista es $140$ y el precio de venta final es $112$; la rebaja es $140 - 112 = 28$, que respecto al precio de lista equivale a $\\frac{28}{140} = 0.20 = 20\\%$.",
+    "Incorrecta. Resulta de dividir la rebaja entre el precio final de venta ($\\frac{28}{112} = 25\\%$) en lugar de dividirla entre el precio de lista.",
+    "Incorrecta. Resulta de restar directamente los porcentajes ($40\\% - 12\\% = 28\\%$), ignorando que el descuento se calcula sobre el precio de lista ($140$) y no sobre el costo ($100$).",
+    "Incorrecta. Resulta de dividir el porcentaje de ganancia entre el porcentaje de aumento ($\\frac{12}{40} = 30\\%$), lo cual no corresponde a la tasa de descuento."
+  ],
+  "solution": "Como los porcentajes no dependen del valor exacto del costo, podemos suponer que el costo de compra es de $100$ pesos:\n\n1. Precio de lista ($40\\%$ arriba del costo):\n$$100 + 40 = 140\\text{ pesos}$$\n\n2. Precio final de venta ($12\\%$ de ganancia sobre el costo):\n$$100 + 12 = 112\\text{ pesos}$$\n\n3. Monto del descuento aplicado al precio de lista:\n$$140 - 112 = 28\\text{ pesos}$$\n\n4. Porcentaje de descuento respecto al precio de lista:\n$$\\frac{28}{140} = \\frac{2}{10} = 0.20 = 20\\%$$\n\nEl comerciante ofreció un descuento del **$20\\%$**.",
+  "hint": "Asigna un costo sencillo, como $100$ pesos, para hallar el precio de lista y el precio final de venta; recuerda que el descuento se divide entre el precio de lista.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "25",
+      "28",
+      "30"
+    ]
+  }
+}

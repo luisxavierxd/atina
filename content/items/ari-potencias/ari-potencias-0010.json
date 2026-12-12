@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $4^n + 4^n + 4^n + 4^n = 8^{16}$, ¿cuál es el valor de $n$?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$23$",
+    "$24$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: supone que $4^n + 4^n + 4^n + 4^n = 4^{4n}$, lo que lleva a $2^{8n} = 2^{48}$ y $n = 6$.",
+    "Incorrecta: supone que las bases se suman para obtener $16^n$, lo que lleva a $2^{4n} = 2^{48}$ y $n = 12$.",
+    "Correcta: sumar cuatro veces $4^n$ es $4 \\cdot 4^n = 4^{n+1} = 2^{2n+2}$, mientras que $8^{16} = 2^{48}$; al igualar exponentes, $2n + 2 = 48$, de donde $n = 23$.",
+    "Incorrecta: resulta de omitir el factor $4$ (resolviendo $4^n = 8^{16}$) o de llegar a $n + 1 = 24$ y olvidar restar $1$."
+  ],
+  "solution": "1. Reescribimos la suma de cuatro términos iguales como una multiplicación y aplicamos leyes de exponentes:\n$$4^n + 4^n + 4^n + 4^n = 4 \\cdot 4^n = 4^{n+1}$$\n\n2. Expresamos ambos lados de la ecuación con base común $2$, usando $4 = 2^2$ y $8 = 2^3$:\n$$4^{n+1} = (2^2)^{n+1} = 2^{2(n+1)} = 2^{2n+2}$$\n$$8^{16} = (2^3)^{16} = 2^{48}$$\n\n3. Como las bases son iguales, igualamos los exponentes y despejamos $n$:\n$$2n + 2 = 48$$\n$$2n = 46$$\n$$n = 23$$",
+  "hint": "Agrupa los cuatro términos iguales del lado izquierdo como un producto y después convierte tanto el $4$ como el $8$ en potencias de base $2$.",
+  "check": {
+    "answer": "23",
+    "options": [
+      "6",
+      "12",
+      "23",
+      "24"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ari-proporciones-0034",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un laboratorio escolar se tienen $10$ litros de una mezcla de alcohol y agua con una concentración de $20\\%$ de alcohol. ¿Cuántos litros de alcohol puro se deben agregar para obtener una mezcla con una concentración de $40\\%$ de alcohol? Expresa tu respuesta como fracción.",
+  "answer": "10/3",
+  "accept": [
+    "20/6",
+    "30/9"
+  ],
+  "solution": "Al inicio, la cantidad de alcohol en la mezcla es:\n\n$$20\\% \\text{ de } 10 = 0.20 \\times 10 = 2\\text{ litros}$$\n\nSea $x$ la cantidad de litros de alcohol puro que se agregan. El nuevo volumen de alcohol será $2 + x$ y el nuevo volumen total será $10 + x$. Para que la concentración sea del $40\\% = \\frac{2}{5}$:\n\n$$\\frac{2 + x}{10 + x} = \\frac{2}{5}$$\n\nMultiplicamos en cruz y resolvemos:\n\n$$5(2 + x) = 2(10 + x)$$\n\n$$10 + 5x = 20 + 2x$$\n\n$$3x = 10 \\implies x = \\frac{10}{3}$$\n\nDeben agregarse $\\frac{10}{3}$ litros de alcohol puro.",
+  "hint": "Al añadir alcohol puro aumenta tanto la cantidad de alcohol como el volumen total de la mezcla, mientras que los $8$ litros de agua permanecen constantes.",
+  "check": {
+    "answer": "Rational(10,3)"
+  }
+}

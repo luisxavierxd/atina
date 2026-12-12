@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el sistema de ecuaciones:\n\n$x + y = 8$\n\n$x - y = 2$\n\n¿cuál es el valor de $x$?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$6$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error de variable: corresponde al valor de $y$ (obtenido al restar las ecuaciones: $2y = 6$, $y = 3$), no al de $x$.",
+    "Correcta: al sumar ambas ecuaciones se elimina $y$ y resulta $2x = 10$, por lo que $x = 5$.",
+    "Error de operación: resulta de restar $8 - 2 = 6$ sin considerar los coeficientes de las incógnitas.",
+    "Paso omitido: al sumar las ecuaciones se obtiene $2x = 10$, pero se olvidó dividir entre $2$."
+  ],
+  "solution": "1. Sumamos ambas ecuaciones término a término para eliminar $y$:\n$$(x + y) + (x - y) = 8 + 2$$\n$$2x = 10$$\n2. Dividimos entre $2$:\n$$x = 5$$\n3. Verificación: si $x = 5$, entonces $y = 3$, cumpliéndose $5 + 3 = 8$ y $5 - 3 = 2$.",
+  "hint": "Observa que los coeficientes de $y$ son opuestos; suma directamente las dos ecuaciones.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "10"
+    ]
+  }
+}

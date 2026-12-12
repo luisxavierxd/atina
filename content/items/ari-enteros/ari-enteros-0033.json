@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el máximo común divisor ($\\text{mcd}$) de $24$ y $36$?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$12$",
+    "$72$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $4$ es un divisor común de $24$ y $36$, pero omite el factor primo común $3$.",
+    "Incorrecta: $6$ es un divisor común ($2 \\times 3$), pero omite repetir el factor $2$ que aparece al menos dos veces en ambos números.",
+    "Correcta: $24 = 2^3 \\times 3$ y $36 = 2^2 \\times 3^2$, por lo que el máximo común divisor es $2^2 \\times 3 = 12$.",
+    "Incorrecta: $72$ corresponde al mínimo común múltiplo ($\\text{mcm}$), no al máximo común divisor."
+  ],
+  "solution": "Descomponemos ambos números en factores primos:\n\n- $24 = 2^3 \\times 3$\n- $36 = 2^2 \\times 3^2$\n\nTomamos los factores primos comunes con su menor exponente:\n\n$$\\text{mcd}(24, 36) = 2^2 \\times 3 = 4 \\times 3 = 12$$",
+  "hint": "Factoriza $24$ y $36$ en números primos y multiplica solo los factores comunes con el menor exponente.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "4",
+      "6",
+      "12",
+      "72"
+    ]
+  }
+}

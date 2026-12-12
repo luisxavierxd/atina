@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para preparar $3$ litros de agua de horchata se necesitan $2$ tazas de arroz. Si se mantiene la misma proporción, ¿cuántas tazas de arroz se requieren para preparar $12$ litros?",
+  "options": [
+    "$6$ tazas",
+    "$8$ tazas",
+    "$11$ tazas",
+    "$18$ tazas"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de dividir $12 \\div 2 = 6$, ignorando los $3$ litros de la razón original.",
+    "Correcta: como $12$ litros es $4$ veces $3$ litros, también se necesita $4$ veces la cantidad de arroz, es decir, $2 \\times 4 = 8$ tazas.",
+    "Incorrecta: proviene de aplicar un razonamiento aditivo en lugar de proporcional, sumando la diferencia de litros ($12 - 3 = 9$) a las $2$ tazas ($2 + 9 = 11$).",
+    "Incorrecta: se obtiene al invertir la razón y calcular $\\frac{3 \\times 12}{2} = 18$."
+  ],
+  "solution": "Como la cantidad de arroz y los litros de agua están en proporción directa, planteamos la regla de tres:\n\n$$\\frac{2}{3} = \\frac{x}{12}$$\n\nDespejamos $x$:\n\n$$x = \\frac{2 \\times 12}{3} = \\frac{24}{3} = 8$$\n\nPor lo tanto, se requieren **$8$ tazas** de arroz.",
+  "hint": "Observa cuántas veces caben $3$ litros en $12$ litros y multiplica la cantidad de tazas de arroz por ese mismo factor.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "11",
+      "18"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál de las siguientes expresiones es equivalente a $x^2 - 7x + 12$?",
+  "options": [
+    "$(x - 6)(x - 2)$",
+    "$(x + 3)(x + 4)$",
+    "$(x - 3)(x - 4)$",
+    "$(x - 4)(x + 3)$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Aunque $(-6)(-2) = 12$, su suma es $-8$, por lo que produce $x^2 - 8x + 12$.",
+    "Incorrecta. Con signos positivos se obtiene $x^2 + 7x + 12$, con el signo del término lineal invertido.",
+    "Correcta. Los números $-3$ y $-4$ cumplen que $(-3) + (-4) = -7$ y $(-3)(-4) = 12$, así que $(x - 3)(x - 4) = x^2 - 7x + 12$.",
+    "Incorrecta. Usar signos distintos produce $x^2 - x - 12$, con término independiente negativo."
+  ],
+  "solution": "Buscamos dos números que multiplicados den $+12$ y sumados den $-7$.\n\nComo el producto es positivo y la suma es negativa, ambos números deben ser negativos: $-3$ y $-4$, ya que $(-3)(-4) = 12$ y $-3 + (-4) = -7$.\n\nPor lo tanto:\n$$x^2 - 7x + 12 = (x - 3)(x - 4)$$",
+  "hint": "Busca dos números cuyo producto sea $12$ y cuya suma sea $-7$; fíjate en el signo que deben tener ambos.",
+  "check": {
+    "answer": "(x - 3)*(x - 4)",
+    "options": [
+      "(x - 6)*(x - 2)",
+      "(x + 3)*(x + 4)",
+      "(x - 3)*(x - 4)",
+      "(x - 4)*(x + 3)"
+    ]
+  }
+}

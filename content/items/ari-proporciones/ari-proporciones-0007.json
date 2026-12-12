@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para preparar $6$ litros de agua de horchata se necesitan $150$ gramos de arroz. Si se desean preparar $10$ litros con la misma concentración, ¿cuántos gramos de arroz se necesitan?",
+  "options": [
+    "$90$ gramos",
+    "$154$ gramos",
+    "$250$ gramos",
+    "$600$ gramos"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de aplicar una regla de tres inversa ($\\frac{150 \\times 6}{10} = 90$), pero a mayor cantidad de litros se requiere más arroz.",
+    "Incorrecta. Resulta de sumar la diferencia de litros ($10 - 6 = 4$) a los $150$ gramos ($150 + 4 = 154$), aplicando un razonamiento aditivo en lugar de proporcional.",
+    "Correcta. Cada litro requiere $\\frac{150}{6} = 25$ gramos de arroz, por lo que para $10$ litros se necesitan $25 \\times 10 = 250$ gramos.",
+    "Incorrecta. Resulta de multiplicar los $150$ gramos por la diferencia de litros ($150 \\times 4 = 600$) en lugar de calcular primero la cantidad por litro."
+  ],
+  "solution": "La cantidad de arroz es directamente proporcional a los litros de agua.\n\n1. Calculamos cuántos gramos de arroz se requieren por cada litro:\n$$\\frac{150}{6} = 25\\text{ gramos por litro}$$\n\n2. Multiplicamos por $10$ litros:\n$$25 \\times 10 = 250$$\n\nSe necesitan **$250$ gramos** de arroz.",
+  "hint": "Primero calcula cuántos gramos de arroz corresponden a un solo litro y luego multiplica por $10$.",
+  "check": {
+    "answer": "250",
+    "options": [
+      "90",
+      "154",
+      "250",
+      "600"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "alg-sistemas-0030",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El siguiente sistema de ecuaciones en las variables $x$ y $y$ tiene infinitas soluciones:\n\n$ax + 9 = 6y$\n$9y = 12x + b$\n\n¿Cuál es el valor de $a + b$?",
+  "answer": "43/2",
+  "accept": [
+    "21.5",
+    "86/4"
+  ],
+  "solution": "Primero reescribimos ambas ecuaciones en la misma forma estándar $Ax + By = C$:\n\nPrimera ecuación: $ax - 6y = -9$\nSegunda ecuación: $12x - 9y = -b$\n\nPara que un sistema lineal $2 \\times 2$ tenga infinitas soluciones, ambas ecuaciones deben representar la misma recta; es decir, sus coeficientes correspondientes y sus términos independientes deben ser proporcionales:\n\n$\\frac{a}{12} = \\frac{-6}{-9} = \\frac{-9}{-b}$\n\nSimplificamos la razón conocida:\n\n$\\frac{-6}{-9} = \\frac{2}{3}$\n\nCalculamos $a$:\n\n$\\frac{a}{12} = \\frac{2}{3} \\implies a = \\frac{24}{3} = 8$\n\nCalculamos $b$:\n\n$\\frac{9}{b} = \\frac{2}{3} \\implies 2b = 27 \\implies b = \\frac{27}{2} = 13.5$\n\nFinalmente, sumamos $a$ y $b$:\n\n$a + b = 8 + \\frac{27}{2} = \\frac{16 + 27}{2} = \\frac{43}{2} = 21.5$\n\nComprobación: con $a = 8$ y $b = \\frac{27}{2}$, la primera ecuación $8x + 9 = 6y$ multiplicada por $\\frac{3}{2}$ da $12x + \\frac{27}{2} = 9y$, idéntica a la segunda ecuación.",
+  "hint": "Acomoda ambas ecuaciones en el mismo orden ($Ax + By = C$) y recuerda que para tener infinitas soluciones, todos los coeficientes y constantes deben mantener la misma proporción.",
+  "check": {
+    "answer": "Rational(43,2)"
+  }
+}

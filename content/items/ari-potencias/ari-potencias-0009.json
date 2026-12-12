@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\left(\\frac{8}{27}\\right)^{-\\frac{2}{3}}$?",
+  "options": [
+    "$-\\frac{4}{9}$",
+    "$\\frac{4}{9}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{9}{4}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se interpreta el signo negativo del exponente como signo negativo del resultado sin invertir la fracción, calculando $-\\left(\\frac{8}{27}\\right)^{\\frac{2}{3}} = -\\frac{4}{9}$.",
+    "Incorrecta: se omite el signo negativo del exponente y se calcula únicamente $\\left(\\frac{8}{27}\\right)^{\\frac{2}{3}} = \\frac{4}{9}$.",
+    "Incorrecta: se invierte la fracción y se extrae la raíz cúbica ($\\sqrt[3]{\\frac{27}{8}} = \\frac{3}{2}$), pero se olvida elevar al cuadrado.",
+    "Correcta: el exponente negativo invierte la base a $\\frac{27}{8}$; su raíz cúbica es $\\frac{3}{2}$ y al elevar al cuadrado se obtiene $\\frac{9}{4}$."
+  ],
+  "solution": "Resolvemos la expresión en tres pasos:\n1. Por el exponente negativo, invertimos la fracción base:\n$$\\left(\\frac{8}{27}\\right)^{-\\frac{2}{3}} = \\left(\\frac{27}{8}\\right)^{\\frac{2}{3}}$$\n\n2. El denominador $3$ del exponente indica raíz cúbica:\n$$\\sqrt[3]{\\frac{27}{8}} = \\frac{\\sqrt[3]{27}}{\\sqrt[3]{8}} = \\frac{3}{2}$$\n\n3. El numerador $2$ del exponente indica elevar al cuadrado:\n$$\\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}$$",
+  "hint": "Primero usa el signo negativo del exponente para invertir la fracción; luego recuerda que el denominador del exponente fraccionario indica una raíz y el numerador una potencia.",
+  "check": {
+    "answer": "Rational(9,4)",
+    "options": [
+      "Rational(-4,9)",
+      "Rational(4,9)",
+      "Rational(3,2)",
+      "Rational(9,4)"
+    ]
+  }
+}

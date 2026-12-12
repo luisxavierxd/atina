@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para una función de teatro escolar se vendieron $50$ boletos en total. Cada boleto para adulto costó $60$ pesos y cada boleto para estudiante costó $40$ pesos. Si en total se recaudaron $2\\,400$ pesos, ¿cuántos boletos para adulto se vendieron?",
+  "options": [
+    "$20$",
+    "$24$",
+    "$30$",
+    "$40$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: con $a + e = 50$ y $60a + 40e = 2\\,400$, al sustituir $e = 50 - a$ se obtiene $20a + 2\\,000 = 2\\,400$, de donde $a = 20$.",
+    "Error: dividió la recaudación total entre la suma de ambos precios ($2\\,400 \\div 100 = 24$), lo cual supone erróneamente que se vendió igual cantidad de ambos tipos.",
+    "Error: resolvió correctamente el sistema, pero dio la cantidad de boletos para estudiante ($e = 30$) en lugar de los de adulto.",
+    "Error: dividió la recaudación total únicamente entre el precio del boleto para adulto ($2\\,400 \\div 60 = 40$), ignorando los boletos para estudiante."
+  ],
+  "solution": "Sea $a$ la cantidad de boletos para adulto y $e$ la cantidad de boletos para estudiante. Planteamos el sistema:\n\n$a + e = 50$\n\n$60a + 40e = 2\\,400$\n\nDespejamos $e = 50 - a$ de la primera ecuación y sustituimos en la segunda:\n\n$60a + 40(50 - a) = 2\\,400$\n\n$60a + 2\\,000 - 40a = 2\\,400$\n\n$20a = 400$\n\n$a = 20$\n\nComprobación: $e = 50 - 20 = 30$ boletos para estudiante; $60(20) + 40(30) = 1\\,200 + 1\\,200 = 2\\,400$ pesos.",
+  "hint": "Plantea una ecuación para el total de boletos vendidos y otra para el dinero total recaudado.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "24",
+      "30",
+      "40"
+    ]
+  }
+}

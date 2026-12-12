@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de $\\sqrt{49} + \\sqrt{16}$?",
+  "options": [
+    "$\\sqrt{65}$",
+    "$11$",
+    "$28$",
+    "$65$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: proviene de sumar los radicandos dentro de una sola raíz ($\\sqrt{49 + 16} = \\sqrt{65}$), pero la raíz cuadrada no se distribuye sobre la suma.",
+    "Correcta: se calcula cada raíz cuadrada por separado ($\\sqrt{49} = 7$ y $\\sqrt{16} = 4$) y luego se suman: $7 + 4 = 11$.",
+    "Incorrecta: se obtienen bien las raíces ($7$ y $4$), pero se multiplican ($7 \\cdot 4 = 28$) en lugar de sumarse.",
+    "Incorrecta: resulta de sumar $49 + 16 = 65$ y omitir la operación de raíz cuadrada."
+  ],
+  "solution": "Evaluamos cada raíz cuadrada exacta de manera independiente:\n- $\\sqrt{49} = 7$, porque $7^2 = 49$.\n- $\\sqrt{16} = 4$, porque $4^2 = 16$.\n\nPor último, sumamos ambos valores:\n$$7 + 4 = 11$$",
+  "hint": "Calcula primero cada raíz cuadrada por separado antes de realizar la suma.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "sqrt(65)",
+      "11",
+      "28",
+      "65"
+    ]
+  }
+}

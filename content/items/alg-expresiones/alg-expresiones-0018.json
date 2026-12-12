@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $a$ y $b$ son números reales tales que $a - b = 5$ y $ab = 8$, ¿cuál es el valor de $a^2 + b^2$?",
+  "options": [
+    "$9$",
+    "$33$",
+    "$41$",
+    "$57$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se restó $2ab$ en lugar de sumarlo al despejar: $25 - 16 = 9$.",
+    "Incorrecta. Se sumó únicamente $ab$ en lugar de $2ab$: $25 + 8 = 33$.",
+    "Correcta. Como $(a - b)^2 = a^2 - 2ab + b^2$, se tiene $a^2 + b^2 = (a - b)^2 + 2ab = 5^2 + 2(8) = 25 + 16 = 41$.",
+    "Incorrecta. Se sumó $4ab$ ($25 + 32 = 57$), lo cual corresponde al valor de $(a + b)^2$ y no de $a^2 + b^2$."
+  ],
+  "solution": "Elevamos al cuadrado la igualdad $a - b = 5$:\n\n$$(a - b)^2 = 5^2$$\n$$a^2 - 2ab + b^2 = 25$$\n\nDespejamos $a^2 + b^2$ y sustituimos $ab = 8$:\n\n$$a^2 + b^2 = 25 + 2ab = 25 + 2(8) = 25 + 16 = 41$$",
+  "hint": "No hace falta hallar $a$ y $b$ por separado; eleva al cuadrado la expresión $a - b$ y relaciona el resultado con $ab$.",
+  "check": {
+    "answer": "41",
+    "options": [
+      "9",
+      "33",
+      "41",
+      "57"
+    ]
+  }
+}

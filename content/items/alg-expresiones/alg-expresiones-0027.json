@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de herrería en Guadalajara se corta una placa metálica cuadrada de lado $(2x + 3)$ cm. Para formar un marco, se recorta en su interior un cuadrado concéntrico de lado $(2x - 1)$ cm, con $x > \\frac{1}{2}$. ¿Qué expresión representa el área de metal que queda en el marco, en centímetros cuadrados?",
+  "options": [
+    "$16$",
+    "$8x + 8$",
+    "$8x + 10$",
+    "$16x + 8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se restan primero los lados $[(2x + 3) - (2x - 1)] = 4$ y luego se eleva al cuadrado ($4^2 = 16$), en lugar de restar las áreas.",
+    "Incorrecta. Al restar $(4x^2 - 4x + 1)$ se mantiene $-4x$ sin cambiarle el signo, obteniendo $12x - 4x + 9 - 1 = 8x + 8$.",
+    "Incorrecta. Al quitar el paréntesis de $-(4x^2 - 4x + 1)$ se cambia únicamente el signo de $4x^2$, dejando $-4x + 1$ intacto.",
+    "Correcta. El área del marco es $(2x + 3)^2 - (2x - 1)^2 = (4x^2 + 12x + 9) - (4x^2 - 4x + 1) = 16x + 8$."
+  ],
+  "solution": "El área del marco es la diferencia entre el área del cuadrado exterior y el área del cuadrado interior:\n\n$$A = (2x + 3)^2 - (2x - 1)^2$$\n\n**Método 1 (desarrollando cuadrados):**\n1. $(2x + 3)^2 = 4x^2 + 12x + 9$.\n2. $(2x - 1)^2 = 4x^2 - 4x + 1$.\n3. Restamos:\n$$A = 4x^2 + 12x + 9 - 4x^2 + 4x - 1 = 16x + 8$$\n\n**Método 2 (diferencia de cuadrados):**\n$$A = [(2x + 3) - (2x - 1)][(2x + 3) + (2x - 1)] = (4)(4x + 2) = 16x + 8$$",
+  "hint": "Plantea el área restante como el cuadrado del lado mayor menos el cuadrado del lado menor, y desarrolla o factoriza esa diferencia de cuadrados.",
+  "check": {
+    "answer": "16*x + 8",
+    "options": [
+      "16",
+      "8*x + 8",
+      "8*x + 10",
+      "16*x + 8"
+    ]
+  }
+}

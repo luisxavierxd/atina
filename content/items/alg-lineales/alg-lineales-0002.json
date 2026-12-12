@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0002",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $\\frac{n}{4} = 3$, ¿cuál es el valor de $n$?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Para despejar $n$, multiplicamos ambos lados de la ecuación por $4$:\n\n$$4 \\cdot \\frac{n}{4} = 3 \\cdot 4$$\n\n$$n = 12$$\n\nComprobación: $\\frac{12}{4} = 3$.",
+  "hint": "Como $n$ está dividida entre $4$, multiplica ambos lados de la ecuación por $4$.",
+  "check": {
+    "answer": "12"
+  }
+}

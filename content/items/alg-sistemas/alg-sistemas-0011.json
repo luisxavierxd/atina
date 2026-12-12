@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$x = 3$\n\n$2x + y = 14$\n\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$11$",
+    "$20$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error: dividió solo $2x$ y $14$ entre $2$ sin dividir $y$, obteniendo $x + y = 7$ y luego $y = 7 - 3 = 4$.",
+    "Correcta: al sustituir $x = 3$ en la segunda ecuación se obtiene $2(3) + y = 14$, es decir, $6 + y = 14$, de donde $y = 8$.",
+    "Error: sustituyó $x = 3$ pero olvidó multiplicarlo por $2$, calculando $3 + y = 14$, lo que da $y = 11$.",
+    "Error: sustituyó correctamente para llegar a $6 + y = 14$, pero sumó $6$ en lugar de restarlo ($14 + 6 = 20$)."
+  ],
+  "solution": "Sustituimos $x = 3$ en la segunda ecuación:\n\n$2(3) + y = 14$\n\n$6 + y = 14$\n\nRestamos $6$ en ambos lados:\n\n$y = 14 - 6 = 8$\n\nComprobación: $2(3) + 8 = 6 + 8 = 14$.",
+  "hint": "Reemplaza el valor conocido de $x$ directamente en la segunda ecuación y despeja $y$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "4",
+      "8",
+      "11",
+      "20"
+    ]
+  }
+}

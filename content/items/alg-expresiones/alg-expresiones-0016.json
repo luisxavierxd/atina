@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de simplificar la expresión $(x + 4)^2 - (x - 2)(x + 2)$?",
+  "options": [
+    "$8x + 20$",
+    "$8x + 12$",
+    "$4x + 20$",
+    "$20$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Se obtiene $(x^2 + 8x + 16) - (x^2 - 4) = x^2 + 8x + 16 - x^2 + 4 = 8x + 20$.",
+    "Incorrecta. No se aplicó el signo negativo al $-4$ al quitar el paréntesis, calculando $16 - 4 = 12$.",
+    "Incorrecta. Se omitió multiplicar por $2$ el término central de $(x + 4)^2$, escribiendo $4x$ en lugar de $8x$.",
+    "Incorrecta. Se desarrolló $(x + 4)^2$ como $x^2 + 16$ sin el término lineal, dejando solo $16 + 4 = 20$."
+  ],
+  "solution": "1. Desarrollamos el cuadrado del binomio:\n$$(x + 4)^2 = x^2 + 8x + 16$$\n\n2. Desarrollamos el producto de binomios conjugados:\n$$(x - 2)(x + 2) = x^2 - 4$$\n\n3. Restamos la segunda expresión de la primera, cuidando el cambio de signos:\n$$(x^2 + 8x + 16) - (x^2 - 4) = x^2 + 8x + 16 - x^2 + 4 = 8x + 20$$",
+  "hint": "Desarrolla cada producto notable por separado entre paréntesis y recuerda que el signo menos afecta a todos los términos del segundo desarrollo.",
+  "check": {
+    "answer": "8*x + 20",
+    "options": [
+      "8*x + 20",
+      "8*x + 12",
+      "4*x + 20",
+      "20"
+    ]
+  }
+}

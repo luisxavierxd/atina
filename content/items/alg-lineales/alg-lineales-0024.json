@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para comprar una bicicleta, Mateo ahorró la misma cantidad cada semana durante $4$ semanas. Después gastó $120$ pesos en un casco y le quedaron $680$ pesos. ¿Cuántos pesos ahorró cada semana?",
+  "options": [
+    "$140$",
+    "$170$",
+    "$200$",
+    "$800$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de restar $120$ a $680$ en lugar de sumarlo ($560 / 4 = 140$).",
+    "Incorrecta. Resulta de dividir $680$ entre $4$ ($170$) sin considerar los $120$ pesos que gastó en el casco.",
+    "Correcta. De $4x - 120 = 680$ se obtiene $4x = 800$, por lo que $x = 200$ pesos por semana.",
+    "Incorrecta. Corresponde al total ahorrado en las $4$ semanas ($680 + 120 = 800$), pero faltó dividir entre $4$."
+  ],
+  "solution": "Sea $x$ la cantidad en pesos que Mateo ahorró cada semana. En $4$ semanas juntó $4x$, y al restar el costo del casco quedan $680$:\n\n$$4x - 120 = 680$$\n\nSumamos $120$ en ambos lados:\n\n$$4x = 680 + 120 = 800$$\n\nDividimos entre $4$:\n\n$$x = \\frac{800}{4} = 200$$\n\nMateo ahorró $200$ pesos cada semana.",
+  "hint": "Calcula primero cuánto dinero tenía Mateo antes de comprar el casco y después reparte ese total entre las $4$ semanas.",
+  "check": {
+    "answer": "200",
+    "options": [
+      "140",
+      "170",
+      "200",
+      "800"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0028",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\left(\\frac{8}{27}\\right)^{-\\frac{2}{3}}$?",
+  "options": [
+    "$-\\frac{4}{9}$",
+    "$\\frac{4}{9}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{9}{4}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este resultado proviene de interpretar el signo negativo del exponente como un signo menos delante de la fracción sin invertirla: $-\\left(\\frac{8}{27}\\right)^{\\frac{2}{3}} = -\\frac{4}{9}$.",
+    "Incorrecta. Este valor corresponde a evaluar $\\left(\\frac{8}{27}\\right)^{\\frac{2}{3}} = \\frac{4}{9}$ ignorando el signo negativo del exponente.",
+    "Incorrecta. Aquí se invirtió la fracción y se calculó la raíz cúbica ($\\sqrt[3]{\\frac{27}{8}} = \\frac{3}{2}$), pero se omitió elevar el resultado al cuadrado.",
+    "Correcta. El exponente negativo invierte la base a $\\frac{27}{8}$, luego la raíz cúbica da $\\frac{3}{2}$ y al elevar al cuadrado se obtiene $\\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}$."
+  ],
+  "solution": "Evaluamos la potencia en tres pasos:\n1. Aplicamos el exponente negativo invirtiendo la fracción:\n$\\left(\\frac{8}{27}\\right)^{-\\frac{2}{3}} = \\left(\\frac{27}{8}\\right)^{\\frac{2}{3}}$\n2. Aplicamos el denominador del exponente (raíz cúbica):\n$\\sqrt[3]{\\frac{27}{8}} = \\frac{\\sqrt[3]{27}}{\\sqrt[3]{8}} = \\frac{3}{2}$\n3. Aplicamos el numerador del exponente (elevar al cuadrado):\n$\\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}$.",
+  "hint": "Primero usa el signo negativo del exponente para invertir la fracción; después aplica la raíz cúbica (denominador $3$) y finalmente eleva al cuadrado (numerador $2$).",
+  "check": {
+    "answer": "Rational(9,4)",
+    "options": [
+      "Rational(-4,9)",
+      "Rational(4,9)",
+      "Rational(3,2)",
+      "Rational(9,4)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una mochila escolar tiene un precio regular de $480$ pesos. Por inicio de clases se aplica un descuento del $15\\%$. ¿Cuánto se paga por la mochila con el descuento?",
+  "options": [
+    "$72$ pesos",
+    "$408$ pesos",
+    "$465$ pesos",
+    "$552$ pesos"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. $72$ pesos es únicamente el monto del descuento ($15\\%$ de $480$), pero falta restarlo del precio original.",
+    "Correcta. El $15\\%$ de $480$ es $72$ pesos y, al restarlo del precio regular, se obtiene $480 - 72 = 408$ pesos.",
+    "Incorrecta. Surge de restar $15$ pesos directamente ($480 - 15 = 465$) en lugar de calcular el $15\\%$.",
+    "Incorrecta. Resulta de sumar el descuento ($480 + 72 = 552$) como si fuera un aumento de precio."
+  ],
+  "solution": "Calculamos el $15\\%$ de $480$ pesos descomponiendo $15\\% = 10\\% + 5\\%$:\n- $10\\%$ de $480 = 48$ pesos.\n- $5\\%$ de $480 = 24$ pesos.\n- Descuento total: $48 + 24 = 72$ pesos.\n\nRestamos el descuento al precio original:\n$$480 - 72 = 408\\text{ pesos}$$\nPor la mochila se pagan **$408$ pesos**.",
+  "hint": "Calcula primero el $10\\%$ y el $5\\%$ de $480$ para hallar el descuento, y luego réstalo al precio regular.",
+  "check": {
+    "answer": "408",
+    "options": [
+      "72",
+      "408",
+      "465",
+      "552"
+    ]
+  }
+}

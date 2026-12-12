@@ -1,0 +1,28 @@
+{
+  "id": "ari-potencias-0015",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $4^{-1} + 2^0$?",
+  "answer": "5/4",
+  "accept": [
+    "1.25",
+    "10/8"
+  ],
+  "solution": "Aplicamos las leyes de exponentes negativo y cero:\n\n1. Un exponente negativo indica el recíproco de la base: $4^{-1} = \\frac{1}{4}$.\n2. Todo número distinto de cero elevado a la potencia $0$ es igual a $1$: $2^0 = 1$.\n\nSumamos ambos términos:\n\n$$\\frac{1}{4} + 1 = \\frac{1}{4} + \\frac{4}{4} = \\frac{5}{4}$$\n\nTambién se puede expresar en forma decimal como $1.25$.",
+  "hint": "Recuerda que $a^{-1} = \\frac{1}{a}$ y que cualquier base distinta de cero elevada a la potencia $0$ equivale a $1$.",
+  "check": {
+    "answer": "Rational(5,4)"
+  }
+}

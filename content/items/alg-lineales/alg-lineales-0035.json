@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la solución de la ecuación $5x + 10 = 3x + 2$?",
+  "options": [
+    "$-4$",
+    "$-1$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al agrupar términos semejantes se obtiene $5x - 3x = 2 - 10$, es decir, $2x = -8$, de donde $x = -4$.",
+    "Incorrecta: se sumó $3x$ en lugar de restarlo en el lado izquierdo, obteniendo $8x = -8$ y $x = -1$.",
+    "Incorrecta: se cometió un error de signo al calcular $2 - 10$ como $8$, lo que llevó a $2x = 8$ y $x = 4$.",
+    "Incorrecta: se sumó $10$ a $2$ en lugar de restarlo, obteniendo $2x = 12$ y $x = 6$."
+  ],
+  "solution": "1. Restamos $3x$ en ambos lados para agrupar las incógnitas:\n\n$$5x - 3x + 10 = 2$$\n\n$$2x + 10 = 2$$\n\n2. Restamos $10$ en ambos lados:\n\n$$2x = 2 - 10$$\n\n$$2x = -8$$\n\n3. Dividimos entre $2$:\n\n$$x = \\frac{-8}{2} = -4$$\n\nComprobación: $5(-4) + 10 = -10$ y $3(-4) + 2 = -10$.",
+  "hint": "Agrupa los términos con $x$ en un lado de la igualdad y los términos constantes en el otro, cuidando los signos al restar.",
+  "check": {
+    "answer": "-4",
+    "options": [
+      "-4",
+      "-1",
+      "4",
+      "6"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un estante en una tienda de abarrotes soporta como máximo $28$ kg. Si ya tiene un recipiente que pesa $5$ kg y se quieren acomodar cajas de $3$ kg cada una, ¿cuál es el número máximo de cajas que se pueden colocar en el estante?",
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$11$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. De $5 + 3x \\le 28$ se obtiene $x \\le \\frac{23}{3} \\approx 7.67$; como el número de cajas debe ser entero y no exceder el límite, el máximo es $7$.",
+    "Incorrecta. Resulta de redondear $7.67$ al entero más cercano ($8$), pero con $8$ cajas el peso total sería $5 + 24 = 29$ kg, que supera el máximo de $28$ kg.",
+    "Incorrecta. Resulta de dividir $28$ entre $3$ ($9.33 \\to 9$) olvidando restar los $5$ kg del recipiente.",
+    "Incorrecta. Resulta de sumar los $5$ kg en lugar de restarlos: $(28 + 5) / 3 = 11$."
+  ],
+  "solution": "Sea $x$ el número de cajas de $3$ kg. El peso total no debe superar $28$ kg:\n\n$$5 + 3x \\le 28$$\n\nRestamos $5$ en ambos lados:\n\n$$3x \\le 23$$\n\nDividimos entre $3$:\n\n$$x \\le \\frac{23}{3} = 7.\\overline{6}$$\n\nComo $x$ debe ser un número entero de cajas, el mayor entero menor o igual que $7.\\overline{6}$ es $7$. Con $7$ cajas el peso es $5 + 3(7) = 26$ kg $\\le 28$ kg.",
+  "hint": "Plantea una inecuación con el peso total menor o igual que $28$ kg y verifica que el número entero elegido no sobrepase el límite.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "11"
+    ]
+  }
+}

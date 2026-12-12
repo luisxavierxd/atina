@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de simplificar $\\sqrt{48} + \\sqrt{27} - \\sqrt{75}$?",
+  "options": [
+    "$0$",
+    "$2\\sqrt{3}$",
+    "$6$",
+    "$12\\sqrt{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: proviene de sumar y restar los radicandos directamente bajo una sola raíz ($\\sqrt{48 + 27 - 75} = \\sqrt{0} = 0$).",
+    "Correcta: al simplificar cada radical se obtiene $4\\sqrt{3} + 3\\sqrt{3} - 5\\sqrt{3} = (4 + 3 - 5)\\sqrt{3} = 2\\sqrt{3}$.",
+    "Incorrecta: se obtiene $2\\sqrt{3}$, pero al final se quita la raíz y se multiplica $2 \\cdot 3 = 6$.",
+    "Incorrecta: error de signo al sumar los tres coeficientes ($4 + 3 + 5 = 12$) en lugar de restar $5$."
+  ],
+  "solution": "Simplificamos cada radical extrayendo el mayor cuadrado perfecto de cada radicando:\n- $\\sqrt{48} = \\sqrt{16 \\cdot 3} = 4\\sqrt{3}$\n- $\\sqrt{27} = \\sqrt{9 \\cdot 3} = 3\\sqrt{3}$\n- $\\sqrt{75} = \\sqrt{25 \\cdot 3} = 5\\sqrt{3}$\n\nAhora combinamos los radicales semejantes:\n$$4\\sqrt{3} + 3\\sqrt{3} - 5\\sqrt{3} = (4 + 3 - 5)\\sqrt{3} = 2\\sqrt{3}$$",
+  "hint": "No puedes sumar ni restar directamente los números dentro de las raíces; primero factoriza cada radicando como un cuadrado perfecto multiplicado por $3$.",
+  "check": {
+    "answer": "2*sqrt(3)",
+    "options": [
+      "0",
+      "2*sqrt(3)",
+      "6",
+      "12*sqrt(3)"
+    ]
+  }
+}

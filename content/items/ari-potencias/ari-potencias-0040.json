@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $a > 0$ y $a^{\\frac{1}{2}} - a^{-\\frac{1}{2}} = 3$, ¿cuál es el valor de $a + a^{-1}$?",
+  "options": [
+    "$6$",
+    "$7$",
+    "$9$",
+    "$11$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Proviene de multiplicar $3$ por $2$ ($3 \\times 2 = 6$) en lugar de elevar al cuadrado ambos lados de la ecuación.",
+    "Incorrecta. Surge de cometer un error de signo al despejar y restar $2$ a $9$ en lugar de sumarlo ($9 - 2 = 7$).",
+    "Incorrecta. Resulta de elevar al cuadrado término a término sin incluir el doble producto, olvidando el término $-2a^{\\frac{1}{2}}a^{-\\frac{1}{2}} = -2$.",
+    "Correcta. Al elevar ambos lados al cuadrado se obtiene $a - 2a^0 + a^{-1} = 9$; como $a > 0$, $a^0 = 1$, por lo que $a + a^{-1} = 9 + 2 = 11$."
+  ],
+  "solution": "1. Elevamos al cuadrado ambos lados de la igualdad $a^{\\frac{1}{2}} - a^{-\\frac{1}{2}} = 3$:\n\n$$\\left(a^{\\frac{1}{2}} - a^{-\\frac{1}{2}}\\right)^2 = 3^2$$\n\n2. Desarrollamos el binomio al cuadrado $(u - v)^2 = u^2 - 2uv + v^2$:\n\n$$\\left(a^{\\frac{1}{2}}\\right)^2 - 2\\left(a^{\\frac{1}{2}}\\right)\\left(a^{-\\frac{1}{2}}\\right) + \\left(a^{-\\frac{1}{2}}\\right)^2 = 9$$\n\n3. Aplicamos leyes de exponentes. Como $a > 0$, se cumple que $a^{\\frac{1}{2}} \\cdot a^{-\\frac{1}{2}} = a^{\\frac{1}{2} - \\frac{1}{2}} = a^0 = 1$:\n\n$$a - 2(1) + a^{-1} = 9$$\n\n4. Sumamos $2$ en ambos lados para despejar $a + a^{-1}$:\n\n$$a + a^{-1} = 9 + 2 = 11$$",
+  "hint": "No intentes despejar $a$ directamente; eleva al cuadrado ambos lados de la ecuación y simplifica el doble producto usando las leyes de exponentes.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "11"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0009",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuántos números enteros $x$ satisfacen la inecuación $2x - 9 \\le 11 - 2x < x + 23$?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Separamos la inecuación compuesta en dos inecuaciones lineales que deben cumplirse al mismo tiempo:\n\n1. Primera desigualdad:\n$$2x - 9 \\le 11 - 2x$$\n$$4x \\le 20$$\n$$x \\le 5$$\n\n2. Segunda desigualdad:\n$$11 - 2x < x + 23$$\n$$-12 < 3x$$\n$$-4 < x$$\n\nAl combinar ambas condiciones obtenemos:\n\n$$-4 < x \\le 5$$\n\nLos números enteros en este intervalo son $-3, -2, -1, 0, 1, 2, 3, 4$ y $5$. En total hay $9$ números enteros.",
+  "hint": "Divide la expresión en dos inecuaciones separadas, resuelve cada una y cuenta con cuidado los enteros que cumplen ambas condiciones, incluyendo el cero.",
+  "check": {
+    "answer": "9"
+  }
+}

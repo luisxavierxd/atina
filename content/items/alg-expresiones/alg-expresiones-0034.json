@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0034",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Al factorizar el trinomio $x^2 + 13x + 36$, se obtiene el producto $(x + p)(x + q)$, donde $p > q$. ¿Cuál es el valor de $p$?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Para factorizar $x^2 + 13x + 36$ como $(x + p)(x + q)$, se buscan dos números positivos $p$ y $q$ tales que:\n\n$$p + q = 13 \\quad \\text{y} \\quad pq = 36$$\n\nProbando los pares de divisores positivos de $36$: $(1, 36)$, $(2, 18)$, $(3, 12)$, $(4, 9)$ y $(6, 6)$, el único par cuya suma es $13$ es $9$ y $4$.\n\nAsí, $x^2 + 13x + 36 = (x + 9)(x + 4)$. Como $p > q$, se concluye que $p = 9$.",
+  "hint": "Busca dos números enteros positivos que multiplicados den $36$ y sumados den $13$; luego elige el mayor.",
+  "check": {
+    "answer": "9"
+  }
+}

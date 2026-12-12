@@ -1,0 +1,31 @@
+{
+  "id": "alg-lineales-0006",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $3(x - 2) = x + 3$, ¿cuál es el valor de $x$?",
+  "answer": "9/2",
+  "accept": [
+    "4.5",
+    "4.50",
+    "18/4",
+    "27/6",
+    "36/8"
+  ],
+  "solution": "Aplicamos la propiedad distributiva en el lado izquierdo:\n\n$$3x - 6 = x + 3$$\n\nRestamos $x$ y sumamos $6$ en ambos lados para agrupar términos semejantes:\n\n$$3x - x = 3 + 6$$\n\n$$2x = 9$$\n\nDividimos entre $2$:\n\n$$x = \\frac{9}{2} = 4.5$$\n\nComprobación: $3(4.5 - 2) = 3(2.5) = 7.5$ y $4.5 + 3 = 7.5$.",
+  "hint": "Multiplica $3$ por cada término dentro del paréntesis antes de reunir los términos con $x$ en un mismo lado.",
+  "check": {
+    "answer": "Rational(9,2)"
+  }
+}

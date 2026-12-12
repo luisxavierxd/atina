@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado simplificado de $\\sqrt{50} + \\sqrt{18}$?",
+  "options": [
+    "$\\sqrt{68}$",
+    "$8\\sqrt{2}$",
+    "$16$",
+    "$15\\sqrt{2}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Proviene de sumar directamente los radicandos ($50 + 18 = 68$), pero en general $\\sqrt{a} + \\sqrt{b} \\neq \\sqrt{a+b}$.",
+    "Correcta. Al simplificar cada radical se obtiene $\\sqrt{50} = 5\\sqrt{2}$ y $\\sqrt{18} = 3\\sqrt{2}$; al sumar radicales semejantes resulta $(5 + 3)\\sqrt{2} = 8\\sqrt{2}$.",
+    "Incorrecta. Aunque se simplifican bien los radicales a $5\\sqrt{2} + 3\\sqrt{2}$, se suman también los radicandos y se calcula $8\\sqrt{4} = 16$.",
+    "Incorrecta. Resulta de simplificar a $5\\sqrt{2} + 3\\sqrt{2}$ y después multiplicar los coeficientes ($5 \\times 3 = 15$) en lugar de sumarlos."
+  ],
+  "solution": "1. Factorizamos cada radicando buscando el mayor cuadrado perfecto posible:\n\n$$\\sqrt{50} = \\sqrt{25 \\times 2} = \\sqrt{25}\\,\\sqrt{2} = 5\\sqrt{2}$$\n\n$$\\sqrt{18} = \\sqrt{9 \\times 2} = \\sqrt{9}\\,\\sqrt{2} = 3\\sqrt{2}$$\n\n2. Sumamos los radicales semejantes sumando únicamente sus coeficientes:\n\n$$5\\sqrt{2} + 3\\sqrt{2} = (5 + 3)\\sqrt{2} = 8\\sqrt{2}$$",
+  "hint": "Factoriza $50$ y $18$ como el producto de un cuadrado perfecto por $2$ para poder sumar radicales semejantes.",
+  "check": {
+    "answer": "8*sqrt(2)",
+    "options": [
+      "sqrt(68)",
+      "8*sqrt(2)",
+      "16",
+      "15*sqrt(2)"
+    ]
+  }
+}

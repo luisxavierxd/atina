@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál de las siguientes desigualdades representa la solución de la inecuación $4x < 28$?",
+  "options": [
+    "$x < 7$",
+    "$x > 7$",
+    "$x < 24$",
+    "$x < 32$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al dividir ambos lados entre $4$ (un número positivo), el sentido de la desigualdad se conserva y resulta $x < 7$.",
+    "Incorrecta: se dividió correctamente entre $4$, pero se invirtió el signo de la desigualdad sin necesidad, ya que $4$ es positivo.",
+    "Incorrecta: se restó $4$ a $28$ ($28 - 4 = 24$) en lugar de dividir entre $4$.",
+    "Incorrecta: se sumó $4$ a $28$ ($28 + 4 = 32$) en lugar de dividir entre $4$."
+  ],
+  "solution": "Dividimos ambos lados de la inecuación entre $4$. Como $4$ es un número positivo, el sentido de la desigualdad no cambia:\n\n$$\\frac{4x}{4} < \\frac{28}{4}$$\n\n$$x < 7$$",
+  "hint": "Despeja $x$ dividiendo entre $4$ y recuerda cuándo cambia o se mantiene el sentido de una desigualdad.",
+  "check": {
+    "answer": "x < 7",
+    "options": [
+      "x < 7",
+      "x > 7",
+      "x < 24",
+      "x < 32"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0032",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Al desarrollar y simplificar la expresión $4(2x + 3) - 3x$, se obtiene una expresión de la forma $mx + n$. ¿Cuál es el valor de $m$?",
+  "answer": "5",
+  "accept": [],
+  "solution": "Primero se aplica la propiedad distributiva para eliminar el paréntesis:\n\n$$4(2x + 3) - 3x = 8x + 12 - 3x$$\n\nDespués se reducen los términos semejantes en $x$:\n\n$$(8x - 3x) + 12 = 5x + 12$$\n\nAl comparar $5x + 12$ con $mx + n$, el valor de $m$ es $5$.",
+  "hint": "Multiplica primero el $4$ por cada término dentro del paréntesis y luego agrupa los términos que contienen $x$.",
+  "check": {
+    "answer": "5"
+  }
+}

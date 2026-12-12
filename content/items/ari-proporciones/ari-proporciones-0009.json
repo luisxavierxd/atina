@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un equipo de $4$ pintores tarda $12$ horas en pintar la fachada de una escuela. Si se integran $2$ pintores más y todos trabajan al mismo ritmo, ¿cuántas horas tardarán en pintar la misma fachada?",
+  "options": [
+    "$6$ horas",
+    "$8$ horas",
+    "$18$ horas",
+    "$24$ horas"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de dividir las $12$ horas entre los $2$ pintores que se integran ($12 \\div 2 = 6$), sin considerar el tamaño total del equipo.",
+    "Correcta. El equipo tendrá $4 + 2 = 6$ pintores; como el trabajo total es de $4 \\times 12 = 48$ horas-pintor, con $6$ pintores tardarán $\\frac{48}{6} = 8$ horas.",
+    "Incorrecta. Resulta de aplicar una regla de tres directa ($\\frac{12 \\times 6}{4} = 18$) en lugar de inversa, lo cual indicaría más tiempo al haber más pintores.",
+    "Incorrecta. Resulta de usar únicamente a los $2$ pintores adicionales en la regla de tres inversa ($\\frac{4 \\times 12}{2} = 24$) en lugar del total de $6$ pintores."
+  ],
+  "solution": "A mayor número de pintores, menor es el tiempo necesario, por lo que es una relación inversamente proporcional.\n\n1. Determinamos el nuevo número de pintores:\n$$4 + 2 = 6\\text{ pintores}$$\n\n2. Aplicamos la proporcionalidad inversa ($p_1 t_1 = p_2 t_2$):\n$$4 \\times 12 = 6 \\times t$$\n$$48 = 6t \\Rightarrow t = \\frac{48}{6} = 8$$\n\nTardarán **$8$ horas**.",
+  "hint": "Primero suma los pintores que se integran para saber cuántos trabajan en total y recuerda que a más pintores, menos horas.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "18",
+      "24"
+    ]
+  }
+}

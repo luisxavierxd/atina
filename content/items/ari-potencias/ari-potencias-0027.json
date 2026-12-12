@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de simplificar $\\sqrt{27} + \\sqrt{12} - \\sqrt{3}$?",
+  "options": [
+    "$6$",
+    "$4\\sqrt{3}$",
+    "$5\\sqrt{3}$",
+    "$6\\sqrt{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este error clásico ocurre al sumar y restar los radicandos dentro de una sola raíz: $\\sqrt{27 + 12 - 3} = \\sqrt{36} = 6$, operación que no es válida.",
+    "Correcta. Al simplificar cada radical se obtiene $3\\sqrt{3} + 2\\sqrt{3} - 1\\sqrt{3} = (3 + 2 - 1)\\sqrt{3} = 4\\sqrt{3}$.",
+    "Incorrecta. Este resultado surge al olvidar restar el último término $\\sqrt{3}$ (cuyo coeficiente implícito es $1$), sumando solo $3\\sqrt{3} + 2\\sqrt{3} = 5\\sqrt{3}$.",
+    "Incorrecta. Este valor se obtiene al sumar todos los coeficientes ($3 + 2 + 1 = 6$) en lugar de restar el último término."
+  ],
+  "solution": "Simplificamos cada radical para expresarlos con el mismo radicando:\n1. $\\sqrt{27} = \\sqrt{9 \\cdot 3} = 3\\sqrt{3}$\n2. $\\sqrt{12} = \\sqrt{4 \\cdot 3} = 2\\sqrt{3}$\n3. $\\sqrt{3} = 1\\sqrt{3}$\n\nAhora combinamos los términos semejantes:\n$3\\sqrt{3} + 2\\sqrt{3} - 1\\sqrt{3} = (3 + 2 - 1)\\sqrt{3} = 4\\sqrt{3}$.",
+  "hint": "Antes de sumar o restar, simplifica $\\sqrt{27}$ y $\\sqrt{12}$ para expresar todos los términos como múltiplos de $\\sqrt{3}$.",
+  "check": {
+    "answer": "4*sqrt(3)",
+    "options": [
+      "6",
+      "4*sqrt(3)",
+      "5*sqrt(3)",
+      "6*sqrt(3)"
+    ]
+  }
+}

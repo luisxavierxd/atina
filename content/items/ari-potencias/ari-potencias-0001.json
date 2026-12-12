@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $2^3 + 3^2$?",
+  "options": [
+    "$12$",
+    "$14$",
+    "$17$",
+    "$25$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de multiplicar cada base por su exponente ($2 \\cdot 3 + 3 \\cdot 2 = 6 + 6 = 12$).",
+    "Incorrecta: se calcula bien $2^3 = 8$, pero se evalúa $3^2$ como $3 \\cdot 2 = 6$, obteniendo $8 + 6 = 14$.",
+    "Correcta: $2^3 = 2 \\cdot 2 \\cdot 2 = 8$ y $3^2 = 3 \\cdot 3 = 9$, por lo que $8 + 9 = 17$.",
+    "Incorrecta: resulta de sumar primero las bases y elevar al cuadrado, es decir, $(2 + 3)^2 = 5^2 = 25$."
+  ],
+  "solution": "Calculamos cada potencia por separado:\n- $2^3 = 2 \\cdot 2 \\cdot 2 = 8$\n- $3^2 = 3 \\cdot 3 = 9$\n\nSumamos los resultados:\n$$8 + 9 = 17$$",
+  "hint": "Recuerda que el exponente indica cuántas veces se multiplica la base por sí misma, no que debas multiplicar la base por el exponente.",
+  "check": {
+    "answer": "17",
+    "options": [
+      "12",
+      "14",
+      "17",
+      "25"
+    ]
+  }
+}

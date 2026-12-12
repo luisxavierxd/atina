@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0028",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para $x \\neq 3$ y $x \\neq -3$, ¿cuál expresión es equivalente a $\\frac{2x^2 - 7x + 3}{9 - x^2}$?",
+  "options": [
+    "$\\frac{2x - 1}{x + 3}$",
+    "$\\frac{-2x - 1}{x + 3}$",
+    "$\\frac{1 - 2x}{x + 3}$",
+    "$\\frac{1 - 2x}{3 - x}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se cancelan $(x - 3)$ y $(3 - x)$ como si fueran iguales, omitiendo que son factores opuestos cuyo cociente es $-1$.",
+    "Incorrecta. Se identifica correctamente el signo negativo al simplificar, pero al aplicarlo a $(2x - 1)$ solo se cambia el signo de $2x$ y se deja $-1$.",
+    "Correcta. Al factorizar se tiene $\\frac{(2x - 1)(x - 3)}{(3 - x)(3 + x)} = \\frac{-(2x - 1)}{x + 3} = \\frac{1 - 2x}{x + 3}$.",
+    "Incorrecta. Se factoriza erróneamente $9 - x^2$ como $(3 - x)^2$ en lugar de una diferencia de cuadrados $(3 - x)(3 + x)$."
+  ],
+  "solution": "Factorizamos el numerador y el denominador:\n\n1. **Numerador:** Buscamos dos números que multiplicados den $2 \\cdot 3 = 6$ y sumados den $-7$; son $-6$ y $-1$:\n$$2x^2 - 7x + 3 = 2x^2 - 6x - x + 3 = 2x(x - 3) - 1(x - 3) = (2x - 1)(x - 3)$$\n2. **Denominador (diferencia de cuadrados):**\n$$9 - x^2 = (3 - x)(3 + x) = -(x - 3)(x + 3)$$\n3. **Simplificación** (como $x \\neq 3$, podemos cancelar $x - 3$):\n$$\\frac{(2x - 1)(x - 3)}{-(x - 3)(x + 3)} = -\\frac{2x - 1}{x + 3} = \\frac{1 - 2x}{x + 3}$$",
+  "hint": "Factoriza el trinomio del numerador y la diferencia de cuadrados del denominador; observa que $3 - x = -(x - 3)$.",
+  "check": {
+    "answer": "(1 - 2*x)/(x + 3)",
+    "options": [
+      "(2*x - 1)/(x + 3)",
+      "(-2*x - 1)/(x + 3)",
+      "(1 - 2*x)/(x + 3)",
+      "(1 - 2*x)/(3 - x)"
+    ]
+  }
+}

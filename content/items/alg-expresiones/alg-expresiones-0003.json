@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $6x^2 - 9x$?",
+  "options": [
+    "$3x(2x - 9)$",
+    "$3x(2x + 3)$",
+    "$3x^2(2x - 3)$",
+    "$3x(2x - 3)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se dividió $6x^2$ entre $3x$, pero se olvidó dividir el coeficiente $9$ entre $3$, lo que daría $6x^2 - 27x$.",
+    "Incorrecta: se cambió el signo negativo del segundo término por positivo, obteniendo $6x^2 + 9x$.",
+    "Incorrecta: se extrajo $x^2$ como factor común en lugar de $x$, lo que produce $6x^3 - 9x^2$.",
+    "Correcta: el máximo común divisor de $6x^2$ y $9x$ es $3x$, y al dividir cada término entre $3x$ resulta $3x(2x - 3)$."
+  ],
+  "solution": "Identificamos el factor común de los coeficientes $6$ y $9$, que es $3$, y el de las potencias $x^2$ y $x$, que es $x$. Así, el factor común es $3x$.\n\nDividimos cada término entre $3x$:\n\n$$\\frac{6x^2}{3x} = 2x, \\qquad \\frac{-9x}{3x} = -3$$\n\nPor lo tanto, la factorización completa es:\n\n$$6x^2 - 9x = 3x(2x - 3)$$",
+  "hint": "Busca el máximo común divisor de $6$ y $9$, y la menor potencia de $x$ que aparece en ambos términos.",
+  "check": {
+    "answer": "3*x*(2*x - 3)",
+    "options": [
+      "3*x*(2*x - 9)",
+      "3*x*(2*x + 3)",
+      "3*x**2*(2*x - 3)",
+      "3*x*(2*x - 3)"
+    ]
+  }
+}

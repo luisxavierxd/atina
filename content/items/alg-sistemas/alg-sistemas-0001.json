@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el sistema de ecuaciones:\n\n$x + y = 12$\n\n$y = 4$\n\n¿cuál es el valor de $x$?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error de operación: surge al dividir $12$ entre $4$ en lugar de restar $4$ a $12$.",
+    "Error de variable: corresponde al valor dado para $y$, no al valor de $x$.",
+    "Correcta: al sustituir $y = 4$ en $x + y = 12$ se obtiene $x + 4 = 12$, de donde $x = 12 - 4 = 8$.",
+    "Error de signo: se obtiene al sumar $12 + 4 = 16$ en lugar de pasar el $4$ restando."
+  ],
+  "solution": "1. Sustituimos el valor $y = 4$ en la primera ecuación:\n$$x + 4 = 12$$\n2. Despejamos $x$ restando $4$ en ambos lados:\n$$x = 12 - 4 = 8$$\n3. Verificación: $8 + 4 = 12$.",
+  "hint": "Reemplaza directamente el valor conocido de $y$ en la primera ecuación y despeja $x$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "3",
+      "4",
+      "8",
+      "16"
+    ]
+  }
+}

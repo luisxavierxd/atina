@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0006",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0006",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En la línea 5, la palabra «recogen» se utiliza con el sentido más cercano a:",
+      "options": [
+        "levantan del suelo",
+        "registran y conservan",
+        "recaudan con fines económicos",
+        "sustituyen por completo"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: alude al sentido físico literal de levantar algo caído, pero aquí el verbo se aplica a documentos que contienen información.",
+        "Correcta: en el contexto, las cartas registran y conservan costumbres, precios, preocupaciones y formas de hablar de la vida diaria.",
+        "Incorrecta: confunde el verbo con cobrar o reunir dinero, sentido que no corresponde a la descripción de hábitos y expresiones.",
+        "Incorrecta: las cartas no reemplazan las crónicas oficiales, sino que aportan aspectos cotidianos que esas crónicas suelen omitir."
+      ],
+      "solution": "El texto indica que esos documentos breves «recogen costumbres, precios de alimentos, preocupaciones del hogar y modos de hablar», por lo que el verbo equivale a registrar y conservar información.",
+      "hint": "Lee la oración completa del primer párrafo y observa qué elementos aparecen inmediatamente después del verbo «recogen»."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "De acuerdo con el proyecto del Archivo Vecinal de San Mateo del Monte, ¿cuál fue el tema más frecuente en las cartas reunidas?",
+      "options": [
+        "Los viajes de trabajo hacia otras ciudades",
+        "Las fiestas patronales y los cambios en el pueblo",
+        "Los pequeños acuerdos comerciales y las recetas",
+        "Los discursos pronunciados por figuras célebres"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: de las 640 cartas clasificadas, 310 —casi la mitad y la cifra más alta— trataban sobre viajes de trabajo hacia otras ciudades.",
+        "Incorrecta: 190 cartas describían fiestas patronales o cambios en el pueblo, cifra menor que la correspondiente a los viajes de trabajo.",
+        "Incorrecta: 140 cartas registraban acuerdos comerciales o recetas, por lo que fue la categoría menos numerosa del lote.",
+        "Incorrecta: los discursos de figuras célebres se mencionan en el primer párrafo como parte de la historia tradicional, no como tema del archivo de San Mateo."
+      ],
+      "solution": "En el segundo párrafo se especifica que, de 640 cartas, 310 trataban sobre viajes de trabajo, frente a 190 sobre fiestas o cambios del pueblo y 140 sobre acuerdos comerciales o recetas.",
+      "hint": "Revisa las cifras que aparecen en el segundo párrafo cuando se clasifica el lote de 640 cartas."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué se puede inferir sobre las personas que conservan cartas familiares cuando se les invita a colaborar con un archivo?",
+      "options": [
+        "Prefieren vender los documentos antiguos antes que compartirlos con investigadores.",
+        "Desconfían de la digitalización porque consideran que la fotografía daña el papel.",
+        "Solo aceptan participar si reciben clases particulares de paleografía a cambio.",
+        "Valoran sus cartas como recuerdos personales y dudan en colaborar si temen perder los originales."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: el texto nunca menciona intereses comerciales ni intención de vender las cartas familiares.",
+        "Incorrecta: al contrario, digitalizar las hojas en el lugar y devolver los originales es precisamente lo que genera mayor confianza.",
+        "Incorrecta: los talleres mencionados son gratuitos y los realizan voluntarios para catalogar las cartas, no como pago por prestarlas.",
+        "Correcta: si las personas participan con mayor confianza al saber que no tendrán que desprenderse de sus recuerdos, se infiere que aprecian esos documentos y temen perder los originales."
+      ],
+      "solution": "El autor explica que las personas participan con mucha mayor confianza cuando comprueban que no deben desprenderse de sus recuerdos, de lo cual se infiere su apego a los originales y su cautela ante la posibilidad de perderlos.",
+      "hint": "Busca en la lectura qué condición hace que los vecinos participen con mayor tranquilidad en los proyectos de archivo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 16–17: «Gracias a esos datos, se logró reconstruir cómo crecieron varios barrios y qué oficios fueron perdiendo fuerza en aquella región.»",
+        "Líneas 22–24: «Aun así, el mayor riesgo no proviene del paso del tiempo, sino de la costumbre de desechar lo que parece común.»",
+        "Líneas 31–33: «Cuando las personas comprueban que no tendrán que desprenderse de sus recuerdos, participan con mucha mayor confianza.»",
+        "Líneas 39–41: «Por eso, proteger las cartas de generaciones anteriores no es un simple gesto de nostalgia por el papel y la pluma.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: este fragmento muestra los resultados históricos obtenidos en San Mateo del Monte, pero no explica la actitud de las personas al prestar sus cartas.",
+        "Incorrecta: señala por qué se pierden muchas cartas por descuido, pero no explica qué motiva o frena la colaboración con un archivo.",
+        "Correcta: demuestra directamente que la seguridad de conservar sus recuerdos personales aumenta la confianza de las personas para colaborar.",
+        "Incorrecta: presenta la reflexión final del autor sobre el sentido de proteger las cartas, sin abordar la disposición de los propietarios ante un archivo."
+      ],
+      "solution": "La oración «Cuando las personas comprueban que no tendrán que desprenderse de sus recuerdos, participan con mucha mayor confianza» respalda de forma directa la inferencia sobre el valor afectivo de los originales.",
+      "hint": "Elige la cita que explique cómo reaccionan las personas cuando saben qué ocurrirá con sus cartas originales.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Cuál enunciado expresa mejor la idea principal de la lectura?",
+      "options": [
+        "Los epistolarios comunitarios deberían sustituir por completo las crónicas oficiales de la historia.",
+        "Las cartas cotidianas poseen un gran valor histórico y conviene preservarlas mediante esfuerzos comunitarios.",
+        "El uso de mensajes instantáneos ha destruido la mayoría de los archivos locales del siglo pasado.",
+        "El dominio de la paleografía es obligatorio para comprender cualquier carta escrita entre 1940 y 1985."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto afirma que las cartas amplían nuestra mirada sobre el pasado, no que deban reemplazar las crónicas oficiales.",
+        "Correcta: sintetiza el eje central del artículo, que destaca la importancia histórica de las cartas personales y explica cómo preservarlas con apoyo de la comunidad.",
+        "Incorrecta: el texto menciona los mensajes instantáneos para contrastar su poca permanencia, no como causa de la destrucción de archivos pasados.",
+        "Incorrecta: es demasiado extrema y particular; el texto solo señala que ciertas caligrafías antiguas requieren nociones de paleografía."
+      ],
+      "solution": "A lo largo de los cinco párrafos, el texto demuestra que las cartas cotidianas revelan aspectos esenciales del pasado y destaca los proyectos comunitarios de digitalización para conservarlas.",
+      "hint": "Piensa en el propósito que une los ejemplos de archivos locales, los riesgos de pérdida y la reflexión del último párrafo."
+    }
+  ]
+}

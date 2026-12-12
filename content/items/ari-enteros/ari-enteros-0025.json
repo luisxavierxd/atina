@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0025",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de la expresión $(-3)^2 - 2 \\times (5 - 8)$?",
+  "options": [
+    "$-3$",
+    "$3$",
+    "$12$",
+    "$15$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error al evaluar $(-3)^2$ como $-9$ en lugar de $9$, obteniendo $-9 + 6 = -3$.",
+    "Error de signo al calcular $-2 \\times (-3)$ como $-6$ (o al hacer $5 - 8 = 3$), dando $9 - 6 = 3$.",
+    "Error al calcular $(-3)^2$ multiplicando base por exponente ($3 \\times 2 = 6$), obteniendo $6 + 6 = 12$.",
+    "Correcta. Se evalúa $(-3)^2 = 9$ y $5 - 8 = -3$; luego $-2 \\times (-3) = 6$, y finalmente $9 + 6 = 15$."
+  ],
+  "solution": "Resolvemos siguiendo la jerarquía de operaciones:\n\n1. Paréntesis: $5 - 8 = -3$.\n2. Potencia: $(-3)^2 = (-3) \\times (-3) = 9$.\n3. Multiplicación: $-2 \\times (-3) = 6$.\n4. Suma final:\n\n$$9 - 2 \\times (-3) = 9 + 6 = 15$$",
+  "hint": "El paréntesis en $(-3)^2$ incluye el signo negativo en la base; además, resuelve $5 - 8$ antes de multiplicar por $-2$.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "-3",
+      "3",
+      "12",
+      "15"
+    ]
+  }
+}

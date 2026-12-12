@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0013",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{81} + \\sqrt[3]{64}$?",
+  "answer": "13",
+  "accept": [],
+  "solution": "Calculamos cada raíz por separado:\n\n1. Como $9^2 = 81$, se tiene que $\\sqrt{81} = 9$.\n2. Como $4^3 = 64$, se tiene que $\\sqrt[3]{64} = 4$.\n\nSumamos ambos resultados:\n\n$$9 + 4 = 13$$\n\nPor lo tanto, el valor es $13$.",
+  "hint": "Busca un número que elevado al cuadrado dé $81$ y otro número que elevado al cubo dé $64$; luego suma ambos resultados.",
+  "check": {
+    "answer": "13"
+  }
+}

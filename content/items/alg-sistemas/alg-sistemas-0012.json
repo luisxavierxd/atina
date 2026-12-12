@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Considere el siguiente sistema de ecuaciones:\n\n$x + y = 16$\n\n$x - y = 6$\n\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$5$",
+    "$10$",
+    "$11$",
+    "$22$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error: encontró el valor de $y$ ($y = 5$) en lugar del valor de $x$.",
+    "Error: restó los lados derechos ($16 - 6 = 10$), lo cual corresponde a $2y$ y además omitió dividir entre $2$.",
+    "Correcta: al sumar ambas ecuaciones se elimina $y$ y se obtiene $2x = 22$, por lo que $x = 11$.",
+    "Error: sumó correctamente las ecuaciones para llegar a $2x = 22$, pero olvidó dividir entre $2$."
+  ],
+  "solution": "Sumamos ambas ecuaciones término a término para eliminar $y$:\n\n$(x + y) + (x - y) = 16 + 6$\n\n$2x = 22$\n\nDividimos entre $2$:\n\n$x = 11$\n\nComprobación: si $x = 11$, entonces $y = 16 - 11 = 5$, y se cumple $11 - 5 = 6$.",
+  "hint": "Observa que los términos con $y$ tienen signos opuestos; suma ambas ecuaciones directamente.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "5",
+      "10",
+      "11",
+      "22"
+    ]
+  }
+}

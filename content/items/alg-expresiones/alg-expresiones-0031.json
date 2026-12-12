@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0031",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Al simplificar la expresión $7x + 4x - 3x$, se obtiene una expresión de la forma $ax$. ¿Cuál es el valor de $a$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Todos los términos tienen la misma parte literal ($x$), por lo que son términos semejantes y se pueden combinar sumando y restando sus coeficientes:\n\n$$7x + 4x - 3x = (7 + 4 - 3)x = (11 - 3)x = 8x$$\n\nAl comparar $8x$ con $ax$, se obtiene que $a = 8$.",
+  "hint": "Combina únicamente los coeficientes numéricos que multiplican a $x$, respetando sus signos.",
+  "check": {
+    "answer": "8"
+  }
+}

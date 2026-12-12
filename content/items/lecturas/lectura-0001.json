@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0001",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-nchl"
+  },
+  "passageId": "lectura-0001",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "En la línea 13, la palabra «acusan» significa más precisamente",
+      "options": [
+        "culpan.",
+        "evidencian.",
+        "exageran.",
+        "provocan."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: aunque «acusar» suele usarse para imputar culpa a alguien, aquí el sujeto son los registros fiscales y su complemento es una caída comercial, no un responsable.",
+        "Correcta: en registros formales, «acusar» seguido de un fenómeno o tendencia significa mostrar, revelar o evidenciar; los libros fiscales ponen de manifiesto el descenso previo.",
+        "Incorrecta: el texto no sugiere que los libros de alcabala inflaran o distorsionaran las cifras; al contrario, los presenta como una fuente confiable para corregir la crónica oficial.",
+        "Incorrecta: los registros documentan la caída del tráfico comercial, pero no son la causa que la produce."
+      ],
+      "solution": "En el segundo párrafo se indica que los libros de alcabala y las guías de carga muestran una baja en los embarques entre 1838 y 1843; por ello, «acusan» equivale a «evidencian».",
+      "hint": "Observa quién realiza la acción de «acusar» y qué objeto le sigue inmediatamente en esa oración del segundo párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "De acuerdo con los datos fiscales reconstruidos por Emilia Santoyo para el periodo 1838-1843, ¿qué conclusión queda mejor respaldada?",
+      "options": [
+        "La producción agrícola del valle de Valdesierra se contrajo más de un treinta y cinco por ciento antes de la inundación.",
+        "Las rutas de arriería superaron en volumen total de carga a los embarques fluviales de San Telmo a partir de 1843.",
+        "La caída en los embarques de grano y manta comenzó inmediatamente después de la apertura del ferrocarril costero.",
+        "El transporte terrestre por la sierra absorbió parte del tráfico comercial que dejó de salir por el puerto fluvial antes de 1844."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: confunde el volumen embarcado con la producción agrícola; el texto aclara expresamente que las cosechas del valle se mantuvieron estables.",
+        "Incorrecta: un aumento porcentual cercano al ochenta por ciento en los pases de arriería no permite saber si su volumen absoluto rebasó los 9,100 quintales del puerto, pues se desconoce la cifra inicial.",
+        "Incorrecta: invierte la cronología, ya que el descenso documentado ocurrió entre 1838 y 1843, quince años antes de la apertura del ferrocarril en 1858.",
+        "Correcta: al mantenerse estables las cosechas mientras los embarques fluviales caían más de 35 % y los pases de arriería crecían casi 80 % en el mismo lapso, se sustenta un desvío de mercancías hacia la sierra antes de la creciente."
+      ],
+      "solution": "El segundo párrafo combina tres datos simultáneos para 1838-1843: cosechas estables, reducción de 14,200 a 9,100 quintales en el puerto y aumento de casi 80 % en los pases de arriería, lo que respalda el desvío de carga hacia las rutas serranas antes de 1844.",
+      "hint": "Compara en el segundo párrafo los tres indicadores del periodo 1838-1843: embarques fluviales, cosechas del valle y pases de arriería."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "A partir del cuarto párrafo, ¿qué se puede inferir sobre el desplazamiento de los comerciantes de San Telmo hacia el corredor terrestre antes de 1844?",
+      "options": [
+        "Que había generado ya una inversión estable que desincentivaba el regreso al transporte fluvial.",
+        "Que fue impulsado principalmente por el financiamiento que ofreció la villa vecina de Paso Hondo.",
+        "Que consistió en una medida provisional adoptada mientras se construía el ferrocarril costero.",
+        "Que impidió cualquier reparación física del embarcadero debido a la escasez de mano de obra."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el hecho de que las casas mercantiles ya hubieran creado redes de crédito y posadas de relevo en la ruta terrestre explica por qué rechazaron cofinanciar la reconstrucción del muelle, lo que implica una apuesta comercial ya asentada.",
+        "Incorrecta: Paso Hondo se menciona únicamente como punto de comparación porque sí logró reparar su embarcadero tras la creciente, no como financista del comercio terrestre.",
+        "Incorrecta: contradice la secuencia histórica del párrafo, pues el ferrocarril llegó catorce años después y solo formalizó un cambio comercial ya consolidado.",
+        "Incorrecta: el texto afirma que la obra era físicamente reparable en dos temporadas; el obstáculo no fue la falta de trabajadores, sino la negativa de las casas mercantiles a cofinanciarla."
+      ],
+      "solution": "En el cuarto párrafo se explica que, aunque el embarcadero podía repararse en dos temporadas, las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo en la ruta terrestre, de lo cual se infiere que su traslado respondía a una estructura consolidada que restaba atractivo a volver al río.",
+      "hint": "Revisa en el cuarto párrafo por qué San Telmo reaccionó de forma distinta a Paso Hondo después de los daños de 1844."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 25–26: «Aunque dragar el canal exigía gastos constantes, el cabildo rehusó destinar el arancel portuario a esas obras.»",
+        "Líneas 32–34: «El desbordamiento arrasó dos bodegas y dañó el embarcadero principal, pero la infraestructura habría podido repararse en dos temporadas»",
+        "Líneas 35–36: «las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo»",
+        "Líneas 37–38: «Cuando el ferrocarril costero llegó catorce años después, no arruinó un puerto próspero»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: este fragmento del tercer párrafo describe la negligencia fiscal del cabildo respecto al dragado, pero no demuestra la consolidación de la infraestructura comercial terrestre.",
+        "Incorrecta: este fragmento prueba que los daños materiales de la creciente eran técnicamente reversibles, no por qué los comerciantes perdieron el interés en recuperar el puerto.",
+        "Correcta: el fragmento vincula directamente la negativa a cofinanciar la reparación del muelle con la existencia previa de redes de crédito y posadas de relevo, evidencia clara de una inversión terrestre ya consolidada.",
+        "Incorrecta: este fragmento descarta al ferrocarril como causante inicial de la ruina, pero no detalla los motivos ni el grado de arraigo del traslado comercial anterior a 1844."
+      ],
+      "solution": "La cita «las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo» demuestra que los comerciantes ya habían consolidado una estructura de apoyo en el corredor terrestre, lo cual eliminó el incentivo para invertir en el muelle.",
+      "hint": "Busca en el cuarto párrafo la oración que explica directamente por qué las casas mercantiles rechazaron apoyar la reconstrucción del embarcadero.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "En la línea 43, ¿con qué fin argumentativo menciona el autor la solicitud de exenciones fiscales del cabildo?",
+      "options": [
+        "Para demostrar que la capital negó injustamente los recursos necesarios para dragar el río tras la creciente.",
+        "Para mostrar que el interés político del cabildo moldeó el relato oficial y explica por qué este omitió sus propios errores de gestión.",
+        "Para probar que las memorias del cabildo carecen de cualquier utilidad histórica y deben ser reemplazadas por archivos fiscales.",
+        "Para sugerir que la baja recaudación de 1840 obligó al cabildo a suspender el cobro de aranceles en el muelle."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto no menciona cuál fue la respuesta de la capital ni la responsabiliza por la falta de dragado, que dependía de la gestión del cabildo.",
+        "Correcta: señalar que el cabildo buscaba exenciones fiscales explica el incentivo estratégico que tuvo para culpar exclusivamente a un desastre natural y silenciar sus políticas arancelarias y su falta de dragado, reforzando la tesis sobre leer con espíritu crítico las fuentes institucionales.",
+        "Incorrecta: exagera la postura del autor; la conclusión propone cotejar las crónicas oficiales con libros de contabilidad, no desechar por completo los testimonios institucionales.",
+        "Incorrecta: contradice lo expuesto en el tercer párrafo, donde se indica que en 1840 el cabildo aumentó en dieciocho por ciento la tarifa de muelle en lugar de suspenderla."
+      ],
+      "solution": "En el último párrafo, el autor señala la petición de exenciones fiscales de 1846 para ilustrar que al cabildo le convenía culpar a la naturaleza antes que reconocer su mala gestión, sustentando así la necesidad de contrastar relatos institucionales con registros contables.",
+      "hint": "Lee el párrafo final y vincula la intención del cabildo en 1846 con la advertencia general que el autor dirige al oficio histórico."
+    }
+  ]
+}

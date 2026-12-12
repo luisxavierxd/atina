@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0020",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Para qué valor de $k$ el siguiente sistema de ecuaciones no tiene solución?\n\n$(k - 2)x + 3y = 6$\n\n$4x + (k + 2)y = -4$",
+  "options": [
+    "$-4$",
+    "$1$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error: resolvió correctamente $(k - 2)(k + 2) = 12$ y eligió $k = -4$, pero con ese valor las ecuaciones quedan $-6x + 3y = 6$ y $4x - 2y = -4$, que son equivalentes y tienen infinitas soluciones.",
+    "Error: igualó directamente los coeficientes de $y$ ($k + 2 = 3$, de donde $k = 1$) sin considerar la proporcionalidad entre las ecuaciones.",
+    "Correcta: con $k = 4$ el sistema resulta $2x + 3y = 6$ y $4x + 6y = -4$; al multiplicar la primera ecuación por $2$ se obtiene $4x + 6y = 12$, que contradice a $4x + 6y = -4$, por lo que no tiene solución.",
+    "Error: igualó directamente los coeficientes de $x$ ($k - 2 = 4$, de donde $k = 6$) sin verificar la proporcionalidad del resto de los coeficientes."
+  ],
+  "solution": "Un sistema lineal $2 \\times 2$ no tiene solución cuando los coeficientes de $x$ y $y$ son proporcionales entre ambas ecuaciones, pero la razón de los términos independientes es distinta:\n\n$\\frac{k - 2}{4} = \\frac{3}{k + 2} \\neq \\frac{6}{-4}$\n\nDe la igualdad de razones multiplicamos en cruz:\n\n$(k - 2)(k + 2) = 12$\n\n$k^2 - 4 = 12 \\implies k^2 = 16$\n\nEsto da dos candidatos: $k = 4$ y $k = -4$. Verificamos la condición sobre los términos independientes:\n\n- Si $k = -4$: las razones son $\\frac{-6}{4} = -\\frac{3}{2}$, $\\frac{3}{-2} = -\\frac{3}{2}$ y $\\frac{6}{-4} = -\\frac{3}{2}$. Las tres razones coinciden, así que las ecuaciones son equivalentes y el sistema tiene infinitas soluciones.\n- Si $k = 4$: las razones son $\\frac{2}{4} = \\frac{1}{2}$ y $\\frac{3}{6} = \\frac{1}{2}$, pero $\\frac{6}{-4} = -\\frac{3}{2} \\neq \\frac{1}{2}$. Las rectas son paralelas distintas y el sistema no tiene solución.\n\nPor lo tanto, $k = 4$.",
+  "hint": "Para que un sistema no tenga solución, los coeficientes de $x$ y $y$ deben ser proporcionales, pero los términos independientes no deben guardar esa misma proporción.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-4",
+      "1",
+      "4",
+      "6"
+    ]
+  }
+}

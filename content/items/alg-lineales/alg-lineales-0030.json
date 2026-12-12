@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0030",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $-11 \\le 4 - 3x < 10$, ¿cuál es la suma de todos los valores enteros de $x$ que satisfacen la desigualdad?",
+  "options": [
+    "$7$",
+    "$9$",
+    "$12$",
+    "$14$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de mantener los signos $\\le$ y $<$ en sus posiciones originales al reordenar los extremos ($-2 \\le x < 5$), sumando $-2 - 1 + 0 + 1 + 2 + 3 + 4 = 7$.",
+    "Incorrecta. Resulta de excluir ambos extremos ($-2 < x < 5$), olvidando que $x = 5$ sí cumple la desigualdad, lo que da $-1 + 0 + 1 + 2 + 3 + 4 = 9$.",
+    "Incorrecta. Resulta de incluir ambos extremos ($-2 \\le x \\le 5$), olvidando que $x = -2$ no satisface la desigualdad estricta, lo que da $-2 - 1 + 0 + 1 + 2 + 3 + 4 + 5 = 12$.",
+    "Correcta. Al despejar se obtiene $-2 < x \\le 5$; los enteros en ese intervalo son $-1, 0, 1, 2, 3, 4, 5$, cuya suma es $14$."
+  ],
+  "solution": "Restamos $4$ en las tres partes de la desigualdad $-11 \\le 4 - 3x < 10$:\n\n$$-15 \\le -3x < 6$$\n\nDividimos las tres partes entre $-3$ e invertimos ambos signos de desigualdad:\n\n$$5 \\ge x > -2$$\n\nReescribiéndola de menor a mayor:\n\n$$-2 < x \\le 5$$\n\nLos valores enteros de $x$ que cumplen esta condición son $-1, 0, 1, 2, 3, 4$ y $5$. Su suma es:\n\n$$(-1) + 0 + 1 + 2 + 3 + 4 + 5 = 14$$",
+  "hint": "Despeja $x$ operando en las tres partes de la desigualdad y recuerda invertir ambos signos al dividir entre $-3$; luego revisa cuidadosamente qué extremos se incluyen.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "7",
+      "9",
+      "12",
+      "14"
+    ]
+  }
+}

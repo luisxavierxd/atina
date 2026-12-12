@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0030",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una bodega escolar hay más de $200$ y menos de $300$ libros. Si se empacan en cajas de $6$, de $8$ o de $10$ libros, siempre sobran $3$ libros. Si en cambio se empacan en cajas de $7$ libros, ¿cuántos libros sobrarán?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$5$",
+    "$6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error al olvidar sumar los $3$ libros sobrantes y dividir $240 \\div 7$, cuyo residuo es $2$.",
+    "Error al ignorar que la cantidad está entre $200$ y $300$ y usar $120 + 3 = 123$, que al dividirse entre $7$ deja residuo $4$.",
+    "Correcta. Como $\\text{mcm}(6, 8, 10) = 120$, el único número entre $200$ y $300$ que deja residuo $3$ es $240 + 3 = 243$; al dividir $243 = 7 \\times 34 + 5$, sobran $5$ libros.",
+    "Error al restar $3$ en lugar de sumarlo ($240 - 3 = 237$), pues $237 \\div 7$ deja residuo $6$."
+  ],
+  "solution": "Si a la cantidad total de libros $N$ le restamos los $3$ que siempre sobran, entonces $N - 3$ es múltiplo común de $6$, $8$ y $10$.\n\nCalculamos el mínimo común múltiplo:\n\n$$6 = 2 \\times 3, \\quad 8 = 2^3, \\quad 10 = 2 \\times 5 \\implies \\text{mcm}(6, 8, 10) = 2^3 \\times 3 \\times 5 = 120$$\n\nPor lo tanto, $N = 120k + 3$ para algún entero positivo $k$. Como $200 < N < 300$, el único valor posible corresponde a $k = 2$:\n\n$$N = 120(2) + 3 = 243$$\n\nFinalmente, dividimos $243$ entre $7$:\n\n$$243 = 7 \\times 34 + 5$$\n\nAl empacarlos en cajas de $7$, sobrarán $5$ libros.",
+  "hint": "Si retiras los $3$ libros que siempre sobran, la cantidad restante debe ser múltiplo de $6$, $8$ y $10$ al mismo tiempo.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ]
+  }
+}

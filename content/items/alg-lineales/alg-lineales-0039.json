@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un taller de serigrafía en Guadalajara ofrece dos esquemas de pago para estampar playeras. En el esquema A se cobra una cuota fija de $360$ pesos más $43$ pesos por cada playera; en el esquema B se cobra una cuota fija de $120$ pesos más $55$ pesos por cada playera. ¿Cuál es el número mínimo de playeras que debe pedir un cliente para que el esquema A resulte estrictamente más barato que el esquema B?",
+  "options": [
+    "$19$",
+    "$20$",
+    "$21$",
+    "$41$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se encontró el punto de equilibrio $x = 20$, pero se restó $1$ al confundir el sentido de la desigualdad ($x < 20$ en lugar de $x > 20$).",
+    "Incorrecta: con $20$ playeras ambos esquemas cuestan exactamente $1220$ pesos, por lo que el esquema A todavía no es estrictamente más barato.",
+    "Correcta: la condición $360 + 43x < 120 + 55x$ equivale a $240 < 12x$, es decir, $x > 20$; como el número de playeras debe ser entero, el mínimo es $21$.",
+    "Incorrecta: se sumaron las cuotas fijas ($360 + 120 = 480$) en lugar de restarlas, llegando a $12x > 480$ ($x > 40$) y eligiendo $41$."
+  ],
+  "solution": "Sea $x$ el número de playeras. Expresamos el costo total de cada esquema:\n\n- Esquema A: $360 + 43x$\n- Esquema B: $120 + 55x$\n\nPara que el esquema A sea estrictamente más barato que el esquema B, planteamos la inecuación:\n\n$$360 + 43x < 120 + 55x$$\n\n1. Restamos $120$ y $43x$ en ambos lados:\n\n$$360 - 120 < 55x - 43x$$\n\n$$240 < 12x$$\n\n2. Dividimos entre $12$:\n\n$$20 < x \\quad (x > 20)$$\n\nComo $x$ debe ser un número entero mayor que $20$, el mínimo número de playeras es $21$.",
+  "hint": "Plantea una desigualdad estricta ($<$) comparando el costo total de ambos esquemas y recuerda que el número de playeras debe ser un entero.",
+  "check": {
+    "answer": "21",
+    "options": [
+      "19",
+      "20",
+      "21",
+      "41"
+    ]
+  }
+}

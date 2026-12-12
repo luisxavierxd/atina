@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0028",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un mapa carretero, $4\\text{ cm}$ representan una distancia real de $10\\text{ km}$. Si dos municipios aparecen separados por $14\\text{ cm}$ en el mapa, ¿cuál es la distancia real en kilómetros entre ambos municipios?",
+  "answer": "35",
+  "accept": [],
+  "solution": "La distancia en el mapa y la distancia real son directamente proporcionales:\n\n$$\\frac{10}{4} = \\frac{x}{14}$$\n\nSimplificamos $\\frac{10}{4} = \\frac{5}{2}$ (es decir, $2.5\\text{ km}$ por cada centímetro) y despejamos $x$:\n\n$$x = \\frac{5}{2} \\times 14 = 5 \\times 7 = 35$$\n\nLa distancia real entre ambos municipios es de $35\\text{ km}$.",
+  "hint": "Calcula primero cuántos kilómetros reales representa $1\\text{ cm}$ en el mapa o plantea una regla de tres directa.",
+  "check": {
+    "answer": "35"
+  }
+}

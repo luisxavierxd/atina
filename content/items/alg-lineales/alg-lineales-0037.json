@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una feria artesanal de Oaxaca, el precio de un alebrije mediano es $35$ pesos mayor que el doble del precio de un alebrije pequeño. Si por dos alebrijes pequeños y uno mediano se pagan $415$ pesos, ¿cuál de las siguientes ecuaciones permite calcular el precio $x$, en pesos, de un alebrije pequeño?",
+  "options": [
+    "$x + (2x + 35) = 415$",
+    "$2x + (2x - 35) = 415$",
+    "$2x + 2(x + 35) = 415$",
+    "$2x + (2x + 35) = 415$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: solo incluye el precio de un alebrije pequeño ($x$) en lugar de dos ($2x$).",
+    "Incorrecta: resta $35$ en lugar de sumarlo al representar el precio del alebrije mediano.",
+    "Incorrecta: traduce \"$35$ pesos mayor que el doble de $x$\" como el doble de $(x + 35)$, lo cual duplica también los $35$ pesos.",
+    "Correcta: dos alebrijes pequeños cuestan $2x$ y un alebrije mediano cuesta $2x + 35$, por lo que la suma total es $2x + (2x + 35) = 415$."
+  ],
+  "solution": "Identificamos cada cantidad en términos de $x$ (precio de un alebrije pequeño):\n\n- Precio de dos alebrijes pequeños: $2x$.\n- Doble del precio de un alebrije pequeño: $2x$.\n- Precio de un alebrije mediano ($35$ pesos mayor que ese doble): $2x + 35$.\n\nAl sumar el costo de los dos alebrijes pequeños y el mediano e igualar al total pagado, obtenemos:\n\n$$2x + (2x + 35) = 415$$",
+  "hint": "Expresa primero el precio del alebrije mediano en función de $x$ y luego súmalo al costo de los dos alebrijes pequeños.",
+  "check": {
+    "answer": "Eq(2*x + (2*x + 35), 415)",
+    "options": [
+      "Eq(x + (2*x + 35), 415)",
+      "Eq(2*x + (2*x - 35), 415)",
+      "Eq(2*x + 2*(x + 35), 415)",
+      "Eq(2*x + (2*x + 35), 415)"
+    ]
+  }
+}

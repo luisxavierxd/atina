@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la forma simplificada de $\\sqrt{72}$?",
+  "options": [
+    "$6\\sqrt{2}$",
+    "$18\\sqrt{2}$",
+    "$36$",
+    "$36\\sqrt{2}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: se descompone $72 = 36 \\cdot 2$ y se extrae la raíz del factor cuadrado perfecto: $\\sqrt{36 \\cdot 2} = 6\\sqrt{2}$.",
+    "Incorrecta: al descomponer $72 = 36 \\cdot 2$, se divide $36$ entre $2$ en lugar de calcular $\\sqrt{36} = 6$.",
+    "Incorrecta: resulta de dividir $72$ entre $2$ en vez de obtener su raíz cuadrada.",
+    "Incorrecta: se factoriza $72 = 36 \\cdot 2$, pero se saca el $36$ del radical sin calcular su raíz cuadrada."
+  ],
+  "solution": "Buscamos el mayor cuadrado perfecto que divide a $72$, que es $36$:\n$$\\sqrt{72} = \\sqrt{36 \\cdot 2}$$\n\nAplicamos la propiedad $\\sqrt{a \\cdot b} = \\sqrt{a}\\,\\sqrt{b}$:\n$$\\sqrt{36 \\cdot 2} = \\sqrt{36} \\cdot \\sqrt{2} = 6\\sqrt{2}$$",
+  "hint": "Expresa $72$ como el producto de dos números donde uno de ellos tenga raíz cuadrada exacta, lo más grande posible.",
+  "check": {
+    "answer": "6*sqrt(2)",
+    "options": [
+      "6*sqrt(2)",
+      "18*sqrt(2)",
+      "36",
+      "36*sqrt(2)"
+    ]
+  }
+}

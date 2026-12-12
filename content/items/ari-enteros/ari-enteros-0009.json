@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una librería de Monterrey se acomoda un lote de libros nuevos. Al formar paquetes de $6$, de $8$ o de $10$ libros, siempre sobran $3$ libros; sin embargo, al formar paquetes de $7$ libros no sobra ninguno. ¿Cuál es la menor cantidad posible de libros en el lote?",
+  "options": [
+    "$123$",
+    "$357$",
+    "$483$",
+    "$843$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $123 = 120 + 3$ cumple que sobran $3$ libros al dividir entre $6$, $8$ y $10$, pero ignora que debe ser múltiplo de $7$ ($123 = 7 \\times 17 + 4$).",
+    "Incorrecta: surge de restar $3$ en lugar de sumar $3$ a un múltiplo de $120$ ($360 - 3 = 357$); aunque $357$ es múltiplo de $7$, al dividirlo entre $10$ sobran $7$ libros y no $3$.",
+    "Correcta: $483 = 120 \\times 4 + 3$, por lo que deja residuo $3$ al dividirse entre $6$, $8$ y $10$, y además es el menor de esa forma divisible entre $7$ ($483 = 7 \\times 69$).",
+    "Incorrecta: proviene de multiplicar $\\text{mcm}(6, 8, 10) = 120$ por $7$ y luego sumar $3$ ($840 + 3 = 843$), pero al sumar $3$ se pierde la divisibilidad entre $7$."
+  ],
+  "solution": "Sea $N$ la cantidad de libros. Como al dividir $N$ entre $6$, $8$ y $10$ siempre sobran $3$, el número $N - 3$ es múltiplo común de $6$, $8$ y $10$.\n\nCalculamos el mínimo común múltiplo:\n\n- $6 = 2 \\times 3$\n- $8 = 2^3$\n- $10 = 2 \\times 5$\n\n$$\\text{mcm}(6, 8, 10) = 2^3 \\times 3 \\times 5 = 120$$\n\nEntonces $N$ tiene la forma $N = 120k + 3$ para algún entero positivo $k$. Buscamos el menor $k$ tal que $120k + 3$ sea divisible entre $7$:\n\n- Para $k = 1$: $N = 123$ ($123 = 7 \\times 17 + 4$, no es divisible entre $7$).\n- Para $k = 2$: $N = 243$ ($243 = 7 \\times 34 + 5$, no es divisible entre $7$).\n- Para $k = 3$: $N = 363$ ($363 = 7 \\times 51 + 6$, no es divisible entre $7$).\n- Para $k = 4$: $N = 483$ ($483 = 7 \\times 69$, exacto).\n\n(También puede verse directamente observando que $120 = 7 \\times 17 + 1$, por lo que el residuo de $120k + 3$ entre $7$ es $k + 3$, que resulta múltiplo de $7$ por primera vez cuando $k = 4$.)\n\nPor lo tanto, la menor cantidad posible es $483$ libros.",
+  "hint": "Si restas $3$ al número de libros, obtienes un múltiplo común de $6$, $8$ y $10$. Usa el mínimo común múltiplo para generar los candidatos y verifica cuál es el primero divisible entre $7$.",
+  "check": {
+    "answer": "483",
+    "options": [
+      "123",
+      "357",
+      "483",
+      "843"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una tienda de electrónica, una impresora cuesta $1\\,500$ pesos. Primero su precio aumenta un $20\\%$ y, al mes siguiente, al nuevo precio se le aplica un descuento del $30\\%$. ¿Cuál es el precio final de la impresora?",
+  "options": [
+    "$1\\,050$ pesos",
+    "$1\\,260$ pesos",
+    "$1\\,350$ pesos",
+    "$1\\,800$ pesos"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al aplicar únicamente el descuento del $30\\%$ sobre el precio original ($1\\,500 - 450 = 1\\,050$), omitiendo el aumento previo.",
+    "Correcta: tras el aumento del $20\\%$, el precio pasa a $1\\,500 + 300 = 1\\,800$ pesos; luego, el descuento del $30\\%$ sobre $1\\,800$ es $540$ pesos, por lo que el precio final es $1\\,800 - 540 = 1\\,260$ pesos.",
+    "Incorrecta: corresponde al error común de restar los porcentajes directamente ($20\\% - 30\\% = -10\\%$) y descontar el $10\\%$ al precio inicial ($1\\,500 - 150 = 1\\,350$).",
+    "Incorrecta: resulta de calcular solo el precio después del aumento del $20\\%$ ($1\\,500 + 300 = 1\\,800$) sin aplicar el descuento posterior."
+  ],
+  "solution": "1. Calculamos el precio después del aumento del $20\\%$:\n\n$$\\text{Aumento} = 1\\,500 \\times 0.20 = 300 \\text{ pesos}$$\n$$\\text{Nuevo precio} = 1\\,500 + 300 = 1\\,800 \\text{ pesos}$$\n\n2. Aplicamos el descuento del $30\\%$ sobre el nuevo precio de $1\\,800$ pesos:\n\n$$\\text{Descuento} = 1\\,800 \\times 0.30 = 540 \\text{ pesos}$$\n$$\\text{Precio final} = 1\\,800 - 540 = 1\\,260 \\text{ pesos}$$\n\nEl precio final de la impresora es de **$1\\,260$ pesos**.",
+  "hint": "Los porcentajes sucesivos no se suman ni se restan entre sí: calcula primero el precio aumentado y aplica el descuento del $30\\%$ sobre esa nueva cantidad.",
+  "check": {
+    "answer": "1260",
+    "options": [
+      "1050",
+      "1260",
+      "1350",
+      "1800"
+    ]
+  }
+}
