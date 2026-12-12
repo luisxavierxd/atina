@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Filtro automático de Matemáticas (CI): SymPy evalúa cada reactivo y confirma
+una sola clave correcta y distractores falsos; reglas de rejilla para respuesta abierta.
+
+Uso: python pipeline/verify_math.py [--promote] [--skill alg-lineales]
+  --promote  draft que pasa → review; review que falla → draft con flags.
+Sale con código 1 si algún reactivo publicado falla.
+"""
+import json
+import re
+import sys
+from fractions import Fraction
+from pathlib import Path
+
+import sympy as sp
+from sympy.parsing.sympy_parser import parse_expr, standard_transformations, implicit_multiplication_application
+
+ROOT = Path(__file__).resolve().parent.parent
+ITEMS = ROOT / "content" / "items"
+MATH_PREFIXES = ("ari-", "alg-", "geo-", "dat-")
+
+ALLOWED_NAMES = {
+    "Rational", "sqrt", "pi", "sin", "cos", "tan", "log", "exp", "factorial", "binomial",
+    "Abs", "E", "x", "y", "z", "n", "a", "b", "t", "k", "m", "Integer", "Float", "oo", "root",
+    "Eq", "S", "floor", "ceiling", "Interval", "Union", "FiniteSet", "Min", "Max",
+}
+SAFE = re.compile(r"^[0-9A-Za-z_+\-*/^().,<>=\[\] ]+$")
+X = sp.symbols("x y z n a b t k m")
+LOCALS = {str(s): s for s in X}
+TRANSFORMS = standard_transformations + (implicit_multiplication_application,)
+
+
+def safe_parse(expr: str):
+    """parse_expr evalúa código: sólo se aceptan caracteres y nombres de una lista blanca."""
+    if not SAFE.match(expr):
+        raise ValueError(f"caracteres no permitidos en {expr!r}")
+    for name in re.findall(r"[A-Za-z_]+", expr):
+        if name not in ALLOWED_NAMES:
+            raise ValueError(f"nombre no permitido {name!r} en {expr!r}")
+    return parse_expr(expr.replace("^", "**"), local_dict=LOCALS, transformations=TRANSFORMS, evaluate=True)
+
+
+def same(a, b) -> bool:
+    try:
+        if isinstance(a, sp.Basic) and isinstance(b, sp.Basic) and (isinstance(a, sp.Set) or isinstance(b, sp.Set)):
+            return a == b
+        d = sp.simplify(a - b)
+        return d == 0
+    except Exception:
+        return a == b
+
+
+def grid_ok(ans: str):
+    """Reglas PAA de rejilla: positivo, ≤4 columnas, entero/decimal/fracción."""
+    if not re.fullmatch(r"(\d+(\.\d+)?|\.\d+|\d+/\d+)", ans):
+        return False, "formato de rejilla inválido"
+    if len(ans) > 4:
+        return False, "no cabe en 4 columnas"
+    if "/" in ans and ans.split("/")[1].strip("0") == "":
+        return False, "denominador cero"
+    return True, ""
+
+
+def to_fraction(s: str) -> Fraction:
+    return Fraction(s) if "/" in s else Fraction(s)
+
+
+def verify(item: dict) -> list[str]:
+    problems: list[str] = []
+    chk = item.get("check")
+    if not chk:
+        return ["sin check"]
+    try:
+        key = safe_parse(chk["answer"])
+    except Exception as e:  # noqa: BLE001
+        return [f"check.answer: {e}"]
+
+    if item["type"] == "mc":
+        opts = chk.get("options")
+        if not opts:
+            return ["mc sin check.options"]
+        vals = []
+        for i, o in enumerate(opts):
+            if o is None:
+                vals.append(None)
+                continue
+            try:
+                vals.append(safe_parse(o))
+            except Exception as e:  # noqa: BLE001
+                problems.append(f"opción {i}: {e}")
+                vals.append(None)
+        a = item["answer"]
+        if vals[a] is None:
+            problems.append("la clave no es verificable (opción no numérica)")
+        elif not same(vals[a], key):
+            problems.append(f"la clave {opts[a]} ≠ check.answer {chk['answer']}")
+        for i, v in enumerate(vals):
+            if i != a and v is not None and same(v, key):
+                problems.append(f"el distractor {i} también es correcto")
+        numeric = [v for v in vals if v is not None]
+        for i in range(len(numeric)):
+            for j in range(i + 1, len(numeric)):
+                if same(numeric[i], numeric[j]):
+                    problems.append("opciones repetidas")
+        if len(set(item["options"])) != 4:
+            problems.append("texto de opciones repetido")
+    elif item["type"] == "grid":
+        ok, why = grid_ok(item["answer"])
+        if not ok:
+            problems.append(why)
+        else:
+            if not same(sp.Rational(to_fraction(item["answer"])), key):
+                problems.append(f"answer {item['answer']} ≠ check.answer {chk['answer']}")
+            for alt in item.get("accept", []):
+                ok2, why2 = grid_ok(alt)
+                if ok2 and to_fraction(alt) != to_fraction(item["answer"]):
+                    # Decimales de precisión máxima los acepta el validador; aquí sólo equivalentes exactos.
+                    if "." not in alt:
+                        problems.append(f"accept {alt} no es equivalente")
+                elif not ok2:
+                    problems.append(f"accept {alt}: {why2}")
+        if key.is_number and key <= 0:
+            problems.append("la rejilla no admite respuestas ≤ 0")
+    return problems
+
+
+def main() -> int:
+    promote = "--promote" in sys.argv
+    only = sys.argv[sys.argv.index("--skill") + 1] if "--skill" in sys.argv else None
+    total = passed = failed_published = 0
+    report = []
+    for f in sorted(ITEMS.glob("*/*.json")):
+        if not f.parent.name.startswith(MATH_PREFIXES) or (only and f.parent.name != only):
+            continue
+        item = json.loads(f.read_text(encoding="utf-8"))
+        if item["status"] == "retired" or item["type"] not in ("mc", "grid"):
+            continue
+        total += 1
+        probs = verify(item)
+        flags = [p for p in item.get("flags", []) if not p.startswith("sympy:")]
+        if probs:
+            report.append(f"✗ {item['id']}: " + "; ".join(probs))
+            if item["status"] == "published":
+                failed_published += 1
+            if promote:
+                item["flags"] = flags + [f"sympy: {p}" for p in probs]
+                if item["status"] == "review":
+                    item["status"] = "draft"
+        else:
+            passed += 1
+            if promote:
+                if flags:
+                    item["flags"] = flags
+                else:
+                    item.pop("flags", None)
+                if item["status"] == "draft":
+                    item["status"] = "review"
+        if promote:
+            f.write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("\n".join(report))
+    print(f"verificados {total}: {passed} pasan, {total - passed} fallan")
+    return 1 if failed_published else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

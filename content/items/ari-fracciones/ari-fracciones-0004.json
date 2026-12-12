@@ -1,0 +1,28 @@
+{
+  "id": "ari-fracciones-0004",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\frac{2}{5} \\div 0.25$?",
+  "answer": "8/5",
+  "accept": [
+    "1.6",
+    "1.60"
+  ],
+  "solution": "Primero convertimos el decimal $0.25$ a fracción:\n\n$0.25 = \\frac{25}{100} = \\frac{1}{4}$\n\nAhora efectuamos la división multiplicando por el recíproco de $\\frac{1}{4}$:\n\n$\\frac{2}{5} \\div \\frac{1}{4} = \\frac{2}{5} \\times 4 = \\frac{8}{5}$\n\nEn forma decimal, $\\frac{8}{5} = 1.6$.",
+  "hint": "Convierte $0.25$ a su fracción equivalente y recuerda que dividir entre una fracción equivale a multiplicar por su recíproco.",
+  "check": {
+    "answer": "Rational(8,5)"
+  }
+}

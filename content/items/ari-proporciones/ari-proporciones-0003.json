@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-w2mx"
+  },
+  "stem": "Para pintar las aulas de una escuela, $6$ pintores trabajando al mismo ritmo tardan $12$ días. Si se incorporan $3$ pintores más con el mismo ritmo de trabajo, ¿cuántos días tardarán en pintar las mismas aulas?",
+  "options": [
+    "$8$ días",
+    "$9$ días",
+    "$18$ días",
+    "$24$ días"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al incorporarse $3$ pintores hay $6 + 3 = 9$ en total. Por proporcionalidad inversa, $6 \\times 12 = 9x$, de donde $x = \\frac{72}{9} = 8$ días.",
+    "Incorrecta. Se restaron los $3$ pintores adicionales directamente a los $12$ días ($12 - 3 = 9$), tratando la relación como una resta en vez de una proporción inversa.",
+    "Incorrecta. Se aplicó una regla de tres directa con $9$ pintores ($\\frac{12 \\times 9}{6} = 18$), lo cual es erróneo porque al aumentar los pintores deben disminuir los días.",
+    "Incorrecta. Se usó correctamente la proporción inversa, pero se tomó $3$ como el total de pintores en lugar de $6 + 3 = 9$ ($\\frac{6 \\times 12}{3} = 24$)."
+  ],
+  "solution": "1. Determinamos el nuevo número total de pintores:\n\n$$6 + 3 = 9\\text{ pintores}$$\n\n2. A mayor cantidad de pintores al mismo ritmo, menor es el número de días; por lo tanto, se trata de una proporción inversa donde el producto de pintores por días permanece constante:\n\n$$6 \\times 12 = 9 \\times x$$\n\n$$72 = 9x \\implies x = \\frac{72}{9} = 8$$\n\nTardarán **$8$ días** en pintar las aulas.",
+  "hint": "Suma primero los pintores nuevos a los originales y recuerda que, al haber más trabajadores al mismo ritmo, el tiempo disminuye de forma inversamente proporcional.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "9",
+      "18",
+      "24"
+    ]
+  }
+}

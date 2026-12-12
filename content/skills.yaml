@@ -1,0 +1,178 @@
+# Grafo de habilidades. section ∈ {lr, mat}; subscore = una de las 10 subpartes PAA-Tec.
+# Los nombres de las subpartes de Lectura y Redacción son una interpretación editable
+# (la guía oficial no se copia al repo).
+sections:
+  - { id: lr, name: Lectura y Redacción }
+  - { id: mat, name: Matemáticas }
+
+subscores:
+  - { id: lit, name: Textos literarios, section: lr }
+  - { id: nolit, name: Textos no literarios, section: lr }
+  - { id: vocab, name: Vocabulario en contexto, section: lr }
+  - { id: inferencia, name: Inferencia y evidencia, section: lr }
+  - { id: lectura, name: Idea central y estructura, section: lr }
+  - { id: redaccion, name: Redacción, section: lr }
+  - { id: aritmetica, name: Aritmética, section: mat }
+  - { id: algebra, name: Álgebra, section: mat }
+  - { id: geometria, name: Geometría, section: mat }
+  - { id: datos-prob, name: Datos y probabilidad, section: mat }
+
+skills:
+  # ===== Matemáticas · Aritmética =====
+  - id: ari-fracciones
+    name: Fracciones y decimales
+    section: mat
+    subscore: aritmetica
+    description: Operaciones con fracciones y decimales, orden y conversión, sin calculadora.
+  - id: ari-proporciones
+    name: Razones, proporciones y porcentajes
+    section: mat
+    subscore: aritmetica
+    prereqs: [ari-fracciones]
+    description: Regla de tres directa e inversa, porcentajes, aumentos y descuentos, escalas.
+  - id: ari-enteros
+    name: Enteros y divisibilidad
+    section: mat
+    subscore: aritmetica
+    description: Operaciones con enteros, jerarquía de operaciones, múltiplos, divisores, mcm y mcd, primos.
+  - id: ari-potencias
+    name: Potencias y raíces
+    section: mat
+    subscore: aritmetica
+    prereqs: [ari-enteros]
+    description: Leyes de exponentes, raíces, notación científica y simplificación de radicales.
+
+  # ===== Matemáticas · Álgebra =====
+  - id: alg-expresiones
+    name: Expresiones algebraicas
+    section: mat
+    subscore: algebra
+    prereqs: [ari-potencias]
+    description: Simplificar, desarrollar productos notables y factorizar expresiones.
+  - id: alg-lineales
+    name: Ecuaciones e inecuaciones lineales
+    section: mat
+    subscore: algebra
+    prereqs: [alg-expresiones]
+    description: Resolver y plantear ecuaciones e inecuaciones de primer grado.
+  - id: alg-sistemas
+    name: Sistemas de ecuaciones
+    section: mat
+    subscore: algebra
+    prereqs: [alg-lineales]
+    description: Sistemas 2×2 por sustitución, igualación o eliminación; planteamiento de problemas.
+  - id: alg-cuadraticas
+    name: Ecuaciones cuadráticas
+    section: mat
+    subscore: algebra
+    prereqs: [alg-expresiones]
+    description: Resolver por factorización o fórmula general; discriminante; problemas.
+  - id: alg-funciones
+    name: Funciones y gráficas
+    section: mat
+    subscore: algebra
+    prereqs: [alg-lineales]
+    description: Evaluar funciones, dominio, interpretar gráficas lineales y cuadráticas, pendiente y ordenada.
+
+  # ===== Matemáticas · Geometría =====
+  - id: geo-triangulos
+    name: Ángulos y triángulos
+    section: mat
+    subscore: geometria
+    description: Ángulos entre paralelas, suma de ángulos, teorema de Pitágoras, triángulos notables.
+  - id: geo-areas
+    name: Perímetros, áreas y volúmenes
+    section: mat
+    subscore: geometria
+    prereqs: [geo-triangulos]
+    description: Perímetro y área de figuras planas y compuestas; volumen y área de cuerpos.
+  - id: geo-analitica
+    name: Geometría analítica
+    section: mat
+    subscore: geometria
+    prereqs: [alg-lineales]
+    description: Distancia, punto medio, pendiente y ecuación de la recta en el plano cartesiano.
+  - id: geo-semejanza
+    name: Semejanza y trigonometría
+    section: mat
+    subscore: geometria
+    prereqs: [geo-triangulos, ari-proporciones]
+    description: Triángulos semejantes, razones trigonométricas en el triángulo rectángulo.
+
+  # ===== Matemáticas · Datos y probabilidad =====
+  - id: dat-estadistica
+    name: Estadística descriptiva
+    section: mat
+    subscore: datos-prob
+    description: Media, mediana, moda y rango; lectura de tablas y gráficas.
+  - id: dat-probabilidad
+    name: Probabilidad
+    section: mat
+    subscore: datos-prob
+    prereqs: [ari-fracciones]
+    description: Probabilidad clásica, eventos complementarios e independientes.
+  - id: dat-conteo
+    name: Conteo
+    section: mat
+    subscore: datos-prob
+    description: Principio multiplicativo, permutaciones y combinaciones sencillas.
+
+  # ===== Lectura y Redacción =====
+  - id: lit-sentido
+    name: Sentido del texto literario
+    section: lr
+    subscore: lit
+    description: Comprender trama, personajes, conflicto y tono en narrativa, poesía y teatro.
+  - id: lit-recursos
+    name: Recursos literarios
+    section: lr
+    subscore: lit
+    prereqs: [lit-sentido]
+    description: Figuras retóricas, narrador y punto de vista, efecto de una elección del autor.
+  - id: nolit-argumento
+    name: Tesis y argumentos
+    section: lr
+    subscore: nolit
+    description: Identificar tesis, argumentos, contraargumentos y postura del autor.
+  - id: nolit-datos
+    name: Textos con datos
+    section: lr
+    subscore: nolit
+    description: Relacionar el texto con tablas o gráficas que lo acompañan.
+  - id: vocab-contexto
+    name: Vocabulario en contexto
+    section: lr
+    subscore: vocab
+    description: Significado de una palabra o frase según su uso en el texto.
+  - id: inf-inferencia
+    name: Inferencia
+    section: lr
+    subscore: inferencia
+    description: Conclusiones que el texto apoya sin decirlas de forma explícita.
+  - id: inf-evidencia
+    name: Evidencia textual
+    section: lr
+    subscore: inferencia
+    prereqs: [inf-inferencia]
+    description: Elegir las líneas que mejor apoyan una respuesta anterior (pares de evidencia).
+  - id: lec-idea
+    name: Idea central y propósito
+    section: lr
+    subscore: lectura
+    description: Idea principal, propósito del autor y resumen fiel.
+  - id: lec-estructura
+    name: Estructura y relación entre textos
+    section: lr
+    subscore: lectura
+    prereqs: [lec-idea]
+    description: Función de un párrafo, organización del texto y comparación de dos textos.
+  - id: red-operaciones
+    name: Operaciones textuales
+    section: lr
+    subscore: redaccion
+    description: Elisión, adición, generalización, integración y particularización de enunciados.
+  - id: red-cohesion
+    name: Cohesión y corrección
+    section: lr
+    subscore: redaccion
+    description: Conectores, concordancia, puntuación y orden lógico de enunciados.

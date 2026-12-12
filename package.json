@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node pipeline/build-content.mjs && tsc --noEmit && vite build",
+    "build": "vite-node pipeline/build-content.ts && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "content": "node pipeline/build-content.mjs",
+    "content": "vite-node pipeline/build-content.ts -- --include-review",
+    "verify": "python -X utf8 pipeline/verify_math.py --promote",
     "sim": "vite-node engine/sim/report.ts"
   },
   "devDependencies": {

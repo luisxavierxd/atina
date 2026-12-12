@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un agricultor vendió por la mañana $\\frac{2}{5}$ de su cosecha de naranjas. Por la tarde vendió $\\frac{3}{4}$ de las naranjas que le quedaban y al final del día aún conservaba $54$ kilogramos. ¿Cuántos kilogramos de naranja cosechó originalmente?",
+  "options": [
+    "$120$",
+    "$180$",
+    "$216$",
+    "$360$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se obtiene al calcular la fracción vendida por la tarde ($\\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20}$) e igualarla a los $54$ kg restantes: $54 \\div \\frac{9}{20} = 120$.",
+    "Incorrecta: proviene de multiplicar directamente las dos fracciones del enunciado ($\\frac{2}{5} \\times \\frac{3}{4} = \\frac{3}{10}$) e igualar $\\frac{3}{10}$ del total a $54$ kg, obteniendo $180$.",
+    "Incorrecta: corresponde únicamente a los kilogramos que quedaban después de la venta de la mañana ($54 \\times 4 = 216$), olvidando recuperar lo vendido por la mañana.",
+    "Correcta: tras la mañana quedaron $\\frac{3}{5}$ de la cosecha y tras la tarde quedó $\\frac{1}{4}$ de ese resto, es decir, $\\frac{3}{20}$ del total; como $\\frac{3}{20}$ equivalen a $54$ kg, el total es $54 \\times \\frac{20}{3} = 360$ kg."
+  ],
+  "solution": "Trabajamos con las fracciones que **quedan** después de cada venta:\n\n1. Si por la mañana vendió $\\frac{2}{5}$ de la cosecha, le quedaron:\n\n$$1 - \\frac{2}{5} = \\frac{3}{5}$$\n\n2. Si por la tarde vendió $\\frac{3}{4}$ de lo que le quedaba, al final conservó $\\frac{1}{4}$ de esos $\\frac{3}{5}$:\n\n$$\\frac{1}{4} \\times \\frac{3}{5} = \\frac{3}{20}$$\n\n3. Como $\\frac{3}{20}$ de la cosecha total equivalen a $54$ kilogramos:\n\n$$\\text{Total} = 54 \\div \\frac{3}{20} = 54 \\times \\frac{20}{3} = 18 \\times 20 = 360 \\text{ kilogramos}$$",
+  "hint": "En lugar de enfocarte en lo que se vendió, determina qué fracción de la cosecha original representa lo que quedó al final del día.",
+  "check": {
+    "answer": "360",
+    "options": [
+      "120",
+      "180",
+      "216",
+      "360"
+    ]
+  }
+}

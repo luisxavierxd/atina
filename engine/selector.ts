@@ -88,10 +88,10 @@ function closestTo(ctx: SelectContext, units: Unit[], target: number): Unit | un
   return top[Math.floor(ctx.rng() * top.length)].u;
 }
 
-export interface Pick { unit: Unit; bucket: Bucket }
+export interface Selection { unit: Unit; bucket: Bucket }
 
 /** Sesión de hoy: 70 % habilidades débiles, 20 % repaso FSRS, 10 % reto. */
-export function pickToday(ctx: SelectContext): Pick | null {
+export function pickToday(ctx: SelectContext): Selection | null {
   const pool = ctx.units.filter((u) => eligible(ctx, u));
   if (pool.length === 0) return null;
   const r = ctx.rng();
@@ -110,7 +110,7 @@ export function pickToday(ctx: SelectContext): Pick | null {
 }
 
 /** Por tema: sólo habilidades permitidas, P objetivo en la zona 0.70–0.85. */
-export function pickTopic(ctx: SelectContext): Pick | null {
+export function pickTopic(ctx: SelectContext): Selection | null {
   const pool = ctx.units.filter((u) => eligible(ctx, u));
   if (pool.length === 0) return null;
   const fresh = pool.filter((u) => !u.items.some((it) => ctx.review.cards.has(it.id)));
@@ -120,7 +120,7 @@ export function pickTopic(ctx: SelectContext): Pick | null {
 }
 
 /** Diagnóstico: máxima información (P ≈ 0.5) en la habilidad más incierta (σ alta). */
-export function pickDiagnostic(ctx: SelectContext): Pick | null {
+export function pickDiagnostic(ctx: SelectContext): Selection | null {
   const pool = ctx.units.filter((u) => eligible(ctx, u) && u.items.length === 1);
   if (pool.length === 0) return null;
   const skills = [...new Set(pool.map((u) => u.skill))];

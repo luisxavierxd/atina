@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de simplificar la expresión $\\frac{1.4 - \\frac{1}{2}}{0.6 + \\frac{3}{4}}$?",
+  "options": [
+    "$\\frac{2}{3}$",
+    "$\\frac{8}{9}$",
+    "$\\frac{3}{2}$",
+    "$3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el numerador es $1.4 - 0.5 = 0.9 = \\frac{9}{10}$ y el denominador es $0.6 + 0.75 = 1.35 = \\frac{27}{20}$; al dividir $\\frac{9}{10} \\div \\frac{27}{20} = \\frac{180}{270} = \\frac{2}{3}$.",
+    "Incorrecta: se obtiene al escribir erróneamente $\\frac{1}{2}$ como $0.2$, obteniendo $\\frac{1.4 - 0.2}{1.35} = \\frac{1.2}{1.35} = \\frac{8}{9}$.",
+    "Incorrecta: resulta de invertir el cociente y dividir el denominador entre el numerador ($\\frac{1.35}{0.9} = \\frac{3}{2}$).",
+    "Incorrecta: surge de expresar $1.4 = \\frac{7}{5}$ y $0.6 = \\frac{3}{5}$, y operar numeradores y denominadores por separado: $\\frac{7-1}{5-2} = 2$ sobre $\\frac{3+3}{5+4} = \\frac{2}{3}$, dando $2 \\div \\frac{2}{3} = 3$."
+  ],
+  "solution": "Convertimos las fracciones a decimales (o todo a fracciones) para operar con claridad:\n\n- Numerador: $1.4 - \\frac{1}{2} = 1.4 - 0.5 = 0.9 = \\frac{9}{10}$\n- Denominador: $0.6 + \\frac{3}{4} = 0.6 + 0.75 = 1.35 = \\frac{27}{20}$\n\nDividimos el numerador entre el denominador:\n\n$$\\frac{9}{10} \\div \\frac{27}{20} = \\frac{9}{10} \\times \\frac{20}{27} = \\frac{180}{270} = \\frac{2}{3}$$",
+  "hint": "Expresa todos los números en el mismo formato (solo decimales o solo fracciones) y calcula por separado el numerador y el denominador.",
+  "check": {
+    "answer": "Rational(2,3)",
+    "options": [
+      "Rational(2,3)",
+      "Rational(8,9)",
+      "Rational(3,2)",
+      "3"
+    ]
+  }
+}

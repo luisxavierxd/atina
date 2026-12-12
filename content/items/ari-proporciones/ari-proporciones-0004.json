@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-w2mx"
+  },
+  "stem": "Una tienda de ropa aplicó un descuento del $20\\%$ a una chamarra. La semana siguiente aplicó un descuento adicional del $25\\%$ sobre el precio ya rebajado, con lo que el precio final fue de $660$ pesos. ¿Cuál era el precio original de la chamarra?",
+  "options": [
+    "$880$ pesos",
+    "$924$ pesos",
+    "$990$ pesos",
+    "$1100$ pesos"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Solo se revirtió el segundo descuento del $25\\%$ ($660 \\div 0.75 = 880$), omitiendo el primer descuento del $20\\%$.",
+    "Incorrecta. Aunque el descuento acumulado equivale al $40\\%$, se sumó el $40\\%$ al precio final ($660 \\times 1.40 = 924$) en lugar de dividir entre $0.60$.",
+    "Incorrecta. Se aplicaron aumentos sucesivos del $25\\%$ y del $20\\%$ sobre el precio final ($660 \\times 1.25 \\times 1.20 = 990$), lo cual no revierte los descuentos originales.",
+    "Correcta. Tras un descuento del $20\\%$ se paga el $80\\%$ ($0.80$) y tras un $25\\%$ adicional se paga el $75\\%$ de esa cantidad ($0.80 \\times 0.75 = 0.60$). Por tanto, el precio original es $\\frac{660}{0.60} = 1100$ pesos."
+  ],
+  "solution": "Sea $P$ el precio original de la chamarra.\n\n1. Después del primer descuento del $20\\%$, queda el $80\\%$ del precio original:\n\n$$0.80P$$\n\n2. Después del segundo descuento del $25\\%$ sobre el precio rebajado, queda el $75\\%$ de esa cantidad:\n\n$$0.75 \\times 0.80P = 0.60P$$\n\n3. Igualamos al precio final y despejamos $P$:\n\n$$0.60P = 660 \\implies P = \\frac{660}{0.60} = \\frac{6600}{6} = 1100$$\n\nEl precio original de la chamarra era de **$1100$ pesos**.",
+  "hint": "Encuentra qué porcentaje del precio original representa el precio final multiplicando los factores que quedan tras cada descuento, y luego despeja el valor inicial.",
+  "check": {
+    "answer": "1100",
+    "options": [
+      "880",
+      "924",
+      "990",
+      "1100"
+    ]
+  }
+}

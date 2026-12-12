@@ -1,0 +1,25 @@
+{
+  "id": "ari-fracciones-0009",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tinaco tenía cierta cantidad de agua al inicio del día. Por la mañana se consumió $\\frac{2}{7}$ de esa cantidad; por la tarde se utilizaron $14.5$ litros adicionales, y por la noche se gastó $\\frac{1}{3}$ del agua que aún quedaba. Si al final del día quedaron $22$ litros en el tinaco, ¿cuántos litros de agua había al inicio del día?",
+  "answer": "66.5",
+  "accept": [],
+  "solution": "Resolvemos trabajando hacia atrás desde el final del día:\n\n1. Por la noche se gastó $\\frac{1}{3}$ de lo que quedaba, así que los $22$ litros finales equivalen a $\\frac{2}{3}$ de esa cantidad. Antes de la noche había:\n\n$22 \\div \\frac{2}{3} = 22 \\times \\frac{3}{2} = 33$ litros.\n\n2. Antes de extraer los $14.5$ litros de la tarde había:\n\n$33 + 14.5 = 47.5$ litros.\n\n3. Como en la mañana se consumió $\\frac{2}{7}$ del contenido inicial, los $47.5$ litros representan $1 - \\frac{2}{7} = \\frac{5}{7}$ del total inicial. Por lo tanto, al inicio del día había:\n\n$47.5 \\div \\frac{5}{7} = \\frac{47.5}{5} \\times 7 = 9.5 \\times 7 = 66.5$ litros.",
+  "hint": "Trabaja hacia atrás desde los $22$ litros finales: si por la noche se gastó $\\frac{1}{3}$, entonces $22$ litros representan $\\frac{2}{3}$ de lo que había antes de la noche.",
+  "check": {
+    "answer": "Rational(133,2)"
+  }
+}

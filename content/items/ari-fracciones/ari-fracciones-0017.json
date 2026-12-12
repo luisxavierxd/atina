@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un rollo de listón mide $12.6$ metros. Para adornar un salón, primero se cortan $4$ tiras de $1.35$ metros cada una y el resto del listón se divide en $6$ trozos iguales. ¿Cuántos metros mide cada uno de esos $6$ trozos?",
+  "options": [
+    "$0.9$",
+    "$1.2$",
+    "$1.875$",
+    "$2.1$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de dividir entre $6$ el listón ya cortado ($5.4 \\div 6 = 0.9$) en lugar del listón restante.",
+    "Correcta: las $4$ tiras miden $4 \\times 1.35 = 5.4$ metros, quedan $12.6 - 5.4 = 7.2$ metros, y al dividir entre $6$ cada trozo mide $7.2 \\div 6 = 1.2$ metros.",
+    "Incorrecta: se obtiene al restar solo una tira ($12.6 - 1.35 = 11.25$) en vez de las $4$, y dividir $11.25 \\div 6 = 1.875$.",
+    "Incorrecta: proviene de dividir la longitud total del rollo entre $6$ ($12.6 \\div 6 = 2.1$) omitiendo las $4$ tiras cortadas."
+  ],
+  "solution": "1. Calculamos la longitud total de las $4$ tiras cortadas:\n\n$$4 \\times 1.35 = 5.4 \\text{ metros}$$\n\n2. Restamos esa cantidad al rollo original:\n\n$$12.6 - 5.4 = 7.2 \\text{ metros}$$\n\n3. Dividimos el listón restante en $6$ trozos iguales:\n\n$$7.2 \\div 6 = 1.2 \\text{ metros}$$",
+  "hint": "Calcula primero cuántos metros ocupan juntas las $4$ tiras y réstalos del total antes de dividir entre $6$.",
+  "check": {
+    "answer": "Rational(6,5)",
+    "options": [
+      "Rational(9,10)",
+      "Rational(6,5)",
+      "Rational(15,8)",
+      "Rational(21,10)"
+    ]
+  }
+}

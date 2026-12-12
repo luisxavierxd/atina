@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, Diego compró un cuaderno de $28.50$ pesos y un lápiz de $6.75$ pesos. Si pagó con un billete de $50$ pesos, ¿cuántos pesos recibió de cambio?",
+  "options": [
+    "$14.25$",
+    "$14.75$",
+    "$15.25$",
+    "$15.75$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al restar bien la parte entera hasta $14$, pero conservar los $.25$ del total gastado en lugar de calcular $1.00 - 0.25 = 0.75$.",
+    "Correcta: el gasto total es $28.50 + 6.75 = 35.25$ pesos, y el cambio es $50.00 - 35.25 = 14.75$ pesos.",
+    "Incorrecta: resulta de restar $50 - 35 = 15$ y bajar el $.25$ sin hacer el préstamo necesario en los decimales.",
+    "Incorrecta: se produce al olvidar llevar $1$ unidad cuando se suma $0.50 + 0.75$, obteniendo un gasto erróneo de $34.25$ y luego $50.00 - 34.25 = 15.75$."
+  ],
+  "solution": "Primero calculamos el total de la compra alineando el punto decimal:\n\n$$28.50 + 6.75 = 35.25$$\n\nDespués restamos esa cantidad a los $50.00$ pesos con los que pagó:\n\n$$50.00 - 35.25 = 14.75$$\n\nDiego recibió $14.75$ pesos de cambio.",
+  "hint": "Primero suma los precios de ambos artículos y luego resta ese total a $50.00$.",
+  "check": {
+    "answer": "Rational(59,4)",
+    "options": [
+      "Rational(57,4)",
+      "Rational(59,4)",
+      "Rational(61,4)",
+      "Rational(63,4)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0020",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si la barra sobre una o más cifras indica que se repiten indefinidamente (por ejemplo, $0.\\overline{3} = 0.333\\ldots$), ¿cuál es el valor exacto de $\\frac{0.\\overline{3} + 0.1\\overline{6}}{0.\\overline{45} - 0.\\overline{18}}$?",
+  "options": [
+    "$\\frac{5}{3}$",
+    "$\\frac{46}{27}$",
+    "$\\frac{11}{6}$",
+    "$\\frac{50}{27}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al convertir $0.\\overline{27}$ como $\\frac{27}{90} = \\frac{3}{10}$ (usando $90$ en vez de $99$) y dividir $\\frac{1}{2} \\div \\frac{3}{10} = \\frac{5}{3}$.",
+    "Incorrecta: resulta de truncar los decimales periódicos y calcular $\\frac{0.3 + 0.16}{0.45 - 0.18} = \\frac{0.46}{0.27} = \\frac{46}{27}$.",
+    "Correcta: al convertir exactamente cada decimal periódico, el numerador es $\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$ y el denominador es $\\frac{45}{99} - \\frac{18}{99} = \\frac{27}{99} = \\frac{3}{11}$, cuyo cociente es $\\frac{1}{2} \\div \\frac{3}{11} = \\frac{11}{6}$.",
+    "Incorrecta: surge de calcular bien el numerador ($\\frac{1}{2} = 0.5$), pero tratar el denominador $0.\\overline{27}$ como decimal exacto $\\frac{27}{100}$, lo que da $\\frac{1}{2} \\div \\frac{27}{100} = \\frac{50}{27}$."
+  ],
+  "solution": "Convertimos cada decimal periódico a su fracción exacta:\n\n- $0.\\overline{3} = \\frac{3}{9} = \\frac{1}{3}$\n- $0.1\\overline{6} = \\frac{16 - 1}{90} = \\frac{15}{90} = \\frac{1}{6}$\n- $0.\\overline{45} = \\frac{45}{99} = \\frac{5}{11}$\n- $0.\\overline{18} = \\frac{18}{99} = \\frac{2}{11}$\n\nCalculamos el numerador y el denominador por separado:\n\n$$\\text{Numerador: } \\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}$$\n\n$$\\text{Denominador: } \\frac{5}{11} - \\frac{2}{11} = \\frac{3}{11}$$\n\nFinalmente realizamos la división:\n\n$$\\frac{1}{2} \\div \\frac{3}{11} = \\frac{1}{2} \\times \\frac{11}{3} = \\frac{11}{6}$$",
+  "hint": "No trunques los decimales; convierte primero cada decimal periódico (puro o mixto) en su fracción generatriz exacta antes de operar.",
+  "check": {
+    "answer": "Rational(11,6)",
+    "options": [
+      "Rational(5,3)",
+      "Rational(46,27)",
+      "Rational(11,6)",
+      "Rational(50,27)"
+    ]
+  }
+}

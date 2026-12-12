@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-w2mx"
+  },
+  "stem": "En el plano a escala de un parque, una longitud de $4$ cm representa $60$ m en la realidad. Si un sendero mide $10$ cm en el plano, ¿cuántos metros mide en la realidad?",
+  "options": [
+    "$24$ m",
+    "$66$ m",
+    "$150$ m",
+    "$600$ m"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de plantear una regla de tres inversa ($\\frac{4 \\times 60}{10} = 24$), pero la medida en el plano y la real son directamente proporcionales.",
+    "Incorrecta. Proviene de sumar la diferencia de centímetros ($10 - 4 = 6$) directamente a los $60$ m ($60 + 6 = 66$), usando una suma en lugar de una proporción.",
+    "Correcta. Cada centímetro en el plano equivale a $\\frac{60}{4} = 15$ m reales, así que $10$ cm equivalen a $10 \\times 15 = 150$ m.",
+    "Incorrecta. Se multiplicó $60 \\times 10 = 600$ y se omitió dividir el resultado entre $4$."
+  ],
+  "solution": "Como la escala es directamente proporcional, primero encontramos cuántos metros reales representa $1$ cm en el plano:\n\n$$\\frac{60}{4} = 15\\text{ m por cada cm}$$\n\nLuego multiplicamos por los $10$ cm que mide el sendero:\n\n$$15 \\times 10 = 150\\text{ m}$$\n\nEl sendero mide **$150$ m** en la realidad.",
+  "hint": "Calcula primero cuántos metros reales representa $1$ cm en el plano y después multiplica ese valor por $10$.",
+  "check": {
+    "answer": "150",
+    "options": [
+      "24",
+      "66",
+      "150",
+      "600"
+    ]
+  }
+}

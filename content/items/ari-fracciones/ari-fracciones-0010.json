@@ -1,0 +1,28 @@
+{
+  "id": "ari-fracciones-0010",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la suma de todas las fracciones irreducibles de la forma $\\frac{n}{15}$, donde $n$ es un entero positivo, que cumplen $0.3 < \\frac{n}{15} < 0.9\\overline{3}$ (la barra indica que el dígito $3$ se repite indefinidamente)?",
+  "answer": "13/5",
+  "accept": [
+    "2.6",
+    "2.60"
+  ],
+  "solution": "Primero convertimos los extremos de la desigualdad a quinceavos:\n\n- Para el extremo inferior: $0.3 \\times 15 = 4.5$, así que $0.3 = \\frac{4.5}{15}$.\n- Para el extremo superior, sea $x = 0.9\\overline{3}$. Entonces $100x - 10x = 93.\\overline{3} - 9.\\overline{3} = 84$, de donde $90x = 84$ y $x = \\frac{84}{90} = \\frac{14}{15}$.\n\nLa desigualdad queda como $\\frac{4.5}{15} < \\frac{n}{15} < \\frac{14}{15}$, por lo que los enteros posibles para $n$ son $5, 6, 7, 8, 9, 10, 11, 12$ y $13$ (se excluye $14$ porque la desigualdad es estricta).\n\nComo $\\frac{n}{15}$ debe ser irreducible y $15 = 3 \\times 5$, descartamos los múltiplos de $3$ ($6, 9, 12$) y de $5$ ($5, 10$). Quedan $n \\in \\{7, 8, 11, 13\\}$.\n\nSumamos las fracciones correspondientes:\n\n$\\frac{7}{15} + \\frac{8}{15} + \\frac{11}{15} + \\frac{13}{15} = \\frac{39}{15} = \\frac{13}{5}$\n\nEn forma decimal, $\\frac{13}{5} = 2.6$.",
+  "hint": "Convierte ambos extremos de la desigualdad a fracciones con denominador $15$, identifica los enteros $n$ estrictamente entre esos límites y conserva solo los que no compartan factores primos con $15$.",
+  "check": {
+    "answer": "Rational(13,5)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-w2mx"
+  },
+  "stem": "En una encuesta aplicada a $200$ estudiantes de preparatoria, el $15\\%$ indicó que llega a la escuela en bicicleta. ¿Cuántos estudiantes llegan en bicicleta?",
+  "options": [
+    "$15$",
+    "$30$",
+    "$170$",
+    "$185$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se tomó el número del porcentaje ($15$) directamente como la cantidad de estudiantes, sin aplicarlo al total de $200$.",
+    "Correcta. El $15\\%$ de $200$ es $\\frac{15}{100} \\times 200 = 30$ estudiantes.",
+    "Incorrecta. Corresponde a los estudiantes que no llegan en bicicleta ($200 - 30 = 170$), en lugar de los que sí la utilizan.",
+    "Incorrecta. Se restó $15$ directamente al total ($200 - 15 = 185$), confundiendo un porcentaje con una cantidad fija."
+  ],
+  "solution": "Para calcular el $15\\%$ de $200$, convertimos el porcentaje a fracción y multiplicamos por el total:\n\n$$\\frac{15}{100} \\times 200 = 15 \\times 2 = 30$$\n\nPor lo tanto, **$30$** estudiantes llegan en bicicleta.",
+  "hint": "Recuerda que un porcentaje indica cuántas partes de cada $100$ cumplen una condición; aquí el total es $200$, es decir, dos centenas.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "15",
+      "30",
+      "170",
+      "185"
+    ]
+  }
+}

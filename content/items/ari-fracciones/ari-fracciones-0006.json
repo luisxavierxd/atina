@@ -1,0 +1,28 @@
+{
+  "id": "ari-fracciones-0006",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de costura hay un rollo con $12$ metros de tela. Primero se utiliza $\\frac{1}{4}$ del rollo para hacer manteles y, de la tela que sobra, se corta $\\frac{2}{5}$ para confeccionar cojines. ¿Cuántos metros de tela quedan sin usar?",
+  "answer": "5.4",
+  "accept": [
+    "27/5",
+    "5.40"
+  ],
+  "solution": "Primero calculamos cuánta tela se usa en los manteles:\n\n$\\frac{1}{4} \\times 12 = 3$ metros.\n\nDespués del primer corte sobran:\n\n$12 - 3 = 9$ metros.\n\nDe esos $9$ metros se cortan $\\frac{2}{5}$, por lo que queda sin usar $\\frac{3}{5}$ del sobrante:\n\n$\\frac{3}{5} \\times 9 = \\frac{27}{5} = 5.4$ metros.",
+  "hint": "Calcula primero cuántos metros quedan después del primer corte; la segunda fracción se aplica sobre ese sobrante y no sobre los $12$ metros originales.",
+  "check": {
+    "answer": "Rational(27,5)"
+  }
+}

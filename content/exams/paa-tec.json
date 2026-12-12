@@ -1,0 +1,27 @@
+{
+  "id": "paa-tec",
+  "name": "PAA · Tec de Monterrey",
+  "lang": "es",
+  "sections": [
+    { "id": "lr", "name": "Lectura y Redacción", "items": 70, "minutes": 75, "scale": [200, 800],
+      "subscores": ["lit", "nolit", "vocab", "inferencia", "lectura", "redaccion"] },
+    { "id": "mat", "name": "Matemáticas", "items": 55, "minutes": 60, "scale": [200, 800],
+      "subscores": ["aritmetica", "algebra", "geometria", "datos-prob"] }
+  ],
+  "subscoreScale": [10, 40],
+  "total": [400, 1600],
+  "options": 4,
+  "penalty": 0,
+  "calculator": false,
+  "order": "difficulty-asc-except-passages",
+  "experimental": { "items": 25, "minutes": 30, "pool": ["lr", "mat"], "scored": false },
+  "itemTypes": ["mc", "grid", "passage-set", "segment-set"],
+  "subscoreWeights": {
+    "lit": 2, "nolit": 2, "vocab": 1, "inferencia": 2, "lectura": 2, "redaccion": 3,
+    "aritmetica": 3, "algebra": 4, "geometria": 3, "datos-prob": 2
+  },
+  "scoreMap": { "section": { "center": 500, "slope": 110 }, "subscore": { "center": 25, "slope": 5.5 } },
+  "typicalB": 0,
+  "diagnostic": { "minutes": 20, "itemsPerSkill": 1 },
+  "accent": "#7a2a3a"
+}

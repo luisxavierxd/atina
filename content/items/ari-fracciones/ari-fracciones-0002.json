@@ -1,0 +1,28 @@
+{
+  "id": "ari-fracciones-0002",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un mercado, Sofía compró $1.5$ kilogramos de jitomate y $2.25$ kilogramos de papa. ¿Cuántos kilogramos de verdura compró en total?",
+  "answer": "3.75",
+  "accept": [
+    "15/4",
+    "30/8"
+  ],
+  "solution": "Se suman las dos cantidades alineando el punto decimal (escribiendo $1.5 = 1.50$):\n\n$1.50 + 2.25 = 3.75$\n\nEn total, Sofía compró $3.75$ kilogramos (equivalente a $\\frac{15}{4}$ kg).",
+  "hint": "Alinea los puntos decimales antes de sumar; puedes escribir $1.5$ como $1.50$ para facilitar el cálculo.",
+  "check": {
+    "answer": "Rational(15,4)"
+  }
+}

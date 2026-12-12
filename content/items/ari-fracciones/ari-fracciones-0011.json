@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el número decimal equivalente a la fracción $\\frac{1}{4}$?",
+  "options": [
+    "$0.14$",
+    "$0.25$",
+    "$0.4$",
+    "$1.4$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al juntar el numerador $1$ y el denominador $4$ después del punto decimal en lugar de realizar la división.",
+    "Correcta: al dividir $1 \\div 4$ (o amplificar a $\\frac{25}{100}$) se obtiene exactamente $0.25$.",
+    "Incorrecta: corresponde a tomar solo el denominador como décimos ($\\frac{4}{10} = 0.4$).",
+    "Incorrecta: proviene de escribir el numerador como parte entera y el denominador como parte decimal."
+  ],
+  "solution": "Para convertir $\\frac{1}{4}$ a número decimal, se divide el numerador entre el denominador o se busca una fracción equivalente con denominador $100$:\n\n$$\\frac{1}{4} = \\frac{1 \\times 25}{4 \\times 25} = \\frac{25}{100} = 0.25$$",
+  "hint": "Divide el numerador entre el denominador, o multiplica ambos por un número que convierta el denominador en $100$.",
+  "check": {
+    "answer": "Rational(1,4)",
+    "options": [
+      "Rational(7,50)",
+      "Rational(1,4)",
+      "Rational(2,5)",
+      "Rational(7,5)"
+    ]
+  }
+}

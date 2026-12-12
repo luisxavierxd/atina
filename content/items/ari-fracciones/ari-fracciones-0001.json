@@ -1,0 +1,32 @@
+{
+  "id": "ari-fracciones-0001",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $\\frac{2}{5} + \\frac{1}{5}$?",
+  "answer": "3/5",
+  "accept": [
+    "0.6",
+    ".6",
+    "0.60",
+    ".60",
+    "6/10",
+    "9/15"
+  ],
+  "solution": "Como ambas fracciones tienen el mismo denominador ($5$), se suman los numeradores y se conserva el denominador:\n\n$\\frac{2}{5} + \\frac{1}{5} = \\frac{2 + 1}{5} = \\frac{3}{5}$\n\nEn forma decimal, $\\frac{3}{5} = 0.6$.",
+  "hint": "Cuando dos fracciones tienen el mismo denominador, conserva ese denominador y suma únicamente los numeradores.",
+  "check": {
+    "answer": "Rational(3,5)"
+  }
+}

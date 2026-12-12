@@ -1,0 +1,30 @@
+{
+  "id": "ari-fracciones-0005",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En la recta numérica, ¿qué número se encuentra exactamente a la mitad entre $\\frac{2}{5}$ y $1.1$?",
+  "answer": "3/4",
+  "accept": [
+    "0.75",
+    ".75",
+    "6/8",
+    "9/12"
+  ],
+  "solution": "El punto medio entre dos números se obtiene promediándolos. Primero convertimos $\\frac{2}{5}$ a decimal:\n\n$\\frac{2}{5} = 0.4$\n\nSumamos ambos valores y dividimos entre $2$:\n\n$\\frac{0.4 + 1.1}{2} = \\frac{1.5}{2} = 0.75$\n\nEn forma de fracción irreducible, $0.75 = \\frac{3}{4}$.",
+  "hint": "Expresa ambos números en la misma forma (ambos como decimales o ambos como fracciones), súmalos y divide el resultado entre $2$.",
+  "check": {
+    "answer": "Rational(3,4)"
+  }
+}

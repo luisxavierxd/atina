@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tinaco tiene una capacidad de $600$ litros y contiene agua hasta $\\frac{3}{4}$ de su capacidad. Si se utilizan $\\frac{2}{5}$ del agua que hay en el tinaco para regar un huerto, ¿cuántos litros de agua quedan en el tinaco?",
+  "options": [
+    "$180$",
+    "$210$",
+    "$270$",
+    "$360$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde a los litros utilizados para regar ($\\frac{2}{5}$ de $450 = 180$), olvidando restarlos para hallar el agua que queda.",
+    "Incorrecta: se obtiene al calcular $\\frac{2}{5}$ de la capacidad total ($\\frac{2}{5} \\times 600 = 240$) en lugar de $\\frac{2}{5}$ del agua disponible, y restar $450 - 240 = 210$.",
+    "Correcta: el tinaco tiene $\\frac{3}{4} \\times 600 = 450$ litros; al usar $\\frac{2}{5}$ quedan $\\frac{3}{5}$ de esos $450$ litros, es decir, $270$ litros.",
+    "Incorrecta: resulta de calcular $\\frac{3}{5}$ de la capacidad total ($600$ litros) ignorando que el tinaco no estaba lleno."
+  ],
+  "solution": "1. Calculamos cuántos litros de agua había inicialmente en el tinaco:\n\n$$\\frac{3}{4} \\times 600 = 450 \\text{ litros}$$\n\n2. Calculamos cuántos litros se usaron para regar:\n\n$$\\frac{2}{5} \\times 450 = 180 \\text{ litros}$$\n\n3. Restamos para obtener los litros que quedan:\n\n$$450 - 180 = 270 \\text{ litros}$$",
+  "hint": "Primero determina cuántos litros había realmente en el tinaco; la fracción $\\frac{2}{5}$ se aplica sobre esa cantidad, no sobre los $600$ litros.",
+  "check": {
+    "answer": "270",
+    "options": [
+      "180",
+      "210",
+      "270",
+      "360"
+    ]
+  }
+}

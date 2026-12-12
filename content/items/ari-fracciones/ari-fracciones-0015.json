@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el resultado de $\\frac{3}{4} \\div \\frac{9}{8} - \\frac{1}{2}$?",
+  "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{11}{32}$",
+    "$\\frac{7}{6}$",
+    "$\\frac{6}{5}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: por jerarquía de operaciones se realiza primero $\\frac{3}{4} \\div \\frac{9}{8} = \\frac{3}{4} \\times \\frac{8}{9} = \\frac{2}{3}$, y luego $\\frac{2}{3} - \\frac{1}{2} = \\frac{4-3}{6} = \\frac{1}{6}$.",
+    "Incorrecta: se obtiene al multiplicar $\\frac{3}{4} \\times \\frac{9}{8} = \\frac{27}{32}$ sin invertir la segunda fracción, y después restar $\\frac{1}{2} = \\frac{16}{32}$ para llegar a $\\frac{11}{32}$.",
+    "Incorrecta: resulta de realizar bien la división ($\\frac{2}{3}$), pero sumar $\\frac{1}{2}$ en vez de restarlo: $\\frac{2}{3} + \\frac{1}{2} = \\frac{7}{6}$.",
+    "Incorrecta: ocurre al incumplir la jerarquía de operaciones y efectuar primero $\\frac{9}{8} - \\frac{1}{2} = \\frac{5}{8}$, para luego calcular $\\frac{3}{4} \\div \\frac{5}{8} = \\frac{6}{5}$."
+  ],
+  "solution": "Por jerarquía de operaciones, resolvemos primero la división multiplicando por el recíproco de $\\frac{9}{8}$:\n\n$$\\frac{3}{4} \\div \\frac{9}{8} = \\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36} = \\frac{2}{3}$$\n\nAhora restamos $\\frac{1}{2}$ usando el denominador común $6$:\n\n$$\\frac{2}{3} - \\frac{1}{2} = \\frac{4}{6} - \\frac{3}{6} = \\frac{1}{6}$$",
+  "hint": "Recuerda que la división se realiza antes que la resta, y que dividir entre una fracción equivale a multiplicar por su recíproco.",
+  "check": {
+    "answer": "Rational(1,6)",
+    "options": [
+      "Rational(1,6)",
+      "Rational(11,32)",
+      "Rational(7,6)",
+      "Rational(6,5)"
+    ]
+  }
+}

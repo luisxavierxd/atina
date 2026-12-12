@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-w2mx"
+  },
+  "stem": "En un taller comunitario de artes, la razón entre el número de mujeres y el número de hombres es de $3:2$. Al mes siguiente, el número de mujeres aumenta en un $20\\%$ y el número de hombres disminuye en un $10\\%$, con lo que resulta haber $27$ mujeres más que hombres. ¿Cuántas personas había en total en el taller originalmente?",
+  "options": [
+    "$54$",
+    "$75$",
+    "$81$",
+    "$90$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se sumó $20\\%$ y se restó $10\\%$ directamente a los porcentajes iniciales del total ($60\\% + 20\\% = 80\\%$ y $40\\% - 10\\% = 30\\%$), suponiendo que la diferencia de $27$ es el $50\\%$ del total ($27 \\div 0.50 = 54$).",
+    "Correcta. Al representar las cantidades iniciales como $3k$ mujeres y $2k$ hombres, después de los cambios hay $3.6k$ mujeres y $1.8k$ hombres. Como $3.6k - 1.8k = 1.8k = 27$, se obtiene $k = 15$ y el total original es $5k = 75$.",
+    "Incorrecta. Corresponde al total de personas después de los cambios ($54 + 27 = 81$) en lugar del total original.",
+    "Incorrecta. Se sumaron los porcentajes de cambio ($20\\% + 10\\% = 30\\%$) y se supuso que $27$ representa directamente el $30\\%$ del total original ($27 \\div 0.30 = 90$)."
+  ],
+  "solution": "1. Por la razón $3:2$, representamos las cantidades originales como $3k$ mujeres y $2k$ hombres, con un total original de $3k + 2k = 5k$ personas.\n\n2. Aplicamos los cambios porcentuales a cada grupo por separado:\n- Mujeres nuevas: $3k \\times 1.20 = 3.6k$\n- Hombres nuevos: $2k \\times 0.90 = 1.8k$\n\n3. Planteamos la diferencia final de $27$ personas:\n\n$$3.6k - 1.8k = 27$$\n\n$$1.8k = 27 \\implies k = \\frac{27}{1.8} = \\frac{270}{18} = 15$$\n\n4. Calculamos el total original de personas:\n\n$$5k = 5 \\times 15 = 75$$\n\nOriginalmente había **$75$** personas en el taller ($45$ mujeres y $30$ hombres).",
+  "hint": "Expresa las cantidades originales como $3k$ mujeres y $2k$ hombres, aplica el aumento y la disminución a cada grupo por separado y usa la diferencia de $27$ para hallar $k$.",
+  "check": {
+    "answer": "75",
+    "options": [
+      "54",
+      "75",
+      "81",
+      "90"
+    ]
+  }
+}

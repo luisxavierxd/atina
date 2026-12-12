@@ -1,0 +1,33 @@
+{
+  "id": "ari-fracciones-0008",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una ferretería se miden cuatro brocas cuyos diámetros, en pulgadas, son $\\frac{5}{8}$, $0.65$, $\\frac{2}{3}$ y $\\frac{7}{12}$. ¿Cuál es la diferencia, expresada como fracción, entre el diámetro de la broca más gruesa y el de la más delgada?",
+  "answer": "1/12",
+  "accept": [
+    "2/24",
+    "3/36",
+    "4/48",
+    "5/60",
+    "6/72",
+    "7/84",
+    "8/96"
+  ],
+  "solution": "Para ordenar los cuatro diámetros, expresamos cada fracción en forma decimal:\n\n- $\\frac{7}{12} = 0.58\\overline{3}$\n- $\\frac{5}{8} = 0.625$\n- $0.65 = 0.650$\n- $\\frac{2}{3} = 0.\\overline{6}$\n\nOrdenados de menor a mayor: $\\frac{7}{12} < \\frac{5}{8} < 0.65 < \\frac{2}{3}$.\n\nLa broca más gruesa mide $\\frac{2}{3}$ de pulgada y la más delgada $\\frac{7}{12}$ de pulgada. Calculamos su diferencia:\n\n$\\frac{2}{3} - \\frac{7}{12} = \\frac{8}{12} - \\frac{7}{12} = \\frac{1}{12}$.",
+  "hint": "Convierte las fracciones a decimales (o compáralas por pares) para ordenar los cuatro diámetros de menor a mayor, y luego resta el menor al mayor en forma de fracción.",
+  "check": {
+    "answer": "Rational(1,12)"
+  }
+}
