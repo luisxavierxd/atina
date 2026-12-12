@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un artesano corta dos piezas triangulares semejantes de cerámica para un mosaico. El área de la pieza pequeña es de $18\\text{ cm}^2$ y el área de la pieza grande es de $50\\text{ cm}^2$. Si el lado más largo de la pieza pequeña mide $9\\text{ cm}$, ¿cuántos centímetros mide el lado más largo de la pieza grande?",
   "answer": "15",

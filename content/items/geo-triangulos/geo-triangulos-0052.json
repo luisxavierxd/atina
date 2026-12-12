@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Los catetos de un triángulo rectángulo miden $3\\text{ cm}$ y $4\\text{ cm}$. ¿Cuál es la longitud de su hipotenusa?",
   "options": [

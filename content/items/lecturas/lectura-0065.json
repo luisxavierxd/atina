@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0065",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.12,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "passageId": "lectura-0065",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es el propósito principal de la crónica?",
+      "options": [
+        "Criticar con severidad a los familiares que usan mal la tecnología.",
+        "Narrar con humor los problemas de administrar un grupo familiar y, al final, destacar el vínculo afectivo que lo sostiene.",
+        "Explicar cómo configurar y moderar un grupo de mensajería.",
+        "Denunciar la propagación de cadenas falsas en las redes."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El tono es cariñoso y burlón, no severo; además cierra con afecto.",
+        "Correcto: el tono humorístico del texto desemboca en una reflexión afectuosa.",
+        "El texto no ofrece instrucciones técnicas.",
+        "Las cadenas son sólo uno de los episodios, no el propósito central."
+      ],
+      "solution": "Los episodios (cadenas, saludos, votación) son cómicos y el último párrafo revela el valor afectivo del grupo.",
+      "hint": "Considera cómo termina el texto frente a cómo comienza."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "En «una «jurisdicción» (línea 8) inmensa», ¿qué significa la palabra jurisdicción?",
+      "options": [
+        "Ámbito sobre el cual alguien tiene autoridad.",
+        "Territorio geográfico que se puede recorrer.",
+        "Conjunto de obligaciones legales ante un tribunal.",
+        "Conflicto entre dos personas por una decisión."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: se refiere al alcance de las facultades del administrador.",
+        "No se habla de un territorio físico, sino de poderes dentro del grupo.",
+        "Aunque proviene del lenguaje jurídico, aquí no hay obligaciones legales ni tribunal real.",
+        "Un conflicto no es una jurisdicción."
+      ],
+      "solution": "La palabra se explica por la frase siguiente: sus «facultades» incluyen eliminar, silenciar y explicar.",
+      "hint": "Lee la oración que viene enseguida para ver qué «jurisdicción» detalla."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "En el segundo párrafo, ¿qué efecto humorístico produce la frase «Nadie se atrevió a recordarle que había estado de viaje»?",
+      "options": [
+        "Muestra que el narrador siente rencor hacia su tía.",
+        "Confirma que la cadena sí produce los milagros que promete.",
+        "Sugiere, sin decirlo, que el recibo bajó porque la tía no estaba en casa, lo cual desmiente su «milagro».",
+        "Explica que la familia teme a la tía Remedios."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No hay rencor; el tono es afectuoso.",
+        "Es al revés: la frase desmiente el supuesto milagro.",
+        "Correcto: la ironía deja que el lector llegue a la explicación real.",
+        "No se habla de miedo, sino de no querer romper la ilusión."
+      ],
+      "solution": "Un viaje implica menos consumo de luz; el narrador lo insinúa sin afirmarlo, lo que genera la ironía.",
+      "hint": "Pregúntate por qué podría bajar un recibo de luz si la casa está vacía."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué revela la frase de Lupita, «Es que los domingos sí se puede» (línea 30), sobre la forma en que decide el grupo?",
+      "options": [
+        "Que los domingos son el único día en que la mayoría puede reunirse.",
+        "Que Lupita tiene autoridad sobre los demás integrantes.",
+        "Que el narrador impuso el domingo como fecha oficial.",
+        "Que las decisiones se toman más por inercia y sentimiento que por razones claras."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Si hubiera una razón concreta, alguien la habría explicado.",
+        "Nada indica que Lupita mande en el grupo.",
+        "El narrador propuso sábado; el domingo ganó por aclamación.",
+        "Correcto: nadie sabe qué significa la frase y aun así gana."
+      ],
+      "solution": "El narrador aclara que «nadie supo explicar qué se podía», y aun así el argumento ganó.",
+      "hint": "Observa si la frase ofrece una razón verificable."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 30–31: «Nadie supo explicar qué se podía, pero el argumento ganó por aclamación.»",
+        "Líneas 26–27: «Veintidós votaron por el sábado, quince por el domingo y diez compartieron la fotografía de un gato.»",
+        "Línea 26: «Propuse un sábado.»",
+        "Líneas 25–26: «Nada, sin embargo, me preparó para la Gran Controversia de la Fecha de la Reunión.»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: señala que se aceptó un argumento sin sentido claro.",
+        "Muestra el resultado de la votación, no la forma en que se decidió.",
+        "Sólo informa de la propuesta inicial del narrador.",
+        "Presenta el episodio, pero no la decisión por inercia."
+      ],
+      "solution": "La frase indica explícitamente que el argumento ganó sin que nadie lo entendiera.",
+      "hint": "Busca la oración que dice cómo terminó la discusión.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cómo cambia el tono del texto en el último párrafo?",
+      "options": [
+        "Pasa del humor a la crítica abierta contra el grupo familiar.",
+        "Pasa de la burla cariñosa a una reflexión sentimental, sin abandonar del todo el humor.",
+        "Se mantiene exclusivamente humorístico, sin ningún matiz emotivo.",
+        "Pasa de la tristeza a la ironía."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay crítica abierta; el cierre es afectuoso.",
+        "Correcto: aunque hay una lista humorística de pérdidas, el cierre habla del cariño.",
+        "El cierre introduce un matiz emotivo claro.",
+        "El texto comienza con humor, no con tristeza."
+      ],
+      "solution": "El balance de pérdidas es cómico, pero la imagen de la abuela y el «ok» de madrugada transmite ternura.",
+      "hint": "Compara el inicio del texto con las dos últimas oraciones."
+    }
+  ]
+}

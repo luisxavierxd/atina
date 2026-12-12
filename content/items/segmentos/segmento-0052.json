@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0052",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0052",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué enunciado debe eliminarse porque repite información ya dada?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (3)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Repite lo que (4) ya afirma sobre los bordados contemporáneos.",
+        "Presenta los bordados; (6) depende de él y no puede sustituirlo.",
+        "Describe las fichas informativas, dato que no se repite.",
+        "Describe el inicio del recorrido; es información propia."
+      ],
+      "solution": "El enunciado (6) retoma sin aportar nada nuevo la mezcla de hilo industrial y figuras tradicionales de (4).",
+      "hint": "Cuando dos enunciados dicen lo mismo, elimina el que depende del otro.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (2) sustituye la enumeración de datos por una expresión más general?",
+      "options": [
+        "(2): Cada obra va acompañada de una ficha con información.",
+        "(2): Cada obra va acompañada de una ficha que explica la técnica, el origen de los materiales, el nombre de su autora y el año de su elaboración.",
+        "(2): Cada obra va acompañada de una ficha con los datos esenciales de su elaboración y su autoría.",
+        "(2): Cada obra va acompañada de una ficha que explica únicamente la técnica."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es tan vaga que se pierde que se trata de datos sobre la elaboración y la autoría.",
+        "Añade un dato más; no generaliza.",
+        "«Datos esenciales de su elaboración y su autoría» engloba la técnica, los materiales y la autora.",
+        "Deja solo uno de los datos; particulariza."
+      ],
+      "solution": "La clave reúne los tres datos bajo una expresión que los abarca y que no pierde precisión.",
+      "hint": "Un buen término general no debe vaciar el contenido.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué enunciado conviene agregar después de (5) para ampliar la descripción del montaje?",
+      "options": [
+        "El museo abre de martes a domingo en horario vespertino.",
+        "La iluminación evita reflejos sobre los hilos, lo que ayuda a distinguir los matices de cada tinte.",
+        "El montaje es sobrio y tiene vitrinas bajas.",
+        "La luz cálida resulta perjudicial y arruina la visibilidad de las piezas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un dato práctico, pero ajeno a la valoración del montaje.",
+        "Amplía lo dicho sobre la luz con una consecuencia concreta, sin repetirlo.",
+        "Repite lo dicho en (5).",
+        "Contradice la valoración positiva de (5)."
+      ],
+      "solution": "La adición desarrolla el aspecto de la luz y concuerda con la valoración del montaje.",
+      "hint": "Lo agregado debe ampliar, no repetir ni contradecir.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (7) y (8) en uno solo?",
+      "options": [
+        "(7) y (8): Como la ausencia de cédulas en inglés limita la visita de los turistas extranjeros, es una muestra que honra el trabajo artesanal y merece una visita.",
+        "(7) y (8): La ausencia de cédulas en inglés limita la visita de los turistas extranjeros y es una muestra que honra el trabajo artesanal y merece una visita.",
+        "(7) y (8): Porque la ausencia de cédulas en inglés limita la visita de los turistas extranjeros, es una muestra que honra el trabajo artesanal.",
+        "(7) y (8): Aunque la ausencia de cédulas en inglés limita la visita de los turistas extranjeros, es una muestra que honra el trabajo artesanal y merece una visita."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«Como» expresa causa y vuelve ilógico que el defecto motive el elogio.",
+        "La coordinación con «y» hace que «la ausencia» sea el sujeto de «honra el trabajo», lo que es absurdo.",
+        "Presenta la limitación como causa del elogio y omite que merece una visita.",
+        "«Aunque» conserva la concesión de «Aun así» y mantiene el sujeto correcto de la valoración final."
+      ],
+      "solution": "La clave transforma «Aun así» en una oración concesiva con «aunque», sin cambiar sujetos ni perder información.",
+      "hint": "Cuida que el sujeto de la segunda parte siga siendo la exposición.",
+      "operation": "integración"
+    }
+  ]
+}

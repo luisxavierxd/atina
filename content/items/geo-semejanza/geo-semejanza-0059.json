@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En la fachada de un centro cultural en Guanajuato hay un frontón con forma de triángulo isósceles de $12\\text{ m}$ de base y $8\\text{ m}$ de altura. Se desea instalar un vitral cuadrado de modo que su lado inferior descanse sobre la base del triángulo y sus dos vértices superiores toquen los otros dos lados del frontón. ¿Cuánto debe medir el lado del vitral?",
   "options": [

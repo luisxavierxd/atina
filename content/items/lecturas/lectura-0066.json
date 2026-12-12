@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0066",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "passageId": "lectura-0066",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Las dunas se forman sólo en los desiertos y nunca cerca del mar.",
+        "Las plantas son la única manera de detener el avance de las dunas.",
+        "Las dunas se desplazan por la acción del viento, a distintas velocidades, y esto puede controlarse.",
+        "Las dunas grandes avanzan más rápido que las pequeñas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto menciona dunas en desiertos y playas.",
+        "Además de plantas, se mencionan cercas de ramas y pastos.",
+        "Correcto: resume el movimiento, sus factores y las formas de controlarlo.",
+        "El texto dice lo contrario: las pequeñas se mueven más rápido."
+      ],
+      "solution": "El texto explica cómo se mueven, de qué depende la velocidad y cómo se evita el daño.",
+      "hint": "Piensa en el tema que abarcan todos los párrafos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "Según el texto, ¿por qué toda la duna se desplaza en la dirección en que sopla el viento?",
+      "options": [
+        "Porque los granos de arena se atraen entre sí y forman una masa.",
+        "Porque el viento traslada arena del lado de barlovento al lado de sotavento.",
+        "Porque la arena de sotavento es más húmeda y pesa menos.",
+        "Porque la pendiente de barlovento es más empinada."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se habla de atracción entre granos.",
+        "Correcto: al quitar arena de un lado y depositarla en el otro, la duna se corre.",
+        "La humedad hace que la arena pese más y frena la duna.",
+        "El lado empinado es el de sotavento, no el de barlovento."
+      ],
+      "solution": "El tercer párrafo lo explica: el viento quita arena de un lado y la deposita en el otro.",
+      "hint": "Relee el tercer párrafo, la explicación con la pala."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En el tercer párrafo, ¿qué significa «aludes» (línea 20)?",
+      "options": [
+        "Deslizamientos repentinos de arena, nieve o tierra.",
+        "Golpes de viento muy intensos.",
+        "Montones de arena endurecida.",
+        "Cambios de dirección de una duna."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: la arena se desliza «hacia abajo» en la pendiente.",
+        "No se trata de vientos, sino de arena que cae.",
+        "La arena que se desliza no está endurecida.",
+        "No se habla de giros, sino de caídas por la pendiente."
+      ],
+      "solution": "La oración dice que la arena «se desliza hacia abajo en pequeños aludes».",
+      "hint": "Fíjate en la acción que describe el verbo «se desliza»."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "Si en una región se arrancan las plantas que crecen sobre las dunas, ¿qué sería más probable que ocurriera?",
+      "options": [
+        "Las dunas quedarían completamente inmóviles.",
+        "Las dunas se volverían más húmedas.",
+        "Las dunas crecerían más en altura que en largo.",
+        "Las dunas avanzarían más rápido."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Sin plantas habría más movimiento, no menos.",
+        "Las plantas no aportan humedad, según el texto.",
+        "El texto no habla de que la altura cambie por esa razón.",
+        "Correcto: sin raíces ni tallos, el viento arrastraría la arena con más facilidad."
+      ],
+      "solution": "El texto afirma que las plantas frenan las dunas; por lo tanto, quitarlas las acelera.",
+      "hint": "Piensa en lo que hacen las raíces y los tallos según el cuarto párrafo."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 31–32: «sus raíces sujetan la arena y sus tallos disminuyen la velocidad del viento al ras del suelo»",
+        "Líneas 28–29: «la arena mojada pesa más y los granos se pegan entre sí»",
+        "Líneas 26–27: «Una duna pequeña se mueve más rápido que una grande»",
+        "Líneas 34–35: «Para evitarlo, las comunidades plantan cercas de ramas y pastos resistentes»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: explica directamente cómo frenan las plantas a las dunas.",
+        "Habla del efecto de la humedad, no de las plantas.",
+        "Se refiere al tamaño de la duna.",
+        "Se refiere a una medida de las comunidades, no al efecto de las plantas naturales."
+      ],
+      "solution": "La frase indica los dos mecanismos mediante los cuales las plantas frenan la arena.",
+      "hint": "Busca la oración que detalla qué hacen las plantas.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué función cumple el último párrafo?",
+      "options": [
+        "Resume los cuatro párrafos anteriores con una conclusión.",
+        "Presenta un problema causado por el avance de las dunas y una forma de resolverlo.",
+        "Compara dos tipos distintos de dunas.",
+        "Contradice lo dicho acerca de la velocidad de las dunas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No resume; introduce consecuencias y soluciones.",
+        "Correcto: menciona el daño que causan y las cercas que se plantan.",
+        "No distingue tipos de dunas.",
+        "No contradice nada, sólo agrega consecuencias."
+      ],
+      "solution": "El párrafo habla de arena que cubre caminos y de cercas que la atrapan.",
+      "hint": "Observa qué problema y qué solución se mencionan."
+    }
+  ]
+}

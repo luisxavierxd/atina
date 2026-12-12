@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Para estimar el ancho de un canal de riego en Sinaloa sin cruzarlo, unos estudiantes marcan tres puntos colineales $P$, $O$ y $S$ (en ese orden) sobre una de las orillas rectas. En la orilla opuesta hay un árbol en un punto $R$ tal que $RS$ es perpendicular a la orilla y representa el ancho del canal. Desde $P$, los estudiantes caminan perpendicularmente a la orilla alejándose del canal hasta un punto $Q$ de modo que $Q$, $O$ y $R$ quedan en línea recta. Si $OP = 8\\text{ m}$, $PS = 28\\text{ m}$ y $PQ = 6\\text{ m}$, ¿cuál es el ancho $RS$ del canal?",
   "options": [

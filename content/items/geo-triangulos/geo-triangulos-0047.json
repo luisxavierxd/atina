@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Durante una práctica de rescate en León, una escalera rígida de $25\\text{ m}$ de longitud se apoya contra un muro vertical con su base a $7\\text{ m}$ de la pared. Después, la base se desliza $8\\text{ m}$ más lejos de la pared sin que el extremo superior se despegue del muro. ¿Cuántos metros desciende el extremo superior de la escalera?",
   "answer": "4",

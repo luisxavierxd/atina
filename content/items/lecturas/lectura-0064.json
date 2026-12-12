@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0064",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "passageId": "lectura-0064",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "En el segundo párrafo, ¿qué significa que el pueblo prestó el cuarto «a regañadientes» (líneas 7–8)?",
+      "options": [
+        "Con generosidad y alegría.",
+        "Después de recibir un pago.",
+        "Con disgusto y poca disposición.",
+        "Sin que nadie se enterara."
+      ],
+      "answer": 2,
+      "explanations": [
+        "La generosidad contradice la actitud reticente de los padres.",
+        "No se menciona ningún pago.",
+        "Correcto: los padres no veían utilidad en ir más allá de sumar y leer lo justo.",
+        "Todos los vecinos se asoman a ver al maestro; no es secreto."
+      ],
+      "solution": "El párrafo explica que los padres querían sólo lo básico y que el mundo, para ellos, terminaba en la cumbre.",
+      "hint": "Considera lo poco que los padres esperaban de la escuela."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué recurso literario aparece en «la neblina se tragaba el camino» (línea 11)?",
+      "options": [
+        "Personificación, porque se atribuye a la neblina una acción propia de un ser vivo.",
+        "Comparación, porque se usa la palabra «como» para relacionar dos cosas.",
+        "Ironía, porque se dice lo contrario de lo que se piensa.",
+        "Antítesis, porque se oponen dos ideas contrarias."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: tragar es una acción de los seres vivos aplicada a la neblina.",
+        "No aparece el nexo «como» ni otro similar.",
+        "No se expresa lo opuesto de lo que se quiere decir.",
+        "No hay dos ideas opuestas en la frase."
+      ],
+      "solution": "La neblina «se tragaba» el camino: se le atribuye un acto humano o animal, lo cual es personificación.",
+      "hint": "Piensa quién suele «tragar» algo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "Cuando el maestro responde «Hay más. Siempre hay más», ¿qué sentido tiene su frase en el relato?",
+      "options": [
+        "Asegura que el mar tiene mucha más agua de la que se puede medir.",
+        "Invita a los niños a pensar que el mundo es mayor que su pueblo y que vale la pena conocerlo.",
+        "Reprocha a los niños por no haber viajado nunca.",
+        "Anuncia que traerá más globos terráqueos al pueblo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Aunque habla del mar, la frase tiene un sentido más amplio que un dato de volumen.",
+        "Correcto: amplía el horizonte de los alumnos, que creían que el mundo acababa en la cumbre.",
+        "El maestro no reprocha; abre la curiosidad.",
+        "No hay ninguna mención a más globos."
+      ],
+      "solution": "El comentario sigue a la pregunta de Tobías sobre el agua infinita y se enlaza con la idea de que el mundo termina en la cumbre.",
+      "hint": "Contrasta la frase con lo que pensaban los padres sobre el mundo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Por qué don Teódulo manda a sus nietos a la escuela?",
+      "options": [
+        "Porque el maestro le prometió pagarle con un costal de maíz.",
+        "Porque temía que el maestro dejara el pueblo si no tenía alumnos.",
+        "Porque sus nietos le pidieron que los dejara jugar con el globo.",
+        "Porque el globo le mostró que su pueblo forma parte de un mundo mayor y que aprender tiene valor."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es al revés: don Teódulo regala el maíz a Anselmo.",
+        "El texto no habla de que el maestro amenazara con irse.",
+        "Ningún nieto aparece pidiendo nada; el cambio nace de don Teódulo.",
+        "Correcto: su cambio llega después de ver el pueblo diminuto pero «en el mapa»."
+      ],
+      "solution": "Su desconfianza cede cuando ve que el pueblo, aunque pequeño, ocupa un sitio en el mapa; entonces manda a sus nietos y regala maíz.",
+      "hint": "Observa qué hace don Teódulo justo después de su conversación con Anselmo."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 8–9: «Los padres querían que los niños aprendieran a sumar para que nadie los engañara en el mercado»",
+        "Línea 39: «—Sí —sonrió Anselmo—. Pero está en el mapa.»",
+        "Líneas 12–13: «El primer lunes, Anselmo giró la esfera con un dedo y preguntó cuántos de los presentes habían visto el mar.»",
+        "Línea 4: «Pensaron que traía un santo, o un piano, o las dos cosas.»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Describe las expectativas iniciales de los padres, no el cambio de don Teódulo.",
+        "Correcto: el diálogo muestra que don Teódulo comprendió el lugar de su pueblo en el mundo.",
+        "Es una escena previa con los niños, no con don Teódulo.",
+        "Habla de la llegada del maestro, no de la motivación de don Teódulo."
+      ],
+      "solution": "La conversación con el globo es lo que precede al cambio de actitud de don Teódulo.",
+      "hint": "Busca la escena en la que don Teódulo conversa con Anselmo.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué función cumple el último párrafo, tan breve, dentro del relato?",
+      "options": [
+        "Resume la moraleja con claridad para que no queden dudas.",
+        "Introduce un conflicto nuevo entre don Teódulo y el maestro.",
+        "Cierra la historia mostrando el cambio de actitud de don Teódulo sin explicarlo, y deja que el lector lo interprete.",
+        "Describe el paisaje de San Gregorio de las Peñas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El párrafo no explica una moraleja; la sugiere.",
+        "No hay ningún conflicto nuevo, sino una resolución.",
+        "Correcto: «Nunca dijo por qué» deja abierta la interpretación.",
+        "No describe paisaje."
+      ],
+      "solution": "El final muestra hechos (nietos a la escuela, costal de maíz) y calla las razones.",
+      "hint": "Reflexiona sobre lo que el narrador dice y lo que deja sin decir."
+    }
+  ]
+}

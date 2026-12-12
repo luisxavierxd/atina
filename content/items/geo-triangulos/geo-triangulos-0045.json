@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un banderín decorativo para una feria en Oaxaca tiene forma de triángulo equilátero y su altura mide $6\\sqrt{3}\\text{ cm}$. ¿Cuántos centímetros mide el perímetro del banderín?",
   "answer": "36",

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0060",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.17,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0060",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Qué enunciado debe eliminarse porque no contribuye al propósito de la carta?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (8)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Elogia el catálogo y no aporta nada al reclamo.",
+        "Es evidencia del retraso; fortalece el reclamo.",
+        "Identifica el producto y el plazo prometido, datos necesarios.",
+        "Es la fórmula de cierre propia de una carta formal."
+      ],
+      "solution": "El enunciado (6) comenta los colores del catálogo, algo ajeno al reclamo por el retraso.",
+      "hint": "En una carta formal cada enunciado debe servir al propósito.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4) en uno solo?",
+      "options": [
+        "(3) y (4): Han pasado veintiún días y aún no he recibido el paquete, mientras que en su página de internet el estado del envío no ha cambiado.",
+        "(3) y (4): Han pasado veintiún días y aún no he recibido el paquete, cuyo estado de envío no ha cambiado en su página de internet durante los últimos diez días.",
+        "(3) y (4): Han pasado veintiún días y aún no he recibido el paquete, por eso en su página de internet el estado del envío no ha cambiado en los últimos diez días.",
+        "(3) y (4): Han pasado veintiún días y aún no he recibido el paquete en su página de internet."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Mientras que» expresa contraste y omite el dato de los diez días.",
+        "Une ambas ideas con el relativo «cuyo» y conserva todos los datos.",
+        "Invierte la causalidad: el retraso no es consecuencia de la página.",
+        "Mezcla las ideas y vuelve absurdo el sentido: el paquete no se recibe «en la página»."
+      ],
+      "solution": "La clave subordina el estado del envío al paquete con «cuyo», sin cambiar relaciones ni perder datos.",
+      "hint": "Revisa que el nexo exprese la relación real entre las dos ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué enunciado conviene agregar después de (5) para respaldar el reclamo con un tono formal?",
+      "options": [
+        "Me parece indignante que su empresa trabaje tan pésimo.",
+        "Les pido una disculpa por haber hecho un pedido en su tienda.",
+        "Conservo mi comprobante de pago y los números de folio de ambas llamadas.",
+        "Mi mochila anterior duró cinco años y nunca tuvo problemas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un juicio subjetivo y de tono inadecuado para una carta formal.",
+        "Es ilógico: quien reclama no debe disculparse.",
+        "Aporta evidencia documental que respalda el reclamo en tono formal.",
+        "Es una anécdota ajena al reclamo actual."
+      ],
+      "solution": "La adición ofrece pruebas verificables, adecuadas al registro formal y al propósito.",
+      "hint": "Un reclamo formal se apoya en datos y comprobantes, no en opiniones.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Cuál reescritura de (5) precisa mejor cuándo se hicieron los contactos?",
+      "options": [
+        "(5): Me comuniqué con su línea de atención varias veces y en todas me indicaron únicamente que esperara.",
+        "(5): Me comuniqué con su línea de atención el 2 de marzo, antes de realizar el pedido, y me indicaron que esperara.",
+        "(5): Me comuniqué con su línea de atención en dos fechas y en ambas ocasiones me indicaron únicamente que esperara.",
+        "(5): Me comuniqué con su línea de atención los días 15 y 20 de marzo y en ambas ocasiones me indicaron únicamente que esperara."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Cambia «dos veces» por «varias», más impreciso.",
+        "La fecha es anterior al pedido del 3 de marzo; es incoherente.",
+        "Sigue sin precisar las fechas.",
+        "Concreta las fechas, que son posteriores al pedido y anteriores al día de la queja."
+      ],
+      "solution": "Particularizar es sustituir «dos veces» por las fechas concretas, coherentes con la cronología.",
+      "hint": "Verifica que las fechas respeten el orden de los hechos.",
+      "operation": "particularización"
+    }
+  ]
+}

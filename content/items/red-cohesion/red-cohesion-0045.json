@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Selecciona el conector que vincula de manera lógica las dos ideas: «Los ajolotes son especies endémicas del valle de México; ___, solo habitan de forma natural en esa región».",
   "options": [

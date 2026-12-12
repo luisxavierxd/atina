@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Desde un punto $A$ a nivel del suelo plano, la línea visual hacia la cima de una torre vertical forma un ángulo de $30^\\circ$ con el suelo. Al avanzar $30\\text{ m}$ en línea recta hacia la base de la torre hasta un punto $B$ del mismo suelo, la línea visual hacia la cima forma un ángulo de $60^\\circ$ con el suelo. ¿Cuál es la altura de la torre?",
   "options": [

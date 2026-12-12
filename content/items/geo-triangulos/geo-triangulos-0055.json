@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un triángulo $PQR$, los ángulos interiores en $P$ y $Q$ miden $(2x + 12)^\\circ$ y $(x + 24)^\\circ$, respectivamente. Si el ángulo exterior en el vértice $R$ mide $126^\\circ$, ¿cuál es el valor de $x$?",
   "options": [

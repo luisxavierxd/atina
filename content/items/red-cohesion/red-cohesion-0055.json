@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Elige el conector adecuado para completar el enunciado: «Las lluvias torrenciales dañaron varios tramos de la autopista; ___, las autoridades habilitaron rutas alternas para el transporte de carga».",
   "options": [

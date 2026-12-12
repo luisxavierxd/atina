@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0051",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0051",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5) en uno solo?",
+      "options": [
+        "(4) y (5): Además, por la menor circulación de vehículos, el aire de las calles peatonales suele ser más limpio y el ruido disminuye de manera notable.",
+        "(4) y (5): El aire de las calles peatonales es más limpio y el ruido disminuye.",
+        "(4) y (5): Además, el aire de las calles peatonales suele ser más limpio por la menor circulación de vehículos, sin embargo el ruido disminuye de manera notable.",
+        "(4) y (5): Además, por la menor circulación de vehículos, el aire de las calles peatonales suele ser más limpio y el ruido, por lo tanto, aumenta de manera notable."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Conserva la causa, el matiz «suele» y ambos efectos.",
+        "Pierde la causa, el matiz «suele» y el conector «además».",
+        "«Sin embargo» introduce un contraste inexistente entre dos ventajas.",
+        "Cambia el sentido: el ruido disminuye, no aumenta."
+      ],
+      "solution": "Las dos ventajas comparten causa; la clave la menciona una vez y suma ambos efectos.",
+      "hint": "Busca una redacción que no cambie la relación entre las ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué enunciado conviene agregar después de (6) para introducir la respuesta de (7)?",
+      "options": [
+        "Los comerciantes han protestado por este asunto desde hace varios años.",
+        "Esa preocupación es razonable, pues un comercio sin abastecimiento no puede funcionar.",
+        "Las zonas peatonales son siempre la mejor idea posible.",
+        "Los repartidores deberían usar únicamente bicicletas eléctricas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Repite la idea de oposición de (2) y no prepara (7).",
+        "Reconoce la objeción con una razón y prepara la respuesta de (7).",
+        "Es una afirmación absoluta que contradice el tono argumentativo.",
+        "Introduce una propuesta distinta que no se desarrolla."
+      ],
+      "solution": "Reconocer la preocupación legítima antes de refutarla fortalece la argumentación y enlaza con «Ese problema».",
+      "hint": "Fíjate en cómo (7) empieza: «Ese problema…».",
+      "operation": "adición"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (3) concreta mejor la evidencia sin inventar datos?",
+      "options": [
+        "(3): La experiencia de otras ciudades sugiere lo contrario, pues las ventas se triplican apenas se cierran las calles al tránsito.",
+        "(3): La experiencia de otras ciudades sugiere lo contrario, pues hay muchos comercios en esas calles.",
+        "(3): La experiencia de otras ciudades sugiere lo contrario, pues en las calles peatonalizadas quienes caminan se detienen más tiempo frente a los escaparates y entran con mayor frecuencia a las tiendas.",
+        "(3): La experiencia de otras ciudades sugiere lo contrario, pues quienes caminan no suelen comprar nada."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Inventa una cifra exagerada sin respaldo.",
+        "Es vaga y no sustenta el argumento.",
+        "Añade una conducta verosímil de los peatones que respalda la idea.",
+        "Contradice la idea que se pretende sostener."
+      ],
+      "solution": "La clave precisa el comportamiento de los peatones sin recurrir a cifras sin fuente.",
+      "hint": "En un texto argumentativo, la precisión no debe inventar datos.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Cuál reescritura de (8) sustituye «seguridad, salud y actividad económica» por un término general?",
+      "options": [
+        "(8): El centro, por lo tanto, ganaría seguridad si se priorizara a quienes lo recorren a pie.",
+        "(8): El centro, por lo tanto, ganaría todo lo que una ciudad puede desear si se priorizara a quienes lo recorren a pie.",
+        "(8): El centro, por lo tanto, ganaría seguridad, salud, actividad económica y cohesión social si se priorizara a quienes lo recorren a pie.",
+        "(8): El centro, por lo tanto, ganaría bienestar y dinamismo si se priorizara a quienes lo recorren a pie."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Deja solo un caso; no generaliza.",
+        "Es exagerada y poco precisa.",
+        "Añade un caso más; no generaliza.",
+        "«Bienestar y dinamismo» abarcan los tres beneficios sin exagerar."
+      ],
+      "solution": "Generalizar es abarcar los casos con términos más amplios, pero acotados al argumento.",
+      "hint": "El término general debe cubrir los casos sin exagerar.",
+      "operation": "generalización"
+    }
+  ]
+}

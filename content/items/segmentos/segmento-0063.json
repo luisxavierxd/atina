@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0063",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.05,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0063",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3) en uno solo?",
+      "options": [
+        "(2) y (3): Sus tallos aplanados, llamados pencas o cladodios, almacenan agua y realizan la fotosíntesis, aunque el nopal resiste largas sequías sin perder su vigor.",
+        "(2) y (3): Sus tallos aplanados, llamados pencas o cladodios, almacenan agua y realizan la fotosíntesis, y el nopal resiste largas sequías sin perder su vigor.",
+        "(2) y (3): Sus tallos aplanados, llamados pencas o cladodios, almacenan agua y realizan la fotosíntesis, por lo que el nopal resiste largas sequías sin perder su vigor.",
+        "(2) y (3): Sus tallos aplanados almacenan agua, pues el nopal resiste largas sequías sin perder su vigor."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Aunque» introduce una concesión que no existe: ambas ideas se refuerzan.",
+        "La coordinación con «y» suprime la relación causal que establecía «Gracias a ello».",
+        "Mantiene la relación de causa-consecuencia y conserva todos los datos.",
+        "Invierte la causalidad y omite la fotosíntesis y el nombre de los tallos."
+      ],
+      "solution": "El enunciado (3) es consecuencia de (2); «por lo que» conserva esa relación sin perder datos.",
+      "hint": "Identifica la relación lógica que sugería «Gracias a ello».",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura sustituye (4) y (5) por una formulación más general sin perder lo esencial?",
+      "options": [
+        "(4) y (5): Desde tiempos prehispánicos, tanto las pencas tiernas como el fruto del nopal forman parte de la alimentación en México.",
+        "(4) y (5): El nopal se usa de muchas maneras en el país.",
+        "(4) y (5): Desde tiempos prehispánicos se consumen nopalitos en ensaladas, guisos y caldos, y tunas frescas, en aguas, dulces y mermeladas.",
+        "(4) y (5): El nopal forma parte de la alimentación de todo el mundo desde tiempos prehispánicos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Resume ambos casos en una categoría (alimentación) y conserva el origen y las partes consumidas.",
+        "Es demasiado general: no dice que se trata de alimentación ni qué partes.",
+        "Reúne los enunciados, pero conserva todos los ejemplos; no generaliza.",
+        "Exagera: no hay base para afirmar un consumo mundial."
+      ],
+      "solution": "Generalizar implica abarcar los casos con una categoría; la clave mantiene precisión y no exagera.",
+      "hint": "Evita que el término general sea vacío o exagerado.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué enunciado conviene agregar después de (3) para vincular la resistencia con su valor agrícola?",
+      "options": [
+        "El nopal aparece en el escudo nacional desde hace siglos.",
+        "Las plantas que almacenan agua son muy comunes en todo el mundo.",
+        "En consecuencia, el nopal debería sustituir a todos los cultivos del país.",
+        "Por esa razón, su cultivo es una alternativa en regiones áridas donde otros cultivos no prosperan."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Dato cierto, pero no se vincula con el valor agrícola.",
+        "Es una afirmación genérica que no aporta al argumento.",
+        "Exagera: no se sigue de lo anterior.",
+        "Conecta la resistencia con el uso agrícola de forma proporcionada."
+      ],
+      "solution": "La adición extrae una consecuencia razonable y mesurada del enunciado anterior.",
+      "hint": "La adición debe ser consecuencia lógica, no una exageración.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Cuál reescritura de (1) precisa mejor las condiciones en que crece el nopal?",
+      "options": [
+        "(1): El nopal es una planta nativa de México que se adapta a suelos pedregosos y a climas semiáridos con lluvias escasas e irregulares.",
+        "(1): El nopal es una planta nativa de México que se adapta a suelos poco comunes y a climas variados.",
+        "(1): El nopal es una planta nativa de México que solo crece en el desierto, sin una gota de agua.",
+        "(1): El nopal es una planta nativa de México que se adapta a suelos de todo tipo y a cualquier clima."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Precisa el tipo de suelo y el clima sin exagerar.",
+        "Es vaga: «poco comunes» y «variados» no concretan.",
+        "Exagera: el nopal necesita algo de agua.",
+        "Generaliza en lugar de particularizar, y exagera."
+      ],
+      "solution": "Particularizar es sustituir «pobres» y «poca lluvia» por condiciones específicas y verosímiles.",
+      "hint": "Descarta las opciones vagas o exageradas.",
+      "operation": "particularización"
+    }
+  ]
+}

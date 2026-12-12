@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller de herrería en Toluca se cortan dos placas metálicas triangulares semejantes. Los lados de la placa pequeña miden $5\\text{ cm}$, $7\\text{ cm}$ y $9\\text{ cm}$. Si el lado más largo de la placa grande mide $27\\text{ cm}$, ¿cuál es el perímetro de la placa grande?",
   "options": [

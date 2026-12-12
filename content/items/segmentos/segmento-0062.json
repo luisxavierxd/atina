@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0062",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0062",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué enunciado debe eliminarse porque se aparta del tema (la música durante el trabajo en clase)?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Contrasta el efecto de las canciones con letra; es parte del argumento.",
+        "Es la tesis que sintetiza los argumentos anteriores.",
+        "Habla de los recreos, no del trabajo en el salón.",
+        "Propone una solución a la cuestión planteada."
+      ],
+      "solution": "El enunciado (5) trata de la música en los recreos y se desvía del uso en el aula.",
+      "hint": "Pregunta si el enunciado habla del trabajo en el salón.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué enunciado conviene agregar después de (3) para ilustrar su idea?",
+      "options": [
+        "Por ejemplo, resulta difícil comprender un párrafo complejo mientras se escucha una canción cuya letra también se entiende.",
+        "La música existe desde la antigüedad en todas las culturas del mundo.",
+        "Por ello, las canciones con letra deberían prohibirse en todo momento.",
+        "Las canciones con letra compiten con las palabras que se leen."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Ejemplifica la idea de (3) con una situación concreta.",
+        "Es un dato general que no se vincula con el argumento.",
+        "Plantea una prohibición total que contradice (4).",
+        "Repite lo dicho en (3)."
+      ],
+      "solution": "La adición ejemplifica el argumento sin repetirlo ni contradecir la tesis de (4).",
+      "hint": "Un ejemplo debe ilustrar la idea inmediata anterior.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál reescritura de (2) sustituye «copiar apuntes o dibujar» por una expresión general?",
+      "options": [
+        "(2): Sin embargo, la música instrumental suave puede crear un ambiente tranquilo para cualquier actividad escolar, incluida la lectura.",
+        "(2): Sin embargo, la música instrumental suave puede crear un ambiente tranquilo para tareas mecánicas que no exigen procesar lenguaje.",
+        "(2): Sin embargo, la música instrumental suave puede crear un ambiente tranquilo para tareas como copiar apuntes, dibujar o colorear.",
+        "(2): Sin embargo, la música instrumental suave puede crear un ambiente tranquilo para algunas cosas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Generaliza en exceso y contradice (3), que advierte sobre la lectura.",
+        "«Tareas mecánicas que no exigen procesar lenguaje» abarca ambos casos y es coherente con (3).",
+        "Alarga la enumeración en lugar de generalizar.",
+        "Es tan vaga que se pierde el criterio que distingue (2) de (3)."
+      ],
+      "solution": "La clave agrupa los casos en una categoría pertinente que mantiene la oposición con (3).",
+      "hint": "La generalización no debe contradecir otro enunciado.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál reescritura de (6) concreta mejor el «acuerdo claro»?",
+      "options": [
+        "(6): Un acuerdo muy claro y bien hecho evitaría conflictos y permitiría aprovechar sus beneficios.",
+        "(6): Un acuerdo que prohíba toda música evitaría conflictos y permitiría aprovechar sus beneficios.",
+        "(6): Un acuerdo escrito en una hoja evitaría conflictos y permitiría aprovechar sus beneficios.",
+        "(6): Un acuerdo que fije qué tipo de música se admite, en qué momentos y con qué volumen evitaría conflictos y permitiría aprovechar sus beneficios."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Solo intensifica los adjetivos sin precisar el contenido.",
+        "Contradice la tesis de (4) y elimina los beneficios.",
+        "Precisa el soporte, pero no el contenido del acuerdo.",
+        "Precisa el contenido del acuerdo con criterios concretos."
+      ],
+      "solution": "Particularizar es especificar qué debe incluir el acuerdo: tipo de música, momentos y volumen.",
+      "hint": "Busca la opción que añada criterios, no adjetivos.",
+      "operation": "particularización"
+    }
+  ]
+}

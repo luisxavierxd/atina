@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0067",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.07,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "passageId": "lectura-0067",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los autos eléctricos son más baratos que los de gasolina en cualquier horario.",
+        "Cargar el auto eléctrico en la noche suele convenir al usuario y a la red eléctrica, aunque tiene limitaciones.",
+        "La compañía eléctrica obliga a los conductores a cargar sus autos de madrugada.",
+        "La demanda de electricidad es igual durante todo el día."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no compara costos con autos de gasolina.",
+        "Correcto: reúne el ahorro, el beneficio para la red y las limitaciones.",
+        "La carga programada es una opción que se acepta, no una obligación.",
+        "El texto indica que la demanda es máxima entre las 18:00 y las 21:00."
+      ],
+      "solution": "Se analizan tarifas, demanda de la red y desventajas de la carga nocturna.",
+      "hint": "Piensa en qué conclusión comparten los párrafos 3, 4 y 6."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "Un conductor necesita cargar 20 kWh en horario de punta. ¿Cuánto paga?",
+      "options": [
+        "$42",
+        "$26",
+        "$68",
+        "$136"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Corresponde a 20 kWh con la tarifa base ($2.10).",
+        "Corresponde a 20 kWh con la tarifa de valle ($1.30).",
+        "Correcto: Es el resultado de multiplicar 20 kWh por $3.40.",
+        "Es el costo de una carga completa de 40 kWh, no de 20."
+      ],
+      "solution": "20 × 3.40 = 68.",
+      "hint": "La tarifa de punta está en la tabla."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué porcentaje aproximado del costo por kWh ahorra quien carga en horario de valle en lugar de hacerlo en horario de punta?",
+      "options": [
+        "Alrededor del 62 %",
+        "Alrededor del 38 %",
+        "Alrededor del 52 %",
+        "Alrededor del 84 %"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: (3.40 − 1.30) ÷ 3.40 ≈ 0.62.",
+        "1.30 ÷ 3.40 ≈ 38 % es lo que se paga, no lo que se ahorra.",
+        "No corresponde a ninguna comparación de las tarifas.",
+        "Ese número es la diferencia en pesos de una carga completa, no un porcentaje."
+      ],
+      "solution": "El ahorro por kWh es de $2.10 sobre $3.40, es decir, cerca del 62 %.",
+      "hint": "Calcula la diferencia y divídela entre la tarifa de punta."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué se puede inferir de lo que ocurriría si muchos conductores cargaran su auto justo al llegar a casa entre las 18:00 y las 21:00?",
+      "options": [
+        "Las tarifas de valle desaparecerían de inmediato.",
+        "Los autos se cargarían más rápido por la alta demanda.",
+        "Las plantas generadoras tendrían energía de sobra.",
+        "La red tendría que producir más energía justo cuando ya hay mayor demanda."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no habla de que las tarifas desaparezcan.",
+        "La velocidad de carga depende del cargador, no de la demanda.",
+        "Es en la madrugada, no a esa hora, cuando sobra capacidad.",
+        "Correcto: se sumaría más consumo al momento de demanda máxima."
+      ],
+      "solution": "Los ingenieros explican que en ese horario la red es la que menos energía tiene de sobra.",
+      "hint": "Relaciona la hora de mayor demanda con la cantidad de conductores conectados."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 19–21: «la red tendría que producir mucha más energía en el momento en que menos le sobra»",
+        "Líneas 22–23: «la carga nocturna aprovecha energía que, de otro modo, se desperdiciaría»",
+        "Líneas 26–27: «el 65 % de los conductores aceptó la opción»",
+        "Líneas 35–36: «quien necesita una carga rápida a mediodía no puede esperar»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: indica el efecto de cargar en la hora de mayor demanda.",
+        "Se refiere a la ventaja de la carga nocturna.",
+        "Habla del piloto con 800 hogares.",
+        "Habla de una desventaja de la carga programada."
+      ],
+      "solution": "La frase describe literalmente la consecuencia de cargar en el momento de máxima demanda.",
+      "hint": "Busca la consecuencia de que muchos conecten el auto al mismo tiempo.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué función cumple el último párrafo del texto?",
+      "options": [
+        "Resume los ahorros que se obtienen con la tarifa de valle.",
+        "Explica cómo funcionan las plantas generadoras en la madrugada.",
+        "Presenta limitaciones de la carga nocturna que matizan lo dicho antes.",
+        "Presenta los resultados del piloto con 800 hogares."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Los ahorros se explican en párrafos anteriores.",
+        "Eso se menciona en el cuarto párrafo.",
+        "Correcto: «No todo son ventajas» introduce las desventajas.",
+        "Los resultados del piloto están en el quinto párrafo."
+      ],
+      "solution": "Comienza con «No todo son ventajas» y habla de tiempo de conexión y de cargas rápidas.",
+      "hint": "Fíjate en la oración con que comienza el párrafo."
+    }
+  ]
+}

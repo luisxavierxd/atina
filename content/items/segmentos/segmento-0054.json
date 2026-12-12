@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0054",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0054",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.7,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3) en uno solo?",
+      "options": [
+        "(2) y (3): Durante el periodo colonial, los cartógrafos europeos dibujaban ciudades, puertos y rutas comerciales con gran precisión, por lo tanto los territorios indígenas aparecían como espacios vacíos o con nombres inventados.",
+        "(2) y (3): Durante el periodo colonial, los cartógrafos europeos dibujaban ciudades, puertos y rutas comerciales con gran precisión, mientras que los territorios indígenas aparecían como espacios vacíos o con nombres inventados por los exploradores.",
+        "(2) y (3): Durante el periodo colonial, los cartógrafos europeos dibujaban ciudades, puertos y rutas comerciales con gran precisión, porque los territorios indígenas aparecían como espacios vacíos o con nombres inventados.",
+        "(2) y (3): Durante el periodo colonial, los cartógrafos europeos dibujaban ciudades, puertos y rutas comerciales con gran precisión, aunque los territorios indígenas aparecían como espacios vacíos o con nombres inventados."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Por lo tanto» presenta la imprecisión como consecuencia de la precisión.",
+        "«Mientras que» conserva el contraste de «En cambio» y toda la información.",
+        "«Porque» presenta el vacío de los territorios como causa de la precisión.",
+        "«Aunque» introduce una concesión mal planteada: los dos hechos se contrastan, no se oponen a una expectativa."
+      ],
+      "solution": "El segundo enunciado contrasta con el primero; «mientras que» mantiene ese contraste y no pierde datos.",
+      "hint": "Identifica qué relación expresaba «En cambio».",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué enunciado conviene agregar después de (6) para ampliar el argumento sin repetirlo?",
+      "options": [
+        "Hoy, historiadores y comunidades los comparan con los mapas europeos para reconstruir cómo cambió la propiedad de la tierra.",
+        "Los mapas digitales actuales son más precisos que los antiguos.",
+        "Es evidente que los mapas europeos carecen de todo valor histórico.",
+        "Estos documentos demuestran que los territorios indígenas no estaban vacíos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Aporta información nueva sobre el uso actual de los documentos y se vincula con el argumento.",
+        "Es un dato sobre tecnología ajeno al argumento.",
+        "Es una afirmación absoluta que contradice el enfoque matizado del texto.",
+        "Repite lo dicho en (6)."
+      ],
+      "solution": "La adición amplía el argumento con un uso contemporáneo de los documentos y sin exagerar.",
+      "hint": "Debe sumar información nueva sin repetir ni exagerar.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Cuál reescritura de (6) precisa mejor el uso de estos documentos?",
+      "options": [
+        "(6): Estos documentos contradicen la idea de territorios vacíos y se utilizaron para decorar los palacios virreinales.",
+        "(6): Estos documentos contradicen la idea de territorios vacíos y se utilizaron para muchas finalidades.",
+        "(6): Estos documentos contradicen la idea de territorios vacíos y se presentaron en litigios modernos de otros continentes.",
+        "(6): Estos documentos contradicen la idea de territorios vacíos y se presentaron en litigios coloniales para demostrar la posesión ancestral de tierras."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Cambia el uso por uno ajeno a «derechos agrarios».",
+        "Es más vaga que el original.",
+        "Cambia la época y el lugar sin respaldo en el texto.",
+        "Especifica el tipo de procedimiento y la finalidad, coherente con el contexto colonial."
+      ],
+      "solution": "Particularizar es precisar cómo se emplearon los documentos, en consonancia con el contexto colonial.",
+      "hint": "La precisión debe respetar la época y el contexto del texto.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 2.1,
+      "stem": "¿Cuál reescritura de (7) sustituye la enumeración de preguntas por una expresión general?",
+      "options": [
+        "(7): Por ello, leer un mapa histórico exige preguntarse únicamente quién lo hizo.",
+        "(7): Por ello, leer un mapa histórico exige preguntarse quién lo hizo, para qué lo hizo, qué dejó fuera y cuándo lo hizo.",
+        "(7): Por ello, leer un mapa histórico exige considerar el contexto en que fue producido.",
+        "(7): Por ello, leer un mapa histórico exige muchas cosas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Reduce las tres preguntas a una; particulariza.",
+        "Alarga la enumeración en lugar de generalizar.",
+        "«El contexto en que fue producido» abarca autoría, propósito y omisiones.",
+        "Es vaga: no indica qué se debe considerar."
+      ],
+      "solution": "La clave subsume autoría, propósito y omisiones en la noción de contexto de producción.",
+      "hint": "Una buena generalización conserva el sentido de todos los casos.",
+      "operation": "generalización"
+    }
+  ]
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Identifica la forma verbal que concuerda correctamente según la norma culta: «Durante la feria del libro ___ numerosas conferencias sobre literatura latinoamericana».",
   "options": [

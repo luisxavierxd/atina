@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un carpintero traza un corte recto y diagonal a través de una tabla de madera cuyos dos bordes largos son paralelos. Si un par de ángulos alternos internos formados por la línea de corte y los bordes miden $(4x - 15)^\\circ$ y $(2x + 27)^\\circ$, ¿cuánto mide el ángulo suplementario a cada uno de estos ángulos?",
   "options": [

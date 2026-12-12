@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Dos rectas paralelas $\\ell_1$ y $\\ell_2$ son cortadas por una recta transversal. Si uno de los ángulos agudos que se forman en la intersección con $\\ell_1$ mide $54^\\circ$, ¿cuántos grados mide cualquiera de los ángulos obtusos que se forman en la intersección con $\\ell_2$?",
   "answer": "126",

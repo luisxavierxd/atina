@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un vitralista en Zacatecas elabora dos piezas triangulares semejantes de vidrio cuyas áreas son $54\\text{ cm}^2$ y $150\\text{ cm}^2$. Si el contorno de la pieza pequeña requiere $36\\text{ cm}$ de cinta de cobre, ¿cuántos centímetros de cinta de cobre necesita en total para rodear el contorno de ambas piezas?",
   "options": [

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0061",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0061",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué enunciado debe eliminarse porque repite lo que ya se dijo?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Narra la salida de la terminal; sin él se pierde el avance del viaje.",
+        "Dice que la ciudad quedó atrás, igual que (3).",
+        "Introduce a la señora, que es necesaria para (6).",
+        "Es el cierre de la escena, retoma el queso de (6)."
+      ],
+      "solution": "El enunciado (4) repite que la ciudad quedó atrás, ya narrado en (3).",
+      "hint": "Busca dos enunciados con la misma información.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (5) y (6) en uno solo?",
+      "options": [
+        "(5) y (6): Una señora con rebozo azul se sentó a mi lado, me ofreció un trozo de queso y me contó que viajaba a visitar a su hermana.",
+        "(5) y (6): Una señora con rebozo azul se sentó a mi lado, por eso me ofreció un trozo de queso y me contó que viajaba a visitar a su hermana.",
+        "(5) y (6): Una señora con rebozo azul se sentó a mi lado, pero me ofreció un trozo de queso.",
+        "(5) y (6): Una señora con rebozo azul se sentó a mi lado y me ofreció un trozo de queso, y la señora me contó que la señora viajaba a visitar a su hermana."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Encadena las acciones con el mismo sujeto y conserva toda la información.",
+        "El conector «por eso» establece una causalidad que el texto no sustenta.",
+        "Omite que ella contó su viaje y usa «pero» sin contraste real.",
+        "Repite innecesariamente el sujeto."
+      ],
+      "solution": "Las tres acciones comparten sujeto y siguen un orden temporal; la clave las encadena sin repeticiones.",
+      "hint": "Fíjate en el sujeto: ¿hace falta repetirlo?",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (2) sustituye los olores específicos por una expresión más general?",
+      "options": [
+        "(2): El asiento junto a la ventana olía a limpiador, a tela caliente y a plástico.",
+        "(2): El asiento junto a la ventana olía a limpiador.",
+        "(2): El asiento junto a la ventana tenía el olor característico de los viajes largos.",
+        "(2): El asiento junto a la ventana tenía algo."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Agrega otro olor más; amplía la enumeración.",
+        "Conserva solo uno de los olores; particulariza.",
+        "«El olor característico de los viajes largos» abarca ambos olores y mantiene el sentido.",
+        "Es tan vaga que se pierde la sensación evocada."
+      ],
+      "solution": "Generalizar es sustituir los casos por una expresión que los abarque, como «el olor característico de los viajes largos».",
+      "hint": "El término general debe incluir los casos y no vaciar el sentido.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué enunciado conviene agregar después de (7) para cerrar la narración?",
+      "options": [
+        "Me quedé dormido con el sabor del queso todavía en la boca.",
+        "La moraleja de esta historia es que siempre se debe viajar con tamales.",
+        "Los autobuses de pasajeros circulan en todo el país.",
+        "Desperté al amanecer, cuando el autobús entraba al valle y el cielo comenzaba a aclararse."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Repite lo dicho en (7).",
+        "Introduce una moraleja forzada que no corresponde a un relato de recuerdo.",
+        "Es un dato general que rompe el tono narrativo.",
+        "Continúa la secuencia temporal y cierra la escena de modo coherente."
+      ],
+      "solution": "La clave continúa la narración con la llegada del amanecer, sin repetir ni romper el tono.",
+      "hint": "En una narración, lo agregado debe conservar tiempo, voz y tono.",
+      "operation": "adición"
+    }
+  ]
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un triángulo $ABC$, se traza un segmento $DE$ paralelo al lado $BC$, con $D$ sobre el lado $AB$ y $E$ sobre el lado $AC$. Si $\\angle ADE = (2x + 15)^\\circ$, $\\angle ACB = (3x - 5)^\\circ$ y $\\angle BAC = 50^\\circ$, ¿cuántos grados mide el ángulo $\\angle ABC$?",
   "answer": "63",

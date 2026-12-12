@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0058",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0058",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4) en uno solo?",
+      "options": [
+        "(3) y (4): La historia avanza con un ritmo ágil que mantiene al lector atento, aunque los capítulos son breves y terminan con preguntas que invitan a seguir leyendo.",
+        "(3) y (4): La historia avanza con un ritmo ágil que mantiene al lector atento, los capítulos son breves y terminan con preguntas que invitan a seguir leyendo.",
+        "(3) y (4): La historia avanza con un ritmo ágil que mantiene al lector atento, pues los capítulos son breves.",
+        "(3) y (4): La historia avanza con un ritmo ágil que mantiene al lector atento, pues los capítulos son breves y terminan con preguntas que invitan a seguir leyendo."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«Aunque» introduce una oposición inexistente: la brevedad favorece el ritmo.",
+        "Une dos oraciones con una coma, sin nexo, y deja implícita la relación.",
+        "Elimina la información sobre las preguntas finales.",
+        "Explica la causa del ritmo con «pues» y conserva toda la información."
+      ],
+      "solution": "La brevedad de los capítulos explica el ritmo ágil, por lo que «pues» expresa la relación correcta.",
+      "hint": "Identifica si entre ambas ideas hay causa, oposición o simple suma.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (5) sustituye la enumeración de elementos por un término general?",
+      "options": [
+        "(5): La autora describe con tal detalle los espacios de la historia que el escenario resulta creíble.",
+        "(5): La autora describe algunas cosas de la historia.",
+        "(5): La autora describe con detalle el taller, que vuelve creíble el escenario.",
+        "(5): La autora describe con detalle el taller, las calles mojadas, el olor a metal y los relojes, lo cual vuelve creíble el escenario."
+      ],
+      "answer": 0,
+      "explanations": [
+        "«Los espacios de la historia» abarca el taller y las calles y conserva el efecto de credibilidad.",
+        "Es tan vaga que se pierde la idea de escenario y de credibilidad.",
+        "Reduce la lista a un solo elemento; particulariza.",
+        "Amplía la enumeración en lugar de generalizarla."
+      ],
+      "solution": "La clave engloba taller y calles en «espacios de la historia» sin perder la consecuencia.",
+      "hint": "Un término general debe abarcar los elementos sin vaciar el sentido.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Cuál reescritura de (6) concreta el conflicto mencionado, de acuerdo con el resto del texto?",
+      "options": [
+        "(6): El final resulta apresurado, pues resuelve en dos páginas un problema que se venía construyendo desde el inicio.",
+        "(6): El final resulta apresurado, pues resuelve en dos páginas la rivalidad entre Inés y su madre, que se venía construyendo desde el inicio.",
+        "(6): El final resulta apresurado, pues resuelve en dos páginas la rivalidad entre Inés y el vigilante del puerto, que se venía construyendo desde el inicio.",
+        "(6): El final resulta apresurado, pues resuelve en dos páginas el conflicto, que en realidad no era importante."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Sustituye «conflicto» por otro término igual de vago.",
+        "Introduce un personaje (la madre) que no existe en el texto.",
+        "Nombra el conflicto con los personajes que lo protagonizan y respeta el resto de la reseña.",
+        "Cambia el juicio de la reseña sin precisar nada."
+      ],
+      "solution": "Particularizar es precisar quién protagoniza el conflicto; la clave lo hace con personajes coherentes con el texto.",
+      "hint": "Revisa que los personajes mencionados existan en el texto.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué enunciado conviene agregar después de (2) para explicar el obstáculo de la protagonista?",
+      "options": [
+        "Los relojes de bolsillo se popularizaron en Europa durante el siglo XIX.",
+        "Para lograrlo, Inés debe recuperar tres piezas escondidas en distintos barrios, lo que la enfrenta a un vigilante que desconfía de ella.",
+        "Inés es una aprendiz de relojera que descubre un mecanismo.",
+        "No recomiendo esta novela a nadie, pues el argumento es confuso."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un dato histórico ajeno al argumento de la novela.",
+        "Aporta el obstáculo, enlaza con (2) y es coherente con la mención al conflicto en (6).",
+        "Repite lo dicho en (2).",
+        "Contradice la recomendación de (7)."
+      ],
+      "solution": "La adición explica cómo logra Inés su objetivo y presenta al antagonista, sin repetir ni contradecir.",
+      "hint": "La información agregada debe ser nueva y coherente con el resto de la reseña.",
+      "operation": "adición"
+    }
+  ]
+}

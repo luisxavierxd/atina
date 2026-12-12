@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0070",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.08,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "passageId": "lectura-0070",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál es la idea central del Texto A?",
+      "options": [
+        "Los muros verdes son la forma más barata de enfriar un edificio.",
+        "La Secretaría de Obras debe cubrir todos sus edificios con plantas.",
+        "Los muros verdes ofrecen beneficios ambientales y deben considerarse infraestructura útil, no un lujo.",
+        "Los polinizadores sólo viven en los muros verdes del centro."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto admite que exigen una inversión importante.",
+        "No propone cubrir todos los edificios de la Secretaría.",
+        "Correcto: resume los beneficios y la tesis de que son infraestructura.",
+        "Sólo menciona que los muros ofrecen refugio a polinizadores."
+      ],
+      "solution": "El texto enumera beneficios y concluye que los muros son infraestructura.",
+      "hint": "Fíjate en la última afirmación del texto."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "En el segundo párrafo del Texto A, ¿qué significa que el follaje «amortigua» (línea 11) el ruido del tránsito?",
+      "options": [
+        "Lo reduce al absorber parte de su intensidad.",
+        "Lo aumenta al hacerlo rebotar.",
+        "Lo traslada a otras calles.",
+        "Lo convierte en una melodía agradable."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: amortiguar es reducir la intensidad de algo.",
+        "Es lo contrario de amortiguar.",
+        "El texto no habla de desplazar el ruido.",
+        "El texto no habla de melodías."
+      ],
+      "solution": "Se presenta como un beneficio del follaje, por lo que se refiere a una disminución.",
+      "hint": "Piensa en qué significa que algo sea un «beneficio» frente al ruido."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "Usando ambos textos, ¿cuántos litros de agua consumió aproximadamente el jardín vertical de la Secretaría de Obras el año pasado?",
+      "options": [
+        "Alrededor de 91,200 litros",
+        "Alrededor de 912,000 litros",
+        "Alrededor de 480,000 litros",
+        "Alrededor de 1,900,000 litros"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Resultado de un error de cálculo por un factor de diez.",
+        "Correcto: Es el resultado de multiplicar 1,900 litros por m² por 480 m².",
+        "Sólo repite la superficie, sin multiplicar por el consumo.",
+        "Se obtiene al multiplicar por 1,000 en lugar de por 480 metros cuadrados."
+      ],
+      "solution": "1,900 × 480 = 912,000 litros. El Texto A da la superficie y el B el consumo por metro cuadrado.",
+      "hint": "Combina el dato de superficie con el de consumo por metro cuadrado."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿En qué punto coinciden ambos textos, aunque lleguen a conclusiones distintas?",
+      "options": [
+        "En que los muros verdes son baratos de mantener.",
+        "En que los árboles de las banquetas son mejores que los muros.",
+        "En que los muros verdes son sólo un adorno sin función.",
+        "En que el muro verde reduce la temperatura cerca de la fachada del edificio."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El Texto A admite que exigen inversión y el B señala su alto consumo de agua.",
+        "Sólo el Texto B plantea esa comparación.",
+        "El Texto A los defiende como infraestructura; el B no los llama adorno.",
+        "Correcto: el Texto A lo afirma con datos y el B lo reconoce, aunque limita su alcance a la fachada."
+      ],
+      "solution": "La diferencia está en la conclusión: A los defiende como infraestructura y B pide limitarlos a ciertos lugares.",
+      "hint": "Busca un dato que aparezca en los dos textos."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál es la postura del autor del Texto B hacia los muros verdes?",
+      "options": [
+        "Pide que se retiren todos los muros verdes de la ciudad.",
+        "Los acepta en casos puntuales, pero rechaza presentarlos como solución general al calor urbano. Antes de multiplicarlos, conviene medir qué ahorran realmente.",
+        "Los considera la mejor opción para enfriar la ciudad.",
+        "Ignora sus beneficios porque no le importa el ambiente."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El autor dice expresamente que no se trata de desecharlos.",
+        "Correcto: recomienda reservarlos para escuelas u hospitales.",
+        "Es la postura del Texto A, no del B.",
+        "Reconoce la reducción de temperatura de la fachada y propone otras alternativas ambientales."
+      ],
+      "solution": "La última frase del Texto B matiza su crítica al decir que no hay que desechar los muros.",
+      "hint": "Considera el tono con que termina el Texto B."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 40–42: «Esto no significa desechar los muros verdes, sino reservarlos para donde su efecto sea mayor»",
+        "Líneas 33–35: «Ningún estudio serio ha demostrado que un solo edificio cambie la temperatura de una colonia.»",
+        "Líneas 27–28: «En una ciudad que sufre recortes de agua cada primavera, ese dato no es menor.»",
+        "Líneas 38–40: «plantar árboles en las banquetas, que sombrean a las personas y no sólo a los edificios»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: muestra que el autor no rechaza totalmente los muros verdes.",
+        "Es parte de su crítica a los muros.",
+        "Es parte de su crítica al consumo de agua.",
+        "Es una alternativa que propone, pero no indica por sí misma su postura sobre los muros."
+      ],
+      "solution": "La frase deja claro que el autor admite usos limitados de los muros.",
+      "hint": "Busca la oración donde aclara qué no quiere decir.",
+      "evidenceFor": "q5"
+    }
+  ]
+}

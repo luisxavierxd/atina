@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0068",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.18,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "passageId": "lectura-0068",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los hombres de Ribera Alta trabajan más horas con paga que las mujeres, por lo que es justo que ganen más.",
+        "Las guarderías públicas resuelven la desigualdad entre hombres y mujeres.",
+        "La encuesta demuestra de manera exacta cuánto trabajan hombres y mujeres.",
+        "Una encuesta muestra que el trabajo no remunerado se reparte de forma desigual y propone medidas, aunque con cifras aproximadas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es cierto que los hombres tienen más horas con paga, pero el texto no concluye que sea justo; muestra que, sumando todo, las mujeres trabajan más.",
+        "Las guarderías son sólo una de las medidas propuestas.",
+        "Los autores aclaran que las cifras son una aproximación.",
+        "Correcto: integra los datos, las propuestas y la advertencia final."
+      ],
+      "solution": "El texto presenta datos, causas, propuestas y limitaciones de la encuesta.",
+      "hint": "Pregúntate qué abarcan todos los párrafos, incluido el último."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "Según la tabla, ¿cuántas veces mayor es el promedio de horas sin paga de las mujeres que el de los hombres?",
+      "options": [
+        "Aproximadamente 1.1 veces",
+        "Aproximadamente 2.8 veces",
+        "Aproximadamente 2.0 veces",
+        "Aproximadamente 3.5 veces"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Corresponde más bien al cociente entre las horas totales (65 y 56), no a las horas sin paga.",
+        "Correcto: Es la comparación entre 34 h y 12 h, aproximadamente 2.8.",
+        "No se obtiene al dividir 34 entre 12.",
+        "Exagera el cociente; 12 × 3.5 = 42, no 34."
+      ],
+      "solution": "34 ÷ 12 ≈ 2.83.",
+      "hint": "Divide las horas sin paga de mujeres entre las de hombres."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "En el promedio general, las mujeres dedican 22 horas semanales más que los hombres al trabajo sin paga. ¿Cuánto mayor es esa diferencia entre quienes tienen hijos menores de seis años?",
+      "options": [
+        "22 horas mayor",
+        "31 horas mayor",
+        "9 horas mayor",
+        "12 horas mayor"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Esa es la diferencia general, no el aumento.",
+        "Es la diferencia en el grupo con hijos, no cuánto aumenta respecto a la general.",
+        "Correcto: La diferencia en este grupo es de 31 horas (46 − 15), que supera en 9 a la general (22).",
+        "Es el promedio sin paga de los hombres, no la diferencia pedida."
+      ],
+      "solution": "46 − 15 = 31 horas de diferencia; 31 − 22 = 9.",
+      "hint": "Primero calcula la diferencia entre mujeres y hombres con hijos pequeños."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué se infiere de que el informe proponga ampliar las guarderías y extender las licencias de paternidad?",
+      "options": [
+        "Que los autores consideran que la desigualdad se debe, en parte, a condiciones estructurales y no sólo a decisiones individuales.",
+        "Que los autores creen que los hombres de Ribera Alta son perezosos.",
+        "Que los autores piensan que las mujeres prefieren trabajar sin paga.",
+        "Que los autores quieren que las mujeres dejen de trabajar fuera de casa."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: las medidas apuntan a cambiar condiciones externas, como horarios, cuidado infantil y licencias.",
+        "El texto dice lo contrario: no concluye que los hombres no quieran participar.",
+        "El texto no atribuye esa preferencia a las mujeres.",
+        "Las propuestas buscan repartir mejor el trabajo, no apartar a nadie del empleo."
+      ],
+      "solution": "Las medidas buscan cambiar condiciones externas que, según el informe, explican las diferencias.",
+      "hint": "Relaciona las propuestas con las causas que menciona el informe."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 17–18: «Sin embargo, sólo el trabajo con paga se refleja en el ingreso»",
+        "Líneas 36–37: «Los autores advierten, no obstante, que la encuesta se basó en lo que las personas declaran»",
+        "Líneas 29–30: «Reconoce que muchas de las diferencias se explican por horarios laborales rígidos, por la falta de guarderías públicas»",
+        "Líneas 16–17: «Al sumar ambos tipos de trabajo, las mujeres trabajan en promedio 65 horas por semana»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Se refiere a la relación entre trabajo con paga e ingreso.",
+        "Se refiere a los límites de la encuesta.",
+        "Correcto: señala causas externas de la desigualdad.",
+        "Habla de las horas totales, no de las causas."
+      ],
+      "solution": "La cita menciona factores estructurales (horarios y guarderías) como explicación de las diferencias.",
+      "hint": "Busca la oración que explica por qué existen las diferencias.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "Al final, los autores advierten que las cifras son «una aproximación». ¿Cómo afecta esa advertencia a su argumento?",
+      "options": [
+        "Lo anula, porque admite que los datos no sirven.",
+        "Lo matiza, pues reconoce la imprecisión de las cifras sin negar que exista una desigualdad.",
+        "Lo refuerza, porque demuestra que las cifras reales serían aún peores.",
+        "Lo contradice, porque prueba que los hombres hacen más trabajo doméstico."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Decir que son aproximadas no equivale a decir que no sirven.",
+        "Correcto: la advertencia limita la precisión pero no cuestiona la tendencia general.",
+        "El texto no afirma que la realidad sea peor.",
+        "El texto no ofrece ese dato; sólo señala que las personas cuentan sus tareas de modo diferente."
+      ],
+      "solution": "Reconocen un límite del método sin retirar sus conclusiones ni sus propuestas.",
+      "hint": "Distingue entre «las cifras son aproximadas» y «las conclusiones son falsas»."
+    }
+  ]
+}

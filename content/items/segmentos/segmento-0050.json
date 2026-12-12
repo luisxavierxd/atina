@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0050",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.38,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0050",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.8,
+      "stem": "¿Qué enunciado debe eliminarse porque no se relaciona con el tema del párrafo?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (1)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Explica qué indica el color rojo; forma parte del tema.",
+        "Explica el beneficio de los semáforos y es necesario para la conclusión.",
+        "Es un gusto personal sobre el pan que no tiene relación con los semáforos.",
+        "Presenta el tema; sin él el párrafo no se entiende."
+      ],
+      "solution": "El enunciado (5) trata de las preferencias de un familiar sobre el pan y rompe la unidad temática; al quitarlo el párrafo queda enfocado en los semáforos.",
+      "hint": "Busca la oración que no habla de señales viales.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Cuál reescritura sustituye los enunciados (2), (3) y (4) por una expresión más general sin perder el sentido?",
+      "options": [
+        "(2), (3) y (4): Cada color del semáforo transmite una instrucción distinta a quienes conducen y a quienes caminan.",
+        "(2), (3) y (4): El semáforo tiene luces de varios colores.",
+        "(2), (3) y (4): El color rojo del semáforo indica a los conductores que deben detenerse antes de la línea blanca.",
+        "(2), (3) y (4): Los semáforos cambian de color cada cierto tiempo y su instalación resulta muy costosa."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Agrupa los tres casos en un término general y conserva la idea de que cada color da una instrucción.",
+        "Es demasiado general: dice que hay colores pero no que indican instrucciones.",
+        "Solo conserva uno de los tres casos; pierde información en lugar de generalizar.",
+        "Añade información sobre costos que no aparece en el párrafo."
+      ],
+      "solution": "Generalizar es reunir una enumeración de casos en una expresión que los abarque; la clave resume los tres colores sin dejar fuera su función.",
+      "hint": "La opción correcta debe abarcar los tres colores y su función.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué enunciado conviene agregar después de (7) como cierre del párrafo?",
+      "options": [
+        "Los semáforos fueron instalados por primera vez en una ciudad muy lejana.",
+        "Los semáforos son dispositivos que regulan el paso de vehículos.",
+        "Los conductores nunca necesitan respetar las luces en las avenidas amplias.",
+        "Cuando un semáforo no funciona, lo más prudente es avanzar despacio y ceder el paso como si hubiera un alto."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Introduce un dato histórico que no tiene relación con la conclusión.",
+        "Repite casi literalmente el enunciado (1).",
+        "Contradice la idea central del párrafo.",
+        "Aporta una recomendación nueva y coherente con la idea de respetar las señales."
+      ],
+      "solution": "Un buen cierre amplía la idea final con una recomendación pertinente sin repetir ni contradecir lo dicho.",
+      "hint": "La adición debe aportar algo nuevo y coherente.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál reescritura de (6) precisa mejor a quiénes beneficia la señalización?",
+      "options": [
+        "(6): Gracias a esta señalización pasan cosas buenas para algunas personas.",
+        "(6): Gracias a esta señalización disminuyen los choques en los cruces y los peatones, sobre todo niños y adultos mayores, cruzan con mayor seguridad.",
+        "(6): Gracias a esta señalización desaparecen todos los choques de las ciudades.",
+        "(6): Gracias a esta señalización los conductores gastan menos gasolina en las avenidas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es vaga; no precisa ni dónde ni a quiénes beneficia.",
+        "Concreta dónde disminuyen los choques y quiénes cruzan con más seguridad.",
+        "Exagera: ninguna señalización elimina todos los choques.",
+        "Cambia el beneficio por uno que el párrafo no trata."
+      ],
+      "solution": "Particularizar es sustituir lo general por precisiones; la clave especifica el lugar y los grupos que cruzan con más seguridad.",
+      "hint": "Compara cuál opción agrega precisión sin cambiar el sentido.",
+      "operation": "particularización"
+    }
+  ]
+}

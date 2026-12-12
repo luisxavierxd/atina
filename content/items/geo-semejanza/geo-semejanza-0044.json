@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un parque, dos andadores rectos $PR$ y $QS$ se cruzan en un punto $O$, de modo que $O$ queda entre $P$ y $R$, y también entre $Q$ y $S$. Los bordes rectos $PQ$ y $RS$ son paralelos entre sí. Si $OP = 6\\text{ m}$, $OR = 9\\text{ m}$ y $PQ = 8\\text{ m}$, ¿cuántos metros mide el segmento $RS$?",
   "answer": "12",

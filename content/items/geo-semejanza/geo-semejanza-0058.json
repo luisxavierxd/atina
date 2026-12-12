@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un dron de topografía se mantiene suspendido a $12\\text{ m}$ de altura sobre una avenida plana y recta. Desde el dron se observan dos postes de luz ubicados sobre la misma línea de la avenida, pero en lados opuestos respecto al punto directamente debajo del dron: uno con un ángulo de depresión de $45^\\circ$ y el otro con un ángulo de depresión de $30^\\circ$. ¿Cuál es la distancia entre los dos postes?",
   "options": [

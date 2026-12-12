@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0055",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0055",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Cuál reescritura de (2) generaliza el ejemplo de la carne y el maíz?",
+      "options": [
+        "(2): Los productos de origen animal suelen requerir más agua que los de origen vegetal, por el alimento que consumen los animales durante su vida.",
+        "(2): Todos los alimentos requieren la misma cantidad de agua para producirse.",
+        "(2): La carne de res requiere mucha más agua que el maíz y el trigo, por el alimento que consumen los animales.",
+        "(2): Producir carne requiere más agua que fabricar cualquier otro bien, incluidos los textiles y los automóviles."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Abarca el ejemplo en una categoría más amplia y mantiene la explicación.",
+        "Contradice el sentido: el texto afirma que hay diferencias.",
+        "Agrega un caso más; amplía el ejemplo en lugar de generalizarlo.",
+        "Sobregeneraliza con una comparación no sustentada."
+      ],
+      "solution": "Generalizar es pasar del ejemplo a la categoría; la clave lo hace y conserva la razón.",
+      "hint": "La generalización debe seguir sustentada por la razón dada.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "¿Cuál reescritura de (3) concreta qué se importa y de dónde proviene el agua?",
+      "options": [
+        "(3): Cuando un país importa algo, importa también cosas relacionadas.",
+        "(3): Cuando un país importa alimentos, importa también todo el agua de la nación exportadora.",
+        "(3): Cuando un país importa cereales o carne, importa también el agua que se empleó en los campos y los pastizales donde se produjeron.",
+        "(3): Cuando un país importa cereales o carne, importa también el dinero que gastó el país vendedor."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es más vaga que el original.",
+        "Exagera y deforma el concepto: es el agua usada, no toda la del exportador.",
+        "Ejemplifica los productos y precisa de dónde proviene el agua usada.",
+        "Cambia el objeto de lo importado por uno que no corresponde."
+      ],
+      "solution": "Particularizar es sustituir «alimentos» y «el agua usada» por productos y lugares concretos.",
+      "hint": "La precisión debe respetar la definición del concepto.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para ilustrar la estrategia con un ejemplo?",
+      "options": [
+        "El agua cubre la mayor parte de la superficie del planeta.",
+        "Por ejemplo, un país árido puede comprar trigo en el extranjero y reservar su agua local para abastecer a sus ciudades.",
+        "Los países con escasez hídrica deben dejar de producir cualquier alimento.",
+        "Las naciones con escasez hídrica pueden aliviar la presión sobre sus acuíferos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un dato general que no ilustra la estrategia.",
+        "Ofrece un caso concreto que ilustra la estrategia sin exagerar.",
+        "Es una recomendación extrema que el texto no sustenta.",
+        "Repite lo dicho en (4)."
+      ],
+      "solution": "La adición ejemplifica la estrategia de (4) con un caso concreto y verosímil.",
+      "hint": "Un ejemplo debe ilustrar la idea inmediata.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 2,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (5) y (6) en uno solo?",
+      "options": [
+        "(5) y (6): Esta estrategia, sin embargo, crea dependencia de los mercados internacionales y de los precios de los alimentos, en cambio puede agotar los ríos del país que exporta.",
+        "(5) y (6): Esta estrategia, sin embargo, crea dependencia de los mercados internacionales y de los precios de los alimentos, por lo tanto agota los ríos del país que exporta.",
+        "(5) y (6): Esta estrategia crea dependencia y agota ríos.",
+        "(5) y (6): Esta estrategia, sin embargo, crea dependencia de los mercados internacionales y de los precios de los alimentos, y además puede agotar los ríos del país que exporta."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«En cambio» presenta como contraste dos desventajas que se suman.",
+        "«Por lo tanto» presenta el agotamiento como consecuencia de la dependencia, sin fundamento.",
+        "Es tan escueta que pierde matices y datos.",
+        "Suma ambas desventajas con «además» y conserva el matiz «puede»."
+      ],
+      "solution": "Los dos enunciados suman desventajas; la clave las une con «y además» y conserva el matiz de posibilidad.",
+      "hint": "Identifica si las ideas se contrastan, se suman o una causa la otra.",
+      "operation": "integración"
+    }
+  ]
+}

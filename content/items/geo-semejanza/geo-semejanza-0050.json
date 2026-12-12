@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Se tiene una hoja rectangular de papel $ABCD$, con los vértices nombrados en orden consecutivo, donde $AB = 12\\text{ cm}$ y $BC = 13\\text{ cm}$. La hoja se dobla a lo largo de un segmento recto $AE$ (con el punto $E$ sobre el lado $CD$) de manera que el vértice $D$ coincide exactamente con un punto $F$ sobre el lado $BC$. ¿Cuál es la longitud, en centímetros, del segmento $DE$?",
   "answer": "26/3",

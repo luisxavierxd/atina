@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0057",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0057",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.6,
+      "stem": "¿Qué enunciado debe eliminarse porque no corresponde al tema del párrafo?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Describe lo que hace la hembra después de poner los huevos; es parte del tema.",
+        "Habla de un platillo familiar que no tiene relación con las tortugas.",
+        "Explica el problema que causan las luces; sin él (7) no tendría sentido.",
+        "Narra el nacimiento de las crías, que es clave en el párrafo."
+      ],
+      "solution": "El enunciado (5) es una anécdota gastronómica ajena a la reproducción de las tortugas.",
+      "hint": "Busca la oración que cambia de tema.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Cuál es la mejor manera de integrar (2) y (3) en un solo enunciado?",
+      "options": [
+        "(2) y (3): Las hembras cavan un hoyo en la arena, depositan allí sus huevos, lo cubren con arena y regresan al mar sin esperar a las crías.",
+        "(2) y (3): Las hembras cavan un hoyo en la arena, depositan allí sus huevos, por lo tanto lo cubren con arena y regresan al mar sin esperar a las crías.",
+        "(2) y (3): Las hembras cavan un hoyo en la arena y depositan allí sus huevos; sin embargo, lo cubren con arena y regresan al mar.",
+        "(2) y (3): Las hembras cavan un hoyo, lo cubren y regresan al mar."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Une las acciones en una secuencia clara y conserva toda la información.",
+        "El conector «por lo tanto» sugiere una consecuencia que no existe entre las acciones.",
+        "«Sin embargo» introduce un contraste inexistente y omite que no esperan a las crías.",
+        "Pierde información clave: los huevos y que no esperan a las crías."
+      ],
+      "solution": "Las acciones forman una secuencia; la clave las reúne con comas y «y» sin conectores falsos ni pérdida de datos.",
+      "hint": "Revisa que el conector respete la relación entre las acciones.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Cuál reescritura de (6) sustituye «hoteles y casas» por una expresión más general?",
+      "options": [
+        "(6): Las luces de los hoteles las desorientan, de modo que muchas crías se pierden.",
+        "(6): Las luces las desorientan, de modo que muchas crías se pierden.",
+        "(6): Las luces de las construcciones cercanas a la playa las desorientan, de modo que muchas crías se pierden.",
+        "(6): Las luces de hoteles, casas, restaurantes y tiendas las desorientan, de modo que muchas crías se pierden."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Reduce los casos a uno solo; particulariza en lugar de generalizar.",
+        "Quita toda referencia al origen de las luces; pierde información necesaria.",
+        "«Construcciones cercanas a la playa» abarca hoteles y casas sin perder el sentido.",
+        "Alarga la lista de ejemplos en vez de generalizar."
+      ],
+      "solution": "Generalizar es usar un término que abarque los casos; «construcciones cercanas a la playa» incluye hoteles y casas.",
+      "hint": "El término general debe incluir los casos originales.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál reescritura de (4) precisa mejor el momento del nacimiento?",
+      "options": [
+        "(4): Las crías nacen un día después y caminan hacia el mar guiadas por la luz de la luna.",
+        "(4): Las crías nacen alrededor de dos meses después y caminan hacia el mar guiadas por la luz de la luna.",
+        "(4): Las crías nacen en algún momento después y caminan hacia el mar guiadas por la luz de la luna.",
+        "(4): Las crías nacen cuando la hembra regresa a la playa y caminan hacia el mar guiadas por la luz de la luna."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un periodo incorrecto: la incubación no dura un día.",
+        "Sustituye «unas semanas» por una cifra aproximada pertinente.",
+        "Es aún más vaga que el original.",
+        "Contradice (3), pues la hembra no espera a las crías."
+      ],
+      "solution": "Particularizar reemplaza «unas semanas» por un plazo aproximado más concreto sin contradecir el resto.",
+      "hint": "Descarta las opciones vagas o que contradicen otro enunciado.",
+      "operation": "particularización"
+    }
+  ]
+}

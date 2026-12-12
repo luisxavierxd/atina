@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0056",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0056",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.7,
+      "stem": "¿Qué enunciado debe eliminarse porque repite una idea ya expresada?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Repite lo dicho en (4) con menos precisión.",
+        "Aporta otra consecuencia de dormir poco; no se repite.",
+        "Presenta la recomendación principal del párrafo.",
+        "Es la conclusión que cierra el párrafo."
+      ],
+      "solution": "El enunciado (5) repite que los jóvenes se acuestan tarde por el uso del celular, idea que (4) ya expresa de forma más completa.",
+      "hint": "Busca dos enunciados que digan casi lo mismo.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3) en uno solo?",
+      "options": [
+        "(2) y (3): Dormir poco afecta la concentración durante las clases y dificulta recordar lo estudiado, por lo tanto provoca cambios de humor y cansancio durante todo el día.",
+        "(2) y (3): Dormir poco afecta la concentración durante las clases, dificulta recordar lo estudiado, también provoca cambios de humor, cansancio durante todo el día.",
+        "(2) y (3): Dormir poco afecta la concentración durante las clases y dificulta recordar lo estudiado, además de provocar cambios de humor y cansancio durante todo el día.",
+        "(2) y (3): Dormir poco provoca cambios de humor y cansancio durante todo el día."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El conector «por lo tanto» indica consecuencia, pero ambas ideas son efectos del mismo hecho.",
+        "Es una enumeración con comas sin nexos que vuelve confusa la oración.",
+        "Fusiona ambas ideas con «además de» sin repetir el sujeto y conserva toda la información.",
+        "Omite los efectos sobre la concentración y la memoria."
+      ],
+      "solution": "La clave une los dos efectos con «además de», evita repetir «Dormir poco» y no pierde información.",
+      "hint": "Revisa que el conector no cambie la relación y que no se pierda información.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál reescritura de (4) sustituye la enumeración de aparatos por un término general?",
+      "options": [
+        "(4): Muchos jóvenes se duermen tarde porque usan cosas hasta la madrugada.",
+        "(4): Muchos jóvenes se duermen tarde porque usan pantallas hasta la madrugada.",
+        "(4): Muchos jóvenes se duermen tarde porque usan el celular hasta la madrugada.",
+        "(4): Muchos jóvenes se duermen tarde porque usan el celular, la tableta, la computadora y el televisor hasta la madrugada."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es demasiado vaga; «cosas» no conserva la idea de aparatos con pantalla.",
+        "«Pantallas» abarca el celular, la tableta y la computadora sin perder precisión.",
+        "Solo conserva uno de los casos, por lo que reduce información en lugar de generalizar.",
+        "Añade un caso más; amplía la enumeración en vez de generalizarla."
+      ],
+      "solution": "Generalizar es reemplazar una lista por un término que la abarque; «pantallas» lo logra y además enlaza con (6).",
+      "hint": "Busca la palabra que englobe todos los aparatos mencionados.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Cuál reescritura de (1) explica con más precisión para qué sirve dormir las horas indicadas?",
+      "options": [
+        "(1): Durante la adolescencia el cuerpo necesita entre ocho y diez horas de sueño cada noche para funcionar bien en todo momento.",
+        "(1): Durante la adolescencia el cuerpo necesita entre ocho y diez horas de sueño cada noche para crecer veinte centímetros al año.",
+        "(1): Durante la adolescencia el cuerpo necesita entre ocho y diez horas de sueño cada noche para poder ver televisión sin cansarse.",
+        "(1): Durante la adolescencia el cuerpo necesita entre ocho y diez horas de sueño cada noche para que el cerebro consolide lo aprendido y los músculos se recuperen."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es igual de vaga que el original; no particulariza.",
+        "Introduce un dato inventado y exagerado.",
+        "Cambia el propósito por uno ajeno al tema.",
+        "Concreta dos funciones del sueño relacionadas con el aprendizaje y la recuperación."
+      ],
+      "solution": "Particularizar sustituye la expresión «funcionar bien» por funciones concretas del sueño.",
+      "hint": "Descarta las opciones que inventan datos o se alejan del tema.",
+      "operation": "particularización"
+    }
+  ]
+}

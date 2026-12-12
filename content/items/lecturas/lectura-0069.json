@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0069",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "passageId": "lectura-0069",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Las alhóndigas buscaban proteger a la población de los precios altos del grano, pero tuvieron fallas y se discute su verdadero carácter.",
+        "Las alhóndigas fueron un fracaso total porque los administradores robaban grano.",
+        "Los comerciantes lograron cerrar las alhóndigas para vender más caro.",
+        "Santa María de los Álamos fue la única ciudad con alhóndiga."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: incluye propósito, problemas y la discusión actual.",
+        "El texto reconoce beneficios, por ejemplo durante la sequía de 1771.",
+        "No se menciona que los comerciantes lograran cerrarlas.",
+        "Se presenta a Santa María sólo como ejemplo."
+      ],
+      "solution": "El texto explica la función, un ejemplo, las fallas y el debate historiográfico.",
+      "hint": "Piensa en lo que abarcan los cinco párrafos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "Según el texto, ¿por qué la alhóndiga funcionaba como un «freno» a los precios?",
+      "options": [
+        "Porque prohibía a los campesinos vender su maíz a los comerciantes.",
+        "Porque quemaba el grano que sobraba para evitar que bajara el precio.",
+        "Porque ofrecía grano a un precio fijo más bajo que el del mercado, lo que impedía cobrar de más.",
+        "Porque entregaba el grano gratis a quien lo pidiera."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto no habla de tal prohibición.",
+        "No se menciona que el grano se quemara.",
+        "Correcto: el precio fijo limitaba la especulación de los comerciantes.",
+        "El grano se vendía, no se regalaba."
+      ],
+      "solution": "El segundo párrafo dice que en años malos se vendía a precio fijo, más bajo que el del mercado.",
+      "hint": "Relee la explicación del funcionamiento de la alhóndiga."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué se puede inferir sobre la sequía de 1771 en Santa María de los Álamos?",
+      "options": [
+        "La ciudad sufrió una hambruna peor que la de los pueblos vecinos.",
+        "La alhóndiga protegió a la ciudad de un alza de precios tan grande como la de los pueblos vecinos.",
+        "Los administradores de la alhóndiga regalaron el grano a los vecinos.",
+        "La sequía no afectó a los pueblos cercanos a Santa María."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Los datos indican que el maíz subió menos, no que haya habido más hambre.",
+        "Correcto: la diferencia en el aumento de precio sugiere el efecto protector del granero.",
+        "El texto no habla de regalos.",
+        "Los pueblos vecinos sí sufrieron un aumento de precios."
+      ],
+      "solution": "En los pueblos vecinos el precio se triplicó, y en Santa María sólo subió una cuarta parte.",
+      "hint": "Compara el aumento de precios en Santa María y en los pueblos vecinos."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 17–19: «durante la sequía de 1771 el precio del maíz en los pueblos vecinos se triplicó, mientras que en Santa María sólo subió una cuarta parte»",
+        "Líneas 15–16: «Su alhóndiga, terminada en 1752, podía guardar el equivalente a ocho meses de consumo de la ciudad»",
+        "Líneas 26–27: «se conservan quejas por granos mezclados con tierra, por pesas alteradas»",
+        "Líneas 36–37: «Quienes defienden la segunda recuerdan que las autoridades decidían quién compraba, cuánto y cuándo.»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: compara los precios durante la sequía.",
+        "Habla de la capacidad de la alhóndiga, no del efecto en los precios.",
+        "Habla de las fallas del sistema.",
+        "Habla de una de las interpretaciones sobre las alhóndigas."
+      ],
+      "solution": "Sólo esa frase compara los efectos de la sequía en Santa María y en los pueblos vecinos.",
+      "hint": "Busca la oración con cifras sobre el precio del maíz.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "En el cuarto párrafo, ¿qué significa «honradez» (línea 25)?",
+      "options": [
+        "Rapidez para tomar decisiones.",
+        "Conocimiento de los precios del mercado.",
+        "Prestigio social de un funcionario.",
+        "Integridad y rectitud en el manejo de lo ajeno."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Nada indica que se hable de rapidez.",
+        "Conocer precios no tiene que ver con las quejas citadas.",
+        "El prestigio no explica las quejas por engaños.",
+        "Correcto: las quejas por pesas alteradas y favores muestran lo contrario de la honradez."
+      ],
+      "solution": "Se oponen a la honradez los granos con tierra, las pesas alteradas y los favores.",
+      "hint": "Fíjate en los ejemplos de fallas que se dan después de la frase."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué función cumple el último párrafo?",
+      "options": [
+        "Concluye que las alhóndigas fueron un instrumento de control y no de protección.",
+        "Expone dos interpretaciones de los historiadores y propone que podrían ser compatibles.",
+        "Narra la historia de un campesino afectado por las alhóndigas.",
+        "Describe la construcción de una alhóndiga."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no se inclina por una sola interpretación.",
+        "Correcto: presenta las dos posturas y su posible coexistencia.",
+        "No hay una narración individual.",
+        "No describe la construcción del edificio."
+      ],
+      "solution": "El párrafo contrasta dos posturas y termina con «Quizá ambas ideas sean ciertas a la vez».",
+      "hint": "Observa cómo termina el párrafo."
+    }
+  ]
+}

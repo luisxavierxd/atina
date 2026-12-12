@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "La vista frontal del techo a dos aguas de una cabaña en Valle de Bravo tiene forma de triángulo isósceles simétrico cuya base horizontal mide $12\\text{ m}$. Si cada vertiente inclinada del techo forma un ángulo de $30^\\circ$ con la base horizontal, ¿cuál es la longitud de cada vertiente inclinada?",
   "options": [

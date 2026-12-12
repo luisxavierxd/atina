@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Indica la secuencia que ordena correctamente los enunciados para describir un proceso:\n1. Finalmente, dejaron secar las hojas al sol hasta que quedaron firmes.\n2. Para hacer papel reciclado, los alumnos primero cortaron periódicos viejos en trozos pequeños.\n3. Después, remojaron los trozos en agua tibia y los licuaron hasta obtener una pulpa uniforme.\n4. A continuación, extendieron esa pulpa sobre una malla delgada para escurrir el exceso de líquido.",
   "options": [

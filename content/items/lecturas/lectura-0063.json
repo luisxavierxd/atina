@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0063",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1.03,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "passageId": "lectura-0063",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la idea central del cuento?",
+      "options": [
+        "Chispa, el asistente de riego, aprende a hablar con refranes gracias a la ayuda del abuelo.",
+        "Mariana empieza a adaptarse a su nuevo hogar al descubrir que puede cuidar una planta por sí misma.",
+        "El abuelo está más contento que Mariana porque prefiere la vida en el mar a la vida en tierra.",
+        "La albahaca se marchita porque Mariana no sabe cuidar plantas y pide ayuda a su abuelo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Chispa ya respondía con refranes que nadie le había enseñado; no es el tema central.",
+        "Resume el cambio de Mariana: de la nostalgia a la adaptación gracias a su logro con la albahaca.",
+        "El abuelo es un personaje secundario; el texto se centra en Mariana.",
+        "Mariana resuelve sola el problema de la albahaca, así que no es verdad que no sepa cuidarla."
+      ],
+      "solution": "El cuento muestra a Mariana triste al inicio, resolviendo sola un problema y, al final, plantando albahaca con nombres que la reconfortan.",
+      "hint": "Piensa en cómo está Mariana al principio y cómo está al final."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Qué efecto producen en el cuento los refranes con los que responde Chispa?",
+      "options": [
+        "Aumentan el misterio, porque revelan que Chispa oculta información sobre las plantas.",
+        "Enseñan a Mariana, paso a paso, cómo cuidar la albahaca.",
+        "Resultan graciosos porque no responden a lo que se pregunta, y por eso hacen reír a Mariana.",
+        "Muestran que Chispa es un aparato descompuesto que debe ser reemplazado."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No hay ocultamiento; Chispa simplemente responde con refranes.",
+        "Los refranes no dan instrucciones; Mariana misma descubre el problema.",
+        "Correcto: la respuesta fuera de lugar provoca la primera risa de Mariana en semanas.",
+        "El texto no sugiere que Chispa esté descompuesto, sino que tiene una manía simpática."
+      ],
+      "solution": "Mariana dice «Eso no tiene nada que ver» y suelta una risa; el humor surge del desajuste entre pregunta y respuesta.",
+      "hint": "Fíjate en la reacción de Mariana ante la primera respuesta de Chispa."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En la frase «¿por qué se «marchitó» (línea 18) mi albahaca?», ¿qué significa la palabra marchitó?",
+      "options": [
+        "Perdió frescura y firmeza.",
+        "Creció más de lo esperado.",
+        "Cambió de lugar.",
+        "Se llenó de insectos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: una planta marchita tiene las hojas caídas, como la hojita que sostiene Mariana.",
+        "Si hubiera crecido, no tendría hojas caídas.",
+        "Nada indica que haya sido movida de lugar.",
+        "No se menciona ninguna plaga."
+      ],
+      "solution": "El contexto habla de «una hojita caída», señal de que la planta perdió vigor.",
+      "hint": "Observa lo que Mariana sostiene en la mano."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué representa en el cuento el hecho de que la albahaca «levantó las hojas como quien despierta de una siesta larga»?",
+      "options": [
+        "El paso de la noche al día en la plataforma.",
+        "El cansancio del abuelo después de trabajar.",
+        "El deseo de Mariana de volver a su casa anterior.",
+        "La recuperación de Mariana, que también estaba apagada y empieza a reanimarse."
+      ],
+      "answer": 3,
+      "explanations": [
+        "La comparación se refiere a la planta, no al horario.",
+        "El abuelo no aparece cansado en la escena.",
+        "Al final Mariana se adapta; no busca regresar.",
+        "Correcto: planta y niña pasan del desánimo a la vitalidad."
+      ],
+      "solution": "La albahaca revive cuando Mariana corrige el temporizador, y a la vez ella deja atrás la tristeza.",
+      "hint": "Relaciona lo que le pasa a la planta con lo que le pasa a la niña."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué se puede inferir del final del cuento sobre el estado de ánimo de Mariana?",
+      "options": [
+        "Está enojada con su abuelo por haberla llevado a la plataforma.",
+        "Comienza a aceptar su nuevo hogar sin olvidar lo que dejó atrás.",
+        "Ya olvidó por completo a su perro Canelo.",
+        "Se siente aburrida y quiere abandonar la plantación."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay enojo contra el abuelo; incluso lo escucha con humor.",
+        "Correcto: nombra Canelo a la primera planta, señal de que recuerda a su perro pero encuentra consuelo.",
+        "Si lo hubiera olvidado, no le pondría su nombre a una planta.",
+        "Planta una hilera nueva y le da nombres: está comprometida, no aburrida."
+      ],
+      "solution": "Al llamar Canelo a la planta y notar que la brisa «le movía la cola», mezcla el recuerdo con un consuelo nuevo.",
+      "hint": "Piensa por qué escoge precisamente ese nombre."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 38–39: «No era lo mismo, claro, pero cuando la brisa movía las hojas, casi parecía que alguien le movía la cola.»",
+        "Líneas 3–4: «Extrañaba el patio de tierra de su antigua casa, el olor de la lluvia en el polvo»",
+        "Líneas 26–27: «Lo arregló sola. Al día siguiente, la albahaca levantó las hojas»",
+        "Líneas 31–32: «El abuelo, desde lejos, fingió no haber escuchado nada, pero sonreía bajo el sombrero.»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: reconoce que no es igual (recuerda) y a la vez halla consuelo.",
+        "Muestra la nostalgia inicial, no el cambio.",
+        "Muestra el logro de Mariana, no su aceptación del nuevo hogar.",
+        "Se refiere a la actitud del abuelo, no al ánimo de Mariana."
+      ],
+      "solution": "La frase final combina la conciencia de la pérdida («no era lo mismo») con el consuelo («casi parecía»).",
+      "hint": "Busca la oración donde Mariana compara la planta con su perro.",
+      "evidenceFor": "q5"
+    }
+  ]
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-at5a"
+    "batch": "2026-12-12-at5a",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Completa el enunciado con la palabra que establece una relación lógica adecuada: «Sofía ahorró durante todo el año ___ comprar una bicicleta nueva».",
   "options": [

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0053",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0053",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué enunciado debe eliminarse porque repite la idea de (5) con menos precisión?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Repite la necesidad de supervisión de (5) sin su precisión (decidir un tratamiento).",
+        "Enlaza con (4) mediante «Por ello» y es más precisa que (6).",
+        "Es la razón por la que se necesita la revisión; sin él (5) carece de sustento.",
+        "Es la conclusión del párrafo y aporta una idea de síntesis."
+      ],
+      "solution": "El enunciado (6) repite lo que (5) expresa de forma más precisa y mejor enlazada.",
+      "hint": "Cuando dos enunciados coinciden, conserva el que está mejor enlazado.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5) en uno solo?",
+      "options": [
+        "(4) y (5): Sin embargo, estos sistemas pueden equivocarse cuando enfrentan imágenes distintas a las de su entrenamiento, aunque un médico debe revisar siempre el resultado antes de decidir un tratamiento.",
+        "(4) y (5): Sin embargo, estos sistemas pueden equivocarse cuando enfrentan imágenes distintas a las de su entrenamiento, ya que un médico debe revisar siempre el resultado antes de decidir un tratamiento.",
+        "(4) y (5): Sin embargo, estos sistemas pueden equivocarse cuando enfrentan imágenes distintas a las de su entrenamiento, por lo que un médico debe revisar siempre el resultado antes de decidir un tratamiento.",
+        "(4) y (5): Sin embargo, estos sistemas pueden equivocarse cuando enfrentan imágenes distintas a las de su entrenamiento, pero un médico debe revisar siempre el resultado antes de decidir un tratamiento."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Aunque» presenta la supervisión como una concesión y no como consecuencia del error.",
+        "«Ya que» invierte la causalidad: la revisión no explica los errores.",
+        "«Por lo que» expresa correctamente que la revisión es consecuencia de los posibles errores.",
+        "«Pero» introduce una oposición que no existe entre el error y la revisión."
+      ],
+      "solution": "La revisión médica es consecuencia de la posibilidad de error; «por lo que» expresa esa relación.",
+      "hint": "Identifica cuál enunciado es causa y cuál consecuencia.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Cuál reescritura de (1) sustituye la lista de estudios por un término general?",
+      "options": [
+        "(1): Los programas de inteligencia artificial pueden analizar miles de radiografías en pocos minutos y señalar zonas que merecen revisión.",
+        "(1): Los programas de inteligencia artificial pueden analizar miles de imágenes médicas en pocos minutos y señalar zonas que merecen revisión.",
+        "(1): Los programas de inteligencia artificial pueden analizar miles de cosas en pocos minutos y señalar zonas que merecen revisión.",
+        "(1): Los programas de inteligencia artificial pueden analizar cualquier dato del cuerpo humano en pocos minutos y señalar zonas que merecen revisión."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Deja solo una de las técnicas; particulariza.",
+        "«Imágenes médicas» abarca radiografías, tomografías y resonancias con precisión.",
+        "Es vaga: «cosas» no conserva el tipo de estudio.",
+        "Sobregeneraliza: los programas descritos analizan imágenes, no cualquier dato."
+      ],
+      "solution": "La clave usa «imágenes médicas», categoría que abarca los tres tipos de estudio.",
+      "hint": "La categoría general debe incluir los casos sin exceder el texto.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Cuál reescritura de (3) precisa mejor el beneficio de la reducción de tiempos?",
+      "options": [
+        "(3): Su uso acorta el tiempo que un paciente espera para recibir una primera valoración de su estudio en hospitales con pocos radiólogos.",
+        "(3): Su uso elimina por completo la necesidad de radiólogos en los hospitales.",
+        "(3): Su uso reduce los costos del equipo de resonancia en hospitales con pocos radiólogos.",
+        "(3): Su uso reduce los tiempos de espera en hospitales con pocos especialistas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Precisa a qué se refiere la espera sin cambiar el sentido.",
+        "Es exagerada y contradice (5) y (7), que insisten en la supervisión médica.",
+        "Cambia el beneficio (costos) por uno que el texto no menciona.",
+        "No agrega precisión: solo sustituye una palabra por un sinónimo."
+      ],
+      "solution": "Particularizar es precisar qué tiempo se reduce y para quién, sin exagerar ni cambiar el beneficio.",
+      "hint": "No cambies el beneficio ni exageres.",
+      "operation": "particularización"
+    }
+  ]
+}

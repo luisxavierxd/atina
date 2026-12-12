@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0059",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.28,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-tnsn-cc"
+  },
+  "segmentId": "segmento-0059",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué enunciado debe eliminarse porque interrumpe la secuencia de pasos del instructivo?",
+      "options": [
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (1)",
+        "Eliminar el enunciado (5)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es un paso necesario para evitar otra ponchadura.",
+        "Es el paso de verificación final.",
+        "Enlista el material necesario para comenzar.",
+        "Describe una diferencia entre tipos de bicicleta que no es un paso del procedimiento."
+      ],
+      "solution": "El enunciado (5) compara llantas de montaña y de carrera; no es un paso del cambio de cámara.",
+      "hint": "En un instructivo cada oración debería ser un paso o su justificación.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3) en uno solo?",
+      "options": [
+        "(2) y (3): Voltea la bicicleta y desinfla por completo la cámara dañada, aunque con las palancas desprende un lado de la llanta del rin y saca la cámara.",
+        "(2) y (3): Voltea la bicicleta, desinfla por completo la cámara dañada y, con las palancas, desprende un lado de la llanta del rin para sacarla.",
+        "(2) y (3): Voltea la bicicleta y, con las palancas, desprende un lado de la llanta del rin para sacar la cámara.",
+        "(2) y (3): Voltea la bicicleta, desinfla por completo la cámara dañada y desprende un lado de la llanta del rin, para lo cual no necesitas las palancas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Aunque» introduce una oposición que no existe entre los pasos.",
+        "Une los pasos en orden, con una secuencia clara y sin perder ninguno.",
+        "Omite el paso de desinflar la cámara.",
+        "Contradice (3), que indica usar las palancas."
+      ],
+      "solution": "La clave encadena los pasos y conserva el desinflado, el uso de las palancas y la extracción.",
+      "hint": "No se debe perder ningún paso ni cambiar sus instrumentos.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué enunciado conviene agregar entre (4) y (6) para evitar que la cámara nueva se pellizque?",
+      "options": [
+        "Antes de colocar la cámara nueva, dale un poco de aire para que tome forma y no se pliegue dentro de la llanta.",
+        "Antes de colocar la cámara nueva, desinfla por completo la cámara dañada.",
+        "La cámara nueva suele ser más cara que un parche, pero también más resistente.",
+        "Es mejor colocar la cámara nueva con la válvula hacia dentro del rin."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Añade un paso útil, coherente con la secuencia, que previene pliegues.",
+        "Repite un paso ya indicado en (2).",
+        "Introduce un comentario de costos ajeno al procedimiento.",
+        "Da una instrucción técnicamente incorrecta que impediría inflar la cámara."
+      ],
+      "solution": "La adición incorpora un paso que falta y que evita un error común al montar la cámara.",
+      "hint": "En un instructivo, lo agregado debe ser un paso correcto y ordenado.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Cuál reescritura de (6) precisa mejor cuándo se debe dejar de inflar?",
+      "options": [
+        "(6): Coloca la cámara nueva, acomoda de nuevo la llanta en el rin e infla bastante.",
+        "(6): Coloca la cámara nueva, acomoda de nuevo la llanta en el rin e infla hasta que explote.",
+        "(6): Coloca la cámara nueva, acomoda de nuevo la llanta en el rin e infla hasta que, al presionarla con el pulgar, la llanta ya no se hunda.",
+        "(6): Coloca la cámara nueva, acomoda de nuevo la llanta en el rin e infla hasta que esté bien."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Bastante» es impreciso; no concreta cuándo detenerse.",
+        "Es absurdo y peligroso.",
+        "Da una señal verificable, la llanta que no se hunde al presionarla.",
+        "«Bien» es tan vago como «firme»; no particulariza."
+      ],
+      "solution": "Particularizar es sustituir «firme» por una prueba concreta que el lector puede realizar.",
+      "hint": "Busca la opción que da un criterio observable.",
+      "operation": "particularización"
+    }
+  ]
+}
