@@ -9,11 +9,10 @@
     }
   ],
   "b": -0.3,
-  "status": "draft",
+  "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "batch": "2026-12-12-bt6z"
   },
   "passageId": "lectura-0010",
   "questions": [
@@ -52,7 +51,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "A partir de la línea 30, ¿con qué propósito contrasta don Aurelio una «estatua encerrada en una vitrina» con una «plaza» donde distintas épocas se cruzan?",
+      "stem": "A partir de la línea 28, ¿con qué propósito contrasta don Aurelio una «estatua encerrada en una vitrina» con una «plaza» donde distintas épocas se cruzan?",
       "options": [
         "Para sugerir que los libros antiguos deben exhibirse en museos antes de repararse.",
         "Para criticar a los lectores que escriben en los libros en lugar de cuidarlos.",
@@ -108,8 +107,8 @@
       "options": [
         "Líneas 4–5: «Un martes de julio llegó la profesora Elena con un tomo de ensayos del siglo pasado envuelto en una tela gris.»",
         "Líneas 8–10: «borrar con cuidado todas las marcas de lápiz que cubrían los márgenes, pues quería que el volumen luciera impecable, casi intacto.»",
-        "Líneas 39–41: «don Aurelio le pidió que hojeara aquel ensayo sobre la memoria antes de decidir si deseaba eliminar las notas.»",
-        "Líneas 45–46: «Nadie en su familia había advertido aquel diálogo escondido entre dos generaciones.»"
+        "Líneas 36–38: «don Aurelio le pidió que hojeara aquel ensayo sobre la memoria antes de decidir si deseaba eliminar las notas.»",
+        "Líneas 42–43: «Nadie en su familia había advertido aquel diálogo escondido entre dos generaciones.»"
       ],
       "answer": 3,
       "explanations": [
@@ -148,10 +147,5 @@
       "solution": "A lo largo del relato, y de forma explícita en el párrafo final, el narrador comprende que conservar el pasado no significa dejarlo como si nadie lo hubiera tocado, sino mantener legibles sus huellas para las generaciones futuras.",
       "hint": "Relee la reflexión final del narrador en el último párrafo y relaciónala con el episodio de las notas al margen."
     }
-  ],
-  "flags": [
-    "llm: q3: ambiguo según el revisor",
-    "llm: q3: nota: La inferencia sobre lo que Elena sabía al llegar se apoya en la escena final, no en su comportamiento inicial. Que quisiera borrar las notas es compatible con A, pero un lector podría considerar que D, o la falta de información, también es defendible. A es la mejor opción, aunque el reactivo es débi",
-    "llm: q4: nota: Las referencias de línea son incorrectas. El fragmento de la opción C («hojeara… eliminar las notas») está en las líneas 36–38, no en 39–41. El de la opción D («Nadie en su familia había advertido…») está en las líneas 42–43, no en 45–46. La opción D cita además con comillas un texto que no es liter"
   ]
 }

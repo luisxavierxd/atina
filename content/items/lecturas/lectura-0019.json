@@ -9,7 +9,7 @@
     }
   ],
   "b": -0.1,
-  "status": "draft",
+  "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z"
@@ -77,7 +77,7 @@
         }
       ],
       "b": -0.1,
-      "stem": "¿Cuál es la función de la comparación «como quien abriga semillas antes de una helada» en línea 31?",
+      "stem": "¿Cuál es la función de la comparación «como quien abriga semillas antes de una helada» en línea 28?",
       "options": [
         "Sugerir que los archivos son un legado delicado que permitirá la recuperación futura del pueblo.",
         "Indicar que la cosecha de Santa Eulalia del Valle se perdió por el frío de octubre.",
@@ -131,10 +131,10 @@
       "b": 0.2,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 14–15: «Deje esos papeles; ya aseguré la caja con los caudales y el sello de plata.»",
-        "Líneas 27–29: «Para él, aferrarse a aquellos cuadernos amarillentos resultaba una terquedad impropia de un hombre prudente.»",
-        "Líneas 38–39: «Ramiro se quedó solo un instante frente a los estantes casi vacíos.»",
-        "Líneas 41–43: «Sin replicar, los envolvió en el lienzo restante, los apretó contra el pecho y descendió tras don Aurelio hacia la penumbra del resguardo.»"
+        "Líneas 13–14: «Deje esos papeles; ya aseguré la caja con los caudales y el sello de plata.»",
+        "Líneas 24–26: «Para él, aferrarse a aquellos cuadernos amarillentos resultaba una terquedad impropia de un hombre prudente.»",
+        "Líneas 34–35: «Ramiro se quedó solo un instante frente a los estantes casi vacíos.»",
+        "Líneas 37–39: «Sin replicar, los envolvió en el lienzo restante, los apretó contra el pecho y descendió tras don Aurelio hacia la penumbra del resguardo.»"
       ],
       "answer": 3,
       "explanations": [

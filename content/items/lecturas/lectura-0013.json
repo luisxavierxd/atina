@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q4: nota: Las referencias de línea de las opciones no coinciden con la numeración del texto. La cita de doña Remedios está en las líneas 26–27, no en 28–29. La descripción de don Anselmo está en las líneas 29–30, no en 32–33. La cita de la opción D está en las líneas 32–34, no en 35–38. Además, el texto solo  | llm: q5: nota: El enunciado dice «línea 48», pero el texto termina en la línea 45. El contraste espejo/marco está en las líneas 43–45."
+    "batch": "2026-12-12-bt6z"
   },
   "passageId": "lectura-0013",
   "questions": [
@@ -107,10 +105,10 @@
       "b": 0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 13–14: «El Arenal, una colonia levantada durante la última década por familias que abandonaron parcelas agotadas de la sierra.»",
-        "Líneas 28–29: «—Si apunta un solo renglón por techo —dijo—, dejará a medio barrio sin historia.»",
-        "Líneas 32–33: «No hablaba por desprecio, sino con el rigor obstinado de treinta años dedicados a comparar estadísticas anuales.»",
-        "Líneas 35–38: «—Entienda, joven: si no entra en una casilla, para el presupuesto simplemente no existe —sentenció mientras tachaba una nota sobre los patios compartidos.»"
+        "Líneas 12–13: «El Arenal, una colonia levantada durante la última década por familias que abandonaron parcelas agotadas de la sierra.»",
+        "Líneas 26–27: «—Si apunta un solo renglón por techo —dijo—, dejará a medio barrio sin historia.»",
+        "Líneas 29–30: «No hablaba por desprecio, sino con el rigor obstinado de treinta años dedicados a comparar estadísticas anuales.»",
+        "Líneas 32–35: «—Entienda, joven: si no entra en una casilla, para el presupuesto simplemente no existe —sentenció mientras tachaba una nota sobre los patios compartidos.»"
       ],
       "answer": 3,
       "explanations": [
@@ -132,7 +130,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "En la línea 48, el contraste metafórico entre el espejo y el marco sirve principalmente para sugerir que los datos",
+      "stem": "En la línea 44, el contraste metafórico entre el espejo y el marco sirve principalmente para sugerir que los datos",
       "options": [
         "carecen de cualquier utilidad cuando se estudia a comunidades pequeñas o recientes.",
         "no reflejan la realidad de manera neutra, sino que seleccionan qué aspectos se hacen visibles.",

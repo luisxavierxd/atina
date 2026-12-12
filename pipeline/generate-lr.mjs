@@ -38,7 +38,8 @@ const norm = (s) => s.replace(/[«»“”"]/g, '"').replace(/[‘’]/g, "'").r
 function locate(parts, fragment) {
   const flat = [];
   let n = 0;
-  for (const p of parts) for (const l of p.lines) flat.push({ n: ++n, text: l });
+  // Como en la UI: sólo las líneas con texto llevan número (las vacías separan párrafos).
+  for (const p of parts) for (const l of p.lines) if (l.trim() !== '') flat.push({ n: ++n, text: l });
   // Concatena con espacio y recuerda los desplazamientos de cada línea.
   let joined = '';
   const starts = [];

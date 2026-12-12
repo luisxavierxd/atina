@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q1: nota: La palabra «volcar» está en la línea 14, no en la 15 (la 15 contiene «servidores distantes satura las redes troncales»). | llm: q4: nota: La numeración de líneas de todas las opciones es incorrecta. B está en las líneas 35–37 (no 38–40), A en 29–30, C en 31–33 y D en 33–35. Además, las citas no coinciden con exactitud con el texto: A cita «Descentralizar el cálculo…» sin la mayúscula original y C y D se recortan sin marcar elipsis. Co"
+    "notes": "llm: q2: nota: Ninguno relevante. La opción D es un distractor plausible porque el texto habla del gasto energético por transmisión, no del consumo eléctrico total. La opción C confunde el 64 % del tráfico con la detección de fallas. | llm: q3: nota: Ninguno relevante. Las opciones A, B y C se descartan con claridad con base en el texto. | llm: q4: nota: La opción C también habla de riesgos, pero solo menciona la seguridad, no el impacto ambiental. Por eso B es la que respalda por completo la re"
   },
   "passageId": "lectura-0005",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": -0.1,
-      "stem": "En la línea 15, la palabra «volcar» se emplea con el sentido de",
+      "stem": "En la línea 14, la palabra «volcar» se emplea con el sentido de",
       "options": [
         "derramar accidentalmente una carga por falta de equilibrio.",
         "transformar radicalmente el formato técnico de los registros digitales.",
@@ -107,10 +107,10 @@
       "b": 0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 33–34: «Descentralizar el cálculo no vuelve obsoleta la nube, sino que exige repartir mejor las tareas.»",
-        "Líneas 38–40: «multiplicar equipos pequeños sin un plan riguroso de mantenimiento abre brechas de ciberseguridad y acelera la acumulación de residuos electrónicos»",
-        "Líneas 34–36: «Los nodos locales poseen memoria limitada y resultan más difíciles de actualizar o blindar contra intrusiones cuando se dispersan por cientos de puntos físicos.»",
-        "Líneas 36–38: «Un gran centro de datos puede resguardarse bajo estrictos controles de seguridad y refrigerarse con sistemas de alta eficiencia»"
+        "Líneas 30–31: «Descentralizar el cálculo no vuelve obsoleta la nube, sino que exige repartir mejor las tareas.»",
+        "Líneas 35–37: «multiplicar equipos pequeños sin un plan riguroso de mantenimiento abre brechas de ciberseguridad y acelera la acumulación de residuos electrónicos»",
+        "Líneas 31–33: «Los nodos locales poseen memoria limitada y resultan más difíciles de actualizar o blindar contra intrusiones cuando se dispersan por cientos de puntos físicos.»",
+        "Líneas 33–35: «Un gran centro de datos puede resguardarse bajo estrictos controles de seguridad y refrigerarse con sistemas de alta eficiencia»"
       ],
       "answer": 1,
       "explanations": [

@@ -9,11 +9,10 @@
     }
   ],
   "b": 1.4,
-  "status": "draft",
+  "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "batch": "2026-12-12-bt6z"
   },
   "passageId": "lectura-0018",
   "questions": [
@@ -52,7 +51,7 @@
         }
       ],
       "b": 1.3,
-      "stem": "En la línea 15, la comparación de los trabajadores omitidos con «una corriente subterránea» tiene como propósito principal",
+      "stem": "En la línea 14, la comparación de los trabajadores omitidos con «una corriente subterránea» tiene como propósito principal",
       "options": [
         "insinuar que sus oficios eran clandestinos y dañaban el comercio formal",
         "sugerir que la mayor parte de la población se dedicaba al abasto de agua",
@@ -106,10 +105,10 @@
       "b": 1.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 13–15: «En el padrón oficial, todos ellos aparecían apenas como huecos en blanco o cifras borrosas al pie de una columna.»",
-        "Líneas 20–21: «Sería ingenuo atribuir semejante ausencia a la simple torpeza de los escribanos o a un capricho aislado de las autoridades.»",
-        "Líneas 21–23: «Gobernar, cobrar tributos y administrar servicios exige reducir la espesura de lo humano a unidades comparables.»",
-        "Líneas 29–31: «Al revisar las últimas hojas del volumen, aparecen notas a lápiz en los márgenes, escritas con letra apresurada por algún oficinista anónimo.»"
+        "Líneas 12–14: «En el padrón oficial, todos ellos aparecían apenas como huecos en blanco o cifras borrosas al pie de una columna.»",
+        "Líneas 18–19: «Sería ingenuo atribuir semejante ausencia a la simple torpeza de los escribanos o a un capricho aislado de las autoridades.»",
+        "Líneas 19–21: «Gobernar, cobrar tributos y administrar servicios exige reducir la espesura de lo humano a unidades comparables.»",
+        "Líneas 26–28: «Al revisar las últimas hojas del volumen, aparecen notas a lápiz en los márgenes, escritas con letra apresurada por algún oficinista anónimo.»"
       ],
       "answer": 2,
       "explanations": [
@@ -148,10 +147,5 @@
       "solution": "En el cierre, el autor enlaza el catastro decimonónico con los mapas satelitales, censos digitales y tableros estadísticos actuales para mostrar que, pese al cambio tecnológico, persiste la tentación de confundir lo medible con toda la realidad social.",
       "hint": "Fíjate en el salto temporal con el que inicia el párrafo final y en lo que el autor afirma que los instrumentos modernos «heredan» del plano antiguo."
     }
-  ],
-  "flags": [
-    "llm: q4: ambiguo según el revisor",
-    "llm: q4: nota: La clave C es defendible, pero B (líneas 18–19 en el texto, no 20–21) también aporta evidencia parcial al descartar la torpeza y el capricho. Las referencias de línea de las opciones no coinciden con la numeración del texto. La cita de B está en las líneas 18–19, no en las 20–21. La cita de C está e",
-    "llm: q5: nota: En la q2 la referencia a la línea 15 es imprecisa: la comparación comienza en la línea 14. La opción A de la q5 es un distractor claro, porque el texto dice que los sistemas actuales heredan la misma tentación."
   ]
 }

@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q1: nota: Sin problemas graves. 'Despejar una duda' equivale a aclararla. 'Apartaba' y 'vaciaba' son distractores plausibles por el sentido literal de despejar, pero no encajan en el contexto. | llm: q2: nota: La referencia de línea es incorrecta: la frase «una puerta cerrada sin llave» está en la línea 24, no en la 26. En la línea 26 aparece «Con la misma calma de siempre». | llm: q3: nota: El 'cuarto párrafo' (líneas 25–31) es donde don Baltazar lee sin pedir pago, así que la referencia e"
+    "batch": "2026-12-12-bt6z"
   },
   "passageId": "lectura-0017",
   "questions": [
@@ -53,7 +51,7 @@
         }
       ],
       "b": -1.1,
-      "stem": "En la línea 26, el narrador describe el aviso impreso como «una puerta cerrada sin llave» principalmente para resaltar que",
+      "stem": "En la línea 24, el narrador describe el aviso impreso como «una puerta cerrada sin llave» principalmente para resaltar que",
       "options": [
         "las autoridades habían prohibido a los vecinos acercarse a los portales de la plaza.",
         "la información del pliego resultaba inaccesible para quienes no sabían leer.",
@@ -108,9 +106,9 @@
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
         "Líneas 1–2: «Durante treinta años, don Baltazar fue el pregonero de Santa Clara del Arroyo.»",
-        "Línea 19: «Don Baltazar recibió la noticia sin levantar la voz ni mostrar rencor.»",
-        "Líneas 31–32: «Poco a poco, los hombros tensos se relajaron y un murmullo de alivio recorrió la plaza.»",
-        "Líneas 28–29: «Sin pedir permiso ni esperar pago, don Baltazar se acercó al muro y comenzó a leer el pliego en voz alta.»"
+        "Línea 17: «Don Baltazar recibió la noticia sin levantar la voz ni mostrar rencor.»",
+        "Líneas 28–29: «Poco a poco, los hombros tensos se relajaron y un murmullo de alivio recorrió la plaza.»",
+        "Líneas 25–26: «Sin pedir permiso ni esperar pago, don Baltazar se acercó al muro y comenzó a leer el pliego en voz alta.»"
       ],
       "answer": 3,
       "explanations": [

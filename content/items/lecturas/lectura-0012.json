@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q3: nota: La referencia dice «línea 40», pero el informe de Miravalle se menciona en las líneas 35-39. La línea 40 corresponde a «palimpsesto». | llm: q4: nota: El enunciado termina en «sin», lo que es válido gramaticalmente. Los distractores B, C y D son claramente falsos, pero B contradice de forma directa el texto, que menciona maquetas y recorridos virtuales. | llm: q5: nota: Los rangos de líneas citados no coinciden con la numeración del texto. La opción A cita el pasaje de las líneas "
+    "batch": "2026-12-12-bt6z"
   },
   "passageId": "lectura-0012",
   "questions": [
@@ -79,7 +77,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "¿Qué función cumple la mención del informe de la Cátedra de Teoría de la Conservación de Miravalle (línea 40) en el Texto B?",
+      "stem": "¿Qué función cumple la mención del informe de la Cátedra de Teoría de la Conservación de Miravalle (línea 37) en el Texto B?",
       "options": [
         "Probar que las excavaciones recientes han hecho innecesarios los recorridos virtuales.",
         "Demostrar que mantener ruinas sin intervenir resulta más económico que reconstruirlas.",
@@ -133,10 +131,10 @@
       "b": 0.1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 34–35: «En la práctica, el monumento se convierte en una escenografía que promete claridad, pero pierde rigor.»",
-        "Líneas 42–45: «Además, toda arquitectura antigua funciona como un palimpsesto: conserva en sus grietas, añadidos y derrumbes la huella de incendios, abandonos y usos cambiantes.»",
-        "Líneas 45–46: «Borrar esas cicatrices para devolver el edificio a un supuesto estado original suprime siglos enteros de historia viva.»",
-        "Líneas 49–51: «Hoy existen maquetas táctiles, recorridos virtuales portátiles y salas de interpretación anexas que permiten imaginar el volumen perdido sin alterar un solo bloque antiguo.»"
+        "Líneas 32–33: «En la práctica, el monumento se convierte en una escenografía que promete claridad, pero pierde rigor.»",
+        "Líneas 39–42: «Además, toda arquitectura antigua funciona como un palimpsesto: conserva en sus grietas, añadidos y derrumbes la huella de incendios, abandonos y usos cambiantes.»",
+        "Líneas 42–43: «Borrar esas cicatrices para devolver el edificio a un supuesto estado original suprime siglos enteros de historia viva.»",
+        "Líneas 45–47: «Hoy existen maquetas táctiles, recorridos virtuales portátiles y salas de interpretación anexas que permiten imaginar el volumen perdido sin alterar un solo bloque antiguo.»"
       ],
       "answer": 3,
       "explanations": [

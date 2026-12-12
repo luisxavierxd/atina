@@ -13,8 +13,7 @@
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q4: nota: Numeración de líneas incorrecta: la cita de C está en las líneas 31–32 (no 34–35) y la de D en las líneas 35–36 (no 39–40). La clave se identifica por el contenido."
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "passageId": "lectura-0004",
   "questions": [
@@ -53,7 +52,7 @@
         }
       ],
       "b": -1,
-      "stem": "En la línea 17, la descripción del río como «un gigante furioso de lodo y ramas» que «devoró» la pasarela sirve principalmente para",
+      "stem": "En la línea 16, la descripción del río como «un gigante furioso de lodo y ramas» que «devoró» la pasarela sirve principalmente para",
       "options": [
         "resaltar la fuerza destructiva y violenta de la inundación.",
         "explicar el origen legendario del nombre de Santa Clara del Río.",
@@ -108,9 +107,9 @@
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
         "Líneas 8–9: «Para ella, la historia vivía solo en los libros escolares llenos de fechas, batallas y generales lejanos.»",
-        "Líneas 14–16: «Aquel verano de lluvias incesantes, el cauce creció durante tres días seguidos hasta desbordar las huertas cercanas.»",
-        "Líneas 34–35: «El escribano anotó la inauguración del puente en 1844, pero también las discusiones por el gasto y las semanas perdidas por la lluvia.»",
-        "Líneas 39–40: «Cuando Clara reconoció el nombre de su bisabuela entre las cocineras, levantó la vista con un asombro distinto.»"
+        "Líneas 13–15: «Aquel verano de lluvias incesantes, el cauce creció durante tres días seguidos hasta desbordar las huertas cercanas.»",
+        "Líneas 31–32: «El escribano anotó la inauguración del puente en 1844, pero también las discusiones por el gasto y las semanas perdidas por la lluvia.»",
+        "Líneas 35–36: «Cuando Clara reconoció el nombre de su bisabuela entre las cocineras, levantó la vista con un asombro distinto.»"
       ],
       "answer": 2,
       "explanations": [

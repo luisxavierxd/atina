@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-nchl",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q1: nota: La palabra «acusan» está en la línea 12, no en la 13 como dice el enunciado. | llm: q4: nota: Las referencias de línea de las opciones no coinciden con la lectura: la cita de C está en las líneas 32–34 (no 35–36), la de B en 29–31 (no 32–34), la de A en 23–24 (no 25–26) y la de D en 34–35 (no 37–38). Además, la pregunta depende de la anterior (q3). | llm: q5: nota: La solicitud de exenciones fiscales está en las líneas 39–40, no en la 43 como indica el enunciado."
+    "notes": "llm: q2: nota: La opción A es incorrecta porque el texto dice que las cosechas se mantuvieron estables. La opción B no está respaldada, porque solo se habla de un aumento porcentual de los pases de carga. La opción C contradice las fechas, ya que el ferrocarril llegó en 1858. El enunciado dice «datos fiscales», au | llm: q3: nota: La clave A es una inferencia razonable, porque las casas mercantiles ya habían tejido redes de crédito y posadas de relevo. La opción C es imposible, ya que el ferroca"
   },
   "passageId": "lectura-0001",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": 0.7,
-      "stem": "En la línea 13, la palabra «acusan» significa más precisamente",
+      "stem": "En la línea 12, la palabra «acusan» significa más precisamente",
       "options": [
         "culpan.",
         "evidencian.",
@@ -107,10 +107,10 @@
       "b": 1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 25–26: «Aunque dragar el canal exigía gastos constantes, el cabildo rehusó destinar el arancel portuario a esas obras.»",
-        "Líneas 32–34: «El desbordamiento arrasó dos bodegas y dañó el embarcadero principal, pero la infraestructura habría podido repararse en dos temporadas»",
-        "Líneas 35–36: «las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo»",
-        "Líneas 37–38: «Cuando el ferrocarril costero llegó catorce años después, no arruinó un puerto próspero»"
+        "Líneas 23–24: «Aunque dragar el canal exigía gastos constantes, el cabildo rehusó destinar el arancel portuario a esas obras.»",
+        "Líneas 29–31: «El desbordamiento arrasó dos bodegas y dañó el embarcadero principal, pero la infraestructura habría podido repararse en dos temporadas»",
+        "Líneas 32–33: «las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo»",
+        "Líneas 34–35: «Cuando el ferrocarril costero llegó catorce años después, no arruinó un puerto próspero»"
       ],
       "answer": 2,
       "explanations": [
@@ -132,7 +132,7 @@
         }
       ],
       "b": 0.9,
-      "stem": "En la línea 43, ¿con qué fin argumentativo menciona el autor la solicitud de exenciones fiscales del cabildo?",
+      "stem": "En la línea 39, ¿con qué fin argumentativo menciona el autor la solicitud de exenciones fiscales del cabildo?",
       "options": [
         "Para demostrar que la capital negó injustamente los recursos necesarios para dragar el río tras la creciente.",
         "Para mostrar que el interés político del cabildo moldeó el relato oficial y explica por qué este omitió sus propios errores de gestión.",

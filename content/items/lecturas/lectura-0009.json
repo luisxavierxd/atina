@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q2: nota: El enunciado dice 'la mayor parte' y el texto da 65 %, lo cual es coherente. Las opciones B, C y D son claramente incorrectas. | llm: q4: nota: Los números de línea de las opciones no coinciden con el texto. B cita 'Líneas 31–33' pero el pasaje está en las líneas 28–29. C cita 'Líneas 33–35' pero el pasaje está en las líneas 30–32. D cita 'Líneas 37–38' pero el pasaje está en las líneas 33–35. A cita 'Líneas 13–14' pero el pasaje está en la"
+    "batch": "2026-12-12-bt6z"
   },
   "passageId": "lectura-0009",
   "questions": [
@@ -107,10 +105,10 @@
       "b": -0.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 13–14: «el proyecto reunió cerca de mil cuatrocientos documentos donados por familias de la región.»",
-        "Líneas 31–33: «Muchos papeles llegan doblados, húmedos o escritos con tintas desvanecidas que exigen una limpieza cuidadosa antes de su digitalización.»",
-        "Líneas 33–35: «descifrar trazos apresurados y abreviaturas caseras requiere conocimientos de paleografía y paciencia para comparar varias páginas de un mismo autor.»",
-        "Líneas 37–38: «el equipo acuerda con las familias qué nombres deben reservarse para proteger la intimidad de personas aún vivas.»"
+        "Líneas 12–13: «el proyecto reunió cerca de mil cuatrocientos documentos donados por familias de la región.»",
+        "Líneas 28–30: «Muchos papeles llegan doblados, húmedos o escritos con tintas desvanecidas que exigen una limpieza cuidadosa antes de su digitalización.»",
+        "Líneas 30–32: «descifrar trazos apresurados y abreviaturas caseras requiere conocimientos de paleografía y paciencia para comparar varias páginas de un mismo autor.»",
+        "Líneas 34–35: «el equipo acuerda con las familias qué nombres deben reservarse para proteger la intimidad de personas aún vivas.»"
       ],
       "answer": 3,
       "explanations": [

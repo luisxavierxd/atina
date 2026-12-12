@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q2: nota: Ninguno relevante. La opción A coincide con las líneas 10-15 del Texto A. | llm: q3: nota: La referencia a la 'línea 29' es correcta: la oración con el dragado ocupa las líneas 26-29. | llm: q4: nota: La inferencia está respaldada por el Texto B (líneas 40-42). Hay un matiz: el Texto B dice que el cabildo se quedó sin ingresos porque perdió a los comerciantes. Por eso la opción C es la única consistente con el texto, aunque el condicional es algo especulativo. | llm: q5: nota: Los"
+    "batch": "2026-12-12-bt6z"
   },
   "passageId": "lectura-0007",
   "questions": [
@@ -79,7 +77,7 @@
         }
       ],
       "b": -1,
-      "stem": "En el Texto B, ¿con qué propósito menciona el autor las obras de dragado de la línea 29?",
+      "stem": "En el Texto B, ¿con qué propósito menciona el autor las obras de dragado de la línea 27?",
       "options": [
         "Para demostrar que el cabildo desperdició recursos en proyectos innecesarios.",
         "Para mostrar que el azolve no impidió por sí solo la navegación durante esos años.",
@@ -133,10 +131,10 @@
       "b": -0.8,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 29–31: «Con esos trabajos, el canal central permaneció abierto y navegable para embarcaciones medianas de carga durante casi todos los meses de cada año.»",
-        "Líneas 35–37: «Ese año, el gobernador provincial elevó la alcabala en los muelles de San Aurelio del cuatro al ocho por ciento para costear guarniciones militares.»",
-        "Líneas 42–44: «Ante un cobro portuario tan elevado y una carretera más rápida y barata, los mayoristas optaron por la ruta que protegía mejor sus ganancias.»",
-        "Líneas 44–46: «El tráfico fluvial solo se detuvo por completo en 1769, cuando el cabildo quedó sin ingresos fiscales para seguir pagando el dragado del río.»"
+        "Líneas 27–29: «Con esos trabajos, el canal central permaneció abierto y navegable para embarcaciones medianas de carga durante casi todos los meses de cada año.»",
+        "Líneas 32–34: «Ese año, el gobernador provincial elevó la alcabala en los muelles de San Aurelio del cuatro al ocho por ciento para costear guarniciones militares.»",
+        "Líneas 38–40: «Ante un cobro portuario tan elevado y una carretera más rápida y barata, los mayoristas optaron por la ruta que protegía mejor sus ganancias.»",
+        "Líneas 40–42: «El tráfico fluvial solo se detuvo por completo en 1769, cuando el cabildo quedó sin ingresos fiscales para seguir pagando el dragado del río.»"
       ],
       "answer": 3,
       "explanations": [

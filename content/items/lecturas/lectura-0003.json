@@ -9,11 +9,12 @@
     }
   ],
   "b": 1.2,
-  "status": "draft",
+  "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q2: nota: Menor: «casi cuatro de cada diez» se refiere a los casos con retiro de elementos (68% de los proyectos), no a los 140 inmuebles. Esto refuerza que A es incorrecta, pero D mezcla dos datos de subconjuntos distintos; sigue siendo la mejor sustentada. | llm: q4: nota: Depende de la respuesta de q3 («pregunta anterior»). B es un distractor plausible, porque describe la causa comercial y no el efecto cultural."
   },
   "passageId": "lectura-0003",
   "questions": [
@@ -107,9 +108,9 @@
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
         "Líneas 6–8: «Todo monumento duradero funciona como un palimpsesto arquitectónico donde conviven añadidos, reparaciones y usos sucesivos»",
-        "Líneas 31–33: «Una fachada uniforme, libre de cicatrices y reparaciones heterogéneas, circula con mayor facilidad como emblema comercial»",
-        "Líneas 38–40: «el edificio deja de interpelar al observador y se convierte en un decorado dócil, diseñado para confirmar una nostalgia cómoda y sin sobresaltos.»",
-        "Líneas 48–50: «Cuando una grieta estabilizada o un muro recrecido en otra centuria se integran de manera inteligible, el patrimonio deja de fingir una juventud perpetua»"
+        "Líneas 29–31: «Una fachada uniforme, libre de cicatrices y reparaciones heterogéneas, circula con mayor facilidad como emblema comercial»",
+        "Líneas 36–38: «el edificio deja de interpelar al observador y se convierte en un decorado dócil, diseñado para confirmar una nostalgia cómoda y sin sobresaltos.»",
+        "Líneas 45–47: «Cuando una grieta estabilizada o un muro recrecido en otra centuria se integran de manera inteligible, el patrimonio deja de fingir una juventud perpetua»"
       ],
       "answer": 2,
       "explanations": [
@@ -131,7 +132,7 @@
         }
       ],
       "b": 1.1,
-      "stem": "¿Qué función argumentativa cumple la afirmación que inicia en la línea 42?",
+      "stem": "¿Qué función argumentativa cumple la afirmación que inicia en la línea 39?",
       "options": [
         "Anticipa y descarta una posible objeción para delimitar el alcance de la postura defendida.",
         "Concede que el purismo estilístico es indispensable para asegurar la solidez física de los monumentos.",
@@ -148,12 +149,5 @@
       "solution": "Al declarar que rechazar el purismo estilístico no supone defender el abandono ni comprometer la estabilidad estructural, el texto neutraliza de antemano una interpretación extrema de su postura y prepara la exposición de la conservación estratigráfica.",
       "hint": "Observa cómo la primera oración del último párrafo aclara lo que la postura del texto NO defiende antes de presentar su propuesta."
     }
-  ],
-  "flags": [
-    "llm: q2: nota: La opción A es incorrecta: «casi cuatro de cada diez» se refiere a los casos con retiro de elementos (68%), no a los 140 inmuebles, y los planos eran «incompletos», no inexistentes. La opción D es defendible como correlación, sin afirmar causalidad.",
-    "llm: q3: nota: Ninguno relevante en la opción correcta. El tercer párrafo es el que inicia en la línea 26, y es coherente con la pregunta.",
-    "llm: q4: nota: Los números de línea de las opciones no coinciden con el texto. La cita de C está en las líneas 36–38 (no 38–40). La de B está en las líneas 29–31 (no 31–33). La de D está en las líneas 45–47 (no 48–50). La de A, líneas 6–9, está aproximadamente bien. Conviene corregir la numeración.",
-    "llm: q5: ambiguo según el revisor",
-    "llm: q5: nota: La línea 42 queda dentro de la descripción de la conservación estratigráfica («distinguir con discreción los materiales contemporáneos…»), no en la frase que descarta la objeción (línea 39). Con la referencia literal, A no corresponde a esa línea y la pregunta se presta a dos lecturas. Si se entiend"
   ]
 }

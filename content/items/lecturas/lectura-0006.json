@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q2: nota: Los datos suman 640 (310+190+140), así que son consistentes. El enunciado dice 'tema más frecuente' y la opción A (310) es claramente la mayor. Ningún problema. | llm: q4: nota: Las referencias de línea no coinciden con el texto numerado. La opción A cita las líneas 16–17, pero la frase está en las líneas 15–16. La opción B cita las líneas 22–24, pero la frase está en las líneas 20–22. La opción C cita las líneas 31–33, pero la frase está en las líneas 28–30. La opción D ci"
+    "notes": "llm: q2: nota: Los datos son coherentes: 310 + 190 + 140 = 640. La opción A es la más frecuente con 310 cartas. | llm: q4: nota: Las líneas 28–30 citadas coinciden con el texto. La cita sigue hasta la línea 30 («participan con mucha mayor confianza»), lo cual es correcto."
   },
   "passageId": "lectura-0006",
   "questions": [
@@ -107,10 +107,10 @@
       "b": -1.1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 16–17: «Gracias a esos datos, se logró reconstruir cómo crecieron varios barrios y qué oficios fueron perdiendo fuerza en aquella región.»",
-        "Líneas 22–24: «Aun así, el mayor riesgo no proviene del paso del tiempo, sino de la costumbre de desechar lo que parece común.»",
-        "Líneas 31–33: «Cuando las personas comprueban que no tendrán que desprenderse de sus recuerdos, participan con mucha mayor confianza.»",
-        "Líneas 39–41: «Por eso, proteger las cartas de generaciones anteriores no es un simple gesto de nostalgia por el papel y la pluma.»"
+        "Líneas 15–16: «Gracias a esos datos, se logró reconstruir cómo crecieron varios barrios y qué oficios fueron perdiendo fuerza en aquella región.»",
+        "Líneas 20–22: «Aun así, el mayor riesgo no proviene del paso del tiempo, sino de la costumbre de desechar lo que parece común.»",
+        "Líneas 28–30: «Cuando las personas comprueban que no tendrán que desprenderse de sus recuerdos, participan con mucha mayor confianza.»",
+        "Líneas 35–37: «Por eso, proteger las cartas de generaciones anteriores no es un simple gesto de nostalgia por el papel y la pluma.»"
       ],
       "answer": 2,
       "explanations": [

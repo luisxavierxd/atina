@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q4: nota: Las referencias de línea de las opciones no coinciden con el texto. La cita de C («Sabía que nadie en el cabildo…») está en las líneas 35–37, no en 38–40. La cita de D («calcó con estilógrafo…») está en las líneas 29–31, no en 32–34. La cita de B («Sin embargo, apenas Aurelio cruzaba…») está en las  | llm: q5: nota: El enunciado dice que el pliego entintado está en la línea 47, pero el texto llega solo hasta la línea 46. El pliego se menciona en la línea 43. Hay que corregir la re"
+    "batch": "2026-12-12-bt6z"
   },
   "passageId": "lectura-0008",
   "questions": [
@@ -53,7 +51,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "Al comparar los puestos del tianguis con «una marea terca» (línea 17), ¿qué busca sugerir principalmente el narrador?",
+      "stem": "Al comparar los puestos del tianguis con «una marea terca» (línea 16), ¿qué busca sugerir principalmente el narrador?",
       "options": [
         "Que el comercio callejero causa un deterioro físico comparable al de las inundaciones de agosto.",
         "Que los vendedores se organizan en secreto para desafiar abiertamente la autoridad del licenciado Morales.",
@@ -108,9 +106,9 @@
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
         "Líneas 3–5: «Como agrimensor municipal, tenía el encargo de actualizar la cartografía antes de que el cabildo aprobara el nuevo cobro predial.»",
-        "Líneas 10–11: «Sin embargo, apenas Aurelio cruzaba la barranca del arroyo seco, las reglas de la oficina empezaban a resquebrajarse.»",
-        "Líneas 38–40: «Sabía que nadie en el cabildo consultaría aquellas marcas tenues, pero omitirlas del pliego le habría parecido una forma callada de falsedad.»",
-        "Líneas 32–34: «calcó con estilógrafo de tinta china las manzanas reglamentarias que el licenciado Morales aguardaba para la sesión del viernes.»"
+        "Líneas 9–10: «Sin embargo, apenas Aurelio cruzaba la barranca del arroyo seco, las reglas de la oficina empezaban a resquebrajarse.»",
+        "Líneas 35–37: «Sabía que nadie en el cabildo consultaría aquellas marcas tenues, pero omitirlas del pliego le habría parecido una forma callada de falsedad.»",
+        "Líneas 29–31: «calcó con estilógrafo de tinta china las manzanas reglamentarias que el licenciado Morales aguardaba para la sesión del viernes.»"
       ],
       "answer": 2,
       "explanations": [
@@ -132,7 +130,7 @@
         }
       ],
       "b": 1,
-      "stem": "En el cierre del relato, ¿qué sugiere el contraste simbólico entre el pliego entintado (línea 47) y las marcas de grafito?",
+      "stem": "En el cierre del relato, ¿qué sugiere el contraste simbólico entre el pliego entintado (línea 43) y las marcas de grafito?",
       "options": [
         "Que la representación institucional goza de reconocimiento oficial, pero no agota ni reemplaza los lazos reales que estructuran la comunidad.",
         "Que los documentos conservados en los archivos públicos pierden vigencia antes que las costumbres de los barrios.",
