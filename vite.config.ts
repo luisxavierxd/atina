@@ -29,9 +29,11 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        globIgnores: ['**/opendyslexic-*', '**/KaTeX_*-*.woff2'],
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         runtimeCaching: [
           { urlPattern: /content\/.*\.json$/, handler: 'StaleWhileRevalidate', options: { cacheName: 'contenido' } },
-          { urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\//, handler: 'CacheFirst', options: { cacheName: 'fuentes', expiration: { maxEntries: 30, maxAgeSeconds: 31536000 } } },
+          { urlPattern: /\.woff2$/, handler: 'CacheFirst', options: { cacheName: 'fuentes', expiration: { maxEntries: 60, maxAgeSeconds: 31536000 } } },
         ],
       },
     }),

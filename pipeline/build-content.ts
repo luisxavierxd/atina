@@ -1,7 +1,7 @@
 // Valida content/ y emite public/content/bank.json para el sitio.
 // Por defecto sólo entra lo publicado; --include-review agrega lo que pasó filtros automáticos
 // (útil en desarrollo mientras el dueño hace su muestra humana).
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadContent } from './content-lib';
@@ -36,5 +36,6 @@ const bank = {
 
 mkdirSync(join(ROOT, 'public/content'), { recursive: true });
 writeFileSync(join(ROOT, 'public/content/bank.json'), JSON.stringify(bank));
+if (existsSync(join(ROOT, 'content/calibration.json'))) copyFileSync(join(ROOT, 'content/calibration.json'), join(ROOT, 'public/content/calibration.json'));
 const byStatus = c.items.reduce<Record<string, number>>((a, it) => ((a[it.status] = (a[it.status] ?? 0) + 1), a), {});
 console.log(`✓ ${version} · ${items.length} reactivos en el banco (${[...statuses].join('+')}) · total por estado ${JSON.stringify(byStatus)}`);

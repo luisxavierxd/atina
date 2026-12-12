@@ -1,0 +1,20 @@
+# Worker de telemetría anónima (plan gratuito). El dueño crea la base con
+#   npx wrangler d1 create admision-telemetria
+# y pega aquí su database_id. Luego: npx wrangler d1 migrations apply admision-telemetria --remote
+name = "admision-telemetria"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Sin logs: el Worker no conserva IP ni encabezados en ningún lado.
+[observability]
+enabled = false
+
+[vars]
+ALLOWED_ORIGIN = "https://CAMBIAR.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "admision-telemetria"
+database_id = "CAMBIAR"
+migrations_dir = "migrations"

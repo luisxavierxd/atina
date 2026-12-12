@@ -79,8 +79,8 @@ export function renderItem(container: HTMLElement, o: ItemViewOptions) {
         }
         const why = locked && o.mode === 'practice' && (i === mc.answer || i === selected) ? `<div class="opt__why">${md(mc.explanations[i])}</div>` : '';
         return `<li><div class="${cls.join(' ')}" data-i="${i}">
-          <button type="button" class="opt__main" ${locked ? 'disabled' : ''} aria-pressed="${selected === i}" aria-label="Opción ${LETTERS[i]}${struck.has(i) ? ' (tachada)' : ''}">
-            <span class="opt__letter" aria-hidden="true">${LETTERS[i]}</span><span class="opt__text">${md(txt, { inline: true })}</span>
+          <button type="button" class="opt__main" ${locked ? 'disabled' : ''} aria-pressed="${selected === i}">
+            <span class="opt__letter" aria-hidden="true">${LETTERS[i]}</span><span class="visually-hidden">Opción ${LETTERS[i]}${struck.has(i) ? ', tachada' : ''}: </span><span class="opt__text">${md(txt, { inline: true })}</span>
           </button>
           ${locked ? '' : `<button type="button" class="opt__strike" data-strike="${i}" aria-label="${struck.has(i) ? 'Quitar tachado de' : 'Tachar'} opción ${LETTERS[i]}" aria-pressed="${struck.has(i)}">${ICON.strike}</button>`}
         </div>${why}</li>`;
