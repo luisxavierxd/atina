@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una biblioteca comunitaria hay $45$ libros repartidos entre novelas e historietas. Si el número de novelas es el doble que el número de historietas, ¿cuántas novelas hay en la biblioteca?",
+  "answer": "30",
+  "accept": [],
+  "solution": "Sea $n$ el número de novelas y $h$ el número de historietas. Del enunciado planteamos el sistema:\n\n$n + h = 45$\n$n = 2h$\n\nSustituimos $n = 2h$ en la primera ecuación:\n\n$2h + h = 45$\n$3h = 45$\n$h = 15$\n\nComo el problema pide el número de novelas, calculamos $n$:\n\n$n = 2(15) = 30$\n\nComprobación: $30 + 15 = 45$ y $30$ es el doble de $15$.",
+  "hint": "Expresa el número de novelas en función del número de historietas, sustituye en el total y recuerda responder cuántas novelas hay.",
+  "check": {
+    "answer": "30"
+  }
+}

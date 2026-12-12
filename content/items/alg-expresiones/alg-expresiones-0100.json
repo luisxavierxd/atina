@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $x$ es un número real que satisface $x^2 - 3x - 1 = 0$, ¿cuál es el valor de $\\frac{x^6 - 1}{x^3}$?",
+  "options": [
+    "$18$",
+    "$27$",
+    "$36$",
+    "$39$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: al despejar $x^3 - \\frac{1}{x^3}$ del desarrollo de $\\left(x - \\frac{1}{x}\\right)^3$, se restó $3(3)$ en lugar de sumarlo ($27 - 9 = 18$).",
+    "Incorrecta: se supuso que $x^3 - \\frac{1}{x^3} = \\left(x - \\frac{1}{x}\\right)^3 = 3^3 = 27$, omitiendo los términos intermedios del cubo de un binomio.",
+    "Correcta: como $x \\neq 0$, dividir la ecuación entre $x$ da $x - \\frac{1}{x} = 3$; entonces $\\frac{x^6 - 1}{x^3} = x^3 - \\frac{1}{x^3} = \\left(x - \\frac{1}{x}\\right)^3 + 3\\left(x - \\frac{1}{x}\\right) = 27 + 9 = 36$.",
+    "Incorrecta: al factorizar la diferencia de cubos se confundió el factor cuadrático con un trinomio cuadrado perfecto, usando $x^2 + 2 + \\frac{1}{x^2} = 13$ en lugar de $x^2 + 1 + \\frac{1}{x^2} = 12$, lo que dio $3 \\times 13 = 39$."
+  ],
+  "solution": "Primero notamos que $x \\neq 0$, pues al sustituir $x = 0$ en $x^2 - 3x - 1 = 0$ se obtiene $-1 = 0$, lo cual es falso.\n\nDividimos ambos lados de la ecuación entre $x$:\n\n$$x - 3 - \\frac{1}{x} = 0 \\implies x - \\frac{1}{x} = 3$$\n\nAhora separamos la fracción que queremos evaluar:\n\n$$\\frac{x^6 - 1}{x^3} = x^3 - \\frac{1}{x^3}$$\n\nUsamos el desarrollo del cubo de un binomio:\n\n$$\\left(x - \\frac{1}{x}\\right)^3 = x^3 - 3x^2\\left(\\frac{1}{x}\\right) + 3x\\left(\\frac{1}{x^2}\\right) - \\frac{1}{x^3} = \\left(x^3 - \\frac{1}{x^3}\\right) - 3\\left(x - \\frac{1}{x}\\right)$$\n\nDespejamos $x^3 - \\frac{1}{x^3}$ y sustituimos $x - \\frac{1}{x} = 3$:\n\n$$x^3 - \\frac{1}{x^3} = \\left(x - \\frac{1}{x}\\right)^3 + 3\\left(x - \\frac{1}{x}\\right) = 3^3 + 3(3) = 27 + 9 = 36$$",
+  "hint": "No hace falta despejar $x$: verifica que $x \\neq 0$, divide la ecuación dada entre $x$ para hallar $x - \\frac{1}{x}$ y reescribe $\\frac{x^6 - 1}{x^3}$ como diferencia de cubos.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "18",
+      "27",
+      "36",
+      "39"
+    ]
+  }
+}

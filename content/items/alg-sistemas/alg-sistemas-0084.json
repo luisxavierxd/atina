@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$3x + 4y = 31$\n$3x + y = 19$\n\n¿Cuál es el valor de $y$?",
+  "answer": "4",
+  "accept": [],
+  "solution": "Restamos la segunda ecuación a la primera para eliminar el término $3x$:\n\n$(3x - 3x) + (4y - y) = 31 - 19$\n\n$3y = 12$\n\nDividimos entre $3$:\n\n$y = \\frac{12}{3} = 4$\n\nComprobación: si $y = 4$, de la segunda ecuación $3x + 4 = 19$, entonces $3x = 15$ y $x = 5$. En la primera ecuación, $3(5) + 4(4) = 15 + 16 = 31$.",
+  "hint": "Ambas ecuaciones contienen el mismo término $3x$; réstalas para quedarte solo con $y$.",
+  "check": {
+    "answer": "4"
+  }
+}

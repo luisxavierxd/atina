@@ -1,0 +1,28 @@
+{
+  "id": "ari-potencias-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{\\frac{36}{25}}$?",
+  "answer": "6/5",
+  "accept": [
+    "1.2",
+    "1.20"
+  ],
+  "solution": "Aplicamos la propiedad de la raíz cuadrada de un cociente, $\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$:\n\n$$\\sqrt{\\frac{36}{25}} = \\frac{\\sqrt{36}}{\\sqrt{25}} = \\frac{6}{5}$$\n\nEn forma decimal, $\\frac{6}{5} = 1.2$.",
+  "hint": "Calcula la raíz cuadrada del numerador y la del denominador por separado.",
+  "check": {
+    "answer": "Rational(6,5)"
+  }
+}

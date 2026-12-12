@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{20} \\cdot \\sqrt{45}$?",
+  "answer": "30",
+  "accept": [],
+  "solution": "Podemos simplificar cada radical por separado:\n\n$$\\sqrt{20} = \\sqrt{4 \\cdot 5} = 2\\sqrt{5}$$\n$$\\sqrt{45} = \\sqrt{9 \\cdot 5} = 3\\sqrt{5}$$\n\nMultiplicamos los resultados:\n\n$$(2\\sqrt{5})(3\\sqrt{5}) = 6(\\sqrt{5})^2 = 6 \\cdot 5 = 30$$\n\nAlternativamente, usamos $\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{ab}$: $\\sqrt{20 \\cdot 45} = \\sqrt{900} = 30$.",
+  "hint": "Puedes unir ambos radicales en una sola raíz multiplicando sus radicandos, o bien factorizar cada número para sacar cuadrados perfectos.",
+  "check": {
+    "answer": "30"
+  }
+}

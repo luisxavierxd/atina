@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $x$ y $y$ son números distintos de cero que satisfacen el siguiente sistema de ecuaciones:\n$$\\frac{3}{x} - \\frac{4}{y} = 17$$\n$$\\frac{2}{x} + \\frac{5}{y} = -4$$\n¿Cuál es el valor de $x + y$?",
+  "options": [
+    "$-\\frac{1}{6}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{5}{6}$",
+    "$1$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al hacer el cambio de variable $u = \\frac{1}{x}$ y $v = \\frac{1}{y}$ se obtiene $u = 3$ y $v = -2$, de modo que $x = \\frac{1}{3}$ y $y = -\\frac{1}{2}$, cuya suma es $\\frac{1}{3} - \\frac{1}{2} = -\\frac{1}{6}$.",
+    "Incorrecta. Este resultado surge por un error de signo al calcular $\\frac{1}{3} - \\frac{1}{2}$ como $\\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$.",
+    "Incorrecta. Este error aparece al omitir el signo negativo de $y = -\\frac{1}{2}$ y sumar $\\frac{1}{3} + \\frac{1}{2} = \\frac{5}{6}$.",
+    "Incorrecta. Este valor resulta de sumar directamente $u + v = 3 + (-2) = 1$, olvidando que $x$ y $y$ son los recíprocos de $u$ y $v$ (o bien aplicando erróneamente $\\frac{1}{u + v} = 1$)."
+  ],
+  "solution": "Hacemos el cambio de variable $u = \\frac{1}{x}$ y $v = \\frac{1}{y}$ para convertir el sistema en uno lineal:\n$$3u - 4v = 17$$\n$$2u + 5v = -4$$\n\nMultiplicamos la primera ecuación por $5$ y la segunda por $4$ para eliminar $v$:\n$$15u - 20v = 85$$\n$$8u + 20v = -16$$\n\nSumamos ambas ecuaciones:\n$$23u = 69 \\implies u = \\frac{69}{23} = 3$$\n\nSustituimos $u = 3$ en $2u + 5v = -4$:\n$$2(3) + 5v = -4 \\implies 6 + 5v = -4 \\implies 5v = -10 \\implies v = -2$$\n\nRecuperamos los valores de $x$ y $y$ tomando los recíprocos:\n$$x = \\frac{1}{u} = \\frac{1}{3}, \\qquad y = \\frac{1}{v} = -\\frac{1}{2}$$\n\nFinalmente, calculamos $x + y$:\n$$x + y = \\frac{1}{3} + \\left(-\\frac{1}{2}\\right) = \\frac{2 - 3}{6} = -\\frac{1}{6}$$",
+  "hint": "No multipliques por $xy$; mejor define $u = \\frac{1}{x}$ y $v = \\frac{1}{y}$ para resolver primero un sistema lineal en $u$ y $v$.",
+  "check": {
+    "answer": "Rational(-1, 6)",
+    "options": [
+      "Rational(-1, 6)",
+      "Rational(1, 6)",
+      "Rational(5, 6)",
+      "1"
+    ]
+  }
+}

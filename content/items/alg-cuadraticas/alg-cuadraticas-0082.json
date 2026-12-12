@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $5x^2 = 80$ y $x > 0$, ¿cuál es el valor de $x$?",
+  "answer": "4",
+  "accept": [],
+  "solution": "Primero divide ambos lados de la ecuación entre $5$:\n\n$x^2 = \\frac{80}{5} = 16$\n\nAl extraer la raíz cuadrada en ambos lados se obtienen dos posibilidades: $x = 4$ o $x = -4$. Como el enunciado indica que $x > 0$, el valor de $x$ es $4$.",
+  "hint": "Divide ambos lados de la ecuación entre $5$ antes de extraer la raíz cuadrada.",
+  "check": {
+    "answer": "4"
+  }
+}

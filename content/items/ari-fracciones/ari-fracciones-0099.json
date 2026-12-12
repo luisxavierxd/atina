@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al comenzar una conferencia en un auditorio, estaban ocupadas $\\frac{3}{8}$ del total de butacas. Diez minutos después llegaron $68$ asistentes más y no salió nadie, con lo que quedó ocupado el $0.8$ del total de butacas. ¿Cuántas butacas tiene el auditorio en total?",
+  "options": [
+    "$85$",
+    "$136$",
+    "$160$",
+    "$340$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al dividir $68$ entre el $0.8$ final ($68 \\div 0.8 = 85$) sin restar la fracción que ya estaba ocupada al inicio.",
+    "Incorrecta. Aparece al confundir $\\frac{3}{8}$ con $0.3$, calculando un incremento de $0.8 - 0.3 = 0.5$ y luego $68 \\div 0.5 = 136$.",
+    "Correcta. Los $68$ asistentes representan el aumento $\\frac{4}{5} - \\frac{3}{8} = \\frac{17}{40}$ del total, por lo que el auditorio tiene $68 \\div \\frac{17}{40} = 4 \\times 40 = 160$ butacas.",
+    "Incorrecta. Resulta de igualar los $68$ asistentes a la fracción de butacas vacías al final ($1 - 0.8 = 0.2$), obteniendo $68 \\div 0.2 = 340$."
+  ],
+  "solution": "Convertimos $0.8$ a fracción irreducible: $0.8 = \\frac{4}{5}$.\n\nLa fracción del auditorio que corresponde a los $68$ asistentes que llegaron es la diferencia entre la ocupación final y la inicial:\n\n$$\\frac{4}{5} - \\frac{3}{8} = \\frac{32 - 15}{40} = \\frac{17}{40}$$\n\nSi $N$ es el total de butacas, entonces:\n\n$$\\frac{17}{40}N = 68 \\implies N = 68 \\times \\frac{40}{17} = 4 \\times 40 = 160$$\n\nEl auditorio tiene $160$ butacas en total.",
+  "hint": "Expresa $0.8$ y $\\frac{3}{8}$ en el mismo formato (ambos como fracción o ambos como decimal) para hallar qué parte del total representan los $68$ asistentes.",
+  "check": {
+    "answer": "160",
+    "options": [
+      "85",
+      "136",
+      "160",
+      "340"
+    ]
+  }
+}

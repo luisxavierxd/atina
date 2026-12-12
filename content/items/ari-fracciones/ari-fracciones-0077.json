@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una tienda de especias a granel, el frasco $A$ contiene $\\frac{11}{12}$ de kilogramo más de pimienta que el frasco $B$. Si se pasan $0.3$ kilogramos de pimienta del frasco $A$ al frasco $B$, ¿cuántos kilogramos más contendrá ahora el frasco $A$ que el frasco $B$?",
+  "options": [
+    "$\\frac{19}{60}$",
+    "$\\frac{37}{60}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{73}{60}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al pasar $0.3=\\frac{3}{10}\\text{ kg}$ de $A$ a $B$, el frasco $A$ disminuye en $\\frac{3}{10}$ y $B$ aumenta en $\\frac{3}{10}$, así que la diferencia disminuye en $2\\times\\frac{3}{10}=\\frac{3}{5}$; por ello queda $\\frac{11}{12}-\\frac{3}{5}=\\frac{55-36}{60}=\\frac{19}{60}$.",
+    "Incorrecta: se obtiene al restar $0.3=\\frac{3}{10}$ una sola vez ($\\frac{11}{12}-\\frac{3}{10}=\\frac{37}{60}$), olvidando que $B$ también aumenta esa cantidad.",
+    "Incorrecta: surge de restar $3$ directamente al numerador sin convertir $0.3$ a fracción ($\\frac{11-3}{12}=\\frac{8}{12}=\\frac{2}{3}$).",
+    "Incorrecta: resulta de sumar $\\frac{3}{10}$ en vez de restar el doble ($\\frac{11}{12}+\\frac{3}{10}=\\frac{73}{60}$)."
+  ],
+  "solution": "1. Inicialmente la diferencia entre ambos frascos es $A - B = \\frac{11}{12}\\text{ kg}$.\n2. Al pasar $0.3 = \\frac{3}{10}\\text{ kg}$ de $A$ hacia $B$, las nuevas masas son $A' = A - \\frac{3}{10}$ y $B' = B + \\frac{3}{10}$.\n3. La nueva diferencia es:\n$$A' - B' = \\left(A - \\frac{3}{10}\\right) - \\left(B + \\frac{3}{10}\\right) = (A - B) - \\frac{6}{10} = \\frac{11}{12} - \\frac{3}{5}$$\n4. Usamos el denominador común $60$:\n$$\\frac{11}{12} - \\frac{3}{5} = \\frac{55 - 36}{60} = \\frac{19}{60}$$\n\nAhora el frasco $A$ contendrá $\\frac{19}{60}\\text{ kg}$ más que el frasco $B$.",
+  "hint": "Recuerda que al pasar una cantidad de $A$ a $B$, uno pierde esa cantidad y el otro la gana, por lo que la diferencia cambia en el doble de lo transferido.",
+  "check": {
+    "answer": "Rational(19,60)",
+    "options": [
+      "Rational(19,60)",
+      "Rational(37,60)",
+      "Rational(2,3)",
+      "Rational(73,60)"
+    ]
+  }
+}

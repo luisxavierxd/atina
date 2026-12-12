@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una caja cerrada de una papelería en León hay $12$ cuadernos rayados y varios cuadernos cuadriculados. Si al sacar un cuaderno al azar la probabilidad de que sea rayado es $\\frac{3}{4}$, ¿cuántos cuadernos cuadriculados hay en la caja?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$9$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de multiplicar $12 \\times \\frac{1}{4} = 3$, aplicando la probabilidad de los cuadriculados a los $12$ rayados en lugar del total.",
+    "Correcta: si $12$ cuadernos representan $\\frac{3}{4}$ del total, entonces el total es $16$ y hay $16 - 12 = 4$ cuadernos cuadriculados.",
+    "Incorrecta: proviene de multiplicar $12 \\times \\frac{3}{4} = 9$ en lugar de despejar el total de cuadernos.",
+    "Incorrecta: es el total de cuadernos en la caja ($16$), pero falta restar los $12$ cuadernos rayados."
+  ],
+  "solution": "Sea $x$ el número de cuadernos cuadriculados. El total de cuadernos en la caja es $12 + x$, por lo que:\n$$\\frac{12}{12 + x} = \\frac{3}{4}$$\nMultiplicamos en cruz para resolver la ecuación:\n$$12 \\times 4 = 3(12 + x)$$\n$$48 = 36 + 3x$$\n$$3x = 12 \\implies x = 4$$\nPor lo tanto, hay $4$ cuadernos cuadriculados en la caja.",
+  "hint": "Plantea una igualdad usando la definición de probabilidad clásica para encontrar primero el total de cuadernos en la caja.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "3",
+      "4",
+      "9",
+      "16"
+    ]
+  }
+}

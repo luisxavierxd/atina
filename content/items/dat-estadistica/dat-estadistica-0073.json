@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una clínica veterinaria de Mérida se registró el peso, en kilogramos, de $8$ perros atendidos durante la mañana: $27, 12, 15, 7, 8, 10, 11, 6$. ¿Cuál es la mediana de estos pesos, en kilogramos?",
+  "options": [
+    "$7.5$",
+    "$10$",
+    "$10.5$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Resulta de promediar el cuarto y el quinto dato sin ordenar previamente la lista ($\\frac{7 + 8}{2} = 7.5$).",
+    "Incorrecto. Corresponde a tomar únicamente el cuarto dato ordenado ($10$) sin promediarlo con el quinto.",
+    "Correcto. Al ordenar los $8$ pesos se obtiene $6, 7, 8, 10, 11, 12, 15, 27$, y el promedio de los dos valores centrales es $\\frac{10 + 11}{2} = 10.5$.",
+    "Incorrecto. El valor $12$ es la media aritmética de los pesos ($\\frac{96}{8} = 12$), no la mediana."
+  ],
+  "solution": "Primero ordenamos los $8$ pesos de menor a mayor:\n\n$$6, 7, 8, 10, 11, 12, 15, 27$$\n\nComo hay una cantidad par de datos ($8$), la mediana es el promedio de los dos valores centrales (el cuarto y el quinto):\n\n$$\\text{Mediana} = \\frac{10 + 11}{2} = 10.5$$",
+  "hint": "Primero ordena todos los datos de menor a mayor; como son $8$ datos, promedia los dos que quedan en el centro.",
+  "check": {
+    "answer": "Rational(21,2)",
+    "options": [
+      "Rational(15,2)",
+      "10",
+      "Rational(21,2)",
+      "12"
+    ]
+  }
+}

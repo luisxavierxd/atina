@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una preparatoria en Hermosillo ofrece $6$ talleres vespertinos distintos: fotografía, robótica, teatro, ajedrez, danza y pintura. Cada estudiante de primer ingreso debe inscribirse en $3$ talleres diferentes, pero el taller de robótica es obligatorio. ¿De cuántas maneras distintas puede elegir sus talleres un estudiante de primer ingreso?",
+  "options": [
+    "$10$",
+    "$15$",
+    "$20$",
+    "$60$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta. Como robótica ya está asignado, solo falta elegir $2$ talleres entre los $5$ restantes sin importar el orden: $\\binom{5}{2} = \\frac{5 \\times 4}{2} = 10$.",
+    "Este error ocurre al calcular $\\binom{6}{2} = 15$, olvidando descontar el taller obligatorio del total de talleres disponibles.",
+    "Este error ocurre al ignorar que robótica es obligatorio y calcular $\\binom{6}{3} = 20$, o bien al multiplicar $5 \\times 4 = 20$ tomando en cuenta el orden.",
+    "Este error ocurre al calcular $5 \\times 4 \\times 3 = 60$, eligiendo $3$ talleres en orden entre los $5$ restantes."
+  ],
+  "solution": "Dado que el taller de robótica es obligatorio, ocupa $1$ de los $3$ lugares disponibles.\n\nPor lo tanto, el estudiante solo debe elegir $3 - 1 = 2$ talleres adicionales entre los $6 - 1 = 5$ talleres restantes, sin que importe el orden:\n$$\\binom{5}{2} = \\frac{5 \\times 4}{2} = 10$$\n\nHay $10$ maneras distintas de elegir los talleres.",
+  "hint": "Si uno de los $3$ talleres ya está fijado, ¿cuántos talleres faltan por elegir y de cuántos disponibles puedes escogerlos?",
+  "check": {
+    "answer": "10",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "60"
+    ]
+  }
+}

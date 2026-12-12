@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0067",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "A una junta vecinal asisten $6$ vecinos y se debe elegir entre ellos a $1$ coordinador y a $1$ tesorero para el comité de mantenimiento. Si una misma persona no puede ocupar ambos cargos, ¿de cuántas maneras distintas se pueden asignar los dos puestos?",
+  "answer": "30",
+  "accept": [],
+  "solution": "Como los cargos son distintos (el orden importa) y no se puede repetir persona:\n\n1. Para el puesto de coordinador hay $6$ opciones.\n2. Una vez elegido el coordinador, quedan $5$ personas disponibles para el puesto de tesorero.\n\nPor el principio multiplicativo:\n$$6 \\times 5 = 30$$",
+  "hint": "Primero cuenta cuántas opciones hay para el coordinador y luego cuántas personas quedan disponibles para el tesorero.",
+  "check": {
+    "answer": "30"
+  }
+}

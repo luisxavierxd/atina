@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un terreno plano en San Luis Potosí, un dron asciende verticalmente y permanece suspendido a $45\\text{ m}$ de altura sobre su punto de despegue. Desde el dron, el ángulo de depresión hacia una señal colocada en el suelo es de $60^\\circ$. ¿A qué distancia en línea recta se encuentra el dron de la señal?",
+  "options": [
+    "$15\\sqrt{3}\\text{ m}$",
+    "$30\\sqrt{3}\\text{ m}$",
+    "$45\\sqrt{3}\\text{ m}$",
+    "$90\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: corresponde a la distancia horizontal sobre el suelo desde el punto de despegue hasta la señal ($\\frac{45}{\\tan 60^\\circ} = 15\\sqrt{3}\\text{ m}$) y no a la distancia en línea recta.",
+    "Correcta: el ángulo de depresión de $60^\\circ$ equivale a un ángulo de elevación de $60^\\circ$ desde la señal, por lo que $\\sin 60^\\circ = \\frac{45}{d}$ y $d = \\frac{90}{\\sqrt{3}} = 30\\sqrt{3}\\text{ m}$.",
+    "Incorrecta: resulta de ubicar el ángulo de $60^\\circ$ respecto a la vertical en lugar de la horizontal y calcular la distancia horizontal $45 \\tan 60^\\circ = 45\\sqrt{3}\\text{ m}$.",
+    "Incorrecta: se obtiene al colocar el ángulo de depresión de $60^\\circ$ respecto a la vertical y plantear $\\cos 60^\\circ = \\frac{45}{d}$, lo que da $d = 90\\text{ m}$."
+  ],
+  "solution": "El ángulo de depresión se mide desde la línea horizontal que pasa por el dron hacia abajo. Por ángulos alternos internos con el suelo horizontal, el ángulo de elevación desde la señal hacia el dron también es de $60^\\circ$.\n\nEn el triángulo rectángulo formado por el dron, el punto de despegue y la señal, la altura de $45\\text{ m}$ es el cateto opuesto a $60^\\circ$, y la distancia en línea recta $d$ es la hipotenusa:\n$$\\sin 60^\\circ = \\frac{45}{d}$$\n\nSustituimos $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ y despejamos $d$:\n$$\\frac{\\sqrt{3}}{2} = \\frac{45}{d} \\Rightarrow d = \\frac{90}{\\sqrt{3}} = \\frac{90\\sqrt{3}}{3} = 30\\sqrt{3}\\text{ m}$$",
+  "hint": "Recuerda que el ángulo de depresión se mide respecto a la horizontal (no respecto a la vertical), y que la distancia pedida es la hipotenusa del triángulo rectángulo.",
+  "check": {
+    "answer": "30*sqrt(3)",
+    "options": [
+      "15*sqrt(3)",
+      "30*sqrt(3)",
+      "45*sqrt(3)",
+      "90"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una carrera escolar de atletismo, $18$ de los $25$ participantes lograron cruzar la meta en menos de media hora. ¿Qué porcentaje de los participantes terminó la carrera en menos de media hora? (Escribe únicamente el número sin el símbolo $\\%$.)",
+  "answer": "72",
+  "accept": [],
+  "solution": "Para expresar la parte de participantes como porcentaje, dividimos los $18$ que lograron la marca entre el total de $25$ y multiplicamos por $100$:\n\n$$\\frac{18}{25} \\times 100 = 18 \\times 4 = 72$$\n\nTambién puede verse amplificando la fracción a denominador $100$: $\\frac{18 \\times 4}{25 \\times 4} = \\frac{72}{100} = 72\\%$.\n\nEl resultado es $72$.",
+  "hint": "Un porcentaje indica cuántas partes de cada $100$ cumplen la condición; busca por cuánto debes multiplicar $25$ para obtener $100$.",
+  "check": {
+    "answer": "72"
+  }
+}

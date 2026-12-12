@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un trapecio rectángulo $ABCD$ tiene bases paralelas $AB$ y $CD$, con ángulos rectos en $A$ y $D$, donde $CD$ es la base mayor. Si $AB = 10\\text{ cm}$, $AD = 12\\text{ cm}$ y $\\tan(\\angle BCD) = \\frac{3}{4}$, ¿cuánto mide la base mayor $CD$?",
+  "options": [
+    "$16\\text{ cm}$",
+    "$19\\text{ cm}$",
+    "$26\\text{ cm}$",
+    "$30\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: obtiene correctamente la proyección horizontal $EC = 16\\text{ cm}$, pero olvida sumarle los $10\\text{ cm}$ correspondientes a la base menor $AB$.",
+    "Incorrecta: invierte la razón de la tangente calculando $EC = 12 \\times \\frac{3}{4} = 9\\text{ cm}$ y luego suma $10 + 9 = 19\\text{ cm}$.",
+    "Correcta: al trazar la altura $BE = 12\\text{ cm}$ sobre $CD$, se cumple $\\frac{12}{EC} = \\frac{3}{4}$, así que $EC = 16\\text{ cm}$ y $CD = 10 + 16 = 26\\text{ cm}$.",
+    "Incorrecta: calcula el lado inclinado $BC = \\sqrt{12^2 + 16^2} = 20\\text{ cm}$ y lo suma a $AB = 10\\text{ cm}$ en lugar de sumar el cateto $EC$."
+  ],
+  "solution": "Trazamos desde $B$ una perpendicular $BE$ hacia la base mayor $CD$. Así el trapecio queda dividido en el rectángulo $ABED$ y el triángulo rectángulo $\\triangle BEC$.\n\nDel rectángulo obtenemos $DE = AB = 10\\text{ cm}$ y $BE = AD = 12\\text{ cm}$.\n\nEn el triángulo rectángulo $\\triangle BEC$, la tangente del ángulo en $C$ es:\n$$\\tan(\\angle BCD) = \\frac{BE}{EC} = \\frac{12}{EC}$$\n\nIgualando con el dato $\\frac{3}{4}$:\n$$\\frac{12}{EC} = \\frac{3}{4} \\implies EC = \\frac{12 \\times 4}{3} = 16\\text{ cm}$$\n\nFinalmente, sumamos ambos segmentos de la base mayor:\n$$CD = DE + EC = 10 + 16 = 26\\text{ cm}$$",
+  "hint": "Traza una altura desde el vértice $B$ hasta la base $CD$ para separar el trapecio en un rectángulo y un triángulo rectángulo.",
+  "check": {
+    "answer": "26",
+    "options": [
+      "16",
+      "19",
+      "26",
+      "30"
+    ]
+  }
+}

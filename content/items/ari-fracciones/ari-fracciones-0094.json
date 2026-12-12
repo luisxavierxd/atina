@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $3.2 - \\frac{3}{5} \\div \\frac{1}{4}$?",
+  "options": [
+    "$0.8$",
+    "$3.05$",
+    "$5.6$",
+    "$10.4$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Primero se efectúa la división $\\frac{3}{5} \\div \\frac{1}{4} = \\frac{12}{5} = 2.4$ y después la resta $3.2 - 2.4 = 0.8$.",
+    "Incorrecta. Este resultado aparece al multiplicar $\\frac{3}{5} \\times \\frac{1}{4} = \\frac{3}{20} = 0.15$ en lugar de dividir, y luego calcular $3.2 - 0.15 = 3.05$.",
+    "Incorrecta. Ocurre al sumar en lugar de restar después de la división: $3.2 + 2.4 = 5.6$.",
+    "Incorrecta. Proviene de ignorar la jerarquía de operaciones y restar antes de dividir: $(3.2 - 0.6) \\div \\frac{1}{4} = 2.6 \\times 4 = 10.4$."
+  ],
+  "solution": "Por jerarquía de operaciones, realizamos primero la división de fracciones:\n\n$$\\frac{3}{5} \\div \\frac{1}{4} = \\frac{3}{5} \\times \\frac{4}{1} = \\frac{12}{5}$$\n\nConvertimos $\\frac{12}{5}$ a decimal:\n\n$$\\frac{12}{5} = 2.4$$\n\nFinalmente, efectuamos la resta:\n\n$$3.2 - 2.4 = 0.8$$",
+  "hint": "Recuerda respetar la jerarquía de operaciones: resuelve primero la división de fracciones y luego conviértela a decimal para restar.",
+  "check": {
+    "answer": "Rational(4,5)",
+    "options": [
+      "Rational(4,5)",
+      "Rational(61,20)",
+      "Rational(28,5)",
+      "Rational(52,5)"
+    ]
+  }
+}

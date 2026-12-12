@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar el producto $(2y - 5)(2y + 5)$?",
+  "options": [
+    "$2y^2 - 25$",
+    "$4y^2 - 10$",
+    "$4y^2 + 25$",
+    "$4y^2 - 25$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error: se elevó $y$ al cuadrado pero se olvidó elevar también el coeficiente $2$ al cuadrado.",
+    "Error: se multiplicó $5$ por $2$ en lugar de elevar $5$ al cuadrado.",
+    "Error: se colocó signo positivo al segundo término al ignorar que $(-5)(+5) = -25$.",
+    "Correcta: es un producto de binomios conjugados, por lo que $(2y)^2 - 5^2 = 4y^2 - 25$."
+  ],
+  "solution": "Reconocemos un producto de binomios conjugados de la forma $(a - b)(a + b) = a^2 - b^2$, con $a = 2y$ y $b = 5$:\n\n$$(2y - 5)(2y + 5) = (2y)^2 - 5^2 = 4y^2 - 25$$",
+  "hint": "Recuerda la regla del producto de binomios conjugados: $(a - b)(a + b) = a^2 - b^2$.",
+  "check": {
+    "answer": "4*y**2 - 25",
+    "options": [
+      "2*y**2 - 25",
+      "4*y**2 - 10",
+      "4*y**2 + 25",
+      "4*y**2 - 25"
+    ]
+  }
+}

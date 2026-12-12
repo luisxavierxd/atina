@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de cerámica se fabricaron $400$ tazas en marzo. En abril, la producción aumentó un $15\\%$ respecto a marzo, pero el $10\\%$ de las tazas fabricadas en abril resultaron defectuosas. ¿Cuántas tazas sin defecto se fabricaron en abril?",
+  "options": [
+    "$414$",
+    "$420$",
+    "$450$",
+    "$506$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: en abril se fabricaron $400 \\times 1.15 = 460$ tazas, de las cuales el $10\\%$ ($46$) fueron defectuosas, quedando $460 - 46 = 414$ tazas sin defecto.",
+    "Incorrecta: resulta de restar los porcentajes ($15\\% - 10\\% = 5\\%$) y aplicar un aumento neto del $5\\%$ a $400$, o bien de restar el $10\\%$ de $400$ en vez del $10\\%$ de $460$.",
+    "Incorrecta: se obtiene al calcular las $460$ tazas de abril y restar $10$ tazas directamente en lugar del $10\\%$.",
+    "Incorrecta: proviene de sumar el $10\\%$ de las tazas de abril ($460 + 46 = 506$) en lugar de restarlo."
+  ],
+  "solution": "Primero calculamos la producción total de abril aumentando un $15\\%$ a las $400$ tazas de marzo:\n\n$$15\\%\\text{ de }400 = 0.15 \\times 400 = 60$$\n\n$$\\text{Producción en abril} = 400 + 60 = 460\\text{ tazas}$$\n\nAhora calculamos el $10\\%$ defectuoso sobre la producción de abril:\n\n$$10\\%\\text{ de }460 = 46\\text{ tazas defectuosas}$$\n\nRestamos las defectuosas para hallar las tazas sin defecto:\n\n$$460 - 46 = 414\\text{ tazas}$$",
+  "hint": "Calcula primero cuántas tazas se fabricaron en total en abril; el $10\\%$ defectuoso se aplica sobre esa nueva cantidad, no sobre $400$.",
+  "check": {
+    "answer": "414",
+    "options": [
+      "414",
+      "420",
+      "450",
+      "506"
+    ]
+  }
+}

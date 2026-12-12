@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones:\n\n$2x + 3y = 31$\n$x - 2y = 5$\n\n¿Cuál es el valor de $x$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Despejamos $x$ en la segunda ecuación:\n\n$x = 2y + 5$\n\nSustituimos esta expresión en la primera ecuación:\n\n$2(2y + 5) + 3y = 31$\n$4y + 10 + 3y = 31$\n$7y + 10 = 31$\n$7y = 21$\n$y = 3$\n\nAhora sustituimos $y = 3$ en $x = 2y + 5$:\n\n$x = 2(3) + 5 = 6 + 5 = 11$\n\nComprobación: $2(11) + 3(3) = 22 + 9 = 31$ y $11 - 2(3) = 11 - 6 = 5$.",
+  "hint": "Despeja $x$ de la segunda ecuación, sustitúyela en la primera para hallar $y$, y finalmente calcula $x$.",
+  "check": {
+    "answer": "11"
+  }
+}

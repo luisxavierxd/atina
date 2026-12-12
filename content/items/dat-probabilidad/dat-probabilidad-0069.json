@@ -1,0 +1,28 @@
+{
+  "id": "dat-probabilidad-0069",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de cerámica en Tonalá, cada plato pasa por dos inspecciones de calidad independientes. La probabilidad de aprobar la inspección de forma es $0.6$ y la probabilidad de aprobar la inspección de esmalte es $0.75$. ¿Cuál es la probabilidad de que un plato elegido al azar apruebe ambas inspecciones?",
+  "answer": "0.45",
+  "accept": [
+    ".45",
+    "9/20"
+  ],
+  "solution": "Como las dos inspecciones son eventos independientes, la probabilidad de que ocurran ambas es el producto de sus probabilidades:\n\n$$P(\\text{forma y esmalte}) = 0.6 \\times 0.75$$\n\nConvertimos a fracciones para facilitar el cálculo mental:\n\n$$\\frac{3}{5} \\times \\frac{3}{4} = \\frac{9}{20} = 0.45$$",
+  "hint": "Cuando dos eventos son independientes, la probabilidad de que ocurran ambos se obtiene multiplicando sus probabilidades individuales.",
+  "check": {
+    "answer": "Rational(9,20)"
+  }
+}

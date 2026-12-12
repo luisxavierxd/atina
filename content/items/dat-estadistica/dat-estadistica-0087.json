@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un invernadero de jitomate en Culiacán se empacaron $20$ cajas en dos turnos, obteniendo un peso promedio total de $18$ kilogramos por caja. En el turno matutino se empacaron $12$ cajas con un peso promedio de $16$ kilogramos por caja. ¿Cuál fue el peso promedio, en kilogramos, de las cajas empacadas en el turno vespertino?",
+  "answer": "21",
+  "accept": [],
+  "solution": "Calculamos primero el peso total de las $20$ cajas:\n$$20 \\times 18 = 360\\text{ kg}$$\n\nLuego calculamos el peso total de las $12$ cajas del turno matutino:\n$$12 \\times 16 = 192\\text{ kg}$$\n\nDeterminamos cuántas cajas y cuántos kilogramos corresponden al turno vespertino:\n- Cajas en el turno vespertino: $20 - 12 = 8$\n- Peso total del turno vespertino: $360 - 192 = 168\\text{ kg}$\n\nFinalmente, dividimos el peso total del turno vespertino entre sus $8$ cajas:\n$$\\frac{168}{8} = 21$$\n\nEl peso promedio en el turno vespertino fue de $21$ kilogramos por caja.",
+  "hint": "Convierte cada promedio en un peso total multiplicando por el número de cajas, resta para hallar el peso del turno vespertino y divide entre las cajas de ese turno.",
+  "check": {
+    "answer": "21"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de fotografía en Querétaro se fabrica un marco rectangular de madera cuyas medidas exteriores son $16\\text{ cm}$ de ancho y $22\\text{ cm}$ de alto. En el centro tiene una abertura rectangular de $10\\text{ cm}$ de ancho y $16\\text{ cm}$ de alto para colocar la fotografía. ¿Cuál es el área de la superficie de madera del marco, en centímetros cuadrados?",
+  "answer": "192",
+  "accept": [],
+  "solution": "Calculamos el área del rectángulo exterior y le restamos el área de la abertura interior.\n\n1. Área exterior:\n$$A_{\\text{ext}} = 16 \\times 22 = 352\\text{ cm}^2$$\n\n2. Área de la abertura interior:\n$$A_{\\text{int}} = 10 \\times 16 = 160\\text{ cm}^2$$\n\n3. Área de la madera del marco:\n$$A = 352 - 160 = 192\\text{ cm}^2$$\n\nEl área de la superficie de madera es $192\\text{ cm}^2$.",
+  "hint": "Calcula por separado el área del rectángulo grande y el área del espacio vacío del centro, y luego réstalas.",
+  "check": {
+    "answer": "192"
+  }
+}

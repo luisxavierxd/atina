@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo $PQR$, el ángulo en $P$ mide el triple que el ángulo en $Q$, y el ángulo en $R$ mide $72^\\circ$. ¿Cuánto mide el ángulo en $P$?",
+  "options": [
+    "$27^\\circ$",
+    "$36^\\circ$",
+    "$54^\\circ$",
+    "$81^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a la medida del ángulo en $Q$ ($x = 27^\\circ$), omitiendo multiplicarlo por $3$ para obtener el ángulo en $P$.",
+    "Incorrecta: proviene de dividir $108^\\circ$ entre $3$ en lugar de entre $4$, olvidando incluir el ángulo en $Q$ en la suma.",
+    "Incorrecta: resulta de dividir $108^\\circ$ en dos partes iguales, suponiendo que los ángulos en $P$ y $Q$ miden lo mismo.",
+    "Correcta: si $\\angle Q = x$ y $\\angle P = 3x$, entonces $x + 3x + 72^\\circ = 180^\\circ$, de donde $4x = 108^\\circ$, $x = 27^\\circ$ y $\\angle P = 3(27^\\circ) = 81^\\circ$."
+  ],
+  "solution": "Sea $x$ la medida del ángulo en $Q$. Entonces el ángulo en $P$ mide $3x$. Como los ángulos interiores de un triángulo suman $180^\\circ$:\n\n$$3x + x + 72^\\circ = 180^\\circ$$\n$$4x = 180^\\circ - 72^\\circ = 108^\\circ$$\n$$x = \\frac{108^\\circ}{4} = 27^\\circ$$\n\nFinalmente, calculamos la medida del ángulo en $P$:\n\n$$\\angle P = 3x = 3(27^\\circ) = 81^\\circ$$",
+  "hint": "Representa el ángulo en $Q$ como $x$ y el ángulo en $P$ como $3x$; luego usa que los tres ángulos del triángulo suman $180^\\circ$.",
+  "check": {
+    "answer": "81",
+    "options": [
+      "27",
+      "36",
+      "54",
+      "81"
+    ]
+  }
+}

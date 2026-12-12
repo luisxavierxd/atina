@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para vaciar una alberca, $6$ bombas idénticas funcionando al mismo tiempo tardan $12$ horas. Si en otra ocasión solo funcionan $4$ de esas bombas, ¿cuántas horas tardará en vaciarse la alberca?",
+  "options": [
+    "$8$",
+    "$14$",
+    "$18$",
+    "$24$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: aplica una regla de tres directa ($\\frac{4 \\times 12}{6} = 8$) en lugar de una inversa, concluyendo que menos bombas tardan menos tiempo.",
+    "Incorrecta: aplica razonamiento aditivo, sumando $2$ horas porque se redujo en $2$ el número de bombas ($12 + 2 = 14$).",
+    "Correcta: a menor cantidad de bombas se requiere más tiempo; en proporción inversa, $\\frac{6 \\times 12}{4} = 18$ horas.",
+    "Incorrecta: supone que al reducirse el número de bombas el tiempo se duplica ($12 \\times 2 = 24$)."
+  ],
+  "solution": "El número de bombas y el tiempo necesario son inversamente proporcionales, pues con menos bombas se tarda más tiempo en realizar el mismo trabajo.\n\nEl trabajo total equivale a:\n\n$$6 \\times 12 = 72\\text{ horas-bomba}$$\n\nCon $4$ bombas, el tiempo necesario es:\n\n$$\\frac{72}{4} = 18\\text{ horas}$$",
+  "hint": "Piensa si con menos bombas la alberca se vaciará en más o en menos tiempo, y determina primero el total de horas-bomba necesarias.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "8",
+      "14",
+      "18",
+      "24"
+    ]
+  }
+}

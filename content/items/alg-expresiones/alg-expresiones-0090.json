@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $p$ y $q$ son números reales tales que $p + q = 4$ y $p^2 + q^2 = 12$, ¿cuál es el valor de $p^5 + q^5$?",
+  "answer": "464",
+  "accept": [],
+  "solution": "Primero determinamos el producto $pq$ a partir del desarrollo de $(p + q)^2$:\n$$(p + q)^2 = p^2 + 2pq + q^2$$\n$$4^2 = 12 + 2pq \\implies 16 - 12 = 2pq \\implies pq = 2$$\nA continuación calculamos $p^3 + q^3$ mediante la factorización de una suma de cubos:\n$$p^3 + q^3 = (p + q)(p^2 - pq + q^2) = 4(12 - 2) = 40$$\nFinalmente, multiplicamos $(p^2 + q^2)$ por $(p^3 + q^3)$ para hacer aparecer $p^5 + q^5$:\n$$(p^2 + q^2)(p^3 + q^3) = p^5 + p^2q^3 + q^2p^3 + q^5 = (p^5 + q^5) + (pq)^2(p + q)$$\nSustituimos los valores conocidos:\n$$12 \\cdot 40 = (p^5 + q^5) + 2^2 \\cdot 4$$\n$$480 = (p^5 + q^5) + 16 \\implies p^5 + q^5 = 480 - 16 = 464$$",
+  "hint": "Halla primero el valor de $pq$ y luego el de $p^3 + q^3$; después desarrolla el producto $(p^2 + q^2)(p^3 + q^3)$ y despeja $p^5 + q^5$.",
+  "check": {
+    "answer": "464"
+  }
+}

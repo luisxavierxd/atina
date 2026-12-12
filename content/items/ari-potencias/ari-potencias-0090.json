@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $k$ es un número real tal que $4^k + 4^{-k} = 14$, ¿cuál es el valor de $8^k + 8^{-k}$?",
+  "answer": "52",
+  "accept": [],
+  "solution": "Notamos que $4^k = (2^k)^2$ y $8^k = (2^k)^3$. Sea $u = 2^k + 2^{-k}$. Elevamos $u$ al cuadrado:\n\n$$u^2 = (2^k + 2^{-k})^2 = (2^k)^2 + 2 \\cdot 2^k \\cdot 2^{-k} + (2^{-k})^2$$\n\nComo $2^k \\cdot 2^{-k} = 2^0 = 1$, se obtiene:\n\n$$u^2 = 4^k + 2 + 4^{-k} = (4^k + 4^{-k}) + 2 = 14 + 2 = 16$$\n\nDado que $2^k > 0$ y $2^{-k} > 0$ para todo número real $k$, entonces $u > 0$, por lo cual:\n\n$$u = 2^k + 2^{-k} = \\sqrt{16} = 4$$\n\nAhora elevamos $u$ al cubo:\n\n$$u^3 = (2^k + 2^{-k})^3 = (2^k)^3 + 3(2^k)^2(2^{-k}) + 3(2^k)(2^{-k})^2 + (2^{-k})^3$$\n$$u^3 = (8^k + 8^{-k}) + 3(2^k + 2^{-k}) = (8^k + 8^{-k}) + 3u$$\n\nSustituimos $u = 4$:\n\n$$4^3 = (8^k + 8^{-k}) + 3(4)$$\n$$64 = (8^k + 8^{-k}) + 12$$\n$$8^k + 8^{-k} = 64 - 12 = 52$$",
+  "hint": "Reescribe las bases $4$ y $8$ como potencias de $2$. Calcula primero el valor positivo de $2^k + 2^{-k}$ elevándolo al cuadrado, y después relaciónalo con $8^k + 8^{-k}$ elevándolo al cubo.",
+  "check": {
+    "answer": "52"
+  }
+}

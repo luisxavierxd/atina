@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0086",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un guía turístico en Campeche diseñará un recorrido a pie para visitar exactamente una vez $5$ edificios históricos distintos del centro. ¿En cuántos órdenes diferentes puede programar las visitas?",
+  "options": [
+    "$15$",
+    "$24$",
+    "$25$",
+    "$120$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se obtiene al sumar $5 + 4 + 3 + 2 + 1 = 15$ en lugar de multiplicar los factores.",
+    "Incorrecta: corresponde a $4! = 24$, es decir, se omitió el factor $5$ de la primera visita.",
+    "Incorrecta: se obtiene al calcular $5^2 = 25$ en lugar de las permutaciones de $5$ elementos.",
+    "Correcta: ordenar $5$ edificios distintos sin repetir corresponde a $5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$ órdenes diferentes."
+  ],
+  "solution": "Como se visitan los $5$ edificios sin repetir y el orden importa, se trata de una permutación de $5$ elementos:\n\n- Para la primera visita hay $5$ opciones.\n- Para la segunda quedan $4$ opciones.\n- Para la tercera quedan $3$, para la cuarta $2$ y para la última $1$.\n\nPor el principio multiplicativo:\n$$5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$$",
+  "hint": "Piensa cuántas opciones tienes para el primer edificio, cuántas quedan para el segundo, y así sucesivamente hasta el quinto.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "15",
+      "24",
+      "25",
+      "120"
+    ]
+  }
+}

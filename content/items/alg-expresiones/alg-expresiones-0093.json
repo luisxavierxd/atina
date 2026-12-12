@@ -1,0 +1,45 @@
+{
+  "id": "alg-expresiones-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $p^2 + 8p + 15$?",
+  "options": [
+    "$(p + 1)(p + 15)$",
+    "$(p + 3)(p - 5)$",
+    "$(p + 2)(p + 6)$",
+    "$(p + 3)(p + 5)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $1 \\times 15 = 15$, pero $1 + 15 = 16 \\neq 8$; al desarrollar se obtiene $p^2 + 16p + 15$.",
+    "Incorrecta: al usar signos distintos, el desarrollo da $p^2 - 2p - 15$.",
+    "Incorrecta: $2 + 6 = 8$, pero $2 \\times 6 = 12 \\neq 15$; al desarrollar se obtiene $p^2 + 8p + 12$.",
+    "Correcta: los números $3$ y $5$ cumplen $3 + 5 = 8$ y $3 \\times 5 = 15$, así que $p^2 + 8p + 15 = (p + 3)(p + 5)$."
+  ],
+  "solution": "Para factorizar un trinomio de la forma $p^2 + bp + c$, buscamos dos números que multiplicados den $15$ y sumados den $8$.\n\nLos divisores positivos de $15$ son $1$ y $15$ (suma $16$) y $3$ y $5$ (suma $8$). Por lo tanto:\n\n$$p^2 + 8p + 15 = (p + 3)(p + 5)$$",
+  "hint": "Busca dos números enteros cuyo producto sea $15$ y cuya suma sea $8$.",
+  "check": {
+    "answer": "(p + 3)*(p + 5)",
+    "options": [
+      "(p + 1)*(p + 15)",
+      "(p + 3)*(p - 5)",
+      "(p + 2)*(p + 6)",
+      "(p + 3)*(p + 5)"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'p' en '(p + 3)*(p + 5)'"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0072",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una brigada de reforestación participan $8$ voluntarios. Se formará un equipo de $3$ personas para atender una nueva zona: $1$ persona será nombrada encargada del equipo y las otras $2$ realizarán la misma tarea sin distinción de cargo. ¿De cuántas maneras distintas se puede formar este equipo?",
+  "answer": "168",
+  "accept": [],
+  "solution": "Podemos calcularlo en dos pasos:\n\n1. Elegir a la persona encargada entre los $8$ voluntarios: $8$ opciones.\n2. De los $7$ voluntarios restantes, elegir a las $2$ personas que realizarán la misma tarea (aquí el orden no importa):\n$$\\binom{7}{2} = \\frac{7 \\times 6}{2} = 21$$\n\n3. Multiplicamos ambas cantidades:\n$$8 \\times 21 = 168$$\n\n*(Verificación alternativa: elegir primero un grupo de $3$ entre $8$ da $\\binom{8}{3} = 56$ equipos, y en cada equipo hay $3$ formas de designar al encargado; $56 \\times 3 = 168$.)*",
+  "hint": "Primero elige quién será la persona encargada y después cuenta cuántas parejas sin orden puedes formar con los voluntarios restantes.",
+  "check": {
+    "answer": "168"
+  }
+}

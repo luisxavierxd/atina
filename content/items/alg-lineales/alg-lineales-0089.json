@@ -1,0 +1,28 @@
+{
+  "id": "alg-lineales-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La ecuación en $x$, $a(3x - 2) - 2(x - 3b) = 5(x + a) + 2b - 11$, donde $a$ y $b$ son constantes reales, tiene infinitas soluciones. ¿Cuál es el valor de $b$?",
+  "answer": "4/3",
+  "accept": [
+    "8/6",
+    "12/9"
+  ],
+  "solution": "Desarrollamos y agrupamos términos semejantes en ambos lados de la ecuación:\n\nLado izquierdo: $3ax - 2a - 2x + 6b = (3a - 2)x + (6b - 2a)$\n\nLado derecho: $5x + (5a + 2b - 11)$\n\nPara que una ecuación lineal tenga infinitas soluciones, ambos lados deben ser idénticos; es decir, los coeficientes de $x$ deben ser iguales y los términos independientes también:\n\n1) Coeficientes de $x$: $3a - 2 = 5 \\Rightarrow 3a = 7 \\Rightarrow a = \\frac{7}{3}$.\n\n2) Términos independientes: $6b - 2a = 5a + 2b - 11 \\Rightarrow 4b = 7a - 11$.\n\nSustituimos $a = \\frac{7}{3}$:\n\n$4b = 7\\left(\\frac{7}{3}\\right) - 11 = \\frac{49}{3} - \\frac{33}{3} = \\frac{16}{3}$\n\nDividimos entre $4$:\n\n$b = \\frac{4}{3}$\n\nComprobación: con $a = \\frac{7}{3}$ y $b = \\frac{4}{3}$, ambos lados se reducen a $5x + \\frac{10}{3}$.",
+  "hint": "Simplifica ambos lados en la forma $Ax + B = Cx + D$; para que haya infinitas soluciones debe cumplirse que $A = C$ y $B = D$.",
+  "check": {
+    "answer": "Rational(4,3)"
+  }
+}

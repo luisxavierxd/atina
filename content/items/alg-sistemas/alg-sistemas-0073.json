@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones:\n$$3x + y = 19$$\n$$x + y = 9$$\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$7$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este es el valor de $y = 9 - 5 = 4$, no el de $x$.",
+    "Correcta. Al restar la segunda ecuación de la primera se elimina $y$ y queda $2x = 10$, por lo que $x = 5$.",
+    "Incorrecta. Este resultado aparece si se suman las dos ecuaciones ignorando que $y + y = 2y$ no se cancela, planteando erróneamente $4x = 28$.",
+    "Incorrecta. Este valor corresponde a $2x = 10$, omitiendo el último paso de dividir entre $2$."
+  ],
+  "solution": "Restamos la segunda ecuación de la primera para eliminar la variable $y$:\n$$(3x + y) - (x + y) = 19 - 9$$\n$$2x = 10$$\n$$x = \\frac{10}{2} = 5$$\n\nComprobación: si $x = 5$, entonces $y = 9 - 5 = 4$, y en la primera ecuación $3(5) + 4 = 19$. Por lo tanto, $x = 5$.",
+  "hint": "Observa que el término $+y$ aparece igual en ambas ecuaciones; réstalas para eliminarlo.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "10"
+    ]
+  }
+}

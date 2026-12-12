@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La suma de dos números enteros positivos es $60$ y su máximo común divisor es $6$. ¿Cuál es el mayor valor posible para el producto de estos dos números?",
+  "options": [
+    "$324$",
+    "$576$",
+    "$756$",
+    "$864$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: $324$ proviene de la pareja válida $6$ y $54$ ($6 \\times 54 = 324$), sin advertir que existe otra pareja que cumple las condiciones con mayor producto.",
+    "Incorrecto: $576$ corresponde a la pareja $12$ y $48$, los cuales suman $60$, pero su máximo común divisor es $12$ y no $6$.",
+    "Correcto: escribiendo los números como $6a$ y $6b$ con $a + b = 10$ y $\\text{mcd}(a, b) = 1$, la pareja coprima que maximiza el producto es $(3, 7)$, es decir, $18$ y $42$, cuyo producto es $18 \\times 42 = 756$.",
+    "Incorrecto: $864$ se obtiene al elegir los dos múltiplos de $6$ distintos más cercanos entre sí ($24$ y $36$), olvidando verificar que $\\text{mcd}(24, 36) = 12 \\ne 6$."
+  ],
+  "solution": "Como el máximo común divisor de los dos enteros positivos es $6$, podemos escribirlos como $6a$ y $6b$, donde $a$ y $b$ son enteros positivos coprimos, es decir, $\\text{mcd}(a, b) = 1$.\n\nSustituimos en la suma:\n\n$$6a + 6b = 60 \\implies a + b = 10$$\n\nAnalizamos las parejas $(a, b)$ con $a \\le b$ que suman $10$:\n\n- $(5, 5)$: $\\text{mcd}(5, 5) = 5 \\ne 1$ (no cumple).\n- $(4, 6)$: $\\text{mcd}(4, 6) = 2 \\ne 1$ (no cumple).\n- $(3, 7)$: $\\text{mcd}(3, 7) = 1$ (cumple) $\\implies$ los números son $18$ y $42$, con producto $18 \\times 42 = 756$.\n- $(2, 8)$: $\\text{mcd}(2, 8) = 2 \\ne 1$ (no cumple).\n- $(1, 9)$: $\\text{mcd}(1, 9) = 1$ (cumple) $\\implies$ los números son $6$ y $54$, con producto $6 \\times 54 = 324$.\n\nEl mayor producto posible es $756$.",
+  "hint": "Expresa ambos números como $6a$ y $6b$ y recuerda que $a$ y $b$ no pueden compartir ningún factor común mayor que $1$.",
+  "check": {
+    "answer": "756",
+    "options": [
+      "324",
+      "576",
+      "756",
+      "864"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La gráfica de la función cuadrática $f(x) = x^2 - 6x + 20$ es una parábola que abre hacia arriba. ¿Cuál es el valor mínimo que alcanza $f(x)$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Como la parábola abre hacia arriba ($a = 1 > 0$), la función alcanza su valor mínimo en el vértice.\n\n1. Calculamos la coordenada $x$ del vértice con $x_v = -\\frac{b}{2a}$, usando $a = 1$ y $b = -6$:\n\n$$x_v = -\\frac{-6}{2(1)} = \\frac{6}{2} = 3$$\n\n2. Evaluamos la función en $x = 3$ para obtener el valor mínimo:\n\n$$f(3) = (3)^2 - 6(3) + 20 = 9 - 18 + 20 = 11$$\n\nTambién podemos verificar completando el cuadrado: $f(x) = (x - 3)^2 + 11$, cuyo mínimo es $11$.",
+  "hint": "El valor mínimo de una parábola que abre hacia arriba es la coordenada $y$ de su vértice; halla primero $x_v = -\\frac{b}{2a}$ y luego evalúa $f(x_v)$.",
+  "check": {
+    "answer": "11"
+  }
+}

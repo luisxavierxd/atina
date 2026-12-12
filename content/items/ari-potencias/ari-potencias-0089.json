@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $a$ y $b$ son números enteros positivos tales que $\\sqrt{12^a} \\cdot \\sqrt[3]{18^b} = 2^{13} \\cdot 3^{14}$, ¿cuál es el valor de $a + b$?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Expresamos las raíces como exponentes fraccionarios y descomponemos las bases en factores primos ($12 = 2^2 \\cdot 3$ y $18 = 2 \\cdot 3^2$):\n\n$$\\sqrt{12^a} = (2^2 \\cdot 3)^{\\frac{a}{2}} = 2^a \\cdot 3^{\\frac{a}{2}}$$\n$$\\sqrt[3]{18^b} = (2 \\cdot 3^2)^{\\frac{b}{3}} = 2^{\\frac{b}{3}} \\cdot 3^{\\frac{2b}{3}}$$\n\nAl multiplicar y sumar exponentes de bases iguales, obtenemos:\n\n$$2^{a + \\frac{b}{3}} \\cdot 3^{\\frac{a}{2} + \\frac{2b}{3}} = 2^{13} \\cdot 3^{14}$$\n\nSi elevamos ambos lados a la sexta potencia, todos los exponentes son enteros positivos:\n\n$$2^{6a + 2b} \\cdot 3^{3a + 4b} = 2^{78} \\cdot 3^{84}$$\n\nPor la unicidad de la factorización en primos, igualamos los exponentes de cada base:\n\n1. $6a + 2b = 78 \\implies 3a + b = 39$\n2. $3a + 4b = 84$\n\nRestamos la primera ecuación simplificada de la segunda:\n\n$$(3a + 4b) - (3a + b) = 84 - 39 \\implies 3b = 45 \\implies b = 15$$\n\nSustituimos $b = 15$ en $3a + b = 39$:\n\n$$3a + 15 = 39 \\implies 3a = 24 \\implies a = 8$$\n\nPor lo tanto, $a + b = 8 + 15 = 23$.",
+  "hint": "Convierte las raíces en exponentes fraccionarios, factoriza $12$ y $18$ en potencias de $2$ y $3$, e iguala los exponentes de cada factor primo para formar un sistema de ecuaciones.",
+  "check": {
+    "answer": "23"
+  }
+}

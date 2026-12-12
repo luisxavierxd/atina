@@ -1,0 +1,30 @@
+{
+  "id": "dat-probabilidad-0073",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una cooperativa de café en Veracruz, dos repartidores, Elena y Marcos, realizan entregas por rutas independientes. La probabilidad de que Elena llegue a tiempo es $\\frac{4}{5}$, y la probabilidad de que al menos uno de los dos llegue a tiempo es $\\frac{19}{20}$. ¿Cuál es la probabilidad de que Marcos llegue a tiempo?",
+  "answer": "3/4",
+  "accept": [
+    "0.75",
+    ".75",
+    "6/8",
+    "9/12"
+  ],
+  "solution": "El evento complementario de \"al menos uno llega a tiempo\" es \"ninguno llega a tiempo\":\n\n$$P(\\text{ninguno a tiempo}) = 1 - \\frac{19}{20} = \\frac{1}{20}$$\n\nAdemás, la probabilidad de que Elena no llegue a tiempo es:\n\n$$P(\\text{Elena tarde}) = 1 - \\frac{4}{5} = \\frac{1}{5}$$\n\nSea $p$ la probabilidad de que Marcos llegue a tiempo; entonces la probabilidad de que llegue tarde es $1 - p$. Por independencia:\n\n$$\\frac{1}{5}(1 - p) = \\frac{1}{20}$$\n\nMultiplicamos por $5$ ambos lados:\n\n$$1 - p = \\frac{5}{20} = \\frac{1}{4}$$\n\nDespejamos $p$:\n\n$$p = 1 - \\frac{1}{4} = \\frac{3}{4}$$",
+  "hint": "Trabaja con el evento complementario: la probabilidad de que ninguno llegue a tiempo es el producto de las probabilidades de que cada uno llegue tarde.",
+  "check": {
+    "answer": "Rational(3,4)"
+  }
+}

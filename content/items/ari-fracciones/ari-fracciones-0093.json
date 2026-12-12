@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una jarra contiene $\\frac{3}{4}$ de litro de leche y se reparte en vasos con capacidad de $\\frac{1}{8}$ de litro cada uno. ¿Cuántos vasos completos se llenan?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este valor resulta de dividir únicamente los denominadores ($8 \\div 4 = 2$) sin considerar el numerador $3$.",
+    "Incorrecta. Proviene de tomar solo el numerador de $\\frac{3}{4}$ sin convertir los cuartos a octavos.",
+    "Incorrecta. Se obtiene al restar los denominadores ($8 - 4 = 4$) en lugar de dividir las fracciones.",
+    "Correcta. Como $\\frac{3}{4} = \\frac{6}{8}$, caben exactamente $6$ vasos de $\\frac{1}{8}$ de litro."
+  ],
+  "solution": "Para saber cuántos vasos se llenan, dividimos la cantidad total de leche entre la capacidad de cada vaso:\n\n$$\\frac{3}{4} \\div \\frac{1}{8} = \\frac{3}{4} \\times \\frac{8}{1} = \\frac{24}{4} = 6$$\n\nTambién puede verse convirtiendo a octavos: $\\frac{3}{4} = \\frac{6}{8}$, por lo que se llenan $6$ vasos completos.",
+  "hint": "Convierte $\\frac{3}{4}$ a una fracción equivalente con denominador $8$, o divide $\\frac{3}{4}$ entre $\\frac{1}{8}$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ]
+  }
+}

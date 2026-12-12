@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "El tanque de gasolina de un automóvil tiene una capacidad de $45$ litros. Si actualmente contiene gasolina hasta $\\frac{3}{5}$ de su capacidad, ¿cuántos litros faltan para llenarlo por completo?",
+  "options": [
+    "$9$",
+    "$18$",
+    "$27$",
+    "$36$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: equivale solo a $\\frac{1}{5}$ de la capacidad ($45\\div 5=9$), olvidando multiplicar por el numerador de la fracción faltante.",
+    "Correcta: falta $1-\\frac{3}{5}=\\frac{2}{5}$ del tanque, y $\\frac{2}{5}\\times 45=18$ litros.",
+    "Incorrecta: corresponde a los litros que ya contiene el tanque ($\\frac{3}{5}\\times 45=27$), no a los que faltan.",
+    "Incorrecta: se obtiene al restar solo $\\frac{1}{5}$ de la capacidad ($45-9=36$), ignorando el numerador $3$."
+  ],
+  "solution": "1. Si el tanque está lleno hasta $\\frac{3}{5}$ de su capacidad, la fracción que falta por llenar es:\n$$1 - \\frac{3}{5} = \\frac{2}{5}$$\n2. Calculamos $\\frac{2}{5}$ de $45$ litros:\n$$\\frac{2}{5} \\times 45 = 2 \\times 9 = 18$$\n\nFaltan $18$ litros para llenar el tanque.",
+  "hint": "Primero determina qué fracción del tanque está vacía y después calcula esa fracción de $45$ litros.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "9",
+      "18",
+      "27",
+      "36"
+    ]
+  }
+}

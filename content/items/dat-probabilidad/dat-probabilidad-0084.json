@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0084",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una competencia escolar de matemáticas en Campeche hay una bolsa con $9$ fichas numeradas del $1$ al $9$. Si se extraen **simultáneamente** dos fichas al azar, ¿cuál es la probabilidad de que el producto de los dos números obtenidos sea múltiplo de $6$?",
+  "options": [
+    "$\\frac{2}{9}$",
+    "$\\frac{11}{36}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{7}{18}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Casos incompletos: cuenta únicamente los $8$ pares que contienen el número $6$ ($\\frac{8}{36} = \\frac{2}{9}$), omitiendo los pares formados por un múltiplo de $3$ y un número par distintos de $6$.",
+    "Error de doble conteo en el complemento: resta $10$ pares de impares y $15$ pares sin múltiplos de $3$ del total de $36$ ($36 - 10 - 15 = 11$), olvidando sumar de vuelta los $3$ pares que se descontaron dos veces (tomados de $\\{1, 5, 7\\}$).",
+    "Conteo impreciso: multiplica los $3$ múltiplos de $3$ por los $4$ números pares ($\\frac{12}{36} = \\frac{1}{3}$), omitiendo combinaciones de $6$ con impares no múltiplos de $3$ y contando erróneamente el par repetido $\\{6, 6\\}$.",
+    "Correcta: de los $\\binom{9}{2} = 36$ pares posibles, $8$ incluyen al $6$ y otros $2 \\times 3 = 6$ combinan un elemento de $\\{3, 9\\}$ con uno de $\\{2, 4, 8\\}$; en total hay $14$ pares favorables y $\\frac{14}{36} = \\frac{7}{18}$."
+  ],
+  "solution": "1. Al extraer simultáneamente $2$ fichas de $9$, el total de pares posibles es:\n$$\\binom{9}{2} = \\frac{9 \\cdot 8}{2} = 36$$\n2. Para que el producto sea múltiplo de $6$, debe ser divisible entre $2$ y entre $3$. Dividimos los pares favorables en dos casos disjuntos:\n- **Caso 1 (una ficha es el $6$):** cualquier otra de las $8$ fichas hace que el producto sea múltiplo de $6$. Hay $8$ pares.\n- **Caso 2 (ninguna ficha es el $6$):** una ficha debe ser múltiplo de $3$ ($\\{3, 9\\}$, $2$ opciones) y la otra debe ser par distinta de $6$ ($\\{2, 4, 8\\}$, $3$ opciones). Hay $2 \\cdot 3 = 6$ pares.\n3. Sumamos ambos casos: $8 + 6 = 14$ pares favorables.\n4. La probabilidad es:\n$$P = \\frac{14}{36} = \\frac{7}{18}$$",
+  "hint": "Para que un producto sea múltiplo de $6$, basta que incluya el $6$ o que combine un múltiplo de $3$ con un número par; separa ambos casos para no contar pares dos veces.",
+  "check": {
+    "answer": "Rational(7,18)",
+    "options": [
+      "Rational(2,9)",
+      "Rational(11,36)",
+      "Rational(1,3)",
+      "Rational(7,18)"
+    ]
+  }
+}

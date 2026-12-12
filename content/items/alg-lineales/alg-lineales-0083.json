@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $50 - 3u = 14$, ¿cuál es el valor de $u$?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Restamos $14$ y sumamos $3u$ en ambos lados de la ecuación:\n\n$50 - 14 = 3u$\n\n$36 = 3u$\n\nDividimos entre $3$:\n\n$u = \\frac{36}{3} = 12$\n\nComprobación: $50 - 3(12) = 50 - 36 = 14$.",
+  "hint": "Agrupa los números en un lado de la igualdad y el término con $u$ en el otro, cuidando el signo negativo.",
+  "check": {
+    "answer": "12"
+  }
+}

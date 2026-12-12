@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una cooperativa cafetalera de Tapachula se registró la cantidad entera de costales de café procesados cada día durante $9$ días. La media aritmética fue de $25$ costales por día y el rango fue de $20$ costales. ¿Cuál es el máximo valor posible para la mediana de estos $9$ registros?",
+  "options": [
+    "$33$",
+    "$34$",
+    "$35$",
+    "$45$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Con mediana $M$, los $5$ datos mayores son al menos $M$ y los $4$ menores al menos $M - 20$, por lo que $4(M - 20) + 5M \\le 225$, es decir, $M \\le \\frac{305}{9} = 33.\\overline{8}$; el mayor entero posible es $33$ (alcanzable con $13, 13, 13, 21, 33, 33, 33, 33, 33$).",
+    "Incorrecto. Resulta de redondear hacia arriba $\\frac{305}{9} \\approx 33.89$; sin embargo, si $M = 34$, la suma mínima posible sería $4(14) + 5(34) = 226$, que supera la suma total de $225$.",
+    "Incorrecto. Proviene de suponer erróneamente que la mediana máxima es igual a la media más la mitad del rango ($25 + \\frac{20}{2} = 35$).",
+    "Incorrecto. Proviene de ignorar la restricción del rango igualando a $0$ los cuatro datos menores ($\\frac{225}{5} = 45$), o bien de sumar directamente la media y el rango ($25 + 20 = 45$)."
+  ],
+  "solution": "Ordenamos los $9$ registros enteros de menor a mayor: $x_1 \\le x_2 \\le \\dots \\le x_9$, donde la mediana es $M = x_5$.\n\nLa suma total es $9 \\times 25 = 225$ y el rango cumple $x_9 - x_1 = 20$.\n\nPara maximizar $M$, debemos hacer que todos los valores sean lo más pequeños posible:\n\n- Los $5$ datos mayores cumplen $x_5, x_6, x_7, x_8, x_9 \\ge M$.\n- Como $x_9 \\ge M$ y $x_1 = x_9 - 20$, necesariamente $x_1 \\ge M - 20$.\n- Por ello, los $4$ datos menores cumplen $x_1, x_2, x_3, x_4 \\ge M - 20$.\n\nSumando estas cotas inferiores:\n\n$$4(M - 20) + 5M \\le 225$$\n$$9M - 80 \\le 225 \\implies 9M \\le 305 \\implies M \\le \\frac{305}{9} = 33.\\overline{8}$$\n\nComo $M$ es un número entero, $M \\le 33$. Comprobamos que $M = 33$ sí es alcanzable con los registros:\n\n$$13, 13, 13, 21, 33, 33, 33, 33, 33$$\n\ncuya suma es $39 + 21 + 165 = 225$ (media $25$), rango $33 - 13 = 20$ y mediana $33$. Por tanto, el máximo valor posible es **$33$**.",
+  "hint": "Si la mediana es $M$, observa que los cinco registros mayores son al menos $M$, y usa el rango para encontrar el menor valor posible para los cuatro registros restantes.",
+  "check": {
+    "answer": "33",
+    "options": [
+      "33",
+      "34",
+      "35",
+      "45"
+    ]
+  }
+}

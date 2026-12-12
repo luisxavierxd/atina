@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el armazón en forma de X de una mesa plegable, dos barras rectas $AC$ y $BD$ se cruzan en un punto $O$, de modo que el segmento superior $AB$ es paralelo a la base horizontal $CD$. Si $AO = 24\\text{ cm}$, $OC = 36\\text{ cm}$ y $AB = 30\\text{ cm}$, ¿cuánto mide la base $CD$?",
+  "options": [
+    "$18\\text{ cm}$",
+    "$20\\text{ cm}$",
+    "$42\\text{ cm}$",
+    "$45\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: proviene de tomar la suma $24 + 36 = 60$ como denominador y calcular $\\frac{36}{60} \\cdot 30 = 18$, como si un triángulo estuviera contenido dentro del otro.",
+    "Incorrecta: se obtiene al invertir la razón de semejanza y multiplicar $30 \\cdot \\frac{24}{36} = 20$.",
+    "Incorrecta: surge de aplicar un razonamiento aditivo en lugar de proporcional, sumando la diferencia $36 - 24 = 12$ al segmento $AB = 30$.",
+    "Correcta: los triángulos $\\triangle AOB$ y $\\triangle COD$ son semejantes, por lo que $\\frac{CD}{30} = \\frac{36}{24} = \\frac{3}{2}$, de donde $CD = 45\\text{ cm}$."
+  ],
+  "solution": "Como $AB \\parallel CD$, los ángulos alternos internos son iguales: $\\angle OAB = \\angle OCD$ y $\\angle OBA = \\angle ODC$. Además, los ángulos en $O$ son opuestos por el vértice. Por el criterio AA, $\\triangle AOB \\sim \\triangle COD$.\n\nEstablecemos la proporción entre lados correspondientes:\n$$\\frac{CD}{AB} = \\frac{OC}{AO}$$\n\nSustituimos los datos:\n$$\\frac{CD}{30} = \\frac{36}{24} = \\frac{3}{2} \\Rightarrow CD = 30 \\cdot \\frac{3}{2} = 45\\text{ cm}$$",
+  "hint": "Usa el paralelismo entre $AB$ y $CD$ para justificar que $\\triangle AOB$ y $\\triangle COD$ son semejantes y compara los segmentos sobre la barra $AC$.",
+  "check": {
+    "answer": "45",
+    "options": [
+      "18",
+      "20",
+      "42",
+      "45"
+    ]
+  }
+}

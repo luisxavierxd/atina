@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0056",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "passageId": "lectura-0056",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "En el segundo párrafo, ¿qué sentido tiene la palabra «costura» (línea 15)?",
+      "options": [
+        "Un defecto en el vestuario que distrae a los espectadores.",
+        "Una contradicción argumental que vuelve incoherente la trama.",
+        "El artificio visible que delata el carácter construido de la obra.",
+        "El vínculo emocional que une al actor con su personaje en escena."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: toma el término en su sentido literal de confección textil, aunque en la frase se aplica metafóricamente a la ficción teatral.",
+        "Incorrecta: el pasaje no habla de errores en la historia o el libreto, sino de la ruptura de la ilusión durante una pausa prolongada.",
+        "Correcta: en contraste con el «hechizo» teatral, ver «la costura de la ficción» significa percibir las uniones artificiales que revelan que la escena es una representación.",
+        "Incorrecta: invierte el sentido de la imagen, pues el pasaje señala que el actor ya dejó de creer en el personaje y el público descubre el truco."
+      ],
+      "solution": "Don Fermín advierte que, si el apuntador se demora demasiado, se rompe el «hechizo» y el público alcanza a ver «la costura de la ficción», es decir, el artificio que revela el carácter construido de la representación.",
+      "hint": "Relaciona la expresión con la frase inmediatamente anterior sobre desgarrar el «hechizo» en el segundo párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "En el tercer párrafo, ¿con qué propósito emplea el narrador la comparación «como un pasamanos discreto» (línea 26)?",
+      "options": [
+        "Para subrayar que la ayuda del apuntador debe ser mínima y sutil, suficiente apenas para devolver seguridad al intérprete.",
+        "Para sugerir que los actores dependen por completo del apuntador y carecen de autonomía sobre el escenario.",
+        "Para describir el soporte de madera que sujetaba la concha al borde del escenario.",
+        "Para señalar que el apuntador guiaba los desplazamientos físicos de los actores cuando fallaban las luces."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la imagen del pasamanos discreto ilustra que una sola sílaba funciona como un apoyo leve y casi imperceptible para que el actor recobre el equilibrio de su voz.",
+        "Incorrecta: exagera el papel del apuntador; el texto aclara que nunca se recita el parlamento entero, sino apenas un punto de apoyo para que el intérprete continúe por sí mismo.",
+        "Incorrecta: confunde una comparación figurada aplicada a la sílaba susurrada con un elemento arquitectónico de la caseta.",
+        "Incorrecta: el texto se refiere al equilibrio verbal e interpretativo, no a desplazamientos físicos ni a fallas de iluminación."
+      ],
+      "solution": "El narrador precisa que bastaba deslizar «una sola sílaba, nunca el parlamento entero» para que el intérprete recobrara el equilibrio sin parecer auxiliado; la imagen del pasamanos discreto resume ese apoyo mínimo y disimulado.",
+      "hint": "Observa qué elemento concreto de la oración se compara con el pasamanos y qué efecto busca producir en el intérprete."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "A partir del episodio de Sofía Morales en el cuarto párrafo, ¿qué se puede inferir sobre el elogio que recibió de la crítica?",
+      "options": [
+        "Se debió a que los críticos advirtieron la intervención oportuna del apuntador y valoraron el trabajo en equipo.",
+        "Atribuyó a una intención artística planeada un momento originado en un tropiezo que la actriz logró integrar en escena.",
+        "Demostró que la actriz había ensayado ese silencio durante semanas para sorprender al público en el monólogo final.",
+        "Reflejó el descontento de los especialistas con la rigidez del libreto original de la obra."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: la ayuda del apuntador pasó inadvertida, por lo que la crítica elogió la pausa como un mérito del montaje y no por el auxilio desde la concha.",
+        "Correcta: el silencio comenzó como un desconcierto que exigió soplar el verbo inicial, pero Sofía transformó el tropiezo en pesadumbre y la crítica lo celebró como una audaz decisión escénica.",
+        "Incorrecta: el narrador descubre justamente lo contrario: aquella quietud «no era dominio, sino una máscara sobre el desconcierto».",
+        "Incorrecta: el texto no menciona ninguna inconformidad de la crítica con el libreto de la obra."
+      ],
+      "solution": "Aunque el silencio surgió de un momento de desconcierto rescatado por el apuntador, Sofía incorporó el tropiezo como pesadumbre y la crítica celebró la pausa como el hallazgo más audaz del montaje, interpretándola como un acierto deliberado.",
+      "hint": "Contrasta lo que el narrador percibió realmente en el escenario con la forma en que la crítica juzgó ese mismo instante."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 19–21: «Con el tiempo descubrí que una pausa buscada tiene peso propio: los talones permanecen firmes y el aire se contiene con serenidad»",
+        "Líneas 29–31: «Sus botas no se movieron ni un milímetro y su respiración conservó una calma engañosa; todas las señales apuntaban a un silencio intencional.»",
+        "Líneas 33–34: «Justo cuando iba a soltar los dedos del libreto, advertí el leve roce de su chal temblando contra la muñeca.»",
+        "Líneas 36–38: «Sofía lo recogió sin sobresalto, convirtió el tropiezo en pesadumbre y la crítica celebró la pausa como el hallazgo más audaz del montaje.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: expone las características generales de una pausa planeada en el tercer párrafo, pero no se refiere al episodio de Sofía Morales ni a la crítica.",
+        "Incorrecta: explica por qué el narrador dudó al principio si debía intervenir, sin abordar cómo interpretó la crítica el resultado.",
+        "Incorrecta: detalla el indicio físico que delató el nerviosismo de la actriz, pero no menciona la reacción posterior de la crítica.",
+        "Correcta: vincula directamente el tropiezo convertido en emoción por Sofía con el elogio de la crítica, que tomó esa pausa como el mayor hallazgo del montaje."
+      ],
+      "solution": "La cuarta cita muestra de manera explícita que Sofía transformó un «tropiezo» en pesadumbre y que, a partir de ello, la crítica celebró la pausa como «el hallazgo más audaz del montaje».",
+      "hint": "Busca en el cuarto párrafo la oración que conecta la reacción de la actriz tras recibir el verbo con el juicio de la crítica.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "En el último párrafo, ¿por qué al narrador le resulta «extrañamente plano» (línea 41) ver una obra desde la luneta?",
+      "options": [
+        "Porque los altavoces modernos redujeron la potencia natural de las voces en el Teatro Alondra.",
+        "Porque desde los asientos del público se pierde de vista la tensión oculta y la fragilidad que sostienen la representación.",
+        "Porque la distancia respecto al escenario le impedía distinguir el vestuario y los movimientos de los actores.",
+        "Porque consideraba que las nuevas generaciones de intérpretes ya no necesitaban apoyo para memorizar sus líneas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el pasaje menciona los altavoces solo como motivo de la clausura de la concha, nunca como una falla acústica.",
+        "Correcta: inmediatamente después de los dos puntos, el narrador explica que el público aplaude solo el brillo visible sin advertir cuán frágil es la verdad teatral ni la complicidad silenciosa que la sostiene.",
+        "Incorrecta: ocurre lo contrario; desde la luneta sí se percibe el «brillo visible de los gestos», mientras que desde la concha la vista estaba restringida.",
+        "Incorrecta: el narrador afirma que todavía hoy percibe esos «breves abismos» donde el arte depende de una complicidad silenciosa."
+      ],
+      "solution": "Tras afirmar que ver la obra de frente le pareció «extrañamente plano», el narrador explica que el público solo celebra el brillo visible de los gestos, ajeno a la fragilidad y a la tensión oculta que mantienen en pie la representación.",
+      "hint": "Lee la explicación que aparece inmediatamente después de los dos puntos en el último párrafo."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $a = \\frac{\\sqrt{5} + \\sqrt{3}}{\\sqrt{5} - \\sqrt{3}}$ y $b = \\frac{\\sqrt{5} - \\sqrt{3}}{\\sqrt{5} + \\sqrt{3}}$, ¿cuál es el valor de $a^2 + b^2$?",
+  "options": [
+    "$14$",
+    "$62$",
+    "$64$",
+    "$66$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Al sumar $a + b = \\frac{(\\sqrt{5}+\\sqrt{3})^2 + (\\sqrt{5}-\\sqrt{3})^2}{5-3}$, se omite el factor $2$ en el numerador y se obtiene $a + b = 4$, lo que lleva a $4^2 - 2 = 14$.",
+    "Correcta. Al racionalizar, $a = 4 + \\sqrt{15}$ y $b = 4 - \\sqrt{15}$, de modo que $a + b = 8$ y $ab = 1$; así, $a^2 + b^2 = (a+b)^2 - 2ab = 64 - 2 = 62$.",
+    "Incorrecta. Resulta de calcular $(a + b)^2 = 8^2 = 64$ y olvidar restar $2ab$.",
+    "Incorrecta. Resulta de sumar $2ab$ en lugar de restarlo al aplicar la identidad: $(a+b)^2 + 2ab = 64 + 2 = 66$."
+  ],
+  "solution": "Racionalizamos $a$ multiplicando numerador y denominador por el conjugado $\\sqrt{5} + \\sqrt{3}$:\n\n$$a = \\frac{(\\sqrt{5} + \\sqrt{3})^2}{(\\sqrt{5})^2 - (\\sqrt{3})^2} = \\frac{5 + 2\\sqrt{15} + 3}{5 - 3} = \\frac{8 + 2\\sqrt{15}}{2} = 4 + \\sqrt{15}.$$\n\nDe manera análoga, $b = 4 - \\sqrt{15}$. Entonces:\n\n$$a + b = (4 + \\sqrt{15}) + (4 - \\sqrt{15}) = 8, \\qquad ab = \\frac{\\sqrt{5}+\\sqrt{3}}{\\sqrt{5}-\\sqrt{3}} \\cdot \\frac{\\sqrt{5}-\\sqrt{3}}{\\sqrt{5}+\\sqrt{3}} = 1.$$\n\nUsamos la identidad $a^2 + b^2 = (a + b)^2 - 2ab$:\n\n$$a^2 + b^2 = 8^2 - 2(1) = 64 - 2 = 62.$$",
+  "hint": "Racionaliza $a$ y $b$, observa que $ab = 1$ y utiliza la identidad $a^2 + b^2 = (a + b)^2 - 2ab$.",
+  "check": {
+    "answer": "62",
+    "options": [
+      "14",
+      "62",
+      "64",
+      "66"
+    ]
+  }
+}

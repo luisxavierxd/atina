@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, la gráfica de la función lineal $f(x) = 11 + 8x$ es una recta. ¿Cuál es el valor de su pendiente?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Una función lineal tiene la forma $f(x) = mx + b$, donde $m$ es la pendiente de la recta y $b$ es la ordenada al origen.\n\nReordenando los términos de la función dada:\n\n$$f(x) = 8x + 11$$\n\nAl comparar con $f(x) = mx + b$, identificamos que la pendiente es $m = 8$.",
+  "hint": "Recuerda que en una función lineal la pendiente es el coeficiente que multiplica a la variable $x$, sin importar el orden en que estén escritos los términos.",
+  "check": {
+    "answer": "8"
+  }
+}

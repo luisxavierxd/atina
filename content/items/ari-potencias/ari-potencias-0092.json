@@ -1,0 +1,45 @@
+{
+  "id": "ari-potencias-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿A qué expresión equivale $p^5 \\cdot p^3$?",
+  "options": [
+    "$p^8$",
+    "$p^2$",
+    "$p^{15}$",
+    "$2p^8$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al multiplicar potencias con la misma base se conserva la base y se suman los exponentes: $p^{5+3} = p^8$.",
+    "Incorrecta. Resulta de restar los exponentes ($5 - 3 = 2$), regla que corresponde a la división de potencias y no a la multiplicación.",
+    "Incorrecta. Resulta de multiplicar los exponentes ($5 \\times 3 = 15$), regla que corresponde a una potencia elevada a otra potencia.",
+    "Incorrecta. Se suman correctamente los exponentes, pero se agrega erróneamente un factor $2$ como si se estuvieran sumando dos términos semejantes."
+  ],
+  "solution": "Por la ley de los exponentes para el producto de potencias con la misma base ($a^m \\cdot a^n = a^{m+n}$):\n\n$$p^5 \\cdot p^3 = p^{5+3} = p^8.$$",
+  "hint": "Cuando multiplicas potencias que tienen la misma base, conserva la base y suma sus exponentes.",
+  "check": {
+    "answer": "p**8",
+    "options": [
+      "p**8",
+      "p**2",
+      "p**15",
+      "2*p**8"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'p' en 'p**8'"
+  ]
+}

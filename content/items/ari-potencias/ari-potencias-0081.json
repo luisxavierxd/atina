@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $11^2$?",
+  "answer": "121",
+  "accept": [],
+  "solution": "Elevar un número al cuadrado significa multiplicarlo por sí mismo:\n\n$$11^2 = 11 \\times 11 = 121$$",
+  "hint": "Recuerda que el exponente $2$ indica que debes multiplicar la base por sí misma.",
+  "check": {
+    "answer": "121"
+  }
+}

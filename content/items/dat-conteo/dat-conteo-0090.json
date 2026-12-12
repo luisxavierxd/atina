@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0090",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una cafetería de San Luis Potosí se ofrece una promoción de desayuno con dos modalidades: un paquete dulce (que combina $1$ de $4$ tipos de pan con $1$ de $3$ bebidas calientes) o un paquete salado (que combina $1$ de $5$ tipos de chilaquiles con $1$ de $2$ aguas frescas). ¿Cuántos desayunos diferentes ofrece la promoción?",
+  "options": [
+    "$14$",
+    "$22$",
+    "$45$",
+    "$120$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al sumar directamente todas las opciones ($4 + 3 + 5 + 2 = 14$) sin aplicar el principio multiplicativo dentro de cada paquete.",
+    "Correcta: hay $4 \\times 3 = 12$ paquetes dulces y $5 \\times 2 = 10$ paquetes salados; como son modalidades excluyentes, en total hay $12 + 10 = 22$ desayunos distintos.",
+    "Incorrecta: se obtiene al sumar comidas ($4 + 5 = 9$) y bebidas ($3 + 2 = 5$) y multiplicar ($9 \\times 5 = 45$), mezclando productos de paquetes distintos.",
+    "Incorrecta: se obtiene al multiplicar los resultados de ambas modalidades ($12 \\times 10 = 120$) en lugar de sumarlos."
+  ],
+  "solution": "Calculamos primero cuántos desayunos hay en cada modalidad usando el principio multiplicativo:\n\n- Paquete dulce: $4 \\times 3 = 12$ combinaciones.\n- Paquete salado: $5 \\times 2 = 10$ combinaciones.\n\nComo un cliente elige el paquete dulce **o** el paquete salado (son casos mutuamente excluyentes), aplicamos el principio aditivo:\n$$12 + 10 = 22$$",
+  "hint": "Calcula por separado las combinaciones del paquete dulce y las del paquete salado; luego decide si debes sumar o multiplicar ambos resultados.",
+  "check": {
+    "answer": "22",
+    "options": [
+      "14",
+      "22",
+      "45",
+      "120"
+    ]
+  }
+}

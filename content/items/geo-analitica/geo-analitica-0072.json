@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, los extremos de un segmento son los puntos $P(3, 4)$ y $Q(7, 12)$. ¿Cuál es la coordenada $y$ de su punto medio?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: resulta de restar las coordenadas $y$ y dividir entre $2$, es decir, $\\frac{12 - 4}{2} = 4$.",
+    "Incorrecto: $5$ es la coordenada $x$ del punto medio, $\\frac{3 + 7}{2} = 5$, pero se pide la coordenada $y$.",
+    "Correcto: la coordenada $y$ del punto medio es el promedio de las ordenadas, $\\frac{4 + 12}{2} = 8$.",
+    "Incorrecto: corresponde a sumar las ordenadas $4 + 12 = 16$ sin dividir entre $2$."
+  ],
+  "solution": "La coordenada $y$ del punto medio entre $P(x_1, y_1)$ y $Q(x_2, y_2)$ se obtiene con la fórmula:\n$$y_M = \\frac{y_1 + y_2}{2}$$\n\nSustituyendo $y_1 = 4$ y $y_2 = 12$:\n$$y_M = \\frac{4 + 12}{2} = \\frac{16}{2} = 8$$",
+  "hint": "Para hallar la coordenada $y$ del punto medio, calcula el promedio de las coordenadas $y$ de ambos extremos.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "16"
+    ]
+  }
+}

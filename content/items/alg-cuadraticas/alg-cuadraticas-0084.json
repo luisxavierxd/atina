@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $x = 3$ es una solución de la ecuación $x^2 + 4x - c = 0$, ¿cuál es el valor de $c$?",
+  "answer": "21",
+  "accept": [],
+  "solution": "Como $x = 3$ satisface la ecuación, se sustituye este valor en lugar de $x$:\n\n$(3)^2 + 4(3) - c = 0$\n\n$9 + 12 - c = 0$\n\n$21 - c = 0$\n\nAl despejar $c$ se obtiene $c = 21$.",
+  "hint": "Sustituye $x = 3$ directamente en la ecuación y despeja la constante $c$.",
+  "check": {
+    "answer": "21"
+  }
+}

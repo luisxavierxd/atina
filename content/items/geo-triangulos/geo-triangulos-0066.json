@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un artesano fabrica un espejo en forma de rombo cuyas diagonales miden $16\\text{ cm}$ y $30\\text{ cm}$. Si desea colocar una moldura alrededor de todo el borde del espejo, ¿cuántos centímetros de moldura necesita?",
+  "options": [
+    "$17\\text{ cm}$",
+    "$46\\text{ cm}$",
+    "$68\\text{ cm}$",
+    "$136\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde a la longitud de un solo lado del rombo, olvidando multiplicar por $4$ para hallar el perímetro.",
+    "Incorrecta: proviene de sumar directamente las medidas de las dos diagonales ($16 + 30 = 46$).",
+    "Correcta: las diagonales se cortan perpendicularmente por la mitad en segmentos de $8\\text{ cm}$ y $15\\text{ cm}$; cada lado mide $\\sqrt{8^2 + 15^2} = 17\\text{ cm}$, y el perímetro es $4 \\times 17 = 68\\text{ cm}$.",
+    "Incorrecta: se obtiene al aplicar el teorema de Pitágoras con las diagonales completas sin dividirlas entre $2$ ($\\sqrt{16^2 + 30^2} = 34$) y multiplicar por $4$."
+  ],
+  "solution": "1. Las diagonales de un rombo son perpendiculares y se bisecan mutuamente, dividiendo el rombo en cuatro triángulos rectángulos iguales cuyos catetos miden la mitad de cada diagonal:\n$$a = \\frac{16}{2} = 8\\text{ cm}, \\qquad b = \\frac{30}{2} = 15\\text{ cm}$$\n\n2. Aplicamos el teorema de Pitágoras para calcular la longitud $L$ de cada lado del rombo:\n$$L = \\sqrt{8^2 + 15^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17\\text{ cm}$$\n\n3. Como el rombo tiene $4$ lados iguales, la longitud total de la moldura es su perímetro:\n$$P = 4 \\times 17\\text{ cm} = 68\\text{ cm}$$",
+  "hint": "Las diagonales de un rombo se cruzan en ángulo recto justo a la mitad, formando cuatro triángulos rectángulos idénticos.",
+  "check": {
+    "answer": "68",
+    "options": [
+      "17",
+      "46",
+      "68",
+      "136"
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0058",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "passageId": "lectura-0058",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál es el propósito principal del texto?",
+      "options": [
+        "Demostrar que los talleres artesanales ofrecían mejores ingresos y mayor libertad laboral que las fábricas mecanizadas.",
+        "Analizar los contratos de aprendizaje como pactos recíprocos, exponiendo tanto sus garantías como sus límites y su declive.",
+        "Denunciar la explotación cotidiana que padecían los jóvenes aprendices en los distintos gremios de Villa de Encinar.",
+        "Comparar la dificultad técnica y el prestigio social de varios oficios artesanales entre finales del siglo XVIII y el XIX."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto no compara los ingresos ni la libertad laboral entre talleres artesanales y fábricas mecanizadas.",
+        "Correcta: resume fielmente la tesis presentada en el primer párrafo y el recorrido del artículo por las garantías, las barreras de ascenso y las causas económicas de la desaparición del sistema.",
+        "Incorrecta: contradice el enfoque central, pues el autor señala explícitamente que reducir el aprendizaje a abuso simplifica en exceso una institución compleja.",
+        "Incorrecta: menciona un aspecto secundario del segundo párrafo que no abarca la argumentación completa del texto."
+      ],
+      "solution": "El texto parte de cuestionar la imagen simplista del aprendizaje como puro sometimiento y examina, a partir del estudio de Aldana, sus obligaciones mutuas, sus límites económicos y las razones productivas de su declive.",
+      "hint": "Revisa la idea central que se plantea al cierre del primer párrafo y observa cómo se desarrolla en los párrafos siguientes."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En el segundo párrafo, la palabra «respaldo» (línea 18) significa más precisamente",
+      "options": [
+        "apoyo material inicial.",
+        "autorización del gremio.",
+        "garantía de empleo fijo.",
+        "compensación por despido."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el juego básico de herramientas entregado al concluir el plazo servía como base o apoyo material para comenzar a trabajar.",
+        "Incorrecta: confunde la entrega de herramientas por parte del taller con la carta de examen que expedía el gremio.",
+        "Incorrecta: el texto no afirma que esas herramientas aseguraran un puesto estable; de hecho, luego señala las dificultades económicas de los egresados.",
+        "Incorrecta: las herramientas se entregaban al terminar normalmente el periodo acordado, no como indemnización por un despido."
+      ],
+      "solution": "En la oración se indica que el taller entregaba un juego básico de herramientas al concluir el plazo «como respaldo para la vida laboral», es decir, como un apoyo material para iniciar el trabajo.",
+      "hint": "Observa qué objeto entregaba el taller al finalizar el contrato y con qué finalidad se lo daba al joven."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "Según los datos del estudio de Sofía Aldana, ¿qué afirmación es correcta sobre los contratos de Villa de Encinar?",
+      "options": [
+        "Todos los maestros se comprometían por escrito a entregar herramientas al concluir el aprendizaje.",
+        "Más de cuatro quintas partes de los aprendices abandonaban el taller antes de terminar por falta de destreza.",
+        "El 18 % de los contratos fue rescindido por el veedor tras comprobarse casos de maltrato o descuido.",
+        "Más de dos tercios garantizaban sustento, vivienda y ropa, mientras que casi una cuarta parte preveía multas por asignar tareas domésticas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: solo el 34 % de los contratos incluía la entrega de un juego básico de herramientas, no la totalidad.",
+        "Incorrecta: confunde a los egresados que terminaron su formación y siguieron como oficiales asalariados con desertores, y contradice el texto respecto a la falta de destreza.",
+        "Incorrecta: atribuye erróneamente el 18 % a rescisiones del veedor, cuando esa cifra corresponde a los egresados que obtuvieron la carta de examen.",
+        "Correcta: el texto precisa que el 68 % (más de dos tercios) garantizaba alimentación, techo y ropa, y que el 24 % (casi una cuarta parte) contemplaba multas si el maestro desviaba al joven hacia mandados o faenas domésticas."
+      ],
+      "solution": "Los párrafos segundo y tercero indican que el 68 % de los acuerdos aseguraba alimentación, techo y dos mudas de ropa al año, y que el 24 % incluía multas por ocupar al aprendiz en mandados o faenas domésticas.",
+      "hint": "Compara cuidadosamente qué porcentaje corresponde a cada cláusula o resultado en los párrafos segundo, tercero y cuarto."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "Con base en el texto, ¿qué se puede inferir sobre la transformación del trabajo en los talleres después de 1850?",
+      "options": [
+        "La expansión de las escuelas públicas sustituyó con éxito la enseñanza práctica que antes ofrecían los maestros.",
+        "La preparación de los trabajadores se volvió mucho más rápida, pero abarcaba una parte más reducida del proceso productivo.",
+        "Los dueños de talleres mecanizados mantuvieron el sustento de los jóvenes para conservar su prestigio ante las familias.",
+        "La desaparición de las normas gremiales permitió que la mayoría de los operarios abriera su propio negocio en pocos años."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto menciona las escuelas públicas como una explicación habitual que los registros regionales matizan frente a una causa más práctica, y no afirma que sustituyeran con éxito el taller.",
+        "Correcta: al fragmentarse la producción en tareas repetitivas y bastar semanas para adiestrar a un operario en una sola fase, la capacitación se acortó notablemente pero dejó de abarcar el oficio completo.",
+        "Incorrecta: contradice el último párrafo, donde se explica que sostener y formar a un aprendiz durante años dejó de ser rentable para los talleres mecanizados.",
+        "Incorrecta: el texto señala que desaparecieron rigideces gremiales, pero no sugiere que los operarios lograran abrir sus propios negocios."
+      ],
+      "solution": "El pasaje explica que la mecanización dividió la producción en tareas repetitivas y permitió adiestrar en semanas a un operario en una sola fase, de lo cual se infiere una capacitación más breve y parcial que el aprendizaje integral anterior.",
+      "hint": "Fíjate en cómo cambiaron la organización del trabajo y el tiempo necesario para capacitar a un trabajador con la llegada de los talleres mecanizados."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 29–30: «Concluir los años pactados pocas veces aseguraba la independencia económica.»",
+        "Líneas 38–39: «El declive de estos contratos tras 1850 suele atribuirse a las escuelas públicas o a leyes contra el trabajo infantil.»",
+        "Líneas 42–43: «Bastaban semanas para adiestrar a un operario en una fase; sostener y formar durante años a un aprendiz dejó de ser rentable.»",
+        "Líneas 43–45: «Con el fin de aquellos tratos desaparecieron varias rigideces gremiales, pero también una red local de formación compartida.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: se refiere a la dificultad de los egresados del sistema tradicional para independizarse, no al cambio productivo posterior a 1850.",
+        "Incorrecta: expone las causas que suelen atribuirse al declive de los contratos, pero no describe cómo se transformó la capacitación en los talleres.",
+        "Correcta: demuestra directamente que la capacitación pasó a tomar solo semanas y se concentró en una sola fase, a diferencia de la formación prolongada del aprendiz.",
+        "Incorrecta: resume el balance institucional del fin de los contratos, sin aportar evidencia sobre la duración ni el alcance técnico del entrenamiento laboral."
+      ],
+      "solution": "La cita «Bastaban semanas para adiestrar a un operario en una fase; sostener y formar durante años a un aprendiz dejó de ser rentable» sustenta de manera directa que la capacitación se volvió más rápida y limitada a una sola etapa.",
+      "hint": "Busca en el último párrafo la oración que contrasta el tiempo y el alcance de la capacitación del operario con los del antiguo aprendiz.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

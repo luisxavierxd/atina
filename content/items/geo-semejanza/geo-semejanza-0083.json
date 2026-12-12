@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de carpintería se corta un soporte de madera con forma de triángulo rectángulo cuya hipotenusa mide $14\\text{ cm}$. Si uno de sus ángulos agudos mide $60^\\circ$, ¿cuántos centímetros mide el cateto adyacente a ese ángulo?",
+  "answer": "7",
+  "accept": [],
+  "solution": "La razón trigonométrica que relaciona el cateto adyacente $x$ con la hipotenusa es el coseno:\n$$\\cos 60^\\circ = \\frac{x}{14}$$\n\nComo $\\cos 60^\\circ = \\frac{1}{2}$, sustituimos y despejamos $x$:\n$$\\frac{1}{2} = \\frac{x}{14} \\implies x = 14 \\cdot \\frac{1}{2} = 7$$\n\nEl cateto adyacente mide $7\\text{ cm}$.",
+  "hint": "Usa el coseno de $60^\\circ$ para relacionar el cateto adyacente con la hipotenusa.",
+  "check": {
+    "answer": "7"
+  }
+}

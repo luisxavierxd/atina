@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un mosaico de talavera tiene forma de paralelogramo con una base de $9\\text{ cm}$ y una altura de $4\\text{ cm}$. ¿Cuál es el área del mosaico, en centímetros cuadrados?",
+  "options": [
+    "$13$",
+    "$18$",
+    "$26$",
+    "$36$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de sumar la base y la altura ($9 + 4 = 13$) en lugar de multiplicarlas.",
+    "Incorrecta. Proviene de calcular $\\frac{9 \\times 4}{2} = 18$, aplicando la fórmula del área de un triángulo en vez de la de un paralelogramo.",
+    "Incorrecta. Resulta de calcular $2(9 + 4) = 26$, como si se pidiera el perímetro de un rectángulo con esas medidas.",
+    "Correcta. El área de un paralelogramo se obtiene multiplicando su base por su altura: $9 \\times 4 = 36\\text{ cm}^2$."
+  ],
+  "solution": "La fórmula para el área de un paralelogramo es $A = b \\times h$. Sustituyendo $b = 9\\text{ cm}$ y $h = 4\\text{ cm}$:\n\n$$A = 9 \\times 4 = 36\\text{ cm}^2$$",
+  "hint": "El área de un paralelogramo se calcula de la misma forma que la de un rectángulo a partir de su base y su altura.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "13",
+      "18",
+      "26",
+      "36"
+    ]
+  }
+}

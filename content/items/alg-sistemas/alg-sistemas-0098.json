@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una lancha navega por un río y recorre $45$ kilómetros a favor de la corriente en $1$ hora y $15$ minutos. Al regresar en contra de la corriente, recorre $21$ kilómetros en $1$ hora y $45$ minutos. Si tanto la velocidad de la lancha en agua tranquila como la velocidad de la corriente permanecen constantes, ¿cuál es la velocidad de la lancha en agua tranquila, en kilómetros por hora?",
+  "options": [
+    "$12$",
+    "$22$",
+    "$24$",
+    "$33$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este valor corresponde a la velocidad de la corriente ($c = 12\\text{ km/h}$) o a la velocidad efectiva en contra de la corriente, no a la velocidad de la lancha en agua tranquila.",
+    "Incorrecta. Este resultado surge de dividir la distancia total entre el tiempo total ($\\frac{45 + 21}{1.25 + 1.75} = \\frac{66}{3} = 22$), lo cual da la rapidez promedio del recorrido completo, pero no la velocidad en agua tranquila porque los trayectos duran tiempos distintos.",
+    "Correcta. Las velocidades efectivas son $v + c = \\frac{45}{5/4} = 36$ y $v - c = \\frac{21}{7/4} = 12$; al sumar las ecuaciones se obtiene $2v = 48$, así que $v = 24$.",
+    "Incorrecta. Este error proviene de promediar directamente las dos distancias ($\\frac{45 + 21}{2} = 33$) sin dividir primero cada una entre su tiempo correspondiente."
+  ],
+  "solution": "Convertimos los tiempos a horas en forma de fracción:\n\n- $1$ hora y $15$ minutos $= 1 + \\frac{15}{60} = \\frac{5}{4}$ horas.\n- $1$ hora y $45$ minutos $= 1 + \\frac{45}{60} = \\frac{7}{4}$ horas.\n\nSea $v$ la velocidad de la lancha en agua tranquila y $c$ la velocidad de la corriente (en $\\text{km/h}$). Usando $\\text{velocidad} = \\frac{\\text{distancia}}{\\text{tiempo}}$:\n\n- A favor de la corriente: $v + c = \\frac{45}{5/4} = 45 \\cdot \\frac{4}{5} = 36$\n- En contra de la corriente: $v - c = \\frac{21}{7/4} = 21 \\cdot \\frac{4}{7} = 12$\n\nSumamos ambas ecuaciones para eliminar $c$:\n\n$(v + c) + (v - c) = 36 + 12$\n\n$2v = 48 \\implies v = 24$\n\nPor lo tanto, la velocidad de la lancha en agua tranquila es $24$ kilómetros por hora.",
+  "hint": "Convierte cada tiempo a horas como fracción para obtener las velocidades a favor ($v + c$) y en contra ($v - c$) de la corriente.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "12",
+      "22",
+      "24",
+      "33"
+    ]
+  }
+}

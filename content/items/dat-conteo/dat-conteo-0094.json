@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un diseñador en Tuxtla Gutiérrez pintará un logotipo cuadrado dividido en $4$ cuadrantes iguales (dos arriba y dos abajo) usando una paleta de $4$ colores distintos. Se pueden repetir colores, pero dos cuadrantes que compartan un lado no pueden tener el mismo color (los que solo se tocan en el centro sí pueden repetir color). ¿De cuántas maneras diferentes puede pintar el logotipo?",
+  "options": [
+    "$24$",
+    "$48$",
+    "$72$",
+    "$84$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a $4! = 24$, es decir, se asumió que los $4$ cuadrantes debían tener colores todos distintos.",
+    "Incorrecta: cuenta solo el caso en que dos cuadrantes opuestos diagonalmente tienen colores distintos ($4 \\times 3 \\times 2 \\times 2 = 48$), omitiendo el caso en que tienen el mismo color.",
+    "Incorrecta: se obtiene al multiplicar $4 \\times 3 \\times 3 \\times 2 = 72$, suponiendo erróneamente que para el último cuadrante siempre quedan solo $2$ colores disponibles, sin considerar que sus dos vecinos pueden compartir color.",
+    "Correcta: si los cuadrantes superior derecho e inferior izquierdo tienen el mismo color hay $4 \\times 3 \\times 3 = 36$ formas, y si tienen colores distintos hay $4 \\times 3 \\times 2 \\times 2 = 48$ formas; en total son $36 + 48 = 84$ maneras."
+  ],
+  "solution": "Llamemos $A$ y $D$ a los cuadrantes superior izquierdo e inferior derecho, y $B$ y $C$ a los cuadrantes superior derecho e inferior izquierdo (que son opuestos diagonalmente). Tanto $A$ como $D$ comparten lado con $B$ y con $C$.\n\nSeparamos en dos casos según si $B$ y $C$ tienen el mismo color o colores distintos:\n\n- **Caso 1 ($B$ y $C$ tienen el mismo color):**\n  - Hay $4$ opciones para el color común de $B$ y $C$.\n  - Para $A$ quedan $3$ opciones (distinto del color de $B$ y $C$).\n  - Para $D$ también quedan $3$ opciones.\n  - Subtotal: $4 \\times 3 \\times 3 = 36$.\n\n- **Caso 2 ($B$ y $C$ tienen colores distintos):**\n  - Hay $4$ opciones para $B$ y $3$ opciones para $C$ ($4 \\times 3 = 12$ pares).\n  - Como $B$ y $C$ son de colores diferentes, para $A$ quedan $2$ opciones y para $D$ también quedan $2$ opciones.\n  - Subtotal: $4 \\times 3 \\times 2 \\times 2 = 48$.\n\nSumando ambos casos excluyentes:\n$$36 + 48 = 84$$",
+  "hint": "Fíjate en dos cuadrantes opuestos diagonalmente: el número de colores disponibles para los otros dos cuadrantes cambia según si esa pareja diagonal tiene el mismo color o colores distintos.",
+  "check": {
+    "answer": "84",
+    "options": [
+      "24",
+      "48",
+      "72",
+      "84"
+    ]
+  }
+}

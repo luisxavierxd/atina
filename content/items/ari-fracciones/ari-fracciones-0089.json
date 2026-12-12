@@ -1,0 +1,25 @@
+{
+  "id": "ari-fracciones-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $a = 0.3\\overline{6}$ (es decir, $0.3666\\dots$) y $b = 0.\\overline{63}$ (es decir, $0.6363\\dots$), ¿cuál es el valor exacto del producto $a \\times b$?",
+  "answer": "7/30",
+  "accept": [],
+  "solution": "Convertimos cada número decimal periódico a su fracción exacta.\n\nPara $a = 0.3666\\dots$:\n$$10a = 3.666\\dots$$\n$$100a = 36.666\\dots$$\nRestando ambas igualdades:\n$$90a = 33 \\implies a = \\frac{33}{90} = \\frac{11}{30}$$\n\nPara $b = 0.6363\\dots$:\n$$100b = 63.6363\\dots$$\nRestando $b$:\n$$99b = 63 \\implies b = \\frac{63}{99} = \\frac{7}{11}$$\n\nMultiplicamos las dos fracciones:\n\n$$a \\times b = \\frac{11}{30} \\times \\frac{7}{11} = \\frac{7}{30}$$",
+  "hint": "Convierte primero $a$ y $b$ en fracciones exactas usando múltiplos de $10$ y $100$ para eliminar la parte periódica, y después multiplícalas.",
+  "check": {
+    "answer": "Rational(7,30)"
+  }
+}

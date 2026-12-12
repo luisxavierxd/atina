@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n$$u = 3v$$\n$$u + v = 24$$\n¿Cuál es el valor de $v$?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$18$",
+    "$20$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al sustituir $u = 3v$ en la segunda ecuación se obtiene $3v + v = 24$, es decir, $4v = 24$, de donde $v = 6$.",
+    "Incorrecta. Este valor resulta de dividir $24$ entre $3$, olvidando sumar el término $v$ en la ecuación $3v + v = 24$.",
+    "Incorrecta. Este es el valor de $u = 3(6) = 18$, no el de $v$.",
+    "Incorrecta. Este error surge al restar $4$ a $24$ en lugar de dividir $24$ entre $4$ al resolver $4v = 24$."
+  ],
+  "solution": "Como la primera ecuación ya tiene despejada $u$, sustituimos $u = 3v$ en la segunda ecuación:\n$$3v + v = 24$$\n$$4v = 24$$\n$$v = \\frac{24}{4} = 6$$\n\nComprobación: $u = 3(6) = 18$ y $18 + 6 = 24$. El valor de $v$ es $6$.",
+  "hint": "Reemplaza $u$ por $3v$ en la segunda ecuación y agrupa los términos con $v$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "8",
+      "18",
+      "20"
+    ]
+  }
+}

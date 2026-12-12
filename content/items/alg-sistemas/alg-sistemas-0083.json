@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$2x + y = 19$\n$3x - y = 16$\n\n¿Cuál es el valor de $x$?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Sumamos ambas ecuaciones término a término para eliminar la variable $y$:\n\n$(2x + 3x) + (y - y) = 19 + 16$\n\n$5x = 35$\n\nDividimos entre $5$:\n\n$x = \\frac{35}{5} = 7$\n\nComprobación: si $x = 7$, de la primera ecuación $y = 19 - 2(7) = 5$, y en la segunda $3(7) - 5 = 21 - 5 = 16$.",
+  "hint": "Observa que $y$ tiene signos opuestos en las dos ecuaciones; súmalas para eliminarla.",
+  "check": {
+    "answer": "7"
+  }
+}

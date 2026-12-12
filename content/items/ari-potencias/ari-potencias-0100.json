@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $n$ es un número entero positivo tal que $\\sqrt{n + 1} - \\sqrt{n} < \\frac{1}{10}$, ¿cuál es el menor valor posible de $n$?",
+  "options": [
+    "$24$",
+    "$25$",
+    "$50$",
+    "$100$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Para $n = 24$ se tiene $\\sqrt{25} + \\sqrt{24} = 5 + \\sqrt{24} < 10$, por lo que $\\sqrt{25} - \\sqrt{24} = \\frac{1}{5 + \\sqrt{24}} > \\frac{1}{10}$, lo cual no cumple la desigualdad.",
+    "Correcta. Al racionalizar el numerador, $\\frac{1}{\\sqrt{n+1} + \\sqrt{n}} < \\frac{1}{10}$ equivale a $\\sqrt{n+1} + \\sqrt{n} > 10$. Para $n = 24$ la suma es menor que $10$, mientras que para $n = 25$ es $\\sqrt{26} + 5 > 10$.",
+    "Incorrecta. Resulta de elevar al cuadrado $\\sqrt{n+1} + \\sqrt{n} > 10$ omitiendo el doble producto, lo que lleva a $(n + 1) + n > 100$ y al entero $n = 50$.",
+    "Incorrecta. Resulta de olvidar el factor $2$ al estimar $\\sqrt{n+1} + \\sqrt{n}$ y plantear $\\sqrt{n} \\ge 10$, obteniendo $n = 100$."
+  ],
+  "solution": "Multiplicamos y dividimos el lado izquierdo por su conjugado $\\sqrt{n + 1} + \\sqrt{n}$:\n\n$$\\sqrt{n + 1} - \\sqrt{n} = \\frac{(\\sqrt{n + 1} - \\sqrt{n})(\\sqrt{n + 1} + \\sqrt{n})}{\\sqrt{n + 1} + \\sqrt{n}} = \\frac{(n + 1) - n}{\\sqrt{n + 1} + \\sqrt{n}} = \\frac{1}{\\sqrt{n + 1} + \\sqrt{n}}.$$\n\nLa desigualdad se convierte en:\n\n$$\\frac{1}{\\sqrt{n + 1} + \\sqrt{n}} < \\frac{1}{10}.$$\n\nComo ambos denominadores son positivos, esto equivale a:\n\n$$\\sqrt{n + 1} + \\sqrt{n} > 10.$$\n\nEvaluamos alrededor de $\\sqrt{n} = 5$ (es decir, $n = 25$):\n\n- Si $n = 24$: $\\sqrt{25} + \\sqrt{24} = 5 + \\sqrt{24} < 5 + 5 = 10$ (no cumple).\n- Si $n = 25$: $\\sqrt{26} + \\sqrt{25} = \\sqrt{26} + 5 > 5 + 5 = 10$ (sí cumple).\n\nComo $\\sqrt{n + 1} + \\sqrt{n}$ crece al aumentar $n$, el menor entero positivo que satisface la desigualdad es $n = 25$.",
+  "hint": "Multiplica y divide $\\sqrt{n + 1} - \\sqrt{n}$ por su conjugado $\\sqrt{n + 1} + \\sqrt{n}$ para transformar la desigualdad.",
+  "check": {
+    "answer": "25",
+    "options": [
+      "24",
+      "25",
+      "50",
+      "100"
+    ]
+  }
+}

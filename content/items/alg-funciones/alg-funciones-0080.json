@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La gráfica de la función cuadrática $f(x) = x^2 - 5x + c$ corta al eje $x$ en dos puntos distintos $A$ y $B$, y tiene su vértice en $V$. Si el área del triángulo $AVB$ es igual a $8$ unidades cuadradas, ¿cuál es el valor de $c$?",
+  "options": [
+    "$-\\frac{9}{4}$",
+    "$\\frac{9}{4}$",
+    "$\\frac{17}{4}$",
+    "$\\frac{41}{4}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Proviene de un error de signo al despejar $c$ en $\\frac{25}{4} - c = 4$, calculando $4 - \\frac{25}{4} = -\\frac{9}{4}$.",
+    "Correcta. Al completar el cuadrado, si $h = \\frac{25}{4} - c > 0$, la base es $2\\sqrt{h}$ y la altura es $h$, así que $h^{3/2} = 8$, de donde $h = 4$ y $c = \\frac{25}{4} - 4 = \\frac{9}{4}$.",
+    "Incorrecta. Resulta de resolver mal $h^{3/2} = 8$ tomando $h = \\sqrt[3]{8} = 2$ sin elevar al cuadrado, obteniendo $c = \\frac{25}{4} - 2 = \\frac{17}{4}$.",
+    "Incorrecta. Se obtiene al plantear $c - \\frac{25}{4} = 4$ (sumando $4$ en lugar de restar), lo que daría una parábola que ni siquiera corta al eje $x$."
+  ],
+  "solution": "Completamos el cuadrado en $f(x) = x^2 - 5x + c$:\n\n$$f(x) = \\left(x - \\frac{5}{2}\\right)^2 - \\frac{25}{4} + c$$\n\nComo la parábola abre hacia arriba y corta al eje $x$ en dos puntos distintos, su vértice está debajo del eje $x$. Sea $h = \\frac{25}{4} - c > 0$. Entonces:\n\n- El vértice es $V\\left(\\frac{5}{2}, -h\\right)$, por lo que la altura del triángulo $AVB$ respecto a la base $AB$ (sobre el eje $x$) es $h$.\n- Las intersecciones con el eje $x$ satisfacen $\\left(x - \\frac{5}{2}\\right)^2 = h$, es decir, $x = \\frac{5}{2} \\pm \\sqrt{h}$. Por tanto, la longitud de la base es:\n$$AB = \\left(\\frac{5}{2} + \\sqrt{h}\\right) - \\left(\\frac{5}{2} - \\sqrt{h}\\right) = 2\\sqrt{h}$$\n\nIgualamos el área del triángulo a $8$:\n\n$$\\frac{1}{2} \\cdot (2\\sqrt{h}) \\cdot h = 8 \\implies h\\sqrt{h} = 8 \\implies (\\sqrt{h})^3 = 2^3$$\n\nDe aquí resulta $\\sqrt{h} = 2$, por lo que $h = 4$. Finalmente despejamos $c$:\n\n$$\\frac{25}{4} - c = 4 \\implies c = \\frac{25}{4} - \\frac{16}{4} = \\frac{9}{4}$$",
+  "hint": "Completa el cuadrado para expresar tanto la altura del triángulo (distancia del vértice al eje $x$) como la distancia entre las dos raíces en términos de una sola cantidad $h = \\frac{25}{4} - c$.",
+  "check": {
+    "answer": "Rational(9,4)",
+    "options": [
+      "Rational(-9,4)",
+      "Rational(9,4)",
+      "Rational(17,4)",
+      "Rational(41,4)"
+    ]
+  }
+}

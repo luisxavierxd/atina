@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una biblioteca escolar, la razón entre el número de libros de ciencias y el número de libros de literatura es de $3:5$. Si la biblioteca recibe una donación de $24$ libros de ciencias y ningún libro de literatura, la nueva razón pasa a ser de $7:9$. ¿Cuántos libros de literatura hay en la biblioteca?",
+  "answer": "135",
+  "accept": [],
+  "solution": "Como la razón inicial es $3:5$, podemos representar las cantidades iniciales como $3k$ libros de ciencias y $5k$ libros de literatura.\n\n1. Al agregar $24$ libros de ciencias, la nueva razón es $7:9$:\n$$\\frac{3k + 24}{5k} = \\frac{7}{9}$$\n\n2. Multiplicamos en cruz y resolvemos para $k$:\n$$9(3k + 24) = 7(5k)$$\n$$27k + 216 = 35k$$\n$$216 = 8k \\implies k = 27$$\n\n3. Calculamos el número de libros de literatura:\n$$5k = 5(27) = 135$$\n\nHay $135$ libros de literatura en la biblioteca.",
+  "hint": "Expresa las cantidades iniciales como $3k$ y $5k$ (o busca razones equivalentes donde la cantidad de libros de literatura tenga el mismo número de partes antes y después).",
+  "check": {
+    "answer": "135"
+  }
+}

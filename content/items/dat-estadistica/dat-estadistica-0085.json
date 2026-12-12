@@ -1,0 +1,28 @@
+{
+  "id": "dat-estadistica-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una campaña escolar de reciclaje en Aguascalientes se registró cuántas bolsas de latas de aluminio reunió cada uno de los $16$ equipos participantes:\n\n| Bolsas de latas | Número de equipos |\n| :---: | :---: |\n| $2$ | $3$ |\n| $3$ | $5$ |\n| $4$ | $4$ |\n| $5$ | $2$ |\n| $6$ | $2$ |\n\n¿Cuál es la mediana del número de bolsas reunidas por equipo?",
+  "answer": "3.5",
+  "accept": [
+    "7/2",
+    "3.50"
+  ],
+  "solution": "Como hay $16$ equipos (una cantidad par), al ordenar los $16$ datos de menor a mayor, la mediana es el promedio de los valores en las posiciones $8$ y $9$.\n\nCalculamos las frecuencias acumuladas:\n- $2$ bolsas: posiciones $1$ a $3$ (acumulado: $3$)\n- $3$ bolsas: posiciones $4$ a $8$ (acumulado: $3 + 5 = 8$)\n- $4$ bolsas: posiciones $9$ a $12$ (acumulado: $8 + 4 = 12$)\n- $5$ bolsas: posiciones $13$ a $14$ (acumulado: $12 + 2 = 14$)\n- $6$ bolsas: posiciones $15$ a $16$ (acumulado: $14 + 2 = 16$)\n\nEl dato en la posición $8$ es $3$ y el dato en la posición $9$ es $4$. Por lo tanto:\n$$\\text{Mediana} = \\frac{3 + 4}{2} = \\frac{7}{2} = 3.5$$",
+  "hint": "Usa frecuencias acumuladas para encontrar qué valores ocupan las posiciones $8$ y $9$ en la lista ordenada de los $16$ equipos, y promédialos.",
+  "check": {
+    "answer": "Rational(7,2)"
+  }
+}

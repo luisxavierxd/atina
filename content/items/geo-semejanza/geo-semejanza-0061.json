@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un diseñador gráfico en Oaxaca crea un logotipo con dos triángulos semejantes. Cada lado del triángulo grande mide el triple que el lado correspondiente del triángulo pequeño. Si un lado del triángulo pequeño mide $4\\text{ cm}$, ¿cuánto mide el lado correspondiente en el triángulo grande?",
+  "options": [
+    "$7\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$36\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al sumar $4 + 3 = 7$ en lugar de multiplicar por la razón de semejanza.",
+    "Incorrecta: corresponde a duplicar la medida ($4 \\times 2 = 8$) en vez de triplicarla.",
+    "Correcta: como la razón de semejanza es $3$, el lado correspondiente mide $4 \\times 3 = 12\\text{ cm}$.",
+    "Incorrecta: multiplica por $3^2 = 9$ ($4 \\times 9 = 36$), aplicando la razón de áreas en lugar de la razón de longitudes."
+  ],
+  "solution": "Como los triángulos son semejantes y cada lado del triángulo grande mide el triple que el correspondiente del triángulo pequeño, la razón de semejanza es $k = 3$.\n\nMultiplicamos la medida del lado dado por $k$:\n$$L = 4\\text{ cm} \\times 3 = 12\\text{ cm}$$\n\nPor lo tanto, el lado correspondiente mide $12\\text{ cm}$.",
+  "hint": "En triángulos semejantes, cada longitud se obtiene multiplicando el lado correspondiente por la razón de semejanza.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "7",
+      "8",
+      "12",
+      "36"
+    ]
+  }
+}

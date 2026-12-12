@@ -1,0 +1,28 @@
+{
+  "id": "ari-fracciones-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un carpintero tiene una tabla de madera de $8.25$ metros de largo y corta de ella la mayor cantidad posible de tramos completos de $\\frac{7}{8}$ de metro cada uno. ¿Cuántos metros de madera sobran?",
+  "answer": "3/8",
+  "accept": [
+    ".375",
+    "6/16"
+  ],
+  "solution": "Expresamos la longitud de la tabla como una fracción con denominador $8$:\n\n$$8.25 = 8 + \\frac{1}{4} = \\frac{33}{4} = \\frac{66}{8} \\text{ metros}$$\n\nDividimos $66$ entre $7$ para saber cuántos tramos completos de $\\frac{7}{8}$ caben:\n\n$$66 = 7 \\times 9 + 3$$\n\nEs decir, se pueden cortar $9$ tramos completos, que utilizan:\n\n$$9 \\times \\frac{7}{8} = \\frac{63}{8} \\text{ metros}$$\n\nLa madera que sobra es:\n\n$$\\frac{66}{8} - \\frac{63}{8} = \\frac{3}{8} \\text{ metros} = 0.375 \\text{ metros}$$",
+  "hint": "Expresa $8.25$ como fracción en octavos para ver cuántos tramos completos de $\\frac{7}{8}$ caben y calcula la diferencia entre la longitud inicial y la usada.",
+  "check": {
+    "answer": "Rational(3,8)"
+  }
+}

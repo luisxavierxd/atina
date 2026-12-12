@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo rectángulo, uno de sus ángulos agudos mide $35^\\circ$. ¿Cuántos grados mide el otro ángulo agudo?",
+  "answer": "55",
+  "accept": [],
+  "solution": "En todo triángulo la suma de sus ángulos interiores es $180^\\circ$. Como el triángulo es rectángulo, uno de sus ángulos mide $90^\\circ$, por lo que los dos ángulos agudos son complementarios (suman $90^\\circ$).\n\n$$90^\\circ - 35^\\circ = 55^\\circ$$\n\nEl otro ángulo agudo mide $55^\\circ$.",
+  "hint": "Recuerda que en un triángulo rectángulo hay un ángulo de $90^\\circ$ y la suma de los tres ángulos interiores es $180^\\circ$.",
+  "check": {
+    "answer": "55"
+  }
+}

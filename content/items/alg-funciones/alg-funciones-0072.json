@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿En qué valor de $x$ corta al eje horizontal la gráfica de la función $f(x) = 2x + 10$?",
+  "options": [
+    "$-5$",
+    "$2$",
+    "$5$",
+    "$10$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La intersección con el eje $x$ ocurre cuando $f(x) = 0$: $2x + 10 = 0$, de donde $2x = -10$ y $x = -5$.",
+    "Incorrecta. El valor $2$ corresponde a la pendiente de la recta, no a su intersección con el eje horizontal.",
+    "Incorrecta. Proviene de un error de signo al despejar, resolviendo $2x = 10$ en lugar de $2x = -10$.",
+    "Incorrecta. El valor $10$ es la ordenada al origen (intersección con el eje $y$), no la intersección con el eje $x$."
+  ],
+  "solution": "La gráfica corta al eje horizontal (eje $x$) cuando $f(x) = 0$. Igualamos la función a cero y despejamos $x$:\n\n$$2x + 10 = 0$$\n$$2x = -10$$\n$$x = \\frac{-10}{2} = -5$$\n\nLa gráfica corta al eje horizontal en $x = -5$.",
+  "hint": "En cualquier punto sobre el eje horizontal, el valor de $f(x)$ es igual a cero.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-5",
+      "2",
+      "5",
+      "10"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ari-fracciones-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un laboratorio escolar se midió la masa de tres muestras de sal: la primera pesa $\\frac{7}{4}$ de gramo, la segunda pesa $2.15$ gramos y la tercera pesa $x$ gramos. Si el promedio de las tres masas es $2.2$ gramos, ¿cuál es el valor de $x$?",
+  "answer": "2.7",
+  "accept": [
+    "2.70"
+  ],
+  "solution": "Si el promedio de las tres masas es $2.2$ gramos, la suma total de las tres masas es:\n\n$$3 \\times 2.2 = 6.6 \\text{ gramos}$$\n\nConvertimos la primera masa a decimal:\n\n$$\\frac{7}{4} = 1.75 \\text{ gramos}$$\n\nSumamos las dos masas conocidas:\n\n$$1.75 + 2.15 = 3.9 \\text{ gramos}$$\n\nRestamos esta suma del total para hallar $x$:\n\n$$x = 6.6 - 3.9 = 2.7$$",
+  "hint": "Multiplica el promedio por $3$ para obtener la suma total de las tres masas y convierte $\\frac{7}{4}$ a decimal.",
+  "check": {
+    "answer": "Rational(27,10)"
+  }
+}

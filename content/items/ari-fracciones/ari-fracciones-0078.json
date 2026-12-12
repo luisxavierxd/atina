@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el dígito que ocupa la posición $73$ después del punto decimal en el desarrollo decimal de la fracción $\\frac{5}{14}$?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: resulta de suponer que el periodo inicia desde la primera cifra decimal como $0.\\overline{357142}$ y usar $73=6(12)+1$.",
+    "Incorrecta: se obtiene al olvidar descontar la primera cifra no periódica ($3$) y evaluar el residuo de $73\\div 6$ (que es $1$) sobre el bloque $571428$.",
+    "Incorrecta: proviene de incluir la cifra $3$ dentro del bloque periódico tomando longitud $7$ ($3571428$), ya que $73=7(10)+3$ señala la tercera cifra.",
+    "Correcta: como $\\frac{5}{14}=0.3\\overline{571428}$, tras descontar la primera cifra no periódica quedan $73-1=72$ posiciones; como $72=6\\times 12$ es múltiplo exacto de $6$, corresponde a la última cifra del periodo, que es $8$."
+  ],
+  "solution": "1. Realizamos la división $5 \\div 14$:\n- $50 \\div 14 = 3$, residuo $8$\n- $80 \\div 14 = 5$, residuo $10$\n- $100 \\div 14 = 7$, residuo $2$\n- $20 \\div 14 = 1$, residuo $6$\n- $60 \\div 14 = 4$, residuo $4$\n- $40 \\div 14 = 2$, residuo $12$\n- $120 \\div 14 = 8$, residuo $8$ (se repite el residuo $8$)\n\nAsí, $\\frac{5}{14} = 0.3\\overline{571428}$, que tiene $1$ dígito no periódico ($3$) seguido de un bloque periódico de $6$ dígitos ($571428$).\n\n2. Descontamos la primera posición:\n$$73 - 1 = 72$$\n3. Dividimos $72$ entre la longitud del periodo ($6$):\n$$72 = 6 \\times 12 + 0$$\nComo el residuo es $0$, la posición $73$ coincide con el último dígito del bloque periódico $571428$, que es $8$.",
+  "hint": "Calcula las primeras cifras decimales de $\\frac{5}{14}$ hasta que se repita un residuo y distingue entre las cifras que no se repiten y el bloque periódico.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "8"
+    ]
+  }
+}

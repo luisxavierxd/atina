@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo $ABC$, se ubica un punto $D$ sobre el lado $AB$ y un punto $E$ sobre el lado $AC$ de tal manera que $\\angle ADE = \\angle ACB$. Si $AD = 6\\text{ cm}$, $AE = 9\\text{ cm}$ y $AB = 18\\text{ cm}$, ¿cuánto mide el lado $AC$?",
+  "options": [
+    "$12\\text{ cm}$",
+    "$18\\text{ cm}$",
+    "$21\\text{ cm}$",
+    "$27\\text{ cm}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: como comparten $\\angle A$ y $\\angle ADE = \\angle ACB$, se cumple $\\triangle ADE \\sim \\triangle ACB$, así que $\\frac{AD}{AC} = \\frac{AE}{AB}$, es decir $\\frac{6}{AC} = \\frac{9}{18}$ y $AC = 12\\text{ cm}$.",
+    "Incorrecta: surge de mezclar el segmento restante $DB = 18 - 6 = 12$ con el lado completo $AC$ al plantear $\\frac{6}{12} = \\frac{9}{AC}$, o de suponer que $AC = AB$.",
+    "Incorrecta: proviene de un razonamiento aditivo, sumando $DB = 12$ a $AE = 9$ para obtener $21\\text{ cm}$.",
+    "Incorrecta: supone erróneamente que $DE$ es paralelo a $BC$ y plantea $\\frac{AD}{AB} = \\frac{AE}{AC}$, lo que da $\\frac{6}{18} = \\frac{9}{AC} \\Rightarrow AC = 27\\text{ cm}$."
+  ],
+  "solution": "Comparamos los triángulos $\\triangle ADE$ y $\\triangle ACB$:\n- Ambos comparten el ángulo $\\angle A$.\n- Por dato del problema, $\\angle ADE = \\angle ACB$.\n\nPor el criterio AA, los triángulos son semejantes en el orden $\\triangle ADE \\sim \\triangle ACB$ (nótese que el vértice $D$ corresponde a $C$, y $E$ corresponde a $B$).\n\nPor lo tanto, los lados correspondientes satisfacen:\n$$\\frac{AD}{AC} = \\frac{AE}{AB}$$\n\nSustituimos los valores conocidos:\n$$\\frac{6}{AC} = \\frac{9}{18} = \\frac{1}{2} \\Rightarrow AC = 12\\text{ cm}$$",
+  "hint": "Fíjate con cuidado en qué ángulos son iguales para emparejar correctamente los vértices de $\\triangle ADE$ con los de $\\triangle ACB$; el segmento $DE$ no es paralelo a $BC$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "12",
+      "18",
+      "21",
+      "27"
+    ]
+  }
+}

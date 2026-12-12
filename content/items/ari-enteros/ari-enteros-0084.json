@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el producto del menor número primo de dos cifras y el mayor número primo de una cifra?",
+  "answer": "77",
+  "accept": [],
+  "solution": "Identificamos cada uno de los dos números primos:\n\n- Los números primos de una cifra son $2, 3, 5$ y $7$ (el $9$ no es primo porque $9 = 3 \\times 3$). Así, el mayor número primo de una cifra es $7$.\n- Los números de dos cifras empiezan en $10$. Como $10 = 2 \\times 5$ es compuesto y $11$ solo es divisible entre $1$ y $11$, el menor número primo de dos cifras es $11$.\n\nCalculamos su producto:\n\n$$11 \\times 7 = 77$$\n\nPor lo tanto, el producto es $77$.",
+  "hint": "Revisa con cuidado cuál es el mayor primo entre $1$ y $9$ (recuerda que $9$ es compuesto) y cuál es el primer primo a partir de $10$.",
+  "check": {
+    "answer": "77"
+  }
+}

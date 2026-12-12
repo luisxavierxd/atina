@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un estudio de vitrales en Aguascalientes se cortan dos piezas triangulares de vidrio semejantes. La base de la pieza pequeña mide $6\\text{ cm}$ y la base correspondiente de la pieza grande mide $15\\text{ cm}$. Si el área de la pieza pequeña es de $16\\text{ cm}^2$, ¿cuál es el área de la pieza grande?",
+  "options": [
+    "$25\\text{ cm}^2$",
+    "$40\\text{ cm}^2$",
+    "$80\\text{ cm}^2$",
+    "$100\\text{ cm}^2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: suma la diferencia de las bases ($15 - 6 = 9$) al área original ($16 + 9 = 25$), aplicando una relación aditiva.",
+    "Incorrecta: multiplica el área por la razón lineal $k = \\frac{5}{2}$ ($16 \\times \\frac{5}{2} = 40$) sin elevarla al cuadrado.",
+    "Incorrecta: multiplica el área por $2k = 5$ ($16 \\times 5 = 80$), confundiendo $k^2$ con el doble de $k$.",
+    "Correcta: la razón de semejanza lineal es $k = \\frac{15}{6} = \\frac{5}{2}$, por lo que las áreas están en razón $k^2 = \\frac{25}{4}$ y el área grande es $16 \\times \\frac{25}{4} = 100\\text{ cm}^2$."
+  ],
+  "solution": "Calculamos la razón de semejanza lineal $k$ entre las bases correspondientes:\n$$k = \\frac{15}{6} = \\frac{5}{2}$$\n\nEn figuras semejantes, la razón entre sus áreas es el cuadrado de la razón lineal ($k^2$):\n$$k^2 = \\left(\\frac{5}{2}\\right)^2 = \\frac{25}{4}$$\n\nMultiplicamos el área de la pieza pequeña por $k^2$:\n$$A_{\\text{grande}} = 16 \\times \\frac{25}{4} = 4 \\times 25 = 100\\text{ cm}^2$$",
+  "hint": "Cuando las longitudes de una figura se multiplican por un factor $k$, su área no se multiplica por $k$, sino por $k^2$.",
+  "check": {
+    "answer": "100",
+    "options": [
+      "25",
+      "40",
+      "80",
+      "100"
+    ]
+  }
+}

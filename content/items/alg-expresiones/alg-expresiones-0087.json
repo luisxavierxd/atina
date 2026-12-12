@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una empacadora de café en Veracruz, el volumen de una caja con forma de prisma rectangular está dado por $(12x^3 + 11x^2 - 15x)\\text{ cm}^3$, donde $x > 1$. Si la altura mide $x\\text{ cm}$ y el largo mide $(3x + 5)\\text{ cm}$, entonces el ancho se expresa como $(ax - b)\\text{ cm}$, con $a$ y $b$ enteros positivos. ¿Cuál es el valor de $a + b$?",
+  "answer": "7",
+  "accept": [],
+  "solution": "El volumen de un prisma rectangular es el producto de su altura, su largo y su ancho. Primero extraemos el factor común $x$ de la expresión del volumen:\n$$12x^3 + 11x^2 - 15x = x(12x^2 + 11x - 15)$$\nAhora factorizamos el trinomio $12x^2 + 11x - 15$. Buscamos dos números cuyo producto sea $12(-15) = -180$ y cuya suma sea $11$; dichos números son $20$ y $-9$:\n$$12x^2 + 20x - 9x - 15 = 4x(3x + 5) - 3(3x + 5) = (3x + 5)(4x - 3)$$\nAsí, el volumen es $x(3x + 5)(4x - 3)$. Como la altura es $x$ y el largo es $3x + 5$, el ancho es $(4x - 3)\\text{ cm}$.\nPor lo tanto, $a = 4$ y $b = 3$, de modo que $a + b = 7$.",
+  "hint": "Saca primero el factor común $x$ del volumen y luego factoriza el trinomio cuadrático restante aprovechando que uno de sus factores es $(3x + 5)$.",
+  "check": {
+    "answer": "7"
+  }
+}

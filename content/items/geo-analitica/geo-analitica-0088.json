@@ -1,0 +1,28 @@
+{
+  "id": "geo-analitica-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano del mapa de una región de Durango, una carretera recta sigue la ecuación $2x - y = 3$ y un centro de acopio se localiza en el punto $P(8, 2)$. Se construirá un camino recto desde $P$ hasta el punto $Q$ más cercano sobre la carretera. ¿Cuál es la coordenada $x$ del punto $Q$?",
+  "answer": "3.6",
+  "accept": [
+    "18/5",
+    "3.60"
+  ],
+  "solution": "El punto $Q$ más cercano sobre la carretera es el pie de la perpendicular trazada desde $P(8, 2)$ hacia la recta $L_1: 2x - y = 3$.\n\nReescribimos $L_1$ como $y = 2x - 3$, de modo que su pendiente es $m_1 = 2$. La recta perpendicular $L_2$ tiene pendiente:\n\n$$m_2 = -\\frac{1}{2}$$\n\nComo $L_2$ pasa por $P(8, 2)$, su ecuación es:\n\n$$y - 2 = -\\frac{1}{2}(x - 8) \\implies y = -\\frac{1}{2}x + 6$$\n\nEl punto $Q$ es la intersección de $L_1$ y $L_2$. Igualamos las expresiones para $y$:\n\n$$2x - 3 = -\\frac{1}{2}x + 6$$\n$$\\frac{5}{2}x = 9 \\implies x = \\frac{18}{5} = 3.6$$\n\nPor lo tanto, la coordenada $x$ del punto $Q$ es $3.6$ (o $\\frac{18}{5}$).",
+  "hint": "El camino más corto desde un punto a una recta es perpendicular a esta; obtén la ecuación de la recta perpendicular que pasa por $P$ e intersécala con la carretera.",
+  "check": {
+    "answer": "Rational(18,5)"
+  }
+}

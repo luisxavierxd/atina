@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $\\frac{4x - 3}{5} = 5$?",
+  "options": [
+    "$2$",
+    "$7$",
+    "$10$",
+    "$28$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se omitió multiplicar el lado derecho por $5$, resolviendo $4x - 3 = 5$, lo que da $x = 2$.",
+    "Correcta. Al multiplicar por $5$ queda $4x - 3 = 25$, luego $4x = 28$ y finalmente $x = 7$.",
+    "Incorrecta. Se sumó $3$ antes de eliminar el denominador, resolviendo $\\frac{4x}{5} = 8$, lo que lleva a $x = 10$.",
+    "Incorrecta. Se llegó correctamente a $4x = 28$, pero faltó dividir entre $4$."
+  ],
+  "solution": "1. Multiplicamos ambos lados por $5$ para eliminar el denominador:\n\n$$4x - 3 = 25$$\n\n2. Sumamos $3$ en ambos lados:\n\n$$4x = 28$$\n\n3. Dividimos entre $4$:\n\n$$x = 7$$\n\nComprobación: $\\frac{4(7) - 3}{5} = \\frac{28 - 3}{5} = \\frac{25}{5} = 5$.",
+  "hint": "Como el denominador $5$ divide a toda la expresión $4x - 3$, el primer paso es multiplicar ambos lados por $5$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "2",
+      "7",
+      "10",
+      "28"
+    ]
+  }
+}

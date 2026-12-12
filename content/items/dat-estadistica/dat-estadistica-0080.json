@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un torneo estatal de ajedrez en Villahermosa cada participante obtuvo un puntaje entero del $1$ al $5$, como se muestra en la tabla, donde $a$ y $b$ representan cantidades desconocidas de participantes:\n\n| Puntaje | Cantidad de participantes |\n| :---: | :---: |\n| $1$ | $a$ |\n| $2$ | $2$ |\n| $3$ | $6$ |\n| $4$ | $b$ |\n| $5$ | $4$ |\n\nSi la media aritmética de los puntajes fue $3$ y la mediana fue $3.5$, ¿cuántos participantes hubo en total en el torneo?",
+  "options": [
+    "$18$",
+    "$24$",
+    "$36$",
+    "$48$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Resulta de plantear $a + 2 = b + 4$ en la condición de la mediana (excluyendo a los $6$ participantes con puntaje $3$ del grupo izquierdo), lo que lleva a $a = 4$, $b = 2$ y un total de $18$.",
+    "Incorrecto. Resulta de hallar correctamente $a = 10$ y $b = 14$, pero responder $a + b = 24$ olvidando sumar a los $12$ participantes ya conocidos ($2 + 6 + 4$).",
+    "Correcto. La media $3$ implica $b = 2a - 6$, y la mediana $3.5$ exige que haya la misma cantidad de puntajes menores o iguales a $3$ que mayores o iguales a $4$, es decir, $a + 8 = b + 4$; de ahí $a = 10$, $b = 14$ y el total es $10 + 2 + 6 + 14 + 4 = 36$.",
+    "Incorrecto. Resulta de plantear $a + 8 = b$ para la mediana, omitiendo a los $4$ participantes con puntaje $5$, lo que conduce a $a = 14$, $b = 22$ y un total de $48$."
+  ],
+  "solution": "1. **Condición de la media ($3$):** igualamos la media ponderada a $3$:\n\n$$\\frac{1(a) + 2(2) + 3(6) + 4(b) + 5(4)}{a + 2 + 6 + b + 4} = 3$$\n$$a + 4b + 42 = 3(a + b + 12) = 3a + 3b + 36$$\n$$b = 2a - 6$$\n\n2. **Condición de la mediana ($3.5$):** como todos los puntajes son enteros y hay $6$ participantes con puntaje $3$, la única forma de que la mediana sea $3.5$ es que el total de participantes sea par y los dos puntajes centrales sean $3$ y $4$. Esto exige que la cantidad de participantes con puntaje $\\le 3$ sea igual a la cantidad con puntaje $\\ge 4$:\n\n$$a + 2 + 6 = b + 4 \\implies b = a + 4$$\n\n3. **Resolución del sistema:** igualamos ambas expresiones para $b$:\n\n$$2a - 6 = a + 4 \\implies a = 10$$\n$$b = 10 + 4 = 14$$\n\n4. **Total de participantes:**\n\n$$10 + 2 + 6 + 14 + 4 = 36$$",
+  "hint": "Para que la mediana de puntajes enteros sea $3.5$ habiendo personas con puntaje $3$, los dos datos centrales deben ser $3$ y $4$, lo que iguala la cantidad de puntajes $\\le 3$ con la cantidad de puntajes $\\ge 4$.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "18",
+      "24",
+      "36",
+      "48"
+    ]
+  }
+}

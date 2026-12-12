@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $x + 8 = 24$?",
+  "options": [
+    "$-16$",
+    "$3$",
+    "$16$",
+    "$32$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al restar $8 - 24 = -16$ en lugar de restar $8$ a $24$.",
+    "Incorrecta. Resulta de dividir $24$ entre $8$ en vez de restar $8$.",
+    "Correcta. Al restar $8$ en ambos lados de la ecuación se obtiene $x = 24 - 8 = 16$.",
+    "Incorrecta. Se obtiene al sumar $24 + 8 = 32$ en lugar de restar $8$."
+  ],
+  "solution": "Para despejar $x$, restamos $8$ en ambos lados de la ecuación:\n\n$$x + 8 - 8 = 24 - 8$$\n\n$$x = 16$$\n\nComprobación: $16 + 8 = 24$.",
+  "hint": "Aplica la operación inversa a la suma de $8$ en ambos lados de la igualdad.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "-16",
+      "3",
+      "16",
+      "32"
+    ]
+  }
+}

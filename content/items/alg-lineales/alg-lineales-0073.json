@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el menor número entero $x$ que satisface la inecuación $2x + 7 \\ge 19$?",
+  "options": [
+    "$6$",
+    "$7$",
+    "$12$",
+    "$13$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la inecuación se reduce a $2x \\ge 12$, es decir, $x \\ge 6$; como incluye la igualdad, el menor entero es $6$.",
+    "Se obtiene al tratar la desigualdad $\\ge$ como estricta ($>$) y elegir el entero siguiente a $6$.",
+    "Se obtiene al restar $7$ a $19$ pero olvidar dividir el resultado entre $2$.",
+    "Resulta de sumar $7$ a $19$ en lugar de restarlo y luego dividir entre $2$ ($\\frac{19 + 7}{2} = 13$)."
+  ],
+  "solution": "Restamos $7$ en ambos lados de la inecuación:\n\n$$2x \\ge 19 - 7$$\n\n$$2x \\ge 12$$\n\nDividimos ambos lados entre $2$ (como es positivo, el sentido de la desigualdad no cambia):\n\n$$x \\ge 6$$\n\nComo la desigualdad incluye la igualdad, el menor número entero que la satisface es $6$.",
+  "hint": "Despeja $x$ como en una ecuación lineal y presta atención a si el valor límite queda incluido en la solución.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "7",
+      "12",
+      "13"
+    ]
+  }
+}

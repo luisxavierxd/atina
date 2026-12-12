@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un recorrido ciclista en San Luis Potosí se registró la distancia que completaron los participantes, pero faltó anotar la cantidad $k$ de ciclistas que recorrieron $20\\text{ km}$:\n\n| Distancia ($\\text{km}$) | Número de ciclistas |\n| :---: | :---: |\n| $10$ | $5$ |\n| $15$ | $4$ |\n| $20$ | $k$ |\n| $25$ | $1$ |\n\nSi la media aritmética de las distancias recorridas por todos los ciclistas fue de $15\\text{ km}$, ¿cuál es el valor de $k$?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$15$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al plantear $\\frac{10(5) + 15(4) + 20k + 25(1)}{5 + 4 + k + 1} = 15$, se obtiene $135 + 20k = 150 + 15k$, de donde $5k = 15$ y $k = 3$.",
+    "Incorrecta. Surge de igualar el número de ciclistas arriba y abajo de $15\\text{ km}$ ($k + 1 = 5$), confundiendo la media con la mediana e ignorando que $25\\text{ km}$ está el doble de lejos de $15\\text{ km}$ que $20\\text{ km}$.",
+    "Incorrecta. Resulta de suponer por simetría que la frecuencia de $20\\text{ km}$ debe igualar a la de $10\\text{ km}$ ($k = 5$), olvidando el aporte del ciclista que recorrió $25\\text{ km}$.",
+    "Incorrecta. Proviene de calcular la diferencia $150 - 135 = 15$ y olvidar dividir entre $20 - 15 = 5$."
+  ],
+  "solution": "Expresamos el total de kilómetros y el total de ciclistas en función de $k$:\n\n- Suma de distancias: $10(5) + 15(4) + 20k + 25(1) = 50 + 60 + 20k + 25 = 135 + 20k$.\n- Total de ciclistas: $5 + 4 + k + 1 = 10 + k$.\n\nIgualamos la media a $15$:\n$$\\frac{135 + 20k}{10 + k} = 15$$\n\nMultiplicamos ambos lados por $10 + k$:\n$$135 + 20k = 15(10 + k)$$\n$$135 + 20k = 150 + 15k$$\n$$5k = 15$$\n$$k = 3$$\n\nPor lo tanto, el valor de $k$ es **$3$**.",
+  "hint": "Plantea la fórmula de la media aritmética incluyendo $k$ tanto en la suma total de kilómetros como en el número total de ciclistas.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "15"
+    ]
+  }
+}

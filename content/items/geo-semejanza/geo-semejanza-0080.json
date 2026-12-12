@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un trapecio rectángulo $ABCD$, las bases paralelas $AB$ y $CD$ son perpendiculares al lado $AD$, y sus longitudes son $AB = 4\\text{ cm}$ y $CD = 9\\text{ cm}$. Si las diagonales $AC$ y $BD$ se intersecan perpendicularmente en un punto $P$, ¿cuál es el área del triángulo $\\triangle APD$?",
+  "options": [
+    "$\\frac{48}{13}\\text{ cm}^2$",
+    "$\\frac{72}{13}\\text{ cm}^2$",
+    "$6\\text{ cm}^2$",
+    "$\\frac{108}{13}\\text{ cm}^2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde al área del triángulo $\\triangle APB$ ($\\frac{4}{13}$ del área de $\\triangle ABD = 12$) en lugar del área de $\\triangle APD$.",
+    "Incorrecta: surge de multiplicar la altura de $P$ sobre $AD$ ($\\frac{36}{13}$) por la base menor $AB = 4$ en lugar del lado $AD = 6$ al calcular el área.",
+    "Incorrecta: proviene de suponer que $P$ es el punto medio de la diagonal $BD$, tomando la mitad del área de $\\triangle ABD = 12$.",
+    "Correcta: por perpendicularidad de las diagonales, $\\triangle BAD \\sim \\triangle ADC$, de donde $AD = \\sqrt{4 \\cdot 9} = 6$ y $\\text{Área}(\\triangle ABD) = 12$; como $\\frac{BP}{PD} = \\frac{4}{9}$, el área de $\\triangle APD$ es $\\frac{9}{13} \\cdot 12 = \\frac{108}{13}\\text{ cm}^2$."
+  ],
+  "solution": "Como $AB \\perp AD$ y $CD \\perp AD$, los ángulos $\\angle BAD$ y $\\angle ADC$ son rectos. Dado que las diagonales son perpendiculares en $P$, en el triángulo rectángulo $\\triangle APD$ se cumple que $\\angle PAD + \\angle PDA = 90^\\circ$. Por otro lado, en el triángulo rectángulo $\\triangle BAD$ también se cumple $\\angle ABD + \\angle PDA = 90^\\circ$.\n\nPor lo tanto, $\\angle PAD = \\angle ABD$, lo que garantiza por el criterio AA que $\\triangle BAD \\sim \\triangle ADC$. Comparando sus catetos correspondientes:\n$$\\frac{AB}{AD} = \\frac{AD}{DC} \\Rightarrow AD^2 = 4 \\cdot 9 = 36 \\Rightarrow AD = 6\\text{ cm}$$\n\nCon esto, el área del triángulo rectángulo $\\triangle ABD$ es:\n$$\\text{Área}(\\triangle ABD) = \\frac{AB \\cdot AD}{2} = \\frac{4 \\cdot 6}{2} = 12\\text{ cm}^2$$\n\nAdemás, como $AB \\parallel CD$, se cumple $\\triangle APB \\sim \\triangle CPD$, por lo que:\n$$\\frac{BP}{PD} = \\frac{AB}{CD} = \\frac{4}{9}$$\n\nLos triángulos $\\triangle APB$ y $\\triangle APD$ comparten la misma altura trazada desde $A$ hacia $BD$, así que sus áreas están en razón $4:9$. Por consiguiente:\n$$\\text{Área}(\\triangle APD) = \\frac{9}{4 + 9} \\cdot 12 = \\frac{108}{13}\\text{ cm}^2$$",
+  "hint": "Primero usa que $AC \\perp BD$ para demostrar que $\\triangle BAD \\sim \\triangle ADC$ y hallar $AD$; después usa la semejanza $\\triangle APB \\sim \\triangle CPD$ para repartir el área de $\\triangle ABD$.",
+  "check": {
+    "answer": "Rational(108,13)",
+    "options": [
+      "Rational(48,13)",
+      "Rational(72,13)",
+      "6",
+      "Rational(108,13)"
+    ]
+  }
+}

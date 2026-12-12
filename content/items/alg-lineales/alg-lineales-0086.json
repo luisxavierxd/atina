@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un curso de historia, Elena obtuvo calificaciones de $78$, $84$ y $81$ en sus primeros tres exámenes parciales. Si necesita un promedio de al menos $85$ en los cuatro parciales para exentar el examen final, ¿cuál es la calificación mínima que debe obtener en el cuarto parcial?",
+  "answer": "97",
+  "accept": [],
+  "solution": "Sea $x$ la calificación del cuarto parcial. El promedio de los cuatro exámenes debe ser mayor o igual a $85$:\n\n$\\frac{78 + 84 + 81 + x}{4} \\ge 85$\n\nSumamos las tres calificaciones conocidas:\n\n$\\frac{243 + x}{4} \\ge 85$\n\nMultiplicamos ambos lados por $4$:\n\n$243 + x \\ge 340$\n\nRestamos $243$:\n\n$x \\ge 97$\n\nLa calificación mínima que debe obtener es $97$.",
+  "hint": "Plantea una inecuación donde el promedio de las cuatro calificaciones sea mayor o igual a $85$.",
+  "check": {
+    "answer": "97"
+  }
+}

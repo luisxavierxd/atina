@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La fachada triangular de un auditorio tiene forma de triángulo isósceles con base horizontal de $24\\text{ m}$ y altura de $5\\text{ m}$ respecto de esa base. Si $\\theta$ es el ángulo agudo que forma uno de los lados iguales con la base horizontal, ¿cuál es el valor de $\\sin \\theta$?",
+  "answer": "5/13",
+  "accept": [],
+  "solution": "Al trazar la altura correspondiente a la base del triángulo isósceles, esta la divide en dos segmentos iguales y forma dos triángulos rectángulos congruentes.\n\n1. Cada triángulo rectángulo tiene catetos de $\\frac{24}{2} = 12\\text{ m}$ (adyacente a $\\theta$) y $5\\text{ m}$ (opuesto a $\\theta$).\n\n2. Calculamos la hipotenusa (uno de los lados iguales) con el teorema de Pitágoras:\n$$c = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13\\text{ m}$$\n\n3. Aplicamos la definición de seno:\n$$\\sin \\theta = \\frac{\\text{cateto opuesto}}{\\text{hipotenusa}} = \\frac{5}{13}$$",
+  "hint": "Traza la altura desde el vértice superior para dividir el triángulo isósceles en dos triángulos rectángulos iguales.",
+  "check": {
+    "answer": "Rational(5,13)"
+  }
+}

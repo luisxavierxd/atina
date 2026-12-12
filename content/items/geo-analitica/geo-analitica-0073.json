@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la pendiente de la recta que pasa por los puntos $A(2, 7)$ y $B(5, 1)$?",
+  "options": [
+    "$-2$",
+    "$-\\frac{1}{2}$",
+    "$\\frac{1}{2}$",
+    "$2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: al aplicar la fórmula de la pendiente se obtiene $m = \\frac{1 - 7}{5 - 2} = \\frac{-6}{3} = -2$.",
+    "Incorrecto: proviene de invertir el numerador y el denominador en la fórmula, calculando $\\frac{5 - 2}{1 - 7} = -\\frac{1}{2}$.",
+    "Incorrecto: proviene de invertir la fórmula de la pendiente y además omitir el signo negativo.",
+    "Incorrecto: resulta de restar en orden distinto el numerador y el denominador, haciendo $\\frac{7 - 1}{5 - 2} = 2$."
+  ],
+  "solution": "Usamos la fórmula de la pendiente entre dos puntos:\n$$m = \\frac{y_2 - y_1}{x_2 - x_1}$$\n\nTomando $A(2, 7)$ como $(x_1, y_1)$ y $B(5, 1)$ como $(x_2, y_2)$:\n$$m = \\frac{1 - 7}{5 - 2} = \\frac{-6}{3} = -2$$",
+  "hint": "Aplica $m = \\frac{y_2 - y_1}{x_2 - x_1}$ cuidando mantener el mismo orden de los puntos en el numerador y en el denominador.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-2",
+      "Rational(-1,2)",
+      "Rational(1,2)",
+      "2"
+    ]
+  }
+}

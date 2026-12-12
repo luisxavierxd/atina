@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una jornada de reforestación en Tepic, $7$ brigadas registraron el número de árboles que plantó cada una. La media aritmética de los $7$ registros fue de $32$ árboles, la mediana fue de $26$ árboles y la única moda fue de $20$ árboles. ¿Cuál es el menor número posible de árboles que pudo haber plantado la brigada con el mayor registro?",
+  "answer": "46",
+  "accept": [],
+  "solution": "Ordenemos los $7$ registros enteros de menor a mayor: $a_1 \\le a_2 \\le a_3 \\le a_4 \\le a_5 \\le a_6 \\le a_7$.\n\nDe los datos del problema sabemos:\n1. La suma total es $7 \\times 32 = 224$.\n2. La mediana es el cuarto dato: $a_4 = 26$.\n3. Como $20$ es la única moda y $20 < 26$, el valor $20$ solo puede aparecer entre $a_1, a_2, a_3$, ya sea $2$ veces o $3$ veces.\n\nPara hacer que $a_7$ sea lo menor posible, debemos hacer que la suma $a_1 + a_2 + a_3 + a_4$ sea lo mayor posible y repartir el resto de la manera más equilibrada entre $a_5, a_6, a_7$ sin violar que $20$ sea la única moda.\n\n**Caso 1: $20$ aparece exactamente $2$ veces.**\nNingún otro número puede repetirse.\n- Como $a_4 = 26$ no puede repetirse, a lo sumo $a_3 = 25$. Así, el mayor valor posible para $a_1 + a_2 + a_3$ es $20 + 20 + 25 = 65$.\n- Entonces $a_1 + a_2 + a_3 + a_4 \\le 65 + 26 = 91$, por lo que:\n$$a_5 + a_6 + a_7 \\ge 224 - 91 = 133$$\n- Además, $a_5 < a_6 < a_7$ deben ser enteros distintos, así que $a_6 \\le a_7 - 1$ y $a_5 \\le a_7 - 2$. Por tanto:\n$$133 \\le a_5 + a_6 + a_7 \\le (a_7 - 2) + (a_7 - 1) + a_7 = 3a_7 - 3$$\n$$3a_7 \\ge 136 \\implies a_7 \\ge 45.33\\ldots$$\n- Como $a_7$ es entero, $a_7 \\ge 46$. Este valor sí se alcanza con los registros:\n$$20,\\; 20,\\; 25,\\; 26,\\; 43,\\; 44,\\; 46$$\ncuya suma es $224$, su mediana es $26$ y su única moda es $20$.\n\n**Caso 2: $20$ aparece $3$ veces.**\nEntonces $a_1 = a_2 = a_3 = 20$ y $a_4 = 26$, con suma $86$, por lo que:\n$$a_5 + a_6 + a_7 = 224 - 86 = 138$$\nComo $20$ es la única moda, no pueden coincidir los tres valores $a_5, a_6, a_7$ (si todos fueran $46$, habría empate de modas). Por ello, $a_5 \\le a_7 - 1$ y $a_6 \\le a_7$, lo que da:\n$$138 \\le 3a_7 - 1 \\implies 3a_7 \\ge 139 \\implies a_7 \\ge 47$$\n\nComparando ambos casos, el menor número posible de árboles para la brigada con el mayor registro es $46$.",
+  "hint": "Calcula primero la suma total de los $7$ registros y fija el cuarto valor en $26$. Analiza por separado si la moda $20$ aparece $2$ veces o $3$ veces, cuidando qué repeticiones quedan prohibidas en los demás datos para que $20$ siga siendo la única moda.",
+  "check": {
+    "answer": "46"
+  }
+}

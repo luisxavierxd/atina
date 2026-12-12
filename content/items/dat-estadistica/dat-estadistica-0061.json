@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un puesto de aguas frescas en Morelia se registró la cantidad de litros de agua de jamaica vendidos cada día durante una semana: $8, 12, 9, 12, 10, 12, 7$. ¿Cuál es la moda de estos datos?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$10$",
+    "$12$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este valor indica cuántas veces se repite la moda, no el dato que más se repite.",
+    "Incorrecta. Corresponde al rango del conjunto ($12 - 7 = 5$), no a la moda.",
+    "Incorrecta. Corresponde tanto a la media aritmética como a la mediana del conjunto, no a la moda.",
+    "Correcta. La moda es el valor con mayor frecuencia; en este conjunto, el $12$ aparece $3$ veces y los demás valores solo una vez."
+  ],
+  "solution": "La **moda** es el valor que aparece con mayor frecuencia en un conjunto de datos.\n\nContamos cuántas veces se repite cada número en $8, 12, 9, 12, 10, 12, 7$:\n- El $7$, el $8$, el $9$ y el $10$ aparecen $1$ vez cada uno.\n- El $12$ aparece $3$ veces.\n\nPor lo tanto, la moda es **$12$**.",
+  "hint": "Busca el número que se repite más veces en la lista, no la cantidad de veces que aparece.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "3",
+      "5",
+      "10",
+      "12"
+    ]
+  }
+}

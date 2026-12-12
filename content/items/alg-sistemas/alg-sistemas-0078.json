@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si el par $(x, y)$ es solución del siguiente sistema de ecuaciones:\n$$\\frac{x}{2} + \\frac{y}{3} = 4$$\n$$\\frac{x}{4} - \\frac{y}{3} = -1$$\n¿Cuál es el valor de $2y - x$?",
+  "options": [
+    "$-2$",
+    "$2$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este resultado corresponde a calcular $x - y = 4 - 6 = -2$ en lugar de $2y - x$.",
+    "Incorrecta. Este error ocurre al intercambiar las variables y evaluar $2x - y = 2(4) - 6 = 2$.",
+    "Correcta. Al sumar las ecuaciones se obtiene $\\frac{3x}{4} = 3$, de donde $x = 4$; sustituyendo en la primera ecuación resulta $y = 6$, y así $2y - x = 2(6) - 4 = 8$.",
+    "Incorrecta. Este valor aparece al sumar en lugar de restar al final: $2y + x = 2(6) + 4 = 16$."
+  ],
+  "solution": "Sumamos directamente ambas ecuaciones para eliminar el término $\\frac{y}{3}$:\n$$\\left(\\frac{x}{2} + \\frac{y}{3}\\right) + \\left(\\frac{x}{4} - \\frac{y}{3}\\right) = 4 + (-1)$$\n$$\\frac{2x}{4} + \\frac{x}{4} = 3$$\n$$\\frac{3x}{4} = 3 \\implies x = 4$$\n\nSustituimos $x = 4$ en la primera ecuación:\n$$\\frac{4}{2} + \\frac{y}{3} = 4$$\n$$2 + \\frac{y}{3} = 4 \\implies \\frac{y}{3} = 2 \\implies y = 6$$\n\nComprobación en la segunda ecuación: $\\frac{4}{4} - \\frac{6}{3} = 1 - 2 = -1$.\n\nFinalmente, evaluamos la expresión solicitada:\n$$2y - x = 2(6) - 4 = 12 - 4 = 8$$",
+  "hint": "Suma las dos ecuaciones para cancelar $\\frac{y}{3}$ de inmediato y obtener una ecuación solo en términos de $x$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-2",
+      "2",
+      "8",
+      "16"
+    ]
+  }
+}

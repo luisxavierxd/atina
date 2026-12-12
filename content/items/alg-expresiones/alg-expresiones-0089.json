@@ -1,0 +1,28 @@
+{
+  "id": "alg-expresiones-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $x$ y $y$ son números reales distintos de cero tales que $x + y = 10$ y $\\frac{1}{x} + \\frac{1}{y} = \\frac{5}{6}$, ¿cuál es el valor de $\\frac{x}{y} + \\frac{y}{x}$?",
+  "answer": "19/3",
+  "accept": [
+    "38/6",
+    "57/9"
+  ],
+  "solution": "Primero sumamos las fracciones en la segunda igualdad:\n$$\\frac{1}{x} + \\frac{1}{y} = \\frac{x + y}{xy} = \\frac{5}{6}$$\nSustituyendo $x + y = 10$:\n$$\\frac{10}{xy} = \\frac{5}{6} \\implies 5xy = 60 \\implies xy = 12$$\nAhora reescribimos la expresión solicitada con denominador común y usamos la identidad $x^2 + y^2 = (x + y)^2 - 2xy$:\n$$\\frac{x}{y} + \\frac{y}{x} = \\frac{x^2 + y^2}{xy} = \\frac{(x + y)^2 - 2xy}{xy}$$\nSustituimos $x + y = 10$ y $xy = 12$:\n$$\\frac{10^2 - 2(12)}{12} = \\frac{100 - 24}{12} = \\frac{76}{12} = \\frac{19}{3}$$",
+  "hint": "Suma las fracciones en $\\frac{1}{x} + \\frac{1}{y}$ para hallar primero el valor de $xy$, y luego reescribe $\\frac{x}{y} + \\frac{y}{x}$ en términos de $x + y$ y $xy$.",
+  "check": {
+    "answer": "Rational(19, 3)"
+  }
+}

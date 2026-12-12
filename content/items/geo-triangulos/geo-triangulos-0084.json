@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Dos avenidas paralelas en Hermosillo son cruzadas por una calle recta transversal. En la primera intersección, uno de los ángulos obtusos mide $124^\\circ$. Si en la segunda intersección uno de los ángulos agudos mide $(2x + 10)^\\circ$, ¿cuál es el valor de $x$?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Cuando dos rectas paralelas son cortadas por una transversal, todos los ángulos obtusos miden lo mismo ($124^\\circ$) y todos los ángulos agudos son suplementarios a ellos.\n\nCalculamos la medida de cada ángulo agudo:\n\n$$180^\\circ - 124^\\circ = 56^\\circ$$\n\nIgualamos con la expresión dada y despejamos $x$:\n\n$$2x + 10 = 56$$\n\n$$2x = 46$$\n\n$$x = 23$$\n\nEl valor de $x$ es $23$.",
+  "hint": "Cuando una transversal corta dos rectas paralelas, cualquier ángulo agudo y cualquier ángulo obtuso formados suman $180^\\circ$.",
+  "check": {
+    "answer": "23"
+  }
+}

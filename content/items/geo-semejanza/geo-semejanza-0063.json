@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un taller de velas náuticas en Mazatlán confecciona dos velas triangulares semejantes. Los lados de la vela pequeña miden $4\\text{ m}$, $6\\text{ m}$ y $8\\text{ m}$. Si el lado más largo de la vela grande mide $20\\text{ m}$, ¿cuál es el perímetro de la vela grande?",
+  "options": [
+    "$30\\text{ m}$",
+    "$36\\text{ m}$",
+    "$45\\text{ m}$",
+    "$54\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: suma la diferencia de los lados más largos ($20 - 8 = 12$) al perímetro original ($18 + 12 = 30$), en lugar de multiplicar por la razón de semejanza.",
+    "Incorrecta: duplica el perímetro de la vela pequeña ($18 \\times 2 = 36$), tomando erróneamente una razón de semejanza de $2$.",
+    "Correcta: la razón de semejanza es $k = \\frac{20}{8} = \\frac{5}{2}$ y el perímetro de la vela pequeña es $18\\text{ m}$, por lo que el perímetro de la grande es $18 \\times \\frac{5}{2} = 45\\text{ m}$.",
+    "Incorrecta: suma $12\\text{ m}$ a cada uno de los tres lados ($18 + 3 \\times 12 = 54$), tratando la semejanza como un aumento aditivo fijo."
+  ],
+  "solution": "Primero calculamos el perímetro de la vela pequeña:\n$$P_1 = 4 + 6 + 8 = 18\\text{ m}$$\n\nLuego hallamos la razón de semejanza comparando los lados más largos correspondientes:\n$$k = \\frac{20}{8} = \\frac{5}{2}$$\n\nComo los perímetros de triángulos semejantes mantienen la misma razón de semejanza:\n$$P_2 = P_1 \\times k = 18 \\times \\frac{5}{2} = 45\\text{ m}$$",
+  "hint": "Encuentra primero la razón de semejanza dividiendo el lado más largo de la vela grande entre el lado más largo de la vela pequeña, y luego aplícala al perímetro.",
+  "check": {
+    "answer": "45",
+    "options": [
+      "30",
+      "36",
+      "45",
+      "54"
+    ]
+  }
+}

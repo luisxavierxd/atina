@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano de una ciclovía en Aguascalientes, donde cada unidad representa $1\\text{ km}$, dos estaciones de servicio se ubican en los puntos $P(1, 2)$ y $Q(7, 10)$. ¿Cuál es la distancia en línea recta, en kilómetros, entre ambas estaciones?",
+  "answer": "10",
+  "accept": [],
+  "solution": "Aplicamos la fórmula de la distancia entre dos puntos $P(x_1, y_1)$ y $Q(x_2, y_2)$:\n\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\n\nSustituimos $P(1, 2)$ y $Q(7, 10)$:\n\n$$d = \\sqrt{(7 - 1)^2 + (10 - 2)^2} = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$$\n\nLa distancia entre ambas estaciones es $10\\text{ km}$.",
+  "hint": "Calcula primero las diferencias en $x$ y en $y$, luego aplica la fórmula de la distancia entre dos puntos.",
+  "check": {
+    "answer": "10"
+  }
+}

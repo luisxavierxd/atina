@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, la recta $\\ell_1$ tiene ecuación $x + 2y = 12$. La recta $\\ell_2$ es perpendicular a $\\ell_1$ y pasa por el punto $Q(1, -2)$. ¿Cuál es el área del triángulo limitado por $\\ell_1$, $\\ell_2$ y el eje $x$?",
+  "options": [
+    "$16$",
+    "$20$",
+    "$24$",
+    "$28$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: resulta de tomar la abscisa del punto de intersección ($x = 4$) en lugar del corte de $\\ell_2$ con el eje $x$ ($x = 2$) para medir la base, obteniendo $\\frac{(12 - 4) \\times 4}{2} = 16$.",
+    "Correcto: las rectas cortan al eje $x$ en $(12, 0)$ y $(2, 0)$ (base $10$) y se intersecan en $(4, 4)$ (altura $4$), por lo que el área es $\\frac{10 \\times 4}{2} = 20$.",
+    "Incorrecto: proviene de suponer que la base del triángulo empieza en el origen $(0, 0)$ y no en $(2, 0)$, calculando $\\frac{12 \\times 4}{2} = 24$.",
+    "Incorrecto: surge de cometer un error de signo al hallar la intersección de $\\ell_2$ con el eje $x$, tomando $(-2, 0)$ y obteniendo base $14$ y área $\\frac{14 \\times 4}{2} = 28$."
+  ],
+  "solution": "1. Obtenemos la pendiente y el corte con el eje $x$ de $\\ell_1$:\n$$x + 2y = 12 \\Rightarrow y = -\\frac{1}{2}x + 6$$\nSu pendiente es $m_1 = -\\frac{1}{2}$. Cuando $y = 0$, $x = 12$, así que corta al eje $x$ en $A(12, 0)$.\n\n2. Hallamos la ecuación de $\\ell_2$ y su corte con el eje $x$:\nComo $\\ell_2 \\perp \\ell_1$, su pendiente es $m_2 = 2$. Como pasa por $Q(1, -2)$:\n$$y - (-2) = 2(x - 1) \\Rightarrow y = 2x - 4$$\nCuando $y = 0$, $2x - 4 = 0 \\Rightarrow x = 2$, así que corta al eje $x$ en $B(2, 0)$.\n\n3. Encontramos el punto de intersección $P$ entre $\\ell_1$ y $\\ell_2$ sustituyendo $y = 2x - 4$ en $x + 2y = 12$:\n$$x + 2(2x - 4) = 12$$\n$$5x - 8 = 12 \\Rightarrow 5x = 20 \\Rightarrow x = 4$$\n$$y = 2(4) - 4 = 4$$\nLuego, $P(4, 4)$.\n\n4. Calculamos el área del triángulo $ABP$:\n- Base sobre el eje $x$: $b = 12 - 2 = 10$.\n- Altura (ordenada de $P$): $h = 4$.\n$$\\text{Área} = \\frac{10 \\times 4}{2} = 20$$",
+  "hint": "Encuentra la ecuación de $\\ell_2$, halla dónde corta cada recta al eje $x$ para conocer la base, y resuelve el sistema entre $\\ell_1$ y $\\ell_2$ para obtener la altura del triángulo.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "16",
+      "20",
+      "24",
+      "28"
+    ]
+  }
+}

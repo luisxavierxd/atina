@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0089",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuántas diagonales en total se pueden trazar en un octágono convexo ($8$ vértices)?",
+  "options": [
+    "$20$",
+    "$28$",
+    "$40$",
+    "$56$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: entre $8$ vértices se pueden trazar $\\binom{8}{2} = 28$ segmentos; al restar los $8$ lados del octágono quedan $28 - 8 = 20$ diagonales.",
+    "Incorrecta: corresponde al total de segmentos entre pares de vértices, $\\binom{8}{2} = 28$, sin restar los $8$ lados del polígono.",
+    "Incorrecta: se obtiene al multiplicar $8 \\times 5 = 40$ (las $5$ diagonales que salen de cada uno de los $8$ vértices), olvidando dividir entre $2$ porque cada diagonal se cuenta dos veces.",
+    "Incorrecta: corresponde a $8 \\times 7 = 56$, contando pares ordenados de vértices distintos sin restar los lados ni corregir el doble conteo."
+  ],
+  "solution": "Una diagonal es un segmento que une dos vértices no consecutivos.\n\n- El número total de pares distintos de vértices que se pueden elegir entre $8$ es:\n$$\\binom{8}{2} = \\frac{8 \\times 7}{2} = 28$$\n- De esos $28$ segmentos, $8$ corresponden a los lados del octágono y no son diagonales.\n\nPor lo tanto, el número de diagonales es:\n$$28 - 8 = 20$$\n\n(De forma equivalente, desde cada uno de los $8$ vértices salen $8 - 3 = 5$ diagonales; al dividir entre $2$ para no contar cada diagonal desde ambos extremos se obtiene $\\frac{8 \\times 5}{2} = 20$.)",
+  "hint": "Cuenta todos los segmentos posibles entre dos vértices cualesquiera y recuerda restar los que ya son lados del polígono.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "28",
+      "40",
+      "56"
+    ]
+  }
+}

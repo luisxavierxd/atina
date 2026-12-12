@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La cubierta de una mesa en un taller de carpintería tiene forma de trapecio. Sus bases paralelas miden $10\\text{ dm}$ y $6\\text{ dm}$, y la altura entre ellas es de $5\\text{ dm}$. ¿Cuál es el área de la cubierta, en decímetros cuadrados?",
+  "options": [
+    "$40$",
+    "$50$",
+    "$60$",
+    "$80$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. El área de un trapecio es $A = \\frac{(B + b)h}{2} = \\frac{(10 + 6)(5)}{2} = \\frac{80}{2} = 40\\text{ dm}^2$.",
+    "Incorrecta. Se obtiene al multiplicar únicamente la base mayor por la altura ($10 \\times 5 = 50$), ignorando la base menor.",
+    "Incorrecta. Resulta de multiplicar entre sí las dos bases ($10 \\times 6 = 60$) sin emplear la altura.",
+    "Incorrecta. Proviene de calcular $(10 + 6) \\times 5 = 80$ y omitir la división entre $2$ en la fórmula del trapecio."
+  ],
+  "solution": "Usamos la fórmula del área del trapecio $A = \\frac{(B + b)h}{2}$ con $B = 10\\text{ dm}$, $b = 6\\text{ dm}$ y $h = 5\\text{ dm}$:\n\n$$A = \\frac{(10 + 6) \\times 5}{2} = \\frac{16 \\times 5}{2} = \\frac{80}{2} = 40\\text{ dm}^2$$",
+  "hint": "Calcula el promedio de las dos bases paralelas y multiplícalo por la altura.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "80"
+    ]
+  }
+}

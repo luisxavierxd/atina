@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0066",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una tienda de bicicletas un cliente puede armar su bicicleta eligiendo $1$ tipo de cuadro entre $3$ disponibles, $1$ tamaño de rodada entre $3$ opciones y $1$ estilo de asiento entre $2$ modelos. ¿Cuántas configuraciones distintas de bicicleta se pueden formar?",
+  "answer": "18",
+  "accept": [],
+  "solution": "Para configurar una bicicleta se realizan tres elecciones independientes:\n\n1. Tipo de cuadro: $3$ opciones.\n2. Tamaño de rodada: $3$ opciones.\n3. Estilo de asiento: $2$ opciones.\n\nAplicando el principio multiplicativo:\n$$3 \\times 3 \\times 2 = 18$$",
+  "hint": "Multiplica entre sí la cantidad de opciones disponibles para el cuadro, la rodada y el asiento.",
+  "check": {
+    "answer": "18"
+  }
+}

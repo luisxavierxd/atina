@@ -1,0 +1,29 @@
+{
+  "id": "dat-probabilidad-0065",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un puesto de aguas frescas en un mercado de Oaxaca ofrece $8$ sabores distintos, de los cuales $2$ son de cítricos y el resto de otras frutas. Si un cliente elige un sabor al azar, ¿cuál es la probabilidad de que sea un sabor de cítricos?",
+  "answer": "1/4",
+  "accept": [
+    "2/8",
+    "0.25",
+    ".25"
+  ],
+  "solution": "Aplicamos la fórmula de probabilidad clásica:\n\n$$P(\\text{cítricos}) = \\frac{\\text{casos favorables}}{\\text{casos totales}} = \\frac{2}{8}$$\n\nSimplificamos la fracción dividiendo numerador y denominador entre $2$:\n\n$$\\frac{2}{8} = \\frac{1}{4} = 0.25$$",
+  "hint": "Divide la cantidad de sabores de cítricos entre el total de sabores disponibles.",
+  "check": {
+    "answer": "Rational(1,4)"
+  }
+}

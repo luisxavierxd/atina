@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0049",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "segmentId": "segmento-0049",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Qué enunciado debe eliminarse porque se desvía del tema central del texto?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (8)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecto. El enunciado (2) aporta contexto histórico indispensable sobre los usos del papel amate en Mesoamérica.",
+        "Correcto. El enunciado (5) habla del papel industrial y los archivos digitales en oficinas urbanas, lo cual rompe la unidad temática del párrafo sobre el papel amate.",
+        "Incorrecto. El enunciado (6) muestra la vigencia actual del papel amate y sirve de puente hacia el impacto social del oficio.",
+        "Incorrecto. El enunciado (8) funciona como cierre del texto al resumir el valor cultural y ambiental de esta tradición."
+      ],
+      "solution": "Eliminar el enunciado (5) restablece la unidad temática del párrafo, pues su contenido sobre oficinas urbanas y archivos digitales no se relaciona con el papel amate; al suprimirlo, el proceso artesanal de (4) enlaza con los productos actuales de (6).",
+      "hint": "Identifica cuál enunciado introduce un asunto ajeno al papel amate y corta el hilo entre el proceso de elaboración y sus usos actuales.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué opción integra mejor los enunciados (3) y (4) para evitar repeticiones y mejorar la fluidez sin alterar su sentido?",
+      "options": [
+        "(3) y (4): Para fabricarlo, los artesanos hierven fibras de corteza de jonote en agua con ceniza, aunque las aplanan con una piedra volcánica y las secan al sol.",
+        "(3) y (4): Para fabricarlo, los artesanos hierven fibras de corteza de jonote en agua con ceniza, las aplanan y las secan al sol.",
+        "(3) y (4): Para fabricarlo, los artesanos hierven fibras de corteza de jonote en agua con ceniza; después, las aplanan con una piedra volcánica y las secan al sol.",
+        "(3) y (4): Para fabricarlo, los artesanos secan al sol fibras de corteza de jonote y después las hierven en agua con ceniza con una piedra volcánica."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecto. El conector «aunque» introduce una relación de contraste o concesión que altera el sentido original de secuencia temporal.",
+        "Incorrecto. Esta versión elimina un dato importante del proceso artesanal (el aplanado con una piedra volcánica) y suprime la marca temporal.",
+        "Correcto. Reúne ambos enunciados sin repetir «los artesanos» ni «fibras», mantiene el orden cronológico con «después» y conserva todos los datos del proceso.",
+        "Incorrecto. Invierte el orden de los pasos del procedimiento y atribuye de forma confusa el uso de la piedra volcánica al hervido."
+      ],
+      "solution": "La opción correcta integra (3) y (4) mediante punto y coma y el conector temporal «después», sustituye la repetición de «esas fibras» por el pronombre «las» y conserva intactos todos los pasos del proceso.",
+      "hint": "Revisa que la integración elimine palabras repetidas, mantenga el orden de los pasos con un conector adecuado y no suprima ningún detalle técnico.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál reescritura del enunciado (6) generaliza de manera adecuada la enumeración de productos sin perder el sentido original?",
+      "options": [
+        "(6): Hoy en día, en comunidades de Puebla, los talleres producen diversos artículos utilitarios y decorativos con este papel.",
+        "(6): Hoy en día, en comunidades de Puebla, los talleres producen únicamente útiles escolares con este papel.",
+        "(6): Hoy en día, en comunidades de Puebla, los talleres producen separadores, libretas, lámparas, cuadros decorativos, postales, abanicos y carpetas con este papel.",
+        "(6): Hoy en día, en todo el país, las fábricas producen cualquier tipo de mercancía industrial con distintos materiales."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto. Sustituye la lista de cinco objetos concretos por una categoría general («diversos artículos utilitarios y decorativos») que los abarca a todos sin alterar el contexto.",
+        "Incorrecto. Restringe indebidamente la variedad de productos al dejar fuera lámparas, cuadros decorativos y postales, que no son útiles escolares.",
+        "Incorrecto. En lugar de generalizar, alarga la enumeración añadiendo ejemplos nuevos que no figuraban en el borrador.",
+        "Incorrecto. Exagera la generalización hasta cambiar datos clave del enunciado, como el lugar, el tipo de producción y el material empleado."
+      ],
+      "solution": "La expresión «diversos artículos utilitarios y decorativos» sintetiza fielmente los cinco productos enumerados en (6) y conserva intactos el ámbito geográfico, el carácter artesanal de los talleres y el uso del papel amate.",
+      "hint": "Busca una opción que reemplace toda la lista de objetos por un término abarcador, sin excluir artículos ni cambiar los demás datos del enunciado.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "El enunciado (7) menciona «beneficios importantes» de forma muy general. ¿Cuál reescritura particulariza mejor esta idea de manera coherente con el texto?",
+      "options": [
+        "(7): Además, este oficio resulta sumamente favorable y positivo para las localidades donde todavía se mantiene vigente su elaboración.",
+        "(7): Además, este oficio permitió crear códices y mapas ceremoniales que conservaron la memoria de los antiguos pueblos mesoamericanos.",
+        "(7): Además, este oficio obliga a las localidades a sustituir la agricultura por talleres turísticos dedicados exclusivamente a vender recuerdos.",
+        "(7): Además, este oficio genera ingresos para las familias de estas localidades mediante la venta de piezas en ferias culturales y permite transmitir la técnica artesanal a las nuevas generaciones."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecto. Sustituye una expresión vaga por adjetivos igualmente generales («favorable y positivo»), sin aportar ejemplos ni detalles concretos.",
+        "Incorrecto. Repite información histórica ya presentada en el enunciado (2) en lugar de especificar los beneficios actuales del oficio.",
+        "Incorrecto. Distorsiona el sentido del borrador al presentar el oficio como una obligación perjudicial en vez de concretar sus beneficios.",
+        "Correcto. Precisa en qué consisten los beneficios mediante dos aspectos concretos y coherentes con el texto: ingresos económicos por ventas y transmisión intergeneracional del saber artesanal."
+      ],
+      "solution": "La reescritura correcta reemplaza la frase abstracta «beneficios importantes» por dos aportes específicos —ingresos familiares en ferias culturales y transmisión de la técnica a nuevas generaciones— que enlazan naturalmente con el cierre del enunciado (8).",
+      "hint": "Elige la opción que sustituya la idea vaga por ejemplos concretos de beneficios actuales, sin repetir datos previos ni cambiar el sentido positivo del enunciado.",
+      "operation": "particularización"
+    }
+  ]
+}

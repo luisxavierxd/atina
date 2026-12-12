@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, la recta de ecuación $2x - 5y = 30$ forma un triángulo con el eje $x$ y el eje $y$. ¿Cuál es el área, en unidades cuadradas, de dicho triángulo?",
+  "answer": "45",
+  "accept": [],
+  "solution": "Encontramos las intersecciones de la recta $2x - 5y = 30$ con los ejes coordenados:\n\n- Intersección con el eje $x$ ($y = 0$): $2x = 30 \\implies x = 15$, es decir, el punto $(15, 0)$.\n- Intersección con el eje $y$ ($x = 0$): $-5y = 30 \\implies y = -6$, es decir, el punto $(0, -6)$.\n\nLos vértices del triángulo rectángulo son $(0, 0)$, $(15, 0)$ y $(0, -6)$, por lo que sus catetos miden $15$ y $|-6| = 6$ unidades.\n\nEl área es:\n\n$$\\text{Área} = \\frac{15 \\times 6}{2} = \\frac{90}{2} = 45$$",
+  "hint": "Determina los puntos donde la recta corta al eje $x$ y al eje $y$; las longitudes de los catetos son los valores absolutos de esas intersecciones.",
+  "check": {
+    "answer": "45"
+  }
+}

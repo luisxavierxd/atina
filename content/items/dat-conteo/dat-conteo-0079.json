@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un cuestionario rápido de Historia consta de $5$ preguntas de verdadero o falso. Si un estudiante contesta las $5$ preguntas sin dejar ninguna en blanco, ¿de cuántas maneras distintas puede responder el cuestionario?",
+  "options": [
+    "$10$",
+    "$25$",
+    "$32$",
+    "$120$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este error ocurre al multiplicar $5 \\times 2 = 10$ en lugar de multiplicar $2$ por sí mismo $5$ veces.",
+    "Este error ocurre al invertir la base y el exponente, calculando $5^2 = 25$ en vez de $2^5$.",
+    "Es correcta. Cada una de las $5$ preguntas tiene $2$ respuestas posibles independientes, por lo que hay $2^5 = 32$ formas distintas de contestar el cuestionario.",
+    "Este error ocurre al calcular $5! = 120$, confundiendo decisiones repetibles independientes con permutaciones de $5$ elementos distintos."
+  ],
+  "solution": "Cada una de las $5$ preguntas puede responderse de $2$ maneras distintas (verdadero o falso), y la respuesta de una pregunta no limita las demás.\n\nPor el principio multiplicativo:\n$$2 \\times 2 \\times 2 \\times 2 \\times 2 = 2^5 = 32$$\n\nEl estudiante puede responder el cuestionario de $32$ maneras distintas.",
+  "hint": "Determina cuántas opciones tiene cada pregunta de manera independiente y aplica el principio multiplicativo a las $5$ preguntas.",
+  "check": {
+    "answer": "32",
+    "options": [
+      "10",
+      "25",
+      "32",
+      "120"
+    ]
+  }
+}

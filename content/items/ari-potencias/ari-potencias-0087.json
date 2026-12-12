@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $\\left(\\frac{3}{\\sqrt{10} - \\sqrt{2}} - \\frac{3}{\\sqrt{10} + \\sqrt{2}}\\right)^2$?",
+  "answer": "9/8",
+  "accept": [],
+  "solution": "Primero combinamos las fracciones dentro del paréntesis usando un denominador común (diferencia de cuadrados):\n\n$$(\\sqrt{10} - \\sqrt{2})(\\sqrt{10} + \\sqrt{2}) = (\\sqrt{10})^2 - (\\sqrt{2})^2 = 10 - 2 = 8$$\n\nEl numerador resultante es:\n\n$$3(\\sqrt{10} + \\sqrt{2}) - 3(\\sqrt{10} - \\sqrt{2}) = 3\\sqrt{10} + 3\\sqrt{2} - 3\\sqrt{10} + 3\\sqrt{2} = 6\\sqrt{2}$$\n\nSimplificamos la fracción dentro del paréntesis:\n\n$$\\frac{6\\sqrt{2}}{8} = \\frac{3\\sqrt{2}}{4}$$\n\nFinalmente, elevamos al cuadrado:\n\n$$\\left(\\frac{3\\sqrt{2}}{4}\\right)^2 = \\frac{9 \\cdot 2}{16} = \\frac{18}{16} = \\frac{9}{8}$$",
+  "hint": "Antes de elevar al cuadrado, racionaliza cada fracción o combínalas usando su denominador común, que forma una diferencia de cuadrados.",
+  "check": {
+    "answer": "Rational(9,8)"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0046",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "segmentId": "segmento-0046",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Cuál de los siguientes enunciados conviene eliminar porque se aparta del tema central del párrafo?",
+      "options": [
+        "Eliminar el enunciado (1)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el enunciado (1) presenta el tema, la ubicación y la composición de la barrera coralina, información indispensable para iniciar el párrafo.",
+        "Incorrecta: el enunciado (4) describe una función ecológica clave de los arrecifes y se relaciona directamente con su importancia.",
+        "Correcta: el enunciado (5) introduce una digresión sobre turismo en zonas arqueológicas tierra adentro que rompe el hilo temático del texto.",
+        "Incorrecta: el enunciado (7) ofrece un cierre coherente al exponer las medidas de conservación frente al deterioro descrito en (6)."
+      ],
+      "solution": "Eliminar el enunciado (5) devuelve unidad temática al párrafo y permite que el contraste introducido por «Sin embargo» en (6) enlace de forma directa con los beneficios ecológicos expuestos hasta (4).",
+      "hint": "Revisa qué oración habla de un asunto ajeno a la función ecológica, las amenazas o la conservación de los arrecifes.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Cuál opción integra de manera más clara y precisa los enunciados (2) y (3)?",
+      "options": [
+        "(2) y (3): Los arrecifes absorben gran parte de la fuerza del oleaje durante las tormentas tropicales y así evitan que las playas cercanas sufran erosión severa.",
+        "(2) y (3): Los arrecifes absorben gran parte de la fuerza del oleaje durante las tormentas tropicales, aunque evitan que las playas cercanas sufran erosión severa.",
+        "(2) y (3): Las playas cercanas evitan que los arrecifes sufran erosión severa porque absorben gran parte de la fuerza del oleaje durante las tormentas tropicales.",
+        "(2) y (3): Durante las tormentas tropicales, los arrecifes absorben la erosión severa y por eso las playas cercanas pierden gran parte de la fuerza del oleaje."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: une ambas ideas en una sola oración fluida, suprime la repetición de «los arrecifes» y conserva intacta la relación de causa y efecto.",
+        "Incorrecta: el conector concesivo «aunque» introduce una oposición inexistente y altera la relación lógica entre absorber el oleaje y evitar la erosión.",
+        "Incorrecta: invierte los sujetos y atribuye a las playas la función protectora que en realidad desempeñan los arrecifes.",
+        "Incorrecta: mezcla de forma ilógica los conceptos de erosión y oleaje, distorsionando por completo el sentido original."
+      ],
+      "solution": "La primera opción elimina la redundancia entre (2) y (3) y mantiene mediante «y así» el vínculo causal entre la absorción del oleaje y la protección de las playas contra la erosión.",
+      "hint": "Verifica qué reescritura elimina repeticiones sin invertir a los sujetos ni cambiar el nexo de causa y consecuencia.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Cuál opción sustituye la enumeración del enunciado (4) mediante un término general adecuado sin alterar el sentido original?",
+      "options": [
+        "(4): Además, sus cavidades calcáreas brindan refugio y alimento a todos los seres vivos del planeta que dependen del ecosistema.",
+        "(4): Además, sus cavidades calcáreas brindan refugio y alimento a numerosas especies de peces que dependen del ecosistema.",
+        "(4): Además, sus cavidades calcáreas brindan refugio y alimento a distintos animales terrestres y aves que dependen del ecosistema.",
+        "(4): Además, sus cavidades calcáreas brindan refugio y alimento a una gran diversidad de fauna marina que depende del ecosistema."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: «todos los seres vivos del planeta» es una generalización excesiva que exagera e imprecisa el alcance real del arrecife.",
+        "Incorrecta: al limitarse a «especies de peces», deja fuera a las langostas, pulpos, tortugas marinas y erizos mencionados originalmente.",
+        "Incorrecta: cambia el referente hacia animales terrestres y aves, lo cual contradice la enumeración de especies marinas del borrador.",
+        "Correcta: «una gran diversidad de fauna marina» engloba con precisión a peces, crustáceos, moluscos, reptiles y equinodermos marinos."
+      ],
+      "solution": "Sustituir la lista por «una gran diversidad de fauna marina» sintetiza todos los ejemplos del enunciado (4) con exactitud conceptual, sin caer en exageraciones ni excluir grupos mencionados.",
+      "hint": "Busca una expresión incluyente que abarque a todos los animales mencionados en (4) sin exagerar su alcance ni excluir especies.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Cuál opción conviene añadir después del enunciado (6) para particularizar con un ejemplo concreto el deterioro mencionado?",
+      "options": [
+        "Después de (6): Este problema preocupa desde hace décadas a las personas interesadas en la naturaleza.",
+        "Después de (6): Por ejemplo, el calentamiento del agua provoca el blanqueamiento de los corales, un fenómeno que los debilita y puede causar su muerte.",
+        "Después de (6): En contraste, los pólipos coralinos construyen sus esqueletos minerales lentamente durante cientos de años.",
+        "Después de (6): Por ejemplo, el turismo de buceo en la región ha impulsado la apertura de nuevos hoteles frente al mar."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: aporta un comentario vago y general sobre la preocupación social, pero no presenta ningún ejemplo específico del deterioro.",
+        "Correcta: ilustra de manera directa y concreta cómo el aumento de la temperatura marina mencionado en (6) daña a los corales.",
+        "Incorrecta: introduce un dato biológico sobre la formación del coral que desvía el enfoque en lugar de ejemplificar su deterioro.",
+        "Incorrecta: aunque usa el marcador «Por ejemplo», se refiere al crecimiento hotelero y no explica cómo se deterioran los arrecifes."
+      ],
+      "solution": "La segunda opción desarrolla de forma específica la causa señalada en (6) mediante un ejemplo concreto —el blanqueamiento coralino—, lo que refuerza la claridad informativa antes de pasar a las soluciones en (7).",
+      "hint": "Comprueba qué enunciado ofrece un caso específico y verificable que ilustre directamente el daño mencionado en (6).",
+      "operation": "particularización"
+    }
+  ]
+}

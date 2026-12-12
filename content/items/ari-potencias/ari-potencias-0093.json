@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un laboratorio de biología en Mérida se midió un grano de polen con un grosor de $4.5 \\times 10^{-3}$ centímetros. ¿Cuál es esta medida expresada en notación decimal?",
+  "options": [
+    "$0.00045$",
+    "$0.0045$",
+    "$0.045$",
+    "$4{,}500$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Corresponde a $4.5 \\times 10^{-4}$; se colocaron tres ceros después del punto decimal en lugar de recorrer el punto tres posiciones a la izquierda.",
+    "Correcta. El exponente $-3$ indica recorrer el punto decimal $3$ lugares a la izquierda en $4.5$, lo que produce $0.0045$.",
+    "Incorrecta. Corresponde a $4.5 \\times 10^{-2}$; el punto decimal solo se recorrió dos lugares a la izquierda.",
+    "Incorrecta. Resulta de ignorar el signo negativo del exponente y calcular $4.5 \\times 10^3 = 4{,}500$."
+  ],
+  "solution": "Multiplicar por $10^{-3}$ equivale a dividir entre $1{,}000$, es decir, recorrer el punto decimal $3$ posiciones hacia la izquierda:\n\n$$4.5 \\times 10^{-3} = \\frac{4.5}{1{,}000} = 0.0045.$$",
+  "hint": "Un exponente negativo en una potencia de $10$ indica cuántos lugares se recorre el punto decimal hacia la izquierda.",
+  "check": {
+    "answer": "Rational(9, 2000)",
+    "options": [
+      "Rational(9, 20000)",
+      "Rational(9, 2000)",
+      "Rational(9, 200)",
+      "4500"
+    ]
+  }
+}

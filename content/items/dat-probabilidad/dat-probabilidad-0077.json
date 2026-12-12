@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En su camino al trabajo en Guadalajara, un ciclista cruza dos semáforos que cambian de manera independiente. La probabilidad de encontrar el primer semáforo en verde es $\\frac{3}{5}$ y la de encontrar el segundo en verde es $\\frac{1}{4}$. ¿Cuál es la probabilidad de que encuentre el primer semáforo en verde y el segundo **no** esté en verde?",
+  "options": [
+    "$\\frac{3}{20}$",
+    "$\\frac{3}{10}$",
+    "$\\frac{9}{20}$",
+    "$\\frac{17}{20}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Paso omitido: multiplica $\\frac{3}{5} \\cdot \\frac{1}{4} = \\frac{3}{20}$, que corresponde a que ambos semáforos estén en verde, sin aplicar el complemento al segundo.",
+    "Error de complemento: aplica el complemento a ambos semáforos y multiplica $\\frac{2}{5} \\cdot \\frac{3}{4} = \\frac{6}{20} = \\frac{3}{10}$.",
+    "Correcta: la probabilidad de que el segundo semáforo no esté en verde es $1 - \\frac{1}{4} = \\frac{3}{4}$; al ser independientes, se multiplica $\\frac{3}{5} \\cdot \\frac{3}{4} = \\frac{9}{20}$.",
+    "Operación incorrecta: suma las probabilidades dadas ($\\frac{3}{5} + \\frac{1}{4} = \\frac{17}{20}$) en lugar de usar el complemento y multiplicar."
+  ],
+  "solution": "1. La probabilidad de que el primer semáforo esté en verde es:\n$$P(V_1) = \\frac{3}{5}$$\n2. La probabilidad de que el segundo semáforo **no** esté en verde es el complemento:\n$$P(V_2^c) = 1 - \\frac{1}{4} = \\frac{3}{4}$$\n3. Como los semáforos cambian de forma independiente, multiplicamos ambas probabilidades:\n$$P(V_1 \\cap V_2^c) = \\frac{3}{5} \\cdot \\frac{3}{4} = \\frac{9}{20}$$",
+  "hint": "Calcula primero la probabilidad de que el segundo semáforo no esté en verde y luego aplica la regla del producto para eventos independientes.",
+  "check": {
+    "answer": "Rational(9,20)",
+    "options": [
+      "Rational(3,20)",
+      "Rational(3,10)",
+      "Rational(9,20)",
+      "Rational(17,20)"
+    ]
+  }
+}

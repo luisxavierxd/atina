@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un agricultor de Sinaloa empaca su cosecha de mangos en cajas iguales. Si coloca $8$ kilogramos en cada caja, llena todas las cajas y le sobran $30$ kilogramos de mango. Si en cambio coloca $11$ kilogramos por caja, llena todas las cajas menos la última, la cual no queda vacía y contiene menos de $5$ kilogramos. ¿Cuántos kilogramos de mango cosechó en total?",
+  "answer": "134",
+  "accept": [],
+  "solution": "Sea $n$ el número entero positivo de cajas. Por el primer reparto, el total de kilogramos de mango es:\n\n$M = 8n + 30$\n\nEn el segundo reparto, las primeras $n - 1$ cajas llevan $11$ kilogramos cada una, es decir, $11(n - 1)$ kilogramos. Lo que queda en la última caja es:\n\n$(8n + 30) - 11(n - 1) = 8n + 30 - 11n + 11 = 41 - 3n$\n\nComo la última caja no queda vacía y tiene menos de $5$ kilogramos, se cumple la doble inecuación:\n\n$0 < 41 - 3n < 5$\n\nResolvemos cada parte:\n- De $41 - 3n < 5$ obtenemos $36 < 3n$, luego $n > 12$.\n- De $0 < 41 - 3n$ obtenemos $3n < 41$, luego $n < \\frac{41}{3} \\approx 13.67$.\n\nEl único número entero que satisface $12 < n < \\frac{41}{3}$ es $n = 13$.\n\nFinalmente, calculamos el total de kilogramos cosechados:\n\n$M = 8(13) + 30 = 104 + 30 = 134$\n\nComprobación: con $13$ cajas y $134$ kg, al poner $11$ kg en las primeras $12$ cajas se usan $132$ kg y quedan $2$ kg en la última caja ($0 < 2 < 5$).",
+  "hint": "Representa el total de kilogramos en función del número de cajas $n$, resta lo que cabe en $n - 1$ cajas de $11$ kilogramos y acota el sobrante entre $0$ y $5$.",
+  "check": {
+    "answer": "134"
+  }
+}

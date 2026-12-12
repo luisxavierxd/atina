@@ -1,0 +1,28 @@
+{
+  "id": "alg-sistemas-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones, donde $x \\neq 0$ y $y \\neq 0$:\n\n$\\frac{5}{x} + \\frac{3}{y} = 6$\n$\\frac{10}{x} - \\frac{9}{y} = 2$\n\n¿Cuál es el valor de $x + y$?",
+  "answer": "11/4",
+  "accept": [
+    "2.75",
+    "22/8"
+  ],
+  "solution": "Tratamos $\\frac{1}{x}$ y $\\frac{1}{y}$ como las incógnitas del sistema lineal. Multiplicamos la primera ecuación por $3$ para eliminar el término con $y$:\n\n$\\frac{15}{x} + \\frac{9}{y} = 18$\n\nSumamos este resultado con la segunda ecuación ($\\frac{10}{x} - \\frac{9}{y} = 2$):\n\n$\\frac{25}{x} = 20$\n\nDespejamos $x$:\n\n$x = \\frac{25}{20} = \\frac{5}{4}$\n\nSustituimos $\\frac{5}{x} = 4$ (ya que $\\frac{5}{5/4} = 4$) en la primera ecuación:\n\n$4 + \\frac{3}{y} = 6$\n$\\frac{3}{y} = 2$\n$y = \\frac{3}{2}$\n\nComprobamos en la segunda ecuación: $\\frac{10}{5/4} - \\frac{9}{3/2} = 8 - 6 = 2$.\n\nFinalmente calculamos $x + y$:\n\n$x + y = \\frac{5}{4} + \\frac{3}{2} = \\frac{5}{4} + \\frac{6}{4} = \\frac{11}{4} = 2.75$",
+  "hint": "No multipliques por $xy$; en lugar de eso, elimina directamente el término $\\frac{9}{y}$ multiplicando la primera ecuación por $3$ y sumando ambas ecuaciones.",
+  "check": {
+    "answer": "Rational(11,4)"
+  }
+}

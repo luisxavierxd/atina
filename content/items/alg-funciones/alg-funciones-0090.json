@@ -1,0 +1,29 @@
+{
+  "id": "alg-funciones-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, la gráfica de una función cuadrática $f$ interseca al eje $y$ en el punto $(0, 24)$, es tangente al eje $x$ en un punto $(r, 0)$ con $r > 2$ y cumple que $f(2) = 6$. ¿Cuál es el valor de $f(7)$?",
+  "answer": "27/2",
+  "accept": [
+    "13.5",
+    "54/4",
+    "81/6"
+  ],
+  "solution": "1. Como la parábola es tangente al eje $x$ en $(r, 0)$, ese punto es su vértice, por lo que la función puede escribirse en forma de vértice como:\n\n$$f(x) = a(x - r)^2$$\n\n2. Usamos las condiciones $f(0) = 24$ y $f(2) = 6$:\n\n$$a(0 - r)^2 = 24 \\implies ar^2 = 24$$\n$$a(2 - r)^2 = 6$$\n\n3. Dividimos la segunda ecuación entre la primera (como $a \\ne 0$ y $r > 2 > 0$):\n\n$$\\frac{a(2 - r)^2}{ar^2} = \\frac{6}{24} \\implies \\left(\\frac{2 - r}{r}\\right)^2 = \\frac{1}{4}$$\n\nAl extraer raíz cuadrada obtenemos $\\frac{2 - r}{r} = \\pm \\frac{1}{2}$. Como se indica que $r > 2$, tenemos $2 - r < 0$, por lo que elegimos el signo negativo:\n\n$$\\frac{2 - r}{r} = -\\frac{1}{2} \\implies 2(2 - r) = -r \\implies 4 - 2r = -r \\implies r = 4$$\n\n(La otra opción, $\\frac{2 - r}{r} = \\frac{1}{2}$, daría $r = \\frac{4}{3}$, que no cumple $r > 2$.)\n\n4. Sustituimos $r = 4$ en $ar^2 = 24$ para encontrar $a$:\n\n$$16a = 24 \\implies a = \\frac{24}{16} = \\frac{3}{2}$$\n\n5. Así, $f(x) = \\frac{3}{2}(x - 4)^2$. Finalmente, evaluamos en $x = 7$:\n\n$$f(7) = \\frac{3}{2}(7 - 4)^2 = \\frac{3}{2}(9) = \\frac{27}{2} = 13.5$$",
+  "hint": "Si una parábola es tangente al eje $x$ en $(r, 0)$, su vértice está en ese punto y su ecuación tiene la forma $f(x) = a(x - r)^2$; plantea dos ecuaciones con $f(0) = 24$ y $f(2) = 6$, y recuerda aplicar la condición $r > 2$.",
+  "check": {
+    "answer": "Rational(27,2)"
+  }
+}

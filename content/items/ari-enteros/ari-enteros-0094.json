@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una huerta de aguacate en Michoacán se cosecharon $420$ kilogramos de fruto y se empacarán en cajas con capacidad exacta de $18$ kilogramos cada una. Si se llenan todas las cajas posibles por completo y el resto se coloca en una última caja, ¿cuántos kilogramos de aguacate faltan para completar esa última caja?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$23$",
+    "$24$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: $6$ es el residuo de dividir $420$ entre $18$, es decir, los kilogramos que ya se colocaron en la última caja y no los que faltan.",
+    "Correcto: como $420 = 18 \\times 23 + 6$, en la última caja hay $6$ kilogramos, así que faltan $18 - 6 = 12$ kilogramos para completarla.",
+    "Incorrecto: $23$ es el cociente de la división y corresponde únicamente a la cantidad de cajas que se llenaron por completo.",
+    "Incorrecto: $24$ es el número total de cajas utilizadas (las $23$ llenas más la incompleta), no los kilogramos faltantes."
+  ],
+  "solution": "Dividimos el total de aguacate entre la capacidad de cada caja:\n\n$$420 = 18 \\times 23 + 6$$\n\nEsto significa que se llenan $23$ cajas completas y sobran $6\\text{ kg}$, los cuales van en la última caja. Para completar la capacidad de $18\\text{ kg}$ de esa caja faltan:\n\n$$18 - 6 = 12\\text{ kg}$$",
+  "hint": "Divide $420$ entre $18$ para saber cuántos kilogramos quedan en la última caja y luego compáralo con su capacidad total.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "12",
+      "23",
+      "24"
+    ]
+  }
+}

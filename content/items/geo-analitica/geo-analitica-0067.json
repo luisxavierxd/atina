@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un invernadero de Michoacán, un depósito de agua se vacía a ritmo constante. A las $2$ horas de abrir la válvula quedan $340\\text{ L}$ de agua, y a las $5$ horas quedan $220\\text{ L}$. Si la cantidad de agua se modela mediante una recta en el plano cartesiano, ¿cuántos litros contenía el depósito justo al abrir la válvula (en $t = 0$)?",
+  "options": [
+    "$260$",
+    "$380$",
+    "$420$",
+    "$460$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene por un error de signo al despejar la ordenada al origen: restar $80$ en lugar de sumarlo ($340 - 80 = 260$).",
+    "Incorrecta. Resulta de sumar solo una hora de vaciado ($340 + 40 = 380$), suponiendo que los $340\\text{ L}$ corresponden a $t = 1$ y no a $t = 2$.",
+    "Correcta. La tasa de cambio es $m = \\frac{220 - 340}{5 - 2} = -40\\text{ L/h}$. En $2$ horas salieron $80\\text{ L}$, por lo que al inicio había $340 + 80 = 420\\text{ L}$.",
+    "Incorrecta. Proviene de sumar a $340$ la disminución total de $120\\text{ L}$ sin dividir entre las $3$ horas transcurridas ($340 + 120 = 460$)."
+  ],
+  "solution": "Representamos los datos como los puntos $(2, 340)$ y $(5, 220)$.\n\n1. Calculamos la pendiente (tasa de cambio en litros por hora):\n\n$$m = \\frac{220 - 340}{5 - 2} = \\frac{-120}{3} = -40$$\n\n2. Sustituimos el punto $(2, 340)$ en la ecuación $V = mt + b$ para hallar la ordenada al origen $b$ (el volumen inicial en $t = 0$):\n\n$$340 = -40(2) + b$$\n$$340 = -80 + b \\implies b = 340 + 80 = 420$$\n\nEl depósito contenía $420\\text{ L}$ al abrir la válvula.",
+  "hint": "Primero calcula cuántos litros salen cada hora usando la pendiente entre $(2, 340)$ y $(5, 220)$, y luego encuentra la ordenada al origen $b$.",
+  "check": {
+    "answer": "420",
+    "options": [
+      "260",
+      "380",
+      "420",
+      "460"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, la gráfica de la función lineal $f(x) = -\\frac{4}{3}x + 8$ interseca a los ejes $x$ y $y$, formando con ellos un triángulo rectángulo en el primer cuadrante. ¿Cuál es el valor del área de ese triángulo?",
+  "answer": "24",
+  "accept": [],
+  "solution": "Para hallar el área del triángulo rectángulo, determinamos las intersecciones de la recta con los ejes coordenados:\n\n1. Intersección con el eje $y$ (hacemos $x = 0$):\n\n$$f(0) = -\\frac{4}{3}(0) + 8 = 8$$\n\nEl punto es $(0, 8)$, así que la altura del triángulo mide $8$ unidades.\n\n2. Intersección con el eje $x$ (hacemos $f(x) = 0$):\n\n$$-\\frac{4}{3}x + 8 = 0 \\implies \\frac{4}{3}x = 8 \\implies x = \\frac{8 \\cdot 3}{4} = 6$$\n\nEl punto es $(6, 0)$, así que la base del triángulo mide $6$ unidades.\n\n3. Calculamos el área del triángulo:\n\n$$A = \\frac{6 \\cdot 8}{2} = 24$$",
+  "hint": "Determina las coordenadas donde la recta corta al eje $y$ ($x = 0$) y al eje $x$ ($f(x) = 0$); esas distancias desde el origen corresponden a los catetos del triángulo rectángulo.",
+  "check": {
+    "answer": "24"
+  }
+}

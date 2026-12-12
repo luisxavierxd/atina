@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $(x - 8)^2 = 0$, ¿cuál es el valor de $x$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "El único número real cuyo cuadrado es $0$ es el propio $0$, por lo que la expresión dentro del paréntesis debe valer $0$:\n\n$x - 8 = 0$\n\nAl sumar $8$ en ambos lados de la ecuación se obtiene:\n\n$x = 8$",
+  "hint": "Piensa qué número elevado al cuadrado da como resultado $0$.",
+  "check": {
+    "answer": "8"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el resultado de $\\frac{3}{4} \\times \\frac{2}{5}$?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{10}$",
+    "$\\frac{5}{9}$",
+    "$\\frac{15}{8}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al sumar los numeradores ($3 + 2 = 5$) y multiplicar los denominadores ($4 \\times 5 = 20$), simplificando $\\frac{5}{20} = \\frac{1}{4}$.",
+    "Correcta. Al multiplicar numerador con numerador y denominador con denominador se obtiene $\\frac{3 \\times 2}{4 \\times 5} = \\frac{6}{20}$, que al simplificar entre $2$ da $\\frac{3}{10}$.",
+    "Incorrecta. Resulta de sumar numeradores entre sí y denominadores entre sí: $\\frac{3 + 2}{4 + 5} = \\frac{5}{9}$.",
+    "Incorrecta. Corresponde a multiplicar en cruz como si fuera una división: $\\frac{3 \\times 5}{4 \\times 2} = \\frac{15}{8}$."
+  ],
+  "solution": "Multiplicamos los numeradores entre sí y los denominadores entre sí:\n\n$$\\frac{3}{4} \\times \\frac{2}{5} = \\frac{3 \\times 2}{4 \\times 5} = \\frac{6}{20}$$\n\nSimplificamos dividiendo numerador y denominador entre $2$:\n\n$$\\frac{6}{20} = \\frac{3}{10}$$",
+  "hint": "En la multiplicación de fracciones se multiplican los numeradores entre sí y los denominadores entre sí; al final, simplifica el resultado.",
+  "check": {
+    "answer": "Rational(3,10)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(3,10)",
+      "Rational(5,9)",
+      "Rational(15,8)"
+    ]
+  }
+}

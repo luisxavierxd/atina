@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para ir de su casa al parque, Mateo puede tomar $2$ rutas distintas hasta la plaza y, desde la plaza, $4$ caminos diferentes hasta el parque. ¿De cuántas maneras distintas puede llegar Mateo de su casa al parque pasando por la plaza?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este error ocurre al tomar únicamente el mayor número de caminos de una etapa, sin combinarlo con las $2$ rutas de la primera etapa.",
+    "Este error ocurre al sumar las opciones de ambas etapas ($2 + 4 = 6$) en lugar de multiplicarlas.",
+    "Es correcta. Por el principio multiplicativo, por cada una de las $2$ rutas hacia la plaza hay $4$ caminos hacia el parque, lo que da $2 \\times 4 = 8$ recorridos distintos.",
+    "Este error ocurre al calcular una potencia ($2^4 = 16$) o multiplicar dos veces por $2$, en vez de aplicar directamente $2 \\times 4$."
+  ],
+  "solution": "El trayecto se divide en dos etapas sucesivas:\n\n1. De la casa a la plaza: $2$ rutas posibles.\n2. De la plaza al parque: $4$ caminos posibles.\n\nPor el principio multiplicativo, el número total de maneras distintas de completar el recorrido es:\n$$2 \\times 4 = 8$$",
+  "hint": "Por cada una de las rutas que llegan a la plaza, cuenta cuántos caminos diferentes pueden continuarse hacia el parque.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ]
+  }
+}

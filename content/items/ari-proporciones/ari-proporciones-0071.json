@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un grupo de secundaria hay $40$ estudiantes. Si el $25\\%$ de ellos participa en el coro escolar, ¿cuántos estudiantes participan en el coro?",
+  "options": [
+    "$10$",
+    "$15$",
+    "$25$",
+    "$30$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el $25\\%$ equivale a la cuarta parte, y $\\frac{40}{4} = 10$ estudiantes.",
+    "Incorrecta: resulta de restar $40 - 25 = 15$, tratando el porcentaje como una cantidad directa de estudiantes.",
+    "Incorrecta: confunde el valor del porcentaje ($25\\%$) con el número de estudiantes.",
+    "Incorrecta: corresponde al $75\\%$ restante ($40 - 10 = 30$), es decir, los estudiantes que no participan en el coro."
+  ],
+  "solution": "Para encontrar el $25\\%$ de $40$, multiplicamos $40$ por $\\frac{25}{100} = \\frac{1}{4}$:\n\n$$40 \\times \\frac{1}{4} = 10$$\n\nPor lo tanto, participan $10$ estudiantes en el coro.",
+  "hint": "Recuerda que el $25\\%$ representa una cuarta parte del total.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "10",
+      "15",
+      "25",
+      "30"
+    ]
+  }
+}

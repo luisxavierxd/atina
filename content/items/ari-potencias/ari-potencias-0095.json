@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una central solar en Sonora genera $3.6 \\times 10^8$ watts de potencia eléctrica. Si cada vivienda equipada con aire acondicionado requiere $4.5 \\times 10^3$ watts, ¿cuántas viviendas puede abastecer simultáneamente esta central?",
+  "options": [
+    "$8 \\times 10^4$",
+    "$1.25 \\times 10^5$",
+    "$8 \\times 10^5$",
+    "$8 \\times 10^6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al dividir $\\frac{3.6 \\times 10^8}{4.5 \\times 10^3}$ se obtiene $0.8 \\times 10^5$, que al ajustarse a notación científica equivale a $8 \\times 10^4$.",
+    "Incorrecta. Resulta de invertir el cociente de los coeficientes ($\\frac{4.5}{3.6} = 1.25$) y mantener $10^{8-3} = 10^5$.",
+    "Incorrecta. Al pasar $0.8 \\times 10^5$ a notación científica se cambió $0.8$ por $8$, pero se olvidó disminuir el exponente en una unidad.",
+    "Incorrecta. Al reescribir $0.8 \\times 10^5$ con coeficiente $8$, se sumó $1$ al exponente en lugar de restarlo ($5 + 1 = 6$)."
+  ],
+  "solution": "Dividimos la potencia total entre el consumo por vivienda:\n\n$$\\frac{3.6 \\times 10^8}{4.5 \\times 10^3} = \\frac{3.6}{4.5} \\times 10^{8-3} = \\frac{36}{45} \\times 10^5 = \\frac{4}{5} \\times 10^5 = 0.8 \\times 10^5.$$\n\nPara expresar el resultado en notación científica, escribimos $0.8 = 8 \\times 10^{-1}$:\n\n$$0.8 \\times 10^5 = (8 \\times 10^{-1}) \\times 10^5 = 8 \\times 10^4.$$",
+  "hint": "Divide los coeficientes y resta los exponentes de las potencias de $10$; al final, ajusta el resultado para que el coeficiente quede entre $1$ y $10$.",
+  "check": {
+    "answer": "8*10**4",
+    "options": [
+      "8*10**4",
+      "Rational(5, 4)*10**5",
+      "8*10**5",
+      "8*10**6"
+    ]
+  }
+}

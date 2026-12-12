@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de danza folclórica en Campeche se preguntó a los integrantes cuántos hermanos tiene cada uno. La siguiente tabla resume las respuestas, donde $k$ representa una cantidad desconocida de integrantes:\n\n| Número de hermanos | Cantidad de integrantes |\n| :---: | :---: |\n| $0$ | $4$ |\n| $1$ | $5$ |\n| $2$ | $k$ |\n| $3$ | $3$ |\n\nSi la media aritmética del número de hermanos del grupo es $1.5$, ¿cuál es el valor de $k$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$6$",
+    "$8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Resulta de olvidar sumar $k$ en el total de integrantes del denominador, resolviendo $\\frac{14 + 2k}{12} = 1.5$, lo que da $k = 2$.",
+    "Incorrecto. Resulta de desarrollar mal $1.5(12 + k)$ como $18 + k$ en lugar de $18 + 1.5k$, lo que lleva a $14 + 2k = 18 + k$ y a $k = 4$.",
+    "Incorrecto. Corresponde al valor de $k$ que hace que la mediana (y no la media) sea $1.5$, igualando $4 + 5 = k + 3$.",
+    "Correcto. Al plantear $\\frac{0(4) + 1(5) + 2k + 3(3)}{4 + 5 + k + 3} = 1.5$ se obtiene $14 + 2k = 18 + 1.5k$, de donde $0.5k = 4$ y $k = 8$."
+  ],
+  "solution": "Expresamos la suma total de hermanos y el total de integrantes en términos de $k$:\n\n- Total de hermanos: $0(4) + 1(5) + 2k + 3(3) = 14 + 2k$.\n- Total de integrantes: $4 + 5 + k + 3 = 12 + k$.\n\nComo la media es $1.5$, planteamos la ecuación:\n\n$$\\frac{14 + 2k}{12 + k} = 1.5$$\n\nMultiplicamos ambos lados por $12 + k$:\n\n$$14 + 2k = 1.5(12 + k)$$\n$$14 + 2k = 18 + 1.5k$$\n$$0.5k = 4 \\implies k = 8$$",
+  "hint": "Escribe una ecuación para la media recordando que $k$ aparece tanto en el total de hermanos como en el total de integrantes.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ]
+  }
+}

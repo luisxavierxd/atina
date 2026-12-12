@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un invernadero de flores en Xochimilco se instalaron dos sistemas de riego por goteo, $A$ y $B$, que funcionan de manera independiente. Durante un día seco, la probabilidad de que el sistema $A$ se active automáticamente es $\\frac{2}{5}$. Si la probabilidad de que al menos uno de los dos sistemas se active es $\\frac{4}{5}$, ¿cuál es la probabilidad de que el sistema $B$ se active?",
+  "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{2}{3}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a $1 - P(B) = \\frac{1}{3}$, que es la probabilidad de que el sistema $B$ no se active; faltó restarla a $1$.",
+    "Incorrecta: resulta de restar $\\frac{4}{5} - \\frac{2}{5} = \\frac{2}{5}$, suponiendo erróneamente que los eventos son mutuamente excluyentes.",
+    "Incorrecta: se obtiene al dividir $\\frac{2}{5} \\div \\frac{4}{5} = \\frac{1}{2}$ o al usar $P(A)$ en vez de $1 - P(A)$ en el producto de complementos.",
+    "Correcta: como $P(\\text{ninguno}) = 1 - \\frac{4}{5} = \\frac{1}{5}$ y $1 - P(A) = \\frac{3}{5}$, se cumple $\\frac{3}{5}(1 - P(B)) = \\frac{1}{5}$, de donde $1 - P(B) = \\frac{1}{3}$ y $P(B) = \\frac{2}{3}$."
+  ],
+  "solution": "Sea $p = P(B)$. El complemento de que al menos uno se active es que ninguno se active:\n$$P(\\text{ninguno}) = 1 - \\frac{4}{5} = \\frac{1}{5}$$\nLa probabilidad de que el sistema $A$ no se active es $1 - \\frac{2}{5} = \\frac{3}{5}$, y la de que $B$ no se active es $1 - p$. Por independencia:\n$$\\frac{3}{5}(1 - p) = \\frac{1}{5}$$\nMultiplicamos ambos lados por $5$ y dividimos entre $3$:\n$$1 - p = \\frac{1}{3}$$\nDespejamos $p$:\n$$p = 1 - \\frac{1}{3} = \\frac{2}{3}$$",
+  "hint": "Expresa la probabilidad de que ninguno de los dos sistemas se active como el producto de las probabilidades de que cada uno no se active.",
+  "check": {
+    "answer": "Rational(2,3)",
+    "options": [
+      "Rational(1,3)",
+      "Rational(2,5)",
+      "Rational(1,2)",
+      "Rational(2,3)"
+    ]
+  }
+}

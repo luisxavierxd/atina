@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el conjunto solución de la inecuación $5 - 2(x - 3) \\le 9$?",
+  "options": [
+    "$x \\ge -5$",
+    "$x \\le 1$",
+    "$x \\ge 1$",
+    "$x \\le 6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se cometió un error de signo al distribuir $-2(-3)$ como $-6$, obteniendo $5 - 2x - 6 \\le 9$, de donde $x \\ge -5$.",
+    "Incorrecta. Al dividir $-2x \\le -2$ entre $-2$ se olvidó invertir el sentido de la desigualdad.",
+    "Correcta. Al distribuir resulta $5 - 2x + 6 \\le 9$, luego $-2x \\le -2$, y al dividir entre $-2$ se invierte la desigualdad: $x \\ge 1$.",
+    "Incorrecta. Se restó $5 - 2 = 3$ antes de aplicar la propiedad distributiva, resolviendo $3(x - 3) \\le 9$, que lleva a $x \\le 6$."
+  ],
+  "solution": "1. Aplicamos la propiedad distributiva cuidando el signo de $-2$:\n\n$$5 - 2x + 6 \\le 9$$\n\n2. Reducimos términos semejantes:\n\n$$11 - 2x \\le 9$$\n\n3. Restamos $11$ en ambos lados:\n\n$$-2x \\le -2$$\n\n4. Dividimos entre $-2$ e invertimos el sentido de la desigualdad:\n\n$$x \\ge 1$$",
+  "hint": "Primero multiplica $-2$ por cada término dentro del paréntesis (no restes $5 - 2$ antes) y recuerda invertir el signo si divides entre un número negativo.",
+  "check": {
+    "answer": "x >= 1",
+    "options": [
+      "x >= -5",
+      "x <= 1",
+      "x >= 1",
+      "x <= 6"
+    ]
+  }
+}

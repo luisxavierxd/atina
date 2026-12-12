@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0082",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un almacén de refacciones en Chihuahua hay $8$ cajas selladas, de las cuales $3$ contienen piezas defectuosas y $5$ contienen piezas en buen estado. Si un inspector selecciona $2$ cajas distintas al azar (sin importar el orden), ¿de cuántas maneras diferentes puede elegirlas de modo que al menos una de las dos tenga piezas defectuosas?",
+  "options": [
+    "$15$",
+    "$18$",
+    "$21$",
+    "$28$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este error ocurre al contar únicamente las selecciones con exactamente una caja defectuosa y una en buen estado ($3 \\times 5 = 15$), olvidando el caso en que ambas cajas son defectuosas.",
+    "Es correcta. Del total de pares posibles, $\\binom{8}{2} = 28$, se restan los pares en los que ambas cajas están en buen estado, $\\binom{5}{2} = 10$, resultando $28 - 10 = 18$.",
+    "Este error ocurre al elegir una caja defectuosa ($3$ opciones) y cualquiera de las $7$ restantes ($3 \\times 7 = 21$), lo que cuenta dos veces los pares formados por dos cajas defectuosas.",
+    "Este error ocurre al calcular el total de pares posibles $\\binom{8}{2} = 28$ sin descontar aquellos donde ninguna caja es defectuosa."
+  ],
+  "solution": "Podemos resolverlo por conteo complementario:\n\n1. Total de maneras de elegir $2$ cajas entre las $8$ disponibles:\n$$\\binom{8}{2} = \\frac{8 \\times 7}{2} = 28$$\n\n2. Maneras de elegir $2$ cajas en las que **ninguna** sea defectuosa (ambas de las $5$ en buen estado):\n$$\\binom{5}{2} = \\frac{5 \\times 4}{2} = 10$$\n\n3. Restamos para obtener las selecciones con **al menos una** caja defectuosa:\n$$28 - 10 = 18$$\n\n(También puede verificarse por casos: $1$ defectuosa y $1$ buena da $3 \\times 5 = 15$, más $2$ defectuosas da $\\binom{3}{2} = 3$; en total $15 + 3 = 18$.)",
+  "hint": "En lugar de contar todos los casos favorables, intenta restar al total de parejas posibles aquellas en las que ninguna caja es defectuosa.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "15",
+      "18",
+      "21",
+      "28"
+    ]
+  }
+}

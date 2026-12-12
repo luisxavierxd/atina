@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Sea la función $g(x) = x^2 + 5$. ¿Cuál es el valor de $g(3)$?",
+  "options": [
+    "$8$",
+    "$11$",
+    "$14$",
+    "$64$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de sumar $3 + 5 = 8$ sin elevar la variable al cuadrado.",
+    "Incorrecta. Proviene de confundir $x^2$ con $2x$ y calcular $2(3) + 5 = 11$.",
+    "Correcta. Al sustituir $x = 3$ se obtiene $g(3) = 3^2 + 5 = 9 + 5 = 14$.",
+    "Incorrecta. Se obtiene al sumar antes de elevar al cuadrado: $(3 + 5)^2 = 8^2 = 64$."
+  ],
+  "solution": "Para evaluar $g(3)$, sustituimos $x = 3$ en la regla de correspondencia:\n\n$$g(3) = 3^2 + 5 = 9 + 5 = 14$$\n\nPor lo tanto, el valor buscado es $14$.",
+  "hint": "Sustituye $x$ por $3$ en la expresión y recuerda elevar primero al cuadrado antes de sumar $5$.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "8",
+      "11",
+      "14",
+      "64"
+    ]
+  }
+}

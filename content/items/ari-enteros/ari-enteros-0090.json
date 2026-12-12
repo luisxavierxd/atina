@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la suma de todos los números enteros positivos $n$ para los cuales la expresión $\\frac{2n + 50}{n + 3}$ es un número entero?",
+  "answer": "69",
+  "accept": [],
+  "solution": "Reescribimos el numerador en función del denominador $n + 3$:\n\n$$2n + 50 = 2(n + 3) + 44$$\n\nSeparamos la fracción:\n\n$$\\frac{2n + 50}{n + 3} = \\frac{2(n + 3) + 44}{n + 3} = 2 + \\frac{44}{n + 3}$$\n\nPara que esta expresión sea un número entero, $\\frac{44}{n + 3}$ debe ser entero, lo cual ocurre si y solo si $n + 3$ es un divisor positivo de $44$.\n\nLos divisores positivos de $44 = 2^2 \\times 11$ son: $1, 2, 4, 11, 22$ y $44$.\n\nComo $n$ debe ser un entero positivo ($n \\ge 1$), entonces $n + 3 \\ge 4$. Descartamos $1$ y $2$, y obtenemos los valores válidos de $n$:\n\n- $n + 3 = 4 \\implies n = 1$\n- $n + 3 = 11 \\implies n = 8$\n- $n + 3 = 22 \\implies n = 19$\n- $n + 3 = 44 \\implies n = 41$\n\nFinalmente, sumamos todos los valores posibles de $n$:\n\n$$1 + 8 + 19 + 41 = 69$$\n\nPor lo tanto, la suma es $69$.",
+  "hint": "Separa la parte entera de la fracción escribiendo $2n + 50 = 2(n + 3) + 44$, y analiza qué divisores de $44$ producen un valor entero positivo para $n$.",
+  "check": {
+    "answer": "69"
+  }
+}

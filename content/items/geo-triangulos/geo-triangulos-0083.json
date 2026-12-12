@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo isósceles $PQR$, los lados $PQ$ y $PR$ tienen la misma longitud y el ángulo interior en el vértice $P$ mide $44^\\circ$. ¿Cuántos grados mide el ángulo interior en el vértice $Q$?",
+  "answer": "68",
+  "accept": [],
+  "solution": "Como $PQ = PR$, los ángulos opuestos a esos lados son iguales, es decir, $\\angle Q = \\angle R$.\n\nLa suma de los ángulos interiores de $\\triangle PQR$ es $180^\\circ$:\n\n$$\\angle P + \\angle Q + \\angle R = 180^\\circ$$\n\n$$44^\\circ + 2\\angle Q = 180^\\circ$$\n\n$$2\\angle Q = 180^\\circ - 44^\\circ = 136^\\circ$$\n\n$$\\angle Q = \\frac{136^\\circ}{2} = 68^\\circ$$\n\nEl ángulo interior en el vértice $Q$ mide $68^\\circ$.",
+  "hint": "En un triángulo isósceles, los ángulos opuestos a los lados iguales tienen la misma medida.",
+  "check": {
+    "answer": "68"
+  }
+}

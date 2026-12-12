@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un observatorio astronómico en Baja California se registró la distancia mínima a la Tierra de dos asteroides: el primero pasó a $4.5 \\times 10^7\\text{ km}$ y el segundo a $3 \\times 10^6\\text{ km}$. ¿Cuál es la diferencia, en kilómetros, entre ambas distancias expresada en notación científica?",
+  "options": [
+    "$1.5 \\times 10^6$",
+    "$4.2 \\times 10^6$",
+    "$1.5 \\times 10^7$",
+    "$4.2 \\times 10^7$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: restar directamente $4.5 - 3 = 1.5$ sin igualar las potencias de $10$ y conservar el exponente menor ($10^6$).",
+    "Error común: calcular bien los dígitos $4.2$ pero conservar el exponente $10^6$ en lugar de $10^7$.",
+    "Error común: restar los coeficientes $4.5 - 3 = 1.5$ sin convertir primero ambas cantidades a la misma potencia de $10$.",
+    "Correcta: al expresar $3 \\times 10^6$ como $0.3 \\times 10^7$, la resta es $(4.5 - 0.3) \\times 10^7 = 4.2 \\times 10^7$."
+  ],
+  "solution": "Para restar cantidades en notación científica deben tener la misma potencia de $10$. Reescribimos $3 \\times 10^6$ con potencia $10^7$:\n\n$$3 \\times 10^6 = 0.3 \\times 10^7$$\n\nAhora restamos los coeficientes y mantenemos la potencia $10^7$:\n\n$$4.5 \\times 10^7 - 0.3 \\times 10^7 = (4.5 - 0.3) \\times 10^7 = 4.2 \\times 10^7$$\n\nLa diferencia es $4.2 \\times 10^7\\text{ km}$.",
+  "hint": "Antes de restar los coeficientes, reescribe ambas cantidades usando la misma potencia de $10$.",
+  "check": {
+    "answer": "42000000",
+    "options": [
+      "1500000",
+      "4200000",
+      "15000000",
+      "42000000"
+    ]
+  }
+}

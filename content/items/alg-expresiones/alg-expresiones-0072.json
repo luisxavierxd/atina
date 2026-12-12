@@ -1,0 +1,45 @@
+{
+  "id": "alg-expresiones-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $6p^2 + 9p$?",
+  "options": [
+    "$3p(2p + 3)$",
+    "$3p(2p + 9)$",
+    "$3p(3p + 6)$",
+    "$3p^2(2p + 3)$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el máximo común divisor de $6p^2$ y $9p$ es $3p$, y al dividir cada término entre $3p$ se obtiene $2p + 3$.",
+    "Error: se dividió $6p^2$ entre $3p$, pero en el segundo término solo se quitó la $p$ sin dividir el $9$ entre $3$.",
+    "Error: se restó $3$ a los coeficientes ($6 - 3 = 3$ y $9 - 3 = 6$) en lugar de dividirlos entre $3$.",
+    "Error: se tomó la mayor potencia $p^2$ como factor común en lugar de la menor potencia presente ($p$)."
+  ],
+  "solution": "1. Identificamos el máximo común divisor de los coeficientes $6$ y $9$, que es $3$.\n2. Identificamos la menor potencia de la variable común $p$, que es $p$. Así, el factor común es $3p$.\n3. Dividimos cada término entre $3p$:\n\n$$\\frac{6p^2}{3p} = 2p \\quad \\text{y} \\quad \\frac{9p}{3p} = 3$$\n\nPor lo tanto:\n\n$$6p^2 + 9p = 3p(2p + 3)$$",
+  "hint": "Busca el máximo común divisor de $6$ y $9$, así como la menor potencia de $p$ que aparece en ambos términos.",
+  "check": {
+    "answer": "3*p*(2*p + 3)",
+    "options": [
+      "3*p*(2*p + 3)",
+      "3*p*(2*p + 9)",
+      "3*p*(3*p + 6)",
+      "3*p**2*(2*p + 3)"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'p' en '3*p*(2*p + 3)'"
+  ]
+}

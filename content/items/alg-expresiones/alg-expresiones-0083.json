@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un terreno de Aguascalientes se construye un jardín triangular cuyos lados miden $(2x + 1)\\text{ m}$, $(3x + 4)\\text{ m}$ y $(x + 7)\\text{ m}$, donde $x > 0$. Si el perímetro del jardín se expresa en la forma $(ax + b)\\text{ m}$, ¿cuál es el valor de $a + b$?",
+  "answer": "18",
+  "accept": [],
+  "solution": "El perímetro es la suma de las longitudes de los tres lados:\n$$P = (2x + 1) + (3x + 4) + (x + 7)$$\nAgrupamos los términos semejantes:\n$$P = (2 + 3 + 1)x + (1 + 4 + 7) = 6x + 12$$\nDe aquí, $a = 6$ y $b = 12$. Por lo tanto:\n$$a + b = 6 + 12 = 18$$",
+  "hint": "Suma las expresiones de los tres lados agrupando primero los términos con $x$ y luego los términos constantes.",
+  "check": {
+    "answer": "18"
+  }
+}

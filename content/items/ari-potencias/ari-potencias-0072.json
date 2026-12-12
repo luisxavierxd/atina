@@ -1,0 +1,45 @@
+{
+  "id": "ari-potencias-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt[3]{64}$?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$16$",
+    "$32$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la raíz cúbica de $64$ es $4$ porque $4^3 = 4 \\times 4 \\times 4 = 64$.",
+    "Error común: calcular la raíz cuadrada ($\\sqrt{64} = 8$) en lugar de la raíz cúbica.",
+    "Error común: dividir $64$ entre $4$ o elevar al cuadrado la raíz cúbica ($4^2 = 16$).",
+    "Error común: dividir el radicando entre $2$ ($64 \\div 2 = 32$) en lugar de buscar la raíz cúbica."
+  ],
+  "solution": "Buscamos un número que multiplicado por sí mismo tres veces dé como resultado $64$:\n\n$$4 \\times 4 \\times 4 = 16 \\times 4 = 64$$\n\nPor lo tanto, $\\sqrt[3]{64} = 4$.",
+  "hint": "Pregúntate qué número elevado a la tercera potencia es igual a $64$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0061"
+  ]
+}

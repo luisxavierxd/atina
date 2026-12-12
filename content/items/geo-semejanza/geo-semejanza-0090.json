@@ -1,0 +1,28 @@
+{
+  "id": "geo-semejanza-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo rectángulo $KLM$, el ángulo recto está en $L$ y el ángulo agudo en $K$ satisface que $\\tan K = \\frac{4}{3}$. Sea $N$ el punto medio de la hipotenusa $KM$. La recta perpendicular a $KM$ que pasa por $N$ corta al cateto $LM$ en el punto $P$. ¿Cuál es el valor de $\\sin(\\angle PKL)$?",
+  "answer": "7/25",
+  "accept": [
+    "0.28",
+    ".28"
+  ],
+  "solution": "Como solo se pide una razón trigonométrica, el resultado no depende del tamaño del triángulo. A partir de $\\tan K = \\frac{LM}{KL} = \\frac{4}{3}$, podemos expresar los catetos como $KL = 3k$ y $LM = 4k$ (con $k > 0$).\n\n1. Por el teorema de Pitágoras, la hipotenusa mide:\n$$KM = \\sqrt{(3k)^2 + (4k)^2} = 5k$$\nComo $N$ es el punto medio de $KM$, se cumple que $KN = NM = \\frac{5}{2}k$.\n\n2. Los triángulos rectángulos $\\triangle MNP$ y $\\triangle MLK$ tienen un ángulo recto ($\\angle MNP = \\angle MLK = 90^\\circ$) y comparten el ángulo en $M$, así que son semejantes (criterio AA). Igualamos la razón entre hipotenusa y cateto adyacente a $M$:\n$$\\frac{MP}{MK} = \\frac{MN}{ML} \\implies \\frac{MP}{5k} = \\frac{\\frac{5}{2}k}{4k} = \\frac{5}{8} \\implies MP = \\frac{25}{8}k$$\n\n3. Como la recta $NP$ es perpendicular a $KM$ en su punto medio $N$, los triángulos $\\triangle KNP$ y $\\triangle MNP$ son congruentes (criterio LAL), por lo que:\n$$KP = MP = \\frac{25}{8}k$$\n\n4. Al estar $P$ sobre el segmento $LM$, la longitud de $LP$ es:\n$$LP = LM - MP = 4k - \\frac{25}{8}k = \\frac{32 - 25}{8}k = \\frac{7}{8}k$$\n\n5. Finalmente, en el triángulo rectángulo $\\triangle KLP$:\n$$\\sin(\\angle PKL) = \\frac{LP}{KP} = \\frac{\\frac{7}{8}k}{\\frac{25}{8}k} = \\frac{7}{25}$$",
+  "hint": "Asigna longitudes proporcionales a los lados de $\\triangle KLM$ según $\\tan K = \\frac{4}{3}$, utiliza la semejanza entre $\\triangle MNP$ y $\\triangle MLK$ para hallar $MP$, y nota que $KP = MP$.",
+  "check": {
+    "answer": "Rational(7,25)"
+  }
+}

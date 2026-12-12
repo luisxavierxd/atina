@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el resultado de simplificar la expresión $4y^2 + 7y - y^2 - 2y$?",
+  "options": [
+    "$5y^2 + 5y$",
+    "$3y^2 + 9y$",
+    "$3y^2 + 5y$",
+    "$8y^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se sumaron los coeficientes de $y^2$ como $4 + 1 = 5$, ignorando el signo negativo de $-y^2$.",
+    "Incorrecta: se sumaron los términos lineales $7y + 2y = 9y$ en lugar de restar $2y$.",
+    "Correcta: al agrupar términos semejantes se obtiene $(4 - 1)y^2 + (7 - 2)y = 3y^2 + 5y$.",
+    "Incorrecta: se combinaron $3y^2$ y $5y$ en un solo término como si fueran términos semejantes."
+  ],
+  "solution": "Agrupamos los términos semejantes (los que tienen $y^2$ por un lado y los que tienen $y$ por otro):\n\n$$(4y^2 - y^2) + (7y - 2y)$$\n\nRecordando que $-y^2 = -1y^2$, operamos los coeficientes:\n\n$$(4 - 1)y^2 + (7 - 2)y = 3y^2 + 5y$$",
+  "hint": "Agrupa los términos con $y^2$ entre sí y los términos con $y$ entre sí; recuerda que $-y^2$ tiene coeficiente $-1$.",
+  "check": {
+    "answer": "3*y**2 + 5*y",
+    "options": [
+      "5*y**2 + 5*y",
+      "3*y**2 + 9*y",
+      "3*y**2 + 5*y",
+      "8*y**2"
+    ]
+  }
+}

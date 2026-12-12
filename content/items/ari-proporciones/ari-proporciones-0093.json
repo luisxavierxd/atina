@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una cafetería, el kilogramo de café molido costaba $280$ pesos y su precio aumentó un $15\\%$. ¿Cuál es el nuevo precio del kilogramo de café?",
+  "options": [
+    "$42$ pesos",
+    "$238$ pesos",
+    "$295$ pesos",
+    "$322$ pesos"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde únicamente al monto del aumento ($15\\%$ de $280$), sin sumarlo al precio original.",
+    "Incorrecta: se obtiene al restar el $15\\%$ ($280 - 42 = 238$) como si fuera un descuento en vez de un aumento.",
+    "Incorrecta: resulta de sumar $15$ pesos directamente ($280 + 15 = 295$) en lugar del $15\\%$.",
+    "Correcta: el $15\\%$ de $280$ es $42$, y al sumarlo al precio inicial se obtiene $280 + 42 = 322$ pesos."
+  ],
+  "solution": "Calculamos primero el $15\\%$ de $280$ pesos. El $10\\%$ es $28$ y el $5\\%$ es la mitad, es decir, $14$:\n\n$$15\\%\\text{ de }280 = 28 + 14 = 42\\text{ pesos}$$\n\nSumamos el aumento al precio original:\n\n$$280 + 42 = 322\\text{ pesos}$$",
+  "hint": "Calcula el $10\\%$ y el $5\\%$ de $280$ para hallar el aumento, y después súmalo al precio original.",
+  "check": {
+    "answer": "322",
+    "options": [
+      "42",
+      "238",
+      "295",
+      "322"
+    ]
+  }
+}

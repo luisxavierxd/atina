@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un taller artesanal en León fabrica mochilas escolares eligiendo $2$ tamaños, $3$ tipos de cierre y $4$ colores de tela. ¿Cuántos modelos distintos de mochila puede fabricar?",
+  "options": [
+    "$9$",
+    "$12$",
+    "$20$",
+    "$24$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este error ocurre al sumar las cantidades ($2 + 3 + 4 = 9$) en lugar de multiplicarlas.",
+    "Este error ocurre al multiplicar únicamente $3 \\times 4 = 12$, omitiendo los $2$ tamaños disponibles.",
+    "Este error ocurre al sumar las dos primeras características y multiplicar por la tercera: $(2 + 3) \\times 4 = 20$.",
+    "Es correcta. Como las tres elecciones son independientes, por el principio multiplicativo se obtienen $2 \\times 3 \\times 4 = 24$ modelos distintos."
+  ],
+  "solution": "Para definir un modelo de mochila se deben hacer tres elecciones independientes:\n\n- Tamaño: $2$ opciones.\n- Tipo de cierre: $3$ opciones.\n- Color de tela: $4$ opciones.\n\nAplicando el principio multiplicativo:\n$$2 \\times 3 \\times 4 = 24$$\n\nPor lo tanto, el taller puede fabricar $24$ modelos distintos.",
+  "hint": "Cuando una elección consta de varias características independientes, multiplica la cantidad de opciones de cada característica.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "9",
+      "12",
+      "20",
+      "24"
+    ]
+  }
+}

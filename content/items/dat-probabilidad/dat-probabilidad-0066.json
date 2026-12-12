@@ -1,0 +1,28 @@
+{
+  "id": "dat-probabilidad-0066",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una panadería de Puebla hay $10$ piezas de pan dulce en una charola: $3$ son conchas y el resto son cuernitos. Si se toma una pieza al azar, ¿cuál es la probabilidad de que no sea una concha?",
+  "answer": "7/10",
+  "accept": [
+    "0.7",
+    ".7"
+  ],
+  "solution": "La probabilidad de elegir una concha es $\\frac{3}{10}$. Usamos la regla del evento complementario:\n\n$$P(\\text{no concha}) = 1 - P(\\text{concha}) = 1 - \\frac{3}{10} = \\frac{7}{10} = 0.7$$\n\nTambién puede comprobarse contando directamente: hay $10 - 3 = 7$ piezas que no son conchas de un total de $10$, lo cual da $\\frac{7}{10}$.",
+  "hint": "Resta la cantidad de conchas al total de piezas o aplica el evento complementario $1 - P(\\text{concha})$.",
+  "check": {
+    "answer": "Rational(7,10)"
+  }
+}

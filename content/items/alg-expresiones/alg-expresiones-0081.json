@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al multiplicar los monomios $3n^2$ y $5n^4$, se obtiene una expresión de la forma $kn^6$. ¿Cuál es el valor de $k$?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Para multiplicar dos monomios, se multiplican sus coeficientes y se suman los exponentes de la misma base:\n$$(3n^2)(5n^4) = (3 \\cdot 5)n^{2+4} = 15n^6$$\nAl comparar con $kn^6$, se obtiene $k = 15$.",
+  "hint": "Multiplica los coeficientes numéricos entre sí y suma los exponentes de la variable $n$.",
+  "check": {
+    "answer": "15"
+  }
+}

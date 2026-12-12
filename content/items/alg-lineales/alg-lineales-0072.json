@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $x$ que satisface la ecuación $4x + 6 = 34$?",
+  "options": [
+    "$5$",
+    "$7$",
+    "$10$",
+    "$28$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se obtiene al intercambiar el coeficiente $4$ con el término independiente $6$, calculando $\\frac{34 - 4}{6} = 5$.",
+    "Correcta: al restar $6$ resulta $4x = 28$ y, al dividir entre $4$, se obtiene $x = 7$.",
+    "Se obtiene al sumar $6$ a $34$ en lugar de restarlo y luego dividir entre $4$ ($\\frac{34 + 6}{4} = 10$).",
+    "Corresponde a restar $6$ a $34$ para obtener $28$, pero omitiendo la división entre $4$."
+  ],
+  "solution": "Primero restamos $6$ en ambos lados:\n\n$$4x = 34 - 6 = 28$$\n\nDespués dividimos ambos lados entre $4$:\n\n$$x = \\frac{28}{4} = 7$$\n\nComprobación: $4(7) + 6 = 28 + 6 = 34$.",
+  "hint": "Primero elimina el término independiente $+6$ y después despeja $x$ dividiendo entre su coeficiente.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "5",
+      "7",
+      "10",
+      "28"
+    ]
+  }
+}

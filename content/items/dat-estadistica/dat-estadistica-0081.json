@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una nevería de Colima se anotó el número de paletas de agua que compró cada uno de $9$ clientes durante una mañana:\n\n$$4,\\; 2,\\; 5,\\; 2,\\; 3,\\; 6,\\; 2,\\; 5,\\; 4$$\n\n¿Cuál es la moda de estos datos?",
+  "answer": "2",
+  "accept": [],
+  "solution": "La moda es el valor que aparece con mayor frecuencia en el conjunto de datos.\n\nContamos cuántas veces aparece cada número:\n- $2$: aparece $3$ veces\n- $3$: aparece $1$ vez\n- $4$: aparece $2$ veces\n- $5$: aparece $2$ veces\n- $6$: aparece $1$ vez\n\nComo $2$ es el único valor que se repite $3$ veces, la moda es $2$.",
+  "hint": "Cuenta cuántas veces aparece cada número en la lista e identifica el que se repite más veces.",
+  "check": {
+    "answer": "2"
+  }
+}

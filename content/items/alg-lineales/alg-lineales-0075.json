@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una estación de renta de bicicletas en Mérida se cobra una tarifa fija de $\\$45$ más $\\$18$ por cada hora de uso. Si Camila pagó $\\$153$ en total, ¿cuántas horas rentó la bicicleta?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$7$",
+    "$11$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se obtiene al intercambiar la tarifa fija con el costo por hora, planteando $18 + 45h = 153 \\implies h = 3$.",
+    "Correcta: el pago total se modela con $45 + 18h = 153$, de donde $18h = 108$ y $h = 6$.",
+    "Proviene de suponer que la tarifa fija incluye una primera hora adicional y sumar $1$ al resultado ($6 + 1 = 7$).",
+    "Se obtiene al sumar la tarifa fija al total en lugar de restarla: $\\frac{153 + 45}{18} = 11$."
+  ],
+  "solution": "Sea $h$ el número de horas que Camila rentó la bicicleta. El costo total es la tarifa fija más el costo por hora:\n\n$$45 + 18h = 153$$\n\nRestamos $45$ en ambos lados:\n\n$$18h = 153 - 45 = 108$$\n\nDividimos entre $18$:\n\n$$h = \\frac{108}{18} = 6$$\n\nCamila rentó la bicicleta durante $6$ horas.",
+  "hint": "Identifica qué parte del pago total corresponde únicamente a las horas de uso restando primero la tarifa fija.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "3",
+      "6",
+      "7",
+      "11"
+    ]
+  }
+}

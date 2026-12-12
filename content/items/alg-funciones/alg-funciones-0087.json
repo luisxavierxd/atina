@@ -1,0 +1,30 @@
+{
+  "id": "alg-funciones-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La gráfica de la función cuadrática $f(x) = a(x - 3)^2 + 1$ pasa por el punto $(5, 7)$. ¿Cuál es el valor de $f(4)$?",
+  "answer": "5/2",
+  "accept": [
+    "2.5",
+    "10/4",
+    "15/6",
+    "20/8"
+  ],
+  "solution": "1. Como la gráfica pasa por $(5, 7)$, sabemos que $f(5) = 7$. Sustituimos $x = 5$ en la función para encontrar el valor de $a$:\n\n$$a(5 - 3)^2 + 1 = 7$$\n$$a(2)^2 + 1 = 7$$\n$$4a = 6 \\implies a = \\frac{6}{4} = \\frac{3}{2}$$\n\n2. Conocido $a = \\frac{3}{2}$, la función es $f(x) = \\frac{3}{2}(x - 3)^2 + 1$.\n\n3. Evaluamos en $x = 4$:\n\n$$f(4) = \\frac{3}{2}(4 - 3)^2 + 1 = \\frac{3}{2}(1)^2 + 1 = \\frac{3}{2} + 1 = \\frac{5}{2} = 2.5$$",
+  "hint": "Usa el punto $(5, 7)$ para despejar primero el valor de la constante $a$, y después sustituye $x = 4$ en la función completa.",
+  "check": {
+    "answer": "Rational(5,2)"
+  }
+}

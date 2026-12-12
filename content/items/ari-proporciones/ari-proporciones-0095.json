@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un mapa carretero elaborado a escala $1:400\\,000$, la distancia real entre dos municipios es de $24\\text{ km}$. ¿Cuántos centímetros separan a estos municipios en el mapa?",
+  "options": [
+    "$0.6\\text{ cm}$",
+    "$6\\text{ cm}$",
+    "$60\\text{ cm}$",
+    "$96\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: surge de convertir erróneamente $1\\text{ km}$ a $10\\,000\\text{ cm}$ en lugar de $100\\,000\\text{ cm}$.",
+    "Correcta: $24\\text{ km}$ equivalen a $2\\,400\\,000\\text{ cm}$, y al dividir entre $400\\,000$ se obtienen $6\\text{ cm}$.",
+    "Incorrecta: se obtiene al agregar un cero de más en la conversión de kilómetros a centímetros.",
+    "Incorrecta: resulta de multiplicar $24 \\times 4 = 96$ en lugar de dividir la distancia real entre el factor de escala."
+  ],
+  "solution": "Primero convertimos la distancia real de kilómetros a centímetros, sabiendo que $1\\text{ km} = 1\\,000\\text{ m} = 100\\,000\\text{ cm}$:\n\n$$24\\text{ km} = 24 \\times 100\\,000\\text{ cm} = 2\\,400\\,000\\text{ cm}$$\n\nComo la escala es $1:400\\,000$, dividimos entre $400\\,000$:\n\n$$\\frac{2\\,400\\,000}{400\\,000} = \\frac{24}{4} = 6\\text{ cm}$$",
+  "hint": "Convierte primero los $24\\text{ km}$ a centímetros (recuerda que $1\\text{ km} = 100\\,000\\text{ cm}$) y después divide entre $400\\,000$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "Rational(3,5)",
+      "6",
+      "60",
+      "96"
+    ]
+  }
+}

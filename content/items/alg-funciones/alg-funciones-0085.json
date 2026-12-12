@@ -1,0 +1,27 @@
+{
+  "id": "alg-funciones-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller artesanal de Guadalajara, la cantidad de cera en kilogramos que queda disponible después de $d$ días de trabajo se modela mediante una función lineal $C(d)$. Al comenzar la semana ($d = 0$) hay $65$ kilogramos de cera, y al concluir el cuarto día ($d = 4$) quedan $47$ kilogramos. Según este modelo, ¿cuántos kilogramos de cera quedarán al concluir el séptimo día ($d = 7$)?",
+  "answer": "33.5",
+  "accept": [
+    "67/2"
+  ],
+  "solution": "Como $C(d)$ es una función lineal, tiene la forma $C(d) = md + b$, con $C(0) = 65$ y $C(4) = 47$.\n\n1. La ordenada al origen es $b = C(0) = 65$.\n\n2. Calculamos la pendiente (razón de cambio diaria):\n\n$$m = \\frac{47 - 65}{4 - 0} = \\frac{-18}{4} = -\\frac{9}{2} = -4.5$$\n\nEsto significa que cada día se consumen $4.5$ kilogramos de cera, por lo que $C(d) = 65 - 4.5d$.\n\n3. Evaluamos en $d = 7$:\n\n$$C(7) = 65 - 4.5(7) = 65 - 31.5 = 33.5$$\n\nAl concluir el séptimo día quedarán $33.5$ kilogramos (o $\\frac{67}{2}$ kilogramos).",
+  "hint": "Calcula primero cuántos kilogramos de cera se utilizan cada día a partir de la disminución ocurrida en los primeros $4$ días, y aplica esa tasa constante para hallar $C(7)$.",
+  "check": {
+    "answer": "Rational(67,2)"
+  }
+}

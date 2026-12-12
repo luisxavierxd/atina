@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al ascender por una carretera de montaña en Durango, la temperatura del aire disminuye de manera lineal con respecto a la altitud. A una altitud de $1{,}500\\text{ m}$ se registran $21^\\circ\\text{C}$, y a $2{,}100\\text{ m}$ se registran $17^\\circ\\text{C}$. De acuerdo con este modelo, ¿a qué altitud, en metros, la temperatura sería de $9^\\circ\\text{C}$?",
+  "options": [
+    "$2{,}700$",
+    "$3{,}300$",
+    "$3{,}500$",
+    "$3{,}900$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: proviene de calcular el ascenso necesario desde $17^\\circ\\text{C}$ ($1{,}200\\text{ m}$), pero sumarlo a la primera altitud ($1{,}500\\text{ m}$) en lugar de a $2{,}100\\text{ m}$.",
+    "Correcto: la temperatura baja $4^\\circ\\text{C}$ por cada $600\\text{ m}$ ($1^\\circ\\text{C}$ cada $150\\text{ m}$); para bajar $8^\\circ\\text{C}$ desde $17^\\circ\\text{C}$ se ascienden $1{,}200\\text{ m}$ adicionales, llegando a $2{,}100 + 1{,}200 = 3{,}300\\text{ m}$.",
+    "Incorrecto: resulta de aplicar una regla de tres inversa directa, $\\frac{1{,}500 \\times 21}{9} = 3{,}500$, en vez de un modelo lineal.",
+    "Incorrecto: proviene de calcular el ascenso necesario desde $21^\\circ\\text{C}$ ($1{,}800\\text{ m}$), pero sumarlo a la segunda altitud ($2{,}100\\text{ m}$) en lugar de a $1{,}500\\text{ m}$."
+  ],
+  "solution": "Modelamos la temperatura $T$ como función lineal de la altitud $h$ usando los puntos $(1{,}500, 21)$ y $(2{,}100, 17)$.\n\n1. Calculamos la pendiente:\n$$m = \\frac{17 - 21}{2{,}100 - 1{,}500} = \\frac{-4}{600} = -\\frac{1}{150}$$\nEsto significa que la temperatura disminuye $1^\\circ\\text{C}$ por cada $150\\text{ m}$ de ascenso.\n\n2. Escribimos la ecuación punto-pendiente con $(1{,}500, 21)$:\n$$T - 21 = -\\frac{1}{150}(h - 1{,}500)$$\n\n3. Sustituimos $T = 9$ y despejamos $h$:\n$$9 - 21 = -\\frac{1}{150}(h - 1{,}500)$$\n$$-12 = -\\frac{1}{150}(h - 1{,}500)$$\n$$1{,}800 = h - 1{,}500$$\n$$h = 3{,}300$$\n\nLa temperatura sería de $9^\\circ\\text{C}$ a una altitud de $3{,}300\\text{ m}$.",
+  "hint": "Encuentra primero cuántos metros hay que subir para que la temperatura disminuya $1^\\circ\\text{C}$ (la pendiente del modelo lineal).",
+  "check": {
+    "answer": "3300",
+    "options": [
+      "2700",
+      "3300",
+      "3500",
+      "3900"
+    ]
+  }
+}

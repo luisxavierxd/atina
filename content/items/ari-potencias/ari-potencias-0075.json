@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la forma simplificada de $\\sqrt[3]{40}$?",
+  "options": [
+    "$2\\sqrt[3]{5}$",
+    "$2\\sqrt[3]{10}$",
+    "$5\\sqrt[3]{2}$",
+    "$4\\sqrt[3]{5}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al factorizar $40 = 8 \\cdot 5 = 2^3 \\cdot 5$, se extrae la raíz cúbica de $8$ y resulta $2\\sqrt[3]{5}$.",
+    "Error común: factorizar $40 = 4 \\cdot 10$ y extraer $\\sqrt{4} = 2$ como si se tratara de una raíz cuadrada en vez de cúbica.",
+    "Error común: intercambiar el factor que sale del radical con el que permanece dentro.",
+    "Error común: dividir $8$ entre $2$ al sacarlo del radical en lugar de calcular $\\sqrt[3]{8} = 2$."
+  ],
+  "solution": "Buscamos el mayor cubo perfecto que divida a $40$. Notamos que $8 = 2^3$ divide a $40$:\n\n$$\\sqrt[3]{40} = \\sqrt[3]{8 \\cdot 5}$$\n\nSeparamos la raíz cúbica del producto:\n\n$$\\sqrt[3]{8} \\cdot \\sqrt[3]{5} = 2\\sqrt[3]{5}$$\n\nComo $5$ no tiene factores cúbicos distintos de $1$, la expresión simplificada es $2\\sqrt[3]{5}$.",
+  "hint": "Descompón $40$ como el producto de un cubo perfecto (como $8$ o $27$) por otro entero.",
+  "check": {
+    "answer": "2*5**Rational(1, 3)",
+    "options": [
+      "2*5**Rational(1, 3)",
+      "2*10**Rational(1, 3)",
+      "5*2**Rational(1, 3)",
+      "4*5**Rational(1, 3)"
+    ]
+  }
+}

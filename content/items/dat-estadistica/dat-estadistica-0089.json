@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una papelería de Villahermosa se registró la cantidad de cuadernos que compró cada cliente durante una mañana:\n\n| Cuadernos comprados | Número de clientes |\n| :---: | :---: |\n| $1$ | $5$ |\n| $2$ | $x$ |\n| $3$ | $7$ |\n| $4$ | $3$ |\n\nSi la media aritmética fue de $2.25$ cuadernos por cliente, ¿cuál es el valor de $x$?",
+  "answer": "17",
+  "accept": [],
+  "solution": "Expresamos en términos de $x$ tanto el total de clientes como el total de cuadernos comprados:\n- Total de clientes: $5 + x + 7 + 3 = 15 + x$\n- Total de cuadernos: $1(5) + 2(x) + 3(7) + 4(3) = 5 + 2x + 21 + 12 = 38 + 2x$\n\nPlanteamos la ecuación de la media aritmética escribiendo $2.25 = \\frac{9}{4}$:\n$$\\frac{38 + 2x}{15 + x} = \\frac{9}{4}$$\n\nMultiplicamos en cruz:\n$$4(38 + 2x) = 9(15 + x)$$\n$$152 + 8x = 135 + 9x$$\n$$152 - 135 = 9x - 8x$$\n$$x = 17$$\n\nComprobación: con $x = 17$ hay $32$ clientes y $72$ cuadernos, y $\\frac{72}{32} = \\frac{9}{4} = 2.25$.",
+  "hint": "Escribe una fracción para la media donde $x$ aparezca tanto en el total de cuadernos (numerador) como en el total de clientes (denominador), y usa $2.25 = \\frac{9}{4}$.",
+  "check": {
+    "answer": "17"
+  }
+}

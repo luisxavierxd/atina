@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál de las siguientes desigualdades representa la solución de la inecuación $x - 5 > 9$?",
+  "options": [
+    "$x < 4$",
+    "$x > 4$",
+    "$x < 14$",
+    "$x > 14$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Proviene de restar $9 - 5 = 4$ y además invertir sin motivo el sentido de la desigualdad.",
+    "Incorrecta. Se obtiene al restar $5$ a $9$ en lugar de sumar $5$ en ambos lados.",
+    "Incorrecta. Se sumó $5$ correctamente para obtener $14$, pero se invirtió el signo de desigualdad aunque no se multiplicó ni dividió por un número negativo.",
+    "Correcta. Al sumar $5$ en ambos lados, el sentido de la desigualdad se conserva y resulta $x > 14$."
+  ],
+  "solution": "Sumamos $5$ en ambos lados de la inecuación (sumar un número no cambia el sentido de la desigualdad):\n\n$$x - 5 + 5 > 9 + 5$$\n\n$$x > 14$$",
+  "hint": "Despeja $x$ sumando $5$ en ambos lados y recuerda si la suma cambia o conserva el signo de la desigualdad.",
+  "check": {
+    "answer": "x > 14",
+    "options": [
+      "x < 4",
+      "x > 4",
+      "x < 14",
+      "x > 14"
+    ]
+  }
+}

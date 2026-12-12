@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un artesano de Tlaquepaque tiene $12.5\\text{ kg}$ de barro. Utiliza $\\frac{2}{5}$ del total para moldear macetas grandes y con el barro restante elabora figuras pequeñas que requieren $0.25\\text{ kg}$ cada una. ¿Cuántas figuras pequeñas puede elaborar?",
+  "options": [
+    "$15$",
+    "$20$",
+    "$30$",
+    "$50$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al confundir $0.25\\text{ kg}$ con medio kilogramo ($0.5\\text{ kg}$) y calcular $7.5 \\div 0.5 = 15$.",
+    "Incorrecta. Resulta de dividir el barro destinado a las macetas ($5\\text{ kg}$) en lugar del barro restante: $5 \\div 0.25 = 20$.",
+    "Correcta. Quedan $\\frac{3}{5}$ de $12.5\\text{ kg}$, es decir, $7.5\\text{ kg}$, y al dividir entre $0.25\\text{ kg}$ por figura se obtienen $7.5 \\div 0.25 = 30$ figuras.",
+    "Incorrecta. Corresponde a dividir el total de $12.5\\text{ kg}$ entre $0.25\\text{ kg}$ sin descontar el barro usado en las macetas grandes."
+  ],
+  "solution": "1. Calculamos el barro usado en las macetas grandes:\n\n$$\\frac{2}{5} \\times 12.5 = 2 \\times 2.5 = 5\\text{ kg}$$\n\n2. Hallamos el barro restante:\n\n$$12.5 - 5 = 7.5\\text{ kg}$$\n\n3. Dividimos entre $0.25\\text{ kg}$ (como $0.25 = \\frac{1}{4}$, dividir entre $0.25$ equivale a multiplicar por $4$):\n\n$$7.5 \\div 0.25 = 7.5 \\times 4 = 30$$\n\nPuede elaborar $30$ figuras pequeñas.",
+  "hint": "Primero determina cuántos kilogramos de barro sobran después de hacer las macetas, y recuerda que dividir entre $0.25$ equivale a multiplicar por $4$.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "15",
+      "20",
+      "30",
+      "50"
+    ]
+  }
+}

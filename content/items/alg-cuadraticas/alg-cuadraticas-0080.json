@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la suma de todas las soluciones reales de la ecuación $(x^2 - 4x)^2 + 2(x^2 - 4x) - 15 = 0$?",
+  "options": [
+    "$-4$",
+    "$-2$",
+    "$4$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se identifica bien la ecuación con soluciones reales ($x^2 - 4x - 3 = 0$), pero se comete un error de signo al calcular la suma de sus raíces como $\\frac{b}{a} = -4$ en lugar de $-\\frac{b}{a} = 4$.",
+    "Se suman las soluciones de la ecuación auxiliar en $u = x^2 - 4x$ ($-5 + 3 = -2$) sin resolver para la variable $x$.",
+    "Correcta. Al sustituir $u = x^2 - 4x$ se obtiene $u = 3$ o $u = -5$; la ecuación $x^2 - 4x + 5 = 0$ tiene $\\Delta = -4 < 0$ (sin soluciones reales), mientras que $x^2 - 4x - 3 = 0$ tiene $\\Delta = 28 > 0$ y la suma de sus dos soluciones reales es $4$.",
+    "Se suman las raíces de ambas ecuaciones cuadráticas ($4 + 4 = 8$) sin verificar que $x^2 - 4x + 5 = 0$ tiene discriminante negativo y no aporta soluciones reales."
+  ],
+  "solution": "Hacemos el cambio de variable $u = x^2 - 4x$:\n\n$$u^2 + 2u - 15 = 0$$\n\nFactorizamos:\n\n$$(u + 5)(u - 3) = 0$$\n\nObtenemos $u = 3$ o $u = -5$, lo que genera dos ecuaciones cuadráticas en $x$:\n\n1. $x^2 - 4x = 3 \\implies x^2 - 4x - 3 = 0$.\n   Su discriminante es $\\Delta_1 = (-4)^2 - 4(1)(-3) = 16 + 12 = 28 > 0$, así que tiene dos soluciones reales distintas ($2 + \\sqrt{7}$ y $2 - \\sqrt{7}$), cuya suma es $-\\frac{-4}{1} = 4$.\n\n2. $x^2 - 4x = -5 \\implies x^2 - 4x + 5 = 0$.\n   Su discriminante es $\\Delta_2 = (-4)^2 - 4(1)(5) = 16 - 20 = -4 < 0$, por lo que no tiene soluciones reales.\n\nPor lo tanto, la suma de todas las soluciones reales de la ecuación original es $4$.",
+  "hint": "Haz la sustitución $u = x^2 - 4x$ para obtener dos ecuaciones cuadráticas en $x$, y verifica el discriminante de cada una.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-4",
+      "-2",
+      "4",
+      "8"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un grupo de $12$ amigos planea rentar una cabaña de fin de semana y dividir el costo total en partes iguales, por lo que a cada uno le correspondería pagar $350$ pesos. Si al final se unen $3$ amigos más al viaje y el costo total de la cabaña no cambia, ¿cuántos pesos deberá pagar ahora cada persona?",
+  "answer": "280",
+  "accept": [],
+  "solution": "El pago por persona es inversamente proporcional al número de amigos que comparten el gasto.\n\n1. Calculamos el costo total de la cabaña:\n$$12 \\times 350 = 4200\\text{ pesos}$$\n\n2. Sumamos a los amigos que se unieron:\n$$12 + 3 = 15\\text{ personas}$$\n\n3. Dividimos el costo total entre las $15$ personas:\n$$\\frac{4200}{15} = 280\\text{ pesos}$$\n\nCada persona deberá pagar $280$ pesos.",
+  "hint": "Primero obtén el costo total de la cabaña multiplicando las personas iniciales por lo que paga cada una, y luego repártelo entre el nuevo total de amigos.",
+  "check": {
+    "answer": "280"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un mapa estatal elaborado a escala $1:300\\,000$, la distancia en línea recta entre dos comunidades es de $6\\text{ cm}$. ¿Cuál es la distancia real, en kilómetros, entre las dos comunidades?",
+  "options": [
+    "$2$",
+    "$18$",
+    "$180$",
+    "$1{,}800$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: divide $6$ entre $3$ en lugar de multiplicar por $3$ al convertir la distancia del mapa.",
+    "Correcta: $6 \\times 300\\,000 = 1\\,800\\,000\\text{ cm}$, y al dividir entre $100\\,000$ (ya que $1\\text{ km} = 100\\,000\\text{ cm}$) se obtienen $18\\text{ km}$.",
+    "Incorrecta: comete un error de un orden de magnitud al dividir entre $10\\,000$ en lugar de $100\\,000$ para pasar de centímetros a kilómetros.",
+    "Incorrecta: divide únicamente entre $1\\,000$, como si la medida original estuviera en metros en lugar de centímetros."
+  ],
+  "solution": "La escala $1:300\\,000$ indica que $1\\text{ cm}$ en el mapa representa $300\\,000\\text{ cm}$ en la realidad.\n\n1. Convertimos $300\\,000\\text{ cm}$ a kilómetros sabiendo que $1\\text{ m} = 100\\text{ cm}$ y $1\\text{ km} = 1\\,000\\text{ m}$, por lo que $1\\text{ km} = 100\\,000\\text{ cm}$:\n\n$$\\frac{300\\,000}{100\\,000} = 3\\text{ km}$$\n\n2. Multiplicamos por los $6\\text{ cm}$ medidos en el mapa:\n\n$$6 \\times 3 = 18\\text{ km}$$",
+  "hint": "Calcula primero a cuántos kilómetros equivale $1\\text{ cm}$ en el mapa recordando que $1\\text{ km} = 100\\,000\\text{ cm}$.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "2",
+      "18",
+      "180",
+      "1800"
+    ]
+  }
+}

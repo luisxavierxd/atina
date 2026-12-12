@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Sea $N = 1 \\times 2 \\times 3 \\times \\dots \\times 25$ el producto de todos los enteros positivos del $1$ al $25$. ¿Cuál es el mayor entero positivo $k$ tal que $18^k$ divide exactamente a $N$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$5$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Surge al contar únicamente los múltiplos de $9$ del $1$ al $25$ ($9$ y $18$), sin notar que el producto de dos múltiplos de $3$ (como $3 \\times 6$) también aporta un factor $9$.",
+    "Incorrecta. Surge al contar solo los $8$ múltiplos de $3$ (olvidando el factor $3$ adicional que aportan $9$ y $18$) y dividir $8 \\div 2 = 4$.",
+    "Correcta. Como $18 = 2 \\times 3^2$, necesitamos contar factores de $3$ y de $2$ en $N$. Hay $8$ múltiplos de $3$ y $2$ múltiplos de $9$, es decir, $10$ factores de $3$, lo que permite formar $\\lfloor 10/2 \\rfloor = 5$ factores de $3^2$ (y hay $22$ factores de $2$, más que suficientes).",
+    "Incorrecta. Se obtiene al hallar correctamente que hay $10$ factores primos iguales a $3$ en $N$, pero olvidando dividir entre $2$ dado que cada $18 = 2 \\times 3^2$ requiere dos factores de $3$."
+  ],
+  "solution": "Factorizamos la base $18$ en números primos:\n\n$$18 = 2 \\times 3^2 \\implies 18^k = 2^k \\times 3^{2k}$$\n\nPara hallar el mayor valor de $k$, contamos cuántas veces aparecen los factores primos $3$ y $2$ en $N = 1 \\times 2 \\times \\dots \\times 25$:\n\n1. **Factores de $3$:**\n   - Múltiplos de $3$ hasta $25$: $\\lfloor 25/3 \\rfloor = 8$ (son $3, 6, 9, 12, 15, 18, 21, 24$).\n   - Múltiplos de $9$ hasta $25$ (aportan un factor $3$ extra cada uno): $\\lfloor 25/9 \\rfloor = 2$ (son $9$ y $18$).\n   - Múltiplos de $27$: $0$.\n   - Total de factores de $3$: $8 + 2 = 10$.\n\n   Como cada $18$ requiere $3^2$, se debe cumplir $2k \\le 10$, es decir, $k \\le 5$.\n\n2. **Factores de $2$:**\n   Tan solo contando los números pares del $1$ al $25$ hay $12$ factores de $2$ (en total son $12 + 6 + 3 + 1 = 22$), lo cual supera con creces a $5$.\n\nPor lo tanto, el factor limitante es $3^2$ y el mayor entero positivo es $k = 5$.",
+  "hint": "Descompón $18$ en factores primos y cuenta cuántos factores de $3$ hay en total en los números del $1$ al $25$, recordando que los múltiplos de $9$ aportan dos factores de $3$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "10"
+    ]
+  }
+}

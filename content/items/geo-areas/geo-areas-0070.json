@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una placa semicircular de latón tiene un radio de $10\\text{ cm}$. Sobre ella se traza un cuadrado de manera que uno de sus lados queda sobre el diámetro de la placa y los otros dos vértices tocan el arco semicircular. ¿Cuál es el área de dicho cuadrado, en $\\text{cm}^2$?",
+  "options": [
+    "$50$",
+    "$80$",
+    "$100$",
+    "$200$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de plantear $s^2 + s^2 = 10^2$ ($s^2 = 50$), olvidando que el cateto horizontal desde el centro del semicírculo hasta un vértice en el diámetro mide $\\frac{s}{2}$ y no $s$.",
+    "Correcta: por simetría, el segmento del centro a un vértice superior es un radio de $10\\text{ cm}$ que forma un triángulo rectángulo de catetos $\\frac{s}{2}$ y $s$, por lo que $\\left(\\frac{s}{2}\\right)^2 + s^2 = 10^2 \\Rightarrow \\frac{5}{4}s^2 = 100 \\Rightarrow s^2 = 80\\text{ cm}^2$.",
+    "Resulta del error de suponer que el lado del cuadrado es igual al radio ($10\\text{ cm}$), sin notar que los vértices superiores sobresaldrían del arco.",
+    "Resulta de calcular el área de un cuadrado inscrito en un círculo completo de diámetro $20\\text{ cm}$ ($\\frac{20^2}{2} = 200$)."
+  ],
+  "solution": "Sea $s$ la longitud del lado del cuadrado. Por simetría respecto a la perpendicular al diámetro que pasa por el centro del semicírculo, el centro del semicírculo es el punto medio del lado del cuadrado que descansa sobre el diámetro.\n\nAl trazar el segmento desde el centro del semicírculo hasta uno de los dos vértices superiores que tocan el arco, se forma un triángulo rectángulo con:\n- cateto horizontal $= \\frac{s}{2}$,\n- cateto vertical $= s$,\n- hipotenusa $= \\text{radio} = 10\\text{ cm}$.\n\nAplicamos el teorema de Pitágoras:\n\n$$\\left(\\frac{s}{2}\\right)^2 + s^2 = 10^2$$\n$$\\frac{s^2}{4} + s^2 = 100$$\n$$\\frac{5}{4}s^2 = 100$$\n$$s^2 = 100 \\times \\frac{4}{5} = 80$$\n\nComo el área del cuadrado es $A = s^2$, el área es $80\\text{ cm}^2$.",
+  "hint": "Por simetría, el centro del semicírculo queda en el punto medio del lado apoyado en el diámetro; traza un radio hacia uno de los vértices superiores del cuadrado.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "50",
+      "80",
+      "100",
+      "200"
+    ]
+  }
+}

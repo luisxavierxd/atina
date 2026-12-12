@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una carpintería de Michoacán se construye una caja cúbica con un volumen de $216\\text{ cm}^3$. ¿Cuántos centímetros mide cada arista de la caja?",
+  "answer": "6",
+  "accept": [],
+  "solution": "El volumen de un cubo de arista $a$ está dado por $V = a^3$. Sustituimos el volumen conocido:\n\n$$a^3 = 216$$\n\nTomamos la raíz cúbica en ambos lados:\n\n$$a = \\sqrt[3]{216} = 6$$\n\nComprobamos: $6 \\times 6 \\times 6 = 36 \\times 6 = 216$. Cada arista mide $6\\text{ cm}$.",
+  "hint": "El volumen de un cubo se obtiene elevando al cubo la medida de su arista; busca qué número multiplicado por sí mismo tres veces da $216$.",
+  "check": {
+    "answer": "6"
+  }
+}

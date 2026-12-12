@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si el discriminante de la ecuación cuadrática $x^2 - 8x + c = 0$ es igual a $28$, ¿cuál es el valor de $c$?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Para una ecuación cuadrática $ax^2 + bx + c = 0$, el discriminante es $\\Delta = b^2 - 4ac$. En este caso $a = 1$ y $b = -8$, así que:\n\n$(-8)^2 - 4(1)(c) = 28$\n\n$64 - 4c = 28$\n\n$4c = 64 - 28 = 36$\n\n$c = \\frac{36}{4} = 9$",
+  "hint": "Usa la fórmula del discriminante $b^2 - 4ac$ con $a = 1$ y $b = -8$, iguálala a $28$ y despeja $c$.",
+  "check": {
+    "answer": "9"
+  }
+}

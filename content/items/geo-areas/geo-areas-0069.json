@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un pisapapeles sólido de vidrio tiene forma de pirámide recta de base cuadrada. Cada lado de la base mide $10\\text{ cm}$ y la altura de la pirámide mide $12\\text{ cm}$. ¿Cuál es el área superficial total del pisapapeles, en $\\text{cm}^2$?",
+  "options": [
+    "$240$",
+    "$260$",
+    "$340$",
+    "$360$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Resulta de calcular únicamente el área lateral usando la altura de la pirámide ($12$) en lugar de la altura de las caras triangulares ($4 \\times \\frac{10 \\times 12}{2} = 240$).",
+    "Resulta de calcular correctamente el área lateral ($4 \\times \\frac{10 \\times 13}{2} = 260$), pero olvidar sumar el área de la base cuadrada.",
+    "Resulta de sumar la base con el área lateral usando la altura de la pirámide ($12$) en lugar de la altura inclinada ($13$) en cada triángulo: $100 + 4 \\times \\frac{10 \\times 12}{2} = 340$.",
+    "Correcta: la base mide $10^2 = 100\\text{ cm}^2$, la altura de cada cara triangular es $\\sqrt{12^2 + 5^2} = 13\\text{ cm}$, las $4$ caras suman $4 \\times \\frac{10 \\times 13}{2} = 260\\text{ cm}^2$ y el total es $100 + 260 = 360\\text{ cm}^2$."
+  ],
+  "solution": "1. Calculamos el área de la base cuadrada:\n\n$$A_{\\text{base}} = 10^2 = 100\\text{ cm}^2$$\n\n2. Hallamos la altura inclinada $a$ (altura de cada cara triangular) usando el teorema de Pitágoras con la altura de la pirámide ($12\\text{ cm}$) y la mitad del lado de la base ($\\frac{10}{2} = 5\\text{ cm}$):\n\n$$a = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13\\text{ cm}$$\n\n3. Calculamos el área lateral formada por $4$ triángulos congruentes de base $10\\text{ cm}$ y altura $13\\text{ cm}$:\n\n$$A_{\\text{lateral}} = 4 \\left(\\frac{10 \\times 13}{2}\\right) = 4(65) = 260\\text{ cm}^2$$\n\n4. Sumamos el área de la base y el área lateral:\n\n$$A_{\\text{total}} = 100 + 260 = 360\\text{ cm}^2$$",
+  "hint": "La altura de cada cara triangular es mayor que la altura vertical de la pirámide; forma un triángulo rectángulo desde el centro de la base hasta el punto medio de un lado.",
+  "check": {
+    "answer": "360",
+    "options": [
+      "240",
+      "260",
+      "340",
+      "360"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un vitral tiene forma de trapecio $ABCD$, con los vértices nombrados en orden consecutivo y las bases $AB$ y $CD$ paralelas. Sus diagonales $AC$ y $BD$ se cruzan en el punto $P$, dividiendo el vitral en cuatro regiones triangulares. Si el área del triángulo $APB$ es de $8\\text{ dm}^2$ y el área del triángulo $CPD$ es de $18\\text{ dm}^2$, ¿cuántos decímetros cuadrados mide el área total del vitral?",
+  "answer": "50",
+  "accept": [],
+  "solution": "1. Como $AB \\parallel CD$, los ángulos alternos internos son iguales ($\\angle PAB = \\angle PCD$ y $\\angle PBA = \\angle PDC$), por lo que $\\triangle APB \\sim \\triangle CPD$.\n\n2. La razón de sus áreas es igual al cuadrado de la razón de semejanza $k$:\n$$k^2 = \\frac{\\text{Área}(\\triangle APB)}{\\text{Área}(\\triangle CPD)} = \\frac{8}{18} = \\frac{4}{9} \\implies k = \\frac{2}{3}$$\nPor lo tanto, los segmentos de las diagonales cumplen $\\frac{AP}{PC} = \\frac{BP}{PD} = \\frac{2}{3}$.\n\n3. Los triángulos $\\triangle APB$ y $\\triangle BPC$ comparten la misma altura trazada desde $B$ hacia la diagonal $AC$, por lo que sus áreas son proporcionales a sus bases $AP$ y $PC$:\n$$\\frac{\\text{Área}(\\triangle APB)}{\\text{Área}(\\triangle BPC)} = \\frac{AP}{PC} = \\frac{2}{3} \\implies \\text{Área}(\\triangle BPC) = 8 \\cdot \\frac{3}{2} = 12\\text{ dm}^2$$\n\n4. De manera análoga, $\\triangle APB$ y $\\triangle APD$ comparten la altura desde $A$ hacia $BD$, de modo que:\n$$\\text{Área}(\\triangle APD) = 8 \\cdot \\frac{3}{2} = 12\\text{ dm}^2$$\n\n5. Sumamos las cuatro regiones para obtener el área total:\n$$8 + 18 + 12 + 12 = 50\\text{ dm}^2$$",
+  "hint": "Primero obtén la razón de semejanza entre $\\triangle APB$ y $\\triangle CPD$ a partir de sus áreas; luego úsala como razón de bases entre triángulos que comparten una misma altura.",
+  "check": {
+    "answer": "50"
+  }
+}

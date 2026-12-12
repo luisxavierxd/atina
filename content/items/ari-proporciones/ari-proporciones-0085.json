@@ -1,0 +1,30 @@
+{
+  "id": "ari-proporciones-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una lámina de biología, la ilustración de una hormiga está ampliada a una escala de $16:1$. Si en la lámina la hormiga mide $12\\text{ cm}$ de largo, ¿cuántos milímetros mide la hormiga en la realidad?",
+  "answer": "7.5",
+  "accept": [
+    "15/2",
+    "7.50",
+    "30/4",
+    "60/8"
+  ],
+  "solution": "Una escala de ampliación $16:1$ significa que $16$ unidades en el dibujo representan $1$ unidad real.\n\n1. Convertimos la medida del dibujo de centímetros a milímetros ($1\\text{ cm} = 10\\text{ mm}$):\n$$12\\text{ cm} = 120\\text{ mm}$$\n\n2. Dividimos entre el factor de ampliación $16$ para hallar la longitud real:\n$$\\frac{120}{16} = \\frac{15}{2} = 7.5\\text{ mm}$$\n\nEn la realidad, la hormiga mide $7.5\\text{ mm}$.",
+  "hint": "Convierte primero los centímetros a milímetros y recuerda que en una ampliación $16:1$ la medida real es $16$ veces menor que la del dibujo.",
+  "check": {
+    "answer": "Rational(15,2)"
+  }
+}

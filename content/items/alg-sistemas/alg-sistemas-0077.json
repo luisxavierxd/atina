@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al cerrar una librería en Puebla, la caja contenía exactamente $32$ billetes, todos de $50$ pesos y de $200$ pesos. Si el monto total de esos billetes era de $3{,}400$ pesos, ¿cuántos billetes de $200$ pesos había en la caja?",
+  "options": [
+    "$9$",
+    "$12$",
+    "$17$",
+    "$20$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este resultado surge al dividir $36$ entre $4$ en lugar de entre $3$ después de restar las ecuaciones simplificadas $x + 4y = 68$ y $x + y = 32$.",
+    "Correcta. Del sistema $x + y = 32$ y $50x + 200y = 3{,}400$ se simplifica la segunda ecuación a $x + 4y = 68$; al restar ambas ecuaciones se obtiene $3y = 36$, de donde $y = 12$.",
+    "Incorrecta. Este número corresponde a dividir $3{,}400$ directamente entre $200$, como si todo el dinero estuviera únicamente en billetes de $200$ pesos.",
+    "Incorrecta. Esta es la cantidad de billetes de $50$ pesos ($x = 20$), no la de billetes de $200$ pesos."
+  ],
+  "solution": "Sea $x$ la cantidad de billetes de $50$ pesos y $y$ la cantidad de billetes de $200$ pesos. Planteamos el sistema:\n$$x + y = 32$$\n$$50x + 200y = 3{,}400$$\n\nDividimos la segunda ecuación entre $50$ para simplificar los cálculos:\n$$x + 4y = 68$$\n\nRestamos la primera ecuación ($x + y = 32$) de la ecuación simplificada:\n$$(x + 4y) - (x + y) = 68 - 32$$\n$$3y = 36 \\implies y = 12$$\n\nComprobación: $x = 32 - 12 = 20$ billetes de $50$ pesos ($1{,}000$ pesos) y $12$ billetes de $200$ pesos ($2{,}400$ pesos), que suman $3{,}400$ pesos. Había $12$ billetes de $200$ pesos.",
+  "hint": "Plantea una ecuación para el total de billetes y otra para el monto en pesos; puedes dividir la segunda entre $50$ antes de resolver.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "9",
+      "12",
+      "17",
+      "20"
+    ]
+  }
+}

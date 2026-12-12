@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un automóvil compacto consume $5$ litros de gasolina para recorrer $75\\text{ km}$ en carretera a velocidad constante. ¿Cuántos litros de gasolina consumirá para recorrer $120\\text{ km}$ en las mismas condiciones?",
+  "answer": "8",
+  "accept": [],
+  "solution": "El consumo de gasolina es directamente proporcional a la distancia recorrida.\n\n1. Calculamos el rendimiento del automóvil por litro:\n$$\\frac{75\\text{ km}}{5\\text{ L}} = 15\\text{ km/L}$$\n\n2. Dividimos la nueva distancia entre el rendimiento:\n$$\\frac{120\\text{ km}}{15\\text{ km/L}} = 8\\text{ L}$$\n\nPor lo tanto, consumirá $8$ litros de gasolina.",
+  "hint": "Determina cuántos kilómetros recorre el automóvil con un solo litro de gasolina y usa ese dato para $120\\text{ km}$.",
+  "check": {
+    "answer": "8"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Actualmente, la suma de las edades de Lucía y su hermano Mateo es de $38$ años. Dentro de $5$ años, la edad de Lucía será el doble de la edad que tendrá Mateo. ¿Cuál es la edad actual de Lucía, en años?",
+  "answer": "27",
+  "accept": [],
+  "solution": "Sea $L$ la edad actual de Lucía y $M$ la edad actual de Mateo. Dentro de $5$ años sus edades serán $L + 5$ y $M + 5$. Planteamos el sistema:\n\n$L + M = 38$\n$L + 5 = 2(M + 5)$\n\nSimplificamos la segunda ecuación:\n\n$L + 5 = 2M + 10$\n$L = 2M + 5$\n\nSustituimos $L = 2M + 5$ en la primera ecuación:\n\n$(2M + 5) + M = 38$\n$3M + 5 = 38$\n$3M = 33$\n$M = 11$\n\nCalculamos la edad actual de Lucía:\n\n$L = 38 - 11 = 27$\n\nComprobación: $27 + 11 = 38$; dentro de $5$ años Lucía tendrá $32$ y Mateo $16$, y $32 = 2(16)$.",
+  "hint": "Recuerda que dentro de $5$ años ambas edades aumentan en $5$, por lo que la segunda relación involucra $L + 5$ y $M + 5$.",
+  "check": {
+    "answer": "27"
+  }
+}

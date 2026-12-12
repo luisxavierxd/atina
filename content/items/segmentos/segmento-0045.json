@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0045",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "segmentId": "segmento-0045",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Cuál enunciado debe eliminarse para preservar la unidad temática y la progresión lógica del párrafo?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el enunciado (3) es necesario porque explica qué detona la reacción química que produce la luz mencionada en (2).",
+        "Incorrecta: el enunciado (4) vincula el fenómeno con su observación en México y prepara el contraste que introduce el conector «Sin embargo» en (5).",
+        "Correcta: el enunciado (6) introduce un ecosistema y un organismo ajenos al tema de las lagunas costeras e interrumpe la relación causa-efecto entre (5) y (7).",
+        "Incorrecta: el enunciado (7) no repite (5), sino que detalla la consecuencia directa del deterioro ambiental y añade el efecto de la luz artificial antes de la conclusión."
+      ],
+      "solution": "Suprimir (6) restablece el enfoque exclusivo en la bioluminiscencia de las lagunas costeras y permite que la pérdida del brillo explicada en (7) siga inmediatamente a los factores contaminantes presentados en (5).",
+      "hint": "Identifica qué enunciado se desvía del ecosistema central y rompe el enlace entre una causa y su consecuencia.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál opción integra de manera más clara y precisa los enunciados (2) y (3) sin alterar su sentido original?",
+      "options": [
+        "(2) y (3): Este brillo proviene de microorganismos llamados dinoflagelados que habitan en aguas salobres y tranquilas y liberan luz fría mediante una reacción química cuando una corriente o un remo agita la superficie.",
+        "(2) y (3): Este brillo proviene de microorganismos llamados dinoflagelados que viven en aguas salobres y tranquilas, aunque solo se agitan cuando la luz fría provoca una reacción química.",
+        "(2) y (3): Este brillo proviene de aguas salobres y tranquilas donde los dinoflagelados liberan luz fría constantemente al reaccionar con las corrientes.",
+        "(2) y (3): Este brillo proviene de microorganismos llamados dinoflagelados que viven en aguas salobres y tranquilas; sin embargo, reaccionan químicamente para liberar luz fría si una corriente o un remo agita la superficie."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: une ambas ideas con fluidez, conserva toda la información original, mantiene la relación temporal-condicional y deja claro que los dinoflagelados realizan ambas acciones.",
+        "Incorrecta: invierte la relación causal al afirmar que la luz fría provoca la reacción química y hace que los organismos se agiten.",
+        "Incorrecta: atribuye erróneamente el origen del brillo al agua, añade que la luz se emite de forma constante y omite la acción de los remos.",
+        "Incorrecta: emplea el conector adversativo «sin embargo» entre dos ideas que se complementan en lugar de oponerse, lo que daña la cohesión lógica."
+      ],
+      "solution": "La primera reescritura coordina ambos predicados bajo el mismo sujeto («dinoflagelados») y conserva con exactitud la condición que detona la emisión de luz, logrando una oración más cohesionada y sin ambigüedad referencial.",
+      "hint": "Comprueba que la oración integrada respete la relación causa-efecto original, conserve todos los datos y use conectores adecuados.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué reescritura del enunciado (4) particulariza mejor su contenido con datos pertinentes y coherentes con el resto del párrafo?",
+      "options": [
+        "(4): En el país existen numerosos destinos de playa que ofrecen hoteles ecológicos, restaurantes de mariscos y paseos guiados durante las vacaciones de verano.",
+        "(4): En México este fenómeno suele observarse únicamente en playas de oleaje intenso del norte del país, donde las corrientes marinas permanecen frías todo el año.",
+        "(4): A lo largo del territorio mexicano hay distintos rincones cercanos al mar en los que la gente logra admirar este fenómeno luminoso en ciertas fechas.",
+        "(4): En México, este espectáculo puede observarse en destinos como la laguna de Manialtepec, en Oaxaca, o las costas de Holbox, en Quintana Roo, sobre todo entre verano y otoño."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: desvía la atención hacia servicios turísticos generales en lugar de concretar dónde y cuándo se observa la bioluminiscencia.",
+        "Incorrecta: no aporta lugares específicos y contradice la descripción del enunciado (2), que señala aguas tranquilas, y la estacionalidad mencionada en (4).",
+        "Incorrecta: sustituye las frases vagas por sinónimos igual de imprecisos («distintos rincones», «ciertas fechas»), por lo que no realiza una particularización.",
+        "Correcta: reemplaza «varios sitios costeros» y «determinadas temporadas» por ejemplos concretos de México y un periodo específico que encajan con el tono y el hilo del texto."
+      ],
+      "solution": "La cuarta opción transforma las referencias generales de (4) en ejemplos geográficos y temporales verificables, enriqueciendo la explicación sin contradecir las condiciones ecológicas ni romper el paso hacia el contraste de (5).",
+      "hint": "Busca la opción que sustituya las expresiones vagas de lugar y tiempo por ejemplos concretos y compatibles con el resto del párrafo.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál reescritura del enunciado (5) generaliza con mayor precisión la enumeración inicial sin perder ni distorsionar su alcance?",
+      "options": [
+        "(5): Sin embargo, los productos de cuidado personal que emplean los visitantes alteran el equilibrio químico que necesitan estos organismos.",
+        "(5): Sin embargo, diversos contaminantes de origen humano alteran el equilibrio químico que necesitan estos organismos.",
+        "(5): Sin embargo, distintos fenómenos naturales propios de las zonas costeras alteran el equilibrio químico que necesitan estos organismos.",
+        "(5): Sin embargo, el crecimiento económico de las comunidades ribereñas altera el equilibrio químico que necesitan estos organismos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: es demasiado restringida, pues solo abarca los bloqueadores solares y excluye el combustible, los plásticos y las descargas domésticas.",
+        "Correcta: engloba con exactitud los cuatro elementos enumerados (combustible, bloqueadores, plásticos y descargas domésticas) bajo una categoría que conserva su carácter antrópico y nocivo.",
+        "Incorrecta: distorsiona el sentido del enunciado original al atribuir la alteración química a procesos naturales en vez de a desechos humanos.",
+        "Incorrecta: sustituye los contaminantes concretos por un concepto socioeconómico que no equivale necesariamente a la contaminación ni sintetiza los casos listados."
+      ],
+      "solution": "La expresión «diversos contaminantes de origen humano» sintetiza con rigor la enumeración de (5) sin dejar fuera ningún elemento ni alterar el agente responsable, manteniendo la coherencia con las consecuencias y soluciones de (7) y (8).",
+      "hint": "Verifica qué término general cubre todos los elementos de la lista sin excluir algunos ni atribuirlos a una causa distinta.",
+      "operation": "generalización"
+    }
+  ]
+}

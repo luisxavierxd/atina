@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Dada la función $f(x) = 3x - 9$, ¿para qué valor de $x$ se cumple que $f(x) = 12$?",
+  "options": [
+    "$1$",
+    "$7$",
+    "$21$",
+    "$27$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de restar $9$ en lugar de sumarlo: $3x = 12 - 9 = 3$, lo que lleva a $x = 1$.",
+    "Correcta. Al resolver $3x - 9 = 12$ se obtiene $3x = 21$ y, dividiendo entre $3$, resulta $x = 7$.",
+    "Incorrecta. Corresponde al paso intermedio $3x = 21$, omitiendo dividir entre $3$.",
+    "Incorrecta. Resulta de evaluar $f(12) = 3(12) - 9 = 27$ en lugar de buscar $x$ tal que $f(x) = 12$."
+  ],
+  "solution": "Planteamos la ecuación $f(x) = 12$ y despejamos $x$:\n\n$$3x - 9 = 12$$\n$$3x = 12 + 9$$\n$$3x = 21$$\n$$x = \\frac{21}{3} = 7$$\n\nComprobación: $f(7) = 3(7) - 9 = 21 - 9 = 12$.",
+  "hint": "No sustituyas $x = 12$; en su lugar, iguala la expresión $3x - 9$ a $12$ y despeja $x$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "1",
+      "7",
+      "21",
+      "27"
+    ]
+  }
+}

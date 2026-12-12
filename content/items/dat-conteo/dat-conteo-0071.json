@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0071",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Alrededor de una plaza circular hay $10$ bancas colocadas en orden consecutivo. Para una decoración se tenderá exactamente una cuerda recta entre cada par de bancas que no sean vecinas inmediatas (es decir, que no estén una junto a la otra). ¿Cuántas cuerdas se colocarán en total?",
+  "answer": "35",
+  "accept": [],
+  "solution": "Podemos resolverlo de dos maneras:\n\n**Método 1 (combinaciones menos vecinas):**\n1. Total de pares posibles entre las $10$ bancas:\n$$\\binom{10}{2} = \\frac{10 \\times 9}{2} = 45$$\n2. Al estar dispuestas en círculo, hay exactamente $10$ pares de bancas vecinas inmediatas.\n3. Restamos esos pares no permitidos:\n$$45 - 10 = 35$$\n\n**Método 2 (conteo directo):**\nCada una de las $10$ bancas se conecta con $10 - 3 = 7$ bancas (todas excepto ella misma y sus $2$ vecinas). Como cada cuerda se cuenta dos veces (una desde cada extremo), dividimos entre $2$:\n$$\\frac{10 \\times 7}{2} = 35$$",
+  "hint": "Cuenta primero todos los pares posibles de bancas y luego resta los pares que están uno junto al otro en el círculo.",
+  "check": {
+    "answer": "35"
+  }
+}

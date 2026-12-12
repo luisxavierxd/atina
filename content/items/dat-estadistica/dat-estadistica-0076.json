@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un módulo de atención ciudadana en Tampico se registró el tiempo de espera, en minutos, de $20$ personas durante la mañana:\n\n| Tiempo de espera (min) | Cantidad de personas |\n| :---: | :---: |\n| $5$ | $4$ |\n| $10$ | $6$ |\n| $15$ | $2$ |\n| $25$ | $4$ |\n| $30$ | $4$ |\n\n¿En cuántos minutos supera la media aritmética a la mediana de los tiempos de espera?",
+  "options": [
+    "$1.5$",
+    "$4$",
+    "$4.5$",
+    "$6.5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Resulta de calcular bien la media ($16.5$), pero tomar el valor de la fila central ($15$) como mediana sin usar las frecuencias ($16.5 - 15 = 1.5$).",
+    "Correcto. La media aritmética es $\\frac{330}{20} = 16.5$ minutos y la mediana es el promedio del décimo y undécimo dato ($\\frac{10 + 15}{2} = 12.5$ minutos), por lo que la diferencia es $16.5 - 12.5 = 4$.",
+    "Incorrecto. Resulta de promediar los cinco tiempos sin ponderar por sus frecuencias ($\\frac{5 + 10 + 15 + 25 + 30}{5} = 17$) y restar la mediana correcta ($17 - 12.5 = 4.5$).",
+    "Incorrecto. Resulta de tomar únicamente el décimo dato ($10$) como mediana en lugar de promediarlo con el undécimo ($16.5 - 10 = 6.5$)."
+  ],
+  "solution": "1. **Media aritmética:** multiplicamos cada tiempo por su frecuencia y sumamos:\n\n$$5(4) + 10(6) + 15(2) + 25(4) + 30(4) = 20 + 60 + 30 + 100 + 120 = 330$$\n\nDividimos entre las $20$ personas:\n\n$$\\text{Media} = \\frac{330}{20} = 16.5\\text{ min}$$\n\n2. **Mediana:** como hay $20$ datos, la mediana es el promedio de los datos en las posiciones $10$ y $11$. Usando frecuencias acumuladas:\n\n- Hasta $5$ min: $4$ personas.\n- Hasta $10$ min: $4 + 6 = 10$ personas (el dato $10$ es $10$).\n- Hasta $15$ min: $10 + 2 = 12$ personas (el dato $11$ es $15$).\n\nPor tanto:\n\n$$\\text{Mediana} = \\frac{10 + 15}{2} = 12.5\\text{ min}$$\n\n3. **Diferencia:**\n\n$$16.5 - 12.5 = 4\\text{ min}$$",
+  "hint": "Calcula primero la media ponderada y luego usa frecuencias acumuladas para encontrar los tiempos que ocupan los lugares $10$ y $11$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "Rational(3,2)",
+      "4",
+      "Rational(9,2)",
+      "Rational(13,2)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Para cuántos números enteros $n$, con $1 \\le n \\le 120$, la fracción $\\frac{n}{180}$ equivale a un número decimal finito (exacto)?",
+  "options": [
+    "$12$",
+    "$13$",
+    "$24$",
+    "$40$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de contar solo los múltiplos de $10$ en el intervalo ($120\\div 10=12$), pensando que basta cancelar el cero de $180$.",
+    "Correcta: como $180=2^2\\cdot 3^2\\cdot 5$, la fracción simplificada solo puede tener factores $2$ y $5$ en el denominador; para eliminar el factor $3^2=9$, $n$ debe ser múltiplo de $9$, y entre $1$ y $120$ hay $\\lfloor 120/9 \\rfloor = 13$ múltiplos de $9$.",
+    "Incorrecta: proviene de contar los múltiplos de $5$ ($120\\div 5=24$) en lugar de los múltiplos de $9$.",
+    "Incorrecta: surge de suponer que basta con que $n$ sea múltiplo de $3$ ($120\\div 3=40$), olvidando que $3$ aparece al cuadrado en la factorización de $180$."
+  ],
+  "solution": "1. Una fracción irreducible tiene desarrollo decimal finito si y solo si los únicos factores primos de su denominador son $2$ y $5$.\n2. Factorizamos el denominador en primos:\n$$180 = 2^2 \\times 3^2 \\times 5 = 20 \\times 9$$\n3. Para que al simplificar $\\frac{n}{180}$ desaparezca completamente el factor $3^2 = 9$, es necesario y suficiente que $n$ sea múltiplo de $9$ (en ese caso $\\frac{9k}{180}=\\frac{k}{20}=0.05k$, siempre finito).\n4. Contamos los múltiplos de $9$ entre $1$ y $120$:\n$$9 \\times 1 = 9, \\; 9 \\times 2 = 18, \\; \\ldots, \\; 9 \\times 13 = 117$$\nComo $9 \\times 14 = 126 > 120$, existen exactamente $13$ valores enteros de $n$.",
+  "hint": "Factoriza $180$ en números primos y recuerda qué factores primos puede tener el denominador de una fracción irreducible para que su decimal sea finito.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "12",
+      "13",
+      "24",
+      "40"
+    ]
+  }
+}

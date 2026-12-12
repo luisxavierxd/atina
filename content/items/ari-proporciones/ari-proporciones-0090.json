@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un carpintero vendió dos sillas de madera al mismo precio de $630$ pesos cada una. En la venta de la primera silla obtuvo una ganancia del $40\\%$ sobre su costo de fabricación, mientras que en la venta de la segunda tuvo una pérdida del $30\\%$ sobre su costo de fabricación. Considerando ambas ventas en conjunto, ¿de cuántos pesos fue la pérdida neta del carpintero?",
+  "answer": "90",
+  "accept": [],
+  "solution": "Los porcentajes de ganancia y pérdida se calculan sobre el costo de fabricación de cada silla, no sobre el precio de venta.\n\n1. Para la primera silla (ganancia del $40\\%$), el precio de venta es el $140\\%$ de su costo $C_1$:\n$$1.4 C_1 = 630 \\implies C_1 = \\frac{630}{1.4} = 450\\text{ pesos}$$\n\n2. Para la segunda silla (pérdida del $30\\%$), el precio de venta es el $70\\%$ de su costo $C_2$:\n$$0.7 C_2 = 630 \\implies C_2 = \\frac{630}{0.7} = 900\\text{ pesos}$$\n\n3. Comparamos el costo total de fabricación con el ingreso total por ambas ventas:\n$$\\text{Costo total} = 450 + 900 = 1350\\text{ pesos}$$\n$$\\text{Ingreso total} = 630 + 630 = 1260\\text{ pesos}$$\n\n4. La pérdida neta es:\n$$1350 - 1260 = 90\\text{ pesos}$$",
+  "hint": "No restes los porcentajes entre sí porque se aplican a costos distintos; halla por separado el costo original de cada silla sabiendo que $630$ pesos equivale al $140\\%$ del primer costo y al $70\\%$ del segundo.",
+  "check": {
+    "answer": "90"
+  }
+}

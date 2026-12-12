@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0088",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una feria comunitaria en Durango hay dos juegos independientes: lanzar aros y derribar latas. La probabilidad de que Raúl gane en el juego de aros es $\\frac{1}{3}$ y la probabilidad de que gane en el juego de latas es $\\frac{2}{5}$. ¿Cuál es la probabilidad de que gane en ambos juegos?",
+  "options": [
+    "$\\frac{2}{15}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{11}{15}$",
+    "$\\frac{5}{6}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al ser eventos independientes, la probabilidad de que ocurran ambos es el producto $\\frac{1}{3} \\times \\frac{2}{5} = \\frac{2}{15}$.",
+    "Incorrecta: se obtiene al sumar numeradores y denominadores por separado ($\\frac{1 + 2}{3 + 5} = \\frac{3}{8}$).",
+    "Incorrecta: proviene de sumar las probabilidades ($\\frac{1}{3} + \\frac{2}{5} = \\frac{11}{15}$) en lugar de multiplicarlas.",
+    "Incorrecta: resulta de dividir las probabilidades ($\\frac{1}{3} \\div \\frac{2}{5} = \\frac{5}{6}$) en lugar de multiplicarlas."
+  ],
+  "solution": "Como los dos juegos son independientes, la probabilidad de ganar en ambos es el producto de sus probabilidades individuales:\n$$P(\\text{aros y latas}) = \\frac{1}{3} \\times \\frac{2}{5} = \\frac{2}{15}$$",
+  "hint": "Cuando dos eventos son independientes, ¿qué operación debes hacer con sus probabilidades para hallar la probabilidad de que ocurran ambos?",
+  "check": {
+    "answer": "Rational(2,15)",
+    "options": [
+      "Rational(2,15)",
+      "Rational(3,8)",
+      "Rational(11,15)",
+      "Rational(5,6)"
+    ]
+  }
+}

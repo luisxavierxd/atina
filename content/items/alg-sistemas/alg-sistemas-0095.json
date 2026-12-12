@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un examen de $40$ preguntas, cada respuesta correcta vale $4$ puntos y por cada respuesta incorrecta se resta $1$ punto. Si Mariana contestó todas las preguntas y obtuvo $100$ puntos, ¿cuántas preguntas contestó correctamente?",
+  "options": [
+    "$12$",
+    "$20$",
+    "$25$",
+    "$28$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este valor corresponde al número de respuestas incorrectas, no al de respuestas correctas.",
+    "Incorrecta. Este resultado se obtiene al plantear $4c + e = 100$ en lugar de restar los puntos de las respuestas incorrectas, obteniendo $3c = 60$.",
+    "Incorrecta. Este valor surge de ignorar la penalización por respuestas incorrectas y dividir $100 \\div 4 = 25$.",
+    "Correcta. Al plantear $c + e = 40$ y $4c - e = 100$ y sumar ambas ecuaciones se obtiene $5c = 140$, de donde $c = 28$."
+  ],
+  "solution": "Sea $c$ el número de respuestas correctas y $e$ el número de respuestas incorrectas. Planteamos el sistema:\n\n$c + e = 40$\n$4c - e = 100$\n\nSumamos ambas ecuaciones para eliminar $e$:\n\n$(c + e) + (4c - e) = 40 + 100$\n\n$5c = 140$\n\nDividimos entre $5$:\n\n$c = \\frac{140}{5} = 28$\n\nComprobación: si contestó $28$ bien y $12$ mal, su puntaje es $4(28) - 12 = 112 - 12 = 100$. Por lo tanto, contestó $28$ preguntas correctamente.",
+  "hint": "Escribe una ecuación para el total de preguntas y otra para el puntaje considerando que las respuestas incorrectas restan.",
+  "check": {
+    "answer": "28",
+    "options": [
+      "12",
+      "20",
+      "25",
+      "28"
+    ]
+  }
+}

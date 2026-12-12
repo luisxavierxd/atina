@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un plano de catastro municipal elaborado a escala $1:600$, un terreno rectangular mide $6\\text{ cm}$ de ancho por $12\\text{ cm}$ de largo. Si se dibuja el mismo terreno en un nuevo plano a escala $1:400$, ¿cuál será el perímetro del terreno, en centímetros, en el nuevo plano?",
+  "options": [
+    "$24$",
+    "$27$",
+    "$54$",
+    "$81$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: aplica una proporción directa entre los denominadores de las escalas ($36 \\times \\frac{400}{600} = 24$), cuando una escala $1:400$ produce un dibujo más grande que una escala $1:600$.",
+    "Incorrecta: calcula solo el semiperímetro en el nuevo plano ($9 + 18 = 27$), olvidando sumar los cuatro lados del rectángulo.",
+    "Correcta: las dimensiones reales son $3{,}600\\text{ cm}$ por $7{,}200\\text{ cm}$; a escala $1:400$ miden $9\\text{ cm}$ y $18\\text{ cm}$, cuyo perímetro es $2(9 + 18) = 54\\text{ cm}$.",
+    "Incorrecta: eleva al cuadrado el factor de escala ($36 \\times \\left(\\frac{600}{400}\\right)^2 = 81$), confundiendo cómo cambia el perímetro con cómo cambia el área."
+  ],
+  "solution": "1. Calculamos las dimensiones reales del terreno usando la escala $1:600$:\n\n- Ancho real: $6 \\times 600 = 3{,}600\\text{ cm}$\n- Largo real: $12 \\times 600 = 7{,}200\\text{ cm}$\n\n2. Convertimos las dimensiones reales al nuevo plano con escala $1:400$:\n\n- Nuevo ancho: $\\frac{3{,}600}{400} = 9\\text{ cm}$\n- Nuevo largo: $\\frac{7{,}200}{400} = 18\\text{ cm}$\n\n3. Calculamos el perímetro del rectángulo en el nuevo plano:\n\n$$P = 2(9 + 18) = 2(27) = 54\\text{ cm}$$",
+  "hint": "Encuentra las medidas reales del terreno (o su perímetro real) a partir del primer plano y luego divídelas entre $400$.",
+  "check": {
+    "answer": "54",
+    "options": [
+      "24",
+      "27",
+      "54",
+      "81"
+    ]
+  }
+}

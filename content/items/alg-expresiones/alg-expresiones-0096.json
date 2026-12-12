@@ -1,0 +1,45 @@
+{
+  "id": "alg-expresiones-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para $u \\neq -3$, ¿cuál expresión es equivalente a $\\frac{u^2 - 2u - 15}{u + 3}$?",
+  "options": [
+    "$u - 5$",
+    "$u + 5$",
+    "$u - 3$",
+    "$u - 7$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al factorizar el numerador como $(u - 5)(u + 3)$ y simplificar el factor común $(u + 3)$ con $u \\neq -3$, queda $u - 5$.",
+    "Incorrecta: se eligió el signo equivocado al factorizar o al dividir $-15$ entre $+3$.",
+    "Incorrecta: se conservó el $3$ con signo cambiado en lugar del otro factor del numerador.",
+    "Incorrecta: se canceló término a término sin factorizar ($u^2/u = u$ y $-15/3 = -5$) y luego se combinó $-2$ con $-5$ para escribir $u - 7$."
+  ],
+  "solution": "Factorizamos el trinomio del numerador buscando dos números cuyo producto sea $-15$ y cuya suma sea $-2$. Esos números son $-5$ y $+3$:\n\n$$u^2 - 2u - 15 = (u - 5)(u + 3)$$\n\nSustituimos en la fracción y, como $u \\neq -3$ (por lo que $u + 3 \\neq 0$), simplificamos el factor común:\n\n$$\\frac{(u - 5)(u + 3)}{u + 3} = u - 5$$",
+  "hint": "Factoriza primero el numerador como producto de dos binomios para cancelar el factor común con el denominador.",
+  "check": {
+    "answer": "u - 5",
+    "options": [
+      "u - 5",
+      "u + 5",
+      "u - 3",
+      "u - 7"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'u' en 'u - 5'"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un edificio habitacional de Toluca se encuestó a $10$ familias para saber cuántas mascotas tiene cada una. Los resultados se muestran en la tabla:\n\n| Número de mascotas | Cantidad de familias |\n| :---: | :---: |\n| $0$ | $2$ |\n| $1$ | $2$ |\n| $2$ | $2$ |\n| $3$ | $4$ |\n\n¿Cuál es la media aritmética del número de mascotas por familia?",
+  "options": [
+    "$1.5$",
+    "$1.8$",
+    "$2.25$",
+    "$3$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Resulta de promediar los valores $0, 1, 2$ y $3$ sin considerar cuántas familias corresponden a cada uno ($\\frac{0 + 1 + 2 + 3}{4} = 1.5$).",
+    "Correcto. En total hay $0(2) + 1(2) + 2(2) + 3(4) = 18$ mascotas entre $10$ familias, por lo que la media es $\\frac{18}{10} = 1.8$.",
+    "Incorrecto. Resulta de dividir las $18$ mascotas entre $8$ familias, omitiendo del total a las $2$ familias que tienen $0$ mascotas ($\\frac{18}{8} = 2.25$).",
+    "Incorrecto. El valor $3$ corresponde a la moda (el número de mascotas más frecuente), no a la media aritmética."
+  ],
+  "solution": "Calculamos el total de mascotas multiplicando cada valor por su frecuencia:\n\n$$0(2) + 1(2) + 2(2) + 3(4) = 0 + 2 + 4 + 12 = 18$$\n\nDividimos entre el total de familias ($2 + 2 + 2 + 4 = 10$):\n\n$$\\text{Media} = \\frac{18}{10} = 1.8$$",
+  "hint": "Multiplica cada número de mascotas por la cantidad de familias que tienen esa cantidad, suma los productos y divide entre las $10$ familias.",
+  "check": {
+    "answer": "Rational(9,5)",
+    "options": [
+      "Rational(3,2)",
+      "Rational(9,5)",
+      "Rational(9,4)",
+      "3"
+    ]
+  }
+}

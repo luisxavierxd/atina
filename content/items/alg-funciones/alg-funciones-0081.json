@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una tortillería de barrio, el precio en pesos de $x$ kilogramos de tortillas está dado por la función $P(x) = 24x$. ¿Cuál es el valor de $P(3)$?",
+  "answer": "72",
+  "accept": [],
+  "solution": "Para encontrar el valor de $P(3)$, sustituimos $x = 3$ en la regla de correspondencia de la función:\n\n$$P(3) = 24(3) = 72$$\n\nPor lo tanto, el valor de $P(3)$ es $72$.",
+  "hint": "Sustituye $x = 3$ en la expresión $P(x) = 24x$ y realiza la multiplicación.",
+  "check": {
+    "answer": "72"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un terreno en San Luis Potosí tiene forma de trapecio $ABCD$ con bases paralelas $AB = 12\\text{ m}$ y $CD = 20\\text{ m}$, y una altura de $16\\text{ m}$ entre sus bases. Sus diagonales $AC$ y $BD$ se intersecan en el punto $O$, dividiendo el terreno en cuatro regiones triangulares. ¿Cuál es el área del triángulo $\\triangle AOB$?",
+  "options": [
+    "$36\\text{ m}^2$",
+    "$48\\text{ m}^2$",
+    "$60\\text{ m}^2$",
+    "$96\\text{ m}^2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: como $\\triangle AOB \\sim \\triangle COD$ con razón $\\frac{12}{20} = \\frac{3}{5}$, la altura de $\\triangle AOB$ es $\\frac{3}{8}$ de $16\\text{ m}$, es decir, $6\\text{ m}$, y su área es $\\frac{12 \\times 6}{2} = 36\\text{ m}^2$.",
+    "Incorrecta: supone que las diagonales se cruzan justo a la mitad de la altura ($8\\text{ m}$), obteniendo $\\frac{12 \\times 8}{2} = 48\\text{ m}^2$.",
+    "Incorrecta: asigna a $\\triangle AOB$ la altura mayor de $10\\text{ m}$ que corresponde a $\\triangle COD$, obteniendo $\\frac{12 \\times 10}{2} = 60\\text{ m}^2$.",
+    "Incorrecta: usa la altura total del trapecio ($16\\text{ m}$) en lugar de la altura desde $O$ hasta $AB$, calculando $\\frac{12 \\times 16}{2} = 96\\text{ m}^2$."
+  ],
+  "solution": "Como las bases $AB$ y $CD$ son paralelas, los ángulos alternos internos son iguales y los ángulos en $O$ son opuestos por el vértice; por tanto, $\\triangle AOB \\sim \\triangle COD$.\n\nLa razón de semejanza entre ambos triángulos es:\n$$\\frac{AB}{CD} = \\frac{12}{20} = \\frac{3}{5}$$\n\nSean $h_1$ y $h_2$ las alturas de $\\triangle AOB$ y $\\triangle COD$ trazadas desde $O$ hacia las bases respectivas. Estas alturas guardan la misma razón y suman la altura total del trapecio:\n$$\\frac{h_1}{h_2} = \\frac{3}{5} \\quad \\text{y} \\quad h_1 + h_2 = 16\\text{ m}$$\n\nPor lo tanto, $h_1$ corresponde a $3$ de las $3 + 5 = 8$ partes iguales de $16\\text{ m}$:\n$$h_1 = \\frac{3}{8} \\times 16 = 6\\text{ m}$$\n\nFinalmente, calculamos el área de $\\triangle AOB$:\n$$\\text{Área}(\\triangle AOB) = \\frac{12 \\times 6}{2} = 36\\text{ m}^2$$",
+  "hint": "Observa que $\\triangle AOB$ y $\\triangle COD$ son semejantes; sus alturas desde $O$ tienen la misma razón que las bases paralelas y juntas suman $16\\text{ m}$.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "36",
+      "48",
+      "60",
+      "96"
+    ]
+  }
+}

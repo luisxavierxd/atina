@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $\\frac{3d + 5}{4} = 8$, ¿cuál es el valor de $d$?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Multiplicamos ambos lados de la ecuación por $4$ para eliminar el denominador:\n\n$3d + 5 = 32$\n\nRestamos $5$ en ambos lados:\n\n$3d = 27$\n\nDividimos entre $3$:\n\n$d = \\frac{27}{3} = 9$\n\nComprobación: $\\frac{3(9) + 5}{4} = \\frac{27 + 5}{4} = \\frac{32}{4} = 8$.",
+  "hint": "Primero elimina el denominador multiplicando ambos lados de la ecuación por $4$.",
+  "check": {
+    "answer": "9"
+  }
+}

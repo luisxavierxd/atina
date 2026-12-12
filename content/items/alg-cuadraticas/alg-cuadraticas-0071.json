@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $x = 3$ es una solución de la ecuación cuadrática $x^2 - k = 0$, ¿cuál es el valor de $k$?",
+  "options": [
+    "$-9$",
+    "$3$",
+    "$6$",
+    "$9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error de signo al despejar $k$ de $9 - k = 0$ (obtener $k = -9$ en lugar de $k = 9$).",
+    "Se confunde $x^2$ con $x$ y se iguala directamente $k$ al valor dado $3$.",
+    "Se multiplica $3$ por $2$ en lugar de elevar $3$ al cuadrado ($3 \\times 2 = 6$).",
+    "Correcta. Al sustituir $x = 3$ en $x^2 - k = 0$ se obtiene $3^2 - k = 0$, es decir, $9 - k = 0$, de donde $k = 9$."
+  ],
+  "solution": "Como $x = 3$ es solución de la ecuación, debe satisfacerla al sustituir:\n\n$$3^2 - k = 0$$\n\n$$9 - k = 0$$\n\nSumando $k$ en ambos lados:\n\n$$k = 9$$",
+  "hint": "Sustituye $x = 3$ directamente en la ecuación y despeja $k$.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "-9",
+      "3",
+      "6",
+      "9"
+    ]
+  }
+}

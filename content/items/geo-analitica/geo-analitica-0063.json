@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano coordenado de una bahía en Veracruz, donde cada unidad equivale a $1\\text{ km}$, un faro se ubica en el origen $(0, 0)$ y una boya en el punto $(6, 8)$. ¿A cuántos kilómetros se encuentra la boya del faro?",
+  "options": [
+    "$7$",
+    "$10$",
+    "$14$",
+    "$100$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de calcular el promedio de las coordenadas ($\\frac{6 + 8}{2} = 7$), confundiendo la distancia con el punto medio.",
+    "Correcta. Al aplicar la fórmula de distancia desde el origen se obtiene $\\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$.",
+    "Incorrecta. Proviene de sumar directamente las coordenadas ($6 + 8 = 14$) en lugar de sumar sus cuadrados y extraer la raíz cuadrada.",
+    "Incorrecta. Se obtiene al calcular $6^2 + 8^2 = 100$ y olvidar extraer la raíz cuadrada al final."
+  ],
+  "solution": "Usamos la fórmula de distancia entre $(0, 0)$ y $(6, 8)$:\n\n$$d = \\sqrt{(6 - 0)^2 + (8 - 0)^2} = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$$\n\nLa boya se encuentra a $10\\text{ km}$ del faro.",
+  "hint": "Aplica la fórmula de distancia entre dos puntos, que desde el origen equivale al teorema de Pitágoras: $d = \\sqrt{x^2 + y^2}$.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "7",
+      "10",
+      "14",
+      "100"
+    ]
+  }
+}

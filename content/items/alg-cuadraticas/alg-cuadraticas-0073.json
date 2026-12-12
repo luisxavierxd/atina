@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la solución menor de la ecuación $(x - 3)^2 = 16$?",
+  "options": [
+    "$-13$",
+    "$-7$",
+    "$-1$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se olvida extraer la raíz cuadrada de $16$ y se resuelve $x - 3 = -16$, lo que lleva a $x = -13$.",
+    "Se toma correctamente la raíz negativa $-4$, pero se comete un error de signo al pasar $-3$ restando: $-4 - 3 = -7$.",
+    "Correcta. Al extraer raíz cuadrada se tiene $x - 3 = \\pm 4$; con la raíz negativa, $x - 3 = -4$, de donde $x = -1$, que es menor que la otra solución ($x = 7$).",
+    "Se considera únicamente la raíz cuadrada positiva ($x - 3 = 4$), obteniendo la solución mayor ($x = 7$) en lugar de la menor."
+  ],
+  "solution": "Extraemos la raíz cuadrada en ambos lados, recordando incluir ambos signos:\n\n$$x - 3 = \\pm 4$$\n\nEsto da dos casos:\n- $x - 3 = 4 \\implies x = 7$\n- $x - 3 = -4 \\implies x = -1$\n\nEntre $7$ y $-1$, la solución menor es $x = -1$.",
+  "hint": "Al extraer la raíz cuadrada de $16$, recuerda que hay dos posibles signos: $+4$ y $-4$.",
+  "check": {
+    "answer": "-1",
+    "options": [
+      "-13",
+      "-7",
+      "-1",
+      "7"
+    ]
+  }
+}

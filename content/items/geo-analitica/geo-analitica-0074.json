@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la pendiente de la recta cuya ecuación es $3x + 9y = 18$?",
+  "options": [
+    "$-3$",
+    "$-\\frac{1}{3}$",
+    "$\\frac{1}{3}$",
+    "$3$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: resulta de invertir la división de los coeficientes, calculando $-\\frac{9}{3} = -3$.",
+    "Correcto: al despejar $y$ se obtiene $y = -\\frac{1}{3}x + 2$, por lo que la pendiente es $-\\frac{1}{3}$.",
+    "Incorrecto: resulta de pasar $3x$ al lado derecho sin cambiarle el signo, obteniendo $9y = 3x + 18$.",
+    "Incorrecto: corresponde a tomar directamente el coeficiente de $x$ sin despejar $y$."
+  ],
+  "solution": "Para conocer la pendiente, despejamos $y$ y escribimos la ecuación en la forma $y = mx + b$:\n$$3x + 9y = 18$$\n$$9y = -3x + 18$$\n$$y = -\\frac{3}{9}x + \\frac{18}{9}$$\n$$y = -\\frac{1}{3}x + 2$$\n\nPor lo tanto, la pendiente de la recta es $m = -\\frac{1}{3}$.",
+  "hint": "Despeja $y$ para llevar la ecuación a la forma $y = mx + b$ y simplifica la fracción que acompaña a $x$.",
+  "check": {
+    "answer": "Rational(-1,3)",
+    "options": [
+      "-3",
+      "Rational(-1,3)",
+      "Rational(1,3)",
+      "3"
+    ]
+  }
+}

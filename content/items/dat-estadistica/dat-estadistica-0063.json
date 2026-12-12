@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de carpintería en Toluca se midió la longitud, en centímetros, de seis listones de pino sobrantes: $46, 32, 48, 44, 40, 36$. ¿Cuál es la mediana de estas longitudes?",
+  "options": [
+    "$40$",
+    "$41$",
+    "$42$",
+    "$46$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Al ordenar los datos, $40$ es solo el tercer valor; como hay una cantidad par de datos, debe promediarse con el cuarto valor ($44$).",
+    "Incorrecta. Corresponde a la media aritmética ($\\frac{246}{6} = 41$), no a la mediana.",
+    "Correcta. Al ordenar los seis datos ($32, 36, 40, 44, 46, 48$), los dos valores centrales son $40$ y $44$, cuyo promedio es $\\frac{40 + 44}{2} = 42$.",
+    "Incorrecta. Resulta de promediar los dos datos centrales de la lista sin ordenarla previamente ($\\frac{48 + 44}{2} = 46$)."
+  ],
+  "solution": "Para calcular la **mediana**, primero ordenamos los datos de menor a mayor:\n$$32, 36, 40, 44, 46, 48$$\n\nComo hay $6$ datos (un número par), la mediana es el promedio de los dos valores centrales, ubicados en las posiciones $3$ y $4$:\n$$\\text{Mediana} = \\frac{40 + 44}{2} = \\frac{84}{2} = 42$$\n\nLa mediana de las longitudes es **$42$**.",
+  "hint": "Primero ordena las seis longitudes de menor a mayor; como la cantidad de datos es par, promedia los dos números que queden en el centro.",
+  "check": {
+    "answer": "42",
+    "options": [
+      "40",
+      "41",
+      "42",
+      "46"
+    ]
+  }
+}

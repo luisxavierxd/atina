@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En la ecuación $\\frac{3x + 2k}{4} - \\frac{x + k}{6} = 4$, donde $k$ es una constante, se sabe que la solución $x$ satisface $x < -2$. ¿Cuál es el menor número entero que puede tomar $k$?",
+  "options": [
+    "$8$",
+    "$13$",
+    "$15$",
+    "$16$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Proviene de no distribuir el signo negativo al $+k$ en $-2(x + k)$, lo que da $7x + 8k = 48$ y $k > 7.75$, llevando a $k = 8$.",
+    "Se obtiene al omitir la multiplicación de $-2$ por $7$ en la inecuación, resolviendo $48 - 4k < -2 \\implies k > 12.5$, llevando a $k = 13$.",
+    "Resulta de truncar $15.5$ hacia abajo en lugar de tomar el menor entero estrictamente mayor que $15.5$.",
+    "Correcta: al despejar $x$ en términos de $k$ se obtiene $x = \\frac{48 - 4k}{7}$; imponer $x < -2$ da $k > 15.5$, cuyo menor entero es $16$."
+  ],
+  "solution": "Primero eliminamos los denominadores multiplicando toda la ecuación por el mínimo común múltiplo de $4$ y $6$, que es $12$:\n\n$$3(3x + 2k) - 2(x + k) = 48$$\n\nDesarrollamos cuidando el signo negativo del segundo término:\n\n$$9x + 6k - 2x - 2k = 48$$\n\n$$7x + 4k = 48$$\n\nDespejamos $x$ en función de $k$:\n\n$$x = \\frac{48 - 4k}{7}$$\n\nComo se requiere que $x < -2$, sustituimos esta expresión en la desigualdad:\n\n$$\\frac{48 - 4k}{7} < -2$$\n\nMultiplicamos ambos lados por $7$:\n\n$$48 - 4k < -14$$\n\nRestamos $48$ en ambos lados:\n\n$$-4k < -62$$\n\nDividimos entre $-4$ e invertimos el sentido de la desigualdad:\n\n$$k > \\frac{62}{4} = 15.5$$\n\nPor lo tanto, el menor número entero que puede tomar $k$ es $16$.",
+  "hint": "Elimina las fracciones multiplicando por $12$, despeja $x$ en términos de $k$ y luego sustituye esa expresión en la condición $x < -2$.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "8",
+      "13",
+      "15",
+      "16"
+    ]
+  }
+}

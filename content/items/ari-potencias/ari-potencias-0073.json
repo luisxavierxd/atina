@@ -1,0 +1,45 @@
+{
+  "id": "ari-potencias-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $2^{-3}$?",
+  "options": [
+    "$-8$",
+    "$-6$",
+    "$-\\frac{1}{8}$",
+    "$\\frac{1}{8}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: interpretar el signo negativo del exponente como un signo menos frente a la potencia ($-2^3 = -8$).",
+    "Error común: multiplicar la base por el exponente ($2 \\times (-3) = -6$).",
+    "Error común: tomar el recíproco pero conservar además el signo negativo del exponente.",
+    "Correcta: por la ley de exponentes negativos, $2^{-3} = \\frac{1}{2^3} = \\frac{1}{8}$."
+  ],
+  "solution": "Aplicamos la propiedad del exponente negativo, $a^{-n} = \\frac{1}{a^n}$ para $a \\neq 0$:\n\n$$2^{-3} = \\frac{1}{2^3}$$\n\nComo $2^3 = 2 \\times 2 \\times 2 = 8$, obtenemos:\n\n$$2^{-3} = \\frac{1}{8}$$",
+  "hint": "Un exponente negativo indica el recíproco de la potencia con exponente positivo, no cambia el signo de la base.",
+  "check": {
+    "answer": "Rational(1, 8)",
+    "options": [
+      "-8",
+      "-6",
+      "Rational(-1, 8)",
+      "Rational(1, 8)"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0001"
+  ]
+}

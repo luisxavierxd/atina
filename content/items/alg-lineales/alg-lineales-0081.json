@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $6m = 42$, ¿cuál es el valor de $m$?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Para despejar $m$, dividimos ambos lados de la ecuación entre $6$:\n\n$$\\frac{6m}{6} = \\frac{42}{6}$$\n\n$$m = 7$$\n\nComprobación: $6(7) = 42$.",
+  "hint": "Divide ambos lados de la ecuación entre el coeficiente que multiplica a $m$.",
+  "check": {
+    "answer": "7"
+  }
+}

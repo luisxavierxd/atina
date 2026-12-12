@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n$a = 5$\n$a + b = 13$\n¿Cuál es el valor de $b$?",
+  "options": [
+    "$-8$",
+    "$5$",
+    "$8$",
+    "$18$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este resultado surge de invertir el orden de la resta y calcular $5 - 13 = -8$ en lugar de $13 - 5$.",
+    "Incorrecta. Este es el valor dado para $a$, no el valor de $b$.",
+    "Correcta. Al sustituir $a = 5$ en la segunda ecuación se obtiene $5 + b = 13$, de donde $b = 13 - 5 = 8$.",
+    "Incorrecta. Este valor se obtiene al sumar $13 + 5$ en lugar de restar $5$ para despejar $b$."
+  ],
+  "solution": "Sustituimos el valor $a = 5$ en la segunda ecuación:\n\n$5 + b = 13$\n\nRestamos $5$ en ambos lados de la igualdad:\n\n$b = 13 - 5 = 8$\n\nPor lo tanto, el valor de $b$ es $8$.",
+  "hint": "Sustituye el valor conocido de $a$ directamente en la segunda ecuación y despeja $b$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-8",
+      "5",
+      "8",
+      "18"
+    ]
+  }
+}

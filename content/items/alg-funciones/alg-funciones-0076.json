@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La gráfica de una función lineal $f$ es paralela a la recta $y = -2x + 9$ y pasa por el punto $(3, 5)$. ¿Cuál es el valor de $f(7)$?",
+  "options": [
+    "$-5$",
+    "$-3$",
+    "$11$",
+    "$13$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de evaluar la recta dada en $x = 7$: $-2(7) + 9 = -5$, sin ajustar la ordenada al origen.",
+    "Correcta. Por ser paralela, su pendiente es $m = -2$; con $(3, 5)$ se obtiene $b = 11$, por lo que $f(7) = -2(7) + 11 = -3$.",
+    "Incorrecta. El valor $11$ es la ordenada al origen $b$ de la función $f$, faltando evaluarla en $x = 7$.",
+    "Incorrecta. Proviene de usar pendiente positiva $m = 2$, obteniendo $f(x) = 2x - 1$ y $f(7) = 13$."
+  ],
+  "solution": "Como la gráfica de $f$ es paralela a la recta $y = -2x + 9$, tiene la misma pendiente $m = -2$, de modo que $f(x) = -2x + b$.\n\nUsamos el punto $(3, 5)$ para hallar $b$:\n\n$$5 = -2(3) + b \\implies 5 = -6 + b \\implies b = 11$$\n\nEntonces $f(x) = -2x + 11$. Finalmente, evaluamos en $x = 7$:\n\n$$f(7) = -2(7) + 11 = -14 + 11 = -3$$",
+  "hint": "Dos rectas paralelas tienen la misma pendiente. Úsala junto con el punto $(3, 5)$ para determinar la regla de $f$.",
+  "check": {
+    "answer": "-3",
+    "options": [
+      "-5",
+      "-3",
+      "11",
+      "13"
+    ]
+  }
+}

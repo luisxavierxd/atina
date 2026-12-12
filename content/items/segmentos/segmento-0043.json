@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0043",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "segmentId": "segmento-0043",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué enunciado debe eliminarse porque se desvía del tema central del párrafo?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecto. Aunque retoma la frase «el montaje», aporta información relevante sobre la puntualidad con que inicia la atención al público.",
+        "Incorrecto. Amplía la descripción de los mercados sobre ruedas al señalar que también brindan servicios prácticos para la comunidad.",
+        "Correcto. Introduce un dato ajeno sobre el cobro automatizado en estacionamientos de centros comerciales, lo cual rompe la unidad temática del párrafo.",
+        "Incorrecto. Ofrece el cierre lógico de la jornada al explicar cómo se desmontan los puestos y se deja limpia la calle hasta la semana siguiente."
+      ],
+      "solution": "Eliminar el enunciado (6) devuelve la unidad temática al párrafo, ya que las tarifas de los estacionamientos en centros comerciales no guardan relación con el recorrido ni el funcionamiento de los mercados sobre ruedas.",
+      "hint": "Identifica cuál enunciado cambia de escenario y aborda un tema ajeno a la operación semanal de los mercados sobre ruedas.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál opción integra mejor los enunciados (2) y (3) sin repetir innecesariamente el sujeto ni alterar su relación lógica?",
+      "options": [
+        "(2) y (3): Aunque el montaje de cada puesto exige levantar estructuras pesadas y sujetar lonas antes del amanecer, suele concluir a tiempo para atender a los primeros vecinos del día.",
+        "(2) y (3): El montaje de cada puesto exige levantar estructuras pesadas y sujetar lonas antes del amanecer, porque suele concluir a tiempo para atender a los primeros vecinos del día.",
+        "(2) y (3): Si el montaje de cada puesto exige levantar estructuras pesadas y sujetar lonas antes del amanecer, entonces suele concluir a tiempo para atender a los primeros vecinos del día.",
+        "(2) y (3): Como el montaje de cada puesto se realiza antes del amanecer, nunca presenta dificultades para atender a los primeros vecinos del día."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto. Suprime la repetición de «el montaje», conserva todos los datos importantes y vincula ambas ideas con el conector concesivo «aunque», acorde con el contraste entre el esfuerzo y la puntualidad.",
+        "Incorrecto. El conector causal «porque» invierte la lógica original, pues presenta concluir a tiempo como la causa de que el montaje exija un esfuerzo pesado.",
+        "Incorrecto. La relación condicional «si… entonces» convierte una labor habitual en una hipótesis y sugiere que lo pesado del trabajo garantiza terminar a tiempo.",
+        "Incorrecto. Omite información esencial sobre las estructuras pesadas y las lonas, además de añadir la afirmación inexacta de que «nunca presenta dificultades»."
+      ],
+      "solution": "Esta integración elimina la reiteración innecesaria del sujeto «el montaje» y emplea el conector concesivo «aunque» para expresar con precisión que, pese a la exigencia física de instalar cada puesto, la labor termina a tiempo para recibir a los primeros compradores.",
+      "hint": "Analiza qué vínculo lógico existe entre lo trabajoso que es instalar un puesto y el hecho de concluir a tiempo para recibir a los vecinos.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué reescritura del enunciado (4) sustituye de manera precisa la enumeración por un término más general sin perder el sentido del texto?",
+      "options": [
+        "(4): En los pasillos abundan frutas de temporada que provienen de centrales de abasto o parcelas cercanas.",
+        "(4): En los pasillos abundan diversas cosas que provienen de centrales de abasto o parcelas cercanas.",
+        "(4): En los pasillos abundan abarrotes y alimentos envasados que provienen de centrales de abasto o parcelas cercanas.",
+        "(4): En los pasillos abundan frutas y verduras que provienen de centrales de abasto o parcelas cercanas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecto. Deja fuera las verduras mencionadas en el borrador (jitomates, cebollas y nopales) y añade la idea no expresada de que solo son de temporada.",
+        "Incorrecto. La expresión «diversas cosas» resulta demasiado vaga, por lo que pierde precisión y elimina la referencia a productos agrícolas.",
+        "Incorrecto. Sustituye productos frescos por mercancías procesadas, lo cual cambia el sentido original y resulta incoherente con «parcelas cercanas».",
+        "Correcto. El término «frutas y verduras» engloba con exactitud todos los elementos enumerados y vuelve más conciso el enunciado sin alterar su significado."
+      ],
+      "solution": "Reemplazar la lista por «frutas y verduras» realiza una generalización precisa, pues incluye tanto las hortalizas (jitomates, cebollas, nopales) como las frutas (guayabas, mangos, naranjas) y mantiene la coherencia con su procedencia.",
+      "hint": "Comprueba que el término general abarque todos los productos citados en (4) sin volverse ambiguo ni cambiar de categoría.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué reescritura del enunciado (5) ejemplifica adecuadamente la idea general sobre los servicios que ofrecen estos mercados?",
+      "options": [
+        "(5): Además de la venta de alimentos, estos espacios ofrecen diversos servicios prácticos que resuelven necesidades cotidianas del vecindario, como ropa deportiva, trastes de plástico y juguetes.",
+        "(5): Además de la venta de alimentos, estos espacios ofrecen diversos servicios prácticos que resuelven necesidades cotidianas del vecindario, como compostura de calzado, afilado de cuchillos y reparación de pequeños electrodomésticos.",
+        "(5): Además de la venta de alimentos, estos espacios ofrecen diversos servicios prácticos que resuelven necesidades cotidianas del vecindario, es decir, actividades útiles para muchas personas.",
+        "(5): Además de la venta de alimentos, como antojitos preparados y quesos frescos, estos espacios ofrecen diversos servicios prácticos que resuelven necesidades cotidianas del vecindario."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecto. Ropa deportiva, trastes de plástico y juguetes son artículos en venta, no ejemplos de los servicios prácticos referidos en el enunciado.",
+        "Correcto. Concreta la noción general de «servicios prácticos» mediante tres ejemplos claros y habituales en los mercados sobre ruedas.",
+        "Incorrecto. No introduce ejemplos concretos; solo repite la misma idea con otra fórmula igualmente abstracta («actividades útiles para muchas personas»).",
+        "Incorrecto. Ejemplifica la venta de alimentos («antojitos preparados y quesos frescos»), pero deja sin particularizar los servicios prácticos, que son el eje del enunciado."
+      ],
+      "solution": "Incluir casos concretos como la compostura de calzado, el afilado de cuchillos y la reparación de pequeños electrodomésticos particulariza con claridad la idea general de los servicios prácticos que atienden necesidades diarias del vecindario.",
+      "hint": "Revisa que los ejemplos agregados correspondan específicamente a servicios concretos y no a mercancías, alimentos ni reformulaciones abstractas.",
+      "operation": "particularización"
+    }
+  ]
+}

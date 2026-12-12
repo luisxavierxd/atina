@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un cine redujo el precio de sus entradas en un $20\\%$, y con ello logró que el ingreso total por taquilla aumentara un $12\\%$ respecto a la semana anterior. Si todas las entradas tienen el mismo precio, ¿en qué porcentaje aumentó la cantidad de entradas vendidas?",
+  "options": [
+    "$25\\%$",
+    "$32\\%$",
+    "$37\\%$",
+    "$40\\%$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: calcula únicamente el aumento necesario para mantener el mismo ingreso tras bajar el precio un $20\\%$ ($\\frac{1}{0.80} - 1 = 25\\%$), sin considerar el aumento del $12\\%$ en la taquilla.",
+    "Incorrecta: suma directamente los porcentajes ($20\\% + 12\\% = 32\\%$), aplicando un razonamiento aditivo en lugar de multiplicativo.",
+    "Incorrecta: suma el $25\\%$ que compensa la baja del precio con el $12\\%$ adicional ($25\\% + 12\\% = 37\\%$) en lugar de componer ambos factores multiplicativamente.",
+    "Correcta: si el nuevo precio es $0.80$ del original y el nuevo ingreso es $1.12$ del original, la nueva cantidad de entradas es $\\frac{1.12}{0.80} = 1.40$ veces la inicial, es decir, aumentó un $40\\%$."
+  ],
+  "solution": "El ingreso total es el producto del precio por la cantidad de entradas vendidas: $I = P \\cdot N$.\n\nSi el precio baja un $20\\%$, el nuevo precio es $0.80P$. Si el ingreso sube un $12\\%$, el nuevo ingreso es $1.12I$. Sea $k$ el factor por el cual cambia la cantidad de entradas ($N_{\\text{nueva}} = kN$):\n\n$$(0.80P)(kN) = 1.12(PN)$$\n\nDividiendo ambos lados entre $PN$:\n\n$$0.80k = 1.12 \\implies k = \\frac{1.12}{0.80} = \\frac{112}{80} = \\frac{14}{10} = 1.40$$\n\nComo $1.40 = 1 + 0.40$, la cantidad de entradas vendidas aumentó en un $40\\%$.",
+  "hint": "Puedes suponer valores sencillos iniciales, como $100$ pesos por entrada y $100$ entradas vendidas, y calcular cuántas entradas se necesitan al nuevo precio para lograr el nuevo ingreso.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "25",
+      "32",
+      "37",
+      "40"
+    ]
+  }
+}

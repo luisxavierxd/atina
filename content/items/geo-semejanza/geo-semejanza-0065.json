@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para calcular la altura de un árbol en un parque de Mérida, Sofía coloca un espejo plano sobre el suelo horizontal a $10\\text{ m}$ de la base del árbol. Después camina en línea recta alejándose del árbol hasta situarse a $2\\text{ m}$ del espejo, desde donde ve reflejada la copa del árbol en el centro del espejo. Si los ojos de Sofía están a $1.6\\text{ m}$ del suelo y los rayos de luz forman ángulos iguales con el suelo, ¿cuál es la altura del árbol?",
+  "options": [
+    "$6.4\\text{ m}$",
+    "$8\\text{ m}$",
+    "$9.6\\text{ m}$",
+    "$12.5\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resta las distancias ($10 - 2 = 8\\text{ m}$) como si $10\\text{ m}$ fuera la distancia total entre Sofía y el árbol, obteniendo $1.6 \\times \\frac{8}{2} = 6.4\\text{ m}$.",
+    "Correcta: los dos triángulos rectángulos formados son semejantes por criterio AA, por lo que $\\frac{h}{10} = \\frac{1.6}{2}$, de donde $h = 1.6 \\times 5 = 8\\text{ m}$.",
+    "Incorrecta: suma las dos distancias horizontales ($10 + 2 = 12\\text{ m}$), confundiendo esta figura con triángulos encajados, y calcula $1.6 \\times \\frac{12}{2} = 9.6\\text{ m}$.",
+    "Incorrecta: invierte la razón en el triángulo de Sofía al plantear $\\frac{h}{10} = \\frac{2}{1.6}$, lo que da $12.5\\text{ m}$."
+  ],
+  "solution": "Tanto el árbol como Sofía forman ángulos rectos con el suelo horizontal, y los ángulos de incidencia y reflexión en el espejo son iguales. Por el criterio ángulo-ángulo (AA), los dos triángulos rectángulos son semejantes.\n\nEstablecemos la proporción entre alturas y distancias al espejo:\n$$\\frac{h}{10} = \\frac{1.6}{2}$$\n\nDespejamos $h$:\n$$h = 1.6 \\times \\frac{10}{2} = 1.6 \\times 5 = 8\\text{ m}$$\n\nLa altura del árbol es $8\\text{ m}$.",
+  "hint": "Dibuja los dos triángulos rectángulos que comparten el vértice en el espejo; nota que sus bases sobre el suelo están separadas, no encimadas.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "Rational(32,5)",
+      "8",
+      "Rational(48,5)",
+      "Rational(25,2)"
+    ]
+  }
+}

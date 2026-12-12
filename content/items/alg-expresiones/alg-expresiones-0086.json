@@ -1,0 +1,31 @@
+{
+  "id": "alg-expresiones-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al simplificar la fracción algebraica $\\frac{8x^3 + 27}{4x^2 - 6x + 9}$ para cualquier número real $x$, se obtiene un binomio de la forma $ax + b$. ¿Cuál es el valor de $\\frac{b}{a}$?",
+  "answer": "3/2",
+  "accept": [
+    "1.5",
+    "1.50",
+    "6/4",
+    "9/6",
+    "12/8"
+  ],
+  "solution": "Reconocemos el numerador como una suma de cubos, ya que $8x^3 = (2x)^3$ y $27 = 3^3$. Aplicando la identidad $u^3 + v^3 = (u + v)(u^2 - uv + v^2)$:\n$$8x^3 + 27 = (2x + 3)(4x^2 - 6x + 9)$$\nComo el discriminante de $4x^2 - 6x + 9$ es $(-6)^2 - 4(4)(9) = -108 < 0$, el denominador nunca es cero y podemos cancelar el factor común:\n$$\\frac{(2x + 3)(4x^2 - 6x + 9)}{4x^2 - 6x + 9} = 2x + 3$$\nAsí, $a = 2$ y $b = 3$, por lo que $\\frac{b}{a} = \\frac{3}{2}$.",
+  "hint": "Observa que $8x^3$ y $27$ son cubos perfectos; factoriza el numerador usando la fórmula de suma de cubos.",
+  "check": {
+    "answer": "Rational(3, 2)"
+  }
+}

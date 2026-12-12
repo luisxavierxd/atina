@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si se resta la solución menor de la solución mayor de la ecuación $x^2 - 11x + 18 = 0$, ¿cuál es el valor que se obtiene?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Factoriza el trinomio buscando dos números cuyo producto sea $18$ y cuya suma sea $-11$; esos números son $-9$ y $-2$:\n\n$(x - 9)(x - 2) = 0$\n\nDe aquí se obtienen las soluciones $x = 9$ y $x = 2$. Al restar la solución menor de la solución mayor resulta:\n\n$9 - 2 = 7$",
+  "hint": "Factoriza la ecuación cuadrática para hallar sus dos soluciones y después calcula la resta solicitada.",
+  "check": {
+    "answer": "7"
+  }
+}

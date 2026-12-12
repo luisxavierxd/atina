@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0060",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "passageId": "lectura-0060",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "En el segundo párrafo, el verbo «acusar» (línea 10) significa más precisamente",
+      "options": [
+        "denunciar de forma pública.",
+        "provocar de manera gradual.",
+        "mostrar o dejar en evidencia.",
+        "exagerar sin respaldo empírico."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. Aunque «acusar» suele emplearse para señalar o denunciar a alguien, aquí se aplica a una interpretación científica que revela insuficiencias frente a los datos.",
+        "Incorrecta. La hipótesis del cortejo no produce limitaciones en la montaña, sino que deja ver sus alcances restringidos al explicar la distribución observada.",
+        "Correcta. En el contexto de la oración, «acusar limitaciones» equivale a manifestar o poner en evidencia fallas explicativas ante el reparto altitudinal de los escarabajos.",
+        "Incorrecta. El texto no sugiere que la interpretación tradicional exagerara sus defectos, sino que los datos de campo exhibieron sus vacíos."
+      ],
+      "solution": "En el segundo párrafo, la frase «esa interpretación comenzó a acusar limitaciones» indica que la explicación basada solo en el cortejo empezó a mostrar o dejar en evidencia sus insuficiencias frente a la frontera altitudinal entre variantes.",
+      "hint": "Observa cómo la oración inicial del segundo párrafo se conecta con el contraste de distribución que se describe justo después en la sierra."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "Según los resultados del experimento realizado por el equipo de la Estación Biológica de Llanoverde, ¿cuál de las siguientes afirmaciones es correcta?",
+      "options": [
+        "La ventaja térmica de los élitros metálicos se debió sobre todo a su mayor reflexión del infrarrojo cercano, y no a un contraste amplio en la luz visible.",
+        "Tras doce minutos bajo las lámparas, los ejemplares brillantes mantuvieron estable su temperatura torácica mientras los mate sufrieron letargo.",
+        "Los élitros mate absorbieron el catorce por ciento de la radiación térmica, lo que elevó su temperatura interna en 3.4 grados centígrados.",
+        "El equipo comprobó que la diferencia de temperatura entre ambas variantes solo se manifiesta por encima de los dos mil ochocientos metros."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. El tercer párrafo señala que la diferencia en el espectro visible fue discreta y que el factor determinante fue reflejar 38 % frente a 14 % del infrarrojo cercano, lo cual redujo el calentamiento interno.",
+        "Incorrecta. El texto indica que los escarabajos metálicos se calentaron 3.4 °C menos en promedio —no que conservaran una temperatura fija— y no reporta que los mate entraran en letargo durante la prueba.",
+        "Incorrecta. Invierte el sentido de los datos: los élitros mate reflejaron (no absorbieron) el 14 % de la radiación térmica, y 3.4 °C representa la diferencia promedio entre variantes, no el incremento total.",
+        "Incorrecta. Las mediciones se hicieron en laboratorio bajo lámparas calibradas con ejemplares de distinta altura; los dos mil ochocientos metros aluden a su predominio en campo, no a una condición de la prueba térmica."
+      ],
+      "solution": "En el tercer párrafo se precisa que en el espectro visible la diferencia fue discreta, mientras que en el infrarrojo cercano los élitros metálicos reflejaron 38 % frente al 14 % de los mate, calentándose 3.4 °C menos en promedio.",
+      "hint": "Revisa en el tercer párrafo qué parte del espectro resultó decisiva y verifica exactamente qué mide cada porcentaje y cifra mencionados."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "A partir del cuarto párrafo, ¿qué se puede inferir acerca de la supervivencia de la variante metálica en los riscos altos?",
+      "options": [
+        "Depende de que las aves insectívoras eviten cazar en terrenos expuestos al sol directo.",
+        "Se ve favorecida en parte porque el fondo mineral del lugar atenúa la visibilidad que su brillo tendría en un bosque.",
+        "Se explica únicamente porque los ejemplares mate no resisten las bajas temperaturas nocturnas de la cumbre.",
+        "Disminuiría si los escarabajos perdieran su coloración brillante, pues las aves atacarían preferentemente a los ejemplares mate."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El experimento con modelos demuestra que sí hubo ataques de aves en los riscos altos, solo que en proporción similar para ambas variantes.",
+        "Correcta. Al confundirse el reflejo metálico con el cuarzo húmedo de las pendientes altas, se neutraliza el riesgo visual que sí perjudica a estos escarabajos sobre la corteza oscura de las cañadas.",
+        "Incorrecta. El texto se enfoca en el calentamiento por radiación solar diurna y la depredación; en ningún punto atribuye la distribución al frío nocturno.",
+        "Incorrecta. En los riscos altos los ataques resultaron parejos entre los modelos mate y los metálicos, por lo que perder el brillo no aumentaría la preferencia de las aves por atacarlos."
+      ],
+      "solution": "En el cuarto párrafo se muestra que en las cañadas el brillo destaca sobre la corteza oscura y duplica los ataques, mientras que en los riscos altos el reflejo se mezcla con el cuarzo húmedo e iguala las agresiones, lo que permite inferir que el fondo mineral reduce la desventaja visual.",
+      "hint": "Compara cómo responden las aves insectívoras ante los modelos brillantes en la penumbra del bosque frente a lo que ocurre en las pendientes rocosas superiores."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 30–32: «Así, el interior de los escarabajos brillantes se calentó 3.4 grados centígrados menos en promedio»",
+        "Líneas 38–39: «Tras cinco días, el conteo de marcas de picotazo invirtió la ventaja según el entorno.»",
+        "Líneas 41–42: «las aves insectívoras atacaron los modelos brillantes casi el doble de veces que a los mate.»",
+        "Líneas 42–44: «En cambio, en los riscos altos, el reflejo se confundía con el cuarzo húmedo y los ataques registrados resultaron parejos entre ambos grupos.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Este fragmento respalda la ventaja térmica de los élitros metálicos, pero no explica la relación entre el fondo mineral y la depredación por aves.",
+        "Incorrecta. Señala de manera general que la ventaja cambió según el entorno, sin precisar qué característica de los riscos altos reduce la visibilidad del brillo.",
+        "Incorrecta. Describe el mayor riesgo que enfrentan los modelos metálicos en las cañadas sombreadas, no las condiciones que favorecen su supervivencia en las zonas altas.",
+        "Correcta. Vincula directamente el sustrato mineral de los riscos altos («el cuarzo húmedo») con la pérdida de contraste visual («el reflejo se confundía») y con la equiparación de los ataques entre variantes."
+      ],
+      "solution": "La cuarta cita demuestra explícitamente que en los riscos altos el reflejo metálico se confundía con el cuarzo húmedo, lo cual igualó el número de ataques entre modelos brillantes y mate.",
+      "hint": "Busca el fragmento del cuarto párrafo que conecte directamente una característica física de los riscos altos con la frecuencia de los ataques.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "Al final del texto, cuando el autor advierte contra deducir el propósito de un rasgo solo desde el «asombro del observador» (línea 51), ¿qué tesis principal sostiene?",
+      "options": [
+        "Los estudios de laboratorio deben sustituir por completo las observaciones de campo para evitar sesgos visuales.",
+        "El carácter llamativo de un rasgo ante la vista humana puede inducir a atribuirle una función única, ignorando sus equilibrios en el entorno real.",
+        "La hipótesis del cortejo en los insectos metálicos ha quedado refutada por completo y debe eliminarse de los manuales.",
+        "Solo los rasgos que cumplen funciones térmicas y de camuflaje al mismo tiempo logran conservarse en ambientes de montaña."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. Lejos de descartar el trabajo de campo, el artículo combina pruebas de laboratorio con observaciones en el bosque y los riscos para entender los costos y beneficios en el escenario físico real.",
+        "Correcta. El cierre cuestiona las explicaciones evolutivas de una sola vía y sostiene que un rasgo vistoso debe evaluarse por sus efectos múltiples en el ambiente donde opera, no a partir de la impresión estética que causa en los humanos.",
+        "Incorrecta. El texto señala que el enfoque centrado casi exclusivamente en el cortejo resultó limitado en este caso, pero no afirma que el cortejo haya quedado refutado en todos los insectos metálicos.",
+        "Incorrecta. El autor usa el caso de Piedra Ceniza como advertencia metodológica contra explicaciones simplistas, no como una regla universal sobre qué rasgos sobreviven en la montaña."
+      ],
+      "solution": "En el último párrafo, el autor argumenta que una misma estructura rara vez cumple una función aislada y que comprender un rasgo llamativo exige medir sus costos y beneficios en su entorno físico, sin dejarse guiar únicamente por la impresión visual humana.",
+      "hint": "Relaciona la advertencia de la última oración con la crítica inicial del quinto párrafo a las explicaciones de una sola vía."
+    }
+  ]
+}

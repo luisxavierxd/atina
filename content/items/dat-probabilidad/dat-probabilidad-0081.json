@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0081",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un camión de mensajería cubre una ruta desde León hasta Tijuana dividida en tres tramos independientes. La probabilidad de sufrir un retraso en el primer tramo es $\\frac{1}{3}$, en el segundo tramo es $\\frac{1}{4}$ y en el tercero es $\\frac{1}{5}$. ¿Cuál es la probabilidad de que el camión sufra un retraso en **exactamente uno** de los tres tramos?",
+  "options": [
+    "$\\frac{1}{5}$",
+    "$\\frac{13}{30}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{47}{60}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Casos incompletos: calcula únicamente el caso de retraso solo en el primer tramo ($\\frac{1}{3} \\cdot \\frac{3}{4} \\cdot \\frac{4}{5} = \\frac{1}{5}$) sin sumar los otros dos casos posibles.",
+    "Correcta: se suman los tres casos mutuamente excluyentes: $\\frac{1}{3}\\cdot\\frac{3}{4}\\cdot\\frac{4}{5} + \\frac{2}{3}\\cdot\\frac{1}{4}\\cdot\\frac{4}{5} + \\frac{2}{3}\\cdot\\frac{3}{4}\\cdot\\frac{1}{5} = \\frac{12 + 8 + 6}{60} = \\frac{26}{60} = \\frac{13}{30}$.",
+    "Confusión de evento: calcula la probabilidad de sufrir **al menos un** retraso ($1 - \\frac{2}{3}\\cdot\\frac{3}{4}\\cdot\\frac{4}{5} = \\frac{3}{5}$) en vez de exactamente uno.",
+    "Operación incorrecta: suma directamente las tres probabilidades individuales ($\\frac{1}{3} + \\frac{1}{4} + \\frac{1}{5} = \\frac{47}{60}$) sin exigir que los otros dos tramos no tengan retraso."
+  ],
+  "solution": "Las probabilidades de **no** sufrir retraso en cada tramo son $\\frac{2}{3}$, $\\frac{3}{4}$ y $\\frac{4}{5}$, respectivamente. Para que haya retraso en exactamente un tramo, hay tres casos disjuntos:\n\n1. Solo en el primer tramo: $\\frac{1}{3} \\cdot \\frac{3}{4} \\cdot \\frac{4}{5} = \\frac{12}{60}$\n2. Solo en el segundo tramo: $\\frac{2}{3} \\cdot \\frac{1}{4} \\cdot \\frac{4}{5} = \\frac{8}{60}$\n3. Solo en el tercer tramo: $\\frac{2}{3} \\cdot \\frac{3}{4} \\cdot \\frac{1}{5} = \\frac{6}{60}$\n\nSumamos las tres probabilidades:\n$$P = \\frac{12 + 8 + 6}{60} = \\frac{26}{60} = \\frac{13}{30}$$",
+  "hint": "Separa el evento en tres casos (retraso solo en el primer tramo, solo en el segundo o solo en el tercero), multiplica en cada caso usando complementos y suma los resultados.",
+  "check": {
+    "answer": "Rational(13,30)",
+    "options": [
+      "Rational(1,5)",
+      "Rational(13,30)",
+      "Rational(3,5)",
+      "Rational(47,60)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuántas soluciones reales distintas tiene la ecuación cuadrática $x^2 + 4x + 7 = 0$?",
+  "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. El discriminante es $\\Delta = 4^2 - 4(1)(7) = 16 - 28 = -12 < 0$, por lo que la ecuación no tiene soluciones reales.",
+    "Se confunde un discriminante negativo con el caso $\\Delta = 0$, o se asume que toda cuadrática tiene al menos una solución real.",
+    "Se suma en lugar de restar en el discriminante ($16 + 28 = 44 > 0$), o se supone que toda ecuación de grado $2$ siempre tiene dos soluciones reales.",
+    "Se confunde el número de términos de la ecuación ($3$) con la cantidad de soluciones."
+  ],
+  "solution": "Calculamos el discriminante $\\Delta = b^2 - 4ac$ con $a = 1$, $b = 4$ y $c = 7$:\n\n$$\\Delta = 4^2 - 4(1)(7) = 16 - 28 = -12$$\n\nComo $\\Delta < 0$, la raíz cuadrada en la fórmula general no corresponde a un número real, por lo que la ecuación tiene $0$ soluciones reales.",
+  "hint": "Calcula el discriminante $\\Delta = b^2 - 4ac$ y analiza su signo.",
+  "check": {
+    "answer": "0",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  }
+}

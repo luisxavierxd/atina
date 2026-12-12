@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano de una pista de ciclismo recta, el punto de salida está en $A(-5, 2)$ y la meta en $B(-1, 10)$. Si se instala un puesto de hidratación exactamente en el punto medio del recorrido, ¿cuál es la coordenada $y$ de ese puesto?",
+  "options": [
+    "$-3$",
+    "$4$",
+    "$6$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde a la coordenada $x$ del punto medio ($\\frac{-5 + (-1)}{2} = -3$) en lugar de la coordenada $y$.",
+    "Incorrecta. Proviene de restar las coordenadas $y$ en vez de sumarlas ($\\frac{10 - 2}{2} = 4$).",
+    "Correcta. La coordenada $y$ del punto medio es el promedio de las ordenadas de los extremos: $\\frac{2 + 10}{2} = \\frac{12}{2} = 6$.",
+    "Incorrecta. Se obtiene al sumar las ordenadas ($2 + 10 = 12$) y olvidar dividir el resultado entre $2$."
+  ],
+  "solution": "La coordenada $y$ del punto medio $M$ de un segmento con extremos $(x_1, y_1)$ y $(x_2, y_2)$ se calcula con:\n\n$$y_M = \\frac{y_1 + y_2}{2}$$\n\nSustituyendo $y_1 = 2$ y $y_2 = 10$:\n\n$$y_M = \\frac{2 + 10}{2} = \\frac{12}{2} = 6$$",
+  "hint": "La coordenada $y$ del punto medio es el promedio de las coordenadas $y$ de los extremos del segmento.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-3",
+      "4",
+      "6",
+      "12"
+    ]
+  }
+}

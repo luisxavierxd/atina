@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para una señalización marítima en Mazatlán se colocan en fila $7$ banderines: $4$ verdes idénticos, $2$ blancos idénticos y $1$ rojo. ¿Cuántas señales distintas se pueden formar cambiando el orden de los banderines?",
+  "options": [
+    "$105$",
+    "$210$",
+    "$630$",
+    "$840$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: se elige $1$ de las $7$ posiciones para el banderín rojo ($7$ formas) y $2$ de las $6$ restantes para los blancos ($\\binom{6}{2} = 15$ formas), dando $7 \\times 15 = 105$ señales (equivalente a $\\frac{7!}{4!\\,2!\\,1!} = 105$).",
+    "Incorrecta: se obtiene al dividir $7!$ solo entre $4!$ ($\\frac{7!}{4!} = 210$), olvidando dividir entre $2!$ por los dos banderines blancos idénticos.",
+    "Incorrecta: se obtiene al dividir $7! = 5040$ entre $4 \\times 2 = 8$ ($630$), usando las cantidades de banderines repetidos en vez de sus factoriales.",
+    "Incorrecta: se obtiene al calcular $\\frac{7!}{3!} = 840$, dividiendo entre el factorial del número de colores en lugar de los factoriales de las repeticiones."
+  ],
+  "solution": "Podemos resolverlo eligiendo las posiciones para cada color en la fila de $7$ lugares:\n\n1. Elegir $1$ lugar de los $7$ para el banderín rojo: $\\binom{7}{1} = 7$ maneras.\n2. De los $6$ lugares restantes, elegir $2$ para los banderines blancos (como son idénticos, el orden entre ellos no importa): $\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$ maneras.\n3. Los $4$ lugares restantes quedan automáticamente para los banderines verdes ($1$ manera).\n\nPor el principio multiplicativo:\n$$7 \\times 15 \\times 1 = 105$$\n\n(También se obtiene con permutaciones con repetición: $\\frac{7!}{4!\\,2!\\,1!} = \\frac{7 \\times 6 \\times 5}{2} = 105$.)",
+  "hint": "En lugar de pensar en mover los $7$ banderines como si fueran distintos, decide en qué posiciones de la fila colocarás primero el banderín rojo y después los dos blancos.",
+  "check": {
+    "answer": "105",
+    "options": [
+      "105",
+      "210",
+      "630",
+      "840"
+    ]
+  }
+}

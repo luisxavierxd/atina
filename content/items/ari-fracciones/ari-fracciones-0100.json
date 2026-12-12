@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Sea $n$ el menor número entero positivo tal que las fracciones $\\frac{n}{18}$ y $\\frac{n+1}{35}$ tienen ambas una expresión decimal finita (exacta, sin cifras que se repitan indefinidamente). ¿Cuál es el valor de $\\frac{n}{18} + \\frac{n+1}{35}$?",
+  "options": [
+    "$2.3$",
+    "$3$",
+    "$5.3$",
+    "$7.6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Como $18 = 2 \\times 9$ y $35 = 5 \\times 7$, se requiere que $9$ divida a $n$ y que $7$ divida a $n + 1$; el menor valor es $n = 27$, y la suma es $\\frac{27}{18} + \\frac{28}{35} = 1.5 + 0.8 = 2.3$.",
+    "Incorrecta. Proviene de intercambiar las condiciones exigiendo que $7$ divida a $n$ y $9$ divida a $n + 1$, lo que lleva a $n = 35$ y a sumar $\\frac{35}{35} + \\frac{36}{18} = 1 + 2 = 3$.",
+    "Incorrecta. Resulta de tomar $n = \\text{m.c.m.}(9, 7) = 63$ y omitir el $+1$ en el segundo numerador, calculando $\\frac{63}{18} + \\frac{63}{35} = 3.5 + 1.8 = 5.3$.",
+    "Incorrecta. Aparece al exigir que $n$ sea múltiplo de $18$ completo en lugar de solo $9$ (junto con que $7$ divida a $n + 1$), hallando $n = 90$ y sumando $\\frac{90}{18} + \\frac{91}{35} = 5 + 2.6 = 7.6$."
+  ],
+  "solution": "Una fracción irreducible tiene expresión decimal finita si y solo si su denominador contiene únicamente factores primos $2$ y $5$.\n\n1. Factorizamos ambos denominadores:\n   - $18 = 2 \\times 3^2 = 2 \\times 9$. Para cancelar el factor $9$, $n$ debe ser múltiplo de $9$.\n   - $35 = 5 \\times 7$. Para cancelar el factor $7$, $n + 1$ debe ser múltiplo de $7$.\n\n2. Probamos los múltiplos positivos de $9$ en orden creciente:\n   - Si $n = 9$, entonces $n + 1 = 10$ (no es múltiplo de $7$).\n   - Si $n = 18$, entonces $n + 1 = 19$ (no es múltiplo de $7$).\n   - Si $n = 27$, entonces $n + 1 = 28 = 7 \\times 4$ (sí es múltiplo de $7$).\n\nPor tanto, el menor entero positivo es $n = 27$.\n\n3. Calculamos la suma:\n\n$$\\frac{27}{18} + \\frac{28}{35} = \\frac{3}{2} + \\frac{4}{5} = 1.5 + 0.8 = 2.3$$",
+  "hint": "Una fracción simplificada tiene decimal finito solo si su denominador tiene únicamente factores primos $2$ y $5$. Factoriza $18$ y $35$ para saber qué factores deben cancelarse con $n$ y $n + 1$.",
+  "check": {
+    "answer": "Rational(23,10)",
+    "options": [
+      "Rational(23,10)",
+      "3",
+      "Rational(53,10)",
+      "Rational(38,5)"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ari-potencias-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $5^3$?",
+  "options": [
+    "$8$",
+    "$15$",
+    "$25$",
+    "$125$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de sumar la base y el exponente ($5 + 3 = 8$) en lugar de multiplicar $5$ por sí mismo tres veces.",
+    "Incorrecta. Resulta de multiplicar la base por el exponente ($5 \\times 3 = 15$) en lugar de elevar $5$ al cubo.",
+    "Incorrecta. Corresponde a $5^2 = 25$; falta multiplicar por $5$ una vez más.",
+    "Correcta. El exponente $3$ indica que el $5$ se multiplica por sí mismo tres veces: $5 \\times 5 \\times 5 = 125$."
+  ],
+  "solution": "Para calcular $5^3$, multiplicamos el $5$ por sí mismo tres veces:\n\n$$5^3 = 5 \\times 5 \\times 5 = 25 \\times 5 = 125.$$",
+  "hint": "Recuerda que el exponente indica cuántas veces se multiplica la base por sí misma.",
+  "check": {
+    "answer": "125",
+    "options": [
+      "8",
+      "15",
+      "25",
+      "125"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0071"
+  ]
+}

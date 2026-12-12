@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un laboratorio se tienen $60$ litros de una mezcla de alcohol y agua al $60\\%$ de alcohol. Se extraen $10$ litros de la mezcla y se reemplazan por $10$ litros de agua pura. Posteriormente, se agrega cierta cantidad de alcohol puro hasta que la mezcla vuelve a tener exactamente $60\\%$ de alcohol. ¿Cuántos litros de alcohol puro se agregaron?",
+  "options": [
+    "$6$",
+    "$10$",
+    "$15$",
+    "$25$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: repone únicamente los $6$ litros de alcohol que salieron en los $10$ litros extraídos ($0.60 \\times 10 = 6$), ignorando que al añadir alcohol también aumenta el volumen total de la mezcla.",
+    "Incorrecta: supone que basta agregar la misma cantidad de alcohol puro ($10$ litros) que de agua pura añadida para restablecer el $60\\%$.",
+    "Correcta: tras el reemplazo quedan $30$ litros de alcohol en $60$ litros totales; al agregar $x$ litros de alcohol puro se cumple $\\frac{30 + x}{60 + x} = 0.60$, de donde $x = 15$ litros.",
+    "Incorrecta: supone que los $10$ litros extraídos eran únicamente de alcohol ($36 - 10 = 26$ litros restantes) y resuelve $\\frac{26 + x}{60 + x} = 0.60$, obteniendo $x = 25$."
+  ],
+  "solution": "1. Inicialmente, en $60\\text{ L}$ al $60\\%$ de alcohol hay:\n\n$$0.60 \\times 60 = 36\\text{ L de alcohol y } 24\\text{ L de agua}$$\n\n2. Al extraer $10\\text{ L}$ de la mezcla homogénea, salen $0.60 \\times 10 = 6\\text{ L}$ de alcohol y $4\\text{ L}$ de agua. Después de agregar $10\\text{ L}$ de agua pura, el volumen vuelve a ser $60\\text{ L}$, distribuidos en:\n\n- Alcohol: $36 - 6 = 30\\text{ L}$\n- Agua: $24 - 4 + 10 = 30\\text{ L}$\n\n3. Sea $x$ la cantidad de litros de alcohol puro que se agregan. El nuevo volumen de alcohol será $30 + x$ y el volumen total será $60 + x$. Para volver al $60\\%$ ($\\frac{3}{5}$):\n\n$$\\frac{30 + x}{60 + x} = \\frac{3}{5}$$\n\n$$5(30 + x) = 3(60 + x)$$\n\n$$150 + 5x = 180 + 3x \\implies 2x = 30 \\implies x = 15$$\n\nPor lo tanto, se agregaron $15$ litros de alcohol puro.",
+  "hint": "Calcula primero cuántos litros de alcohol y de agua quedan después de reemplazar los $10$ litros; luego recuerda que al añadir alcohol puro aumenta tanto el alcohol como el volumen total.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "6",
+      "10",
+      "15",
+      "25"
+    ]
+  }
+}

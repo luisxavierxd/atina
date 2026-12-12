@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "De una pieza cuadrada de acrílico de $12\\text{ cm}$ de lado se recortan cuatro cuartos de círculo idénticos, cada uno con centro en un vértice distinto y con un radio igual a la mitad del lado del cuadrado. ¿Cuál es el área de la pieza resultante, en $\\text{cm}^2$?",
+  "options": [
+    "$144 - 36\\pi$",
+    "$144 - 18\\pi$",
+    "$144 - 12\\pi$",
+    "$144 - 9\\pi$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el cuadrado tiene área $12^2 = 144\\text{ cm}^2$ y los cuatro cuartos de círculo de radio $6\\text{ cm}$ forman un círculo completo de área $\\pi(6^2) = 36\\pi\\text{ cm}^2$, así que quedan $144 - 36\\pi\\text{ cm}^2$.",
+    "Resulta del error de considerar que los cuatro cuartos de círculo equivalen a medio círculo ($\\frac{1}{2}\\pi \\cdot 6^2 = 18\\pi$) en lugar de uno completo.",
+    "Resulta del error de restar la circunferencia del círculo ($2\\pi \\cdot 6 = 12\\pi$) en lugar de su área.",
+    "Resulta de restar el área de un solo cuarto de círculo ($\\frac{1}{4}\\pi \\cdot 6^2 = 9\\pi$) y olvidar que son cuatro recortes."
+  ],
+  "solution": "1. Calculamos el área del cuadrado original:\n\n$$A_{\\text{cuadrado}} = 12^2 = 144\\text{ cm}^2$$\n\n2. El radio de cada cuarto de círculo es la mitad del lado:\n\n$$r = \\frac{12}{2} = 6\\text{ cm}$$\n\nComo los recortes tienen radio $6\\text{ cm}$ y el lado mide $12\\text{ cm}$, no se traslapan; juntos, cuatro cuartos de círculo equivalen exactamente a un círculo completo de radio $6\\text{ cm}$:\n\n$$A_{\\text{recortes}} = 4 \\left(\\frac{1}{4}\\pi r^2\\right) = \\pi(6^2) = 36\\pi\\text{ cm}^2$$\n\n3. Restamos el área recortada del área del cuadrado:\n\n$$A_{\\text{resultante}} = 144 - 36\\pi\\text{ cm}^2$$",
+  "hint": "Piensa qué figura completa se forma al juntar cuatro cuartos de círculo del mismo radio.",
+  "check": {
+    "answer": "144 - 36*pi",
+    "options": [
+      "144 - 36*pi",
+      "144 - 18*pi",
+      "144 - 12*pi",
+      "144 - 9*pi"
+    ]
+  }
+}

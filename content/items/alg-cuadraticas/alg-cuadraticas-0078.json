@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una avioneta recorre $350\\text{ km}$ entre dos aeródromos en Sonora con el viento en contra y regresa los mismos $350\\text{ km}$ con el viento a favor, completando el vuelo redondo en $4$ horas. Si el viento sopla a una rapidez constante de $30\\text{ km/h}$ en la misma dirección de la ruta, ¿cuál es la rapidez de la avioneta en aire en calma, en $\\text{km/h}$?",
+  "options": [
+    "$150$",
+    "$175$",
+    "$180$",
+    "$210$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la rapidez de la avioneta con el viento en contra ($180 - 30 = 150$), no en aire en calma.",
+    "Se divide la distancia total ($700\\text{ km}$) entre el tiempo total ($4\\text{ h}$), asumiendo erróneamente que el viento en contra y el viento a favor se compensan exactamente.",
+    "Correcta. Al resolver $\\frac{350}{v - 30} + \\frac{350}{v + 30} = 4$ se obtiene $v^2 - 175v - 900 = 0$, cuya única solución válida con $v > 30$ es $v = 180\\text{ km/h}$.",
+    "Corresponde a la rapidez de la avioneta con el viento a favor ($180 + 30 = 210$), no en aire en calma."
+  ],
+  "solution": "Sea $v$ la rapidez de la avioneta en aire en calma (con $v > 30$). Con viento en contra su rapidez es $v - 30$, y con viento a favor es $v + 30$. Como $\\text{tiempo} = \\frac{\\text{distancia}}{\\text{rapidez}}$, la suma de los tiempos de ida y vuelta es:\n\n$$\\frac{350}{v - 30} + \\frac{350}{v + 30} = 4$$\n\nMultiplicamos ambos lados por $(v - 30)(v + 30) = v^2 - 900$:\n\n$$350(v + 30) + 350(v - 30) = 4(v^2 - 900)$$\n\n$$700v = 4v^2 - 3600$$\n\nDividimos entre $4$ y reordenamos:\n\n$$v^2 - 175v - 900 = 0$$\n\nFactorizamos (buscando dos números con producto $-900$ y suma $-175$, que son $-180$ y $5$):\n\n$$(v - 180)(v + 5) = 0$$\n\nComo $v > 30$, descartamos $v = -5$ y concluimos que $v = 180\\text{ km/h}$.",
+  "hint": "Expresa el tiempo de ida y el tiempo de regreso en términos de la rapidez $v$ en aire en calma, y suma ambos tiempos para igualarlos a $4$.",
+  "check": {
+    "answer": "180",
+    "options": [
+      "150",
+      "175",
+      "180",
+      "210"
+    ]
+  }
+}

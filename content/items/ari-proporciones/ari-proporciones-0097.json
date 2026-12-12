@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "El boleto para un concierto aumentó su precio en un $25\\%$ y ahora cuesta $700$ pesos. ¿Cuál era el precio del boleto antes del aumento?",
+  "options": [
+    "$525$ pesos",
+    "$560$ pesos",
+    "$675$ pesos",
+    "$875$ pesos"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al restar el $25\\%$ de $700$ ($700 - 175 = 525$), aplicando el porcentaje sobre el precio nuevo en vez del original.",
+    "Correcta: el precio actual representa el $125\\%$ del original, por lo que el precio anterior era $\\frac{700}{1.25} = 560$ pesos.",
+    "Incorrecta: resulta de restar $25$ pesos directamente a $700$ en lugar de revertir un aumento del $25\\%$.",
+    "Incorrecta: corresponde a aumentar otro $25\\%$ sobre los $700$ pesos ($700 + 175 = 875$)."
+  ],
+  "solution": "Sea $P$ el precio original del boleto. Al aumentar un $25\\%$, el precio nuevo equivale al $125\\%$ de $P$, es decir, $\\frac{5}{4}P$:\n\n$$\\frac{5}{4}P = 700$$\n\nDespejamos $P$:\n\n$$P = \\frac{700 \\times 4}{5} = 140 \\times 4 = 560\\text{ pesos}$$",
+  "hint": "El precio de $700$ pesos no es el $100\\%$, sino el $125\\%$ del precio original.",
+  "check": {
+    "answer": "560",
+    "options": [
+      "525",
+      "560",
+      "675",
+      "875"
+    ]
+  }
+}

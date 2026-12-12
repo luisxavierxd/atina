@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Dos faros en la costa de Veracruz emiten destellos de manera periódica: el primero cada $18$ segundos y el segundo cada $24$ segundos. Si ambos destellan simultáneamente a las 8:00 p. m., ¿cuántas veces volverán a coincidir después de las 8:00 p. m. y antes de las 8:05 p. m.?",
+  "answer": "4",
+  "accept": [],
+  "solution": "Primero hallamos cada cuántos segundos coinciden los destellos calculando el mínimo común múltiplo de $18$ y $24$:\n\n- $18 = 2 \\times 3^2$\n- $24 = 2^3 \\times 3$\n\n$$\\text{mcm}(18, 24) = 2^3 \\times 3^2 = 8 \\times 9 = 72 \\text{ segundos}$$\n\nEl intervalo de las 8:00 p. m. a las 8:05 p. m. dura $5$ minutos, que equivalen a:\n\n$$5 \\times 60 = 300 \\text{ segundos}$$\n\nBuscamos cuántos múltiplos positivos de $72$ son menores que $300$:\n\n- $72 \\times 1 = 72$\n- $72 \\times 2 = 144$\n- $72 \\times 3 = 216$\n- $72 \\times 4 = 288$\n- $72 \\times 5 = 360 > 300$\n\nPor lo tanto, los destellos volverán a coincidir $4$ veces en ese intervalo.",
+  "hint": "Encuentra el mínimo común múltiplo de $18$ y $24$ para saber cada cuántos segundos coinciden, convierte $5$ minutos a segundos y cuenta cuántas veces cabe ese periodo.",
+  "check": {
+    "answer": "4"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un laboratorio de control de calidad en Tijuana se midió el tiempo de carga, en minutos, de un lote de $n$ baterías y se calculó su media aritmética. Si al lote original se añade una batería que tarda $62$ minutos, la media aumenta en $3$ minutos; en cambio, si al lote original se añade una batería que tarda $14$ minutos, la media disminuye en $1$ minuto. ¿Cuántas baterías tenía el lote original?",
+  "options": [
+    "$10$",
+    "$11$",
+    "$12$",
+    "$23$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Resulta de restar $2$ a $12$ suponiendo que las dos baterías se agregaron simultáneamente al lote, en lugar de representar dos escenarios separados.",
+    "Correcto. De los dos escenarios se obtienen $62 - m = 3(n + 1)$ y $m - 14 = n + 1$; al sumarlos resulta $48 = 4(n + 1)$, por lo que $n + 1 = 12$ y $n = 11$.",
+    "Incorrecto. El valor $12$ corresponde a $n + 1$, es decir, la cantidad de baterías después de añadir una nueva, olvidando restar $1$ para hallar el lote original.",
+    "Incorrecto. Resulta de restar los cambios ($3 - 1 = 2$) en vez de sumar sus magnitudes ($3 + 1 = 4$), obteniendo $2(n + 1) = 48$ y $n = 23$."
+  ],
+  "solution": "Sea $m$ la media aritmética del lote original de $n$ baterías, cuya suma total es $nm$.\n\n1. Al añadir la batería de $62$ minutos (ahora hay $n + 1$ baterías):\n\n$$\\frac{nm + 62}{n + 1} = m + 3 \\implies nm + 62 = nm + m + 3n + 3 \\implies 62 - m = 3(n + 1)$$\n\n2. Al añadir en su lugar la batería de $14$ minutos:\n\n$$\\frac{nm + 14}{n + 1} = m - 1 \\implies nm + 14 = nm + m - n - 1 \\implies m - 14 = n + 1$$\n\n3. Sumamos ambas ecuaciones para eliminar $m$:\n\n$$(62 - m) + (m - 14) = 3(n + 1) + (n + 1)$$\n$$48 = 4(n + 1) \\implies n + 1 = 12 \\implies n = 11$$\n\n(Además, $m = 14 + 12 = 26$ minutos). El lote original tenía **$11$** baterías.",
+  "hint": "Plantea una ecuación para cada escenario usando $n + 1$ como nuevo total de baterías y luego suma ambas ecuaciones para eliminar la media original.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "23"
+    ]
+  }
+}

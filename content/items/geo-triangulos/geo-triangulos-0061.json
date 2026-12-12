@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al prolongar uno de los lados de un triángulo, se forma un ángulo exterior de $110^\\circ$. ¿Cuánto mide el ángulo interior del triángulo adyacente a ese ángulo exterior?",
+  "options": [
+    "$20^\\circ$",
+    "$55^\\circ$",
+    "$70^\\circ$",
+    "$110^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de restar $90^\\circ$ a $110^\\circ$, confundiendo ángulos suplementarios con complementarios.",
+    "Incorrecta: proviene de dividir $110^\\circ$ entre $2$ en lugar de calcular su suplemento.",
+    "Correcta: un ángulo exterior y su ángulo interior adyacente forman un par lineal (son suplementarios), por lo que suman $180^\\circ$ y $180^\\circ - 110^\\circ = 70^\\circ$.",
+    "Incorrecta: supone erróneamente que el ángulo interior adyacente mide lo mismo que el ángulo exterior."
+  ],
+  "solution": "Un ángulo interior de un triángulo y su ángulo exterior adyacente están sobre una misma línea recta, por lo que son suplementarios (suman $180^\\circ$).\n\n$$\\text{Ángulo interior} = 180^\\circ - 110^\\circ = 70^\\circ$$",
+  "hint": "Recuerda cuánto suman dos ángulos adyacentes que forman una línea recta.",
+  "check": {
+    "answer": "70",
+    "options": [
+      "20",
+      "55",
+      "70",
+      "110"
+    ]
+  }
+}

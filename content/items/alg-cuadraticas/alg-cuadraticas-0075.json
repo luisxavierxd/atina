@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $a$ y $b$ son las soluciones de la ecuación $x^2 - 3x - 28 = 0$, con $a > b$, ¿cuál es el valor de $a - b$?",
+  "options": [
+    "$-11$",
+    "$3$",
+    "$7$",
+    "$11$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Se calcula $b - a = -4 - 7 = -11$ en lugar de $a - b$.",
+    "Se suman las soluciones ($7 + (-4) = 3$) o se restan sus valores absolutos ($7 - 4 = 3$), omitiendo el signo negativo de $b$ al restar.",
+    "Se reporta únicamente la solución mayor ($a = 7$) sin restarle la solución menor.",
+    "Correcta. Al factorizar $(x - 7)(x + 4) = 0$ se obtienen $a = 7$ y $b = -4$, por lo que $a - b = 7 - (-4) = 11$."
+  ],
+  "solution": "Factorizamos el trinomio buscando dos números cuyo producto sea $-28$ y cuya suma sea $-3$:\n\n$$(x - 7)(x + 4) = 0$$\n\nLas soluciones son $x = 7$ y $x = -4$. Como $a > b$, tenemos $a = 7$ y $b = -4$.\n\nCalculamos la diferencia:\n\n$$a - b = 7 - (-4) = 7 + 4 = 11$$",
+  "hint": "Encuentra primero ambas soluciones factorizando y ten cuidado con los signos al calcular $a - b$.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "-11",
+      "3",
+      "7",
+      "11"
+    ]
+  }
+}

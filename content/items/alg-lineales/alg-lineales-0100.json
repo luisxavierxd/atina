@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un camión de carga realiza una ruta de entrega en tres días. El primer día recorre $\\frac{1}{3}$ de la distancia total; el segundo día recorre $\\frac{2}{5}$ de la distancia que le falta, y el tercer día recorre los últimos $180$ kilómetros para llegar a su destino. ¿Cuántos kilómetros recorrió el primer día?",
+  "options": [
+    "$120$",
+    "$150$",
+    "$225$",
+    "$450$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Corresponde a los kilómetros recorridos el segundo día ($\\frac{2}{5}$ de $300 = 120$), no el primero.",
+    "Correcta. La ecuación $\\frac{1}{3}x + \\frac{2}{5}\\left(\\frac{2}{3}x\\right) + 180 = x$ da $x = 450$ km totales, por lo que el primer día recorrió $\\frac{1}{3}(450) = 150$ km.",
+    "Incorrecta. Se tomó $\\frac{2}{5}$ de la distancia total en lugar de la distancia restante, resolviendo $\\frac{1}{3}x + \\frac{2}{5}x + 180 = x$, lo que da $x = 675$ y $\\frac{1}{3}(675) = 225$.",
+    "Incorrecta. Es la distancia total de la ruta ($450$ km), pero la pregunta pide únicamente lo recorrido el primer día."
+  ],
+  "solution": "Sea $x$ la distancia total de la ruta en kilómetros.\n\n- Primer día: $\\frac{1}{3}x$.\n- Distancia restante después del primer día: $x - \\frac{1}{3}x = \\frac{2}{3}x$.\n- Segundo día: $\\frac{2}{5}$ de lo restante, es decir, $\\frac{2}{5}\\left(\\frac{2}{3}x\\right) = \\frac{4}{15}x$.\n- Tercer día: $180$ km.\n\nSumamos los tres trayectos e igualamos a la distancia total:\n\n$$\\frac{1}{3}x + \\frac{4}{15}x + 180 = x$$\n\nConvertimos a denominador $15$:\n\n$$\\frac{5}{15}x + \\frac{4}{15}x + 180 = x$$\n\n$$\\frac{9}{15}x + 180 = x$$\n\nRestamos $\\frac{9}{15}x$ en ambos lados:\n\n$$180 = \\frac{6}{15}x = \\frac{2}{5}x$$\n\nDespejamos $x$:\n\n$$x = 180 \\cdot \\frac{5}{2} = 450$$\n\nFinalmente, calculamos la distancia del primer día:\n\n$$\\frac{1}{3}(450) = 150\\text{ km}$$",
+  "hint": "Si $x$ es la distancia total, expresa primero qué fracción falta después del primer día y calcula $\\frac{2}{5}$ de esa fracción antes de plantear la ecuación.",
+  "check": {
+    "answer": "150",
+    "options": [
+      "120",
+      "150",
+      "225",
+      "450"
+    ]
+  }
+}

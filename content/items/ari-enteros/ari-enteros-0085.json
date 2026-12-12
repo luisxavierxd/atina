@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un taller de cerámica en Tlaquepaque elaboró $115$ tazas y las empaca en cajas con capacidad exacta para $8$ piezas cada una. Si se desea que todas las cajas queden llenas y no sobre ninguna taza, ¿cuál es la menor cantidad de tazas adicionales que debe elaborar el taller?",
+  "answer": "5",
+  "accept": [],
+  "solution": "Dividimos $115$ entre $8$ para saber cuántas cajas se llenan y cuántas tazas sobran:\n\n$$115 = 8 \\times 14 + 3$$\n\nCon $115$ tazas se llenan $14$ cajas y quedan $3$ tazas sueltas. Para completar una caja adicional de $8$ piezas sin que sobre ninguna, faltan:\n\n$$8 - 3 = 5$$\n\nComprobación: $115 + 5 = 120$, y $120 \\div 8 = 15$ cajas exactas. Por lo tanto, el taller debe elaborar al menos $5$ tazas adicionales.",
+  "hint": "Calcula el residuo al dividir $115$ entre $8$ y determina cuánto le falta a ese residuo para completar una caja de $8$.",
+  "check": {
+    "answer": "5"
+  }
+}

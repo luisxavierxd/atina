@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un festival cultural en Colima se realizan dos sorteos independientes, uno de libros y otro de discos. La probabilidad de que Sofía gane en el sorteo de libros es $\\frac{1}{4}$ y la probabilidad de que gane en el sorteo de discos es $\\frac{2}{5}$. ¿Cuál es la probabilidad de que gane en al menos uno de los dos sorteos?",
+  "options": [
+    "$\\frac{1}{10}$",
+    "$\\frac{9}{20}$",
+    "$\\frac{11}{20}$",
+    "$\\frac{13}{20}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde a $\\frac{1}{4} \\times \\frac{2}{5} = \\frac{1}{10}$, que es la probabilidad de ganar en ambos sorteos.",
+    "Incorrecta: es la probabilidad de no ganar en ninguno de los dos sorteos ($\\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20}$), faltando restarla a $1$.",
+    "Correcta: la probabilidad de no ganar en ninguno es $\\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20}$, por lo que ganar en al menos uno tiene probabilidad $1 - \\frac{9}{20} = \\frac{11}{20}$.",
+    "Incorrecta: se obtiene al sumar directamente $\\frac{1}{4} + \\frac{2}{5} = \\frac{13}{20}$ sin restar la probabilidad de ganar en ambos sorteos."
+  ],
+  "solution": "El evento complementario de ganar en al menos uno de los sorteos es no ganar en ninguno.\n- Probabilidad de no ganar libros: $1 - \\frac{1}{4} = \\frac{3}{4}$.\n- Probabilidad de no ganar discos: $1 - \\frac{2}{5} = \\frac{3}{5}$.\n\nComo los sorteos son independientes:\n$$P(\\text{ninguno}) = \\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20}$$\nRestamos a $1$ para obtener la probabilidad de ganar en al menos uno:\n$$P(\\text{al menos uno}) = 1 - \\frac{9}{20} = \\frac{11}{20}$$",
+  "hint": "Calcula primero la probabilidad del evento complementario (que Sofía no gane en ninguno de los dos sorteos) y réstala a $1$.",
+  "check": {
+    "answer": "Rational(11,20)",
+    "options": [
+      "Rational(1,10)",
+      "Rational(9,20)",
+      "Rational(11,20)",
+      "Rational(13,20)"
+    ]
+  }
+}

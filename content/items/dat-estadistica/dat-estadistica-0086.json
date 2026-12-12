@@ -1,0 +1,28 @@
+{
+  "id": "dat-estadistica-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el aeropuerto regional de Durango se registró la cantidad de maletas documentadas por cada uno de $20$ pasajeros de un vuelo:\n\n| Maletas documentadas | Número de pasajeros |\n| :---: | :---: |\n| $0$ | $3$ |\n| $1$ | $6$ |\n| $2$ | $5$ |\n| $3$ | $4$ |\n| $4$ | $2$ |\n\n¿Cuál es la media aritmética del número de maletas documentadas por pasajero?",
+  "answer": "1.8",
+  "accept": [
+    "9/5",
+    "1.80"
+  ],
+  "solution": "Calculamos el total de maletas multiplicando cada cantidad de maletas por su frecuencia (número de pasajeros):\n$$0(3) + 1(6) + 2(5) + 3(4) + 4(2) = 0 + 6 + 10 + 12 + 8 = 36$$\n\nVerificamos el total de pasajeros:\n$$3 + 6 + 5 + 4 + 2 = 20$$\n\nDividimos el total de maletas entre el total de pasajeros:\n$$\\bar{x} = \\frac{36}{20} = \\frac{9}{5} = 1.8$$\n\nLa media aritmética es $1.8$ maletas por pasajero.",
+  "hint": "Multiplica cada número de maletas por la cantidad de pasajeros correspondiente, suma esos productos y divide entre los $20$ pasajeros (sin omitir a quienes documentaron $0$ maletas).",
+  "check": {
+    "answer": "Rational(9,5)"
+  }
+}

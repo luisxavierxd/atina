@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el número entero de cuatro cifras $43d6$, la letra $d$ representa la cifra de las decenas (un dígito del $0$ al $9$). Si el número es divisible entre $12$, ¿cuál es el valor de $d$?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$5$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: con $d = 2$ el número $4326$ cumple la divisibilidad entre $3$ ($4+3+2+6=15$), pero no entre $4$, pues $26$ no es múltiplo de $4$.",
+    "Incorrecto: con $d = 3$ el número $4336$ cumple la divisibilidad entre $4$ ($36$ es múltiplo de $4$), pero no entre $3$, pues $4+3+3+6=16$ no es múltiplo de $3$.",
+    "Correcto: $4356$ es divisible entre $3$ (ya que $4+3+5+6=18$) y entre $4$ (ya que $56 = 4 \\times 14$), siendo $d = 5$ el único dígito que satisface ambas condiciones.",
+    "Incorrecto: con $d = 8$ se cumple la divisibilidad entre $3$ ($4+3+8+6=21$), pero se omite verificar la divisibilidad entre $4$ ($86$ no es múltiplo de $4$)."
+  ],
+  "solution": "Como $12 = 3 \\times 4$ y $\\text{mcd}(3, 4) = 1$, el número $43d6$ es divisible entre $12$ si y solo si es divisible entre $3$ y entre $4$ simultáneamente.\n\n1. **Divisibilidad entre $3$:** la suma de las cifras es $4 + 3 + d + 6 = 13 + d$. Para que sea múltiplo de $3$, los únicos dígitos posibles son $d \\in \\{2, 5, 8\\}$.\n2. **Divisibilidad entre $4$:** el número formado por las últimas dos cifras debe ser múltiplo de $4$. Probamos los candidatos:\n   - $26$ no es múltiplo de $4$.\n   - $56 = 4 \\times 14$, sí es múltiplo de $4$.\n   - $86$ no es múltiplo de $4$.\n\nPor lo tanto, el único valor posible es $d = 5$ (y en efecto $4356 \\div 12 = 363$).",
+  "hint": "Un número es divisible entre $12$ si cumple al mismo tiempo los criterios de divisibilidad del $3$ y del $4$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "8"
+    ]
+  }
+}

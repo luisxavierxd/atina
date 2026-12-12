@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para una campaña escolar en Querétaro se recolectaron $90$ cuadernos, $126$ lápices y $162$ borradores. Se desea armar la mayor cantidad posible de paquetes idénticos sin que sobre ningún artículo. ¿Cuántos artículos en total contendrá cada paquete?",
+  "options": [
+    "$9$",
+    "$18$",
+    "$21$",
+    "$42$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde a un divisor común parcial ($3^2 = 9$), olvidando el factor común $2$ y además confundiéndolo con la cantidad de artículos por paquete.",
+    "Incorrecta. El número $18$ es el máximo común divisor de $90$, $126$ y $162$, pero representa la cantidad máxima de paquetes, no el total de artículos dentro de cada paquete.",
+    "Correcta. Se pueden armar $\\text{mcd}(90, 126, 162) = 18$ paquetes; cada uno contendrá $90 \\div 18 = 5$ cuadernos, $126 \\div 18 = 7$ lápices y $162 \\div 18 = 9$ borradores, para un total de $5 + 7 + 9 = 21$ artículos.",
+    "Incorrecta. Surge al formar solo $9$ paquetes (un divisor común menor que el máximo), lo que dejaría $10 + 14 + 18 = 42$ artículos por paquete."
+  ],
+  "solution": "Primero hallamos la mayor cantidad posible de paquetes idénticos calculando el máximo común divisor ($\\text{mcd}$) de $90$, $126$ y $162$:\n\n- $90 = 2 \\times 3^2 \\times 5$\n- $126 = 2 \\times 3^2 \\times 7$\n- $162 = 2 \\times 3^4$\n\nLos factores primos comunes con su menor exponente dan:\n\n$$\\text{mcd}(90, 126, 162) = 2 \\times 3^2 = 18$$\n\nEsto significa que se armarán $18$ paquetes. Ahora dividimos cada cantidad entre $18$ para saber cuántos artículos de cada tipo van en un paquete:\n\n- Cuadernos: $90 \\div 18 = 5$\n- Lápices: $126 \\div 18 = 7$\n- Borradores: $162 \\div 18 = 9$\n\nSumamos los artículos por paquete:\n\n$$5 + 7 + 9 = 21$$",
+  "hint": "Usa el máximo común divisor para hallar el número de paquetes, pero recuerda que la pregunta pide el total de artículos dentro de cada paquete.",
+  "check": {
+    "answer": "21",
+    "options": [
+      "9",
+      "18",
+      "21",
+      "42"
+    ]
+  }
+}

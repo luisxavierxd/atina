@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo rectángulo $\\triangle ABC$, con ángulo recto en $B$, se ubica un punto $D$ sobre el cateto $BC$ de tal manera que $\\angle BAD = 30^\\circ$ y $\\angle BAC = 60^\\circ$. Si el segmento $CD$ mide $12\\text{ cm}$, ¿cuál es el área del triángulo $\\triangle ABC$?",
+  "options": [
+    "$18\\sqrt{3}\\text{ cm}^2$",
+    "$24\\sqrt{3}\\text{ cm}^2$",
+    "$36\\sqrt{3}\\text{ cm}^2$",
+    "$54\\sqrt{3}\\text{ cm}^2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: calcula el área del triángulo interior $\\triangle ABD$ ($\\frac{1}{2} \\times 6 \\times 6\\sqrt{3} = 18\\sqrt{3}\\text{ cm}^2$) en lugar del triángulo completo $\\triangle ABC$.",
+    "Incorrecta: confunde $CD = 12\\text{ cm}$ con el cateto completo $BC$, obteniendo $AB = 4\\sqrt{3}\\text{ cm}$ y un área de $\\frac{1}{2} \\times 12 \\times 4\\sqrt{3} = 24\\sqrt{3}\\text{ cm}^2$.",
+    "Incorrecta: calcula únicamente el área de $\\triangle ADC$ ($\\frac{1}{2} \\times 12 \\times 6\\sqrt{3} = 36\\sqrt{3}\\text{ cm}^2$), omitiendo el segmento $BD = 6\\text{ cm}$.",
+    "Correcta: se obtiene $AB = 6\\sqrt{3}\\text{ cm}$ y $BC = 18\\text{ cm}$, por lo que el área de $\\triangle ABC$ es $\\frac{1}{2} \\times 18 \\times 6\\sqrt{3} = 54\\sqrt{3}\\text{ cm}^2$."
+  ],
+  "solution": "Sea $x = AB$. En los triángulos rectángulos $\\triangle ABD$ y $\\triangle ABC$ (ambos con ángulo recto en $B$):\n$$BD = x\\tan 30^\\circ = \\frac{x}{\\sqrt{3}} \\qquad \\text{y} \\qquad BC = x\\tan 60^\\circ = x\\sqrt{3}$$\n\nComo $CD = BC - BD = 12\\text{ cm}$, planteamos:\n$$x\\sqrt{3} - \\frac{x}{\\sqrt{3}} = 12$$\n$$\\frac{3x - x}{\\sqrt{3}} = 12 \\implies \\frac{2x}{\\sqrt{3}} = 12 \\implies x = 6\\sqrt{3}\\text{ cm}$$\n\nAhora calculamos la longitud del cateto $BC$:\n$$BC = x\\sqrt{3} = (6\\sqrt{3})(\\sqrt{3}) = 18\\text{ cm}$$\n\n(También puede verse geométricamente que $\\angle DAC = 60^\\circ - 30^\\circ = 30^\\circ$ y $\\angle C = 90^\\circ - 60^\\circ = 30^\\circ$, así que $\\triangle ADC$ es isósceles con $AD = CD = 12\\text{ cm}$, de donde $BD = 6\\text{ cm}$, $AB = 6\\sqrt{3}\\text{ cm}$ y $BC = 18\\text{ cm}$.)\n\nFinalmente, el área del triángulo rectángulo $\\triangle ABC$ es:\n$$\\text{Área}(\\triangle ABC) = \\frac{AB \\times BC}{2} = \\frac{6\\sqrt{3} \\times 18}{2} = 54\\sqrt{3}\\text{ cm}^2$$",
+  "hint": "Expresa $BD$ y $BC$ en términos del cateto $AB$ usando $\\tan 30^\\circ$ y $\\tan 60^\\circ$, o bien calcula los ángulos del triángulo $\\triangle ADC$ para descubrir que es isósceles.",
+  "check": {
+    "answer": "54*sqrt(3)",
+    "options": [
+      "18*sqrt(3)",
+      "24*sqrt(3)",
+      "36*sqrt(3)",
+      "54*sqrt(3)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una imprenta, $3$ prensas idénticas tardan $8$ horas en imprimir un tiraje de revistas. Si se utilizan $6$ prensas idénticas trabajando al mismo ritmo, ¿cuántas horas tardarán en imprimir el mismo tiraje?",
+  "options": [
+    "$4$ horas",
+    "$5$ horas",
+    "$11$ horas",
+    "$16$ horas"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al ser una proporción inversa, el trabajo total es $3 \\times 8 = 24$ horas-prensa, y con $6$ prensas tarda $\\frac{24}{6} = 4$ horas.",
+    "Incorrecta: proviene de restar la diferencia de prensas ($6 - 3 = 3$) a las horas iniciales ($8 - 3 = 5$).",
+    "Incorrecta: proviene de sumar la diferencia de prensas ($6 - 3 = 3$) a las horas iniciales ($8 + 3 = 11$).",
+    "Incorrecta: resulta de aplicar una regla de tres directa ($\\frac{6 \\times 8}{3} = 16$) en lugar de una proporción inversa."
+  ],
+  "solution": "A mayor número de prensas trabajando al mismo ritmo, menor es el tiempo necesario, por lo que se trata de una proporción inversa:\n\n$$3 \\times 8 = 6 \\times t$$\n\n$$24 = 6t \\implies t = \\frac{24}{6} = 4\\text{ horas}$$",
+  "hint": "Si se duplica la cantidad de prensas trabajando al mismo ritmo, ¿qué ocurre con el tiempo requerido?",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "5",
+      "11",
+      "16"
+    ]
+  }
+}

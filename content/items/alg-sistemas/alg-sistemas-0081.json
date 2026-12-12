@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$x - y = 6$\n$y = 9$\n\n¿Cuál es el valor de $x$?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Sustituimos $y = 9$ en la primera ecuación:\n\n$x - 9 = 6$\n\nSumamos $9$ a ambos lados:\n\n$x = 6 + 9 = 15$\n\nComprobación: $15 - 9 = 6$.",
+  "hint": "Sustituye el valor conocido de $y$ directamente en la primera ecuación y despeja $x$.",
+  "check": {
+    "answer": "15"
+  }
+}

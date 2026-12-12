@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un terreno triangular $ABC$, el lado $AB$ mide $8\\text{ m}$, el ángulo en $A$ mide $45^\\circ$ y el ángulo en $C$ mide $75^\\circ$. ¿Cuánto mide la altura del triángulo trazada desde el vértice $C$ hacia el lado $AB$?",
+  "options": [
+    "$(4\\sqrt{3} - 4)\\text{ m}$",
+    "$(12 - 4\\sqrt{3})\\text{ m}$",
+    "$4\\sqrt{2}\\text{ m}$",
+    "$4\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: corresponde únicamente a la longitud del segmento $BD = x$ en la base, olvidando multiplicar por $\\sqrt{3}$ para obtener la altura.",
+    "Correcta: el ángulo en $B$ mide $60^\\circ$; al trazar la altura $h$ se forman triángulos notables $45^\\circ$-$45^\\circ$-$90^\\circ$ y $30^\\circ$-$60^\\circ$-$90^\\circ$ con $x\\sqrt{3} + x = 8$, lo que da $x = 4(\\sqrt{3} - 1)$ y $h = x\\sqrt{3} = (12 - 4\\sqrt{3})\\text{ m}$.",
+    "Incorrecta: trata el lado $AB = 8\\text{ m}$ como la hipotenusa de un triángulo rectángulo isósceles de $45^\\circ$ y calcula $\\frac{8}{\\sqrt{2}} = 4\\sqrt{2}\\text{ m}$.",
+    "Incorrecta: supone que la altura cae en el punto medio de $AB$ ($BD = 4\\text{ m}$) y multiplica directamente por $\\sqrt{3}$."
+  ],
+  "solution": "1. Primero determinamos el tercer ángulo del triángulo $ABC$:\n$$\\angle B = 180^\\circ - 45^\\circ - 75^\\circ = 60^\\circ$$\n\n2. Trazamos la altura $CD$ perpendicular al lado $AB$, con $D$ sobre $AB$ (pues $\\angle A$ y $\\angle B$ son agudos). Así se forman dos triángulos rectángulos notables:\n- En $\\triangle BDC$ ($30^\\circ$-$60^\\circ$-$90^\\circ$), si llamamos $x$ al cateto $BD$ (opuesto a $30^\\circ$), entonces la altura mide $h = CD = x\\sqrt{3}$.\n- En $\\triangle ADC$ ($45^\\circ$-$45^\\circ$-$90^\\circ$), los dos catetos son iguales, por lo que $AD = CD = x\\sqrt{3}$.\n\n3. Como $AD + BD = AB = 8\\text{ m}$, planteamos la ecuación:\n$$x\\sqrt{3} + x = 8$$\n$$x(\\sqrt{3} + 1) = 8$$\n$$x = \\frac{8}{\\sqrt{3} + 1} \\cdot \\frac{\\sqrt{3} - 1}{\\sqrt{3} - 1} = \\frac{8(\\sqrt{3} - 1)}{3 - 1} = 4(\\sqrt{3} - 1)$$\n\n4. Finalmente, sustituimos $x$ para obtener la altura $h$:\n$$h = x\\sqrt{3} = 4(\\sqrt{3} - 1)\\sqrt{3} = (12 - 4\\sqrt{3})\\text{ m}$$",
+  "hint": "Calcula primero el ángulo en $B$; al trazar la altura desde $C$ hacia $AB$, el triángulo se divide en dos triángulos rectángulos notables que comparten esa altura.",
+  "check": {
+    "answer": "12 - 4*sqrt(3)",
+    "options": [
+      "4*sqrt(3) - 4",
+      "12 - 4*sqrt(3)",
+      "4*sqrt(2)",
+      "4*sqrt(3)"
+    ]
+  }
+}

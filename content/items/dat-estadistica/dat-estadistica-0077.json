@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una competencia de tiro con arco en Hermosillo, un arquero participó en $6$ rondas y obtuvo una media de $45$ puntos por ronda, con un rango de $18$ puntos. Al descartar su puntuación más baja y su puntuación más alta, la media de las $4$ rondas restantes fue de $43$ puntos. ¿Cuál fue su puntuación más alta?",
+  "options": [
+    "$40$",
+    "$49$",
+    "$58$",
+    "$67$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. El valor $40$ corresponde a la puntuación más baja ($\\frac{98 - 18}{2} = 40$), no a la más alta.",
+    "Incorrecto. El valor $49$ es el promedio entre la puntuación máxima y la mínima ($\\frac{98}{2} = 49$), pero ignora que difieren en $18$ puntos.",
+    "Correcto. La suma de los extremos es $6(45) - 4(43) = 270 - 172 = 98$ y su diferencia es $18$; por tanto, el máximo es $\\frac{98 + 18}{2} = 58$.",
+    "Incorrecto. Resulta de dividir $98$ entre $2$ para obtener $49$ y sumar el rango completo ($49 + 18 = 67$) en lugar de sumar solo la mitad del rango."
+  ],
+  "solution": "Sea $M$ la puntuación más alta y $m$ la más baja.\n\n1. La suma de las $6$ rondas es:\n\n$$6 \\times 45 = 270$$\n\n2. La suma de las $4$ rondas restantes es:\n\n$$4 \\times 43 = 172$$\n\n3. La diferencia corresponde a la suma de las dos puntuaciones descartadas:\n\n$$M + m = 270 - 172 = 98$$\n\n4. Como el rango es $18$, tenemos $M - m = 18$. Sumamos ambas ecuaciones:\n\n$$(M + m) + (M - m) = 98 + 18 \\implies 2M = 116 \\implies M = 58$$",
+  "hint": "Calcula la suma total de las $6$ rondas y réstale la suma de las $4$ rondas restantes para conocer cuánto suman el máximo y el mínimo.",
+  "check": {
+    "answer": "58",
+    "options": [
+      "40",
+      "49",
+      "58",
+      "67"
+    ]
+  }
+}

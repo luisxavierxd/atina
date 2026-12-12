@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si el par $(x, y)$ es solución del siguiente sistema de ecuaciones:\n$3x + 2y = 4$\n$5x + 3y = 5$\n¿Cuál es el valor de $x - y$?",
+  "options": [
+    "$-7$",
+    "$-1$",
+    "$3$",
+    "$7$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al resolver el sistema se obtiene $x = -2$ y $y = 5$, de modo que $x - y = -2 - 5 = -7$.",
+    "Incorrecta. Este error aparece si, al sustituir $x = -2$ en $3x + 2y = 4$, se resta $6$ en lugar de sumarlo y se obtiene $y = -1$, dando $-2 - (-1) = -1$.",
+    "Incorrecta. Este valor resulta de calcular $x + y = -2 + 5 = 3$, o bien de equivocar el signo al obtener $x = 2$ y $y = -1$.",
+    "Incorrecta. Este resultado corresponde a invertir el orden de la resta y calcular $y - x = 5 - (-2) = 7$."
+  ],
+  "solution": "Multiplicamos la primera ecuación por $3$ y la segunda por $2$ para igualar el coeficiente de $y$:\n\n$9x + 6y = 12$\n$10x + 6y = 10$\n\nRestamos la primera ecuación de la segunda:\n\n$(10x + 6y) - (9x + 6y) = 10 - 12$\n\n$x = -2$\n\nSustituimos $x = -2$ en $3x + 2y = 4$:\n\n$3(-2) + 2y = 4$\n\n$-6 + 2y = 4 \\implies 2y = 10 \\implies y = 5$\n\nFinalmente, calculamos lo que pide el problema:\n\n$x - y = -2 - 5 = -7$",
+  "hint": "Multiplica ambas ecuaciones por los factores adecuados para eliminar $y$, presta atención a los signos y al final evalúa $x - y$.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "-1",
+      "3",
+      "7"
+    ]
+  }
+}

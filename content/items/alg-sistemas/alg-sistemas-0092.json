@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Dado el siguiente sistema de ecuaciones:\n$w = 3t$\n$w + t = 24$\n¿Cuál es el valor de $t$?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$12$",
+    "$18$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al sustituir $w = 3t$ en la segunda ecuación resulta $3t + t = 24$, es decir, $4t = 24$, por lo que $t = 6$.",
+    "Incorrecta. Este valor aparece si se omite el término $+t$ después de sustituir y se resuelve $3t = 24$.",
+    "Incorrecta. Este error proviene de restar $3t - t = 2t$ en lugar de sumarlos, obteniendo $2t = 24$.",
+    "Incorrecta. Este es el valor de $w = 3(6) = 18$, no el de $t$."
+  ],
+  "solution": "Sustituimos $w = 3t$ en la segunda ecuación:\n\n$3t + t = 24$\n\nReducimos términos semejantes:\n\n$4t = 24$\n\nDividimos ambos lados entre $4$:\n\n$t = \\frac{24}{4} = 6$\n\nPor lo tanto, el valor de $t$ es $6$.",
+  "hint": "Reemplaza $w$ por $3t$ en la segunda ecuación y agrupa todos los términos con $t$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "18"
+    ]
+  }
+}

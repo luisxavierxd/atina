@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una pieza de cartulina con forma de semicírculo de $6\\text{ cm}$ de radio se enrolla uniendo los dos radios de su borde recto, sin traslapes, para formar la superficie lateral de un cono circular recto cuyo vértice es el centro del semicírculo. ¿Cuál es el volumen del cono formado, en centímetros cúbicos?",
+  "options": [
+    "$9\\pi$",
+    "$9\\pi\\sqrt{3}$",
+    "$18\\pi$",
+    "$27\\pi\\sqrt{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Halla bien el radio de la base ($r = 3\\text{ cm}$), pero calcula la altura restando $6 - 3 = 3\\text{ cm}$ en lugar de aplicar el teorema de Pitágoras, obteniendo $\\frac{1}{3}\\pi(3^2)(3) = 9\\pi$.",
+    "Correcta. El arco del semicírculo ($6\\pi\\text{ cm}$) forma la circunferencia de la base ($2\\pi r = 6\\pi \\Rightarrow r = 3\\text{ cm}$) y el radio de la cartulina es la generatriz ($g = 6\\text{ cm}$). Así, la altura es $h = \\sqrt{6^2 - 3^2} = 3\\sqrt{3}\\text{ cm}$ y el volumen es $V = \\frac{1}{3}\\pi(3^2)(3\\sqrt{3}) = 9\\pi\\sqrt{3}\\text{ cm}^3$.",
+    "Incorrecta. Encuentra $r = 3\\text{ cm}$, pero usa la generatriz ($6\\text{ cm}$) directamente como la altura del cono, calculando $\\frac{1}{3}\\pi(3^2)(6) = 18\\pi$.",
+    "Incorrecta. Determina correctamente $r = 3\\text{ cm}$ y $h = 3\\sqrt{3}\\text{ cm}$, pero omite el factor $\\frac{1}{3}$ de la fórmula del volumen del cono, obteniendo $\\pi(3^2)(3\\sqrt{3}) = 27\\pi\\sqrt{3}$."
+  ],
+  "solution": "1. Al enrollar el semicírculo, su radio se convierte en la generatriz del cono: $g = 6\\text{ cm}$.\n2. La longitud del arco semicircular pasa a ser la circunferencia de la base del cono:\n   $$L = \\frac{2\\pi(6)}{2} = 6\\pi\\text{ cm}$$\n   Igualando con $2\\pi r$:\n   $$2\\pi r = 6\\pi \\Rightarrow r = 3\\text{ cm}$$\n3. Con el radio de la base y la generatriz, hallamos la altura $h$ mediante el teorema de Pitágoras:\n   $$h = \\sqrt{g^2 - r^2} = \\sqrt{6^2 - 3^2} = \\sqrt{36 - 9} = \\sqrt{27} = 3\\sqrt{3}\\text{ cm}$$\n4. Calculamos el volumen del cono:\n   $$V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi(3)^2(3\\sqrt{3}) = 9\\pi\\sqrt{3}\\text{ cm}^3$$",
+  "hint": "Relaciona la longitud del borde curvo del semicírculo con la circunferencia de la base del cono, y recuerda que el radio del semicírculo se vuelve la generatriz, no la altura.",
+  "check": {
+    "answer": "9*pi*sqrt(3)",
+    "options": [
+      "9*pi",
+      "9*pi*sqrt(3)",
+      "18*pi",
+      "27*pi*sqrt(3)"
+    ]
+  }
+}

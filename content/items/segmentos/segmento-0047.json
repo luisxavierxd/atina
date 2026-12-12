@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0047",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "segmentId": "segmento-0047",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué enunciado debe eliminarse porque se desvía del tema central del texto?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El enunciado (2) explica el origen directo de la mercancía y sirve de antecedente indispensable para la expresión «Esa compra directa» en el enunciado (3).",
+        "Correcta. El enunciado (5) habla de centros comerciales, cines y estacionamientos, lo cual rompe la unidad temática centrada en el aporte económico de los mercados sobre ruedas.",
+        "Incorrecta. El enunciado (6) sí pertenece al tema, pues muestra cómo la actividad del mercado sobre ruedas beneficia también a los comercios fijos del vecindario.",
+        "Incorrecta. El enunciado (7) aporta un argumento central sobre la permanencia de los ingresos en la comunidad y fundamenta la conclusión del enunciado (8)."
+      ],
+      "solution": "Eliminar el enunciado (5) mejora la coherencia global porque suprime una digresión sobre los centros comerciales que no aporta al análisis de los mercados sobre ruedas y la economía vecinal.",
+      "hint": "Identifica el tema principal desde el enunciado (1) y revisa cuál oración introduce un lugar y un asunto ajenos a ese eje.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Cuál de las siguientes opciones integra mejor los enunciados (2) y (3) sin alterar su sentido ni repetir palabras innecesarias?",
+      "options": [
+        "(2) y (3): Muchos vendedores compran su mercancía directamente a productores agrícolas de municipios cercanos, aunque ofrecen precios más accesibles que en las grandes cadenas.",
+        "(2) y (3): Muchos vendedores compran su mercancía directamente a productores agrícolas de municipios cercanos, ya que ofrecen precios más accesibles que en las grandes cadenas.",
+        "(2) y (3): Al comprar su mercancía directamente a productores agrícolas de municipios cercanos, muchos vendedores pueden ofrecer precios más accesibles que las grandes cadenas.",
+        "(2) y (3): Para competir con las grandes cadenas, todos los productores agrícolas de municipios cercanos venden directamente su mercancía a precios más accesibles."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. El conector «aunque» expresa oposición o concesión, lo cual contradice la relación de causa y efecto entre comprar directamente y ofrecer mejores precios.",
+        "Incorrecta. El conector «ya que» invierte la relación causal: presenta los precios accesibles como la causa de la compra directa, cuando en realidad son su consecuencia.",
+        "Correcta. La construcción «Al comprar…» suprime la repetición de «compra directa», conserva toda la información original y expresa con claridad la relación de causa y consecuencia.",
+        "Incorrecta. Altera el sentido y los sujetos del texto al sustituir a «muchos vendedores» por «todos los productores agrícolas» y añadir una intención que no aparece en los enunciados originales."
+      ],
+      "solution": "La opción correcta une ambos enunciados en una sola oración fluida que elimina la redundancia entre «compran directamente» y «Esa compra directa», manteniendo intacta la relación causal.",
+      "hint": "Verifica qué acción es la causa y cuál es el efecto entre (2) y (3), y asegúrate de no cambiar quién realiza cada acción.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué reescritura del enunciado (4) sustituye adecuadamente la enumeración de alimentos por un término general más conciso?",
+      "options": [
+        "(4): Además, las familias aprovechan la jornada para surtir frutas y verduras sin recorrer distancias largas.",
+        "(4): Además, las familias aprovechan la jornada para surtir toda clase de artículos sin recorrer distancias largas.",
+        "(4): Además, las familias aprovechan la jornada para surtir verduras de temporada sin recorrer distancias largas.",
+        "(4): Además, las familias aprovechan la jornada para surtir alimentos envasados y cereales sin recorrer distancias largas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. La expresión «frutas y verduras» engloba con precisión y concisión los seis productos enumerados sin agregar ni omitir información.",
+        "Incorrecta. «Toda clase de artículos» es excesivamente vago y amplio, pues incluiría bienes que no son alimentos y diluye el sentido del enunciado.",
+        "Incorrecta. «Verduras de temporada» excluye las frutas mencionadas (manzana, naranja y plátano) e introduce la idea de temporalidad, que no figura en el original.",
+        "Incorrecta. «Alimentos envasados y cereales» contradice el contenido de la enumeración original, compuesta exclusivamente por productos frescos."
+      ],
+      "solution": "Sustituir la lista por «frutas y verduras» hace más ágil el enunciado (4) mediante una categoría exacta que abarca todos los ejemplos citados.",
+      "hint": "Revisa que la expresión general elegida incluya todos los productos de la lista sin volverse imprecisa ni cambiar el tipo de alimentos.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué opción particulariza mejor la idea del enunciado (6) mediante ejemplos pertinentes que refuerzan el párrafo?",
+      "options": [
+        "(6): La llegada semanal de los comerciantes también impulsa las ventas de otros negocios fijos instalados en las calles aledañas, como los puestos desmontables de ropa y calzado.",
+        "(6): La llegada semanal de los comerciantes también impulsa las ventas de otros negocios fijos instalados en las calles aledañas, pues muchos vecinos prefieren comprar allí por comodidad.",
+        "(6): La llegada semanal de los comerciantes también impulsa las ventas de grandes tiendas departamentales y cadenas de supermercados ubicadas en otras zonas de la ciudad.",
+        "(6): La llegada semanal de los comerciantes también impulsa las ventas de otros negocios fijos instalados en las calles aledañas, como panaderías, tortillerías y ferreterías."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Los «puestos desmontables» forman parte del propio mercado sobre ruedas, no son ejemplos de «negocios fijos».",
+        "Incorrecta. Esta opción agrega una explicación general sobre las preferencias de los vecinos, pero no ofrece ejemplos concretos que particularicen los negocios mencionados.",
+        "Incorrecta. Sustituye los comercios locales de las calles aledañas por grandes cadenas ubicadas en otras zonas, lo cual altera el sentido del enunciado.",
+        "Correcta. Mencionar panaderías, tortillerías y ferreterías ilustra con ejemplos concretos y verosímiles qué negocios fijos del vecindario se benefician con el flujo de compradores."
+      ],
+      "solution": "Agregar ejemplos específicos de comercios locales fijos hace más concreta y verificable la afirmación del enunciado (6) sin alterar la coherencia del párrafo.",
+      "hint": "Comprueba que los ejemplos propuestos correspondan realmente a negocios fijos del vecindario y no a puestos ambulantes ni a una explicación abstracta.",
+      "operation": "particularización"
+    }
+  ]
+}

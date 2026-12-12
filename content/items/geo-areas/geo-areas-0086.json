@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de platería en Taxco se funde un lingote cilíndrico macizo de plata de $4\\text{ cm}$ de radio y $12\\text{ cm}$ de altura para fabricar cuentas esféricas macizas de $2\\text{ cm}$ de radio, sin desperdiciar material. ¿Cuántas cuentas esféricas se pueden fabricar en total?",
+  "answer": "18",
+  "accept": [],
+  "solution": "Al fundir el material sin desperdicio, el volumen total se conserva.\n\n1. Volumen del lingote cilíndrico:\n$$V_{\\text{cil}} = \\pi r^2 h = \\pi (4^2)(12) = 192\\pi\\text{ cm}^3$$\n\n2. Volumen de una cuenta esférica:\n$$V_{\\text{esf}} = \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi (2^3) = \\frac{32}{3}\\pi\\text{ cm}^3$$\n\n3. Dividimos el volumen total entre el volumen de cada esfera:\n$$N = \\frac{192\\pi}{\\frac{32}{3}\\pi} = \\frac{192 \\times 3}{32} = 6 \\times 3 = 18$$\n\nSe pueden fabricar $18$ cuentas esféricas.",
+  "hint": "Calcula el volumen del cilindro y el volumen de una esfera en términos de $\\pi$, luego divide ambos resultados.",
+  "check": {
+    "answer": "18"
+  }
+}

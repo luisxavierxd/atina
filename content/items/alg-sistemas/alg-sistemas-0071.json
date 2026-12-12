@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n$$2p = 14$$\n$$p + q = 10$$\n¿Cuál es el valor de $q$?",
+  "options": [
+    "$-4$",
+    "$3$",
+    "$7$",
+    "$17$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este resultado aparece si se toma $p = 14$ sin dividir entre $2$ y se calcula $q = 10 - 14 = -4$.",
+    "Correcta. De la primera ecuación se obtiene $p = \\frac{14}{2} = 7$, y al sustituir en la segunda ecuación resulta $7 + q = 10$, de donde $q = 3$.",
+    "Incorrecta. Este es el valor de $p$, no el de $q$ que solicita la pregunta.",
+    "Incorrecta. Este error ocurre al sumar $10 + 7 = 17$ en lugar de restar $7$ a $10$ al despejar $q$."
+  ],
+  "solution": "Primero despejamos $p$ de la primera ecuación:\n$$2p = 14 \\implies p = \\frac{14}{2} = 7$$\n\nAhora sustituimos $p = 7$ en la segunda ecuación:\n$$7 + q = 10 \\implies q = 10 - 7 = 3$$\n\nPor lo tanto, el valor de $q$ es $3$.",
+  "hint": "Empieza encontrando el valor de $p$ en la primera ecuación y sustitúyelo en la segunda.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-4",
+      "3",
+      "7",
+      "17"
+    ]
+  }
+}

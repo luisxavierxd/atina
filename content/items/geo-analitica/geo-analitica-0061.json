@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, ¿cuál es la distancia entre los puntos $A(2, 4)$ y $B(9, 4)$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$7$",
+    "$11$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al tomar la coordenada $y$ que comparten ambos puntos como si fuera la distancia.",
+    "Incorrecta. Resulta de restar la coordenada $y$ a la coordenada $x$ del punto $B$ ($9 - 4 = 5$).",
+    "Correcta. Como ambos puntos tienen la misma coordenada $y = 4$, están sobre una recta horizontal y la distancia es $|9 - 2| = 7$.",
+    "Incorrecta. Proviene de sumar las coordenadas $x$ en lugar de restarlas ($2 + 9 = 11$)."
+  ],
+  "solution": "Como ambos puntos tienen la misma ordenada ($y = 4$), el segmento que los une es horizontal. Aplicando la fórmula de distancia:\n\n$$d = \\sqrt{(9 - 2)^2 + (4 - 4)^2} = \\sqrt{7^2 + 0^2} = \\sqrt{49} = 7$$\n\nLa distancia entre $A$ y $B$ es $7$.",
+  "hint": "Observa que ambos puntos comparten la misma coordenada $y$, por lo que solo necesitas la diferencia entre sus coordenadas $x$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "11"
+    ]
+  }
+}

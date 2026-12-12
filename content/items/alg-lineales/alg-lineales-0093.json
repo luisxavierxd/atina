@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $y$ en la ecuación $-6y = 42$?",
+  "options": [
+    "$-7$",
+    "$7$",
+    "$36$",
+    "$48$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al dividir ambos lados entre $-6$ se obtiene $y = \\frac{42}{-6} = -7$.",
+    "Incorrecta. Se dividió $42$ entre $6$, pero se omitió el signo negativo del coeficiente.",
+    "Incorrecta. Resulta de restar $42 - 6 = 36$ en lugar de dividir entre $-6$.",
+    "Incorrecta. Proviene de sumar $42 + 6 = 48$, confundiendo el factor $-6$ con una resta."
+  ],
+  "solution": "Dividimos ambos lados de la ecuación entre $-6$:\n\n$$y = \\frac{42}{-6}$$\n\n$$y = -7$$\n\nComprobación: $(-6)(-7) = 42$.",
+  "hint": "El número $-6$ multiplica a $y$; divide ambos lados entre $-6$ cuidando la regla de los signos.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "7",
+      "36",
+      "48"
+    ]
+  }
+}

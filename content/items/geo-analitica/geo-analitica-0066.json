@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La recta $\\ell_1$ tiene ecuación $4x + 2y - 10 = 0$. Otra recta $\\ell_2$ es paralela a $\\ell_1$ y corta al eje $y$ en $(0, 3)$. ¿Cuál expresión representa a $y$ en términos de $x$ para la recta $\\ell_2$?",
+  "options": [
+    "$-2x + 5$",
+    "$\\frac{1}{2}x + 3$",
+    "$2x + 3$",
+    "$-2x + 3$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Conserva la ordenada al origen de $\\ell_1$ ($5$) en lugar de usar el punto de corte con el eje $y$ de $\\ell_2$ ($3$).",
+    "Incorrecta. Utiliza la pendiente de una recta perpendicular ($-\\frac{1}{-2} = \\frac{1}{2}$) en vez de mantener la misma pendiente por ser paralela.",
+    "Incorrecta. Proviene de un error de signo al despejar $y$ en $4x + 2y - 10 = 0$, obteniendo pendiente $2$ en lugar de $-2$.",
+    "Correcta. Al despejar $y$ en $\\ell_1$ se obtiene $y = -2x + 5$, por lo que su pendiente es $-2$. Como $\\ell_2$ es paralela y tiene ordenada al origen $3$, su expresión es $-2x + 3$."
+  ],
+  "solution": "Primero reescribimos la ecuación de $\\ell_1$ en la forma pendiente-ordenada al origen ($y = mx + b$):\n\n$$4x + 2y - 10 = 0 \\implies 2y = -4x + 10 \\implies y = -2x + 5$$\n\nLa pendiente de $\\ell_1$ es $m_1 = -2$. Como $\\ell_2$ es paralela a $\\ell_1$, tiene la misma pendiente: $m_2 = -2$. Además, corta al eje $y$ en $(0, 3)$, por lo que $b = 3$.\n\nPor tanto, para $\\ell_2$ se cumple:\n\n$$y = -2x + 3$$",
+  "hint": "Despeja $y$ en la ecuación de $\\ell_1$ para identificar su pendiente; recuerda que dos rectas paralelas tienen la misma pendiente.",
+  "check": {
+    "answer": "-2*x + 3",
+    "options": [
+      "-2*x + 5",
+      "Rational(1,2)*x + 3",
+      "2*x + 3",
+      "-2*x + 3"
+    ]
+  }
+}

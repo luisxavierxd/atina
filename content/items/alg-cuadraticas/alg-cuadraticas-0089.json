@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un parque de Oaxaca se construirá una jardinera con forma de triángulo rectángulo. Uno de los catetos mide $7$ metros más que el otro y la hipotenusa mide $17$ metros. ¿Cuánto mide, en metros, el cateto mayor?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Sea $x$ la longitud en metros del cateto menor; entonces el cateto mayor mide $x + 7$. Por el teorema de Pitágoras:\n\n$x^2 + (x + 7)^2 = 17^2$\n\nDesarrolla el binomio y el cuadrado:\n\n$x^2 + x^2 + 14x + 49 = 289$\n\n$2x^2 + 14x - 240 = 0$\n\nDivide toda la ecuación entre $2$:\n\n$x^2 + 7x - 120 = 0$\n\nFactoriza buscando dos números que multiplicados den $-120$ y sumados den $7$ ($15$ y $-8$):\n\n$(x + 15)(x - 8) = 0$\n\nComo la longitud debe ser positiva, $x = 8$ metros. Así, el cateto mayor mide $x + 7 = 8 + 7 = 15$ metros.",
+  "hint": "Representa los catetos como $x$ y $x + 7$, aplica el teorema de Pitágoras para formar una ecuación cuadrática y recuerda calcular la medida del cateto mayor al final.",
+  "check": {
+    "answer": "15"
+  }
+}

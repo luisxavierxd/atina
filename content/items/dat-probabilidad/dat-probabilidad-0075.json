@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una kermés escolar en Mérida se utiliza una ruleta dividida en $8$ sectores iguales numerados del $1$ al $8$. Si se gira la ruleta una vez, ¿cuál es la probabilidad de que la flecha señale un número mayor que $5$?",
+  "options": [
+    "$\\frac{1}{8}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{5}{8}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error de conteo: considera únicamente un resultado favorable en lugar de los tres números mayores que $5$.",
+    "Correcta: los números mayores que $5$ son $6$, $7$ y $8$ ($3$ casos favorables de $8$ posibles), por lo que la probabilidad es $\\frac{3}{8}$.",
+    "Error de inclusión: incluye al $5$ entre los resultados favorables ($\\{5, 6, 7, 8\\}$), obteniendo $\\frac{4}{8} = \\frac{1}{2}$.",
+    "Error de complemento: cuenta los números menores o iguales que $5$ ($\\{1, 2, 3, 4, 5\\}$), que corresponden al evento complementario."
+  ],
+  "solution": "Como los $8$ sectores son iguales, todos los números del $1$ al $8$ tienen la misma probabilidad.\n\n1. Identificamos los números mayores que $5$: $6$, $7$ y $8$. Hay $3$ casos favorables.\n2. Dividimos entre el total de casos posibles ($8$):\n$$P = \\frac{3}{8}$$",
+  "hint": "Cuenta cuántos números del $1$ al $8$ son estrictamente mayores que $5$, sin incluir al $5$, y divide entre el total de sectores.",
+  "check": {
+    "answer": "Rational(3,8)",
+    "options": [
+      "Rational(1,8)",
+      "Rational(3,8)",
+      "Rational(1,2)",
+      "Rational(5,8)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0069",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un músico grabará un disco corto con $6$ canciones diferentes, entre las cuales hay una canción instrumental. Si ya decidió que la canción instrumental ocupará el primer lugar y las otras $5$ canciones pueden ir en cualquier orden, ¿de cuántas maneras distintas puede quedar ordenado el disco?",
+  "answer": "120",
+  "accept": [],
+  "solution": "La primera posición ya está fija ($1$ opción: la canción instrumental). Solo falta ordenar las $5$ canciones restantes en los $5$ lugares disponibles:\n\n$$5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$$\n\nPor lo tanto, hay $120$ maneras distintas de ordenar el disco.",
+  "hint": "Como el primer lugar ya está decidido, el problema se reduce a contar todas las ordenaciones posibles de las canciones restantes.",
+  "check": {
+    "answer": "120"
+  }
+}

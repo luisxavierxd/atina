@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, ¿cuál es la pendiente de la recta cuya ecuación es $y = 5x - 3$?",
+  "options": [
+    "$-5$",
+    "$-3$",
+    "$3$",
+    "$5$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto: resulta de cambiar el signo al coeficiente de $x$.",
+    "Incorrecto: $-3$ corresponde a la ordenada al origen $b$, no a la pendiente.",
+    "Incorrecto: resulta de tomar el valor absoluto del término independiente en lugar del coeficiente de $x$.",
+    "Correcto: en la forma pendiente-ordenada al origen $y = mx + b$, la pendiente es el coeficiente $m = 5$."
+  ],
+  "solution": "La ecuación está escrita en la forma pendiente-ordenada al origen:\n$$y = mx + b$$\ndonde $m$ es la pendiente y $b$ es la ordenada al origen.\n\nAl comparar $y = 5x - 3$ con $y = mx + b$, se identifica directamente que $m = 5$.",
+  "hint": "Recuerda que en la ecuación $y = mx + b$, la pendiente es el número que multiplica a $x$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-5",
+      "-3",
+      "3",
+      "5"
+    ]
+  }
+}

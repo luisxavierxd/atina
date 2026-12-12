@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un soporte metálico para una repisa tiene forma de triángulo rectángulo con ángulos agudos de $30^\\circ$ y $60^\\circ$. Si su hipotenusa mide $24\\text{ cm}$, ¿cuánto mide el cateto opuesto al ángulo de $30^\\circ$?",
+  "options": [
+    "$12\\text{ cm}$",
+    "$12\\sqrt{2}\\text{ cm}$",
+    "$12\\sqrt{3}\\text{ cm}$",
+    "$48\\text{ cm}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: en todo triángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$, el cateto opuesto al ángulo de $30^\\circ$ mide exactamente la mitad de la hipotenusa, es decir, $\\frac{24}{2} = 12\\text{ cm}$.",
+    "Incorrecta: confunde las proporciones del triángulo $30^\\circ$-$60^\\circ$-$90^\\circ$ con el factor $\\sqrt{2}$ propio del triángulo $45^\\circ$-$45^\\circ$-$90^\\circ$.",
+    "Incorrecta: corresponde a la longitud del cateto opuesto al ángulo de $60^\\circ$ en lugar del cateto opuesto al de $30^\\circ$.",
+    "Incorrecta: resulta de multiplicar la hipotenusa por $2$ en lugar de dividirla entre $2$."
+  ],
+  "solution": "En un triángulo notable con ángulos de $30^\\circ$, $60^\\circ$ y $90^\\circ$, los lados están en proporción $1 : \\sqrt{3} : 2$, donde el cateto opuesto a $30^\\circ$ mide la mitad de la hipotenusa:\n\n$$\\text{Cateto opuesto a } 30^\\circ = \\frac{24\\text{ cm}}{2} = 12\\text{ cm}$$",
+  "hint": "Recuerda la relación entre los lados de un triángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$: la hipotenusa es el doble del cateto más corto.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "12",
+      "12*sqrt(2)",
+      "12*sqrt(3)",
+      "48"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un puesto de bebidas en Cuernavaca venden $4$ sabores de jugo, cada uno en $2$ tamaños (chico y grande), y $3$ sabores de licuado, cada uno en $3$ tamaños (chico, mediano y grande). Si Carlos comprará una sola bebida (un jugo o un licuado), ¿cuántas opciones distintas tiene para elegir?",
+  "options": [
+    "$12$",
+    "$17$",
+    "$35$",
+    "$72$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este error ocurre al sumar todos los números del enunciado ($4 + 2 + 3 + 3 = 12$) sin combinar sabores con tamaños.",
+    "Es correcta. Hay $4 \\times 2 = 8$ opciones de jugo y $3 \\times 3 = 9$ opciones de licuado; como solo elige una bebida, se suman ambos totales: $8 + 9 = 17$.",
+    "Este error ocurre al sumar los sabores ($4 + 3 = 7$) y multiplicar por la suma de los tamaños ($2 + 3 = 5$), obteniendo $7 \\times 5 = 35$.",
+    "Este error ocurre al multiplicar los resultados de ambos tipos de bebida ($8 \\times 9 = 72$), lo cual correspondería a comprar un jugo y un licuado al mismo tiempo."
+  ],
+  "solution": "Calculamos por separado las opciones de cada tipo de bebida usando el principio multiplicativo:\n\n- Jugos: $4 \\text{ sabores} \\times 2 \\text{ tamaños} = 8$ opciones.\n- Licuados: $3 \\text{ sabores} \\times 3 \\text{ tamaños} = 9$ opciones.\n\nComo Carlos elegirá **un jugo o un licuado** (eventos mutuamente excluyentes), sumamos ambos resultados:\n$$8 + 9 = 17$$",
+  "hint": "Calcula cuántas opciones de jugo y cuántas de licuado hay por separado; después decide si debes sumar o multiplicar esos dos resultados.",
+  "check": {
+    "answer": "17",
+    "options": [
+      "12",
+      "17",
+      "35",
+      "72"
+    ]
+  }
+}

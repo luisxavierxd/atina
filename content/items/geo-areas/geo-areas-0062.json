@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un letrero decorativo para la entrada de una biblioteca tiene forma de pentágono regular y cada uno de sus lados mide $7\\text{ cm}$. ¿Cuál es el perímetro del letrero, en centímetros?",
+  "options": [
+    "$12$",
+    "$28$",
+    "$35$",
+    "$42$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resulta del error de sumar el número de lados con la longitud de un lado ($5 + 7 = 12$).",
+    "Resulta de confundir un pentágono con una figura de $4$ lados ($4 \\times 7 = 28$).",
+    "Correcta: un pentágono regular tiene $5$ lados iguales, así que su perímetro es $5 \\times 7 = 35\\text{ cm}$.",
+    "Resulta de confundir un pentágono con un hexágono de $6$ lados ($6 \\times 7 = 42$)."
+  ],
+  "solution": "Un pentágono regular tiene $5$ lados de igual longitud. Su perímetro es la suma de todos sus lados:\n\n$$P = 5 \\times 7\\text{ cm} = 35\\text{ cm}$$\n\nPor lo tanto, el perímetro del letrero es $35\\text{ cm}$.",
+  "hint": "Identifica cuántos lados tiene un pentágono y multiplica esa cantidad por la longitud de un lado.",
+  "check": {
+    "answer": "35",
+    "options": [
+      "12",
+      "28",
+      "35",
+      "42"
+    ]
+  }
+}

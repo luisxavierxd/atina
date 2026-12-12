@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el diseño de un vitral, una pieza triangular tiene sus tres ángulos interiores en razón $2 : 3 : 4$. ¿Cuánto mide el ángulo interior más pequeño de la pieza?",
+  "options": [
+    "$20^\\circ$",
+    "$40^\\circ$",
+    "$60^\\circ$",
+    "$80^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Es el valor de una sola parte proporcional ($k = \\frac{180^\\circ}{9} = 20^\\circ$), pero faltó multiplicarlo por $2$.",
+    "Correcto. Al expresar los ángulos como $2k$, $3k$ y $4k$, se obtiene $9k = 180^\\circ \\implies k = 20^\\circ$, por lo que el ángulo menor mide $2(20^\\circ) = 40^\\circ$.",
+    "Incorrecto. Corresponde al ángulo mediano ($3k = 60^\\circ$), o a suponer erróneamente que el triángulo es equilátero.",
+    "Incorrecto. Corresponde al ángulo interior más grande ($4k = 80^\\circ$) en lugar del más pequeño."
+  ],
+  "solution": "Representamos los tres ángulos interiores del triángulo como $2k$, $3k$ y $4k$.\n\n1. Como la suma de los ángulos interiores de un triángulo es $180^\\circ$:\n$$2k + 3k + 4k = 180^\\circ$$\n$$9k = 180^\\circ \\implies k = 20^\\circ$$\n\n2. El ángulo más pequeño corresponde a $2k$:\n$$2(20^\\circ) = 40^\\circ$$",
+  "hint": "Escribe los ángulos como $2k$, $3k$ y $4k$ y utiliza el hecho de que los tres suman $180^\\circ$.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "20",
+      "40",
+      "60",
+      "80"
+    ]
+  }
+}

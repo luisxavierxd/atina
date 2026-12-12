@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un vivero en Xochimilco hay dos camas de cultivo que tienen el mismo perímetro: una tiene forma cuadrada y la otra tiene forma rectangular de $19\\text{ m}$ de largo por $11\\text{ m}$ de ancho. ¿En cuántos metros cuadrados supera el área de la cama cuadrada al área de la cama rectangular?",
+  "answer": "16",
+  "accept": [],
+  "solution": "1. Calculamos el perímetro de la cama rectangular:\n$$P = 2(19 + 11) = 2(30) = 60\\text{ m}$$\n\n2. Como la cama cuadrada tiene el mismo perímetro, cada uno de sus lados mide:\n$$l = \\frac{60}{4} = 15\\text{ m}$$\n\n3. Calculamos ambas áreas:\n$$A_{\\text{cuadrada}} = 15^2 = 225\\text{ m}^2$$\n$$A_{\\text{rectangular}} = 19 \\times 11 = 209\\text{ m}^2$$\n\n4. Hallamos la diferencia:\n$$225 - 209 = 16\\text{ m}^2$$\n\nEl área de la cama cuadrada supera a la de la rectangular en $16\\text{ m}^2$.",
+  "hint": "Encuentra primero el perímetro del rectángulo; ese mismo valor te permitirá determinar cuánto mide el lado del cuadrado.",
+  "check": {
+    "answer": "16"
+  }
+}

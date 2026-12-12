@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para ingresar a un laboratorio universitario en Veracruz se emplean dos cerraduras electrónicas que operan de manera independiente: una de tarjeta y otra de huella digital. En un intento, la probabilidad de que falle la cerradura de tarjeta es $0.2$. Si la probabilidad de que falle **al menos una** de las dos cerraduras es $0.44$, ¿cuál es la probabilidad de que falle la cerradura de huella digital?",
+  "options": [
+    "$0.24$",
+    "$0.30$",
+    "$0.36$",
+    "$0.70$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error de exclusividad: resta directamente $0.44 - 0.20 = 0.24$, ignorando que ambas cerraduras pueden fallar al mismo tiempo.",
+    "Correcta: la probabilidad de que ninguna falle es $1 - 0.44 = 0.56$; como $0.8(1 - p) = 0.56$, resulta $1 - p = 0.70$ y, por tanto, $p = 0.30$.",
+    "Error algebraico: calcula el complemento $1 - 0.44 = 0.56$, pero luego resta $0.20$ ($0.56 - 0.20 = 0.36$) en lugar de dividir entre $0.80$.",
+    "Paso omitido: despeja correctamente $1 - p = 0.70$, que es la probabilidad de que la cerradura de huella funcione, pero olvida restar de $1$ para obtener la probabilidad de falla."
+  ],
+  "solution": "Sea $p$ la probabilidad de que falle la cerradura de huella digital.\n\n1. La probabilidad de que **ninguna** cerradura falle es el complemento de que falle al menos una:\n$$P(\\text{ninguna falle}) = 1 - 0.44 = 0.56$$\n2. La probabilidad de que la cerradura de tarjeta no falle es $1 - 0.2 = 0.8$, y la de que la de huella no falle es $1 - p$.\n3. Por independencia:\n$$0.8(1 - p) = 0.56$$\n$$1 - p = \\frac{0.56}{0.8} = 0.7$$\n$$p = 1 - 0.7 = 0.30$$",
+  "hint": "Plantea la ecuación usando el evento complementario: que ninguna de las dos cerraduras falle.",
+  "check": {
+    "answer": "Rational(3,10)",
+    "options": [
+      "Rational(6,25)",
+      "Rational(3,10)",
+      "Rational(9,25)",
+      "Rational(7,10)"
+    ]
+  }
+}

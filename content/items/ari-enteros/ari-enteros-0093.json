@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de la expresión $48 \\div (6 + 2) - 3^2$?",
+  "options": [
+    "$-3$",
+    "$0$",
+    "$1$",
+    "$3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: respetando la jerarquía de operaciones, $48 \\div (6 + 2) - 3^2 = 48 \\div 8 - 9 = 6 - 9 = -3$.",
+    "Incorrecto: este resultado aparece al calcular $3^2$ como $3 \\times 2 = 6$, obteniendo $6 - 6 = 0$.",
+    "Incorrecto: este valor se obtiene al ignorar los paréntesis y dividir primero $48 \\div 6 = 8$, calculando $8 + 2 - 9 = 1$.",
+    "Incorrecto: este resultado surge de invertir la resta final ($9 - 6 = 3$) u omitir el signo negativo."
+  ],
+  "solution": "Seguimos la jerarquía de operaciones:\n\n1. Evaluamos el paréntesis y la potencia: $6 + 2 = 8$ y $3^2 = 9$.\n2. Sustituimos y realizamos la división: $48 \\div 8 - 9 = 6 - 9$.\n3. Efectuamos la resta: $6 - 9 = -3$.",
+  "hint": "Resuelve primero lo que está dentro del paréntesis y la potencia antes de hacer la división y la resta.",
+  "check": {
+    "answer": "-3",
+    "options": [
+      "-3",
+      "0",
+      "1",
+      "3"
+    ]
+  }
+}

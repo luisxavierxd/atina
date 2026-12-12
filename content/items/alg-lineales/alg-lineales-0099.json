@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una cooperativa de artesanos en Oaxaca gasta $320$ pesos en materiales base para fabricar tazas de cerámica y vende cada taza en $80$ pesos. Si desean obtener una ganancia neta de al menos $900$ pesos después de recuperar el gasto inicial, ¿cuál es el menor número entero de tazas que deben vender?",
+  "options": [
+    "$8$",
+    "$12$",
+    "$15$",
+    "$16$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Proviene de restar el gasto inicial a la meta ($900 - 320 = 580$) y dividir entre $80$, obteniendo $7.25$ y subiendo a $8$.",
+    "Incorrecta. Se omitió recuperar los $320$ pesos de gasto inicial, resolviendo $80x \\ge 900$ ($x \\ge 11.25 \\rightarrow 12$).",
+    "Incorrecta. Se redondeó $15.25$ hacia abajo a $15$, pero con $15$ tazas la ganancia neta es $80(15) - 320 = 880$ pesos, que no alcanza los $900$.",
+    "Correcta. La condición $80x - 320 \\ge 900$ da $x \\ge 15.25$, por lo que el menor entero que la cumple es $16$."
+  ],
+  "solution": "Sea $x$ el número de tazas vendidas. El ingreso es $80x$ y la ganancia neta tras descontar el gasto inicial es $80x - 320$.\n\nPlanteamos la inecuación:\n\n$$80x - 320 \\ge 900$$\n\nSumamos $320$ en ambos lados:\n\n$$80x \\ge 1220$$\n\nDividimos entre $80$:\n\n$$x \\ge \\frac{1220}{80} = \\frac{122}{8} = 15.25$$\n\nComo $x$ debe ser un número entero mayor o igual que $15.25$, el menor número posible de tazas es $16$.\n\nComprobación: con $16$ tazas, $80(16) - 320 = 1280 - 320 = 960 \\ge 900$.",
+  "hint": "Expresa la ganancia neta como ingresos menos gasto inicial, plantea la inecuación y elige el menor entero que satisfaga el resultado.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "8",
+      "12",
+      "15",
+      "16"
+    ]
+  }
+}

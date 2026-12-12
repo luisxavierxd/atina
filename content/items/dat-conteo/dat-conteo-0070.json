@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0070",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una panadería se preparan cajas de regalo que contienen exactamente $2$ tipos distintos de pan dulce, elegidos entre $6$ variedades disponibles, y $2$ sabores distintos de galleta, elegidos entre $4$ sabores disponibles. ¿Cuántas cajas diferentes se pueden armar?",
+  "answer": "90",
+  "accept": [],
+  "solution": "Dentro de la caja no importa el orden en que se coloquen las piezas, así que usamos combinaciones para cada grupo:\n\n1. Formas de elegir $2$ panes dulces entre $6$:\n$$\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$$\n\n2. Formas de elegir $2$ galletas entre $4$:\n$$\\binom{4}{2} = \\frac{4 \\times 3}{2} = 6$$\n\n3. Como ambas selecciones son independientes, aplicamos el principio multiplicativo:\n$$15 \\times 6 = 90$$",
+  "hint": "Calcula por separado de cuántas maneras puedes elegir los panes y las galletas (sin importar el orden) y luego multiplica ambos resultados.",
+  "check": {
+    "answer": "90"
+  }
+}

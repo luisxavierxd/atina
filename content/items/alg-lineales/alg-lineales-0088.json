@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La cisterna A tiene $490$ litros de agua y se vacía a razón constante de $15$ litros por minuto. Al mismo tiempo, la cisterna B tiene $100$ litros de agua y se llena a razón constante de $10$ litros por minuto. ¿Cuál es el menor número entero de minutos que deben transcurrir para que la cisterna B tenga más del doble de agua que la cisterna A?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Después de $t$ minutos, la cisterna A tiene $490 - 15t$ litros y la cisterna B tiene $100 + 10t$ litros.\n\nBuscamos que el agua en B sea estrictamente mayor que el doble del agua en A:\n\n$100 + 10t > 2(490 - 15t)$\n\nDistribuimos el $2$:\n\n$100 + 10t > 980 - 30t$\n\nSumamos $30t$ y restamos $100$ en ambos lados:\n\n$40t > 880$\n\nDividimos entre $40$:\n\n$t > 22$\n\nComo $t$ debe ser un número entero estrictamente mayor que $22$, el menor valor posible es $t = 23$.\n\nComprobación: en $t = 22$, A tiene $160$ L y B tiene $320$ L (exactamente el doble); en $t = 23$, A tiene $145$ L (sigue con agua) y B tiene $330$ L, que supera a $2(145) = 290$ L.",
+  "hint": "Escribe la cantidad de agua de cada cisterna en función de los minutos $t$ y plantea una desigualdad estricta ($>$) para la condición del doble.",
+  "check": {
+    "answer": "23"
+  }
+}

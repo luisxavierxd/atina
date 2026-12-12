@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano coordenado de un corredor industrial en Nuevo León, donde cada unidad representa $1\\text{ km}$, dos centros de distribución se ubican en $A(-4, 1)$ y $B(2, 9)$, y una estación de monitoreo está en $C(3, 2)$. Si se construye una oficina exactamente en el punto medio entre ambos centros de distribución, ¿a cuántos kilómetros quedará de la estación de monitoreo?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$7$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Surge de ignorar el signo negativo de $-4$ al calcular el punto medio, obteniendo $(3, 5)$ en lugar de $(-1, 5)$, cuya distancia a $C(3, 2)$ es $3$.",
+    "Correcta. El punto medio de $A$ y $B$ es $M\\left(\\frac{-4 + 2}{2}, \\frac{1 + 9}{2}\\right) = (-1, 5)$, y su distancia a $C(3, 2)$ es $\\sqrt{(3 - (-1))^2 + (2 - 5)^2} = \\sqrt{16 + 9} = 5$.",
+    "Incorrecta. Proviene de sumar las diferencias absolutas en $x$ y en $y$ ($|3 - (-1)| + |2 - 5| = 4 + 3 = 7$) en vez de aplicar la fórmula de distancia.",
+    "Incorrecta. Corresponde a la distancia entre los dos centros de distribución $A$ y $B$ ($\\sqrt{6^2 + 8^2} = 10$) en lugar de la distancia entre el punto medio y $C$."
+  ],
+  "solution": "1. Hallamos las coordenadas del punto medio $M$ entre $A(-4, 1)$ y $B(2, 9)$:\n\n$$M = \\left(\\frac{-4 + 2}{2}, \\frac{1 + 9}{2}\\right) = \\left(\\frac{-2}{2}, \\frac{10}{2}\\right) = (-1, 5)$$\n\n2. Calculamos la distancia entre $M(-1, 5)$ y $C(3, 2)$:\n\n$$d = \\sqrt{(3 - (-1))^2 + (2 - 5)^2} = \\sqrt{4^2 + (-3)^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5$$\n\nLa oficina quedará a $5\\text{ km}$ de la estación de monitoreo.",
+  "hint": "Calcula primero las coordenadas del punto medio entre $A$ y $B$, y después usa la fórmula de distancia desde ese punto hasta $C$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "10"
+    ]
+  }
+}

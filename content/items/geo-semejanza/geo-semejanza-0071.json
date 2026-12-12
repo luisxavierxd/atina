@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La escalera extensible de un camión de bomberos mide $20\\text{ m}$ de longitud y se apoya desde el piso horizontal contra la fachada vertical de un edificio, formando un ángulo agudo $\\alpha$ con el piso. Si $\\cos \\alpha = \\frac{4}{5}$, ¿a qué distancia de la base del edificio está apoyado el pie de la escalera?",
+  "options": [
+    "$4\\text{ m}$",
+    "$12\\text{ m}$",
+    "$16\\text{ m}$",
+    "$25\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: surge de restar $1 - \\frac{4}{5} = \\frac{1}{5}$ y calcular $20 \\cdot \\frac{1}{5} = 4$, lo cual no corresponde a ninguna razón trigonométrica del triángulo.",
+    "Incorrecta: corresponde a la altura sobre la fachada ($20 \\cdot \\sin \\alpha = 20 \\cdot \\frac{3}{5} = 12$) y no a la distancia horizontal desde la base del edificio.",
+    "Correcta: en el triángulo rectángulo formado, el coseno relaciona el cateto adyacente $d$ con la hipotenusa de $20\\text{ m}$, por lo que $\\frac{d}{20} = \\frac{4}{5}$ y $d = 16\\text{ m}$.",
+    "Incorrecta: resulta de invertir la razón del coseno y plantear $\\frac{20}{d} = \\frac{4}{5}$, obteniendo una distancia mayor que la propia escalera."
+  ],
+  "solution": "La escalera, la fachada vertical y el piso horizontal forman un triángulo rectángulo cuya hipotenusa es la longitud de la escalera ($20\\text{ m}$).\n\nLa distancia $d$ desde la base del edificio hasta el pie de la escalera es el cateto adyacente al ángulo $\\alpha$. Por definición de coseno:\n$$\\cos \\alpha = \\frac{d}{20}$$\n\nSustituimos $\\cos \\alpha = \\frac{4}{5}$:\n$$\\frac{d}{20} = \\frac{4}{5} \\Rightarrow d = 20 \\cdot \\frac{4}{5} = 16\\text{ m}$$",
+  "hint": "Identifica cuál lado del triángulo rectángulo es la hipotenusa y cuál es el cateto adyacente al ángulo $\\alpha$, y aplica la definición de coseno.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "4",
+      "12",
+      "16",
+      "25"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Dos calles rectas y paralelas, Norte y Sur, son cruzadas en diagonal por una calzada recta. Si el ángulo agudo formado entre la calzada y la calle Norte mide $3x$ grados y el ángulo obtuso formado entre la calzada y la calle Sur mide $7x$ grados, ¿cuánto mide el ángulo obtuso?",
+  "options": [
+    "$18^\\circ$",
+    "$54^\\circ$",
+    "$63^\\circ$",
+    "$126^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Corresponde únicamente al valor de $x = 18$, omitiendo multiplicarlo por $7$ para obtener la medida del ángulo obtuso.",
+    "Incorrecto. Corresponde a la medida del ángulo agudo ($3x = 3(18^\\circ) = 54^\\circ$) en lugar del ángulo obtuso solicitado.",
+    "Incorrecto. Proviene de plantear que los ángulos suman $90^\\circ$ ($3x + 7x = 90^\\circ \\implies x = 9^\\circ$) y luego calcular $7(9^\\circ) = 63^\\circ$.",
+    "Correcto. Al ser calles paralelas, el ángulo agudo y el obtuso son suplementarios: $3x + 7x = 180^\\circ \\implies x = 18^\\circ$, así que el ángulo obtuso mide $7(18^\\circ) = 126^\\circ$."
+  ],
+  "solution": "Como las calles Norte y Sur son paralelas, cualquier ángulo agudo formado por la calzada con la calle Norte es suplementario a cualquier ángulo obtuso formado con la calle Sur.\n\n1. Planteamos la ecuación:\n$$3x + 7x = 180$$\n$$10x = 180 \\implies x = 18$$\n\n2. Sustituimos $x = 18$ en la expresión del ángulo obtuso:\n$$7x = 7(18^\\circ) = 126^\\circ$$",
+  "hint": "Plantea primero una ecuación igualando a $180^\\circ$ la suma del ángulo agudo y el ángulo obtuso, y al final evalúa $7x$.",
+  "check": {
+    "answer": "126",
+    "options": [
+      "18",
+      "54",
+      "63",
+      "126"
+    ]
+  }
+}

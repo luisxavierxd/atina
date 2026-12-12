@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En Hermosillo, un técnico instala un panel solar inclinado a $30^\\circ$ respecto a una azotea horizontal. La proyección horizontal del panel sobre la azotea mide $120\\text{ cm}$ y desde el extremo superior del panel baja un soporte vertical perpendicular a la azotea. ¿Cuál es la altura del soporte vertical?",
+  "options": [
+    "$40\\sqrt{3}\\text{ cm}$",
+    "$60\\sqrt{3}\\text{ cm}$",
+    "$80\\sqrt{3}\\text{ cm}$",
+    "$120\\sqrt{3}\\text{ cm}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la altura $h$ es el cateto opuesto a $30^\\circ$ y la proyección de $120\\text{ cm}$ es el cateto adyacente, por lo que $h = 120 \\tan 30^\\circ = \\frac{120}{\\sqrt{3}} = 40\\sqrt{3}\\text{ cm}$.",
+    "Incorrecta: se obtiene al multiplicar $120 \\cdot \\cos 30^\\circ = 120 \\cdot \\frac{\\sqrt{3}}{2} = 60\\sqrt{3}$, confundiendo el coseno con la tangente.",
+    "Incorrecta: corresponde a la longitud del panel solar (la hipotenusa: $\\frac{120}{\\cos 30^\\circ} = 80\\sqrt{3}$) en lugar de la altura del soporte vertical.",
+    "Incorrecta: proviene de confundir $\\tan 30^\\circ$ con $\\tan 60^\\circ = \\sqrt{3}$ y calcular $120\\sqrt{3}$."
+  ],
+  "solution": "El panel, su proyección horizontal y el soporte vertical forman un triángulo rectángulo. Para el ángulo de $30^\\circ$, el soporte vertical de altura $h$ es el cateto opuesto y la proyección de $120\\text{ cm}$ es el cateto adyacente.\n\nUsamos la tangente de $30^\\circ$:\n$$\\tan 30^\\circ = \\frac{h}{120}$$\n\nComo $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, despejamos $h$ y racionalizamos el denominador:\n$$h = \\frac{120}{\\sqrt{3}} = \\frac{120\\sqrt{3}}{3} = 40\\sqrt{3}\\text{ cm}$$",
+  "hint": "Relaciona la altura buscada y la proyección horizontal conocida mediante la tangente de $30^\\circ$, y recuerda racionalizar el resultado.",
+  "check": {
+    "answer": "40*sqrt(3)",
+    "options": [
+      "40*sqrt(3)",
+      "60*sqrt(3)",
+      "80*sqrt(3)",
+      "120*sqrt(3)"
+    ]
+  }
+}

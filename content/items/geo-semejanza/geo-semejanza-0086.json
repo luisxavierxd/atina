@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Por la noche, una luminaria encendida en lo alto de un poste vertical a $6\\text{ m}$ sobre una calle horizontal ilumina un señalamiento vial vertical de $1.5\\text{ m}$ de altura, ubicado a $9\\text{ m}$ de la base del poste. El rayo de luz que roza la parte superior del señalamiento proyecta su sombra sobre la calle, en sentido opuesto al poste. ¿Cuántos metros mide la sombra del señalamiento?",
+  "answer": "3",
+  "accept": [],
+  "solution": "Sea $s$ la longitud de la sombra del señalamiento. El rayo de luz forma dos triángulos rectángulos encajados que comparten el ángulo agudo en el extremo de la sombra, por lo que son semejantes (criterio AA):\n- El triángulo pequeño tiene altura $1.5\\text{ m}$ y base $s$.\n- El triángulo grande tiene altura $6\\text{ m}$ y base $9 + s$.\n\n1. Planteamos la proporción:\n$$\\frac{s}{9 + s} = \\frac{1.5}{6}$$\n\n2. Simplificamos $\\frac{1.5}{6} = \\frac{1}{4}$ y despejamos $s$:\n$$\\frac{s}{9 + s} = \\frac{1}{4} \\implies 4s = 9 + s \\implies 3s = 9 \\implies s = 3$$\n\nLa sombra mide $3\\text{ m}$.",
+  "hint": "Llama $s$ a la sombra del señalamiento y observa que la base del triángulo grande mide $9 + s$, no solo $9$.",
+  "check": {
+    "answer": "3"
+  }
+}

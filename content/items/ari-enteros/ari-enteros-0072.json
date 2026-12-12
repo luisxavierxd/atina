@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál de los siguientes números es múltiplo de $9$?",
+  "options": [
+    "$39$",
+    "$54$",
+    "$66$",
+    "$84$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Aunque termina en $9$ y es múltiplo de $3$, la suma de sus dígitos es $3 + 9 = 12$, que no es múltiplo de $9$ ($39 = 9 \\times 4 + 3$).",
+    "Correcta. El número $54$ es múltiplo de $9$ porque $9 \\times 6 = 54$ (además, la suma de sus dígitos es $5 + 4 = 9$).",
+    "Incorrecta. Es múltiplo de $3$ porque $6 + 6 = 12$, pero se confunde el criterio de divisibilidad entre $3$ con el de $9$ ($66 = 9 \\times 7 + 3$).",
+    "Incorrecta. Es múltiplo de $3$ porque $8 + 4 = 12$, pero no es divisible exactamente entre $9$ ($84 = 9 \\times 9 + 3$)."
+  ],
+  "solution": "Un número entero es múltiplo de $9$ si la suma de sus dígitos también es múltiplo de $9$:\n\n- $39$: $3 + 9 = 12$ (no es múltiplo de $9$).\n- $54$: $5 + 4 = 9$ (sí es múltiplo de $9$; en efecto, $9 \\times 6 = 54$).\n- $66$: $6 + 6 = 12$ (no es múltiplo de $9$).\n- $84$: $8 + 4 = 12$ (no es múltiplo de $9$).\n\nPor lo tanto, el único múltiplo de $9$ es $54$.",
+  "hint": "Recuerda que un número es divisible entre $9$ cuando la suma de sus dígitos es múltiplo de $9$.",
+  "check": {
+    "answer": "54",
+    "options": [
+      "39",
+      "54",
+      "66",
+      "84"
+    ]
+  }
+}

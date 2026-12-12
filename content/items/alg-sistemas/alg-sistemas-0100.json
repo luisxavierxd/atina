@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si el largo de un terreno rectangular aumenta en $4$ metros y su ancho disminuye en $2$ metros, su área no cambia. En cambio, si el largo disminuye en $2$ metros y el ancho aumenta en $3$ metros, el área aumenta en $18$ metros cuadrados. ¿Cuál es el perímetro original del terreno, en metros?",
+  "options": [
+    "$23$",
+    "$28$",
+    "$37$",
+    "$46$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este valor corresponde únicamente al semiperímetro $L + A = 14 + 9 = 23$, al olvidar multiplicar por $2$.",
+    "Incorrecta. Este error se produce al pasar el $-6$ restando en lugar de sumando en $3L - 2A - 6 = 18$, lo que lleva a $L = 8$, $A = 6$ y perímetro $28$.",
+    "Incorrecta. Este resultado surge de omitir el término constante $(-2)(3) = -6$ al desarrollar $(L - 2)(A + 3) = LA + 18$, lo que produce $L = 11$, $A = 7.5$ y perímetro $37$.",
+    "Correcta. Al desarrollar ambas condiciones se obtiene el sistema lineal $-L + 2A = 4$ y $3L - 2A = 24$, cuya solución es $L = 14$ y $A = 9$, por lo que el perímetro es $2(14 + 9) = 46$ metros."
+  ],
+  "solution": "Sea $L$ el largo original y $A$ el ancho original del terreno (en metros). Su área original es $LA$.\n\nPlanteamos las dos condiciones:\n\n1. $(L + 4)(A - 2) = LA$\n   Desarrollamos el producto:\n   $LA - 2L + 4A - 8 = LA$\n   Cancelamos $LA$ en ambos lados:\n   $-2L + 4A = 8 \\implies -L + 2A = 4$\n\n2. $(L - 2)(A + 3) = LA + 18$\n   Desarrollamos el producto:\n   $LA + 3L - 2A - 6 = LA + 18$\n   Cancelamos $LA$ y sumamos $6$ en ambos lados:\n   $3L - 2A = 24$\n\nSumamos las dos ecuaciones lineales obtenidas:\n\n$(-L + 2A) + (3L - 2A) = 4 + 24$\n\n$2L = 28 \\implies L = 14$\n\nSustituimos $L = 14$ en $-L + 2A = 4$:\n\n$-14 + 2A = 4 \\implies 2A = 18 \\implies A = 9$\n\nCalculamos el perímetro original:\n\n$P = 2(L + A) = 2(14 + 9) = 2(23) = 46$\n\nEl perímetro original del terreno es $46$ metros.",
+  "hint": "Escribe cada condición usando el área original $LA$; al desarrollar los productos, el término $LA$ se cancelará y quedará un sistema lineal $2 \\times 2$.",
+  "check": {
+    "answer": "46",
+    "options": [
+      "23",
+      "28",
+      "37",
+      "46"
+    ]
+  }
+}

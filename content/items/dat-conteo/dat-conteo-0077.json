@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una panadería de Puebla hornean $6$ variedades distintas de pan dulce. Si Mariana desea elegir $2$ variedades diferentes para llevar en una caja, ¿de cuántas maneras distintas puede hacer su elección?",
+  "options": [
+    "$12$",
+    "$15$",
+    "$30$",
+    "$36$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este error ocurre al multiplicar el total de variedades por las que se eligen ($6 \\times 2 = 12$) en lugar de calcular combinaciones.",
+    "Es correcta. Como no importa el orden en que se eligen las $2$ variedades ni se repiten, se usa la combinación $\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$.",
+    "Este error ocurre al multiplicar $6 \\times 5 = 30$ sin dividir entre $2$, contando cada pareja dos veces como si el orden importara.",
+    "Este error ocurre al calcular $6^2 = 36$, permitiendo repetir la misma variedad y considerando el orden."
+  ],
+  "solution": "Queremos seleccionar $2$ variedades distintas de un grupo de $6$, sin que importe el orden en que se escojan.\n\nUsamos la fórmula de combinaciones:\n$$\\binom{6}{2} = \\frac{6 \\times 5}{2 \\times 1} = \\frac{30}{2} = 15$$\n\nMariana puede hacer su elección de $15$ maneras distintas.",
+  "hint": "Primero piensa cuántas parejas ordenadas de variedades distintas puedes formar y luego elimina las repeticiones por orden.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "12",
+      "15",
+      "30",
+      "36"
+    ]
+  }
+}

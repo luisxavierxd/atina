@@ -1,0 +1,45 @@
+{
+  "id": "alg-expresiones-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el resultado de simplificar la expresión $(2h - 3)^2 - 4h(h - 5)$?",
+  "options": [
+    "$-32h + 9$",
+    "$8h - 9$",
+    "$20h + 9$",
+    "$8h + 9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error: al distribuir $-4h(h - 5)$ se escribió $-20h$ en lugar de $+20h$, obteniendo $-12h - 20h + 9 = -32h + 9$.",
+    "Error: al desarrollar $(2h - 3)^2$ se escribió $(-3)^2$ como $-9$ en lugar de $+9$.",
+    "Error: se desarrolló $(2h - 3)^2$ como $4h^2 + 9$, omitiendo el doble producto $-12h$.",
+    "Correcta: $(4h^2 - 12h + 9) - 4h^2 + 20h = 8h + 9$."
+  ],
+  "solution": "1. Desarrollamos el binomio al cuadrado:\n\n$$(2h - 3)^2 = (2h)^2 - 2(2h)(3) + (-3)^2 = 4h^2 - 12h + 9$$\n\n2. Desarrollamos el segundo producto cuidando los signos:\n\n$$-4h(h - 5) = -4h^2 + 20h$$\n\n3. Combinamos términos semejantes:\n\n$$(4h^2 - 4h^2) + (-12h + 20h) + 9 = 8h + 9$$",
+  "hint": "Desarrolla por separado el binomio al cuadrado y el producto $-4h(h - 5)$, poniendo atención al signo de $(-4h)(-5)$.",
+  "check": {
+    "answer": "8*h + 9",
+    "options": [
+      "-32*h + 9",
+      "8*h - 9",
+      "20*h + 9",
+      "8*h + 9"
+    ]
+  },
+  "flags": [
+    "sympy: check.answer: nombre no permitido 'h' en '8*h + 9'"
+  ]
+}

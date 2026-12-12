@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de enmarcado en Puebla se coloca un marco de madera de ancho uniforme $x$ centímetros alrededor de una fotografía rectangular de $8\\text{ cm}$ por $10\\text{ cm}$. Si el área total de la fotografía con el marco es de $224\\text{ cm}^2$, ¿cuántos centímetros mide el ancho $x$ del marco?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$6$",
+    "$12$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Las dimensiones totales son $(8 + 2x)$ y $(10 + 2x)$, por lo que $(8 + 2x)(10 + 2x) = 224$ lleva a $x^2 + 9x - 36 = 0$, cuya solución positiva es $x = 3$.",
+    "Se ignoran las cuatro esquinas cuadradas del marco ($4x^2$) y se divide el área agregada ($224 - 80 = 144$) entre el perímetro de la fotografía ($36$), obteniendo $4$.",
+    "Se olvida que el marco aumenta el ancho $x$ en ambos extremos de cada dimensión y se resuelve $(8 + x)(10 + x) = 224$, obteniendo $x = 6$.",
+    "Se invierten los signos al factorizar $x^2 + 9x - 36 = 0$ como $(x - 12)(x + 3) = 0$ y se toma la raíz positiva $12$."
+  ],
+  "solution": "Como el marco rodea los cuatro lados de la fotografía, cada dimensión aumenta en $2x$ centímetros. Las dimensiones totales son $(8 + 2x)$ y $(10 + 2x)$:\n\n$$(8 + 2x)(10 + 2x) = 224$$\n\nDesarrollamos el producto:\n\n$$80 + 36x + 4x^2 = 224$$\n\n$$4x^2 + 36x - 144 = 0$$\n\nDividimos toda la ecuación entre $4$:\n\n$$x^2 + 9x - 36 = 0$$\n\nFactorizamos:\n\n$$(x + 12)(x - 3) = 0$$\n\nComo $x$ representa una longitud positiva, descartamos $x = -12$ y obtenemos $x = 3\\text{ cm}$.",
+  "hint": "Recuerda que el marco agrega un ancho $x$ tanto a la izquierda como a la derecha, y tanto arriba como abajo.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "12"
+    ]
+  }
+}

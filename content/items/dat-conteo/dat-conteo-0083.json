@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0083",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de encuadernación en Zacatecas se acomodarán en fila, sobre una repisa, $6$ libros distintos: $4$ de historia y $2$ de poesía. Si los $2$ libros de poesía no deben quedar uno junto al otro, ¿de cuántas maneras distintas pueden ordenarse los $6$ libros?",
+  "options": [
+    "$120$",
+    "$240$",
+    "$360$",
+    "$480$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este error ocurre al calcular únicamente $5! = 120$ tratando a los $2$ libros de poesía como un solo bloque, sin multiplicar por $2!$ ni restar del total.",
+    "Este error ocurre al contar las ordenaciones donde los $2$ libros de poesía sí quedan juntos ($5! \\times 2! = 240$) en vez de restarlas del total, o al ubicarlos en los espacios olvidando que los $2$ libros de poesía son distintos.",
+    "Este error ocurre al calcular $\\frac{6!}{2!} = 360$, como si los $2$ libros de poesía fueran idénticos en lugar de evitar que queden juntos.",
+    "Es correcta. Hay $6! = 720$ ordenaciones en total y $5! \\times 2! = 240$ en las que los $2$ libros de poesía quedan juntos; al restar se obtienen $720 - 240 = 480$ ordenaciones."
+  ],
+  "solution": "Usamos conteo complementario:\n\n1. Total de formas de ordenar los $6$ libros distintos:\n$$6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$$\n\n2. Formas en que los $2$ libros de poesía **sí** quedan juntos: los agrupamos como un solo bloque, lo que deja $5$ elementos por ordenar ($4$ libros de historia y $1$ bloque), es decir, $5! = 120$ maneras. Además, dentro del bloque los $2$ libros de poesía pueden intercambiarse de $2! = 2$ formas:\n$$5! \\times 2! = 120 \\times 2 = 240$$\n\n3. Restamos para hallar las ordenaciones donde **no** quedan juntos:\n$$720 - 240 = 480$$\n\n(Comprobación alternativa: ordenamos primero los $4$ libros de historia en $4! = 24$ formas, lo que genera $5$ espacios disponibles para colocar los $2$ libros de poesía distintos en orden: $5 \\times 4 = 20$; así $24 \\times 20 = 480$.)",
+  "hint": "Calcula primero todas las formas de ordenar los $6$ libros y réstale aquellas en las que los $2$ libros de poesía quedan pegados como un solo bloque.",
+  "check": {
+    "answer": "480",
+    "options": [
+      "120",
+      "240",
+      "360",
+      "480"
+    ]
+  }
+}

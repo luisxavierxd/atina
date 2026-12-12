@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $2(x - 6) = 22$?",
+  "options": [
+    "$5$",
+    "$8$",
+    "$14$",
+    "$17$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Se obtiene al dividir $22$ entre $2$ para obtener $11$, pero restar $6$ en lugar de sumarlo ($11 - 6 = 5$).",
+    "Resulta de no distribuir el $2$ sobre $-6$ y además restar $6$ a $22$ antes de dividir entre $2$ ($\\frac{22 - 6}{2} = 8$).",
+    "Proviene de eliminar el paréntesis sin multiplicar $2$ por $-6$, resolviendo $2x - 6 = 22 \\implies x = 14$.",
+    "Correcta: al dividir ambos lados entre $2$ queda $x - 6 = 11$, y al sumar $6$ se obtiene $x = 17$."
+  ],
+  "solution": "Podemos dividir ambos lados entre $2$ desde el inicio:\n\n$$x - 6 = \\frac{22}{2} = 11$$\n\nAhora sumamos $6$ en ambos lados:\n\n$$x = 11 + 6 = 17$$\n\n(También se puede distribuir el $2$: $2x - 12 = 22 \\implies 2x = 34 \\implies x = 17$.)",
+  "hint": "Puedes dividir ambos lados entre $2$ primero, o bien multiplicar $2$ por cada término dentro del paréntesis.",
+  "check": {
+    "answer": "17",
+    "options": [
+      "5",
+      "8",
+      "14",
+      "17"
+    ]
+  }
+}

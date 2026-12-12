@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un parque de Aguascalientes, una ciclovía recta recorre $6\\text{ km}$ hacia el este y luego gira $90^\\circ$ para continuar $8\\text{ km}$ hacia el norte. ¿Cuántos kilómetros mide la distancia en línea recta entre el punto de partida y el punto final?",
+  "answer": "10",
+  "accept": [],
+  "solution": "Los dos tramos perpendiculares forman los catetos de un triángulo rectángulo de longitudes $6\\text{ km}$ y $8\\text{ km}$, mientras que la distancia en línea recta $d$ es la hipotenusa.\n\nAplicando el teorema de Pitágoras:\n\n$$d^2 = 6^2 + 8^2 = 36 + 64 = 100$$\n\n$$d = \\sqrt{100} = 10$$\n\nLa distancia en línea recta es de $10\\text{ km}$.",
+  "hint": "Los dos tramos perpendiculares forman los catetos de un triángulo rectángulo; la distancia directa corresponde a la hipotenusa.",
+  "check": {
+    "answer": "10"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un huerto escolar rectangular mide $12\\text{ m}$ de largo y la distancia en línea recta entre dos esquinas opuestas mide $15\\text{ m}$. Si se quiere rodear todo el huerto con una cerca, ¿cuántos metros de cerca se necesitan?",
+  "options": [
+    "$9\\text{ m}$",
+    "$21\\text{ m}$",
+    "$36\\text{ m}$",
+    "$42\\text{ m}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Corresponde solamente al ancho del huerto ($\\sqrt{15^2 - 12^2} = 9\\text{ m}$), olvidando calcular el perímetro total.",
+    "Incorrecto. Resulta de sumar únicamente un largo y un ancho ($12 + 9 = 21\\text{ m}$), lo cual es solo la mitad del perímetro.",
+    "Incorrecto. Proviene de sumar los tres lados del triángulo rectángulo ($9 + 12 + 15 = 36\\text{ m}$) en lugar de los cuatro lados del rectángulo.",
+    "Correcto. Por el teorema de Pitágoras, el ancho mide $\\sqrt{15^2 - 12^2} = 9\\text{ m}$, y el perímetro del huerto es $2(12 + 9) = 42\\text{ m}$."
+  ],
+  "solution": "1. La diagonal de $15\\text{ m}$ es la hipotenusa de un triángulo rectángulo cuyos catetos son el largo ($12\\text{ m}$) y el ancho ($a$) del huerto. Aplicamos el teorema de Pitágoras:\n$$a = \\sqrt{15^2 - 12^2} = \\sqrt{225 - 144} = \\sqrt{81} = 9\\text{ m}$$\n\n2. La longitud de la cerca es el perímetro del rectángulo:\n$$P = 2(12 + 9) = 2(21) = 42\\text{ m}$$",
+  "hint": "Primero halla el ancho del rectángulo usando la diagonal y el teorema de Pitágoras; luego calcula el perímetro.",
+  "check": {
+    "answer": "42",
+    "options": [
+      "9",
+      "21",
+      "36",
+      "42"
+    ]
+  }
+}

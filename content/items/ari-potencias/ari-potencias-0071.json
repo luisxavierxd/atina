@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $5^3$?",
+  "options": [
+    "$15$",
+    "$25$",
+    "$125$",
+    "$243$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: multiplicar la base por el exponente ($5 \\times 3 = 15$) en lugar de multiplicar la base por sí misma tres veces.",
+    "Error común: elevar $5$ al cuadrado ($5 \\times 5 = 25$) en lugar de al cubo.",
+    "Correcta: $5^3$ significa multiplicar $5$ por sí mismo tres veces, es decir, $5 \\times 5 \\times 5 = 25 \\times 5 = 125$.",
+    "Error común: intercambiar la base y el exponente calculando $3^5 = 243$."
+  ],
+  "solution": "Por definición de potencia, el exponente indica cuántas veces se multiplica la base por sí misma:\n\n$$5^3 = 5 \\times 5 \\times 5$$\n\nPrimero calculamos $5 \\times 5 = 25$, y después multiplicamos por $5$:\n\n$$25 \\times 5 = 125$$\n\nPor lo tanto, el valor de $5^3$ es $125$.",
+  "hint": "Recuerda que el exponente $3$ indica cuántas veces debes multiplicar la base $5$ por sí misma.",
+  "check": {
+    "answer": "125",
+    "options": [
+      "15",
+      "25",
+      "125",
+      "243"
+    ]
+  }
+}

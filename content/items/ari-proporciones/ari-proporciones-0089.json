@@ -1,0 +1,28 @@
+{
+  "id": "ari-proporciones-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una granja hay alimento almacenado suficiente para $30$ gallinas durante $24$ días, si todas reciben la misma ración diaria. Al finalizar el sexto día, se venden $10$ gallinas y se decide aumentar en un $20\\%$ la ración diaria de cada gallina que queda. ¿Para cuántos días adicionales alcanzará el alimento restante?",
+  "answer": "22.5",
+  "accept": [
+    "45/2",
+    "90/4"
+  ],
+  "solution": "Tomemos como unidad $1$ ración diaria original de una gallina.\n\n1. Cantidad total inicial de alimento:\n$$30 \\times 24 = 720\\text{ raciones originales}$$\n\n2. En los primeros $6$ días las $30$ gallinas consumen $30 \\times 6 = 180$ raciones, así que quedan:\n$$720 - 180 = 540\\text{ raciones originales}$$\n\n3. Después de vender $10$ gallinas quedan $30 - 10 = 20$ gallinas. Como cada una aumenta su ración en un $20\\%$, ahora consume $1.2$ raciones originales al día. El consumo diario del grupo es:\n$$20 \\times 1.2 = 24\\text{ raciones originales por día}$$\n\n4. Dividimos el alimento restante entre el nuevo consumo diario:\n$$\\frac{540}{24} = \\frac{45}{2} = 22.5\\text{ días}$$\n\nEl alimento restante alcanzará para $22.5$ días adicionales.",
+  "hint": "Calcula primero cuántas raciones originales quedan después del sexto día y luego determina cuántas raciones originales por día consumen en conjunto las gallinas restantes con el aumento del $20\\%$.",
+  "check": {
+    "answer": "Rational(45,2)"
+  }
+}

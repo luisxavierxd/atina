@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un estante de una biblioteca comunitaria en Guanajuato hay $7$ novelas, $5$ libros de historia y $8$ libros de ciencia. Si una lectora toma un libro al azar, ¿cuál es la probabilidad de que **no** sea de historia?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{4}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error de complemento: calcula la probabilidad de que el libro sí sea de historia ($\\frac{5}{20} = \\frac{1}{4}$) en vez de su complemento.",
+    "Error de razón: divide los $5$ libros de historia entre los $15$ que no son de historia ($\\frac{5}{15} = \\frac{1}{3}$), o supone que los tres géneros son equiprobables.",
+    "Error de equiprobabilidad: supone que los tres géneros tienen la misma probabilidad y toma $2$ de $3$ géneros sin considerar la cantidad de libros de cada tipo.",
+    "Correcta: en total hay $7 + 5 + 8 = 20$ libros y $15$ de ellos no son de historia, así que la probabilidad es $\\frac{15}{20} = \\frac{3}{4}$."
+  ],
+  "solution": "1. Calculamos el total de libros en el estante:\n$$7 + 5 + 8 = 20$$\n2. La probabilidad de elegir un libro de historia es $\\frac{5}{20} = \\frac{1}{4}$.\n3. Por evento complementario, la probabilidad de que **no** sea de historia es:\n$$1 - \\frac{1}{4} = \\frac{3}{4}$$",
+  "hint": "Primero suma todos los libros para hallar el total y luego resta de $1$ la probabilidad de elegir uno de historia.",
+  "check": {
+    "answer": "Rational(3,4)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(1,3)",
+      "Rational(2,3)",
+      "Rational(3,4)"
+    ]
+  }
+}

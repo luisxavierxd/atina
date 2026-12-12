@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el diseño de una armadura metálica triangular $ABC$, se coloca un soporte recto desde el vértice $A$ hasta un punto $D$ sobre el lado $BC$, de modo que $AB = AD = DC$. Si el ángulo interior $\\angle BAC$ mide $102^\\circ$, ¿cuánto mide el ángulo $\\angle ACB$?",
+  "options": [
+    "$26^\\circ$",
+    "$34^\\circ$",
+    "$39^\\circ$",
+    "$52^\\circ$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Al llamar $x$ a $\\angle ACB$, se deduce $\\angle DAC = x$, $\\angle ADB = 2x$ y $\\angle ABC = 2x$; así $102^\\circ + 2x + x = 180^\\circ \\implies x = 26^\\circ$.",
+    "Incorrecto. Resulta de dividir directamente $\\angle BAC = 102^\\circ$ entre $3$ ($\\frac{102^\\circ}{3} = 34^\\circ$) sin restarlo primero de $180^\\circ$.",
+    "Incorrecto. Proviene de suponer erróneamente que el triángulo grande $ABC$ es isósceles con $\\angle ABC = \\angle ACB$, calculando $\\frac{180^\\circ - 102^\\circ}{2} = 39^\\circ$.",
+    "Incorrecto. Corresponde a la medida del ángulo $\\angle ABC = 2x = 52^\\circ$ en lugar de $\\angle ACB = x$."
+  ],
+  "solution": "Llamemos $x$ a la medida del ángulo $\\angle ACB$.\n\n1. Como $AD = DC$, el triángulo $ADC$ es isósceles con base $AC$, por lo que sus ángulos en la base son iguales:\n$$\\angle DAC = \\angle ACD = x$$\n\n2. El ángulo $\\angle ADB$ es un ángulo exterior del triángulo $ADC$, de modo que equivale a la suma de los dos ángulos interiores no adyacentes:\n$$\\angle ADB = \\angle DAC + \\angle ACD = x + x = 2x$$\n\n3. Como $AB = AD$, el triángulo $ABD$ también es isósceles (con base $BD$), así que:\n$$\\angle ABD = \\angle ADB = 2x$$\n\n4. Finalmente, sumamos los ángulos interiores del triángulo grande $ABC$:\n$$\\angle BAC + \\angle ABC + \\angle ACB = 180^\\circ$$\n$$102^\\circ + 2x + x = 180^\\circ$$\n$$3x = 78^\\circ \\implies x = 26^\\circ$$",
+  "hint": "Asigna la incógnita $x$ a $\\angle ACB$ y expresa en términos de $x$ los ángulos de los dos triángulos isósceles $ADC$ y $ABD$.",
+  "check": {
+    "answer": "26",
+    "options": [
+      "26",
+      "34",
+      "39",
+      "52"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la suma de todos los divisores positivos impares del número $60$?",
+  "options": [
+    "$8$",
+    "$9$",
+    "$23$",
+    "$24$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto: $8$ es la suma únicamente de los factores primos impares ($3 + 5 = 8$), omitiendo tanto al $1$ como al divisor compuesto $15$.",
+    "Incorrecto: este valor corresponde a $1 + 3 + 5 = 9$, olvidando incluir el divisor impar compuesto $15$.",
+    "Incorrecto: resulta de sumar $3 + 5 + 15 = 23$, olvidando que $1$ también es un divisor positivo impar de $60$.",
+    "Correcto: los divisores positivos impares de $60$ son $1$, $3$, $5$ y $15$, cuya suma es $1 + 3 + 5 + 15 = 24$."
+  ],
+  "solution": "Factorizamos $60$ en números primos:\n\n$$60 = 2^2 \\times 3 \\times 5$$\n\nUn divisor positivo de $60$ es impar si y solo si no contiene al factor $2$, es decir, si divide a $3 \\times 5 = 15$. Los divisores positivos de $15$ son:\n\n$$1,\\; 3,\\; 5,\\; 15$$\n\nAl sumarlos obtenemos:\n\n$$1 + 3 + 5 + 15 = 24$$",
+  "hint": "Elimina todos los factores de $2$ de la descomposición prima de $60$ y recuerda que $1$ y el producto de los factores impares también son divisores.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "8",
+      "9",
+      "23",
+      "24"
+    ]
+  }
+}

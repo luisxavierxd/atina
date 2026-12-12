@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuántos números enteros positivos satisfacen la inecuación $2(9 - x) > x + 3$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al resolver se obtiene $x < 5$, y los enteros positivos menores que $5$ son $1, 2, 3$ y $4$, en total $4$ números.",
+    "Se obtiene al incluir $x = 5$ (tratando $>$ como $\\ge$) o al contar erróneamente al $0$ como entero positivo.",
+    "Resulta de sumar $3$ a $18$ en lugar de restarlo, llegando a $3x < 21 \\implies x < 7$, que da $6$ enteros positivos.",
+    "Proviene de omitir la distribución del $2$ sobre $-x$, resolviendo $18 - x > x + 3 \\implies x < 7.5$, que da $7$ enteros positivos."
+  ],
+  "solution": "Desarrollamos el paréntesis del lado izquierdo:\n\n$$18 - 2x > x + 3$$\n\nRestamos $x$ y restamos $18$ en ambos lados:\n\n$$-3x > -15$$\n\nDividimos ambos lados entre $-3$ e invertimos el sentido de la desigualdad:\n\n$$x < 5$$\n\nLos números enteros positivos menores que $5$ son $1, 2, 3$ y $4$. Por lo tanto, hay $4$ números que satisfacen la inecuación.",
+  "hint": "Resuelve la inecuación cuidando invertir el signo si divides entre un número negativo, y recuerda que el cero no es positivo.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

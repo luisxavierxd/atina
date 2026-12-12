@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la suma de todos los valores reales de $x$ que NO pertenecen al dominio de la función $f(x) = \\frac{x + 3}{x^2 - 5x - 14}$?",
+  "options": [
+    "$-5$",
+    "$-3$",
+    "$2$",
+    "$5$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Proviene de invertir los signos de las raíces de $(x - 7)(x + 2) = 0$ y sumar $-7 + 2 = -5$.",
+    "Incorrecta. Corresponde a igualar el numerador a cero ($x + 3 = 0$), pero en $x = -3$ la función sí está definida y vale $0$.",
+    "Incorrecta. Resulta de sumar la raíz del numerador ($-3$) junto con las del denominador ($7$ y $-2$), obteniendo $7 - 2 - 3 = 2$.",
+    "Correcta. El denominador $x^2 - 5x - 14 = (x - 7)(x + 2)$ se anula en $x = 7$ y $x = -2$, cuya suma es $7 + (-2) = 5$."
+  ],
+  "solution": "Una función racional no está definida en los valores de $x$ que hacen cero a su denominador. Resolvemos:\n\n$$x^2 - 5x - 14 = 0$$\n\nFactorizamos buscando dos números que multiplicados den $-14$ y sumados den $-5$:\n\n$$(x - 7)(x + 2) = 0$$\n\nLas soluciones son $x = 7$ y $x = -2$. El valor $x = -3$ anula únicamente el numerador, por lo que sí pertenece al dominio ($f(-3) = 0$). La suma pedida es:\n\n$$7 + (-2) = 5$$",
+  "hint": "En una fracción algebraica, solo quedan fuera del dominio los valores que anulan el denominador.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-5",
+      "-3",
+      "2",
+      "5"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo $ABC$, se ubica un punto $D$ sobre el lado $AC$ de manera que los segmentos $AB$, $BD$ y $DC$ tienen la misma longitud. Si el ángulo $\\angle BCD$ mide $26^\\circ$, ¿cuánto mide el ángulo $\\angle ABD$?",
+  "options": [
+    "$26^\\circ$",
+    "$52^\\circ$",
+    "$64^\\circ$",
+    "$76^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: supone que el triángulo $ABD$ tiene el mismo ángulo agudo de $26^\\circ$ que el triángulo $BDC$.",
+    "Incorrecta: confunde el ángulo pedido $\\angle ABD$ con la medida de los ángulos de la base $\\angle BAD$ y $\\angle BDA$ ($52^\\circ$).",
+    "Incorrecta: identifica correctamente $\\angle BDA = 52^\\circ$, pero lo trata como el ángulo desigual del triángulo isósceles $ABD$ y calcula $\\frac{180^\\circ - 52^\\circ}{2} = 64^\\circ$.",
+    "Correcta: en el triángulo isósceles $BDC$ se tiene $\\angle DBC = 26^\\circ$, por lo que el ángulo exterior $\\angle BDA = 52^\\circ$; en el triángulo isósceles $ABD$ resulta $\\angle BAD = 52^\\circ$ y $\\angle ABD = 180^\\circ - 2(52^\\circ) = 76^\\circ$."
+  ],
+  "solution": "1. Como $BD = DC$, el triángulo $BDC$ es isósceles con base $BC$. Por lo tanto:\n$$\\angle DBC = \\angle BCD = 26^\\circ$$\n\n2. El ángulo $\\angle BDA$ es exterior al triángulo $BDC$ en el vértice $D$, así que equivale a la suma de los dos ángulos interiores no adyacentes:\n$$\\angle BDA = 26^\\circ + 26^\\circ = 52^\\circ$$\n\n3. Como $AB = BD$, el triángulo $ABD$ es isósceles con base $AD$, lo que implica:\n$$\\angle BAD = \\angle BDA = 52^\\circ$$\n\n4. Por la suma de los ángulos interiores del triángulo $ABD$:\n$$\\angle ABD = 180^\\circ - (52^\\circ + 52^\\circ) = 180^\\circ - 104^\\circ = 76^\\circ$$",
+  "hint": "Trabaja primero en el triángulo isósceles $BDC$ para obtener el ángulo exterior $\\angle BDA$, y después identifica cuáles son los ángulos iguales del triángulo isósceles $ABD$.",
+  "check": {
+    "answer": "76",
+    "options": [
+      "26",
+      "52",
+      "64",
+      "76"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el menor número entero positivo $n$ tal que la suma $\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} + \\cdots + \\frac{1}{2^n}$ difiere de $1$ en menos de $0.0005$?",
+  "options": [
+    "$8$",
+    "$10$",
+    "$11$",
+    "$13$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al confundir $0.0005$ con $0.005=\\frac{1}{200}$, lo que lleva a resolver $2^n>200$ y elegir $n=8$ ($2^8=256$).",
+    "Incorrecta: resulta de comparar con $0.001=\\frac{1}{1000}$ ($2^{10}=1024>1000$) o de invertir el sentido de la desigualdad eligiendo el mayor $n$ con $2^n<2000$.",
+    "Correcta: la suma vale $1-\\frac{1}{2^n}$, por lo que su diferencia con $1$ es $\\frac{1}{2^n}$; se requiere $\\frac{1}{2^n}<0.0005=\\frac{1}{2000}$, equivalente a $2^n>2000$, y como $2^{10}=1024$ y $2^{11}=2048$, el menor entero es $11$.",
+    "Incorrecta: proviene de convertir erróneamente $0.0005$ como $\\frac{1}{5000}$ en lugar de $\\frac{5}{10\\,000}=\\frac{1}{2000}$, lo que lleva a buscar $2^n>5000$ y obtener $n=13$ ($2^{13}=8192$)."
+  ],
+  "solution": "1. Observamos el patrón de las sumas parciales:\n- $n=1$: $\\frac{1}{2} = 1 - \\frac{1}{2}$\n- $n=2$: $\\frac{1}{2} + \\frac{1}{4} = \\frac{3}{4} = 1 - \\frac{1}{4}$\n- $n=3$: $\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} = \\frac{7}{8} = 1 - \\frac{1}{8}$\n\nEn general, la suma de los primeros $n$ términos es $1 - \\frac{1}{2^n}$, por lo que difiere de $1$ exactamente en $\\frac{1}{2^n}$.\n\n2. Convertimos $0.0005$ a fracción irreducible:\n$$0.0005 = \\frac{5}{10\\,000} = \\frac{1}{2000}$$\n\n3. Planteamos la desigualdad:\n$$\\frac{1}{2^n} < \\frac{1}{2000} \\iff 2^n > 2000$$\n\n4. Evaluamos potencias de $2$: $2^{10} = 1024$ (no cumple) y $2^{11} = 2048 > 2000$ (sí cumple).\n\nPor tanto, el menor número entero positivo es $n = 11$.",
+  "hint": "Calcula las primeras sumas parciales para hallar cuánto le falta a la suma para llegar a $1$, y convierte $0.0005$ a una fracción simplificada.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "13"
+    ]
+  }
+}

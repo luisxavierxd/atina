@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0089",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de fotografía en Saltillo asisten participantes en dos turnos: en el turno matutino hay $5$ mujeres y $7$ hombres, y en el turno vespertino hay $9$ mujeres y $3$ hombres. Si se sortea una cámara entre todos los participantes, ¿cuál es la probabilidad de que la gane una mujer?",
+  "options": [
+    "$\\frac{5}{24}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{7}{12}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: solo considera a las $5$ mujeres del turno matutino entre los $24$ participantes.",
+    "Incorrecta: solo considera a las $9$ mujeres del turno vespertino entre los $24$ participantes ($\\frac{9}{24} = \\frac{3}{8}$).",
+    "Incorrecta: corresponde a la probabilidad de que gane un hombre ($\\frac{10}{24} = \\frac{5}{12}$), que es el evento complementario.",
+    "Correcta: hay $5 + 9 = 14$ mujeres de un total de $5 + 7 + 9 + 3 = 24$ participantes, y $\\frac{14}{24} = \\frac{7}{12}$."
+  ],
+  "solution": "Sumamos primero el total de participantes en ambos turnos:\n$$5 + 7 + 9 + 3 = 24$$\nAhora sumamos el total de mujeres:\n$$5 + 9 = 14$$\nDividimos los casos favorables entre el total y simplificamos:\n$$P(\\text{mujer}) = \\frac{14}{24} = \\frac{7}{12}$$",
+  "hint": "Reúne primero el total de mujeres de ambos turnos y divídelo entre el total de participantes del taller.",
+  "check": {
+    "answer": "Rational(7,12)",
+    "options": [
+      "Rational(5,24)",
+      "Rational(3,8)",
+      "Rational(5,12)",
+      "Rational(7,12)"
+    ]
+  }
+}

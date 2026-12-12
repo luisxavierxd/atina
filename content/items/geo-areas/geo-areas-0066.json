@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una tela rectangular para confeccionar un mantel mide $6\\text{ dm}$ de ancho y su largo es el triple de su ancho. Si de una esquina se recorta una pieza cuadrada de $5\\text{ dm}$ de lado, ¿cuál es el área de la tela restante, en $\\text{dm}^2$?",
+  "options": [
+    "$83$",
+    "$88$",
+    "$103$",
+    "$133$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el largo es $3 \\times 6 = 18\\text{ dm}$, el área original es $6 \\times 18 = 108\\text{ dm}^2$ y al restar el cuadrado de $5^2 = 25\\text{ dm}^2$ quedan $108 - 25 = 83\\text{ dm}^2$.",
+    "Resulta del error de restar el perímetro del cuadrado recortado ($4 \\times 5 = 20$) en lugar de su área ($108 - 20 = 88$).",
+    "Resulta del error de restar solo la medida del lado del cuadrado ($5$) en vez de su área ($108 - 5 = 103$).",
+    "Resulta del error de sumar el área de la pieza recortada en lugar de restarla ($108 + 25 = 133$)."
+  ],
+  "solution": "1. Calculamos el largo de la tela rectangular:\n\n$$\\text{largo} = 3 \\times 6\\text{ dm} = 18\\text{ dm}$$\n\n2. Calculamos el área original de la tela:\n\n$$A_{\\text{original}} = 6 \\times 18 = 108\\text{ dm}^2$$\n\n3. Calculamos el área de la pieza cuadrada recortada:\n\n$$A_{\\text{recorte}} = 5^2 = 25\\text{ dm}^2$$\n\n4. Restamos para obtener el área restante:\n\n$$A_{\\text{restante}} = 108 - 25 = 83\\text{ dm}^2$$",
+  "hint": "Encuentra primero el largo y el área total de la tela original, y luego resta el área del cuadrado recortado.",
+  "check": {
+    "answer": "83",
+    "options": [
+      "83",
+      "88",
+      "103",
+      "133"
+    ]
+  }
+}

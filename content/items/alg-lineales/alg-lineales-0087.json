@@ -1,0 +1,28 @@
+{
+  "id": "alg-lineales-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $\\frac{2}{3}(x + 5) - \\frac{1}{4}(x - 2) = 5$, ¿cuál es el valor de $x$?",
+  "answer": "14/5",
+  "accept": [
+    "2.8",
+    "2.80"
+  ],
+  "solution": "Multiplicamos toda la ecuación por el mínimo común múltiplo de $3$ y $4$, que es $12$, para eliminar denominadores:\n\n$8(x + 5) - 3(x - 2) = 60$\n\nAplicamos la propiedad distributiva cuidando los signos:\n\n$8x + 40 - 3x + 6 = 60$\n\nReducimos términos semejantes:\n\n$5x + 46 = 60$\n\nRestamos $46$ en ambos lados:\n\n$5x = 14$\n\nDividimos entre $5$:\n\n$x = \\frac{14}{5} = 2.8$\n\nComprobación: $\\frac{2}{3}\\left(\\frac{14}{5} + 5\\right) - \\frac{1}{4}\\left(\\frac{14}{5} - 2\\right) = \\frac{2}{3}\\left(\\frac{39}{5}\\right) - \\frac{1}{4}\\left(\\frac{4}{5}\\right) = \\frac{26}{5} - \\frac{1}{5} = 5$.",
+  "hint": "Multiplica toda la ecuación por $12$ para quitar las fracciones y presta atención al signo negativo frente al segundo paréntesis.",
+  "check": {
+    "answer": "Rational(14,5)"
+  }
+}

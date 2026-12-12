@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un cuadrado $ABCD$ de lado $12\\text{ cm}$, se elige un punto $M$ sobre el lado $CD$ tal que $DM = 5\\text{ cm}$ y un punto $N$ sobre el lado $BC$ tal que $BN = 9\\text{ cm}$. ¿Cuál es el valor de $\\sin(\\angle MAN)$?",
+  "options": [
+    "$\\frac{33}{130}$",
+    "$\\frac{33}{65}$",
+    "$\\frac{8}{13}$",
+    "$\\frac{56}{65}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al olvidar el factor $\\frac{1}{2}$ en la fórmula del área del triángulo $\\triangle AMN$, obteniendo la mitad del seno correcto.",
+    "Correcta: $AM = 13$, $AN = 15$ y el área de $\\triangle AMN$ es $144 - 30 - 54 - \\frac{21}{2} = \\frac{99}{2}$; la altura desde $M$ hacia $AN$ mide $\\frac{33}{5}$, por lo que $\\sin(\\angle MAN) = \\frac{33/5}{13} = \\frac{33}{65}$.",
+    "Incorrecta: surge de olvidar restar el triángulo de la esquina $\\triangle MCN$ al calcular el área de $\\triangle AMN$, obteniendo un área de $60$ y un seno de $\\frac{8}{13}$.",
+    "Incorrecta: corresponde al valor de $\\cos(\\angle MAN) = \\frac{56}{65}$ en lugar de $\\sin(\\angle MAN)$."
+  ],
+  "solution": "Primero calculamos las longitudes de $AM$ y $AN$ usando el teorema de Pitágoras en los triángulos rectángulos $\\triangle ADM$ y $\\triangle ABN$:\n$$AM = \\sqrt{12^2 + 5^2} = \\sqrt{169} = 13\\text{ cm}$$\n$$AN = \\sqrt{12^2 + 9^2} = \\sqrt{225} = 15\\text{ cm}$$\n\nAdemás, los catetos del triángulo rectángulo $\\triangle MCN$ miden $MC = 12 - 5 = 7\\text{ cm}$ y $NC = 12 - 9 = 3\\text{ cm}$. Calculamos el área de $\\triangle AMN$ restando al área del cuadrado las áreas de los tres triángulos rectángulos exteriores:\n$$\\text{Área}(\\triangle AMN) = 12^2 - \\frac{12 \\cdot 5}{2} - \\frac{12 \\cdot 9}{2} - \\frac{7 \\cdot 3}{2} = 144 - 30 - 54 - \\frac{21}{2} = \\frac{99}{2}\\text{ cm}^2$$\n\nTrazamos la altura $MH$ desde $M$ perpendicular al lado $AN$. Entonces:\n$$\\frac{1}{2} \\cdot AN \\cdot MH = \\frac{99}{2} \\Rightarrow 15 \\cdot MH = 99 \\Rightarrow MH = \\frac{33}{5}\\text{ cm}$$\n\nEn el triángulo rectángulo $\\triangle AHM$:\n$$\\sin(\\angle MAN) = \\frac{MH}{AM} = \\frac{33/5}{13} = \\frac{33}{65}$$",
+  "hint": "Calcula $AM$ y $AN$ con Pitágoras, obtén el área de $\\triangle AMN$ restando los tres triángulos de las esquinas al cuadrado, y usa la altura desde $M$ hacia $AN$.",
+  "check": {
+    "answer": "Rational(33,65)",
+    "options": [
+      "Rational(33,130)",
+      "Rational(33,65)",
+      "Rational(8,13)",
+      "Rational(56,65)"
+    ]
+  }
+}

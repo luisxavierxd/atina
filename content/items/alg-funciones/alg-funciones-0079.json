@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuántos números enteros pertenecen al dominio de la función real $f(x) = \\frac{1}{\\sqrt{5 - \\sqrt{3x + 1}} - 1}$?",
+  "options": [
+    "$5$",
+    "$7$",
+    "$8$",
+    "$9$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de exigir que todo el denominador sea positivo ($\\sqrt{5 - \\sqrt{3x + 1}} - 1 > 0$), lo que restringe a $x < 5$ y solo cuenta los enteros $0, 1, 2, 3, 4$.",
+    "Incorrecta. Proviene de excluir indebidamente $x = 8$ (al exigir $5 - \\sqrt{3x + 1} > 0$ en vez de $\\ge 0$), o bien de olvidar contar el entero $x = 0$.",
+    "Correcta. Las condiciones dan $-\\frac{1}{3} \\le x \\le 8$ con $x \\ne 5$, por lo que los enteros válidos son $0, 1, 2, 3, 4, 6, 7$ y $8$ (en total $8$).",
+    "Incorrecta. Resulta de hallar correctamente los $9$ enteros en $[-\\frac{1}{3}, 8]$, pero olvidar excluir $x = 5$, donde el denominador se anula."
+  ],
+  "solution": "Para que $f(x)$ esté definida en los números reales deben cumplirse tres condiciones:\n\n1. El radicando interior debe ser no negativo:\n$$3x + 1 \\ge 0 \\implies x \\ge -\\frac{1}{3}$$\n\n2. El radicando exterior debe ser no negativo:\n$$5 - \\sqrt{3x + 1} \\ge 0 \\implies \\sqrt{3x + 1} \\le 5 \\implies 3x + 1 \\le 25 \\implies 3x \\le 24 \\implies x \\le 8$$\n\n3. El denominador debe ser distinto de cero (puede ser negativo, como ocurre en $x = 8$, donde vale $-1$):\n$$\\sqrt{5 - \\sqrt{3x + 1}} - 1 \\ne 0 \\implies \\sqrt{5 - \\sqrt{3x + 1}} \\ne 1 \\implies 5 - \\sqrt{3x + 1} \\ne 1$$\n$$\\sqrt{3x + 1} \\ne 4 \\implies 3x + 1 \\ne 16 \\implies x \\ne 5$$\n\nLos enteros que cumplen $-\\frac{1}{3} \\le x \\le 8$ son $\\{0, 1, 2, 3, 4, 5, 6, 7, 8\\}$. Al retirar $x = 5$, quedan $8$ números enteros.",
+  "hint": "Plantea tres condiciones por separado: las dos raíces cuadradas deben tener radicandos mayores o iguales que cero, y el denominador completo solo debe ser distinto de cero.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "9"
+    ]
+  }
+}

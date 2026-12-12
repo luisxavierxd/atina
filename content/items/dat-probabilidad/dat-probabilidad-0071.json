@@ -1,0 +1,31 @@
+{
+  "id": "dat-probabilidad-0071",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una cafetería universitaria se preparan paquetes de desayuno que constan de una bebida (café, té, jugo o atole) y un alimento (torta, mollete, sándwich, chilaquiles o fruta), con exactamente un paquete por cada combinación posible. Si se selecciona un paquete al azar, ¿cuál es la probabilidad de que incluya té o jugo, y que no incluya fruta?",
+  "answer": "2/5",
+  "accept": [
+    "8/20",
+    "4/10",
+    "6/15",
+    "0.4",
+    ".4"
+  ],
+  "solution": "El número total de combinaciones posibles de bebida y alimento es:\n\n$$4 \\times 5 = 20$$\n\nPara las combinaciones favorables, hay $2$ bebidas válidas (té o jugo) y $4$ alimentos que no son fruta (torta, mollete, sándwich o chilaquiles), lo que da:\n\n$$2 \\times 4 = 8$$\n\nAsí, la probabilidad buscada es:\n\n$$P = \\frac{8}{20} = \\frac{2}{5} = 0.4$$\n\n(También se obtiene multiplicando las probabilidades independientes: $\\frac{2}{4} \\times \\frac{4}{5} = \\frac{2}{5}$.)",
+  "hint": "Calcula la probabilidad de elegir té o jugo entre las $4$ bebidas y multiplícala por la probabilidad de no elegir fruta entre los $5$ alimentos.",
+  "check": {
+    "answer": "Rational(2,5)"
+  }
+}

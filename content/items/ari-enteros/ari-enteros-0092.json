@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el máximo común divisor de $28$ y $42$?",
+  "options": [
+    "$7$",
+    "$14$",
+    "$21$",
+    "$84$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: $7$ es un divisor común (el mayor factor primo común), pero se omite el factor común $2$.",
+    "Correcto: al factorizar se obtiene $28 = 2^2 \\times 7$ y $42 = 2 \\times 3 \\times 7$; el producto de los factores primos comunes con su menor exponente es $2 \\times 7 = 14$.",
+    "Incorrecto: $21$ divide a $42$, pero no divide exactamente a $28$ porque $3$ no es factor de $28$.",
+    "Incorrecto: $84$ es el mínimo común múltiplo de $28$ y $42$, no su máximo común divisor."
+  ],
+  "solution": "Descomponemos ambos números en factores primos:\n\n- $28 = 2^2 \\times 7$\n- $42 = 2 \\times 3 \\times 7$\n\nTomamos los factores primos comunes con su menor exponente:\n\n$$\\text{mcd}(28, 42) = 2^1 \\times 7^1 = 14$$",
+  "hint": "Descompón ambos números en factores primos y multiplica únicamente los factores que aparecen en los dos.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "7",
+      "14",
+      "21",
+      "84"
+    ]
+  }
+}

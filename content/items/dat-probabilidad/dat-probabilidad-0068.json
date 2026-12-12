@@ -1,0 +1,30 @@
+{
+  "id": "dat-probabilidad-0068",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una florería de Xochimilco se preparó un ramo con $5$ rosas, $4$ girasoles y $6$ margaritas. Si se toma una flor del ramo al azar, ¿cuál es la probabilidad de que sea una rosa o un girasol?",
+  "answer": "3/5",
+  "accept": [
+    "9/15",
+    "6/10",
+    "0.6",
+    ".6"
+  ],
+  "solution": "Primero calculamos el total de flores en el ramo:\n\n$$5 + 4 + 6 = 15$$\n\nLos casos favorables corresponden a las rosas o girasoles:\n\n$$5 + 4 = 9$$\n\nPor lo tanto, la probabilidad es:\n\n$$P(\\text{rosa o girasol}) = \\frac{9}{15} = \\frac{3}{5} = 0.6$$",
+  "hint": "Suma primero todas las flores para hallar el total, y luego suma las rosas y los girasoles para obtener los casos favorables.",
+  "check": {
+    "answer": "Rational(3,5)"
+  }
+}

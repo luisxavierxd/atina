@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una bodega apícola, un tambo metálico que contiene miel hasta $\\frac{2}{5}$ de su capacidad pesa $79$ kilogramos en total. Cuando el mismo tambo contiene miel hasta $\\frac{3}{4}$ de su capacidad, pesa $128$ kilogramos en total. ¿Cuánto pesa el tambo vacío, en kilogramos?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Sea $t$ el peso del tambo vacío (en kg) y $c$ el peso de la miel cuando el tambo está lleno a su capacidad total (en kg). Planteamos el sistema:\n\n$t + \\frac{2}{5}c = 79$\n$t + \\frac{3}{4}c = 128$\n\nRestamos la primera ecuación a la segunda para eliminar $t$:\n\n$\\left(\\frac{3}{4} - \\frac{2}{5}\\right)c = 128 - 79$\n\nCalculamos la diferencia de fracciones usando denominador común $20$:\n\n$\\frac{15 - 8}{20}c = 49$\n$\\frac{7}{20}c = 49$\n\nDespejamos $c$:\n\n$c = 49 \\times \\frac{20}{7} = 7 \\times 20 = 140$\n\nSustituimos $c = 140$ en la primera ecuación para hallar $t$:\n\n$t + \\frac{2}{5}(140) = 79$\n$t + 56 = 79$\n$t = 79 - 56 = 23$\n\nComprobación: $23 + \\frac{3}{4}(140) = 23 + 105 = 128$.",
+  "hint": "El peso total es la suma del peso fijo del tambo vacío más la fracción correspondiente del peso de la miel llena; resta las dos ecuaciones para eliminar el peso del tambo.",
+  "check": {
+    "answer": "23"
+  }
+}

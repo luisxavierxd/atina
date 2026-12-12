@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "De noche, en una calle horizontal de Morelia, una lámpara está colocada en lo alto de un poste vertical de $4.8\\text{ m}$ de altura. Clara, que mide $1.6\\text{ m}$ de estatura, se encuentra parada a $6\\text{ m}$ de la base del poste. ¿Cuánto mide la sombra que Clara proyecta sobre el suelo?",
+  "options": [
+    "$2\\text{ m}$",
+    "$3\\text{ m}$",
+    "$4\\text{ m}$",
+    "$9\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al omitir la longitud de la sombra en la base del triángulo grande y plantear $\\frac{s}{6} = \\frac{1.6}{4.8}$.",
+    "Correcta: por semejanza entre el triángulo grande (altura $4.8$ y base $6 + s$) y el triángulo pequeño (altura $1.6$ y base $s$), se tiene $\\frac{s}{6 + s} = \\frac{1}{3}$, de donde $s = 3\\text{ m}$.",
+    "Incorrecta: resulta de multiplicar $6$ por $\\frac{4.8 - 1.6}{4.8} = \\frac{2}{3}$, confundiendo la razón entre alturas con la proporción de la sombra.",
+    "Incorrecta: representa la distancia total desde la base del poste hasta el extremo de la sombra ($6 + 3 = 9\\text{ m}$), olvidando restar los $6\\text{ m}$."
+  ],
+  "solution": "Sea $s$ la longitud de la sombra de Clara. El rayo de luz que pasa por lo alto de la lámpara y por la cabeza de Clara hasta tocar el suelo forma dos triángulos rectángulos semejantes:\n- El triángulo grande tiene altura $4.8\\text{ m}$ y base $6 + s$.\n- El triángulo pequeño tiene altura $1.6\\text{ m}$ y base $s$.\n\nPlanteamos la proporción entre lados correspondientes:\n$$\\frac{s}{6 + s} = \\frac{1.6}{4.8}$$\n\nSimplificamos la fracción del lado derecho ($\\frac{1.6}{4.8} = \\frac{1}{3}$) y resolvemos:\n$$\\frac{s}{6 + s} = \\frac{1}{3} \\Rightarrow 3s = 6 + s \\Rightarrow 2s = 6 \\Rightarrow s = 3\\text{ m}$$",
+  "hint": "Dibuja el rayo de luz desde la lámpara hasta la punta de la sombra; ten cuidado de incluir la sombra dentro de la base total del triángulo grande.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "9"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un laboratorio escolar se prepara una mezcla con $0.45$ litros de alcohol y $\\frac{3}{4}$ de litro de agua destilada. ¿Cuál es el volumen total de la mezcla, en litros?",
+  "options": [
+    "$0.3$",
+    "$0.79$",
+    "$1.1$",
+    "$1.2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se obtiene al restar los volúmenes en lugar de sumarlos ($0.75-0.45=0.3$).",
+    "Incorrecta: surge de convertir erróneamente $\\frac{3}{4}$ a $0.34$ y luego sumar $0.45+0.34=0.79$.",
+    "Incorrecta: se produce al sumar $0.45+0.75$ olvidando llevar la décima que se forma con $0.05+0.05=0.1$.",
+    "Correcta: como $\\frac{3}{4}=0.75$, el volumen total es $0.45+0.75=1.2$ litros."
+  ],
+  "solution": "1. Convertimos la fracción $\\frac{3}{4}$ a número decimal dividiendo $3 \\div 4$:\n$$\\frac{3}{4} = 0.75$$\n2. Sumamos ambos volúmenes cuidando el acarreo en las centésimas:\n$$0.45 + 0.75 = 1.20 = 1.2$$\n\nEl volumen total de la mezcla es $1.2$ litros.",
+  "hint": "Convierte $\\frac{3}{4}$ a decimal antes de sumar los dos volúmenes.",
+  "check": {
+    "answer": "Rational(6,5)",
+    "options": [
+      "Rational(3,10)",
+      "Rational(79,100)",
+      "Rational(11,10)",
+      "Rational(6,5)"
+    ]
+  }
+}

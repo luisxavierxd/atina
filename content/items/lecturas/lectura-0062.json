@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0062",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-datos",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "passageId": "lectura-0062",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "Según el segundo párrafo, ¿qué obstáculo económico enfrentaban los pequeños vendedores para adoptar la báscula?",
+      "options": [
+        "Las multas por tener mecanismos desajustados eran demasiado elevadas.",
+        "Las carpinterías locales cobraban tarifas altas por fabricar los cajones.",
+        "El precio del instrumento representaba lo que ganaban en dos meses.",
+        "El traslado de las pesas en mula encarecía el costo final del grano."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el texto no menciona multas por básculas desajustadas, sino por seguir usando cajones prohibidos.",
+        "Incorrecta: el texto presenta los cajones de almud como la alternativa accesible que se encargaba en cualquier carpintería local.",
+        "Correcta: el segundo párrafo señala de manera explícita que comprar una báscula de hierro con pesas certificadas equivalía al ingreso de dos meses de un pequeño vendedor.",
+        "Incorrecta: las mulas se mencionan para explicar a qué equivalía una carga de grano, no para transportar pesas."
+      ],
+      "solution": "En el segundo párrafo se indica que adquirir una báscula de hierro con pesas certificadas equivalía al ingreso de dos meses de un pequeño vendedor, lo que suponía una barrera económica importante frente a los cajones de madera.",
+      "hint": "Busca en la primera mitad del segundo párrafo la comparación entre el costo de una báscula y el de un cajón de almud."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "En el tercer párrafo, ¿qué significa la palabra «sellaba» (línea 23)?",
+      "options": [
+        "Confirmaba",
+        "Ocultaba",
+        "Impedía",
+        "Evaluaba"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: en el contexto del trato comercial, entregar ese puñado adicional confirmaba o daba muestra visible de la cortesía del mercader.",
+        "Incorrecta: «ocultaba» contradice el sentido del párrafo, que destaca que toda la medición ocurría a plena vista.",
+        "Incorrecta: «impedía» cambia por completo el sentido de la frase, pues el copete expresaba buena voluntad, no la bloqueaba.",
+        "Incorrecta: «evaluaba» se acerca más a la labor de revisión del fiel contraste que al gesto amistoso del vendedor."
+      ],
+      "solution": "El copete era un puñado adicional de grano que el vendedor añadía como gesto de buena voluntad; por ello, «sellaba» significa que ese detalle confirmaba o remataba su cortesía.",
+      "hint": "Lee la oración completa del tercer párrafo donde se explica qué era el copete y qué relación tenía con la cortesía del mercader."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "A partir de la lectura, ¿qué se puede inferir sobre la difusión del sistema métrico en los puestos al menudeo?",
+      "options": [
+        "Los vendedores minoristas adoptaron las básculas por temor a multas más severas a partir de 1918.",
+        "El cambio llegó a ellos como consecuencia de una transformación iniciada en el comercio mayorista.",
+        "Las cocineras de la comarca exigieron comprar por gramos para aprovechar mejor su presupuesto.",
+        "El ayuntamiento distribuyó básculas gratuitas al inaugurarse la carretera hacia la capital."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el cuarto párrafo señala que la estrategia de las multas había fracasado porque los inspectores terminaron tolerando los cajones.",
+        "Correcta: primero los compradores mayoristas exigieron facturas en kilos y toneladas, luego los bodegueros adoptaron las básculas para no quedar fuera de ese negocio y, a partir de ahí, el uso bajó gradualmente a los puestos al menudeo.",
+        "Incorrecta: el texto indica que las familias valoraban el copete y que todavía en 1940 muchas cocineras pedían media cuartilla.",
+        "Incorrecta: la lectura nunca afirma que el ayuntamiento repartiera básculas sin costo."
+      ],
+      "solution": "El cuarto párrafo muestra que la adopción de las básculas comenzó en las operaciones mayoristas con las harineras de la capital y, a través de los bodegueros, descendió gradualmente hasta el comercio al menudeo.",
+      "hint": "Fíjate en la cadena de hechos que ocurrió en el cuarto párrafo después de que se abrió la carretera en 1918."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 3–5: «Las autoridades confiaban en que los múltiplos de diez simplificarían las cuentas públicas y evitarían engaños en las ventas.»",
+        "Líneas 23–25: «Para muchas familias de ingresos modestos, renunciar a esa costumbre significaba perder un margen pequeño pero constante en su despensa semanal.»",
+        "Líneas 26–27: «Por esa razón, los intentos de imponer el cambio mediante multas fracasaron una y otra vez.»",
+        "Líneas 33–35: «Para no quedar fuera de ese negocio, los bodegueros adoptaron las básculas y el nuevo uso descendió gradualmente hasta los puestos al menudeo.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: este fragmento solo expone las expectativas iniciales del ayuntamiento en 1878, no cómo se extendió el uso al menudeo.",
+        "Incorrecta: esta cita explica por qué las familias preferían conservar las medidas de madera, no cómo terminó difundiéndose la báscula.",
+        "Incorrecta: este enunciado señala el fracaso de las sanciones, pero no indica el mecanismo que sí llevó el sistema métrico a los puestos minoristas.",
+        "Correcta: el fragmento demuestra directamente que los bodegueros adoptaron las básculas por el comercio mayorista y que, desde allí, la práctica descendió hacia los puestos al menudeo."
+      ],
+      "solution": "La cuarta cita vincula directamente la adopción de las básculas por parte de los bodegueros (para participar en el comercio mayorista) con su posterior extensión hacia los puestos al menudeo.",
+      "hint": "Busca en el cuarto párrafo la oración que conecta la decisión de los bodegueros con lo que ocurrió después en los puestos al menudeo.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Cuál es la idea principal de la lectura?",
+      "options": [
+        "La lenta adopción del sistema métrico en Loma Clara respondió a motivos prácticos, sociales y comerciales más que a simple terquedad.",
+        "Las medidas tradicionales de volumen eran más exactas que las básculas metálicas para comerciar granos y semillas.",
+        "El gobierno de Loma Clara abandonó la reforma de las medidas porque los inspectores se negaron a recorrer la plaza.",
+        "La apertura de carreteras en el siglo XX borró de inmediato las costumbres tradicionales en los mercados locales."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: resume el planteamiento central del artículo, que refuta la explicación simplista de la ignorancia y muestra los factores económicos, de confianza y de mercado que guiaron la transición.",
+        "Incorrecta: el texto no sostiene que las medidas antiguas fueran más exactas; al contrario, en el cierre reconoce la exactitud teórica de la reforma técnica.",
+        "Incorrecta: distorsiona un detalle del cuarto párrafo, pues los inspectores toleraron los cajones para evitar conflictos, pero la reforma sí terminó aplicándose años después.",
+        "Incorrecta: contradice el quinto párrafo, donde se afirma que el reemplazo nunca fue completo y que en 1940 aún se pedía por cuartillas."
+      ],
+      "solution": "A lo largo del artículo, el autor explica que el uso prolongado de las medidas antiguas no se debió a ignorancia ni apego irracional, sino a costos, prácticas agrícolas, confianza en el trato y dinámicas comerciales, concluyendo que una reforma solo arraiga cuando aporta ventajas tangibles.",
+      "hint": "Relaciona la crítica que aparece al inicio del segundo párrafo con la reflexión final del quinto párrafo."
+    }
+  ]
+}

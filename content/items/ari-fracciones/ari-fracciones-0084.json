@@ -1,0 +1,29 @@
+{
+  "id": "ari-fracciones-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $\\left(1.6 + \\frac{2}{5}\\right) \\div \\frac{4}{9}$?",
+  "answer": "4.5",
+  "accept": [
+    "9/2",
+    "4.50",
+    "18/4"
+  ],
+  "solution": "Primero resolvemos la operación dentro del paréntesis convirtiendo $\\frac{2}{5}$ a decimal:\n\n$$\\frac{2}{5} = 0.4$$\n\n$$1.6 + 0.4 = 2$$\n\nAhora dividimos $2$ entre $\\frac{4}{9}$ multiplicando por el recíproco de la fracción:\n\n$$2 \\div \\frac{4}{9} = 2 \\times \\frac{9}{4} = \\frac{18}{4} = \\frac{9}{2} = 4.5$$",
+  "hint": "Convierte $\\frac{2}{5}$ a número decimal para sumar lo que está dentro del paréntesis y recuerda que dividir entre una fracción equivale a multiplicar por su recíproco.",
+  "check": {
+    "answer": "Rational(9,2)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un mercado de Oaxaca, el kilogramo de quesillo cuesta $140$ pesos y el kilogramo de chorizo cuesta $120$ pesos. Si Elena compra $\\frac{3}{5}\\text{ kg}$ de quesillo y $0.25\\text{ kg}$ de chorizo, ¿cuántos pesos debe pagar en total?",
+  "options": [
+    "$79$",
+    "$107$",
+    "$114$",
+    "$132$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al interpretar erróneamente $\\frac{3}{5}$ como $0.35$, calculando $0.35 \\times 140 + 30 = 49 + 30 = 79$.",
+    "Incorrecta. Resulta de cruzar los precios con los pesos: $\\frac{3}{5} \\times 120 + 0.25 \\times 140 = 72 + 35 = 107$.",
+    "Correcta. Por el quesillo paga $\\frac{3}{5} \\times 140 = 84$ pesos y por el chorizo $0.25 \\times 120 = 30$ pesos; en total $84 + 30 = 114$ pesos.",
+    "Incorrecta. Aparece al confundir $0.25$ con $\\frac{2}{5}$ y calcular $84 + \\frac{2}{5} \\times 120 = 84 + 48 = 132$."
+  ],
+  "solution": "Calculamos el costo de cada producto por separado:\n\n1. Quesillo: $\\frac{3}{5} \\times 140 = 3 \\times 28 = 84$ pesos.\n2. Chorizo: como $0.25 = \\frac{1}{4}$, el costo es $\\frac{1}{4} \\times 120 = 30$ pesos.\n\nSumamos ambos importes:\n\n$$84 + 30 = 114\\text{ pesos}$$",
+  "hint": "Calcula primero cuánto cuesta cada producto multiplicando su peso por el precio por kilogramo (recuerda que $0.25 = \\frac{1}{4}$).",
+  "check": {
+    "answer": "114",
+    "options": [
+      "79",
+      "107",
+      "114",
+      "132"
+    ]
+  }
+}

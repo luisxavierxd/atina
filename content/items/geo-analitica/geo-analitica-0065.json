@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, una recta con pendiente $2$ pasa por los puntos $(1, 3)$ y $(4, k)$. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$6$",
+    "$9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Surge de un error de signo al despejar $k - 3 = 6$, restando $3$ en lugar de sumarlo ($6 - 3 = 3$).",
+    "Incorrecta. Resulta de sumar la pendiente directamente a la coordenada $y$ inicial ($3 + 2 = 5$), sin multiplicar por el cambio en $x$.",
+    "Incorrecta. Se obtiene al calcular el incremento vertical $2(4 - 1) = 6$ y olvidar sumar la ordenada inicial $3$.",
+    "Correcta. Al plantear $\\frac{k - 3}{4 - 1} = 2$ se obtiene $\\frac{k - 3}{3} = 2$, luego $k - 3 = 6$ y por tanto $k = 9$."
+  ],
+  "solution": "Usamos la fórmula de la pendiente entre $(1, 3)$ y $(4, k)$:\n\n$$m = \\frac{y_2 - y_1}{x_2 - x_1}$$\n\nSustituimos $m = 2$:\n\n$$2 = \\frac{k - 3}{4 - 1} = \\frac{k - 3}{3}$$\n\nMultiplicamos ambos lados por $3$ y despejamos $k$:\n\n$$6 = k - 3 \\implies k = 9$$",
+  "hint": "Sustituye los dos puntos y el valor $m = 2$ en la fórmula de la pendiente $m = \\frac{y_2 - y_1}{x_2 - x_1}$ y despeja $k$.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "9"
+    ]
+  }
+}

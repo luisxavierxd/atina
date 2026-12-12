@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de diseño industrial en Hermosillo se fabrica un prototipo formado por un cono circular recto hueco de $4\\text{ cm}$ de radio en la base y $3\\text{ cm}$ de altura. En su interior se coloca la esfera maciza más grande posible, de modo que es tangente tanto a la base circular como a toda la superficie lateral interna del cono. Si el área superficial de esta esfera se expresa como $k\\pi\\text{ cm}^2$, ¿cuál es el valor de $k$?",
+  "answer": "64/9",
+  "accept": [],
+  "solution": "1. Consideramos una sección transversal que pasa por el vértice del cono y por un diámetro de su base. Obtenemos un triángulo isósceles de base $8\\text{ cm}$ y altura $3\\text{ cm}$, con un círculo inscrito de radio $r$ (que representa la esfera).\n\n2. Calculamos la generatriz $g$ del cono (los lados iguales del triángulo isósceles) usando el teorema de Pitágoras:\n$$g = \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = 5\\text{ cm}$$\n\n3. El centro de la esfera está sobre la altura del cono a una distancia $r$ de la base y a una distancia $3 - r$ del vértice. Al trazar el radio $r$ perpendicular al lado inclinado del cono, se forma un triángulo rectángulo pequeño semejante al triángulo rectángulo de la mitad del cono (catetos $4$ y $3$, hipotenusa $5$):\n$$\\frac{r}{4} = \\frac{3 - r}{5}$$\n$$5r = 4(3 - r)$$\n$$5r = 12 - 4r \\implies 9r = 12 \\implies r = \\frac{4}{3}\\text{ cm}$$\n\n(También se puede comprobar con la fórmula del inradio $r = \\frac{\\text{Área}}{\\text{semiperímetro}} = \\frac{\\frac{8 \\times 3}{2}}{\\frac{5 + 5 + 8}{2}} = \\frac{12}{9} = \\frac{4}{3}\\text{ cm}$.)\n\n4. Calculamos el área superficial de la esfera:\n$$A_{\\text{esfera}} = 4\\pi r^2 = 4\\pi \\left(\\frac{4}{3}\\right)^2 = 4\\pi \\left(\\frac{16}{9}\\right) = \\frac{64}{9}\\pi\\text{ cm}^2$$\n\nPor lo tanto, el valor de $k$ es $\\frac{64}{9}$.",
+  "hint": "Realiza un corte vertical por el eje del cono: verás un círculo inscrito en un triángulo isósceles. Halla primero la generatriz del cono y usa semejanza de triángulos (o el inradio) para obtener el radio de la esfera.",
+  "check": {
+    "answer": "Rational(64,9)"
+  }
+}

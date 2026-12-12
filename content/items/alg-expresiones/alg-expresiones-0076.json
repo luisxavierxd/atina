@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al desarrollar y simplificar el producto $(3x - 2)(2x + 5)$ se obtiene una expresión de la forma $Ax^2 + Bx + C$. ¿Cuál es el valor de $A + B + C$?",
+  "options": [
+    "$-4$",
+    "$7$",
+    "$15$",
+    "$27$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error: se omitió el término lineal $Bx$ al multiplicar solo $3x \\cdot 2x = 6x^2$ y $(-2)(5) = -10$, obteniendo $6 - 10 = -4$.",
+    "Correcta: al desarrollar se obtiene $6x^2 + 11x - 10$, de modo que $A + B + C = 6 + 11 + (-10) = 7$.",
+    "Error: al reducir los términos lineales se sumó $15x + 4x = 19x$ en lugar de $15x - 4x = 11x$, resultando $6 + 19 - 10 = 15$.",
+    "Error: se tomó $C = 10$ con signo positivo en lugar de $C = -10$, sumando $6 + 11 + 10 = 27$."
+  ],
+  "solution": "Desarrollamos el producto término a término:\n\n$$(3x - 2)(2x + 5) = 3x(2x) + 3x(5) - 2(2x) - 2(5)$$\n$$= 6x^2 + 15x - 4x - 10 = 6x^2 + 11x - 10$$\n\nIdentificamos los coeficientes: $A = 6$, $B = 11$ y $C = -10$.\n\nSumamos los tres valores:\n\n$$A + B + C = 6 + 11 + (-10) = 7$$",
+  "hint": "Desarrolla primero el producto de binomios respetando los signos y luego identifica los coeficientes $A$, $B$ y $C$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-4",
+      "7",
+      "15",
+      "27"
+    ]
+  }
+}

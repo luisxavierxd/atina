@@ -1,0 +1,28 @@
+{
+  "id": "alg-cuadraticas-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de la solución positiva de la ecuación $4x + 3 = \\frac{10}{x}$?",
+  "answer": "5/4",
+  "accept": [
+    "1.25",
+    "10/8"
+  ],
+  "solution": "Como $x$ está en el denominador, $x \\neq 0$. Multiplica ambos lados de la ecuación por $x$:\n\n$4x^2 + 3x = 10$\n\nLleva todos los términos al lado izquierdo:\n\n$4x^2 + 3x - 10 = 0$\n\nAplica la fórmula general con $a = 4$, $b = 3$ y $c = -10$:\n\n$x = \\frac{-3 \\pm \\sqrt{3^2 - 4(4)(-10)}}{2(4)} = \\frac{-3 \\pm \\sqrt{9 + 160}}{8} = \\frac{-3 \\pm \\sqrt{169}}{8} = \\frac{-3 \\pm 13}{8}$\n\nLas soluciones son $x = \\frac{10}{8} = \\frac{5}{4}$ y $x = \\frac{-16}{8} = -2$. Por lo tanto, la solución positiva es $\\frac{5}{4}$ (equivalente a $1.25$).",
+  "hint": "Multiplica ambos lados de la ecuación por $x$ para obtener una ecuación cuadrática en forma general y resuélvela con fórmula general o factorización.",
+  "check": {
+    "answer": "Rational(5,4)"
+  }
+}

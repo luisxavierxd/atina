@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La suma de tres números primos distintos es $50$. ¿Cuál es el mayor valor posible para el más grande de estos tres números?",
+  "options": [
+    "$41$",
+    "$43$",
+    "$45$",
+    "$47$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Aunque $2 + 7 + 41 = 50$ cumple las condiciones, no es el valor máximo, ya que con el primo $5$ se puede obtener un primo mayor ($43$).",
+    "Correcta. Como $50$ es par, exactamente uno de los tres primos debe ser par, es decir, $2$. Los otros dos primos impares suman $48$; con $3$ resulta $45$ (compuesto), y con $5$ resulta $43$ (primo), que es el mayor posible.",
+    "Incorrecta. Surge al usar $2$ y el menor primo impar $3$ ($50 - 2 - 3 = 45$), pero sin verificar que $45 = 5 \\times 9$ no es un número primo.",
+    "Incorrecta. Surge al considerar erróneamente que el $1$ es un número primo, planteando $1 + 2 + 47 = 50$."
+  ],
+  "solution": "Sean $p < q < r$ los tres números primos distintos tales que $p + q + r = 50$.\n\n1. **Análisis de paridad:** La suma de tres números impares siempre es impar. Como $50$ es par, al menos uno de los primos debe ser par. El único número primo par es $2$, por lo que $p = 2$.\n2. **Suma de los otros dos primos:**\n\n$$q + r = 50 - 2 = 48$$\n\n3. **Maximizar $r$:** Para que $r$ sea lo más grande posible, debemos elegir el menor primo impar $q$ tal que $48 - q$ también sea primo:\n   - Si $q = 3$, entonces $r = 48 - 3 = 45$, que no es primo ($45 = 9 \\times 5$).\n   - Si $q = 5$, entonces $r = 48 - 5 = 43$, que sí es primo.\n\nCon $2 + 5 + 43 = 50$, el mayor valor posible del primo más grande es $43$.",
+  "hint": "Piensa en la paridad: ¿puede la suma de tres números impares dar $50$? Recuerda cuál es el único número primo par.",
+  "check": {
+    "answer": "43",
+    "options": [
+      "41",
+      "43",
+      "45",
+      "47"
+    ]
+  }
+}

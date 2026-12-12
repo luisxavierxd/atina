@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de bicicletas en Guadalajara se anotó cuántas bicicletas se repararon cada día durante una semana: $10, 5, 18, 5, 8, 12, 5$. ¿Cuál es la moda del número de bicicletas reparadas por día?",
+  "options": [
+    "$5$",
+    "$8$",
+    "$9$",
+    "$13$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. La moda es el valor que aparece con mayor frecuencia en el conjunto de datos, y el $5$ se repite $3$ veces mientras los demás valores aparecen solo una vez.",
+    "Incorrecto. El valor $8$ corresponde a la mediana de los datos ordenados ($5, 5, 5, 8, 10, 12, 18$), no a la moda.",
+    "Incorrecto. El valor $9$ corresponde a la media aritmética ($\\frac{63}{7} = 9$), no a la moda.",
+    "Incorrecto. El valor $13$ corresponde al rango del conjunto ($18 - 5 = 13$), no a la moda."
+  ],
+  "solution": "Para hallar la moda identificamos cuántas veces aparece cada valor en la lista $10, 5, 18, 5, 8, 12, 5$:\n\n- El $5$ aparece $3$ veces.\n- Los valores $8, 10, 12$ y $18$ aparecen $1$ vez cada uno.\n\nComo $5$ es el dato con mayor frecuencia, la moda es **$5$**.",
+  "hint": "Recuerda que la moda es el dato que se repite más veces en el conjunto.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "8",
+      "9",
+      "13"
+    ]
+  }
+}

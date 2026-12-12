@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de la solución positiva de la ecuación $x(x + 5) = 66$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Desarrolla el producto del lado izquierdo y pasa el $66$ restando para igualar a cero:\n\n$x^2 + 5x - 66 = 0$\n\nFactoriza buscando dos números que multiplicados den $-66$ y sumados den $5$; estos son $11$ y $-6$:\n\n$(x + 11)(x - 6) = 0$\n\nLas soluciones son $x = -11$ y $x = 6$. Por lo tanto, la solución positiva es $6$.",
+  "hint": "Multiplica para eliminar el paréntesis, lleva todos los términos a un mismo lado e iguala a cero antes de factorizar.",
+  "check": {
+    "answer": "6"
+  }
+}

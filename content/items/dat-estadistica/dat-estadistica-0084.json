@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una pescadería de Mazatlán se registró la cantidad de kilogramos de pargo vendidos durante $6$ días consecutivos:\n\n| Día | Kilogramos vendidos |\n| :--- | :---: |\n| Martes | $18$ |\n| Miércoles | $22$ |\n| Jueves | $15$ |\n| Viernes | $27$ |\n| Sábado | $31$ |\n| Domingo | $25$ |\n\n¿Cuál es la media aritmética, en kilogramos, de las ventas diarias durante esos $6$ días?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Sumamos los kilogramos vendidos durante los $6$ días:\n$$18 + 22 + 15 + 27 + 31 + 25$$\n\nAgrupando para facilitar la suma:\n$$(18 + 22) + (15 + 25) + (27 + 31) = 40 + 40 + 58 = 138$$\n\nDividimos el total entre el número de días ($6$):\n$$\\bar{x} = \\frac{138}{6} = 23$$\n\nLa media aritmética es $23$ kilogramos.",
+  "hint": "Suma las ventas de los seis días y divide el resultado entre $6$.",
+  "check": {
+    "answer": "23"
+  }
+}

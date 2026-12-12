@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el resultado de la operación $-4 - 9$?",
+  "options": [
+    "$-13$",
+    "$-5$",
+    "$5$",
+    "$13$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al restar $9$ a $-4$, ambos términos son negativos, por lo que se suman sus valores absolutos ($4 + 9 = 13$) y se conserva el signo negativo: $-13$.",
+    "Incorrecta. Se obtiene al restar $9 - 4 = 5$ y dejar el signo negativo, como si la operación fuera $4 - 9$.",
+    "Incorrecta. Se obtiene al ignorar el signo negativo de $-4$ y calcular $9 - 4 = 5$.",
+    "Incorrecta. Se obtiene al sumar $4 + 9 = 13$ y aplicar erróneamente la ley de signos de la multiplicación («menos por menos da más»)."
+  ],
+  "solution": "Para calcular $-4 - 9$, observamos que podemos escribir la resta como la suma de dos enteros negativos:\n\n$$-4 + (-9)$$\n\nComo tienen el mismo signo, sumamos sus valores absolutos ($4 + 9 = 13$) y conservamos el signo negativo:\n\n$$-4 - 9 = -13$$",
+  "hint": "Cuando dos números tienen el mismo signo negativo, sus valores absolutos se suman y el resultado conserva ese signo.",
+  "check": {
+    "answer": "-13",
+    "options": [
+      "-13",
+      "-5",
+      "5",
+      "13"
+    ]
+  }
+}

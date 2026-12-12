@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una fotocopiadora imprime $12$ hojas cada $3$ segundos a velocidad constante. ¿Cuántas hojas imprimirá en $15$ segundos?",
+  "options": [
+    "$24$",
+    "$36$",
+    "$45$",
+    "$60$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: resulta de sumar $12$ hojas porque el tiempo aumentó en $12$ segundos ($15 - 3 = 12$, $12 + 12 = 24$), usando razonamiento aditivo en lugar de proporcional.",
+    "Incorrecta: resulta de multiplicar $12 \\times 3 = 36$, combinando mal los datos iniciales.",
+    "Incorrecta: resulta de multiplicar los dos tiempos dados ($3 \\times 15 = 45$).",
+    "Correcta: imprime $\\frac{12}{3} = 4$ hojas por segundo, por lo que en $15$ segundos imprime $4 \\times 15 = 60$ hojas."
+  ],
+  "solution": "Como la velocidad es constante, se trata de una proporción directa. Primero calculamos cuántas hojas imprime en $1$ segundo:\n\n$$\\frac{12}{3} = 4\\text{ hojas por segundo}$$\n\nLuego multiplicamos por $15$ segundos:\n\n$$4 \\times 15 = 60$$\n\nTambién puede observarse que $15$ segundos es $5$ veces $3$ segundos, así que imprimirá $12 \\times 5 = 60$ hojas.",
+  "hint": "Calcula primero cuántas hojas imprime la fotocopiadora en un solo segundo, o cuántas veces cabe $3$ en $15$.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "24",
+      "36",
+      "45",
+      "60"
+    ]
+  }
+}

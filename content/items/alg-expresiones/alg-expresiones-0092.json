@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar el producto $(k + 7)(k - 7)$?",
+  "options": [
+    "$k^2 - 49$",
+    "$k^2 + 49$",
+    "$k^2 - 14$",
+    "$k^2 - 14k - 49$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: es un producto de binomios conjugados, que da la diferencia de cuadrados $k^2 - 7^2 = k^2 - 49$.",
+    "Incorrecta: se aplicó mal la ley de los signos al multiplicar $(+7)(-7)$ y se escribió $+49$ en vez de $-49$.",
+    "Incorrecta: se multiplicó $7$ por $2$ en lugar de elevar $7$ al cuadrado.",
+    "Incorrecta: se conservó un término lineal $-14k$ como si fuera un binomio al cuadrado, pero los términos $-7k$ y $+7k$ se cancelan."
+  ],
+  "solution": "Identificamos el producto de binomios conjugados $(a + b)(a - b) = a^2 - b^2$, con $a = k$ y $b = 7$:\n\n$$(k + 7)(k - 7) = k^2 - 7^2 = k^2 - 49$$\n\nTambién se puede verificar aplicando la propiedad distributiva: $k^2 - 7k + 7k - 49 = k^2 - 49$.",
+  "hint": "Observa que ambos factores tienen los mismos términos con signos opuestos en el segundo término; usa la regla de binomios conjugados.",
+  "check": {
+    "answer": "k**2 - 49",
+    "options": [
+      "k**2 - 49",
+      "k**2 + 49",
+      "k**2 - 14",
+      "k**2 - 14*k - 49"
+    ]
+  }
+}

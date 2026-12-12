@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el máximo común divisor de $42$ y $70$?",
+  "answer": "14",
+  "accept": [],
+  "solution": "Descomponemos ambos números en factores primos:\n\n- $42 = 2 \\times 3 \\times 7$\n- $70 = 2 \\times 5 \\times 7$\n\nLos factores primos comunes a ambos números son $2$ y $7$, cada uno con exponente $1$. Multiplicándolos obtenemos:\n\n$$\\text{mcd}(42, 70) = 2 \\times 7 = 14$$\n\nPor lo tanto, el máximo común divisor es $14$.",
+  "hint": "Descompón $42$ y $70$ en factores primos y multiplica únicamente los factores que aparecen en ambos.",
+  "check": {
+    "answer": "14"
+  }
+}

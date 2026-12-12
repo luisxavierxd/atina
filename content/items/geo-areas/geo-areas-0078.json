@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de vitrales se corta un disco circular de vidrio del que se extrae un rectángulo inscrito cuyos cuatro vértices tocan el borde del disco. Si el rectángulo tiene un ancho de $10\\text{ cm}$ y un perímetro de $68\\text{ cm}$, ¿cuál es el área total de las piezas de vidrio que sobran alrededor del rectángulo, en centímetros cuadrados?",
+  "options": [
+    "$169\\pi - 240$",
+    "$169\\pi - 68$",
+    "$289\\pi - 240$",
+    "$676\\pi - 240$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Del perímetro $2(10 + L) = 68$ se obtiene $L = 24\\text{ cm}$ y área rectangular $240\\text{ cm}^2$. La diagonal del rectángulo mide $\\sqrt{10^2 + 24^2} = 26\\text{ cm}$ y coincide con el diámetro del disco ($r = 13\\text{ cm}$), por lo que el área sobrante es $169\\pi - 240\\text{ cm}^2$.",
+    "Incorrecta. Calcula correctamente el área del círculo ($169\\pi$), pero resta el perímetro del rectángulo ($68$) en lugar de su área ($240$).",
+    "Incorrecta. Estima el radio del disco como el promedio de los lados del rectángulo ($\\frac{10 + 24}{2} = 17\\text{ cm}$, dando $17^2\\pi = 289\\pi$) en vez de usar la mitad de la diagonal.",
+    "Incorrecta. Usa la longitud de la diagonal ($26\\text{ cm}$) directamente como el radio del círculo ($\\pi(26)^2 = 676\\pi$) sin dividirla entre $2$."
+  ],
+  "solution": "1. Hallamos el largo $L$ del rectángulo a partir de su perímetro:\n   $$2(10 + L) = 68 \\Rightarrow 10 + L = 34 \\Rightarrow L = 24\\text{ cm}$$\n2. Calculamos el área del rectángulo:\n   $$A_{\\text{rect}} = 10 \\times 24 = 240\\text{ cm}^2$$\n3. Como el rectángulo está inscrito en el círculo, su diagonal es un diámetro del círculo. Por el teorema de Pitágoras:\n   $$d = \\sqrt{10^2 + 24^2} = \\sqrt{100 + 576} = \\sqrt{676} = 26\\text{ cm}$$\n4. El radio del disco es $r = \\frac{26}{2} = 13\\text{ cm}$, así que su área es:\n   $$A_{\\text{disco}} = \\pi(13)^2 = 169\\pi\\text{ cm}^2$$\n5. Restando el área del rectángulo al área del disco:\n   $$A_{\\text{sobrante}} = 169\\pi - 240\\text{ cm}^2$$",
+  "hint": "Encuentra primero el otro lado del rectángulo usando su perímetro y recuerda qué relación tiene la diagonal de un rectángulo inscrito con el círculo que lo contiene.",
+  "check": {
+    "answer": "169*pi - 240",
+    "options": [
+      "169*pi - 240",
+      "169*pi - 68",
+      "289*pi - 240",
+      "676*pi - 240"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0085",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En Veracruz, para ir del poblado $A$ al poblado $B$ hay $3$ carreteras distintas, y para ir del poblado $B$ al poblado $C$ hay $5$ carreteras distintas. ¿De cuántas maneras diferentes se puede viajar de $A$ a $C$ pasando por $B$?",
+  "options": [
+    "$2$",
+    "$8$",
+    "$15$",
+    "$30$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al restar las carreteras de cada tramo ($5 - 3 = 2$) en lugar de multiplicarlas.",
+    "Incorrecta: se obtiene al sumar las opciones de ambos tramos ($3 + 5 = 8$), error típico cuando se confunde el principio aditivo con el multiplicativo.",
+    "Correcta: por el principio multiplicativo, cada una de las $3$ carreteras de $A$ a $B$ se puede combinar con cualquiera de las $5$ carreteras de $B$ a $C$, dando $3 \\times 5 = 15$ rutas.",
+    "Incorrecta: se obtiene al multiplicar $3 \\times 5 \\times 2 = 30$, duplicando el resultado como si también se contara el viaje de regreso."
+  ],
+  "solution": "El viaje consta de dos etapas sucesivas e independientes:\n\n1. Elegir una carretera de $A$ a $B$: hay $3$ opciones.\n2. Elegir una carretera de $B$ a $C$: hay $5$ opciones.\n\nPor el principio multiplicativo, el total de maneras distintas de viajar de $A$ a $C$ pasando por $B$ es:\n$$3 \\times 5 = 15$$",
+  "hint": "Por cada carretera que elijas en el primer tramo, ¿cuántas opciones tienes para el segundo tramo?",
+  "check": {
+    "answer": "15",
+    "options": [
+      "2",
+      "8",
+      "15",
+      "30"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una competencia escolar de salto de longitud, cuatro estudiantes registraron las siguientes distancias (en metros): $\\frac{13}{4}$, $3.18$, $\\frac{17}{5}$ y $3.32$. ¿Cuál es la diferencia, en metros, entre el salto más largo y el más corto?",
+  "options": [
+    "$0.14$",
+    "$0.22$",
+    "$0.26$",
+    "$0.32$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Corresponde a restar únicamente las dos marcas escritas en forma decimal ($3.32 - 3.18 = 0.14$), sin considerar que $\\frac{17}{5} = 3.40$ es mayor.",
+    "Correcta. Al convertir las fracciones se tiene $\\frac{13}{4} = 3.25$ y $\\frac{17}{5} = 3.40$; el salto más largo es $3.40\\text{ m}$ y el más corto es $3.18\\text{ m}$, cuya diferencia es $3.40 - 3.18 = 0.22\\text{ m}$.",
+    "Incorrecta. Se obtiene al convertir mal $\\frac{13}{4} = 3\\frac{1}{4}$ como $3.14$ en lugar de $3.25$ y calcular $3.40 - 3.14 = 0.26$.",
+    "Incorrecta. Resulta de convertir erróneamente $\\frac{17}{5} = 3\\frac{2}{5}$ como $3.50$ en lugar de $3.40$, obteniendo $3.50 - 3.18 = 0.32$."
+  ],
+  "solution": "Convertimos las fracciones a números decimales para comparar las cuatro distancias:\n\n- $\\frac{13}{4} = 3 + \\frac{1}{4} = 3.25$\n- $\\frac{17}{5} = 3 + \\frac{2}{5} = 3.40$\n\nOrdenando de menor a mayor:\n\n$$3.18 < 3.25 < 3.32 < 3.40$$\n\nLa marca más larga es $3.40\\text{ m}$ y la más corta es $3.18\\text{ m}$. Su diferencia es:\n\n$$3.40 - 3.18 = 0.22\\text{ m}$$",
+  "hint": "Convierte primero $\\frac{13}{4}$ y $\\frac{17}{5}$ a expresión decimal para identificar cuál de las cuatro medidas es la mayor y cuál es la menor.",
+  "check": {
+    "answer": "Rational(11,50)",
+    "options": [
+      "Rational(7,50)",
+      "Rational(11,50)",
+      "Rational(13,50)",
+      "Rational(8,25)"
+    ]
+  }
+}

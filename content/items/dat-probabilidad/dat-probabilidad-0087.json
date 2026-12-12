@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0087",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En la barra de una taquería en Tijuana hay vasos de agua fresca listos para servirse: $5$ de jamaica, $4$ de horchata, $2$ de tamarindo y $1$ de limón. Si un cliente elige un vaso al azar, ¿cuál es la probabilidad de que no sea de jamaica?",
+  "options": [
+    "$\\frac{5}{12}$",
+    "$\\frac{7}{12}$",
+    "$\\frac{5}{7}$",
+    "$\\frac{3}{4}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: es la probabilidad de que el vaso sí sea de jamaica ($\\frac{5}{12}$), olvidando tomar el complemento.",
+    "Correcta: hay $12$ vasos en total y $4 + 2 + 1 = 7$ no son de jamaica, así que la probabilidad es $\\frac{7}{12}$.",
+    "Incorrecta: resulta de dividir los vasos de jamaica ($5$) entre los que no son de jamaica ($7$) en lugar de usar el total.",
+    "Incorrecta: proviene de contar $3$ sabores distintos de jamaica entre $4$ sabores en total, ignorando cuántos vasos hay de cada sabor."
+  ],
+  "solution": "Calculamos primero el total de vasos en la barra:\n$$5 + 4 + 2 + 1 = 12$$\nLos vasos que no son de jamaica son:\n$$12 - 5 = 7$$\nPor lo tanto, la probabilidad buscada es:\n$$P(\\text{no jamaica}) = \\frac{7}{12}$$",
+  "hint": "Suma primero todos los vasos disponibles y luego cuenta cuántos corresponden a sabores distintos al de jamaica.",
+  "check": {
+    "answer": "Rational(7,12)",
+    "options": [
+      "Rational(5,12)",
+      "Rational(7,12)",
+      "Rational(5,7)",
+      "Rational(3,4)"
+    ]
+  }
+}

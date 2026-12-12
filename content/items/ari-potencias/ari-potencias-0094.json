@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $2^{-3} + 4^{-1}$?",
+  "options": [
+    "$-12$",
+    "$-\\frac{3}{8}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{3}{8}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de interpretar $a^{-n}$ como $-a^n$, calculando $-2^3 - 4^1 = -8 - 4 = -12$.",
+    "Incorrecta. Aunque se suman correctamente las fracciones, se coloca un signo negativo al resultado por confundir el signo del exponente con el signo del número.",
+    "Incorrecta. Al sumar $\\frac{1}{8} + \\frac{1}{4}$, se sumaron numeradores y denominadores por separado: $\\frac{1+1}{8+4} = \\frac{2}{12} = \\frac{1}{6}$.",
+    "Correcta. Como $2^{-3} = \\frac{1}{8}$ y $4^{-1} = \\frac{1}{4} = \\frac{2}{8}$, la suma es $\\frac{1}{8} + \\frac{2}{8} = \\frac{3}{8}$."
+  ],
+  "solution": "Aplicamos la definición de exponente negativo ($a^{-n} = \\frac{1}{a^n}$):\n\n$$2^{-3} = \\frac{1}{2^3} = \\frac{1}{8}, \\qquad 4^{-1} = \\frac{1}{4}.$$\n\nAhora sumamos ambas fracciones usando denominador común $8$:\n\n$$\\frac{1}{8} + \\frac{1}{4} = \\frac{1}{8} + \\frac{2}{8} = \\frac{3}{8}.$$",
+  "hint": "Reescribe cada potencia con exponente negativo como una fracción usando $a^{-n} = \\frac{1}{a^n}$ antes de sumar.",
+  "check": {
+    "answer": "Rational(3, 8)",
+    "options": [
+      "-12",
+      "Rational(-3, 8)",
+      "Rational(1, 6)",
+      "Rational(3, 8)"
+    ]
+  }
+}

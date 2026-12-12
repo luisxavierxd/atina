@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un dado didáctico de madera con forma de cubo tiene aristas que miden $3\\text{ cm}$ cada una. ¿Cuál es el volumen del dado, en $\\text{cm}^3$?",
+  "options": [
+    "$9$",
+    "$27$",
+    "$36$",
+    "$54$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de calcular el área de una sola cara ($3^2 = 9$) o de multiplicar la arista por $3$ en lugar de elevarla al cubo.",
+    "Correcta: el volumen de un cubo es el cubo de su arista, $3^3 = 3 \\times 3 \\times 3 = 27\\text{ cm}^3$.",
+    "Resulta de sumar las longitudes de las $12$ aristas del cubo ($12 \\times 3 = 36$) en lugar de calcular el volumen.",
+    "Resulta de calcular el área superficial total de las $6$ caras del cubo ($6 \\times 3^2 = 54$) en lugar del volumen."
+  ],
+  "solution": "El volumen de un cubo de arista $a$ está dado por $V = a^3$. Con $a = 3\\text{ cm}$:\n\n$$V = 3^3 = 3 \\times 3 \\times 3 = 27\\text{ cm}^3$$\n\nPor lo tanto, el volumen del dado es $27\\text{ cm}^3$.",
+  "hint": "Para hallar el volumen de un cubo, multiplica la medida de su arista por sí misma tres veces.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "9",
+      "27",
+      "36",
+      "54"
+    ]
+  }
+}

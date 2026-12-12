@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un carpintero en Saltillo tiene una pieza de madera con forma de triángulo rectángulo cuyos catetos miden $12\\text{ cm}$ y $20\\text{ cm}$. Quiere recortar un cuadrado de modo que dos de sus lados queden sobre los catetos del triángulo y el vértice opuesto al ángulo recto toque la hipotenusa. ¿Cuánto mide el lado de ese cuadrado?",
+  "options": [
+    "$6\\text{ cm}$",
+    "$7.5\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$10\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: supone que el lado del cuadrado es simplemente la mitad del cateto menor ($\\frac{12}{2} = 6\\text{ cm}$).",
+    "Correcta: el triángulo pequeño arriba del cuadrado es semejante al triángulo original, así que $\\frac{20 - x}{x} = \\frac{20}{12} = \\frac{5}{3}$, de donde $8x = 60$ y $x = 7.5\\text{ cm}$.",
+    "Incorrecta: iguala el perímetro del cuadrado a la suma de los dos catetos ($4x = 12 + 20 = 32$, obteniendo $x = 8\\text{ cm}$).",
+    "Incorrecta: supone que el lado del cuadrado equivale a la mitad del cateto mayor ($\\frac{20}{2} = 10\\text{ cm}$)."
+  ],
+  "solution": "Sea $x$ la longitud del lado del cuadrado, colocado en la esquina del ángulo recto.\n\nAl quedar el lado superior del cuadrado paralelo al cateto de $12\\text{ cm}$, encima del cuadrado se forma un triángulo rectángulo pequeño con catetos de longitudes $20 - x$ y $x$.\n\nEste triángulo pequeño es semejante al triángulo rectángulo original (de catetos $20$ y $12$), por lo que:\n$$\\frac{20 - x}{x} = \\frac{20}{12} = \\frac{5}{3}$$\n\nMultiplicamos en cruz y resolvemos para $x$:\n$$3(20 - x) = 5x$$\n$$60 - 3x = 5x$$\n$$8x = 60 \\implies x = \\frac{60}{8} = 7.5\\text{ cm}$$",
+  "hint": "Llama $x$ al lado del cuadrado y observa el triángulo rectángulo pequeño que queda por encima del cuadrado: es semejante al triángulo completo.",
+  "check": {
+    "answer": "Rational(15,2)",
+    "options": [
+      "6",
+      "Rational(15,2)",
+      "8",
+      "10"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $\\left(\\sqrt{5 + \\sqrt{21}} - \\sqrt{5 - \\sqrt{21}}\\right)^2$?",
+  "options": [
+    "$2$",
+    "$6$",
+    "$8$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: olvidar extraer la raíz cuadrada de $25 - 21 = 4$ en el término cruzado, calculando $10 - 2(4) = 2$.",
+    "Correcta: al desarrollar $(u - v)^2 = u^2 - 2uv + v^2$ se obtiene $(5 + \\sqrt{21}) - 2\\sqrt{25 - 21} + (5 - \\sqrt{21}) = 10 - 2(2) = 6$.",
+    "Error común: omitir el coeficiente $2$ en el doble producto $-2uv$, obteniendo $10 - \\sqrt{4} = 8$.",
+    "Error común: elevar cada término por separado olvidando el doble producto ($u^2 + v^2 = 5 + \\sqrt{21} + 5 - \\sqrt{21} = 10$)."
+  ],
+  "solution": "Sean $u = \\sqrt{5 + \\sqrt{21}}$ y $v = \\sqrt{5 - \\sqrt{21}}$. Observamos que $5 > \\sqrt{21}$ (ya que $25 > 21$), por lo que ambas raíces son números reales.\n\nDesarrollamos el binomio al cuadrado $(u - v)^2 = u^2 - 2uv + v^2$:\n\n1. Suma de cuadrados:\n$$u^2 + v^2 = (5 + \\sqrt{21}) + (5 - \\sqrt{21}) = 10$$\n\n2. Producto $uv$ usando diferencia de cuadrados dentro de una sola raíz:\n$$uv = \\sqrt{(5 + \\sqrt{21})(5 - \\sqrt{21})} = \\sqrt{5^2 - (\\sqrt{21})^2} = \\sqrt{25 - 21} = \\sqrt{4} = 2$$\n\n3. Sustituimos en la expresión:\n$$(u - v)^2 = 10 - 2(2) = 10 - 4 = 6$$",
+  "hint": "Aplica la identidad $(u - v)^2 = u^2 - 2uv + v^2$ y observa que el producto $uv$ forma una diferencia de cuadrados dentro de una sola raíz.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "2",
+      "6",
+      "8",
+      "10"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo acutángulo $ABC$, el lado $AC$ mide $15\\text{ cm}$, el ángulo en $A$ cumple que $\\cos A = \\frac{3}{5}$ y el ángulo en $B$ cumple que $\\tan B = \\frac{12}{5}$. ¿Cuántos centímetros mide el perímetro del triángulo $ABC$?",
+  "answer": "42",
+  "accept": [],
+  "solution": "Trazamos la altura $CH$ desde el vértice $C$ hacia el lado $AB$. Como $\\triangle ABC$ es acutángulo, el punto $H$ queda entre $A$ y $B$, dividiendo al triángulo en dos triángulos rectángulos: $\\triangle AHC$ y $\\triangle BHC$.\n\n1. En $\\triangle AHC$, usamos $\\cos A = \\frac{3}{5}$ y $AC = 15$:\n$$\\frac{AH}{15} = \\frac{3}{5} \\implies AH = 9\\text{ cm}$$\n\n2. Por el teorema de Pitágoras en $\\triangle AHC$:\n$$CH = \\sqrt{15^2 - 9^2} = \\sqrt{225 - 81} = \\sqrt{144} = 12\\text{ cm}$$\n\n3. En $\\triangle BHC$, usamos $\\tan B = \\frac{12}{5}$ y $CH = 12$:\n$$\\frac{12}{BH} = \\frac{12}{5} \\implies BH = 5\\text{ cm}$$\n\n4. Por el teorema de Pitágoras en $\\triangle BHC$:\n$$BC = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13\\text{ cm}$$\n\n5. Finalmente, $AB = AH + BH = 9 + 5 = 14\\text{ cm}$, así que el perímetro es:\n$$P = AB + BC + AC = 14 + 13 + 15 = 42\\text{ cm}$$",
+  "hint": "Traza la altura desde el vértice $C$ hacia el lado $AB$ para obtener dos triángulos rectángulos donde puedas aplicar las razones trigonométricas.",
+  "check": {
+    "answer": "42"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ari-potencias-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $27^{\\frac{2}{3}} + 16^{\\frac{1}{2}}$?",
+  "options": [
+    "$10$",
+    "$13$",
+    "$17$",
+    "$26$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: multiplicar $\\sqrt[3]{27} = 3$ por $2$ en lugar de elevarlo al cuadrado, obteniendo $6 + 4 = 10$.",
+    "Correcta: $27^{\\frac{2}{3}} = (\\sqrt[3]{27})^2 = 3^2 = 9$ y $16^{\\frac{1}{2}} = \\sqrt{16} = 4$, cuya suma es $9 + 4 = 13$.",
+    "Error común: calcular bien $27^{\\frac{2}{3}} = 9$, pero dividir $16$ entre $2$ en vez de sacar raíz cuadrada, obteniendo $9 + 8 = 17$.",
+    "Error común: multiplicar cada base por su exponente fraccionario ($27 \\cdot \\frac{2}{3} + 16 \\cdot \\frac{1}{2} = 18 + 8 = 26$)."
+  ],
+  "solution": "Usamos la relación entre exponentes fraccionarios y raíces, $a^{\\frac{m}{n}} = (\\sqrt[n]{a})^m$:\n\n1. Para el primer término:\n$$27^{\\frac{2}{3}} = (\\sqrt[3]{27})^2 = 3^2 = 9$$\n\n2. Para el segundo término:\n$$16^{\\frac{1}{2}} = \\sqrt{16} = 4$$\n\n3. Sumamos ambos resultados:\n$$9 + 4 = 13$$",
+  "hint": "En un exponente fraccionario $\\frac{m}{n}$, el denominador $n$ indica el índice de la raíz y el numerador $m$ la potencia.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "10",
+      "13",
+      "17",
+      "26"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0018"
+  ]
+}

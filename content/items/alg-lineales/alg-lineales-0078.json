@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un taller de mochilas en Puebla tiene gastos fijos mensuales de $\\$4\\,800$. Producir cada mochila cuesta $\\$80$ y se vende en $\\$200$. ¿Cuál es el mínimo número de mochilas que debe vender en un mes para obtener una ganancia superior a $\\$2\\,400$?",
+  "options": [
+    "$40$",
+    "$60$",
+    "$61$",
+    "$90$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde solo al punto de equilibrio ($\\frac{4\\,800}{120} = 40$), donde la ganancia es $\\$0$, sin incluir los $\\$2\\,400$ deseados.",
+    "Se obtiene al resolver la igualdad $120x - 4\\,800 = 2\\,400$; con $60$ mochilas la ganancia es exactamente $\\$2\\,400$, no superior.",
+    "Correcta: la ganancia por mochila es $\\$120$, así que $120x - 4\\,800 > 2\\,400 \\implies x > 60$; el menor entero es $61$.",
+    "Proviene de dividir los $\\$7\\,200$ necesarios entre el costo unitario ($\\$80$) en lugar de la ganancia por mochila ($\\$120$)."
+  ],
+  "solution": "Sea $x$ el número de mochilas vendidas en un mes. Por cada mochila vendida el taller obtiene una ganancia bruta de:\n\n$$200 - 80 = 120 \\text{ pesos}$$\n\nAl descontar los gastos fijos mensuales, la ganancia neta es $120x - 4\\,800$. Como debe ser superior a $\\$2\\,400$:\n\n$$120x - 4\\,800 > 2\\,400$$\n\nSumamos $4\\,800$ en ambos lados:\n\n$$120x > 7\\,200$$\n\nDividimos entre $120$:\n\n$$x > \\frac{7\\,200}{120} = 60$$\n\nDado que $x$ debe ser un entero estrictamente mayor que $60$, el taller debe vender al menos $61$ mochilas.",
+  "hint": "Calcula primero la ganancia que deja cada mochila al restar su costo de producción al precio de venta, y verifica que la desigualdad sea estricta.",
+  "check": {
+    "answer": "61",
+    "options": [
+      "40",
+      "60",
+      "61",
+      "90"
+    ]
+  }
+}

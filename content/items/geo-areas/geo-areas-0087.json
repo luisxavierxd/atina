@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un herrero en San Luis Potosí fabrica una reja circular e inscribe en ella un soporte con forma de triángulo rectángulo, de modo que los tres vértices del triángulo quedan sobre la circunferencia exterior. Si los catetos del triángulo miden $10\\text{ cm}$ y $24\\text{ cm}$, y el área del círculo encerrado por la reja se expresa como $k\\pi\\text{ cm}^2$, ¿cuál es el valor de $k$?",
+  "answer": "169",
+  "accept": [],
+  "solution": "1. Calculamos la hipotenusa $c$ del triángulo rectángulo mediante el teorema de Pitágoras:\n$$c = \\sqrt{10^2 + 24^2} = \\sqrt{100 + 576} = \\sqrt{676} = 26\\text{ cm}$$\n\n2. Cuando un triángulo rectángulo está inscrito en una circunferencia, su hipotenusa coincide siempre con un diámetro de dicha circunferencia. Por lo tanto:\n$$d = 26\\text{ cm} \\implies r = \\frac{26}{2} = 13\\text{ cm}$$\n\n3. Calculamos el área del círculo:\n$$A = \\pi r^2 = \\pi (13^2) = 169\\pi\\text{ cm}^2$$\n\nAsí, el valor de $k$ es $169$.",
+  "hint": "Todo triángulo rectángulo inscrito en una circunferencia tiene su hipotenusa sobre un diámetro del círculo.",
+  "check": {
+    "answer": "169"
+  }
+}

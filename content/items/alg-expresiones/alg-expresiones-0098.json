@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $2n^2 + 7n - 15$?",
+  "options": [
+    "$(2n + 3)(n - 5)$",
+    "$(2n + 5)(n - 3)$",
+    "$(2n - 5)(n + 3)$",
+    "$(2n - 3)(n + 5)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: al desarrollar se obtiene $2n^2 - 7n - 15$, con el signo invertido en el término lineal.",
+    "Incorrecta: al desarrollar se obtiene $2n^2 - n - 15$, pues se intercambiaron $3$ y $5$ con signos invertidos.",
+    "Incorrecta: al desarrollar se obtiene $2n^2 + n - 15$, porque el $5$ debe multiplicar a $2n$ y no a $n$.",
+    "Correcta: $(2n - 3)(n + 5) = 2n^2 + 10n - 3n - 15 = 2n^2 + 7n - 15$."
+  ],
+  "solution": "Para factorizar $2n^2 + 7n - 15$, buscamos dos números cuyo producto sea $2 \\times (-15) = -30$ y cuya suma sea $7$. Esos números son $10$ y $-3$.\n\nReescribimos el término lineal y agrupamos:\n\n$$2n^2 + 10n - 3n - 15 = 2n(n + 5) - 3(n + 5) = (2n - 3)(n + 5)$$",
+  "hint": "Busca dos números que multiplicados den $2 \\times (-15) = -30$ y sumados den $7$ para descomponer el término $7n$.",
+  "check": {
+    "answer": "(2*n - 3)*(n + 5)",
+    "options": [
+      "(2*n + 3)*(n - 5)",
+      "(2*n + 5)*(n - 3)",
+      "(2*n - 5)*(n + 3)",
+      "(2*n - 3)*(n + 5)"
+    ]
+  }
+}

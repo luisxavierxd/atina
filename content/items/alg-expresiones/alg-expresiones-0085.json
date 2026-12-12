@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de mosaicos en Monterrey se fabrica una loseta cuadrada de lado $(3x + 2)\\text{ cm}$ y en su centro se incrusta un cuadrado decorativo de lado $(3x - 2)\\text{ cm}$, donde $x > 1$. Si el área de la región que rodea al cuadrado central se expresa como $kx\\text{ cm}^2$, ¿cuál es el valor de $k$?",
+  "answer": "24",
+  "accept": [],
+  "solution": "El área de la región que rodea al cuadrado central es la diferencia entre el área de la loseta y el área del cuadrado central:\n$$A = (3x + 2)^2 - (3x - 2)^2$$\nDesarrollando ambos binomios al cuadrado:\n$$A = (9x^2 + 12x + 4) - (9x^2 - 12x + 4)$$\n$$A = 9x^2 + 12x + 4 - 9x^2 + 12x - 4 = 24x$$\n(También puede obtenerse por diferencia de cuadrados: $[(3x+2)+(3x-2)][(3x+2)-(3x-2)] = (6x)(4) = 24x$.)\nPor lo tanto, $k = 24$.",
+  "hint": "Resta el área del cuadrado interior al área del cuadrado exterior y cuida el cambio de signos al eliminar los paréntesis, o aplica la diferencia de cuadrados.",
+  "check": {
+    "answer": "24"
+  }
+}

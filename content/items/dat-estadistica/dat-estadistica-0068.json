@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un centro de acopio en Saltillo se pesaron $8$ pacas de cartón y se obtuvo una media de $25\\text{ kg}$ por paca. Al revisar la bitácora, se detectó que una paca de $32\\text{ kg}$ se había registrado por error como $16\\text{ kg}$. ¿Cuál es la media real, en kilogramos, de las $8$ pacas?",
+  "options": [
+    "$23$",
+    "$27$",
+    "$29$",
+    "$41$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al restar la corrección en lugar de sumarla ($25 - \\frac{16}{8} = 23$).",
+    "Correcta. Al corregir el dato de $16$ a $32$, la suma total aumenta en $32 - 16 = 16\\text{ kg}$, por lo que la media sube $\\frac{16}{8} = 2\\text{ kg}$, pasando de $25$ a $27\\text{ kg}$.",
+    "Incorrecta. Resulta de sumar el peso real ($32$) al total inicial ($200$) sin restar el peso erróneo ($16$), obteniendo $\\frac{232}{8} = 29$.",
+    "Incorrecta. Resulta de sumar la diferencia ($32 - 16 = 16$) directamente a la media sin dividirla entre las $8$ pacas ($25 + 16 = 41$)."
+  ],
+  "solution": "1. Con la media incorrecta de $25\\text{ kg}$ para $8$ pacas, el peso total registrado fue:\n$$8 \\times 25 = 200\\text{ kg}$$\n\n2. Sustituimos el valor erróneo ($16\\text{ kg}$) por el valor real ($32\\text{ kg}$):\n$$\\text{Total real} = 200 - 16 + 32 = 216\\text{ kg}$$\n\n3. Dividimos entre las $8$ pacas:\n$$\\text{Media real} = \\frac{216}{8} = 27\\text{ kg}$$\n\nTambién puede verse directamente: el peso total aumenta $16\\text{ kg}$, así que el promedio aumenta $\\frac{16}{8} = 2\\text{ kg}$, resultando en **$27$**.",
+  "hint": "Calcula cuánto cambia la suma total de los pesos al corregir el dato y reparte ese cambio entre las $8$ pacas.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "23",
+      "27",
+      "29",
+      "41"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una tarjeta rectangular de cartulina $ABCD$ mide $8\\text{ cm}$ de alto ($AB = 8\\text{ cm}$) y $12\\text{ cm}$ de base ($BC = 12\\text{ cm}$). Se dobla la tarjeta a lo largo de una línea recta de modo que el vértice $C$ coincide exactamente con el vértice opuesto $A$. Si el doblez corta al lado $BC$ en el punto $E$, ¿cuánto mide el segmento $CE$?",
+  "options": [
+    "$\\frac{10}{3}\\text{ cm}$",
+    "$6\\text{ cm}$",
+    "$\\frac{26}{3}\\text{ cm}$",
+    "$10\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde a la longitud del segmento $BE$ ($12 - \\frac{26}{3} = \\frac{10}{3}$) en lugar de $CE$, o a restar $12^2 - 8^2$ en vez de sumar los cuadrados.",
+    "Incorrecta: supone erróneamente que el doblez corta al lado $BC$ justo en su punto medio ($\\frac{12}{2} = 6$).",
+    "Correcta: al doblar $C$ sobre $A$, por simetría $AE = CE = x$ y $BE = 12 - x$; aplicando el teorema de Pitágoras en $\\triangle ABE$ se obtiene $8^2 + (12 - x)^2 = x^2$, de donde $24x = 208$ y $x = \\frac{26}{3}\\text{ cm}$.",
+    "Incorrecta: asume que $E$ es el punto medio de $BC$ ($BE = 6$) y calcula la hipotenusa $\\sqrt{8^2 + 6^2} = 10$."
+  ],
+  "solution": "1. Sea $x$ la longitud del segmento $CE$. Al doblar la tarjeta para que el vértice $C$ coincida con $A$, el punto $E$ permanece fijo sobre el doblez, por lo que los segmentos $CE$ y $AE$ coinciden en longitud:\n$$AE = CE = x$$\n\n2. Como $E$ está sobre el lado $BC$ de longitud $12\\text{ cm}$, el segmento restante mide:\n$$BE = 12 - x$$\n\n3. El triángulo $ABE$ es rectángulo en $B$, con catetos $AB = 8$ y $BE = 12 - x$, e hipotenusa $AE = x$. Aplicamos el teorema de Pitágoras:\n$$8^2 + (12 - x)^2 = x^2$$\n$$64 + 144 - 24x + x^2 = x^2$$\n$$208 = 24x$$\n$$x = \\frac{208}{24} = \\frac{26}{3}\\text{ cm}$$",
+  "hint": "Como el vértice $C$ se dobla exactamente sobre $A$, el segmento $CE$ y el segmento $AE$ tienen la misma longitud; usa eso en el triángulo rectángulo $ABE$.",
+  "check": {
+    "answer": "Rational(26,3)",
+    "options": [
+      "Rational(10,3)",
+      "6",
+      "Rational(26,3)",
+      "10"
+    ]
+  }
+}

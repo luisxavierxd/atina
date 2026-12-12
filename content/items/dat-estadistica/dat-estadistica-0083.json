@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una escuela de música de Xalapa se registró el número de horas que ensayaron $7$ violinistas durante una semana:\n\n$$8,\\; 5,\\; 12,\\; 6,\\; 9,\\; 5,\\; 11$$\n\n¿Cuál es la mediana, en horas, de los tiempos de ensayo?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Para hallar la mediana, primero ordenamos los $7$ datos de menor a mayor:\n\n$$5,\\; 5,\\; 6,\\; 8,\\; 9,\\; 11,\\; 12$$\n\nComo hay $7$ datos (una cantidad impar), la mediana es el valor ubicado en la posición central:\n$$\\frac{7 + 1}{2} = 4$$\n\nEl cuarto dato de la lista ordenada es $8$, por lo que la mediana es $8$ horas.",
+  "hint": "Antes de buscar el dato central, ordena las siete cantidades de menor a mayor.",
+  "check": {
+    "answer": "8"
+  }
+}

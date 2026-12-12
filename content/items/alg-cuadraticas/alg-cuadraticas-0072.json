@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor positivo de $x$ que satisface la ecuación $4x^2 = 64$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se extrae la raíz cuadrada de $64$ ($8$) y luego se divide entre $4$, como si $\\sqrt{4x^2}$ fuera $4x$ en lugar de $2x$.",
+    "Correcta. Al dividir ambos lados entre $4$ resulta $x^2 = 16$, cuya solución positiva es $x = \\sqrt{16} = 4$.",
+    "Se obtiene $x^2 = 16$ pero se divide entre $2$ en lugar de extraer la raíz cuadrada, o solo se calcula $\\sqrt{64} = 8$ omitiendo el coeficiente $4$.",
+    "Se divide $64$ entre $4$ para obtener $x^2 = 16$, pero se olvida extraer la raíz cuadrada."
+  ],
+  "solution": "Primero dividimos ambos lados de la ecuación entre $4$:\n\n$$x^2 = \\frac{64}{4} = 16$$\n\nExtraemos la raíz cuadrada:\n\n$$x = \\pm\\sqrt{16} = \\pm 4$$\n\nComo se pide el valor positivo, la respuesta es $x = 4$.",
+  "hint": "Despeja primero $x^2$ dividiendo entre $4$ y después extrae la raíz cuadrada.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ]
+  }
+}

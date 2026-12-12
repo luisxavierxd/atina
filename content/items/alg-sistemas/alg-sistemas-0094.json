@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n$2x - y = 5$\n$x + 2y = 20$\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este error ocurre al multiplicar por $2$ solo el lado izquierdo de la primera ecuación y olvidar multiplicar el $5$, lo que lleva a $5x = 25$.",
+    "Correcta. Al multiplicar la primera ecuación por $2$ se obtiene $4x - 2y = 10$; sumándola a $x + 2y = 20$ resulta $5x = 30$, por lo que $x = 6$.",
+    "Incorrecta. Este es el valor de $y = 7$ en la solución del sistema, no el valor de $x$.",
+    "Incorrecta. Este resultado aparece al multiplicar por $2$ los términos $-y$ y $5$ de la primera ecuación, pero olvidar multiplicar $2x$, llegando a $3x = 30$."
+  ],
+  "solution": "Multiplicamos la primera ecuación por $2$ para igualar el coeficiente de $y$ con signo opuesto:\n\n$2(2x - y) = 2(5) \\implies 4x - 2y = 10$\n\nSumamos esta ecuación con la segunda ecuación del sistema:\n\n$(4x - 2y) + (x + 2y) = 10 + 20$\n\n$5x = 30$\n\nDividimos entre $5$:\n\n$x = 6$\n\nComprobación: si $x = 6$, entonces $y = 2(6) - 5 = 7$, y en la segunda ecuación $6 + 2(7) = 20$. Por lo tanto, $x = 6$.",
+  "hint": "Multiplica toda la primera ecuación por $2$ para poder eliminar $y$ al sumarla con la segunda.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "10"
+    ]
+  }
+}

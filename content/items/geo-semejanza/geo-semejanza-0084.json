@@ -1,0 +1,31 @@
+{
+  "id": "geo-semejanza-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para estimar la altura de la fachada vertical de una biblioteca, Elena coloca un espejo plano sobre la banqueta horizontal a $10\\text{ m}$ de la base de la fachada. Después se coloca de pie a $2\\text{ m}$ del espejo, alineada con la fachada y con el espejo entre ambas, y logra ver reflejado el borde superior de la fachada. Si los ojos de Elena están a $1.5\\text{ m}$ del suelo y el rayo de luz forma ángulos iguales con el suelo al llegar y reflejarse en el espejo, ¿cuántos metros mide de altura la fachada?",
+  "answer": "7.5",
+  "accept": [
+    "15/2",
+    "7.50",
+    "30/4",
+    "45/6",
+    "60/8"
+  ],
+  "solution": "A ambos lados del espejo se forman dos triángulos rectángulos: uno con la altura de los ojos de Elena ($1.5\\text{ m}$) y su distancia al espejo ($2\\text{ m}$), y otro con la altura $h$ de la fachada y su distancia al espejo ($10\\text{ m}$).\n\n1. Como ambos tienen un ángulo recto con el suelo y forman ángulos iguales en el espejo, son semejantes por el criterio AA.\n\n2. Planteamos la proporción entre lados correspondientes:\n$$\\frac{h}{1.5} = \\frac{10}{2}$$\n\n3. Resolvemos para $h$:\n$$\\frac{h}{1.5} = 5 \\implies h = 5 \\times 1.5 = 7.5$$\n\nLa fachada mide $7.5\\text{ m}$ de altura.",
+  "hint": "Identifica los dos triángulos rectángulos que se forman a cada lado del espejo y verifica por qué son semejantes.",
+  "check": {
+    "answer": "Rational(15,2)"
+  }
+}

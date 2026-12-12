@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una plaza cívica se construirá una fuente circular de $6\\text{ m}$ de diámetro y, a su alrededor, una franja circular de pasto de $2\\text{ m}$ de ancho uniforme. ¿Cuál será el área de la franja de pasto, en metros cuadrados?",
+  "options": [
+    "$4\\pi$",
+    "$7\\pi$",
+    "$16\\pi$",
+    "$28\\pi$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de elevar al cuadrado únicamente el ancho de la franja ($\\pi(2)^2 = 4\\pi$), confundiendo $\\pi(R^2 - r^2)$ con $\\pi(R - r)^2$.",
+    "Incorrecta. Proviene de dividir entre $2$ tanto el diámetro como el ancho de la franja ($r = 3\\text{ m}$ y $R = 3 + 1 = 4\\text{ m}$), obteniendo $\\pi(4^2 - 3^2) = 7\\pi$.",
+    "Correcta. El radio de la fuente es $r = \\frac{6}{2} = 3\\text{ m}$ y el radio exterior con la franja es $R = 3 + 2 = 5\\text{ m}$; al restar las áreas circulares se obtiene $\\pi(5^2 - 3^2) = 16\\pi\\text{ m}^2$.",
+    "Incorrecta. Surge de tomar el diámetro ($6\\text{ m}$) como si fuera el radio interior y sumarle $2\\text{ m}$ para el radio exterior ($\\pi(8^2 - 6^2) = 28\\pi$)."
+  ],
+  "solution": "1. El radio de la fuente circular es la mitad de su diámetro:\n   $$r = \\frac{6}{2} = 3\\text{ m}$$\n2. Al agregar la franja de $2\\text{ m}$ de ancho alrededor, el radio del círculo exterior es:\n   $$R = 3 + 2 = 5\\text{ m}$$\n3. El área de la franja de pasto es la diferencia entre el área del círculo exterior y el de la fuente:\n   $$A = \\pi R^2 - \\pi r^2 = \\pi(5^2 - 3^2) = \\pi(25 - 9) = 16\\pi\\text{ m}^2$$",
+  "hint": "Convierte primero el diámetro de la fuente a radio, luego suma el ancho de la franja para obtener el radio exterior y resta las dos áreas circulares.",
+  "check": {
+    "answer": "16*pi",
+    "options": [
+      "4*pi",
+      "7*pi",
+      "16*pi",
+      "28*pi"
+    ]
+  }
+}

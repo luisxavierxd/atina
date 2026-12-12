@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0086",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una escuela de natación en Mérida, la probabilidad de que un estudiante principiante apruebe su evaluación de flotación en el primer intento es $\\frac{3}{8}$. ¿Cuál es la probabilidad de que no la apruebe en el primer intento?",
+  "options": [
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{5}{8}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a la probabilidad de aprobar la evaluación, sin calcular el evento complementario.",
+    "Incorrecta: surge de un error al restar $8 - 3$ obteniendo $4$ en lugar de $5$ ($\\frac{4}{8} = \\frac{1}{2}$).",
+    "Incorrecta: resulta de formar la razón entre los casos favorables ($3$) y los no favorables ($5$) en vez de usar el total ($8$).",
+    "Correcta: la probabilidad del evento complementario es $1 - \\frac{3}{8} = \\frac{5}{8}$."
+  ],
+  "solution": "Aprobar y no aprobar en el primer intento son eventos complementarios, por lo que sus probabilidades suman $1$:\n$$P(\\text{no aprobar}) = 1 - P(\\text{aprobar}) = 1 - \\frac{3}{8} = \\frac{8}{8} - \\frac{3}{8} = \\frac{5}{8}$$",
+  "hint": "Recuerda que la suma de la probabilidad de un evento y la de su complemento siempre es igual a $1$.",
+  "check": {
+    "answer": "Rational(5,8)",
+    "options": [
+      "Rational(3,8)",
+      "Rational(1,2)",
+      "Rational(3,5)",
+      "Rational(5,8)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una florería se arman arreglos con rosas y girasoles a razón de $5:3$. Si en un pedido se utilizaron $24$ rosas más que girasoles, ¿cuántas flores se utilizaron en total en ese pedido?",
+  "options": [
+    "$36$",
+    "$60$",
+    "$96$",
+    "$192$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde únicamente a la cantidad de girasoles ($3 \\times 12 = 36$), no al total de flores.",
+    "Incorrecta: corresponde únicamente a la cantidad de rosas ($5 \\times 12 = 60$), no al total de flores.",
+    "Correcta: la diferencia en la razón es $5 - 3 = 2$ partes, equivalentes a $24$ flores; así cada parte vale $12$, y el total de $8$ partes es $8 \\times 12 = 96$ flores.",
+    "Incorrecta: proviene de multiplicar directamente $24$ por la suma de la razón ($5 + 3 = 8$) sin dividir primero entre $2$."
+  ],
+  "solution": "Representamos la cantidad de rosas como $5k$ y la de girasoles como $3k$. Como hay $24$ rosas más que girasoles:\n\n$$5k - 3k = 24 \\implies 2k = 24 \\implies k = 12$$\n\nEl total de flores en el pedido es la suma de ambas cantidades:\n\n$$5k + 3k = 8k = 8(12) = 96\\text{ flores}$$",
+  "hint": "Si las rosas son $5$ partes y los girasoles $3$ partes, ¿a cuántas partes equivalen las $24$ rosas de diferencia?",
+  "check": {
+    "answer": "96",
+    "options": [
+      "36",
+      "60",
+      "96",
+      "192"
+    ]
+  }
+}

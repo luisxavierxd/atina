@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un señalamiento vial de alto tiene forma de octágono regular. Si se coloca cinta reflejante a lo largo de todo su contorno y cada uno de sus lados mide $14\\text{ cm}$, ¿cuántos centímetros de cinta reflejante se requieren en total?",
+  "answer": "112",
+  "accept": [],
+  "solution": "Un octágono regular tiene $8$ lados de la misma longitud.\n\nPara hallar la cantidad total de cinta reflejante, calculamos su perímetro multiplicando el número de lados por la medida de cada lado:\n\n$$P = 8 \\times 14\\text{ cm} = 112\\text{ cm}$$\n\nPor lo tanto, se requieren $112$ centímetros de cinta reflejante.",
+  "hint": "Recuerda cuántos lados iguales tiene un octágono regular y suma la longitud de todos ellos.",
+  "check": {
+    "answer": "112"
+  }
+}

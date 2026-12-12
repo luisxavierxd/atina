@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un laboratorio de biotecnología en Nuevo León se cultivan dos cepas de bacterias al mismo tiempo. La cepa A inicia con $6.4 \\times 10^5$ bacterias y su población se duplica cada $6$ horas; la cepa B inicia con $2.5 \\times 10^3$ bacterias y su población se cuadruplica cada $4$ horas. ¿Después de cuántas horas tendrán ambas cepas exactamente la misma cantidad de bacterias?",
+  "answer": "24",
+  "accept": [],
+  "solution": "Sea $t$ el número de horas transcurridas. Expresamos la cantidad de bacterias de cada cepa en función de $t$:\n\n- Cepa A: $6.4 \\times 10^5 \\cdot 2^{\\frac{t}{6}}$\n- Cepa B: $2.5 \\times 10^3 \\cdot 4^{\\frac{t}{4}} = 2.5 \\times 10^3 \\cdot (2^2)^{\\frac{t}{4}} = 2.5 \\times 10^3 \\cdot 2^{\\frac{t}{2}}$\n\nIgualamos ambas expresiones:\n\n$$6.4 \\times 10^5 \\cdot 2^{\\frac{t}{6}} = 2.5 \\times 10^3 \\cdot 2^{\\frac{t}{2}}$$\n\nAgrupamos las potencias de $2$ de un lado y los coeficientes en notación científica del otro:\n\n$$\\frac{6.4 \\times 10^5}{2.5 \\times 10^3} = \\frac{2^{\\frac{t}{2}}}{2^{\\frac{t}{6}}}$$\n\nSimplificamos ambos lados:\n- Lado izquierdo: $\\frac{6.4}{2.5} \\times 10^2 = \\frac{640}{2.5} = \\frac{2560}{10} = 256 = 2^8$\n- Lado derecho: $2^{\\frac{t}{2} - \\frac{t}{6}} = 2^{\\frac{3t - t}{6}} = 2^{\\frac{t}{3}}$\n\nIgualamos los exponentes:\n\n$$\\frac{t}{3} = 8 \\implies t = 24$$\n\nLas dos cepas tendrán la misma cantidad de bacterias después de $24$ horas.",
+  "hint": "Escribe el crecimiento de ambas cepas como potencias de base $2$ en función del tiempo $t$, iguálalas y simplifica la división en notación científica.",
+  "check": {
+    "answer": "24"
+  }
+}

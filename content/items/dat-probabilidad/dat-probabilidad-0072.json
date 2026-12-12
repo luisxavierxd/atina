@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0072",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una encuesta aplicada a $40$ estudiantes de bachillerato en Mérida, cada estudiante eligió un solo taller artístico entre música, pintura, teatro y danza. Se sabe que $14$ eligieron música y $10$ eligieron pintura. Si al seleccionar un estudiante al azar la probabilidad de que haya elegido teatro es $\\frac{1}{4}$, ¿cuántos estudiantes eligieron danza?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Primero determinamos cuántos estudiantes eligieron teatro usando la probabilidad dada:\n\n$$\\text{Teatro} = 40 \\times \\frac{1}{4} = 10$$\n\nAhora sumamos los estudiantes de música, pintura y teatro:\n\n$$14 + 10 + 10 = 34$$\n\nFinalmente, restamos del total para obtener los que eligieron danza:\n\n$$\\text{Danza} = 40 - 34 = 6$$",
+  "hint": "Usa la probabilidad $\\frac{1}{4}$ y el total de $40$ estudiantes para encontrar cuántos eligieron teatro; luego resta los tres talleres conocidos al total.",
+  "check": {
+    "answer": "6"
+  }
+}

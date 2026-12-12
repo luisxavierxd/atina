@@ -1,0 +1,28 @@
+{
+  "id": "geo-triangulos-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un terreno plano en Guanajuato se diseña un jardín con forma de triángulo rectángulo cuyos catetos miden $9\\text{ m}$ y $12\\text{ m}$. Se construye un andador recto desde el vértice del ángulo recto de manera perpendicular a la hipotenusa. ¿Cuántos metros mide este andador?",
+  "answer": "7.2",
+  "accept": [
+    "36/5",
+    "7.20"
+  ],
+  "solution": "Primero calculamos la hipotenusa $c$ del triángulo rectángulo usando el teorema de Pitágoras:\n\n$$c = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15\\text{ m}$$\n\nEl andador perpendicular a la hipotenusa corresponde a la altura $h$ relativa a la hipotenusa. Calculamos el área del triángulo de dos formas distintas:\n\n1. Usando los dos catetos:\n$$\\text{Área} = \\frac{9 \\cdot 12}{2} = 54\\text{ m}^2$$\n\n2. Usando la hipotenusa como base y el andador como altura:\n$$\\text{Área} = \\frac{15 \\cdot h}{2}$$\n\nIgualamos ambas expresiones:\n\n$$\\frac{15h}{2} = 54 \\implies 15h = 108 \\implies h = \\frac{108}{15} = \\frac{36}{5} = 7.2$$\n\nEl andador mide $7.2\\text{ m}$.",
+  "hint": "Primero calcula la longitud de la hipotenusa con el teorema de Pitágoras y después expresa el área del triángulo de dos maneras distintas.",
+  "check": {
+    "answer": "Rational(36, 5)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la ordenada al origen de la gráfica de la función cuadrática $f(x) = (x - 3)^2 + 2$?",
+  "options": [
+    "$-7$",
+    "$-1$",
+    "$2$",
+    "$11$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Proviene de calcular $-3^2 + 2 = -9 + 2 = -7$, aplicando mal el signo negativo al elevar al cuadrado.",
+    "Incorrecta. Se obtiene al omitir el exponente al cuadrado y calcular $(0 - 3) + 2 = -1$.",
+    "Incorrecta. El número $2$ es la coordenada $y$ del vértice de la parábola, no la ordenada al origen.",
+    "Correcta. La ordenada al origen es $f(0) = (0 - 3)^2 + 2 = (-3)^2 + 2 = 9 + 2 = 11$."
+  ],
+  "solution": "La ordenada al origen corresponde al valor de la función cuando $x = 0$:\n\n$$f(0) = (0 - 3)^2 + 2 = (-3)^2 + 2 = 9 + 2 = 11$$\n\nAsí, la gráfica corta al eje $y$ en $(0, 11)$ y la ordenada al origen es $11$.",
+  "hint": "Para hallar la ordenada al origen de cualquier función, evalúa la expresión en $x = 0$.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "-7",
+      "-1",
+      "2",
+      "11"
+    ]
+  }
+}

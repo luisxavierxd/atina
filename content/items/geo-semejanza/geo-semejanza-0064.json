@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una playa de Veracruz, un niño vuela un papalote con $24\\text{ m}$ de hilo completamente tenso que forma un ángulo de $30^\\circ$ con la horizontal. Si la mano con la que sostiene el hilo está a $1\\text{ m}$ del suelo, ¿a qué altura sobre el suelo se encuentra el papalote?",
+  "options": [
+    "$12\\text{ m}$",
+    "$13\\text{ m}$",
+    "$25\\text{ m}$",
+    "$49\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: calcula la altura vertical sobre la mano ($24\\sin 30^\\circ = 12\\text{ m}$), pero olvida sumar el metro de altura al que está la mano respecto al suelo.",
+    "Correcta: el desnivel vertical es $24\\sin 30^\\circ = 24 \\cdot \\frac{1}{2} = 12\\text{ m}$, y al sumar $1\\text{ m}$ de la mano se obtiene $13\\text{ m}$.",
+    "Incorrecta: suma la longitud del hilo y la altura de la mano ($24 + 1 = 25$) sin proyectar verticalmente con $\\sin 30^\\circ$.",
+    "Incorrecta: divide $24$ entre $\\sin 30^\\circ = \\frac{1}{2}$ en vez de multiplicar, obteniendo $48 + 1 = 49\\text{ m}$."
+  ],
+  "solution": "El hilo tenso de $24\\text{ m}$ es la hipotenusa de un triángulo rectángulo con ángulo agudo de $30^\\circ$. La altura $h$ del papalote por encima de la mano del niño es el cateto opuesto:\n$$h = 24\\sin 30^\\circ = 24 \\times \\frac{1}{2} = 12\\text{ m}$$\n\nComo la mano se encuentra a $1\\text{ m}$ del suelo, la altura total sobre el suelo es:\n$$H = 12 + 1 = 13\\text{ m}$$",
+  "hint": "Usa $\\sin 30^\\circ = \\frac{1}{2}$ para hallar cuánto sube el papalote respecto a la mano del niño y no olvides sumar la altura inicial.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "12",
+      "13",
+      "25",
+      "49"
+    ]
+  }
+}

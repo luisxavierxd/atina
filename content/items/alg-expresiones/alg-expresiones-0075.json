@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la factorización completa de la expresión $3z^2 - 27$?",
+  "options": [
+    "$3(z - 3)^2$",
+    "$3(z - 9)(z + 9)$",
+    "$3(z - 3)(z + 3)$",
+    "$(3z - 9)(3z + 9)$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error: se confundió la diferencia de cuadrados $z^2 - 9$ con un trinomio cuadrado perfecto $(z - 3)^2$.",
+    "Error: después de extraer el factor común $3$, se usó $9$ en lugar de $\\sqrt{9} = 3$ al factorizar $z^2 - 9$.",
+    "Correcta: primero se extrae el factor común $3$ para obtener $3(z^2 - 9)$ y luego se factoriza la diferencia de cuadrados como $3(z - 3)(z + 3)$.",
+    "Error: se repartió el factor $3$ dentro de ambos paréntesis, lo que equivale a $9z^2 - 81$."
+  ],
+  "solution": "1. Extraemos el factor común $3$ de ambos términos:\n\n$$3z^2 - 27 = 3(z^2 - 9)$$\n\n2. Reconocemos que $z^2 - 9 = z^2 - 3^2$ es una diferencia de cuadrados y la factorizamos:\n\n$$3(z^2 - 9) = 3(z - 3)(z + 3)$$",
+  "hint": "Primero extrae el factor común numérico; la expresión que quede dentro del paréntesis es una diferencia de cuadrados.",
+  "check": {
+    "answer": "3*(z - 3)*(z + 3)",
+    "options": [
+      "3*(z - 3)**2",
+      "3*(z - 9)*(z + 9)",
+      "3*(z - 3)*(z + 3)",
+      "(3*z - 9)*(3*z + 9)"
+    ]
+  }
+}

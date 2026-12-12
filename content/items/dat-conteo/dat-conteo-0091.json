@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una clínica comunitaria de Morelia trabajan $5$ médicos y $6$ enfermeras. Para una campaña de salud se formará un equipo de $2$ médicos y $2$ enfermeras, sin cargos distintos. ¿Cuántos equipos diferentes se pueden integrar?",
+  "options": [
+    "$25$",
+    "$120$",
+    "$150$",
+    "$600$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al sumar las combinaciones de cada grupo ($\\binom{5}{2} + \\binom{6}{2} = 10 + 15 = 25$) en lugar de multiplicarlas.",
+    "Incorrecta: se obtiene al calcular $5 \\times 2 = 10$ y $6 \\times 2 = 12$ y multiplicarlos ($10 \\times 12 = 120$), confundiendo $\\binom{n}{k}$ con el producto $n \\times k$.",
+    "Correcta: los médicos se eligen de $\\binom{5}{2} = 10$ maneras y las enfermeras de $\\binom{6}{2} = 15$ maneras; por el principio multiplicativo, hay $10 \\times 15 = 150$ equipos.",
+    "Incorrecta: corresponde a usar permutaciones en lugar de combinaciones ($5 \\times 4 \\times 6 \\times 5 = 600$), como si el orden dentro de cada grupo importara."
+  ],
+  "solution": "Como no hay cargos distintos, el orden dentro de cada grupo no importa:\n\n1. Formas de elegir $2$ médicos de entre $5$:\n$$\\binom{5}{2} = \\frac{5 \\times 4}{2} = 10$$\n2. Formas de elegir $2$ enfermeras de entre $6$:\n$$\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$$\n\nCada pareja de médicos se puede combinar con cualquier pareja de enfermeras, así que por el principio multiplicativo:\n$$10 \\times 15 = 150$$",
+  "hint": "Calcula primero de cuántas maneras puedes elegir a los $2$ médicos y luego a las $2$ enfermeras, recordando que el orden no importa.",
+  "check": {
+    "answer": "150",
+    "options": [
+      "25",
+      "120",
+      "150",
+      "600"
+    ]
+  }
+}

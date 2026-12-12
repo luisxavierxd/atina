@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano del mapa de una zona arqueológica en Chiapas, donde cada unidad equivale a $1\\text{ km}$, un mirador se ubica en $A(5, -2)$ y una cascada en $B(k, 10)$, con $k > 5$. Si la distancia en línea recta entre el mirador y la cascada es de $15\\text{ km}$, ¿cuál es el valor de $k$?",
+  "answer": "14",
+  "accept": [],
+  "solution": "Aplicamos la fórmula de la distancia entre $A(5, -2)$ y $B(k, 10)$:\n\n$$\\sqrt{(k - 5)^2 + (10 - (-2))^2} = 15$$\n\nElevamos al cuadrado ambos lados y simplificamos:\n\n$$(k - 5)^2 + 12^2 = 225$$\n$$(k - 5)^2 + 144 = 225$$\n$$(k - 5)^2 = 81$$\n\nExtraemos raíz cuadrada:\n\n$$k - 5 = 9 \\quad \\text{o} \\quad k - 5 = -9$$\n$$k = 14 \\quad \\text{o} \\quad k = -4$$\n\nComo se indica que $k > 5$, el valor buscado es $k = 14$.",
+  "hint": "Plantea la ecuación de la distancia al cuadrado entre $A$ y $B$, cuida el signo en $10 - (-2)$ y elige la solución que cumple $k > 5$.",
+  "check": {
+    "answer": "14"
+  }
+}

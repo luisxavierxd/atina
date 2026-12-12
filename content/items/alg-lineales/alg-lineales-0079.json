@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es la suma de todos los números enteros $x$ que satisfacen la doble desigualdad $-4 < \\frac{2 - 3x}{2} \\le 4$?",
+  "options": [
+    "$-3$",
+    "$3$",
+    "$5$",
+    "$6$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de cambiar erróneamente $-3x$ por $+3x$ (o no invertir las desigualdades), resolviendo $-10 < 3x \\le 6 \\implies -\\frac{10}{3} < x \\le 2$, cuyos enteros suman $-3$.",
+    "Correcta: al despejar se obtiene $-2 \\le x < \\frac{10}{3}$; los enteros en ese intervalo son $-2, -1, 0, 1, 2$ y $3$, cuya suma es $3$.",
+    "Se obtiene al excluir erróneamente el extremo $x = -2$ tratando $\\le$ como desigualdad estricta ($-1 + 0 + 1 + 2 + 3 = 5$).",
+    "Proviene de sumar únicamente los enteros positivos ($1 + 2 + 3 = 6$) e ignorar los enteros negativos que cumplen la desigualdad."
+  ],
+  "solution": "Multiplicamos las tres partes de la doble desigualdad por $2$:\n\n$$-8 < 2 - 3x \\le 8$$\n\nRestamos $2$ en las tres partes:\n\n$$-10 < -3x \\le 6$$\n\nDividimos entre $-3$ e invertimos ambos signos de desigualdad:\n\n$$\\frac{10}{3} > x \\ge -2$$\n\nReescribiendo de menor a mayor:\n\n$$-2 \\le x < 3.\\overline{3}$$\n\nLos números enteros que cumplen esta condición son $-2, -1, 0, 1, 2$ y $3$. Su suma es:\n\n$$(-2) + (-1) + 0 + 1 + 2 + 3 = 3$$",
+  "hint": "Aplica las mismas operaciones a las tres partes de la doble desigualdad y recuerda invertir ambos signos al dividir entre $-3$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-3",
+      "3",
+      "5",
+      "6"
+    ]
+  }
+}

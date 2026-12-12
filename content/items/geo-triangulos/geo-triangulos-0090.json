@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un rectángulo $ABCD$ (con los vértices nombrados en orden consecutivo alrededor de su perímetro), se ubica un punto $P$ en su interior tal que $PA = 5\\text{ cm}$, $PB = 10\\text{ cm}$ y $PC = 14\\text{ cm}$. ¿Cuántos centímetros mide el segmento $PD$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Por el punto $P$ trazamos dos rectas paralelas a los lados del rectángulo $ABCD$. Sean $x_1$ y $x_2$ las distancias perpendiculares de $P$ a los lados $AD$ y $BC$, respectivamente, y sean $y_1$ y $y_2$ las distancias perpendiculares de $P$ a los lados $AB$ y $CD$, respectivamente.\n\nCon estas paralelas se forman cuatro triángulos rectángulos cuyas hipotenusas son $PA$, $PB$, $PC$ y $PD$. Aplicando el teorema de Pitágoras en cada uno:\n\n$$PA^2 = x_1^2 + y_1^2$$\n$$PB^2 = x_2^2 + y_1^2$$\n$$PC^2 = x_2^2 + y_2^2$$\n$$PD^2 = x_1^2 + y_2^2$$\n\nAl sumar la primera ecuación con la tercera y la segunda con la cuarta, obtenemos la misma suma de cuadrados:\n\n$$PA^2 + PC^2 = x_1^2 + y_1^2 + x_2^2 + y_2^2 = PB^2 + PD^2$$\n\nSustituimos los valores conocidos:\n\n$$5^2 + 14^2 = 10^2 + PD^2$$\n\n$$25 + 196 = 100 + PD^2$$\n\n$$PD^2 = 221 - 100 = 121$$\n\n$$PD = \\sqrt{121} = 11$$\n\nEl segmento $PD$ mide $11\\text{ cm}$.",
+  "hint": "Traza por el punto $P$ dos segmentos paralelos a los lados del rectángulo para formar cuatro triángulos rectángulos y relaciona los cuadrados de las cuatro distancias con el teorema de Pitágoras.",
+  "check": {
+    "answer": "11"
+  }
+}

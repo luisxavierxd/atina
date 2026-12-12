@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, la parábola que corresponde a la gráfica de la función cuadrática $g(x) = 2x^2 - 12x + k$ tiene su vértice sobre la recta que pasa por los puntos $(0, 17)$ y $(4, 9)$. ¿Cuál es el valor de $k$?",
+  "answer": "29",
+  "accept": [],
+  "solution": "1. Determinamos la ecuación de la recta que pasa por $(0, 17)$ y $(4, 9)$:\n\n$$m = \\frac{9 - 17}{4 - 0} = \\frac{-8}{4} = -2$$\n\nComo la recta corta al eje $y$ en $(0, 17)$, su ecuación es $y = -2x + 17$.\n\n2. Hallamos la abscisa del vértice de la parábola $g(x) = 2x^2 - 12x + k$:\n\n$$x_v = -\\frac{-12}{2(2)} = \\frac{12}{4} = 3$$\n\n3. Como el vértice está sobre la recta, su ordenada se obtiene evaluando la recta en $x = 3$:\n\n$$y_v = -2(3) + 17 = -6 + 17 = 11$$\n\n4. Dado que el vértice $(3, 11)$ pertenece a la gráfica de $g$, se cumple que $g(3) = 11$:\n\n$$2(3)^2 - 12(3) + k = 11$$\n$$18 - 36 + k = 11$$\n$$k - 18 = 11 \\implies k = 29$$",
+  "hint": "Obtén primero la ecuación de la recta a partir de los dos puntos y la coordenada $x$ del vértice de la parábola; usa ambos resultados para hallar la coordenada $y$ del vértice y despejar $k$.",
+  "check": {
+    "answer": "29"
+  }
+}

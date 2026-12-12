@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un tambo cilíndrico para almacenar jugo en una cooperativa mide $8\\text{ dm}$ de diámetro interior y $10\\text{ dm}$ de altura interior. Si se llena únicamente hasta las $\\frac{3}{4}$ partes de su capacidad, ¿cuál es el volumen de jugo que contiene, en $\\text{dm}^3$?",
+  "options": [
+    "$40\\pi$",
+    "$120\\pi$",
+    "$160\\pi$",
+    "$480\\pi$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de calcular la cuarta parte que queda vacía ($\\frac{1}{4}$ de $160\\pi$) en lugar de las $\\frac{3}{4}$ partes llenas.",
+    "Correcta: el radio mide $\\frac{8}{2} = 4\\text{ dm}$, el volumen total es $\\pi(4^2)(10) = 160\\pi\\text{ dm}^3$ y las $\\frac{3}{4}$ partes equivalen a $\\frac{3}{4}(160\\pi) = 120\\pi\\text{ dm}^3$.",
+    "Resulta de calcular la capacidad total del tambo ($160\\pi$) y omitir el factor $\\frac{3}{4}$.",
+    "Resulta del error de sustituir el diámetro ($8$) en lugar del radio ($4$) en la fórmula del volumen: $\\frac{3}{4}\\pi(8^2)(10) = 480\\pi$."
+  ],
+  "solution": "1. Obtenemos el radio interior a partir del diámetro:\n\n$$r = \\frac{8}{2} = 4\\text{ dm}$$\n\n2. Calculamos el volumen total del cilindro con $V = \\pi r^2 h$:\n\n$$V_{\\text{total}} = \\pi (4^2)(10) = 160\\pi\\text{ dm}^3$$\n\n3. Multiplicamos por $\\frac{3}{4}$ para hallar el volumen de jugo:\n\n$$V_{\\text{jugo}} = \\frac{3}{4}(160\\pi) = 3(40\\pi) = 120\\pi\\text{ dm}^3$$",
+  "hint": "Recuerda que la fórmula del volumen del cilindro usa el radio (la mitad del diámetro) y que el tambo no está completamente lleno.",
+  "check": {
+    "answer": "120*pi",
+    "options": [
+      "40*pi",
+      "120*pi",
+      "160*pi",
+      "480*pi"
+    ]
+  }
+}

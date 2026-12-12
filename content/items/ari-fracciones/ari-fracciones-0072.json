@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el resultado simplificado de la operación $\\frac{5}{6} \\times \\frac{3}{10}$?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{9}{25}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{25}{9}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: se multiplican numeradores entre sí y denominadores entre sí, obteniendo $\\frac{5\\times 3}{6\\times 10}=\\frac{15}{60}$, que al simplificar entre $15$ da $\\frac{1}{4}$.",
+    "Incorrecta: proviene de multiplicar cruzado en sentido inverso ($\\frac{6\\times 3}{5\\times 10}=\\frac{18}{50}=\\frac{9}{25}$).",
+    "Incorrecta: resulta de sumar numeradores y denominadores en lugar de multiplicarlos ($\\frac{5+3}{6+10}=\\frac{8}{16}=\\frac{1}{2}$).",
+    "Incorrecta: corresponde a dividir en lugar de multiplicar ($\\frac{5}{6}\\div\\frac{3}{10}=\\frac{50}{18}=\\frac{25}{9}$)."
+  ],
+  "solution": "Para multiplicar fracciones, se multiplican los numeradores entre sí y los denominadores entre sí:\n$$\\frac{5}{6} \\times \\frac{3}{10} = \\frac{5 \\times 3}{6 \\times 10} = \\frac{15}{60}$$\n\nDividiendo numerador y denominador entre $15$:\n$$\\frac{15}{60} = \\frac{1}{4}$$",
+  "hint": "Multiplica numerador por numerador y denominador por denominador, y luego simplifica la fracción.",
+  "check": {
+    "answer": "Rational(1,4)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(9,25)",
+      "Rational(1,2)",
+      "Rational(25,9)"
+    ]
+  }
+}

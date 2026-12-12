@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al simplificar la expresión $\\frac{(2a^3)^2 \\cdot 5a^2}{4a^5}$ para $a \\neq 0$, se obtiene un monomio de la forma $ka^m$. ¿Cuál es el valor de $k + m$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Primero elevamos al cuadrado el monomio entre paréntesis:\n$$(2a^3)^2 = 2^2 \\cdot (a^3)^2 = 4a^6$$\nSustituimos en el numerador y multiplicamos:\n$$\\frac{4a^6 \\cdot 5a^2}{4a^5} = \\frac{20a^{6+2}}{4a^5} = \\frac{20a^8}{4a^5}$$\nDividimos los coeficientes y restamos los exponentes:\n$$\\frac{20}{4}a^{8-5} = 5a^3$$\nEntonces $k = 5$ y $m = 3$, por lo que $k + m = 5 + 3 = 8$.",
+  "hint": "Recuerda que $(2a^3)^2$ afecta tanto al coeficiente $2$ como al exponente de $a$; después aplica las leyes de los exponentes para multiplicar y dividir.",
+  "check": {
+    "answer": "8"
+  }
+}

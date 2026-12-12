@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo rectángulo, uno de sus ángulos agudos $\\beta$ cumple que $\\cos \\beta = \\frac{8}{17}$. ¿Cuál es el valor de $\\tan \\beta$?",
+  "options": [
+    "$\\frac{8}{15}$",
+    "$\\frac{15}{17}$",
+    "$\\frac{15}{8}$",
+    "$\\frac{17}{8}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: invierte la definición de tangente al dividir el cateto adyacente entre el cateto opuesto ($\\frac{8}{15}$).",
+    "Incorrecta: corresponde al valor de $\\sin \\beta$ (cateto opuesto entre hipotenusa) en lugar de $\\tan \\beta$.",
+    "Correcta: si el cateto adyacente es $8$ y la hipotenusa es $17$, el cateto opuesto es $\\sqrt{17^2 - 8^2} = 15$, por lo que $\\tan \\beta = \\frac{15}{8}$.",
+    "Incorrecta: corresponde a dividir la hipotenusa entre el cateto adyacente ($\\sec \\beta$), en lugar del cateto opuesto entre el adyacente."
+  ],
+  "solution": "Dado que $\\cos \\beta = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}} = \\frac{8}{17}$, podemos considerar un triángulo rectángulo semejante con cateto adyacente $8$ e hipotenusa $17$.\n\nCalculamos el cateto opuesto $a$ mediante el teorema de Pitágoras:\n$$a = \\sqrt{17^2 - 8^2} = \\sqrt{289 - 64} = \\sqrt{225} = 15$$\n\nFinalmente, calculamos la tangente de $\\beta$:\n$$\\tan \\beta = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}} = \\frac{15}{8}$$",
+  "hint": "Representa el cateto adyacente como $8$ y la hipotenusa como $17$, y utiliza el teorema de Pitágoras para hallar el cateto opuesto.",
+  "check": {
+    "answer": "Rational(15,8)",
+    "options": [
+      "Rational(8,15)",
+      "Rational(15,17)",
+      "Rational(15,8)",
+      "Rational(17,8)"
+    ]
+  }
+}

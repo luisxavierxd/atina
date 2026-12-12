@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $15 - x = 22$?",
+  "options": [
+    "$-37$",
+    "$-7$",
+    "$7$",
+    "$37$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al sumar $22 + 15 = 37$ en vez de restar $15$ y luego cambiar el signo.",
+    "Correcta. Al restar $15$ en ambos lados queda $-x = 7$, por lo que $x = -7$.",
+    "Incorrecta. Se calculó $22 - 15 = 7$, pero se olvidó el signo negativo que acompaña a $x$.",
+    "Incorrecta. Resulta de sumar $22 + 15 = 37$ al pasar el $15$ con el signo equivocado."
+  ],
+  "solution": "Restamos $15$ en ambos lados de la ecuación:\n\n$$-x = 22 - 15$$\n\n$$-x = 7$$\n\nMultiplicamos ambos lados por $-1$:\n\n$$x = -7$$\n\nComprobación: $15 - (-7) = 15 + 7 = 22$.",
+  "hint": "Primero resta $15$ en ambos lados y presta atención al signo negativo que queda frente a $x$.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-37",
+      "-7",
+      "7",
+      "37"
+    ]
+  }
+}

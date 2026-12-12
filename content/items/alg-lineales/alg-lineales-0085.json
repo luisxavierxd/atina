@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "El largo de una cancha rectangular mide $12$ metros más que el doble de su ancho. Si el perímetro de la cancha es de $114$ metros, ¿cuántos metros mide su ancho?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Sea $a$ el ancho de la cancha en metros. Entonces el largo mide $2a + 12$ metros.\n\nEl perímetro de un rectángulo es $2(\\text{ancho} + \\text{largo})$, por lo que planteamos:\n\n$2(a + 2a + 12) = 114$\n\nDividimos ambos lados entre $2$:\n\n$3a + 12 = 57$\n\nRestamos $12$:\n\n$3a = 45$\n\nDividimos entre $3$:\n\n$a = 15$\n\nComprobación: si el ancho es $15$ m, el largo es $2(15) + 12 = 42$ m, y el perímetro es $2(15 + 42) = 114$ m.",
+  "hint": "Expresa el largo en términos del ancho $a$ y recuerda que el perímetro suma dos anchos y dos largos.",
+  "check": {
+    "answer": "15"
+  }
+}

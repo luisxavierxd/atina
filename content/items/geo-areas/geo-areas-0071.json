@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una loseta artesanal de barro con forma de pentágono regular tiene lados que miden $6\\text{ cm}$ cada uno. ¿Cuál es el perímetro de la loseta, en centímetros?",
+  "options": [
+    "$11$",
+    "$24$",
+    "$30$",
+    "$36$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de sumar el número de lados con la longitud de un lado ($5 + 6 = 11$) en lugar de multiplicar.",
+    "Incorrecta. Corresponde a multiplicar la medida del lado por $4$ ($4 \\times 6 = 24$), como si la figura tuviera cuatro lados en vez de cinco.",
+    "Correcta. Un pentágono regular tiene $5$ lados de igual longitud, por lo que su perímetro es $5 \\times 6 = 30\\text{ cm}$.",
+    "Incorrecta. Se obtiene al multiplicar $6 \\times 6 = 36$, ya sea por confundir un pentágono con un hexágono o por elevar el lado al cuadrado."
+  ],
+  "solution": "Un pentágono regular tiene $5$ lados iguales. Como cada lado mide $6\\text{ cm}$, su perímetro es:\n\n$$P = 5 \\times 6 = 30\\text{ cm}$$",
+  "hint": "Recuerda cuántos lados iguales tiene un pentágono regular y suma la longitud de todos ellos.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "11",
+      "24",
+      "30",
+      "36"
+    ]
+  }
+}

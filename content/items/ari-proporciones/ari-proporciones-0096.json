@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "A una función de teatro asistieron $70$ personas con credencial de estudiante, lo cual representó el $40\\%$ del total del público. ¿Cuántas personas asistieron en total a la función?",
+  "options": [
+    "$28$",
+    "$105$",
+    "$110$",
+    "$175$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a calcular el $40\\%$ de $70$ ($70 \\times 0.40 = 28$) en lugar de buscar el $100\\%$.",
+    "Incorrecta: representa únicamente el $60\\%$ restante del público ($175 - 70 = 105$), es decir, quienes no llevaron credencial de estudiante.",
+    "Incorrecta: se obtiene al sumar directamente $70 + 40 = 110$, confundiendo el porcentaje con un número de personas.",
+    "Correcta: si $70$ personas son el $40\\%$, entonces el $100\\%$ es $\\frac{70 \\times 100}{40} = 175$ personas."
+  ],
+  "solution": "Sea $T$ el total de asistentes. Sabemos que el $40\\%$ de $T$ es $70$:\n\n$$\\frac{40}{100}T = 70$$\n\nSimplificamos $\\frac{40}{100} = \\frac{2}{5}$ y despejamos $T$:\n\n$$T = \\frac{70 \\times 5}{2} = 35 \\times 5 = 175$$\n\nEn total asistieron $175$ personas.",
+  "hint": "Si $70$ personas corresponden al $40\\%$, calcula primero a cuántas personas equivale el $20\\%$ y luego multiplica por $5$.",
+  "check": {
+    "answer": "175",
+    "options": [
+      "28",
+      "105",
+      "110",
+      "175"
+    ]
+  }
+}

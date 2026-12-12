@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el resultado de $4.7 + 2.58$?",
+  "options": [
+    "$3.05$",
+    "$6.28$",
+    "$6.65$",
+    "$7.28$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este resultado aparece al alinear las cifras por la derecha y sumar $0.47 + 2.58 = 3.05$ en lugar de alinear los puntos decimales.",
+    "Incorrecta. Este error ocurre al olvidar llevar $1$ unidad a la parte entera cuando se suman las décimas $7 + 5 = 12$.",
+    "Incorrecta. Este resultado surge de sumar por separado los enteros ($4 + 2 = 6$) y las cifras decimales como si fueran enteros ($7 + 58 = 65$).",
+    "Correcta. Al escribir $4.7$ como $4.70$ y alinear los puntos decimales, se obtiene $4.70 + 2.58 = 7.28$."
+  ],
+  "solution": "Para sumar números decimales, alineamos los puntos decimales y completamos con un cero en las centésimas de $4.7$:\n\n$$4.70 + 2.58$$\n\n- Centésimas: $0 + 8 = 8$.\n- Décimas: $7 + 5 = 12$ (escribimos $2$ y llevamos $1$). \n- Unidades: $4 + 2 + 1 = 7$.\n\nPor lo tanto, el resultado es $7.28$.",
+  "hint": "Agrega un cero al final de $4.7$ para que ambos números tengan dos cifras decimales y recuerda llevar $1$ cuando una columna sume $10$ o más.",
+  "check": {
+    "answer": "Rational(182,25)",
+    "options": [
+      "Rational(61,20)",
+      "Rational(157,25)",
+      "Rational(133,20)",
+      "Rational(182,25)"
+    ]
+  }
+}

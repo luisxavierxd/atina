@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un número entero positivo $N$ es múltiplo de $20$ y tiene exactamente $15$ divisores positivos. ¿Cuál es el menor valor posible de $N$?",
+  "answer": "400",
+  "accept": [],
+  "solution": "Como $N$ es múltiplo de $20 = 2^2 \\times 5$, su factorización prima debe incluir al menos los primos $2$ y $5$, con exponentes $a \\ge 2$ y $b \\ge 1$:\n\n$$N = 2^a \\times 5^b \\times \\dots$$\n\nLa cantidad de divisores positivos de $N$ se obtiene multiplicando cada exponente aumentado en $1$:\n\n$$(a + 1)(b + 1) \\cdots = 15$$\n\nDado que $a + 1 \\ge 3$ y $b + 1 \\ge 2$, y la única forma de expresar $15$ como producto de al menos dos enteros mayores que $1$ es $3 \\times 5$, el número $N$ no puede tener ningún otro factor primo. Así, existen solo dos posibilidades:\n\n1. $a + 1 = 5$ y $b + 1 = 3 \\implies a = 4$ y $b = 2$. Esto da:\n$$N = 2^4 \\times 5^2 = 16 \\times 25 = 400$$\n\n2. $a + 1 = 3$ y $b + 1 = 5 \\implies a = 2$ y $b = 4$. Esto da:\n$$N = 2^2 \\times 5^4 = 4 \\times 625 = 2500$$\n\nAmbos números son múltiplos de $20$ y tienen $15$ divisores positivos. El menor valor posible de $N$ es $400$.",
+  "hint": "Factoriza $20 = 2^2 \\times 5$ y recuerda que si $N = p_1^{e_1} p_2^{e_2} \\cdots$, entonces el número de divisores positivos de $N$ es $(e_1 + 1)(e_2 + 1) \\cdots = 15$.",
+  "check": {
+    "answer": "400"
+  }
+}

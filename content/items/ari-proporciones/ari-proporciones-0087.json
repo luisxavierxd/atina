@@ -1,0 +1,30 @@
+{
+  "id": "ari-proporciones-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una panadería, para preparar una mezcla de granos se combinan avena, ajonjolí y linaza en razón de $5:3:2$, respectivamente, según su masa. Si se utilizan $450$ gramos de ajonjolí, ¿cuántos kilogramos pesará en total la mezcla?",
+  "answer": "1.5",
+  "accept": [
+    "3/2",
+    "1.50",
+    "6/4",
+    "9/6"
+  ],
+  "solution": "La mezcla se compone de $5 + 3 + 2 = 10$ partes iguales en total.\n\n1. El ajonjolí corresponde a $3$ partes y pesa $450\\text{ g}$, por lo que cada parte equivale a:\n$$\\frac{450}{3} = 150\\text{ g}$$\n\n2. La masa total de las $10$ partes es:\n$$10 \\times 150 = 1500\\text{ g}$$\n\n3. Convertimos gramos a kilogramos dividiendo entre $1000$:\n$$\\frac{1500}{1000} = 1.5\\text{ kg}$$\n\nLa mezcla pesará $1.5\\text{ kg}$ en total.",
+  "hint": "Identifica a cuántas partes de la razón corresponden los $450$ gramos de ajonjolí para encontrar el valor de una parte, suma todas las partes y convierte el total a kilogramos.",
+  "check": {
+    "answer": "Rational(3,2)"
+  }
+}

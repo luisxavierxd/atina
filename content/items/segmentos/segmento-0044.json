@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0044",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "segmentId": "segmento-0044",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué enunciado conviene eliminar porque se aleja del enfoque temático del párrafo e interrumpe su progresión?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. El enunciado (2) describe las condiciones materiales en que operan las radios comunitarias y prepara el contraste con el alcance mencionado en (3).",
+        "Incorrecta. El enunciado (4) expone la función informativa diaria de estas emisoras, idea que retoma directamente el enunciado (6).",
+        "Correcta. El enunciado (5) introduce un dato histórico sobre la radiodifusión comercial privada en zonas urbanas que desvía el tema de las radios comunitarias indígenas e interrumpe la conexión entre (4) y (6).",
+        "Incorrecta. El enunciado (6) aporta el papel de las emisoras en la preservación lingüística, indispensable para sostener la conclusión del enunciado (7)."
+      ],
+      "solution": "Eliminar el enunciado (5) restaura la unidad temática y la progresión del párrafo, ya que ese enunciado se desvía hacia el origen histórico de la radio comercial urbana y separa el contenido informativo cotidiano de (4) de su continuación lógica en (6).",
+      "hint": "Revisa cuál enunciado cambia el sujeto principal del párrafo y corta el enlace entre dos ideas consecutivas.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál opción integra los enunciados (2) y (3) en una sola oración que expresa con mayor precisión la relación lógica entre ambas ideas?",
+      "options": [
+        "(2) y (3): Estas estaciones operan con cabinas modestas y presupuestos anuales muy limitados, por lo que su señal llega a localidades serranas donde no entran los medios comerciales.",
+        "(2) y (3): Aunque operan con cabinas modestas y presupuestos anuales muy limitados, estas estaciones llevan su señal a localidades serranas donde no entran los medios comerciales.",
+        "(2) y (3): Si estas estaciones operaran con cabinas modestas y presupuestos limitados, su señal llegaría a localidades serranas donde no entran los medios comerciales.",
+        "(2) y (3): Estas estaciones operan con cabinas modestas y presupuestos anuales muy limitados, además de que los medios comerciales prefieren no cubrir las localidades serranas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El conector «por lo que» establece una relación de causa y efecto ilógica, pues contar con pocos recursos no provoca que la señal llegue a la sierra.",
+        "Correcta. El conector concesivo «Aunque» integra ambos enunciados de forma fluida, conserva toda la información y explicita el contraste entre los recursos limitados y el alcance geográfico.",
+        "Incorrecta. La estructura condicional «Si... operaran... llegaría» convierte un hecho real descrito en el borrador en una situación hipotética.",
+        "Incorrecta. Omite que la señal de las radios comunitarias sí llega a esas localidades e introduce una suposición ajena al texto sobre las preferencias de los medios comerciales."
+      ],
+      "solution": "La integración con «Aunque» une dos oraciones breves y yuxtapuestas en una sola oración compleja que explicita la relación concesiva entre operar con pocos recursos y cubrir zonas serranas sin presencia comercial.",
+      "hint": "Identifica si la relación entre tener pocos recursos y llegar a zonas aisladas es de causa, condición, adición o contraste.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "Si el autor busca sustituir la enumeración del enunciado (4) por una expresión más general que mantenga el sentido y la cohesión del párrafo, ¿qué reescritura es la más adecuada?",
+      "options": [
+        "(4): En sus transmisiones diarias se difunden exclusivamente avisos médicos y reportes sobre fenómenos meteorológicos.",
+        "(4): En sus transmisiones diarias se comentan toda clase de temas generales y contenidos de entretenimiento para el público.",
+        "(4): En sus transmisiones diarias se transmiten comunicados oficiales redactados por dependencias federales.",
+        "(4): En sus transmisiones diarias se difunden avisos de utilidad pública y asuntos relevantes para la organización comunitaria."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Reduce la enumeración solo a salud y clima, excluye los cortes de agua y las asambleas ejidales, e introduce una restricción («exclusivamente») ausente en el original.",
+        "Incorrecta. Resulta demasiado vaga y desvía el enfoque hacia el entretenimiento, debilitando el enlace con «Además de informar sobre la vida cotidiana» en el enunciado (6).",
+        "Incorrecta. Altera el sentido original al atribuir los avisos a dependencias federales, cuando el enunciado incluye asuntos propios de la vida local como las asambleas ejidales.",
+        "Correcta. Sintetiza con precisión todos los casos enumerados —salud, servicios, clima y asambleas— bajo categorías generales fieles al sentido y coherentes con el enunciado (6)."
+      ],
+      "solution": "Esta reescritura sustituye la lista de casos particulares por dos categorías abarcadoras («avisos de utilidad pública» y «asuntos relevantes para la organización comunitaria») que engloban todos los ejemplos originales sin restringir ni distorsionar el párrafo.",
+      "hint": "Verifica que la expresión general abarque los cuatro ejemplos del enunciado (4) —vacunación, agua, asambleas y lluvias— sin añadir datos ni volverse demasiado vaga.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "El enunciado (6) presenta una afirmación general que conviene respaldar con un ejemplo concreto. ¿Qué enunciado debe agregarse inmediatamente después de (6) para particularizar esa idea?",
+      "options": [
+        "Agregar después de (6): Por ejemplo, jóvenes locutores producen cápsulas con relatos de personas mayores, adivinanzas tradicionales y entrevistas bilingües sobre música local.",
+        "Agregar después de (6): Por esta razón, el mantenimiento de las lenguas originarias constituye una prioridad cultural muy importante en todo el continente americano.",
+        "Agregar después de (6): De hecho, instalar una antena comunitaria exige trámites técnicos, permisos de frecuencia y mantenimiento periódico del transmisor.",
+        "Agregar después de (6): Sin embargo, muchos adolescentes prefieren escuchar únicamente plataformas digitales en español y muestran poco interés en las estaciones locales."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. Aporta un caso concreto —jóvenes locutores que producen cápsulas, relatos y entrevistas bilingües— que ilustra directamente la afirmación de (6) y enlaza con la tradición oral mencionada en (7).",
+        "Incorrecta. En lugar de ofrecer un ejemplo específico, amplía el tema hacia una afirmación todavía más general sobre todo el continente.",
+        "Incorrecta. Aunque presenta detalles concretos, estos se refieren a aspectos técnicos de la antena y no ejemplifican cómo las nuevas generaciones practican su idioma materno.",
+        "Incorrecta. Contradice la idea defendida en (6) y rompe la coherencia con la conclusión positiva introducida por «Así» en el enunciado (7)."
+      ],
+      "solution": "La opción correcta particulariza la afirmación general de (6) mediante ejemplos concretos de participación juvenil en lengua materna, reforzando el vínculo temático con la tradición oral que cierra el párrafo en (7).",
+      "hint": "Busca una opción que aterrice la idea de (6) en prácticas concretas de las nuevas generaciones, sin volverse más general ni contradecir el cierre en (7).",
+      "operation": "particularización"
+    }
+  ]
+}

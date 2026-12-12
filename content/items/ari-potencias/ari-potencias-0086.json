@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un hospital de Mérida, un frasco contiene $8.4 \\times 10^{-3}$ litros de un reactivo líquido. Si cada prueba requiere exactamente $1.2 \\times 10^{-4}$ litros, ¿cuántas pruebas se pueden realizar con un frasco completo?",
+  "answer": "70",
+  "accept": [],
+  "solution": "Dividimos el volumen total del frasco entre el volumen que requiere cada prueba:\n\n$$\\frac{8.4 \\times 10^{-3}}{1.2 \\times 10^{-4}} = \\frac{8.4}{1.2} \\times 10^{-3 - (-4)}$$\n\nCalculamos cada parte:\n- $\\frac{8.4}{1.2} = \\frac{84}{12} = 7$\n- $10^{-3 - (-4)} = 10^{-3 + 4} = 10^1 = 10$\n\nPor lo tanto, el número de pruebas es $7 \\times 10 = 70$.",
+  "hint": "Divide los coeficientes por un lado y aplica la ley de cociente de potencias de $10$ por el otro, cuidando el signo al restar un exponente negativo.",
+  "check": {
+    "answer": "70"
+  }
+}

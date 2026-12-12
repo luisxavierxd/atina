@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una fotografía rectangular mide $8\\text{ cm}$ de largo y $5\\text{ cm}$ de ancho. ¿Cuál es el área de la fotografía, en $\\text{cm}^2$?",
+  "options": [
+    "$13$",
+    "$20$",
+    "$26$",
+    "$40$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Resulta del error de sumar el largo y el ancho ($8 + 5 = 13$) en lugar de multiplicarlos.",
+    "Resulta del error de dividir entre $2$, aplicando la fórmula del área de un triángulo ($\\frac{8 \\times 5}{2} = 20$).",
+    "Resulta de calcular el perímetro del rectángulo ($2(8 + 5) = 26$) en lugar de su área.",
+    "Correcta: el área de un rectángulo es el producto de su largo por su ancho, $8 \\times 5 = 40\\text{ cm}^2$."
+  ],
+  "solution": "El área de un rectángulo se obtiene multiplicando el largo por el ancho:\n\n$$A = 8\\text{ cm} \\times 5\\text{ cm} = 40\\text{ cm}^2$$\n\nPor lo tanto, el área de la fotografía es $40\\text{ cm}^2$.",
+  "hint": "Recuerda que el área de un rectángulo se calcula multiplicando la medida de su base por su altura.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "13",
+      "20",
+      "26",
+      "40"
+    ]
+  }
+}

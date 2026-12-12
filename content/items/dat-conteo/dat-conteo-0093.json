@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una preparatoria de Hermosillo se formará un comité escolar de $4$ integrantes elegidos entre $5$ estudiantes de primer año y $4$ de segundo año, sin cargos distintos. ¿Cuántos comités diferentes incluyen al menos a $1$ estudiante de segundo año?",
+  "options": [
+    "$40$",
+    "$121$",
+    "$126$",
+    "$224$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: cuenta únicamente los comités con exactamente $1$ estudiante de segundo año ($\\binom{4}{1}\\binom{5}{3} = 4 \\times 10 = 40$), omitiendo los casos con $2$, $3$ o $4$ estudiantes de segundo año.",
+    "Correcta: de los $\\binom{9}{4} = 126$ comités posibles en total, exactamente $\\binom{5}{4} = 5$ no tienen ningún estudiante de segundo año; por complemento, hay $126 - 5 = 121$ comités válidos.",
+    "Incorrecta: corresponde al total de comités de $4$ personas entre los $9$ estudiantes ($\\binom{9}{4} = 126$), sin excluir aquellos integrados solo por alumnos de primer año.",
+    "Incorrecta: se obtiene al elegir primero $1$ de los $4$ estudiantes de segundo año y luego $3$ de los $8$ restantes ($4 \\times \\binom{8}{3} = 224$), lo cual cuenta repetidos los comités que tienen $2$ o más estudiantes de segundo año."
+  ],
+  "solution": "En total hay $5 + 4 = 9$ estudiantes. La forma más rápida es usar conteo por complemento:\n\n1. Total de comités de $4$ personas sin restricciones:\n$$\\binom{9}{4} = \\frac{9 \\times 8 \\times 7 \\times 6}{4 \\times 3 \\times 2 \\times 1} = 9 \\times 2 \\times 7 = 126$$\n2. Comités que **no** cumplen la condición (ningún estudiante de segundo año, es decir, los $4$ son de primer año):\n$$\\binom{5}{4} = 5$$\n3. Restamos los casos no permitidos del total:\n$$126 - 5 = 121$$",
+  "hint": "En vez de sumar por separado los casos con $1$, $2$, $3$ y $4$ estudiantes de segundo año, calcula el total de comités posibles y resta los que no tienen a ninguno de segundo año.",
+  "check": {
+    "answer": "121",
+    "options": [
+      "40",
+      "121",
+      "126",
+      "224"
+    ]
+  }
+}

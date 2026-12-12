@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0089",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una reserva natural de Chiapas, dos senderos rectos parten de un mismo mirador formando un ángulo de $120^\\circ$ entre sí. Un sendero mide $8\\text{ km}$ hasta una cascada y el otro mide $7\\text{ km}$ hasta un embarcadero. ¿Cuántos kilómetros mide la distancia en línea recta entre la cascada y el embarcadero?",
+  "answer": "13",
+  "accept": [],
+  "solution": "Sea $M$ el mirador, $C$ la cascada ($MC = 8\\text{ km}$) y $E$ el embarcadero ($ME = 7\\text{ km}$), con $\\angle CME = 120^\\circ$.\n\nProlongamos el segmento $EM$ más allá de $M$ y trazamos desde $C$ una perpendicular $CD$ hacia esa prolongación. El ángulo suplementario en $M$ mide:\n\n$$\\angle CMD = 180^\\circ - 120^\\circ = 60^\\circ$$\n\nAsí, $\\triangle CDM$ es un triángulo rectángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$ con hipotenusa $MC = 8\\text{ km}$. Sus catetos miden:\n\n$$MD = \\frac{8}{2} = 4\\text{ km} \\quad \\text{y} \\quad CD = 4\\sqrt{3}\\text{ km}$$\n\nAhora consideramos el triángulo rectángulo $\\triangle CDE$, cuyos catetos miden $ED = EM + MD = 7 + 4 = 11\\text{ km}$ y $CD = 4\\sqrt{3}\\text{ km}$. Aplicando el teorema de Pitágoras:\n\n$$CE^2 = 11^2 + (4\\sqrt{3})^2 = 121 + 48 = 169$$\n\n$$CE = \\sqrt{169} = 13$$\n\nLa distancia en línea recta entre la cascada y el embarcadero es de $13\\text{ km}$.",
+  "hint": "Prolonga uno de los senderos más allá del mirador y traza una altura desde el extremo del otro para formar un triángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$ y luego aplicar el teorema de Pitágoras.",
+  "check": {
+    "answer": "13"
+  }
+}

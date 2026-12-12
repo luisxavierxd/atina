@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al desarrollar el producto $(z + 2)(z + 9)$, se obtiene la expresión $z^2 + bz + 18$. ¿Cuál es el valor de $b$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Desarrollamos el producto de dos binomios con término común multiplicando término a término:\n$$(z + 2)(z + 9) = z^2 + 9z + 2z + 18 = z^2 + 11z + 18$$\nAl comparar con $z^2 + bz + 18$, resulta $b = 11$.",
+  "hint": "En el producto $(z + p)(z + q)$, el coeficiente del término lineal es la suma $p + q$.",
+  "check": {
+    "answer": "11"
+  }
+}

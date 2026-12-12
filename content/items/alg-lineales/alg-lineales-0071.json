@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $x + 7 = 19$?",
+  "options": [
+    "$-12$",
+    "$11$",
+    "$12$",
+    "$26$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al restar en orden inverso ($7 - 19 = -12$).",
+    "Proviene de un error aritmético al calcular $19 - 7$.",
+    "Correcta: al restar $7$ en ambos lados de la ecuación se obtiene $x = 19 - 7 = 12$.",
+    "Se obtiene al sumar $7$ a $19$ en lugar de restarlo ($19 + 7 = 26$)."
+  ],
+  "solution": "Para despejar $x$, restamos $7$ en ambos lados de la ecuación:\n\n$$x + 7 - 7 = 19 - 7$$\n\n$$x = 12$$\n\nComprobación: $12 + 7 = 19$.",
+  "hint": "Aplica la operación inversa de la suma en ambos lados de la ecuación para dejar sola a $x$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "-12",
+      "11",
+      "12",
+      "26"
+    ]
+  }
+}

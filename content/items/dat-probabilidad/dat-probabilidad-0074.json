@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0074",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller textil en Aguascalientes se guardan botones de madera en dos cajones. El primer cajón contiene $3$ botones oscuros y $5$ claros, mientras que el segundo cajón contiene únicamente botones oscuros y claros, con $4$ botones oscuros más que claros. Si se extrae al azar un botón de cada cajón de manera independiente y la probabilidad de que ambos sean del mismo tono es $\\frac{19}{40}$, ¿cuántos botones hay en total en el segundo cajón?",
+  "answer": "20",
+  "accept": [],
+  "solution": "En el primer cajón hay $3 + 5 = 8$ botones, por lo que $P(O_1) = \\frac{3}{8}$ y $P(C_1) = \\frac{5}{8}$.\n\nSea $p$ la probabilidad de extraer un botón oscuro del segundo cajón; entonces la probabilidad de extraer uno claro es $1 - p$.\n\nComo los casos \"ambos oscuros\" y \"ambos claros\" son mutuamente excluyentes y las extracciones son independientes:\n\n$$P(\\text{mismo tono}) = \\frac{3}{8}p + \\frac{5}{8}(1 - p) = \\frac{19}{40}$$\n\nMultiplicamos ambos lados por $40$:\n\n$$15p + 25(1 - p) = 19$$\n$$25 - 10p = 19$$\n$$10p = 6 \\implies p = \\frac{3}{5}$$\n\nSi el segundo cajón tiene $c$ botones claros, entonces tiene $c + 4$ oscuros y $2c + 4$ en total. Luego:\n\n$$\\frac{c + 4}{2c + 4} = \\frac{3}{5}$$\n\nMultiplicando cruzado:\n\n$$5(c + 4) = 3(2c + 4)$$\n$$5c + 20 = 6c + 12 \\implies c = 8$$\n\nPor lo tanto, el segundo cajón tiene $8$ botones claros y $8 + 4 = 12$ oscuros, para un total de $8 + 12 = 20$ botones.",
+  "hint": "Expresa la probabilidad de obtener ambos botones del mismo tono como la suma de $P(\\text{ambos oscuros}) + P(\\text{ambos claros})$ para hallar la fracción de botones oscuros del segundo cajón.",
+  "check": {
+    "answer": "20"
+  }
+}

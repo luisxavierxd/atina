@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un triángulo $ABC$, el ángulo exterior en el vértice $A$ mide $106^\\circ$. Se trazan las bisectrices de los ángulos interiores en $B$ y en $C$, las cuales se intersecan en un punto $P$ dentro del triángulo. ¿Cuántos grados mide el ángulo $\\angle BPC$?",
+  "answer": "127",
+  "accept": [],
+  "solution": "Por el teorema del ángulo exterior, el ángulo exterior en $A$ es igual a la suma de los ángulos interiores en $B$ y en $C$:\n\n$$\\angle B + \\angle C = 106^\\circ$$\n\nComo $BP$ y $CP$ son bisectrices de los ángulos interiores en $B$ y en $C$, dividen a cada ángulo en dos partes iguales:\n\n$$\\angle PBC = \\frac{\\angle B}{2} \\quad \\text{y} \\quad \\angle PCB = \\frac{\\angle C}{2}$$\n\nSumamos estos dos ángulos dentro de $\\triangle BPC$:\n\n$$\\angle PBC + \\angle PCB = \\frac{\\angle B + \\angle C}{2} = \\frac{106^\\circ}{2} = 53^\\circ$$\n\nFinalmente, como la suma de los ángulos interiores de $\\triangle BPC$ es $180^\\circ$:\n\n$$\\angle BPC = 180^\\circ - 53^\\circ = 127^\\circ$$\n\nEl ángulo $\\angle BPC$ mide $127^\\circ$.",
+  "hint": "No necesitas hallar $\\angle B$ y $\\angle C$ por separado; determina primero su suma y luego la suma de sus mitades dentro del triángulo $BPC$.",
+  "check": {
+    "answer": "127"
+  }
+}

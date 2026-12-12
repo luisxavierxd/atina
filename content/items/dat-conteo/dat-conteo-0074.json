@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0074",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano se trazan dos rectas paralelas distintas: sobre la primera se marcan $4$ puntos y sobre la segunda se marcan $5$ puntos. ¿Cuántos triángulos distintos se pueden formar cuyos tres vértices sean elegidos entre esos $9$ puntos?",
+  "answer": "70",
+  "accept": [],
+  "solution": "Tres puntos forman un triángulo si y solo si no están sobre la misma recta. Como los $9$ puntos están repartidos en dos rectas paralelas, hay dos casos posibles:\n\n1. **Caso 1 ($2$ puntos en la primera recta y $1$ en la segunda):**\n$$\\binom{4}{2} \\times \\binom{5}{1} = \\frac{4 \\times 3}{2} \\times 5 = 6 \\times 5 = 30$$\n\n2. **Caso 2 ($1$ punto en la primera recta y $2$ en la segunda):**\n$$\\binom{4}{1} \\times \\binom{5}{2} = 4 \\times \\frac{5 \\times 4}{2} = 4 \\times 10 = 40$$\n\nSumando ambos casos:\n$$30 + 40 = 70$$\n\n*(Verificación por complemento: $\\binom{9}{3} - \\binom{4}{3} - \\binom{5}{3} = 84 - 4 - 10 = 70$.)*",
+  "hint": "Recuerda que tres puntos sobre la misma recta no forman un triángulo; cuenta los tríos que usan dos puntos de una recta y uno de la otra, o resta al total los tríos alineados.",
+  "check": {
+    "answer": "70"
+  }
+}

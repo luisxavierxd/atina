@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una biblioteca pública había $250$ libros de historia. Durante el año se recibieron $15$ libros donados, pero se retiraron $65$ que estaban dañados. ¿En qué porcentaje disminuyó la colección de libros de historia respecto a la cantidad inicial?",
+  "options": [
+    "$20\\%$",
+    "$25\\%$",
+    "$26\\%$",
+    "$50\\%$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la disminución neta fue de $65 - 15 = 50$ libros, lo cual representa $\\frac{50}{250} = \\frac{1}{5} = 20\\%$ de los $250$ libros iniciales.",
+    "Incorrecta: divide la disminución neta ($50$) entre la cantidad final de libros ($200$) en lugar de la cantidad inicial ($250$), obteniendo $\\frac{50}{200} = 25\\%$.",
+    "Incorrecta: calcula el porcentaje usando únicamente los $65$ libros retirados ($\\frac{65}{250} = 26\\%$), sin descontar los $15$ libros donados.",
+    "Incorrecta: confunde la disminución neta de $50$ libros directamente con una disminución del $50\\%$."
+  ],
+  "solution": "1. Calculamos el cambio neto en la colección:\n\n$$65 - 15 = 50\\text{ libros menos}$$\n\n2. Dividimos la disminución neta entre la cantidad inicial de libros ($250$):\n\n$$\\frac{50}{250} = \\frac{1}{5} = 0.20$$\n\n3. Expresamos el resultado como porcentaje:\n\n$$0.20 \\times 100\\% = 20\\%$$",
+  "hint": "Encuentra primero la disminución neta combinando los libros donados y los retirados, y compárala siempre con la cantidad inicial.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "25",
+      "26",
+      "50"
+    ]
+  }
+}

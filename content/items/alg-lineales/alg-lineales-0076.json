@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $5(x - 1) - 2x = 8 - x$?",
+  "options": [
+    "$\\frac{3}{4}$",
+    "$\\frac{9}{4}$",
+    "$\\frac{13}{4}$",
+    "$\\frac{13}{2}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene por un error de signo al pasar $-5$ al lado derecho restando ($4x = 8 - 5 = 3 \\implies x = \\frac{3}{4}$).",
+    "Proviene de omitir la multiplicación de $5$ por $-1$ al quitar el paréntesis ($5x - 1 - 2x = 8 - x \\implies 4x = 9$).",
+    "Correcta: al desarrollar y simplificar se obtiene $3x - 5 = 8 - x$, luego $4x = 13$ y finalmente $x = \\frac{13}{4}$.",
+    "Resulta de pasar $-x$ al lado izquierdo restando en lugar de sumando ($3x - x = 13 \\implies 2x = 13$)."
+  ],
+  "solution": "Primero distribuimos el $5$ en el lado izquierdo:\n\n$$5x - 5 - 2x = 8 - x$$\n\nReducimos términos semejantes en el lado izquierdo:\n\n$$3x - 5 = 8 - x$$\n\nSumamos $x$ y sumamos $5$ en ambos lados:\n\n$$3x + x = 8 + 5$$\n\n$$4x = 13$$\n\nDividimos entre $4$:\n\n$$x = \\frac{13}{4}$$",
+  "hint": "Desarrolla primero el paréntesis, agrupa los términos con $x$ en un lado y las constantes en el otro, cuidando los signos.",
+  "check": {
+    "answer": "Rational(13,4)",
+    "options": [
+      "Rational(3,4)",
+      "Rational(9,4)",
+      "Rational(13,4)",
+      "Rational(13,2)"
+    ]
+  }
+}

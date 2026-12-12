@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una empacadora de mango en Escuinapa hay dos cajas, A y B. La caja A contiene $7$ mangos con un peso promedio de $340\\text{ g}$, y la caja B contiene cierta cantidad de mangos con un peso promedio de $272\\text{ g}$. Se traslada un mango de la caja A a la caja B; después del traslado, el peso promedio de la caja A aumenta en $4\\text{ g}$ y el peso promedio de la caja B también aumenta en $4\\text{ g}$. ¿Cuántos mangos había inicialmente en la caja B?",
+  "options": [
+    "$7$",
+    "$9$",
+    "$10$",
+    "$11$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Supone erróneamente que, como ambos promedios aumentaron $4\\text{ g}$, la caja B tenía la misma cantidad inicial de mangos que la caja A.",
+    "Incorrecta. Se obtiene al calcular el peso del mango trasladado usando $7$ mangos en lugar de los $6$ que quedaron en A ($340 - 7 \\times 4 = 312\\text{ g}$), lo que lleva a $4n = 36$ y $n = 9$.",
+    "Correcta. El mango trasladado pesa $7(340) - 6(344) = 316\\text{ g}$. Si la caja B tenía $n$ mangos, entonces $272n + 316 = 276(n + 1)$, de donde $4n = 40$ y $n = 10$.",
+    "Incorrecta. Corresponde a la cantidad final de mangos en la caja B ($n + 1 = 11$), o bien a dividir $316 - 272 = 44$ entre $4$ sin descontar el aporte al propio mango recién agregado."
+  ],
+  "solution": "1. **Encontramos el peso $w$ del mango trasladado** usando la caja A:\n- Peso total inicial de los $7$ mangos en A: $7 \\times 340 = 2380\\text{ g}$.\n- Después de sacar un mango, quedan $6$ mangos con promedio $340 + 4 = 344\\text{ g}$, cuyo peso total es:\n$$6 \\times 344 = 2064\\text{ g}$$\n- Por lo tanto, el mango trasladado pesa:\n$$w = 2380 - 2064 = 316\\text{ g}$$\n(Nota: al ser más ligero que $340\\text{ g}$, retirarlo hace que suba el promedio de A; y al ser más pesado que $272\\text{ g}$, agregarlo hace que también suba el promedio de B.)\n\n2. **Hallamos el número inicial $n$ de mangos en la caja B**:\n- Peso total inicial en B: $272n$.\n- Al recibir el mango de $316\\text{ g}$, la caja B tiene $n + 1$ mangos con promedio $272 + 4 = 276\\text{ g}$:\n$$272n + 316 = 276(n + 1)$$\n$$272n + 316 = 276n + 276$$\n$$40 = 4n$$\n$$n = 10$$\n\nInicialmente había **$10$** mangos en la caja B.",
+  "hint": "Primero calcula el peso exacto del mango que salió de la caja A comparando el peso total antes ($7$ mangos) y después ($6$ mangos); luego úsalo en una ecuación para la caja B.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "11"
+    ]
+  }
+}

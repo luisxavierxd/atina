@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $p$ y $q$ son números reales tales que $p + q = 5$ y $p^3 + q^3 = 80$, ¿cuál es el valor de $p^2 + q^2$?",
+  "options": [
+    "$13$",
+    "$16$",
+    "$19$",
+    "$22$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error: tras obtener $p^2 - pq + q^2 = 16$ y $pq = 3$, se restó $pq$ en lugar de sumarlo ($16 - 3 = 13$).",
+    "Error: se factorizó incorrectamente $p^3 + q^3$ como $(p + q)(p^2 + q^2)$, omitiendo el término $-pq$, y se calculó $80 \\div 5 = 16$.",
+    "Correcta: de $p^3 + q^3 = (p + q)(p^2 - pq + q^2)$ se obtiene $p^2 - pq + q^2 = 16$, y combinándolo con $(p + q)^2 = p^2 + 2pq + q^2 = 25$ resulta $pq = 3$, por lo que $p^2 + q^2 = 19$.",
+    "Error: después de hallar $pq = 3$, se omitió el factor $2$ en $(p + q)^2 = p^2 + 2pq + q^2$, calculando $25 - 3 = 22$."
+  ],
+  "solution": "1. Factorizamos la suma de cubos:\n\n$$p^3 + q^3 = (p + q)(p^2 - pq + q^2)$$\n\nSustituimos $p + q = 5$ y $p^3 + q^3 = 80$:\n\n$$80 = 5(p^2 - pq + q^2) \\implies p^2 - pq + q^2 = 16$$\n\n2. Elevamos al cuadrado $p + q = 5$:\n\n$$(p + q)^2 = p^2 + 2pq + q^2 = 25$$\n\n3. Restamos la primera ecuación de la segunda para hallar $pq$:\n\n$$(p^2 + 2pq + q^2) - (p^2 - pq + q^2) = 25 - 16$$\n$$3pq = 9 \\implies pq = 3$$\n\n4. Sustituimos $pq = 3$ en $p^2 + 2pq + q^2 = 25$:\n\n$$p^2 + q^2 = 25 - 2(3) = 19$$",
+  "hint": "Usa la factorización de la suma de cubos $p^3 + q^3 = (p + q)(p^2 - pq + q^2)$ junto con el desarrollo de $(p + q)^2$.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "13",
+      "16",
+      "19",
+      "22"
+    ]
+  }
+}

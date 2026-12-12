@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Dado el siguiente sistema de ecuaciones:\n$$2x + 3y = 25$$\n$$x - y = 5$$\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al despejar $x = y + 5$ y sustituir en la primera ecuación se obtiene $2(y + 5) + 3y = 25$, lo que da $5y + 10 = 25$ y $y = 3$.",
+    "Incorrecta. Este valor resulta de no multiplicar el $5$ por $2$ al sustituir o al eliminar, obteniendo erróneamente $5y + 5 = 25 \\implies y = 4$.",
+    "Incorrecta. Este error aparece al despejar mal la segunda ecuación como $x = y - 5$, lo que lleva a $5y - 10 = 25 \\implies y = 7$.",
+    "Incorrecta. Este es el valor de $x = 3 + 5 = 8$, no el de $y$."
+  ],
+  "solution": "Despejamos $x$ de la segunda ecuación:\n$$x = y + 5$$\n\nSustituimos esta expresión en la primera ecuación:\n$$2(y + 5) + 3y = 25$$\n$$2y + 10 + 3y = 25$$\n$$5y = 15 \\implies y = 3$$\n\nComprobación: $x = 3 + 5 = 8$, y en la primera ecuación $2(8) + 3(3) = 16 + 9 = 25$. Por lo tanto, $y = 3$.",
+  "hint": "Despeja $x$ en la segunda ecuación y sustitúyela en la primera, cuidando de multiplicar ambos términos por $2$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "8"
+    ]
+  }
+}

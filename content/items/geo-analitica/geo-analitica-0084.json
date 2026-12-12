@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0084",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano de una bahía en Mazatlán, donde cada unidad representa $1\\text{ km}$, un muelle está ubicado en el origen $(0, 0)$ y dos boyas se encuentran en los puntos $A(-3, 7)$ y $B(13, 17)$. Si se coloca una tercera boya exactamente en el punto medio del segmento que une $A$ y $B$, ¿a qué distancia, en kilómetros, queda esa tercera boya del muelle?",
+  "answer": "13",
+  "accept": [],
+  "solution": "Primero hallamos las coordenadas del punto medio $M$ entre $A(-3, 7)$ y $B(13, 17)$:\n\n$$M = \\left(\\frac{-3 + 13}{2},\\ \\frac{7 + 17}{2}\\right) = \\left(\\frac{10}{2},\\ \\frac{24}{2}\\right) = (5, 12)$$\n\nLuego calculamos la distancia desde $M(5, 12)$ hasta el muelle en el origen $(0, 0)$:\n\n$$d = \\sqrt{(5 - 0)^2 + (12 - 0)^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$$\n\nLa tercera boya queda a $13\\text{ km}$ del muelle.",
+  "hint": "Encuentra primero las coordenadas del punto medio del segmento $AB$ y después calcula su distancia al origen.",
+  "check": {
+    "answer": "13"
+  }
+}

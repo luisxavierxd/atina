@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un parque ecológico de Chiapas, una tirolesa tensa en línea recta mide $17\\text{ m}$ de largo, desciende una altura vertical de $8\\text{ m}$ y cubre una distancia horizontal de $15\\text{ m}$. Si $\\beta$ es el ángulo agudo que forma la tirolesa con la horizontal, ¿cuál es el valor de $\\sin\\beta$?",
+  "options": [
+    "$\\frac{8}{17}$",
+    "$\\frac{8}{15}$",
+    "$\\frac{15}{17}$",
+    "$\\frac{17}{8}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: en el triángulo rectángulo formado, el cateto opuesto a $\\beta$ es la altura vertical de $8\\text{ m}$ y la hipotenusa es el cable de $17\\text{ m}$, por lo que $\\sin\\beta = \\frac{8}{17}$.",
+    "Incorrecta: corresponde a $\\tan\\beta = \\frac{8}{15}$, pues divide el cateto opuesto entre el cateto adyacente.",
+    "Incorrecta: corresponde a $\\cos\\beta = \\frac{15}{17}$, pues usa el cateto adyacente en lugar del opuesto.",
+    "Incorrecta: invierte la definición del seno al dividir la hipotenusa entre el cateto opuesto ($\\frac{17}{8}$)."
+  ],
+  "solution": "La tirolesa, la altura vertical y la distancia horizontal forman un triángulo rectángulo, ya que $8^2 + 15^2 = 64 + 225 = 289 = 17^2$.\n\nRespecto al ángulo $\\beta$ con la horizontal:\n- Cateto opuesto: $8\\text{ m}$\n- Cateto adyacente: $15\\text{ m}$\n- Hipotenusa: $17\\text{ m}$\n\nAplicamos la definición de seno:\n$$\\sin\\beta = \\frac{\\text{cateto opuesto}}{\\text{hipotenusa}} = \\frac{8}{17}$$",
+  "hint": "Recuerda que el seno de un ángulo agudo en un triángulo rectángulo es la razón entre su cateto opuesto y la hipotenusa.",
+  "check": {
+    "answer": "Rational(8,17)",
+    "options": [
+      "Rational(8,17)",
+      "Rational(8,15)",
+      "Rational(15,17)",
+      "Rational(17,8)"
+    ]
+  }
+}

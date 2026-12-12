@@ -1,0 +1,28 @@
+{
+  "id": "alg-lineales-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $1.5 + c = 6$, ¿cuál es el valor de $c$?",
+  "answer": "4.5",
+  "accept": [
+    "9/2",
+    "4.50"
+  ],
+  "solution": "Restamos $1.5$ en ambos lados de la ecuación para despejar $c$:\n\n$c = 6 - 1.5 = 4.5$\n\nComprobación: $1.5 + 4.5 = 6$.",
+  "hint": "Resta $1.5$ a $6$ para aislar la incógnita $c$.",
+  "check": {
+    "answer": "Rational(9,2)"
+  }
+}

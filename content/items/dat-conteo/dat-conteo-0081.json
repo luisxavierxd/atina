@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0081",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un número capicúa es aquel que se lee igual de izquierda a derecha que de derecha a izquierda (por ejemplo, $303$ o $555$). ¿Cuántos números enteros positivos capicúas de $3$ cifras existen?",
+  "options": [
+    "$72$",
+    "$81$",
+    "$90$",
+    "$100$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este error ocurre al restringir la cifra central a $8$ opciones (excluyendo el $0$ y la primera cifra) y calcular $9 \\times 8 = 72$.",
+    "Este error ocurre al limitar también la cifra de las decenas a $9$ opciones (por ejemplo, excluyendo el $0$ o prohibiendo repetir la primera cifra), obteniendo $9 \\times 9 = 81$.",
+    "Es correcta. La primera cifra puede ser del $1$ al $9$ ($9$ opciones), la cifra central del $0$ al $9$ ($10$ opciones) y la última queda fija igual a la primera ($1$ opción), lo que da $9 \\times 10 \\times 1 = 90$.",
+    "Este error ocurre al permitir que la primera cifra sea $0$ y calcular $10 \\times 10 = 100$, lo cual incluye números menores que $100$ que no tienen $3$ cifras."
+  ],
+  "solution": "Un número capicúa de $3$ cifras tiene la forma $aba$, donde:\n\n1. La primera cifra $a$ (centenas) no puede ser $0$, así que puede elegirse del $1$ al $9$: $9$ opciones.\n2. La cifra central $b$ (decenas) puede ser cualquier dígito del $0$ al $9$: $10$ opciones.\n3. La última cifra (unidades) debe ser igual a $a$, por lo que queda determinada: $1$ opción.\n\nPor el principio multiplicativo:\n$$9 \\times 10 \\times 1 = 90$$\n\nExisten $90$ números capicúas de $3$ cifras.",
+  "hint": "Una vez elegidas la primera y la segunda cifra, la tercera queda fija. Recuerda que un número de $3$ cifras no puede comenzar con $0$.",
+  "check": {
+    "answer": "90",
+    "options": [
+      "72",
+      "81",
+      "90",
+      "100"
+    ]
+  }
+}

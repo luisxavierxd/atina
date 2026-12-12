@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Si $x$ es un número real tal que $2^{2x + 1} - 33 \\cdot 2^x + 16 = 0$, ¿cuál es la suma de todos los valores posibles de $x$?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$\\frac{33}{2}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Con $u = 2^x$ la ecuación es $2u^2 - 33u + 16 = 0$, cuyas soluciones son $u = \\frac{1}{2}$ ($x = -1$) y $u = 16$ ($x = 4$); la suma es $-1 + 4 = 3$.",
+    "Incorrecta. Resulta de considerar únicamente la solución positiva $x = 4$ (descartando $x = -1$), o de tomar $2^{x_1 + x_2} = 16$ sin dividir el término independiente entre $2$.",
+    "Incorrecta. Proviene de concluir erróneamente que $2^x = \\frac{1}{2}$ da $x = 1$ en lugar de $x = -1$, sumando $1 + 4 = 5$.",
+    "Incorrecta. Corresponde a la suma de los valores de $u = 2^x$ ($\\frac{1}{2} + 16 = \\frac{33}{2}$) en lugar de la suma de los valores de $x$."
+  ],
+  "solution": "Aplicamos leyes de exponentes en el primer término:\n\n$$2^{2x + 1} = 2 \\cdot 2^{2x} = 2(2^x)^2.$$\n\nSea $u = 2^x$ (con $u > 0$). La ecuación se transforma en:\n\n$$2u^2 - 33u + 16 = 0.$$\n\nFactorizamos la ecuación cuadrática:\n\n$$(2u - 1)(u - 16) = 0 \\implies u = \\frac{1}{2} \\quad \\text{o} \\quad u = 16.$$\n\nAmbas soluciones son positivas, así que volvemos a la variable $x$:\n\n- $2^x = \\frac{1}{2} = 2^{-1} \\implies x = -1$.\n- $2^x = 16 = 2^4 \\implies x = 4$.\n\nLa suma de todos los valores posibles de $x$ es $-1 + 4 = 3$.",
+  "hint": "Reescribe $2^{2x + 1}$ como $2 \\cdot (2^x)^2$ y haz la sustitución $u = 2^x$ para obtener una ecuación cuadrática.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "Rational(33, 2)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La suma de tres números primos distintos es $30$. ¿Cuál es el mayor valor posible que puede tomar uno de esos números primos?",
+  "answer": "23",
+  "accept": [],
+  "solution": "Sean $p < q < r$ los tres números primos distintos tales que $p + q + r = 30$.\n\nComo $30$ es un número par y la suma de tres números impares siempre es impar, al menos uno de los tres primos debe ser par. El único número primo par es $2$, por lo que $p = 2$.\n\nEntonces los otros dos primos deben cumplir:\n\n$$q + r = 30 - 2 = 28$$\n\nPara que $r$ sea lo más grande posible, debemos elegir el menor primo impar posible para $q$:\n\n- Si $q = 3$, entonces $r = 28 - 3 = 25$, pero $25 = 5^2$ no es primo.\n- Si $q = 5$, entonces $r = 28 - 5 = 23$, que sí es un número primo.\n\nLos tres primos son $2$, $5$ y $23$, son distintos y suman $2 + 5 + 23 = 30$. Por lo tanto, el mayor valor posible es $23$.",
+  "hint": "Analiza la paridad de la suma $30$: ¿pueden ser impares los tres números primos? Después elige el menor primo posible para el segundo número y verifica que el tercero también sea primo.",
+  "check": {
+    "answer": "23"
+  }
+}

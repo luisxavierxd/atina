@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0088",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un estacionamiento de Monterrey, cada boleto lleva un código formado por una letra tomada del conjunto $\\{A, B, C, D\\}$, seguida de $2$ dígitos distintos elegidos del conjunto $\\{1, 2, 3, 4, 5\\}$. ¿Cuántos códigos diferentes se pueden generar?",
+  "options": [
+    "$20$",
+    "$40$",
+    "$80$",
+    "$100$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: se obtiene al multiplicar solo $4 \\times 5 = 20$, omitiendo la elección del segundo dígito.",
+    "Incorrecta: corresponde a $4 \\times \\binom{5}{2} = 4 \\times 10 = 40$, lo que ignora que el orden de los dos dígitos sí importa en un código.",
+    "Correcta: hay $4$ opciones para la letra, $5$ para el primer dígito y $4$ para el segundo dígito (porque debe ser distinto al primero), lo que da $4 \\times 5 \\times 4 = 80$ códigos.",
+    "Incorrecta: se obtiene al calcular $4 \\times 5 \\times 5 = 100$, permitiendo repetir dígitos en contra de la condición del problema."
+  ],
+  "solution": "Cada código tiene tres posiciones donde el orden importa:\n\n1. Letra inicial: $4$ opciones ($A, B, C, D$).\n2. Primer dígito: $5$ opciones ($1, 2, 3, 4, 5$).\n3. Segundo dígito: como debe ser distinto del primero, quedan $4$ opciones.\n\nPor el principio multiplicativo:\n$$4 \\times 5 \\times 4 = 80$$",
+  "hint": "Cuenta las opciones para cada una de las tres posiciones del código y recuerda que el segundo dígito no puede repetir al primero.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "20",
+      "40",
+      "80",
+      "100"
+    ]
+  }
+}

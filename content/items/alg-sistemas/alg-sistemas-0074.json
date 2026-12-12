@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un puesto del mercado, la suma de los precios de un kilogramo de manzana y un kilogramo de pera es de $74$ pesos. Si el kilogramo de manzana cuesta $12$ pesos más que el de pera, ¿cuál es el precio, en pesos, de un kilogramo de manzana?",
+  "options": [
+    "$25$",
+    "$31$",
+    "$43$",
+    "$49$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este valor resulta de dividir $74$ entre $2$ ($37$) y restar los $12$ pesos completos en lugar de distribuir la diferencia entre ambas frutas.",
+    "Incorrecta. Este es el precio del kilogramo de pera, no el del kilogramo de manzana.",
+    "Correcta. Del sistema $m + p = 74$ y $m = p + 12$ se obtiene $2p + 12 = 74$, por lo que $p = 31$ y $m = 31 + 12 = 43$.",
+    "Incorrecta. Este error ocurre al dividir $74$ entre $2$ ($37$) y sumar los $12$ pesos completos en lugar de sumar solo la mitad de la diferencia."
+  ],
+  "solution": "Sea $m$ el precio de un kilogramo de manzana y $p$ el precio de un kilogramo de pera. Planteamos el sistema:\n$$m + p = 74$$\n$$m = p + 12$$\n\nSustituimos $m = p + 12$ en la primera ecuación:\n$$(p + 12) + p = 74$$\n$$2p + 12 = 74$$\n$$2p = 62 \\implies p = 31$$\n\nAhora calculamos el precio de la manzana:\n$$m = 31 + 12 = 43$$\n\nComprobación: $43 + 31 = 74$ y $43 - 31 = 12$. El kilogramo de manzana cuesta $43$ pesos.",
+  "hint": "Expresa el precio de la manzana en términos del precio de la pera y sustitúyelo en la ecuación de la suma.",
+  "check": {
+    "answer": "43",
+    "options": [
+      "25",
+      "31",
+      "43",
+      "49"
+    ]
+  }
+}

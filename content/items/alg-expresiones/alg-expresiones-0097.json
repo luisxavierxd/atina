@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un teatro comunitario de Puebla se acomodaron sillas en $(x + 4)$ filas con $(x + 4)$ sillas cada una. Antes de la función se retiró una sección rectangular de $(x - 3)$ filas con $(x + 3)$ sillas cada una para instalar el equipo de sonido, donde $x > 3$. ¿Qué expresión representa el número de sillas que quedaron disponibles?",
+  "options": [
+    "$8x + 7$",
+    "$8x + 25$",
+    "$25$",
+    "$2x^2 + 8x + 7$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: al restar $(x^2 - 9)$ se olvidó cambiar el signo de $-9$ y se calculó $16 - 9 = 7$.",
+    "Correcta: $(x + 4)^2 - (x - 3)(x + 3) = (x^2 + 8x + 16) - (x^2 - 9) = 8x + 25$.",
+    "Incorrecta: se desarrolló erróneamente $(x + 4)^2$ como $x^2 + 16$, omitiendo el término $8x$, y luego se restó $(x^2 - 9)$.",
+    "Incorrecta: se sumaron ambas expresiones en lugar de restarlas: $(x^2 + 8x + 16) + (x^2 - 9) = 2x^2 + 8x + 7$."
+  ],
+  "solution": "El número inicial de sillas es $(x + 4)(x + 4) = (x + 4)^2$ y el número de sillas retiradas es $(x - 3)(x + 3)$.\n\nDesarrollamos cada producto notable:\n\n$$(x + 4)^2 = x^2 + 8x + 16$$\n$$(x - 3)(x + 3) = x^2 - 9$$\n\nRestamos la sección retirada al total inicial, cuidando el signo negativo delante del paréntesis:\n\n$$(x^2 + 8x + 16) - (x^2 - 9) = x^2 + 8x + 16 - x^2 + 9 = 8x + 25$$",
+  "hint": "Desarrolla $(x + 4)^2$ y $(x - 3)(x + 3)$ por separado, y usa paréntesis al restar la segunda expresión de la primera.",
+  "check": {
+    "answer": "8*x + 25",
+    "options": [
+      "8*x + 7",
+      "8*x + 25",
+      "25",
+      "2*x**2 + 8*x + 7"
+    ]
+  }
+}

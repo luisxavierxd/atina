@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0068",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un laboratorio de física hay $7$ sensores distintos y se desea conectar exactamente un cable directo entre cada par de sensores. ¿Cuántos cables se necesitan en total?",
+  "answer": "21",
+  "accept": [],
+  "solution": "El cable que conecta el sensor $A$ con el sensor $B$ es el mismo que conecta $B$ con $A$, por lo que el orden no importa. Debemos contar el número de parejas posibles entre $7$ sensores:\n\n$$\\binom{7}{2} = \\frac{7 \\times 6}{2} = \\frac{42}{2} = 21$$\n\nSe necesitan $21$ cables en total.",
+  "hint": "Cada cable corresponde a una pareja distinta de sensores sin importar el orden en que los menciones.",
+  "check": {
+    "answer": "21"
+  }
+}

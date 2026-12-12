@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0057",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "passageId": "lectura-0057",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "En el primer párrafo, ¿qué significa la palabra «fiel» (línea 4)?",
+      "options": [
+        "Leal",
+        "Devota",
+        "Exacta",
+        "Duradera"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. Aunque «fiel» suele significar leal en el trato entre personas, aquí califica la manera de reproducir un rostro.",
+        "Incorrecta. El contexto no alude a creencias ni a devoción religiosa, sino a la copia técnica de las proporciones.",
+        "Correcta. El texto explica enseguida que Sebastián buscaba «ambos lados exactos como en un espejo», por lo que «fiel» equivale a exacta o apegada al modelo.",
+        "Incorrecta. «Duradera» se refiere a la resistencia en el tiempo, idea que no aparece en esa oración."
+      ],
+      "solution": "En el primer párrafo, el narrador aclara que Sebastián creía que tallar consistía en reproducir un rostro «con ambos lados exactos como en un espejo»; por ello, «fiel» significa exacta.",
+      "hint": "Relee la segunda oración del primer párrafo y fíjate en la explicación que aparece después de la coma."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "En el tercer párrafo, ¿con qué propósito compara don Isidro un rostro simétrico con «una figura de cera tras una vitrina» (línea 20)?",
+      "options": [
+        "Para advertir que la madera de cedro es más difícil de conservar que otros materiales.",
+        "Para ilustrar que la simetría rigurosa resta vida y expresividad a una máscara.",
+        "Para sugerir que sus máscaras deberían guardarse en un museo en lugar de usarse en fiestas.",
+        "Para criticar a los artesanos que pintan sus esculturas antes de concluir la talla."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. La comparación no trata sobre la conservación ni sobre la durabilidad de la madera frente a la cera.",
+        "Correcta. Don Isidro asocia la simetría absoluta con algo «dormido» e inmóvil tras una vitrina, en contraste con los pequeños desniveles que dan vida a los rostros reales.",
+        "Incorrecta. Las piezas del taller están hechas para usarse en las fiestas de otoño; la mención de la vitrina tiene un sentido crítico, no una recomendación.",
+        "Incorrecta. Aunque al final del párrafo habla de la encarnación, la comparación con la figura de cera se refiere a la simetría, no al momento de pintar."
+      ],
+      "solution": "Al decir que un rostro por completo simétrico «parece dormido, igual que una figura de cera tras una vitrina», don Isidro muestra que la regularidad rígida produce una apariencia sin vida, a diferencia de las pequeñas asimetrías humanas.",
+      "hint": "Lee la primera y la segunda oración del tercer párrafo para ver con qué contrasta don Isidro esa imagen."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué se puede inferir acerca de Sebastián a partir de su reacción al final de la visita?",
+      "options": [
+        "Decide involucrarse en la práctica del taller y aprender mediante la observación directa.",
+        "Se siente frustrado por no haber logrado dibujar ninguna de las máscaras colgadas.",
+        "Piensa que las enseñanzas de su escuela de artes carecen por completo de utilidad.",
+        "Espera recibir permiso de don Isidro para pintar las máscaras de las fiestas de otoño."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. Al pedir volver para lijar piezas y ver el taller bajo otra luz, Sebastián muestra que quiere aprender desde el trabajo manual y la observación directa.",
+        "Incorrecta. El texto indica expresamente que cerró su cuaderno «sin rastro de desaliento», lo que contradice la idea de frustración.",
+        "Incorrecta. Aunque su visión se amplía, en ningún momento descalifica ni rechaza todo lo aprendido en su escuela.",
+        "Incorrecta. Sebastián pide regresar para lijar las piezas nuevas y observar la luz, no para encargarse de la pintura."
+      ],
+      "solution": "En el último párrafo, Sebastián cierra el cuaderno sin desaliento y pregunta si puede regresar al mediodía siguiente para lijar las piezas nuevas y observar el taller bajo otra luz, lo cual demuestra su interés por aprender a través de la práctica y la observación directa.",
+      "hint": "Fíjate en la petición que Sebastián le hace a don Isidro en el último párrafo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 1–2: «Sebastián llegó al taller de don Isidro un sábado por la tarde con su cuaderno de dibujo bajo el brazo.»",
+        "Líneas 11–12: «Sebastián observó con extrañeza que el maestro no tenía cerca ninguna regla ni un compás»",
+        "Líneas 28–29: «Sebastián tomó de la mesa una pieza sin pintar y la acercó a la claridad de la ventana»",
+        "Líneas 38–40: «Le preguntó a don Isidro si podía regresar al mediodía siguiente para lijar las piezas nuevas y observar el taller bajo otra luz.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Este fragmento solo presenta la llegada de Sebastián al taller al inicio del relato, no su decisión al despedirse.",
+        "Incorrecta. Esta cita describe la sorpresa inicial de Sebastián ante los métodos del maestro, pero no su intención de continuar aprendiendo.",
+        "Incorrecta. Aunque muestra un momento de curiosidad durante la visita, no indica qué decide hacer Sebastián al concluirla.",
+        "Correcta. La petición de regresar para lijar las piezas y observar el taller bajo otra luz respalda directamente que decide aprender mediante la práctica y la observación."
+      ],
+      "solution": "La última opción cita la pregunta con la que Sebastián pide volver al taller para participar en el lijado y observar el cambio de luz, evidencia directa de su decisión de aprender de manera práctica.",
+      "hint": "Busca en el último párrafo la oración donde Sebastián expresa qué desea hacer al día siguiente.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál enunciado expresa mejor la idea central del relato?",
+      "options": [
+        "Las fiestas tradicionales dependen del trabajo solitario de los artesanos mayores del pueblo.",
+        "La visita a un tallador lleva a un joven a descubrir que la expresividad nace de los rasgos imperfectos y de la mirada atenta.",
+        "La escultura en madera exige más talento y paciencia que el dibujo enseñado en las escuelas de arte.",
+        "El valor de una máscara tradicional reside únicamente en los colores que recibe durante la encarnación."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. Las fiestas de otoño solo se mencionan como contexto en el primer párrafo y el texto no trata sobre su dependencia de los artesanos mayores.",
+        "Correcta. A lo largo del relato, Sebastián abandona su búsqueda de simetría exacta y comprende cómo las pequeñas asimetrías y la luz dan vida tanto a las máscaras como a los rostros reales.",
+        "Incorrecta. El relato contrasta dos maneras de mirar la forma, pero no afirma que la talla sea superior o exija más talento que el dibujo.",
+        "Incorrecta. Contradice a don Isidro, quien señala que la madera debe sostener la emoción antes de aplicar la encarnación."
+      ],
+      "solution": "El hilo conductor del cuento es el cambio de perspectiva de Sebastián: entra buscando simetría exacta y sale reconociendo que las sutiles asimetrías, la luz y la observación atenta son lo que da expresividad a una obra y a los rostros cotidianos.",
+      "hint": "Compara lo que Sebastián creía al llegar al taller en el primer párrafo con lo que descubre al regresar a casa en el último."
+    }
+  ]
+}

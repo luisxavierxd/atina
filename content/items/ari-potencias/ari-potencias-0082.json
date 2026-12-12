@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de $5^2 \\cdot 2^2$?",
+  "answer": "100",
+  "accept": [],
+  "solution": "Podemos aplicar la ley de exponentes $a^n \\cdot b^n = (a \\cdot b)^n$:\n\n$$5^2 \\cdot 2^2 = (5 \\cdot 2)^2 = 10^2 = 100$$\n\nTambién se puede calcular directamente cada potencia: $25 \\cdot 4 = 100$.",
+  "hint": "Como ambas potencias tienen el mismo exponente, puedes multiplicar primero las bases y después elevar al cuadrado.",
+  "check": {
+    "answer": "100"
+  }
+}

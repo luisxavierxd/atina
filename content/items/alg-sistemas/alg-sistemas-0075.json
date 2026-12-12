@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n$$x = 3y + 4$$\n$$x = 5y - 2$$\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$7$",
+    "$13$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este es el valor de $y$, pero la pregunta pide el valor de $x$.",
+    "Incorrecta. Este resultado aparece al hallar $y = 3$ y restar $4$ en lugar de sumarlo al sustituir en la primera ecuación: $3(3) - 4 = 5$.",
+    "Incorrecta. Este error surge al transponer mal el $-2$ al igualar: $4 - 2 = 5y - 3y \\implies y = 1$, y luego sustituir en la primera ecuación: $3(1) + 4 = 7$.",
+    "Correcta. Al igualar ambas expresiones se obtiene $3y + 4 = 5y - 2$, de donde $2y = 6$ y $y = 3$. Al sustituir en $x = 3y + 4$ resulta $x = 3(3) + 4 = 13$."
+  ],
+  "solution": "Como $x$ está despejada en ambas ecuaciones, aplicamos el método de igualación:\n$$3y + 4 = 5y - 2$$\n$$4 + 2 = 5y - 3y$$\n$$6 = 2y \\implies y = 3$$\n\nSustituimos $y = 3$ en la primera ecuación para encontrar $x$:\n$$x = 3(3) + 4 = 9 + 4 = 13$$\n\nComprobación en la segunda ecuación: $x = 5(3) - 2 = 15 - 2 = 13$. Por lo tanto, $x = 13$.",
+  "hint": "Iguala las dos expresiones para $x$, despeja $y$ y después sustituye ese valor en cualquiera de las ecuaciones.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "13"
+    ]
+  }
+}

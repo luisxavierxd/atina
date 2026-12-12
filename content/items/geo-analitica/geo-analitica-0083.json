@@ -1,0 +1,31 @@
+{
+  "id": "geo-analitica-0083",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, una recta corta al eje $x$ en $x = -4$ y al eje $y$ en $y = 6$. ¿Cuál es el valor de su pendiente?",
+  "answer": "3/2",
+  "accept": [
+    "1.5",
+    "1.50",
+    "6/4",
+    "9/6",
+    "12/8"
+  ],
+  "solution": "Las intersecciones con los ejes corresponden a los puntos $(-4, 0)$ y $(0, 6)$.\n\nCalculamos la pendiente $m$ entre ambos puntos:\n\n$$m = \\frac{6 - 0}{0 - (-4)} = \\frac{6}{4} = \\frac{3}{2} = 1.5$$\n\nEl valor de la pendiente es $\\frac{3}{2}$ (o $1.5$).",
+  "hint": "Escribe las dos intersecciones con los ejes como pares ordenados $(x, y)$ antes de aplicar la fórmula de la pendiente.",
+  "check": {
+    "answer": "Rational(3,2)"
+  }
+}

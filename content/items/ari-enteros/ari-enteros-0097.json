@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un albañil en Saltillo cubrirá una pared rectangular de $210\\text{ cm}$ de largo por $150\\text{ cm}$ de alto utilizando azulejos cuadrados idénticos del mayor tamaño posible, sin cortar ninguno ni dejar espacios vacíos. ¿Cuántos azulejos necesitará en total?",
+  "options": [
+    "$12$",
+    "$24$",
+    "$30$",
+    "$35$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto: $12$ se obtiene al sumar los azulejos de largo y alto ($7 + 5 = 12$) en lugar de multiplicarlos.",
+    "Incorrecto: $24$ corresponde al perímetro expresado en azulejos ($2 \\times (7 + 5) = 24$) en lugar de cubrir toda el área de la pared.",
+    "Incorrecto: $30$ es la medida en centímetros del lado de cada azulejo ($\\text{mcd}(210, 150) = 30$), no la cantidad de azulejos.",
+    "Correcto: el mayor lado posible de cada azulejo es $\\text{mcd}(210, 150) = 30\\text{ cm}$, por lo que caben $7$ azulejos a lo largo y $5$ a lo alto, dando $7 \\times 5 = 35$ azulejos."
+  ],
+  "solution": "Para usar azulejos cuadrados del mayor tamaño posible sin cortar ninguno, la longitud del lado debe ser el máximo común divisor de $210$ y $150$:\n\n- $210 = 2 \\times 3 \\times 5 \\times 7$\n- $150 = 2 \\times 3 \\times 5^2$\n\nEntonces:\n\n$$\\text{mcd}(210, 150) = 2 \\times 3 \\times 5 = 30\\text{ cm}$$\n\nCalculamos cuántos azulejos caben en cada dimensión:\n\n- A lo largo: $210 \\div 30 = 7$\n- A lo alto: $150 \\div 30 = 5$\n\nEl total de azulejos necesarios es:\n\n$$7 \\times 5 = 35$$",
+  "hint": "Primero halla la mayor medida posible para el lado del azulejo usando el máximo común divisor; luego calcula cuántos caben en todo el rectángulo.",
+  "check": {
+    "answer": "35",
+    "options": [
+      "12",
+      "24",
+      "30",
+      "35"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ari-fracciones-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Al mover el punto decimal de un número positivo $x$ un lugar hacia la izquierda, el número disminuye en $21.15$. ¿Cuál es el valor de $\\frac{2}{5}$ de $x$?",
+  "answer": "9.4",
+  "accept": [
+    "47/5",
+    "9.40"
+  ],
+  "solution": "Mover el punto decimal de $x$ un lugar hacia la izquierda equivale a dividirlo entre $10$, es decir, obtener $0.1x$. La disminución es:\n\n$$x - 0.1x = 21.15$$\n\n$$0.9x = 21.15$$\n\nDespejamos $x$ recorriendo el punto decimal un lugar en ambos términos:\n\n$$x = \\frac{21.15}{0.9} = \\frac{211.5}{9} = 23.5$$\n\nAhora calculamos $\\frac{2}{5}$ de $23.5$:\n\n$$\\frac{2}{5} \\times 23.5 = 2 \\times 4.7 = 9.4$$",
+  "hint": "Mover el punto decimal un lugar a la izquierda transforma $x$ en $0.1x$; plantea una ecuación para la diferencia y luego calcula $\\frac{2}{5}$ del valor obtenido.",
+  "check": {
+    "answer": "Rational(47,5)"
+  }
+}

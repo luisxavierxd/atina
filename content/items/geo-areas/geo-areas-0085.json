@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0085",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un parque de Toluca se construye un andador con forma de rectángulo que mide $15\\text{ m}$ de largo y cuya diagonal mide $17\\text{ m}$. ¿Cuál es el área del andador, en metros cuadrados?",
+  "answer": "120",
+  "accept": [],
+  "solution": "La diagonal divide al rectángulo en dos triángulos rectángulos congruentes cuyos catetos son el largo y el ancho, y cuya hipotenusa es la diagonal.\n\n1. Aplicamos el teorema de Pitágoras para hallar el ancho $a$:\n$$a^2 + 15^2 = 17^2$$\n$$a^2 + 225 = 289$$\n$$a^2 = 289 - 225 = 64 \\implies a = 8\\text{ m}$$\n\n2. Calculamos el área del rectángulo:\n$$A = 15 \\times 8 = 120\\text{ m}^2$$\n\nEl área del andador es $120\\text{ m}^2$.",
+  "hint": "Usa el teorema de Pitágoras con el largo y la diagonal para determinar el ancho del rectángulo.",
+  "check": {
+    "answer": "120"
+  }
+}

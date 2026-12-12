@@ -1,0 +1,25 @@
+{
+  "id": "ari-fracciones-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Tres personas se repartieron por completo un queso artesanal. Bruno se quedó con $\\frac{2}{5}$ del queso, Carla con $0.35$ del queso y Diego con el resto. Si la parte de Diego pesó $180$ gramos, ¿cuántos gramos pesó la parte de Bruno?",
+  "answer": "288",
+  "accept": [],
+  "solution": "Expresamos la parte de Bruno como decimal para sumarla con la de Carla:\n\n$$\\frac{2}{5} = 0.40$$\n\nEntre Bruno y Carla tienen $0.40 + 0.35 = 0.75$ del queso, por lo que a Diego le corresponde:\n\n$$1 - 0.75 = 0.25 = \\frac{1}{4}$$\n\nComo $\\frac{1}{4}$ del queso pesa $180$ gramos, el queso completo pesa:\n\n$$180 \\times 4 = 720 \\text{ gramos}$$\n\nFinalmente, calculamos el peso de la parte de Bruno:\n\n$$\\frac{2}{5} \\times 720 = 2 \\times 144 = 288 \\text{ gramos}$$",
+  "hint": "Primero determina qué fracción o decimal del queso corresponde a Diego, usa sus $180$ gramos para encontrar el peso total y después calcula los $\\frac{2}{5}$ de ese total.",
+  "check": {
+    "answer": "288"
+  }
+}

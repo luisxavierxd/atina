@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un cartel rectangular para una feria del libro tiene un perímetro de $34\\text{ dm}$. Si su base mide $11\\text{ dm}$, ¿cuántos decímetros mide su altura?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$17$",
+    "$23$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al restar las dos bases al perímetro queda $34 - 2(11) = 12\\text{ dm}$ para las dos alturas, por lo que cada altura mide $\\frac{12}{2} = 6\\text{ dm}$.",
+    "Resulta de restar las dos bases ($34 - 22 = 12$) y olvidar dividir entre $2$ para obtener una sola altura.",
+    "Resulta de dividir el perímetro entre $2$ ($\\frac{34}{2} = 17$), obteniendo la suma de la base y la altura sin restar la base.",
+    "Resulta del error de restar únicamente una base al perímetro ($34 - 11 = 23$)."
+  ],
+  "solution": "El perímetro de un rectángulo de base $b$ y altura $h$ es $P = 2b + 2h$. Sustituyendo $P = 34$ y $b = 11$:\n\n$$34 = 2(11) + 2h$$\n$$34 = 22 + 2h$$\n$$12 = 2h \\Rightarrow h = 6$$\n\nPor lo tanto, la altura del cartel mide $6\\text{ dm}$.",
+  "hint": "Recuerda que el perímetro de un rectángulo incluye dos veces la base y dos veces la altura.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "12",
+      "17",
+      "23"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para reforzar una ventana rectangular de madera en un taller, se coloca un listón diagonal que une dos esquinas opuestas. Si la ventana mide $60\\text{ cm}$ de ancho y $80\\text{ cm}$ de alto, ¿cuánto mide el listón diagonal?",
+  "options": [
+    "$70\\text{ cm}$",
+    "$100\\text{ cm}$",
+    "$140\\text{ cm}$",
+    "$280\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Resulta de promediar el ancho y el alto ($\\frac{60 + 80}{2} = 70\\text{ cm}$) en lugar de usar el teorema de Pitágoras.",
+    "Correcto. La diagonal es la hipotenusa de un triángulo rectángulo con catetos de $60\\text{ cm}$ y $80\\text{ cm}$, por lo que mide $\\sqrt{60^2 + 80^2} = \\sqrt{10\\,000} = 100\\text{ cm}$.",
+    "Incorrecto. Proviene de sumar directamente ambos lados ($60 + 80 = 140\\text{ cm}$) sin elevar al cuadrado ni extraer la raíz cuadrada.",
+    "Incorrecto. Corresponde al perímetro completo de la ventana ($2(60 + 80) = 280\\text{ cm}$) y no a su diagonal."
+  ],
+  "solution": "El listón diagonal divide el rectángulo en dos triángulos rectángulos cuyos catetos miden $60\\text{ cm}$ y $80\\text{ cm}$.\n\nAplicamos el teorema de Pitágoras para hallar la longitud $d$ de la diagonal:\n$$d = \\sqrt{60^2 + 80^2} = \\sqrt{3600 + 6400} = \\sqrt{10\\,000} = 100\\text{ cm}$$",
+  "hint": "El ancho, el alto y la diagonal forman un triángulo rectángulo; identifica qué lado es la hipotenusa.",
+  "check": {
+    "answer": "100",
+    "options": [
+      "70",
+      "100",
+      "140",
+      "280"
+    ]
+  }
+}

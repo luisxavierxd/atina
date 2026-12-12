@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un vivero de Xochimilco se cercó un invernadero rectangular cuyo largo mide $6$ metros más que su ancho. Si se utilizaron exactamente $52$ metros de malla para rodear todo el perímetro, ¿cuántos metros mide el ancho del invernadero?",
+  "options": [
+    "$10$",
+    "$13$",
+    "$16$",
+    "$23$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Si el ancho es $x$, el largo es $x + 6$ y el perímetro satisface $2x + 2(x + 6) = 52$, de donde $4x = 40$ y $x = 10$.",
+    "Incorrecta. Resulta de dividir $52$ entre $4$, suponiendo que los cuatro lados miden lo mismo.",
+    "Incorrecta. Corresponde a la medida del largo ($10 + 6 = 16$) en lugar del ancho, o bien a sumar $12$ a $52$ en vez de restarlo.",
+    "Incorrecta. Proviene de sumar solo un ancho y un largo igual a $52$, es decir, $x + (x + 6) = 52$, lo cual da $x = 23$."
+  ],
+  "solution": "Sea $x$ el ancho del invernadero en metros. Entonces el largo mide $x + 6$.\n\nEl perímetro de un rectángulo es la suma de sus cuatro lados:\n\n$$2x + 2(x + 6) = 52$$\n\nDesarrollamos y simplificamos:\n\n$$2x + 2x + 12 = 52$$\n\n$$4x + 12 = 52$$\n\n$$4x = 40$$\n\n$$x = 10$$\n\nEl ancho del invernadero mide $10$ metros (y el largo $16$ metros; $2(10) + 2(16) = 52$).",
+  "hint": "Llama $x$ al ancho y $x + 6$ al largo; recuerda que el perímetro de un rectángulo incluye dos anchos y dos largos.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "10",
+      "13",
+      "16",
+      "23"
+    ]
+  }
+}

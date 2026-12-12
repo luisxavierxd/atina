@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un comerciante compra balones de futbol a $240$ pesos cada uno. Quiere fijar un precio de lista de manera que, aun después de ofrecer un descuento del $20\\%$, obtenga una ganancia del $25\\%$ sobre el costo de compra. ¿Cuál debe ser el precio de lista de cada balón?",
+  "options": [
+    "$300$ pesos",
+    "$348$ pesos",
+    "$360$ pesos",
+    "$375$ pesos"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: es el precio de venta final necesario para ganar el $25\\%$ ($240 \\times 1.25 = 300$), pero omite compensar el descuento del $20\\%$.",
+    "Incorrecta: resulta de sumar los porcentajes ($25\\% + 20\\% = 45\\%$) y aplicar un aumento del $45\\%$ al costo ($240 \\times 1.45 = 348$).",
+    "Incorrecta: proviene de obtener los $300$ pesos y sumarle su $20\\%$ ($300 \\times 1.20 = 360$), en vez de considerar que $300$ pesos debe ser el $80\\%$ del precio de lista.",
+    "Correcta: para ganar el $25\\%$ sobre $240$ pesos debe vender cada balón en $300$ pesos; como ese monto es el $80\\%$ del precio de lista, dicho precio debe ser $\\frac{300}{0.80} = 375$ pesos."
+  ],
+  "solution": "Primero determinamos el precio final al que debe vender cada balón para obtener una ganancia del $25\\%$ sobre el costo de $240$ pesos:\n\n$$\\text{Ganancia} = 25\\%\\text{ de }240 = \\frac{240}{4} = 60\\text{ pesos}$$\n\n$$\\text{Precio de venta} = 240 + 60 = 300\\text{ pesos}$$\n\nSea $L$ el precio de lista. Al aplicar un descuento del $20\\%$, el cliente paga el $80\\%$ de $L$, es decir, $\\frac{4}{5}L$:\n\n$$\\frac{4}{5}L = 300 \\implies L = \\frac{300 \\times 5}{4} = 75 \\times 5 = 375\\text{ pesos}$$",
+  "hint": "Halla primero el precio final al que debe venderse cada balón para ganar el $25\\%$ sobre $240$ pesos; luego recuerda que ese precio final equivale al $80\\%$ del precio de lista.",
+  "check": {
+    "answer": "375",
+    "options": [
+      "300",
+      "348",
+      "360",
+      "375"
+    ]
+  }
+}

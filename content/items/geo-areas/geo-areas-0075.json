@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una caja de regalo cerrada con forma de cubo tiene aristas que miden $4\\text{ cm}$ cada una. ¿Cuántos centímetros cuadrados de papel se necesitan exactamente para forrar toda su superficie exterior, sin traslapes?",
+  "options": [
+    "$24$",
+    "$48$",
+    "$64$",
+    "$96$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de multiplicar la longitud de la arista por las $6$ caras ($6 \\times 4 = 24$) sin elevar la arista al cuadrado para hallar el área de cada cara.",
+    "Incorrecta. Corresponde a la suma de las longitudes de las $12$ aristas del cubo ($12 \\times 4 = 48$), no al área de su superficie.",
+    "Incorrecta. Corresponde al volumen del cubo ($4^3 = 64\\text{ cm}^3$) en lugar de su área superficial total.",
+    "Correcta. Cada una de las $6$ caras cuadradas mide $4^2 = 16\\text{ cm}^2$, así que el área total es $6 \\times 16 = 96\\text{ cm}^2$."
+  ],
+  "solution": "Un cubo cerrado tiene $6$ caras cuadradas congruentes. El área de una cara es:\n\n$$A_{\\text{cara}} = 4^2 = 16\\text{ cm}^2$$\n\nPor lo tanto, el área superficial total es:\n\n$$A_{\\text{total}} = 6 \\times 16 = 96\\text{ cm}^2$$",
+  "hint": "Encuentra primero el área de una sola cara cuadrada del cubo y luego considera cuántas caras tiene en total.",
+  "check": {
+    "answer": "96",
+    "options": [
+      "24",
+      "48",
+      "64",
+      "96"
+    ]
+  }
+}

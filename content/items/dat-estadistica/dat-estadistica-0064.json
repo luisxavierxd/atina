@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un museo de historia en Zacatecas resumió en una gráfica de barras la cantidad de boletos vendidos durante cinco días consecutivos: martes tuvo una barra de altura $42$, miércoles de $18$, jueves de $40$, viernes de $38$ y sábado de $42$. ¿Cuál fue el promedio diario de boletos vendidos en esos cinco días?",
+  "options": [
+    "$36$",
+    "$40$",
+    "$42$",
+    "$45$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La suma total de boletos es $42 + 18 + 40 + 38 + 42 = 180$ y, al dividir entre los $5$ días, se obtiene $\\frac{180}{5} = 36$.",
+    "Incorrecta. Corresponde a la mediana de los cinco valores ordenados ($18, 38, 40, 42, 42$), no a la media aritmética.",
+    "Incorrecta. Corresponde a la moda (el dato que se repite dos veces) y al valor máximo, no al promedio.",
+    "Incorrecta. Resulta de dividir la suma total ($180$) entre $4$ en lugar de entre los $5$ días registrados."
+  ],
+  "solution": "El **promedio** (media aritmética) se calcula sumando las alturas de las cinco barras y dividiendo entre el número de días:\n\n1. Sumamos los boletos vendidos:\n$$42 + 18 + 40 + 38 + 42 = 180$$\n\n2. Dividimos entre los $5$ días:\n$$\\text{Promedio} = \\frac{180}{5} = 36$$\n\nEl promedio diario fue de **$36$** boletos.",
+  "hint": "Suma las alturas de las cinco barras y divide el resultado entre el total de días.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "36",
+      "40",
+      "42",
+      "45"
+    ]
+  }
+}

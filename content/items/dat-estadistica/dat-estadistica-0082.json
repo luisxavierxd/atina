@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La siguiente tabla muestra la cantidad de bicicletas reparadas de lunes a viernes en un taller de Pachuca:\n\n| Día | Bicicletas reparadas |\n| :--- | :---: |\n| Lunes | $14$ |\n| Martes | $9$ |\n| Miércoles | $17$ |\n| Jueves | $11$ |\n| Viernes | $23$ |\n\n¿Cuál es el rango de la cantidad de bicicletas reparadas durante esos cinco días?",
+  "answer": "14",
+  "accept": [],
+  "solution": "El rango es la diferencia entre el valor máximo y el valor mínimo del conjunto de datos.\n\n- Valor máximo: $23$ (viernes)\n- Valor mínimo: $9$ (martes)\n\nCalculamos la diferencia:\n$$\\text{Rango} = 23 - 9 = 14$$\n\nEl rango es $14$.",
+  "hint": "Identifica el día con más bicicletas reparadas y el día con menos, y luego resta esas dos cantidades.",
+  "check": {
+    "answer": "14"
+  }
+}

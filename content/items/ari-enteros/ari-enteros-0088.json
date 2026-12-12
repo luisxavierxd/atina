@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0088",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el mayor número entero positivo $k$ tal que $6^k$ divide exactamente al producto de los primeros $20$ números enteros positivos, es decir, a $1 \\times 2 \\times 3 \\times \\dots \\times 20$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Como $6 = 2 \\times 3$, tenemos que $6^k = 2^k \\times 3^k$. Para que $6^k$ divida al producto $P = 1 \\times 2 \\times 3 \\times \\dots \\times 20$, el producto debe contener al menos $k$ factores de $2$ y $k$ factores de $3$.\n\nEn $P$ hay más factores de $2$ que de $3$ (solo entre los $10$ números pares ya hay al menos $10$ factores de $2$), por lo que la cantidad total de factores primos de $3$ determina el valor máximo de $k$.\n\nContamos cuántas veces aparece el factor primo $3$ en los múltiplos de $3$ del $1$ al $20$:\n\n- $3 = 3^1$ aporta $1$ factor.\n- $6 = 2 \\times 3^1$ aporta $1$ factor.\n- $9 = 3^2$ aporta $2$ factores.\n- $12 = 2^2 \\times 3^1$ aporta $1$ factor.\n- $15 = 3^1 \\times 5$ aporta $1$ factor.\n- $18 = 2 \\times 3^2$ aporta $2$ factores.\n\nEn total, el exponente de $3$ en la factorización prima de $P$ es:\n\n$$1 + 1 + 2 + 1 + 1 + 2 = 8$$\n\nPor lo tanto, el mayor valor entero positivo de $k$ es $8$.",
+  "hint": "Escribe $6^k = 2^k \\times 3^k$ y cuenta cuántos factores primos de $3$ aparecen en total entre los números del $1$ al $20$, sin olvidar que algunos múltiplos de $9$ aportan dos factores de $3$.",
+  "check": {
+    "answer": "8"
+  }
+}

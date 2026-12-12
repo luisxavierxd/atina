@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En la estructura triangular de un techo de lámina, uno de los ángulos exteriores en la base mide $145^\\circ$. ¿Cuánto mide el ángulo interior adyacente en ese mismo vértice?",
+  "options": [
+    "$35^\\circ$",
+    "$45^\\circ$",
+    "$55^\\circ$",
+    "$215^\\circ$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Un ángulo exterior y su ángulo interior adyacente son suplementarios, por lo que $180^\\circ - 145^\\circ = 35^\\circ$.",
+    "Incorrecto. Surge de un error de resta al calcular $180^\\circ - 145^\\circ$ sin descontar la decena que se prestó a las unidades.",
+    "Incorrecto. Proviene de calcular $145^\\circ - 90^\\circ = 55^\\circ$ en lugar de restar $145^\\circ$ de $180^\\circ$.",
+    "Incorrecto. Resulta de restar $145^\\circ$ de $360^\\circ$ ($360^\\circ - 145^\\circ = 215^\\circ$), confundiendo un ángulo llano con una vuelta completa."
+  ],
+  "solution": "Un ángulo exterior de un triángulo y el ángulo interior adyacente en el mismo vértice forman un par lineal (un ángulo llano de $180^\\circ$).\n\nPor lo tanto, el ángulo interior mide:\n$$180^\\circ - 145^\\circ = 35^\\circ$$",
+  "hint": "Recuerda cuánto suman un ángulo interior y su ángulo exterior adyacente sobre una misma línea recta.",
+  "check": {
+    "answer": "35",
+    "options": [
+      "35",
+      "45",
+      "55",
+      "215"
+    ]
+  }
+}

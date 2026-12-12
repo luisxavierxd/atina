@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un patio interior de forma cuadrada tiene un área de $144\\text{ m}^2$. ¿Cuál es el perímetro del patio, en metros?",
+  "options": [
+    "$12$",
+    "$36$",
+    "$48$",
+    "$72$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resulta de obtener solo la medida de un lado ($\\sqrt{144} = 12$) y olvidar multiplicarla por $4$ para hallar el perímetro.",
+    "Resulta del error de dividir el área entre $4$ ($\\frac{144}{4} = 36$) en lugar de calcular la raíz cuadrada.",
+    "Correcta: cada lado mide $\\sqrt{144} = 12\\text{ m}$, así que el perímetro es $4 \\times 12 = 48\\text{ m}$.",
+    "Resulta del error de dividir el área entre $2$ ($\\frac{144}{2} = 72$)."
+  ],
+  "solution": "Primero determinamos la longitud $l$ de cada lado del cuadrado a partir de su área $A = l^2$:\n\n$$l = \\sqrt{144} = 12\\text{ m}$$\n\nLuego calculamos el perímetro multiplicando el lado por $4$:\n\n$$P = 4 \\times 12\\text{ m} = 48\\text{ m}$$\n\nPor lo tanto, el perímetro del patio es $48\\text{ m}$.",
+  "hint": "Halla primero cuánto mide un lado del cuadrado usando el área y después calcula el perímetro.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "12",
+      "36",
+      "48",
+      "72"
+    ]
+  }
+}

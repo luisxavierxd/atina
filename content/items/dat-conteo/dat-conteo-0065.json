@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0065",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de cerámica artesanal se fabrican tazas que pueden tener $3$ formas distintas y $5$ colores diferentes de esmalte. Si cada taza lleva una sola forma y un solo color, ¿cuántos modelos distintos de taza puede producir el taller?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Cada taza se define por dos elecciones independientes:\n\n1. Elegir la forma: $3$ opciones.\n2. Elegir el color de esmalte: $5$ opciones.\n\nPor el principio multiplicativo, el total de modelos distintos es:\n$$3 \\times 5 = 15$$",
+  "hint": "Como las elecciones de forma y color son independientes, multiplica el número de opciones de cada característica.",
+  "check": {
+    "answer": "15"
+  }
+}

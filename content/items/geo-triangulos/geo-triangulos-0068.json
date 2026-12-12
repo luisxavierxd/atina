@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En la plaza de un pueblo se construye un kiosco cuya base tiene forma de hexágono regular. Si la distancia perpendicular entre dos lados paralelos opuestos de la base mide $12\\text{ m}$, ¿cuál es el perímetro de la base del kiosco?",
+  "options": [
+    "$24\\sqrt{3}\\text{ m}$",
+    "$72\\text{ m}$",
+    "$48\\sqrt{3}\\text{ m}$",
+    "$72\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el hexágono regular se divide en $6$ triángulos equiláteros cuya altura es $\\frac{12}{2} = 6\\text{ m}$; mediante un triángulo notable $30^\\circ$-$60^\\circ$-$90^\\circ$, cada lado mide $4\\sqrt{3}\\text{ m}$ y el perímetro es $6(4\\sqrt{3}) = 24\\sqrt{3}\\text{ m}$.",
+    "Incorrecta: resulta de multiplicar $12\\text{ m}$ por $6$, confundiendo la distancia entre lados paralelos con la longitud de un lado del hexágono.",
+    "Incorrecta: proviene de tomar $12\\text{ m}$ como la altura de un solo triángulo equilátero sin dividir entre $2$, obteniendo un lado de $8\\sqrt{3}\\text{ m}$ y perímetro de $48\\sqrt{3}\\text{ m}$.",
+    "Incorrecta: multiplica la altura de $6\\text{ m}$ por $\\sqrt{3}$ en lugar de dividirla entre $\\sqrt{3}$ al despejar el cateto menor, obteniendo un lado de $12\\sqrt{3}\\text{ m}$ y perímetro de $72\\sqrt{3}\\text{ m}$."
+  ],
+  "solution": "1. Un hexágono regular puede dividirse desde su centro en $6$ triángulos equiláteros congruentes cuyo lado $s$ coincide con el lado del hexágono.\n\n2. La distancia perpendicular entre dos lados paralelos opuestos equivale al doble de la altura $h$ de uno de estos triángulos equiláteros:\n$$2h = 12\\text{ m} \\implies h = 6\\text{ m}$$\n\n3. Al trazar la altura de un triángulo equilátero se forman dos triángulos notables $30^\\circ$-$60^\\circ$-$90^\\circ$, donde $h = 6\\text{ m}$ es el cateto opuesto a $60^\\circ$. El cateto opuesto a $30^\\circ$ (la mitad del lado) mide:\n$$\\frac{s}{2} = \\frac{6}{\\sqrt{3}} = \\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}\\text{ m}$$\n\n4. Así, cada lado del hexágono mide $s = 4\\sqrt{3}\\text{ m}$, y el perímetro de la base es:\n$$P = 6s = 6(4\\sqrt{3}\\text{ m}) = 24\\sqrt{3}\\text{ m}$$",
+  "hint": "Divide el hexágono regular desde su centro en $6$ triángulos equiláteros; la distancia entre lados opuestos equivale a dos alturas de esos triángulos.",
+  "check": {
+    "answer": "24*sqrt(3)",
+    "options": [
+      "24*sqrt(3)",
+      "72",
+      "48*sqrt(3)",
+      "72*sqrt(3)"
+    ]
+  }
+}

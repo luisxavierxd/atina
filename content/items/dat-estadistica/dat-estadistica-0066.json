@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una cooperativa de apicultores en Campeche registró la cantidad de frascos de miel producidos en una semana por $10$ colmenas:\n\n| Frascos de miel | Número de colmenas |\n| :---: | :---: |\n| $6$ | $1$ |\n| $8$ | $2$ |\n| $10$ | $3$ |\n| $14$ | $4$ |\n\n¿Cuál es la media aritmética de frascos de miel producidos por colmena?",
+  "options": [
+    "$9.5$",
+    "$10$",
+    "$10.8$",
+    "$14$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de promediar los cuatro valores de la primera columna ($\\frac{6 + 8 + 10 + 14}{4} = 9.5$) sin ponderar por el número de colmenas.",
+    "Incorrecta. Corresponde a la mediana de las $10$ colmenas (los datos $5$ y $6$ son ambos $10$), no a la media aritmética.",
+    "Correcta. El total de frascos es $6(1) + 8(2) + 10(3) + 14(4) = 108$, y al dividir entre $10$ colmenas se obtiene $10.8$.",
+    "Incorrecta. Corresponde a la moda (el valor con mayor número de colmenas), no a la media."
+  ],
+  "solution": "Para calcular la **media aritmética** a partir de una tabla de frecuencias, multiplicamos cada cantidad de frascos por su número de colmenas, sumamos los productos y dividimos entre el total de colmenas:\n\n1. Total de frascos:\n$$6(1) + 8(2) + 10(3) + 14(4) = 6 + 16 + 30 + 56 = 108$$\n\n2. Total de colmenas:\n$$1 + 2 + 3 + 4 = 10$$\n\n3. Media aritmética:\n$$\\bar{x} = \\frac{108}{10} = 10.8$$\n\nLa media aritmética es **$10.8$** frascos por colmena.",
+  "hint": "Primero calcula el total de frascos multiplicando cada valor por la cantidad de colmenas que lo produjeron, y luego divide entre las $10$ colmenas.",
+  "check": {
+    "answer": "Rational(54,5)",
+    "options": [
+      "Rational(19,2)",
+      "10",
+      "Rational(54,5)",
+      "14"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0065",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una estructura metálica triangular $ABC$ se coloca entre dos rieles horizontales paralelos $L_1$ y $L_2$: el lado $AB$ descansa sobre el riel inferior $L_1$ y el vértice $C$ toca el riel superior $L_2$, de modo que los ángulos interiores $\\angle CAB$ y $\\angle CBA$ son agudos. Si $\\angle CAB$ mide $54^\\circ$ y el ángulo agudo que forma el lado $BC$ con el riel superior $L_2$ mide $68^\\circ$, ¿cuánto mide el ángulo interior $\\angle ACB$?",
+  "options": [
+    "$44^\\circ$",
+    "$58^\\circ$",
+    "$112^\\circ$",
+    "$122^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: supone que el triángulo es isósceles con dos ángulos de $68^\\circ$ y calcula $180^\\circ - 2(68^\\circ) = 44^\\circ$.",
+    "Correcta: por ángulos alternos internos entre las paralelas $L_1$ y $L_2$, el ángulo $\\angle CBA$ mide $68^\\circ$; luego, $\\angle ACB = 180^\\circ - 54^\\circ - 68^\\circ = 58^\\circ$.",
+    "Incorrecta: calcula únicamente el suplemento de $68^\\circ$ ($180^\\circ - 68^\\circ = 112^\\circ$), ignorando el ángulo en $A$.",
+    "Incorrecta: resulta de sumar los dos ángulos conocidos ($54^\\circ + 68^\\circ = 122^\\circ$) y olvidar restar el resultado de $180^\\circ$."
+  ],
+  "solution": "1. Como los rieles $L_1$ y $L_2$ son paralelos y el segmento $BC$ actúa como transversal, el ángulo agudo que forma $BC$ con $L_2$ es alterno interno con el ángulo agudo $\\angle CBA$. Por lo tanto:\n$$\\angle CBA = 68^\\circ$$\n\n2. Aplicamos la suma de los ángulos interiores del triángulo $ABC$:\n$$\\angle ACB = 180^\\circ - (\\angle CAB + \\angle CBA)$$\n$$\\angle ACB = 180^\\circ - (54^\\circ + 68^\\circ) = 180^\\circ - 122^\\circ = 58^\\circ$$",
+  "hint": "Usa la propiedad de los ángulos alternos internos entre los rieles paralelos para encontrar primero la medida de $\\angle CBA$.",
+  "check": {
+    "answer": "58",
+    "options": [
+      "44",
+      "58",
+      "112",
+      "122"
+    ]
+  }
+}

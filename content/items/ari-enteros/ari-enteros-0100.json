@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuántos números enteros positivos menores o iguales que $100$ tienen exactamente $6$ divisores positivos?",
+  "options": [
+    "$12$",
+    "$15$",
+    "$16$",
+    "$18$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: $12$ resulta de contar únicamente los casos de la forma $p^2 q$ con $p = 2$ y $p = 3$ ($8 + 4 = 12$), omitiendo $p = 5$, $p = 7$ y la forma $p^5$.",
+    "Incorrecto: $15$ cuenta correctamente todos los números de la forma $p^2 q$ ($8 + 4 + 2 + 1 = 15$), pero omite la otra estructura posible con $6$ divisores: $p^5$ ($2^5 = 32$).",
+    "Correcto: un número tiene exactamente $6$ divisores si es de la forma $p^5$ (solo $2^5 = 32$) o de la forma $p^2 q$ con primos distintos ($8 + 4 + 2 + 1 = 15$ números), lo que da $1 + 15 = 16$ números.",
+    "Incorrecto: $18$ aparece al incluir por error el caso $p = q$ en el conteo de $p^2 q$ (sumando $2^3 = 8$ y $3^3 = 27$, que en realidad solo tienen $4$ divisores positivos)."
+  ],
+  "solution": "Si la descomposición prima de un entero positivo es $N = p_1^{a_1} p_2^{a_2} \\cdots p_k^{a_k}$, su cantidad de divisores positivos es $(a_1 + 1)(a_2 + 1)\\cdots(a_k + 1)$. Como $6$ solo puede escribirse como $6$ o como $3 \\times 2$, existen exactamente dos estructuras posibles para $N$:\n\n1. **Forma $p^5$ ($p$ primo):**\n   - $2^5 = 32 \\le 100$ (cumple).\n   - $3^5 = 243 > 100$.\n   Hay $1$ número de esta forma.\n\n2. **Forma $p^2 q$ ($p$ y $q$ primos distintos):**\n   - $p = 2$: $4q \\le 100 \\implies q \\le 25$ con $q \\ne 2$. Los primos posibles son $3, 5, 7, 11, 13, 17, 19, 23$ ($8$ números).\n   - $p = 3$: $9q \\le 100 \\implies q \\le 11$ con $q \\ne 3$. Los primos posibles son $2, 5, 7, 11$ ($4$ números).\n   - $p = 5$: $25q \\le 100 \\implies q \\le 4$ con $q \\ne 5$. Los primos posibles son $2, 3$ ($2$ números).\n   - $p = 7$: $49q \\le 100 \\implies q \\le 2$ con $q \\ne 7$. El único primo posible es $2$ ($1$ número).\n   - Para $p \\ge 11$, ya se tiene $p^2 \\ge 121 > 100$.\n\nSumando ambos casos obtenemos:\n\n$$1 + 8 + 4 + 2 + 1 = 16$$",
+  "hint": "Usa la fórmula del número de divisores a partir de los exponentes de la factorización prima: ¿de qué dos maneras puede descomponerse $6$ como producto de factores mayores que $1$?",
+  "check": {
+    "answer": "16",
+    "options": [
+      "12",
+      "15",
+      "16",
+      "18"
+    ]
+  }
+}

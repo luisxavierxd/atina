@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0077",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el menor número entero positivo $k$ tal que el producto $168k$ es el cuadrado de un número entero?",
+  "options": [
+    "$12$",
+    "$14$",
+    "$21$",
+    "$42$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Surge al sumar los factores primos que faltan ($2 + 3 + 7 = 12$) en lugar de multiplicarlos.",
+    "Incorrecta. Se obtiene al multiplicar únicamente $2 \\times 7 = 14$, omitiendo el factor primo $3$ que también tiene exponente impar en $168$.",
+    "Incorrecta. Se obtiene al multiplicar $3 \\times 7 = 21$, pasando por alto que el factor $2^3$ tiene exponente impar y también necesita un factor $2$ adicional.",
+    "Correcta. Como $168 = 2^3 \\times 3^1 \\times 7^1$, los tres primos tienen exponentes impares; el menor $k$ que los vuelve pares es $k = 2 \\times 3 \\times 7 = 42$, con lo cual $168 \\times 42 = 2^4 \\times 3^2 \\times 7^2 = 84^2$."
+  ],
+  "solution": "Para que un entero positivo sea un cuadrado perfecto, todos los exponentes en su descomposición en factores primos deben ser pares.\n\nDescomponemos $168$ en factores primos:\n\n$$168 = 8 \\times 21 = 2^3 \\times 3^1 \\times 7^1$$\n\nObservamos que los exponentes de $2$, $3$ y $7$ son todos impares ($3$, $1$ y $1$). Para que cada exponente sea par con el menor valor posible de $k$, necesitamos multiplicar por un factor de $2$, uno de $3$ y uno de $7$:\n\n$$k = 2 \\times 3 \\times 7 = 42$$\n\nVerificación: $168 \\times 42 = (2^3 \\times 3 \\times 7)(2 \\times 3 \\times 7) = 2^4 \\times 3^2 \\times 7^2 = (2^2 \\times 3 \\times 7)^2 = 84^2$.",
+  "hint": "Descompón $168$ en factores primos; en un cuadrado perfecto, todos los exponentes primos deben ser números pares.",
+  "check": {
+    "answer": "42",
+    "options": [
+      "12",
+      "14",
+      "21",
+      "42"
+    ]
+  }
+}

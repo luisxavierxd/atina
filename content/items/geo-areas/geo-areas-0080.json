@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0080",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un pedestal sólido de madera tiene forma de tronco de pirámide recta de base cuadrada (las dos bases cuadradas son paralelas y sus centros están alineados verticalmente). La base inferior mide $14\\text{ cm}$ de lado, la base superior mide $6\\text{ cm}$ de lado y la altura perpendicular entre ambas bases es de $3\\text{ cm}$. ¿Cuál es el área superficial total del pedestal, en centímetros cuadrados?",
+  "options": [
+    "$352$",
+    "$396$",
+    "$432$",
+    "$632$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Usa la altura perpendicular del pedestal ($3\\text{ cm}$) como si fuera la altura inclinada de las caras laterales, calculando $4 \\cdot \\frac{(14 + 6)(3)}{2} + 196 + 36 = 352$.",
+    "Incorrecta. Calcula correctamente el área lateral ($200\\text{ cm}^2$) y la base inferior ($196\\text{ cm}^2$), pero olvida sumar el área de la base superior ($36\\text{ cm}^2$).",
+    "Correcta. La proyección horizontal de la altura inclinada de cada cara lateral es $\\frac{14 - 6}{2} = 4\\text{ cm}$, de modo que dicha altura inclinada mide $\\sqrt{3^2 + 4^2} = 5\\text{ cm}$. El área lateral es $4 \\cdot \\frac{(14 + 6)(5)}{2} = 200\\text{ cm}^2$ y, al sumar las dos bases ($14^2 = 196$ y $6^2 = 36$), resulta $432\\text{ cm}^2$.",
+    "Incorrecta. Halla bien la altura inclinada ($5\\text{ cm}$), pero olvida dividir entre $2$ en el área de cada cara lateral trapezoidal: $4(14 + 6)(5) + 196 + 36 = 632$."
+  ],
+  "solution": "1. Calculamos las áreas de las dos bases cuadradas:\n   $$A_{\\text{inf}} = 14^2 = 196\\text{ cm}^2, \\qquad A_{\\text{sup}} = 6^2 = 36\\text{ cm}^2$$\n2. Cada una de las $4$ caras laterales es un trapecio isósceles de bases $14\\text{ cm}$ y $6\\text{ cm}$. Como los centros de las bases están alineados verticalmente, el desplazamiento horizontal desde el borde superior hasta el borde inferior en cada lado es:\n   $$\\frac{14 - 6}{2} = 4\\text{ cm}$$\n3. Con este cateto horizontal de $4\\text{ cm}$ y la altura vertical de $3\\text{ cm}$, la altura inclinada (apotema) de cada cara lateral es:\n   $$a = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = 5\\text{ cm}$$\n4. El área de las $4$ caras laterales es:\n   $$A_{\\text{lat}} = 4 \\cdot \\frac{(14 + 6) \\times 5}{2} = 4 \\times 50 = 200\\text{ cm}^2$$\n5. Sumamos todas las superficies:\n   $$A_{\\text{total}} = 200 + 196 + 36 = 432\\text{ cm}^2$$",
+  "hint": "Las caras laterales están inclinadas: forma un triángulo rectángulo con la altura vertical y la mitad de la diferencia entre los lados de las bases para hallar la altura real de cada cara trapezoidal.",
+  "check": {
+    "answer": "432",
+    "options": [
+      "352",
+      "396",
+      "432",
+      "632"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0081",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un cine comunitario hay $50$ butacas en total. Si para la función de la tarde se vendió el $30\\%$ de las butacas, ¿cuántas butacas se vendieron?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Para calcular el $30\\%$ de $50$, multiplicamos la cantidad total por la fracción equivalente al porcentaje:\n\n$$50 \\times \\frac{30}{100} = \\frac{1500}{100} = 15$$\n\nPor lo tanto, se vendieron $15$ butacas.",
+  "hint": "Calcula primero cuánto es el $10\\%$ de $50$ y luego multiplica ese resultado por $3$.",
+  "check": {
+    "answer": "15"
+  }
+}

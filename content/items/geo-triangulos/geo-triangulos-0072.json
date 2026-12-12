@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Dos rieles paralelos de una vía de tren son cruzados en línea recta por una carretera. Si uno de los ángulos obtusos que se forma entre la carretera y el primer riel mide $118^\\circ$, ¿cuánto mide cualquiera de los ángulos agudos que se forman entre la carretera y el segundo riel?",
+  "options": [
+    "$28^\\circ$",
+    "$62^\\circ$",
+    "$72^\\circ$",
+    "$118^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Resulta de restar $90^\\circ$ al ángulo dado ($118^\\circ - 90^\\circ = 28^\\circ$) en lugar de calcular su suplemento respecto a $180^\\circ$.",
+    "Correcto. Como los rieles son paralelos, el ángulo obtuso correspondiente en el segundo riel mide $118^\\circ$, y cualquier ángulo agudo en ese cruce es su suplemento: $180^\\circ - 118^\\circ = 62^\\circ$.",
+    "Incorrecto. Surge de un error de resta al calcular $180^\\circ - 118^\\circ$ olvidando descontar la decena prestada.",
+    "Incorrecto. Corresponde a la medida de los ángulos obtusos, no de los ángulos agudos."
+  ],
+  "solution": "Cuando una recta transversal (la carretera) corta a dos rectas paralelas (los rieles), todos los ángulos obtusos que se forman tienen la misma medida y todos los ángulos agudos son suplementarios a ellos.\n\nComo los ángulos obtusos miden $118^\\circ$, cada ángulo agudo en el segundo riel mide:\n$$180^\\circ - 118^\\circ = 62^\\circ$$",
+  "hint": "Entre dos rectas paralelas cortadas por una secante, cualquier ángulo agudo y cualquier ángulo obtuso son suplementarios.",
+  "check": {
+    "answer": "62",
+    "options": [
+      "28",
+      "62",
+      "72",
+      "118"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0073",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Las calles de una colonia forman una cuadrícula regular. Para ir de la estación al museo se deben caminar exactamente $3$ cuadras al este y $2$ al norte, en cualquier orden; después, para ir del museo al parque, se deben caminar exactamente $2$ cuadras al este y $2$ al norte, también en cualquier orden. ¿Cuántas rutas distintas llevan de la estación al parque pasando por el museo?",
+  "answer": "60",
+  "accept": [],
+  "solution": "Dividimos el recorrido en dos tramos independientes:\n\n1. **De la estación al museo:** se caminan $3 + 2 = 5$ cuadras en total, de las cuales $2$ son hacia el norte y $3$ hacia el este. El número de rutas corresponde a elegir en cuáles $2$ de los $5$ pasos se avanza hacia el norte:\n$$\\binom{5}{2} = \\frac{5 \\times 4}{2} = 10$$\n\n2. **Del museo al parque:** se caminan $2 + 2 = 4$ cuadras en total, eligiendo cuáles $2$ pasos son hacia el norte:\n$$\\binom{4}{2} = \\frac{4 \\times 3}{2} = 6$$\n\n3. Por el principio multiplicativo, el total de rutas distintas pasando por el museo es:\n$$10 \\times 6 = 60$$",
+  "hint": "En cada tramo, una ruta queda determinada al elegir en qué pasos se camina hacia el norte; calcula cada tramo por separado y multiplica.",
+  "check": {
+    "answer": "60"
+  }
+}

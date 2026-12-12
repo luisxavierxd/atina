@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una frutería, $4$ kilogramos de naranjas cuestan $60$ pesos. Si el precio por kilogramo es constante, ¿cuánto cuestan $6$ kilogramos de naranjas?",
+  "options": [
+    "$40$ pesos",
+    "$62$ pesos",
+    "$90$ pesos",
+    "$120$ pesos"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: proviene de aplicar una regla de tres inversa ($\\frac{4 \\times 60}{6} = 40$) cuando la relación entre kilogramos y precio es directa.",
+    "Incorrecta: resulta de sumar la diferencia de kilogramos ($6 - 4 = 2$) al precio inicial ($60 + 2 = 62$).",
+    "Correcta: cada kilogramo cuesta $\\frac{60}{4} = 15$ pesos, por lo que $6$ kilogramos cuestan $6 \\times 15 = 90$ pesos.",
+    "Incorrecta: se obtiene al multiplicar $60$ pesos por la diferencia de kilogramos ($6 - 4 = 2$)."
+  ],
+  "solution": "Como el precio es proporcional a la cantidad de kilogramos, primero hallamos el precio unitario:\n\n$$\\frac{60}{4} = 15\\text{ pesos por kilogramo}$$\n\nLuego multiplicamos por $6$ kilogramos:\n\n$$15 \\times 6 = 90\\text{ pesos}$$",
+  "hint": "Primero calcula cuánto cuesta un solo kilogramo de naranjas y después multiplica por $6$.",
+  "check": {
+    "answer": "90",
+    "options": [
+      "40",
+      "62",
+      "90",
+      "120"
+    ]
+  }
+}

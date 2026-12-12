@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La ecuación de una recta en el plano cartesiano es $y = 4x - 6$. ¿En qué valor corta esta recta al eje $y$?",
+  "options": [
+    "$-6$",
+    "$-2$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. En la forma $y = mx + b$, el corte con el eje $y$ ocurre cuando $x = 0$, lo que da $y = 4(0) - 6 = -6$.",
+    "Incorrecta. Se obtiene al evaluar en $x = 1$ ($4(1) - 6 = -2$) o al sumar los coeficientes $4$ y $-6$ en lugar de sustituir $x = 0$.",
+    "Incorrecta. Corresponde a la pendiente $m$ de la recta y no al corte con el eje $y$.",
+    "Incorrecta. Resulta de tomar el término independiente sin considerar su signo negativo."
+  ],
+  "solution": "Una recta corta al eje $y$ cuando $x = 0$. Al sustituir este valor en la ecuación:\n\n$$y = 4(0) - 6 = -6$$\n\nTambién puede leerse directamente en la forma $y = mx + b$, donde la ordenada al origen es $b = -6$.",
+  "hint": "Sobre el eje $y$, el valor de $x$ siempre es $0$; sustituye ese valor en la ecuación.",
+  "check": {
+    "answer": "-6",
+    "options": [
+      "-6",
+      "-2",
+      "4",
+      "6"
+    ]
+  }
+}

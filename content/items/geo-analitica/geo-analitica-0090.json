@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, una recta con pendiente negativa pasa por el punto $P(6, 8)$ y corta a los ejes coordenados en los puntos $A$ y $B$, formando con el origen un triángulo de área igual a $96$ unidades cuadradas. ¿Cuál es el perímetro de ese triángulo?",
+  "answer": "48",
+  "accept": [],
+  "solution": "Sea $m < 0$ la pendiente de la recta que pasa por $P(6, 8)$. Su ecuación es:\n\n$$y - 8 = m(x - 6)$$\n\nHallamos las intersecciones con los ejes:\n- Con el eje $y$ ($x = 0$): $b = 8 - 6m > 0$, punto $B(0, b)$.\n- Con el eje $x$ ($y = 0$): $-8 = m(a - 6) \\implies a = 6 - \\frac{8}{m} > 0$, punto $A(a, 0)$.\n\nComo $a > 0$ y $b > 0$, el área del triángulo rectángulo $OAB$ es $\\frac{ab}{2} = 96$, es decir, $ab = 192$:\n\n$$\\left(6 - \\frac{8}{m}\\right)(8 - 6m) = 192$$\n$$48 - 36m - \\frac{64}{m} + 48 = 192$$\n$$-36m - \\frac{64}{m} = 96$$\n\nDividimos entre $-4$ y multiplicamos por $m$:\n\n$$9m^2 + 24m + 16 = 0 \\implies (3m + 4)^2 = 0 \\implies m = -\\frac{4}{3}$$\n\nSustituimos $m = -\\frac{4}{3}$ para obtener los catetos:\n\n$$a = 6 - \\frac{8}{-4/3} = 6 + 6 = 12, \\qquad b = 8 - 6\\left(-\\frac{4}{3}\\right) = 8 + 8 = 16$$\n\nCalculamos la hipotenusa $AB$:\n\n$$AB = \\sqrt{12^2 + 16^2} = \\sqrt{144 + 256} = \\sqrt{400} = 20$$\n\nEl perímetro del triángulo es:\n\n$$12 + 16 + 20 = 48$$",
+  "hint": "Expresa las intersecciones con los ejes en términos de la pendiente $m$ (o usa la ecuación simétrica $\\frac{x}{a} + \\frac{y}{b} = 1$) y sustitúyelas en la condición del área $ab = 192$.",
+  "check": {
+    "answer": "48"
+  }
+}

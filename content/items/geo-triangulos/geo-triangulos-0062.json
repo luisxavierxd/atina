@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Sobre un terreno plano, un dron vuela $5\\text{ km}$ hacia el norte y después $12\\text{ km}$ hacia el este. ¿A qué distancia en línea recta se encuentra el dron de su punto de partida?",
+  "options": [
+    "$7\\text{ km}$",
+    "$13\\text{ km}$",
+    "$17\\text{ km}$",
+    "$169\\text{ km}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de restar las dos distancias ($12 - 5 = 7$) en lugar de aplicar el teorema de Pitágoras.",
+    "Correcta: las trayectorias hacia el norte y el este son perpendiculares, por lo que forman los catetos de un triángulo rectángulo cuya hipotenusa es $\\sqrt{5^2 + 12^2} = \\sqrt{169} = 13\\text{ km}$.",
+    "Incorrecta: proviene de sumar las distancias recorridas ($5 + 12 = 17$) en vez de hallar la distancia en línea recta.",
+    "Incorrecta: se obtiene al calcular $5^2 + 12^2 = 169$ y olvidar extraer la raíz cuadrada."
+  ],
+  "solution": "Las direcciones norte y este son perpendiculares, así que el recorrido forma los catetos de un triángulo rectángulo con medidas de $5\\text{ km}$ y $12\\text{ km}$. La distancia en línea recta $d$ es la hipotenusa:\n\n$$d = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ km}$$",
+  "hint": "Traza el recorrido del dron: las direcciones norte y este forman un ángulo recto, así que puedes usar el teorema de Pitágoras.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "7",
+      "13",
+      "17",
+      "169"
+    ]
+  }
+}

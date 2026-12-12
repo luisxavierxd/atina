@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un taller de herrería en Querétaro se corta una placa metálica rectangular cuya área está dada por $6m^2 - m - 2$ centímetros cuadrados, con $m > 1$. Si uno de sus lados mide $(2m + 1)$ centímetros, ¿qué expresión representa el perímetro de la placa, en centímetros?",
+  "options": [
+    "$10m - 2$",
+    "$3m - 2$",
+    "$5m - 1$",
+    "$10m + 6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al factorizar el área se obtiene $(2m + 1)(3m - 2)$, por lo que el otro lado mide $3m - 2$ y el perímetro es $2[(2m + 1) + (3m - 2)] = 10m - 2$.",
+    "Error: esta expresión corresponde únicamente a la medida del otro lado del rectángulo, sin calcular el perímetro.",
+    "Error: se sumaron los dos lados distintos $(2m + 1) + (3m - 2)$, pero faltó multiplicar por $2$ para obtener el perímetro.",
+    "Error: por un error de signo al factorizar se tomó $3m + 2$ como el otro lado, obteniendo $2[(2m + 1) + (3m + 2)] = 10m + 6$."
+  ],
+  "solution": "1. Como el área de un rectángulo es el producto de sus dos lados, factorizamos $6m^2 - m - 2$ sabiendo que uno de los factores es $(2m + 1)$:\n\n$$6m^2 - m - 2 = (2m + 1)(3m - 2)$$\n\nComprobamos: $(2m)(3m) = 6m^2$, $(2m)(-2) + 1(3m) = -4m + 3m = -m$ y $1(-2) = -2$.\n\n2. Así, el otro lado mide $(3m - 2)$ centímetros.\n\n3. Calculamos el perímetro:\n\n$$P = 2[(2m + 1) + (3m - 2)] = 2(5m - 1) = 10m - 2$$",
+  "hint": "Factoriza la expresión del área usando $(2m + 1)$ como uno de los factores para hallar el otro lado, y luego calcula el perímetro.",
+  "check": {
+    "answer": "10*m - 2",
+    "options": [
+      "10*m - 2",
+      "3*m - 2",
+      "5*m - 1",
+      "10*m + 6"
+    ]
+  }
+}

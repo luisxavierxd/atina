@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una práctica de ciclismo, Elena y Diego recorrieron $60$ kilómetros en total. Si Elena recorrió $12$ kilómetros menos que el triple de lo que recorrió Diego, ¿cuántos kilómetros recorrió Diego?",
+  "options": [
+    "$12$",
+    "$18$",
+    "$24$",
+    "$42$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este valor se obtiene al plantear $E = 3D + 12$ o al restar $12$ a $60$ en lugar de sumarlo, lo que lleva a $4D = 48$.",
+    "Correcta. Con $E + D = 60$ y $E = 3D - 12$, al sustituir se obtiene $4D - 12 = 60$, es decir, $4D = 72$, por lo que $D = 18$.",
+    "Incorrecta. Este error surge de olvidar sumar la distancia de Diego en el total y resolver únicamente $3D - 12 = 60$.",
+    "Incorrecta. Este es el recorrido de Elena ($42$ kilómetros), no el de Diego."
+  ],
+  "solution": "Sea $E$ la distancia recorrida por Elena y $D$ la distancia recorrida por Diego, en kilómetros. Traducimos el enunciado al siguiente sistema:\n\n$E + D = 60$\n$E = 3D - 12$\n\nSustituimos la segunda ecuación en la primera:\n\n$(3D - 12) + D = 60$\n\n$4D - 12 = 60$\n\nSumamos $12$ en ambos lados:\n\n$4D = 72$\n\nDividimos entre $4$:\n\n$D = \\frac{72}{4} = 18$\n\nComprobación: Elena recorrió $3(18) - 12 = 42$ kilómetros y $42 + 18 = 60$. Diego recorrió $18$ kilómetros.",
+  "hint": "Expresa la distancia de Elena en términos de la distancia de Diego y sustitúyela en la ecuación de la suma total.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "12",
+      "18",
+      "24",
+      "42"
+    ]
+  }
+}

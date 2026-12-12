@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Una cancha recreativa está formada por un rectángulo central de $40\\text{ m}$ de largo y $20\\text{ m}$ de ancho, al que se le añade un semicírculo en cada uno de sus dos lados de $20\\text{ m}$, de modo que esos lados coinciden con los diámetros de los semicírculos. ¿Cuál es el perímetro exterior de la cancha, en metros?",
+  "options": [
+    "$80 + 10\\pi$",
+    "$80 + 20\\pi$",
+    "$120 + 20\\pi$",
+    "$80 + 40\\pi$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Suma únicamente el arco de un semicírculo ($\\frac{20\\pi}{2} = 10\\pi$) en vez de incluir los dos extremos curvos.",
+    "Correcta. El borde exterior consta de los dos lados rectos de $40\\text{ m}$ ($2 \\times 40 = 80\\text{ m}$) más los dos semicírculos de diámetro $20\\text{ m}$, que juntos forman una circunferencia completa de $20\\pi\\text{ m}$, dando $80 + 20\\pi\\text{ m}$.",
+    "Incorrecta. Incluye los dos lados interiores de $20\\text{ m}$ del rectángulo al sumar su perímetro completo ($2(40 + 20) = 120$), pero esos segmentos quedan dentro de la cancha.",
+    "Incorrecta. Utiliza el diámetro de $20\\text{ m}$ como si fuera el radio en la fórmula $2\\pi r$, obteniendo $2\\pi(20) = 40\\pi$."
+  ],
+  "solution": "El perímetro exterior está formado por:\n\n1. Los dos lados rectos de $40\\text{ m}$ (los lados de $20\\text{ m}$ son interiores y no forman parte del contorno):\n   $$2 \\times 40 = 80\\text{ m}$$\n2. Los dos semicírculos de diámetro $d = 20\\text{ m}$, que en conjunto equivalen a una circunferencia completa:\n   $$C = \\pi d = 20\\pi\\text{ m}$$\n\nSumando ambas partes, el perímetro exterior total es:\n\n$$P = 80 + 20\\pi\\text{ m}$$",
+  "hint": "Distingue qué segmentos del rectángulo quedan en el contorno exterior y observa qué figura forman los dos semicírculos juntos.",
+  "check": {
+    "answer": "80 + 20*pi",
+    "options": [
+      "80 + 10*pi",
+      "80 + 20*pi",
+      "120 + 20*pi",
+      "80 + 40*pi"
+    ]
+  }
+}

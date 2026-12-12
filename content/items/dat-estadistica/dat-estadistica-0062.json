@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0062",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La siguiente tabla muestra la cantidad de kilogramos de aguacate cosechados en cinco árboles de un huerto en Uruapan:\n\n| Árbol | Cosecha ($\\text{kg}$) |\n| :---: | :---: |\n| $1$ | $28$ |\n| $2$ | $33$ |\n| $3$ | $19$ |\n| $4$ | $26$ |\n| $5$ | $24$ |\n\n¿Cuál es el rango, en kilogramos, de las cosechas registradas?",
+  "options": [
+    "$4$",
+    "$14$",
+    "$26$",
+    "$33$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de restar el primer y el último dato de la tabla ($28 - 24 = 4$) sin identificar el máximo y el mínimo.",
+    "Correcta. El rango es la diferencia entre el valor mayor ($33$) y el valor menor ($19$), es decir, $33 - 19 = 14$.",
+    "Incorrecta. Corresponde a la media aritmética y a la mediana de las cosechas, no al rango.",
+    "Incorrecta. Indica únicamente el valor máximo de la tabla sin restarle el valor mínimo."
+  ],
+  "solution": "El **rango** de un conjunto de datos se obtiene restando el valor mínimo al valor máximo.\n\nAl revisar la columna de cosechas ($28, 33, 19, 26, 24$):\n- Valor máximo: $33\\text{ kg}$ (árbol $2$).\n- Valor mínimo: $19\\text{ kg}$ (árbol $3$).\n\nCalculamos la diferencia:\n$$\\text{Rango} = 33 - 19 = 14$$\n\nPor lo tanto, el rango es **$14$**.",
+  "hint": "Identifica la mayor y la menor cosecha en la tabla y calcula su diferencia.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "4",
+      "14",
+      "26",
+      "33"
+    ]
+  }
+}

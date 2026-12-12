@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0072",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una ferretería de Aguascalientes se registró el número de cubetas de pintura vendidas de lunes a viernes:\n\n| Día | Cubetas vendidas |\n| :--- | :---: |\n| Lunes | $11$ |\n| Martes | $7$ |\n| Miércoles | $23$ |\n| Jueves | $14$ |\n| Viernes | $20$ |\n\n¿Cuál es el rango de las ventas diarias?",
+  "options": [
+    "$9$",
+    "$14$",
+    "$15$",
+    "$16$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Se obtiene $9$ al restar el primer dato al último ($20 - 11 = 9$), en lugar de usar el máximo y el mínimo de toda la tabla.",
+    "Incorrecto. El valor $14$ es la mediana de las cinco ventas ordenadas ($7, 11, 14, 20, 23$), no el rango.",
+    "Incorrecto. El valor $15$ es la media aritmética ($\\frac{75}{5} = 15$), no el rango.",
+    "Correcto. El rango es la diferencia entre el valor máximo ($23$) y el valor mínimo ($7$): $23 - 7 = 16$."
+  ],
+  "solution": "Identificamos el valor máximo y el valor mínimo de la tabla:\n\n- Valor máximo: $23$ (miércoles).\n- Valor mínimo: $7$ (martes).\n\nCalculamos el rango restando ambos valores:\n\n$$\\text{Rango} = 23 - 7 = 16$$",
+  "hint": "El rango se calcula restando el valor menor al valor mayor de toda la tabla.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "9",
+      "14",
+      "15",
+      "16"
+    ]
+  }
+}

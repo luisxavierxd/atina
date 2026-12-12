@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "La gráfica de una función cuadrática $f$ pasa por los puntos $(-1, 13)$ y $(7, 13)$, y su valor mínimo es $1$. ¿Cuál es el valor de $f(0)$?",
+  "options": [
+    "$\\frac{13}{4}$",
+    "$\\frac{27}{4}$",
+    "$\\frac{31}{4}$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de omitir el cuadrado al evaluar en $x = 0$, calculando $\\frac{3}{4}|0 - 3| + 1 = \\frac{13}{4}$.",
+    "Incorrecta. Proviene de calcular $\\frac{3}{4}(0 - 3)^2 = \\frac{27}{4}$ y olvidar sumar el valor mínimo $1$.",
+    "Correcta. Por simetría el vértice es $(3, 1)$, de $(7, 13)$ resulta $a = \\frac{3}{4}$, y así $f(0) = \\frac{3}{4}(-3)^2 + 1 = \\frac{31}{4}$.",
+    "Incorrecta. Se obtiene al suponer que el coeficiente principal es $a = 1$, usando $f(x) = (x - 3)^2 + 1$."
+  ],
+  "solution": "Como $f(-1) = f(7) = 13$, por simetría de la parábola el eje de simetría pasa por el punto medio entre $-1$ y $7$:\n\n$$h = \\frac{-1 + 7}{2} = 3$$\n\nDado que el valor mínimo de $f$ es $1$, el vértice es $(3, 1)$ y la función tiene la forma:\n\n$$f(x) = a(x - 3)^2 + 1$$\n\nSustituimos el punto $(7, 13)$ para hallar $a$:\n\n$$13 = a(7 - 3)^2 + 1 \\implies 12 = 16a \\implies a = \\frac{12}{16} = \\frac{3}{4}$$\n\nFinalmente, evaluamos en $x = 0$:\n\n$$f(0) = \\frac{3}{4}(0 - 3)^2 + 1 = \\frac{3}{4}(9) + 1 = \\frac{27}{4} + \\frac{4}{4} = \\frac{31}{4}$$",
+  "hint": "Dos puntos de una parábola con la misma altura son simétricos respecto al vértice. Úsalos para hallar la coordenada $x$ del vértice y luego escribe $f(x) = a(x - h)^2 + k$.",
+  "check": {
+    "answer": "Rational(31,4)",
+    "options": [
+      "Rational(13,4)",
+      "Rational(27,4)",
+      "Rational(31,4)",
+      "10"
+    ]
+  }
+}

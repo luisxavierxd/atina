@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para $x \\neq 2$ y $x \\neq -2$, ¿cuál expresión es equivalente a $\\frac{3}{x - 2} - \\frac{2}{x + 2}$?",
+  "options": [
+    "$\\frac{x + 10}{x^2 - 4}$",
+    "$\\frac{x + 2}{x^2 - 4}$",
+    "$\\frac{5x + 2}{x^2 - 4}$",
+    "$\\frac{1}{x^2 - 4}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el denominador común es $(x - 2)(x + 2) = x^2 - 4$ y el numerador es $3(x + 2) - 2(x - 2) = 3x + 6 - 2x + 4 = x + 10$.",
+    "Incorrecta: al desarrollar $-2(x - 2)$ no se cambió el signo de $(-2)(-2)$ y se calculó $6 - 4 = 2$ en lugar de $6 + 4 = 10$.",
+    "Incorrecta: se sumaron los términos con $x$ ($3x + 2x = 5x$) como si se tratara de una suma de fracciones en vez de una resta.",
+    "Incorrecta: se restaron directamente los numeradores ($3 - 2 = 1$) sin multiplicar cada uno por el denominador de la otra fracción."
+  ],
+  "solution": "Obtenemos el denominador común multiplicando los denominadores: $(x - 2)(x + 2) = x^2 - 4$.\n\nReescribimos la resta con ese denominador común:\n\n$$\\frac{3}{x - 2} - \\frac{2}{x + 2} = \\frac{3(x + 2) - 2(x - 2)}{(x - 2)(x + 2)}$$\n\nDesarrollamos el numerador con cuidado en el producto $-2(-2) = +4$:\n\n$$\\frac{3x + 6 - 2x + 4}{x^2 - 4} = \\frac{x + 10}{x^2 - 4}$$",
+  "hint": "Usa $(x - 2)(x + 2)$ como denominador común y presta atención al signo al multiplicar $-2$ por $(x - 2)$.",
+  "check": {
+    "answer": "(x + 10)/(x**2 - 4)",
+    "options": [
+      "(x + 10)/(x**2 - 4)",
+      "(x + 2)/(x**2 - 4)",
+      "(5*x + 2)/(x**2 - 4)",
+      "1/(x**2 - 4)"
+    ]
+  }
+}

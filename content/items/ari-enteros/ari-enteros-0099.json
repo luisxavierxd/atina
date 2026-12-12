@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Sea $P$ el producto de todos los números enteros positivos del $1$ al $18$, es decir, $P = 1 \\times 2 \\times 3 \\times \\dots \\times 18$. ¿Cuál es el mayor número entero positivo $n$ tal que $6^n$ es divisor de $P$?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$9$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: $6$ cuenta solo los múltiplos de $3$ del $1$ al $18$ ($18 \\div 3 = 6$), olvidando que $9 = 3^2$ y $18 = 2 \\times 3^2$ aportan un factor de $3$ adicional cada uno.",
+    "Correcto: como $6 = 2 \\times 3$ y en $P$ hay $16$ factores de $2$ pero solo $8$ factores de $3$, el factor limitante es $3$, por lo que el mayor exponente es $n = 8$.",
+    "Incorrecto: $9$ es la cantidad de múltiplos de $2$ del $1$ al $18$ ($18 \\div 2 = 9$), en lugar del exponente del factor primo limitante $3$.",
+    "Incorrecto: $16$ es el exponente total del factor primo $2$ en $P$, pero sin suficientes factores de $3$ no se pueden formar $16$ factores de $6$."
+  ],
+  "solution": "Como $6^n = 2^n \\times 3^n$, el mayor valor de $n$ corresponde al menor entre el total de factores de $2$ y el total de factores de $3$ presentes en $P$. En cualquier producto del $1$ al $m$, hay menos factores de $3$ que de $2$, así que basta contar cuántas veces aparece el factor primo $3$ en $P$:\n\n- Múltiplos de $3$ del $1$ al $18$: $3, 6, 9, 12, 15, 18$ ($6$ números, cada uno aporta al menos un factor $3$).\n- Múltiplos de $9$ del $1$ al $18$: $9$ y $18$ ($2$ números, cada uno aporta un segundo factor $3$).\n\nEn total, el exponente de $3$ en $P$ es:\n\n$$6 + 2 = 8$$\n\nComo los factores de $2$ en $P$ son $\\lfloor 18/2 \\rfloor + \\lfloor 18/4 \\rfloor + \\lfloor 18/8 \\rfloor + \\lfloor 18/16 \\rfloor = 9 + 4 + 2 + 1 = 16 \\ge 8$, podemos formar exactamente $8$ factores de $6$. Por lo tanto, $n = 8$.",
+  "hint": "Como $6 = 2 \\times 3$, cuenta cuántas veces aparece el factor primo más escaso en el producto del $1$ al $18$, sin olvidar los múltiplos de $9$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "16"
+    ]
+  }
+}

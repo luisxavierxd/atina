@@ -1,0 +1,30 @@
+{
+  "id": "geo-semejanza-0082",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Para ajustar la inclinación de una mesa de dibujo, un arquitecto utiliza una cuña con forma de triángulo rectángulo. El cateto opuesto al ángulo agudo $\\alpha$ mide $9\\text{ cm}$ y el cateto adyacente a $\\alpha$ mide $12\\text{ cm}$. ¿Cuál es el valor de $\\tan \\alpha$?",
+  "answer": "3/4",
+  "accept": [
+    "0.75",
+    ".75",
+    "6/8",
+    "9/12"
+  ],
+  "solution": "En un triángulo rectángulo, la tangente de un ángulo agudo es el cociente entre su cateto opuesto y su cateto adyacente:\n$$\\tan \\alpha = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}} = \\frac{9}{12}$$\n\nSimplificamos dividiendo numerador y denominador entre $3$:\n$$\\tan \\alpha = \\frac{3}{4} = 0.75$$",
+  "hint": "Recuerda que la tangente de un ángulo agudo se obtiene dividiendo el cateto opuesto entre el cateto adyacente.",
+  "check": {
+    "answer": "Rational(3,4)"
+  }
+}

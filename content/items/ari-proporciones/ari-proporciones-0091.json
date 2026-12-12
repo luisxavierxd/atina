@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una panadería se prepararon $80$ conchas por la mañana. Si el $25\\%$ son de chocolate, ¿cuántas conchas de chocolate se prepararon?",
+  "options": [
+    "$16$",
+    "$20$",
+    "$25$",
+    "$55$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de dividir $80$ entre $5$, confundiendo el $25\\%$ con el $20\\%$.",
+    "Correcta: el $25\\%$ equivale a una cuarta parte, y $\\frac{80}{4} = 20$.",
+    "Incorrecta: toma directamente el número del porcentaje sin calcularlo sobre el total de $80$ conchas.",
+    "Incorrecta: se obtiene al restar $80 - 25 = 55$ en lugar de calcular el porcentaje."
+  ],
+  "solution": "Para calcular el $25\\%$ de $80$, multiplicamos por $\\frac{25}{100} = \\frac{1}{4}$:\n\n$$80 \\times \\frac{1}{4} = \\frac{80}{4} = 20$$\n\nPor lo tanto, se prepararon $20$ conchas de chocolate.",
+  "hint": "Recuerda que el $25\\%$ de una cantidad equivale a dividirla entre $4$.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "16",
+      "20",
+      "25",
+      "55"
+    ]
+  }
+}

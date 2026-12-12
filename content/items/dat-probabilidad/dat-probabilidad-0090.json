@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0090",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una finca cafetalera de Chiapas, el reporte climático indica que mañana la probabilidad de que haya neblina por la mañana es $0.6$ y la probabilidad de que sople viento fuerte por la tarde es $0.25$. Si ambos fenómenos ocurren de manera independiente, ¿cuál es la probabilidad de que haya neblina por la mañana y no sople viento fuerte por la tarde?",
+  "options": [
+    "$0.15$",
+    "$0.35$",
+    "$0.45$",
+    "$0.85$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde a multiplicar $0.6 \\times 0.25 = 0.15$, que es la probabilidad de que ocurran ambos fenómenos, sin aplicar el complemento al viento.",
+    "Incorrecta: surge de restar las probabilidades ($0.6 - 0.25 = 0.35$) en lugar de multiplicar por la probabilidad complementaria.",
+    "Correcta: la probabilidad de que no haya viento fuerte es $1 - 0.25 = 0.75$, y por independencia se multiplica $0.6 \\times 0.75 = 0.45$.",
+    "Incorrecta: corresponde a $1 - 0.15 = 0.85$, que es la probabilidad de que no ocurran ambos fenómenos a la vez."
+  ],
+  "solution": "Primero hallamos la probabilidad complementaria de que no sople viento fuerte por la tarde:\n$$P(\\text{no viento}) = 1 - 0.25 = 0.75$$\nComo los fenómenos son independientes, multiplicamos ambas probabilidades:\n$$P(\\text{neblina y no viento}) = 0.6 \\times 0.75 = 0.45$$",
+  "hint": "Calcula primero la probabilidad de que no sople viento fuerte y luego usa la regla de multiplicación para eventos independientes.",
+  "check": {
+    "answer": "Rational(9,20)",
+    "options": [
+      "Rational(3,20)",
+      "Rational(7,20)",
+      "Rational(9,20)",
+      "Rational(17,20)"
+    ]
+  }
+}

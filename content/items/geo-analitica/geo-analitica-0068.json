@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano coordenado de un tramo recto de vías férreas en Guanajuato, tres estaciones se localizan en los puntos $P(-2, 10)$, $Q(2, 7)$ y $R(10, k)$. Si los tres puntos son colineales, ¿cuál es el valor de $k$?",
+  "options": [
+    "$1$",
+    "$4$",
+    "$6$",
+    "$13$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La pendiente entre $P$ y $Q$ es $\\frac{7 - 10}{2 - (-2)} = -\\frac{3}{4}$. Al igualarla con la pendiente entre $Q$ y $R$ se tiene $\\frac{k - 7}{10 - 2} = -\\frac{3}{4}$, de donde $k - 7 = -6$ y $k = 1$.",
+    "Incorrecta. Resulta de restar $3$ a $7$ ($7 - 3 = 4$) sin advertir que el avance horizontal de $Q$ a $R$ ($8$ unidades) es el doble que de $P$ a $Q$ ($4$ unidades).",
+    "Incorrecta. Corresponde únicamente a la magnitud del descenso vertical entre $Q$ y $R$ ($\\frac{3}{4} \\cdot 8 = 6$), sin restarla a $7$.",
+    "Incorrecta. Se obtiene al usar la pendiente con signo positivo ($\\frac{3}{4}$) y sumar $6$ a $7$ ($7 + 6 = 13$)."
+  ],
+  "solution": "Para que los tres puntos sean colineales, la pendiente del segmento $PQ$ debe ser igual a la pendiente del segmento $QR$.\n\n1. Calculamos la pendiente entre $P(-2, 10)$ y $Q(2, 7)$:\n\n$$m_{PQ} = \\frac{7 - 10}{2 - (-2)} = \\frac{-3}{4} = -\\frac{3}{4}$$\n\n2. Igualamos con la pendiente entre $Q(2, 7)$ y $R(10, k)$:\n\n$$\\frac{k - 7}{10 - 2} = -\\frac{3}{4} \\implies \\frac{k - 7}{8} = -\\frac{3}{4}$$\n\n3. Multiplicamos ambos lados por $8$ y despejamos $k$:\n\n$$k - 7 = -6 \\implies k = 7 - 6 = 1$$",
+  "hint": "Tres puntos están sobre una misma recta si la pendiente calculada con el primer par coincide con la pendiente del segundo par.",
+  "check": {
+    "answer": "1",
+    "options": [
+      "1",
+      "4",
+      "6",
+      "13"
+    ]
+  }
+}

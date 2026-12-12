@@ -1,0 +1,25 @@
+{
+  "id": "ari-fracciones-0090",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el menor entero positivo $n$ para el cual tanto $\\frac{n}{126}$ como $\\frac{n}{270}$ pueden expresarse como decimales finitos (con una cantidad finita de cifras decimales)?",
+  "answer": "189",
+  "accept": [],
+  "solution": "Una fracción en su forma irreducible tiene una expansión decimal finita si y solo si los únicos factores primos de su denominador son $2$ y $5$.\n\nFactorizamos ambos denominadores en números primos:\n\n- $126 = 2 \\times 3^2 \\times 7$. Para que al simplificar $\\frac{n}{126}$ desaparezcan los factores primos distintos de $2$ y $5$, el entero $n$ debe ser divisible entre $3^2 \\times 7 = 63$.\n- $270 = 2 \\times 3^3 \\times 5$. Para que al simplificar $\\frac{n}{270}$ desaparezca el factor $3^3$, el entero $n$ debe ser divisible entre $3^3 = 27$.\n\nPor lo tanto, el menor entero positivo $n$ que cumple ambas condiciones es el mínimo común múltiplo de $63$ y $27$:\n\n$$\\text{mcm}(3^2 \\times 7,\\ 3^3) = 3^3 \\times 7 = 27 \\times 7 = 189$$\n\nComprobación: $\\frac{189}{126} = \\frac{3}{2} = 1.5$ y $\\frac{189}{270} = \\frac{7}{10} = 0.7$, ambos decimales finitos.",
+  "hint": "Factoriza $126$ y $270$ en números primos y recuerda que una fracción simplificada es un decimal finito solo si su denominador no contiene factores primos distintos de $2$ y $5$.",
+  "check": {
+    "answer": "189"
+  }
+}

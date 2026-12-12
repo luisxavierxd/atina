@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0087",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, los puntos $A(-3, 2)$, $B(6, -3)$, $C(7, 7)$ y $D$ son los vértices consecutivos de un paralelogramo $ABCD$. ¿Cuál es la longitud de la diagonal $BD$?",
+  "answer": "17",
+  "accept": [],
+  "solution": "En todo paralelogramo $ABCD$, las diagonales $AC$ y $BD$ se bisecan, por lo que comparten el mismo punto medio. Sea $D(x, y)$:\n\n$$\\frac{-3 + 7}{2} = \\frac{6 + x}{2} \\implies 4 = 6 + x \\implies x = -2$$\n\n$$\\frac{2 + 7}{2} = \\frac{-3 + y}{2} \\implies 9 = -3 + y \\implies y = 12$$\n\nAsí, el vértice es $D(-2, 12)$. Ahora calculamos la longitud de la diagonal $BD$ entre $B(6, -3)$ y $D(-2, 12)$:\n\n$$BD = \\sqrt{(-2 - 6)^2 + (12 - (-3))^2} = \\sqrt{(-8)^2 + 15^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17$$",
+  "hint": "Usa el hecho de que las diagonales $AC$ y $BD$ de un paralelogramo tienen el mismo punto medio para hallar las coordenadas de $D$.",
+  "check": {
+    "answer": "17"
+  }
+}

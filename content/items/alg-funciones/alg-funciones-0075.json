@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Un tinaco contiene $850$ litros de agua y comienza a vaciarse a razón constante por una fuga. Si después de $5$ horas quedan $600$ litros, ¿cuál es la pendiente de la recta que modela la cantidad de agua (en litros) en función del tiempo transcurrido (en horas)?",
+  "options": [
+    "$-50$",
+    "$50$",
+    "$120$",
+    "$170$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La recta pasa por $(0, 850)$ y $(5, 600)$, así que su pendiente es $\\frac{600 - 850}{5 - 0} = \\frac{-250}{5} = -50$.",
+    "Incorrecta. Omite el signo negativo: como el agua disminuye con el tiempo, la pendiente debe ser negativa.",
+    "Incorrecta. Resulta de dividir los litros restantes entre el tiempo: $\\frac{600}{5} = 120$.",
+    "Incorrecta. Resulta de dividir la cantidad inicial de agua entre el tiempo: $\\frac{850}{5} = 170$."
+  ],
+  "solution": "Identificamos dos puntos $(t, V)$ del modelo lineal, donde $t$ es el tiempo en horas y $V$ el volumen en litros: $(0, 850)$ y $(5, 600)$.\n\nCalculamos la pendiente $m$:\n\n$$m = \\frac{600 - 850}{5 - 0} = \\frac{-250}{5} = -50$$\n\nLa pendiente es $-50$ (el tinaco pierde $50$ litros por hora).",
+  "hint": "Expresa los datos como dos puntos $(t, V)$ y aplica la fórmula de la pendiente cuidando el signo del cambio.",
+  "check": {
+    "answer": "-50",
+    "options": [
+      "-50",
+      "50",
+      "120",
+      "170"
+    ]
+  }
+}

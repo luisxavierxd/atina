@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En un juego de mesa organizado en una secundaria de Zacatecas, cada participante gira una ruleta dividida en $5$ sectores iguales, de los cuales $2$ son dorados, y de manera independiente extrae una ficha de una caja que contiene $3$ fichas cuadradas y $1$ ficha triangular. ¿Cuál es la probabilidad de que un participante obtenga **al menos uno** de estos resultados: un sector dorado o una ficha triangular?",
+  "options": [
+    "$\\frac{1}{10}$",
+    "$\\frac{9}{20}$",
+    "$\\frac{11}{20}$",
+    "$\\frac{13}{20}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Confusión de evento: multiplica $\\frac{2}{5} \\cdot \\frac{1}{4} = \\frac{1}{10}$, que es la probabilidad de obtener ambos resultados a la vez en lugar de al menos uno.",
+    "Paso omitido: calcula correctamente la probabilidad de no obtener ninguno de los dos resultados ($\\frac{3}{5} \\cdot \\frac{3}{4} = \\frac{9}{20}$), pero olvida restarla de $1$.",
+    "Correcta: la probabilidad de no obtener ninguno es $\\frac{3}{5} \\cdot \\frac{3}{4} = \\frac{9}{20}$, así que la probabilidad de obtener al menos uno es $1 - \\frac{9}{20} = \\frac{11}{20}$.",
+    "Error de suma directa: suma $\\frac{2}{5} + \\frac{1}{4} = \\frac{13}{20}$ sin descontar la probabilidad de que ambos eventos ocurran simultáneamente."
+  ],
+  "solution": "Sean $D$ el evento «obtener un sector dorado» y $T$ el evento «sacar una ficha triangular».\n\n1. Hallamos las probabilidades de sus complementos:\n$$P(D^c) = 1 - \\frac{2}{5} = \\frac{3}{5}, \\qquad P(T^c) = 1 - \\frac{1}{4} = \\frac{3}{4}$$\n2. Como ambos eventos son independientes, la probabilidad de que no ocurra ninguno es:\n$$P(D^c \\cap T^c) = \\frac{3}{5} \\cdot \\frac{3}{4} = \\frac{9}{20}$$\n3. Por complemento, la probabilidad de obtener al menos uno es:\n$$P(D \\cup T) = 1 - \\frac{9}{20} = \\frac{11}{20}$$",
+  "hint": "El evento complementario de obtener «al menos uno» es «no obtener ninguno». Calcula esa probabilidad primero y réstala de $1$.",
+  "check": {
+    "answer": "Rational(11,20)",
+    "options": [
+      "Rational(1,10)",
+      "Rational(9,20)",
+      "Rational(11,20)",
+      "Rational(13,20)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0086",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En una relojería, un reloj se vendió en $960$ pesos después de aplicarle un descuento del $20\\%$ sobre su precio de lista. ¿De cuántos pesos fue el descuento que se le aplicó?",
+  "answer": "240",
+  "accept": [],
+  "solution": "Si se aplicó un descuento del $20\\%$, el precio de venta corresponde al $80\\%$ del precio de lista $P$.\n\n1. Planteamos la proporción para hallar el precio de lista:\n$$0.80 P = 960 \\implies P = \\frac{960}{0.80} = 1200\\text{ pesos}$$\n\n2. Calculamos el descuento restando el precio de venta al precio de lista:\n$$1200 - 960 = 240\\text{ pesos}$$\n\n(De forma equivalente, como $80\\%$ es $4$ veces $20\\%$, el descuento es $\\frac{960}{4} = 240$ pesos.)",
+  "hint": "El precio de $960$ pesos no es el $100\\%$, sino el porcentaje que queda después de quitar el $20\\%$. Relaciona $80\\%$ con $20\\%$.",
+  "check": {
+    "answer": "240"
+  }
+}

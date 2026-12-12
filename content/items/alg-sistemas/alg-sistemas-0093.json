@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones:\n$3x + 2y = 16$\n$x - 2y = -8$\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$-5$",
+    "$2$",
+    "$5$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este valor resulta de un error de signo al despejar $y$ en $-2y = -10$.",
+    "Incorrecta. Este es el valor de $x$ al sumar las ecuaciones ($4x = 8$), pero el reactivo pide el valor de $y$.",
+    "Correcta. Al sumar las ecuaciones se obtiene $4x = 8$, así que $x = 2$; al sustituir en $3x + 2y = 16$ resulta $6 + 2y = 16$, de donde $y = 5$.",
+    "Incorrecta. Este resultado surge de llegar a $2y = 10$ y olvidar dividir entre $2$."
+  ],
+  "solution": "Sumamos ambas ecuaciones para eliminar la variable $y$:\n\n$(3x + 2y) + (x - 2y) = 16 + (-8)$\n\n$4x = 8 \\implies x = 2$\n\nAhora sustituimos $x = 2$ en la primera ecuación:\n\n$3(2) + 2y = 16$\n\n$6 + 2y = 16$\n\n$2y = 10 \\implies y = 5$\n\nVerificamos en la segunda ecuación: $2 - 2(5) = 2 - 10 = -8$. Por lo tanto, $y = 5$.",
+  "hint": "Observa que los términos con $y$ tienen signos opuestos; suma las dos ecuaciones para hallar primero $x$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-5",
+      "2",
+      "5",
+      "10"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "Dos electricistas, Diego y Sofía, realizaron juntos una instalación y cobraron $4{,}200$ pesos en total. Acordaron repartirse el pago en proporción directa a las horas que trabajó cada uno. Si Diego trabajó $5$ horas y Sofía trabajó $9$ horas, ¿cuántos pesos más recibió Sofía que Diego?",
+  "options": [
+    "$300$",
+    "$1{,}200$",
+    "$1{,}500$",
+    "$2{,}700$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: corresponde únicamente al pago por hora ($\\frac{4{,}200}{14} = 300$), olvidando multiplicarlo por la diferencia de horas.",
+    "Correcta: trabajaron $5 + 9 = 14$ horas en total, a razón de $300$ pesos por hora; como Sofía trabajó $4$ horas más que Diego, recibió $4 \\times 300 = 1{,}200$ pesos más.",
+    "Incorrecta: corresponde al pago total de Diego ($5 \\times 300 = 1{,}500$ pesos) en lugar de la diferencia entre ambos.",
+    "Incorrecta: corresponde al pago total de Sofía ($9 \\times 300 = 2{,}700$ pesos) en lugar de cuánto más recibió que Diego."
+  ],
+  "solution": "1. Sumamos las horas trabajadas entre ambos:\n\n$$5 + 9 = 14\\text{ horas}$$\n\n2. Calculamos cuánto corresponde a cada hora trabajada:\n\n$$\\frac{4{,}200}{14} = 300\\text{ pesos por hora}$$\n\n3. Determinamos la diferencia entre lo que recibió Sofía y lo que recibió Diego:\n\n- Sofía recibió $9 \\times 300 = 2{,}700$ pesos.\n- Diego recibió $5 \\times 300 = 1{,}500$ pesos.\n\n$$2{,}700 - 1{,}500 = 1{,}200\\text{ pesos}$$\n\n(De forma directa: $(9 - 5) \\times 300 = 4 \\times 300 = 1{,}200$ pesos).",
+  "hint": "Calcula primero el total de horas trabajadas para saber cuánto vale cada hora, y luego fija tu atención en la diferencia de horas entre Sofía y Diego.",
+  "check": {
+    "answer": "1200",
+    "options": [
+      "300",
+      "1200",
+      "1500",
+      "2700"
+    ]
+  }
+}

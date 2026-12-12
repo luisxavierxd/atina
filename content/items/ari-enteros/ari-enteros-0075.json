@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "¿Cuál es el valor de la expresión $(-2)^3 - 24 \\div (2 - 6)$?",
+  "options": [
+    "$-14$",
+    "$-2$",
+    "$0$",
+    "$14$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al calcular $-8 - 6 = -14$, olvidando que restar un número negativo ($-(-6)$) equivale a sumar.",
+    "Correcta. Al respetar la jerarquía de operaciones se obtiene $(-2)^3 = -8$, $2 - 6 = -4$, $24 \\div (-4) = -6$ y finalmente $-8 - (-6) = -8 + 6 = -2$.",
+    "Incorrecta. Se obtiene al multiplicar la base por el exponente en $(-2)^3$ ($-2 \\times 3 = -6$) y luego calcular $-6 - (-6) = 0$.",
+    "Incorrecta. Se obtiene al evaluar erróneamente $(-2)^3 = 8$ (con signo positivo) y luego calcular $8 - (-6) = 14$."
+  ],
+  "solution": "Aplicamos la jerarquía de operaciones paso a paso:\n\n1. Paréntesis: $2 - 6 = -4$.\n2. Potencia: $(-2)^3 = (-2)(-2)(-2) = -8$.\n3. División: $24 \\div (-4) = -6$.\n4. Sustracción final:\n\n$$-8 - (-6) = -8 + 6 = -2$$",
+  "hint": "Resuelve primero el paréntesis y la potencia cúbica; presta mucha atención al signo al dividir y al restar un número negativo.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-14",
+      "-2",
+      "0",
+      "14"
+    ]
+  }
+}

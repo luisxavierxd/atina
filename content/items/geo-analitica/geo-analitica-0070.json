@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, un punto $P(x, y)$ pertenece a la recta de ecuación $x - y - 2 = 0$ y se encuentra a la misma distancia de $A(-2, 1)$ que de $B(4, 5)$. ¿Cuál es el valor de $y$?",
+  "options": [
+    "$\\frac{3}{5}$",
+    "$\\frac{7}{5}$",
+    "$\\frac{13}{5}$",
+    "$3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Los puntos equidistantes de $A$ y $B$ forman la mediatriz de $AB$, cuya ecuación es $3x + 2y = 9$. Al sustituir $x = y + 2$ se obtiene $5y + 6 = 9$, de donde $y = \\frac{3}{5}$.",
+    "Incorrecta. Resulta de usar pendiente $-\\frac{2}{3}$ en lugar de $-\\frac{3}{2}$ para la mediatriz (olvidar invertir la fracción), lo que produce $2x + 3y = 11$ y, con $x = y + 2$, lleva a $y = \\frac{7}{5}$.",
+    "Incorrecta. Corresponde a la coordenada $x$ del punto $P\\left(\\frac{13}{5}, \\frac{3}{5}\\right)$ en lugar de la coordenada $y$ solicitada.",
+    "Incorrecta. Se obtiene al tomar la coordenada $y$ del punto medio $M(1, 3)$ o al despejar erróneamente $x = y - 2$ en lugar de $x = y + 2$ al sustituir en $3x + 2y = 9$."
+  ],
+  "solution": "Todo punto equidistante de $A(-2, 1)$ y $B(4, 5)$ pertenece a la mediatriz del segmento $AB$, que es la recta perpendicular a $AB$ que pasa por su punto medio.\n\n1. Punto medio de $AB$:\n\n$$M = \\left(\\frac{-2 + 4}{2}, \\frac{1 + 5}{2}\\right) = (1, 3)$$\n\n2. Pendiente de $AB$ y de su mediatriz:\n\n$$m_{AB} = \\frac{5 - 1}{4 - (-2)} = \\frac{4}{6} = \\frac{2}{3} \\implies m_{\\perp} = -\\frac{3}{2}$$\n\n3. Ecuación de la mediatriz que pasa por $M(1, 3)$:\n\n$$y - 3 = -\\frac{3}{2}(x - 1) \\implies 2y - 6 = -3x + 3 \\implies 3x + 2y = 9$$\n\n4. Intersección con la recta $x - y - 2 = 0$, de donde $x = y + 2$:\n\n$$3(y + 2) + 2y = 9 \\implies 5y + 6 = 9 \\implies 5y = 3 \\implies y = \\frac{3}{5}$$",
+  "hint": "Los puntos que equidistan de $A$ y $B$ forman la mediatriz del segmento $AB$ (perpendicular por su punto medio); encuentra su intersección con la recta dada.",
+  "check": {
+    "answer": "Rational(3,5)",
+    "options": [
+      "Rational(3,5)",
+      "Rational(7,5)",
+      "Rational(13,5)",
+      "3"
+    ]
+  }
+}

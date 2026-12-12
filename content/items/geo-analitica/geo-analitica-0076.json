@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-ixbb"
+  },
+  "stem": "En el plano cartesiano, la recta $\\ell_2$ es paralela a la recta $\\ell_1$ cuya ecuación es $3x - 2y + 6 = 0$, y pasa por el punto $P(6, 1)$. ¿Cuál es la ordenada al origen de la recta $\\ell_2$?",
+  "options": [
+    "$-8$",
+    "$-3$",
+    "$5$",
+    "$10$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: la pendiente de $\\ell_1$ es $\\frac{3}{2}$; al sustituir $P(6, 1)$ en $y = \\frac{3}{2}x + b$ se obtiene $1 = 9 + b$, de donde $b = -8$.",
+    "Incorrecto: resulta de invertir la pendiente de $\\ell_1$ y usar $m = \\frac{2}{3}$, lo que da $1 = 4 + b \\Rightarrow b = -3$.",
+    "Incorrecto: proviene de usar la pendiente perpendicular $m = -\\frac{2}{3}$ en lugar de la paralela, dando $1 = -4 + b \\Rightarrow b = 5$.",
+    "Incorrecto: surge de equivocar el signo al despejar la pendiente de $\\ell_1$ y tomar $m = -\\frac{3}{2}$, lo que da $1 = -9 + b \\Rightarrow b = 10$."
+  ],
+  "solution": "Primero hallamos la pendiente de $\\ell_1$ despejando $y$:\n$$3x - 2y + 6 = 0$$\n$$-2y = -3x - 6$$\n$$y = \\frac{3}{2}x + 3$$\n\nLa pendiente de $\\ell_1$ es $m_1 = \\frac{3}{2}$. Como $\\ell_2$ es paralela a $\\ell_1$, tiene la misma pendiente: $m_2 = \\frac{3}{2}$.\n\nLa ecuación de $\\ell_2$ es de la forma $y = \\frac{3}{2}x + b$. Como pasa por $P(6, 1)$, sustituimos sus coordenadas:\n$$1 = \\frac{3}{2}(6) + b$$\n$$1 = 9 + b$$\n$$b = -8$$\n\nLa ordenada al origen de $\\ell_2$ es $-8$.",
+  "hint": "Despeja $y$ en la ecuación de $\\ell_1$ para obtener su pendiente; recuerda que dos rectas paralelas tienen la misma pendiente.",
+  "check": {
+    "answer": "-8",
+    "options": [
+      "-8",
+      "-3",
+      "5",
+      "10"
+    ]
+  }
+}
