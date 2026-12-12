@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Tres personas eligen cada una, al azar e independientemente, un día de la semana (siete días). ¿Cuál es la probabilidad de que al menos dos coincidan en el mismo día?",
+  "options": [
+    "$\\frac{1}{7}$",
+    "$\\frac{19}{49}$",
+    "$\\frac{3}{7}$",
+    "$\\frac{30}{49}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: calcular sólo la probabilidad de que dos personas dadas coincidan.",
+    "Correcta: $1-\\frac{7\\cdot6\\cdot5}{7^3}=1-\\frac{30}{49}=\\frac{19}{49}$.",
+    "Error común: sumar $\\frac17$ tres veces (tres parejas) sin corregir.",
+    "Error común: dar la probabilidad de que todos sean distintos."
+  ],
+  "solution": "Todos distintos: $\\frac77\\cdot\\frac67\\cdot\\frac57=\\frac{30}{49}$.\n$$1-\\frac{30}{49}=\\frac{19}{49}$$",
+  "hint": "Calcula primero la probabilidad de que todos elijan días diferentes.",
+  "check": {
+    "answer": "Rational(19,49)",
+    "options": [
+      "Rational(1,7)",
+      "Rational(19,49)",
+      "Rational(3,7)",
+      "Rational(30,49)"
+    ]
+  }
+}

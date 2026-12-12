@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0036",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-argumento",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "passageId": "lectura-0036",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En el segundo párrafo, ¿qué recurso usa el autor para rebatir el argumento a favor del cobro?",
+      "options": [
+        "Compara el museo con la biblioteca y la plaza para separar el precio del valor.",
+        "Cita las opiniones de expertos en museos.",
+        "Presenta cifras sobre los costos de mantener un museo.",
+        "Relata una anécdota personal sobre una visita al museo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: con la biblioteca de barrio y la plaza muestra que algo gratuito puede ser muy valioso.",
+        "Incorrecta: no cita a ningún experto.",
+        "Incorrecta: las cifras aparecen en los párrafos tercero y cuarto.",
+        "Incorrecta: no hay anécdota personal."
+      ],
+      "solution": "Distingue «el precio de un servicio» y «el valor de un bien común», apoyado en los ejemplos de la biblioteca y la plaza.",
+      "hint": "Observa los ejemplos que usa al final del párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "Al decir que ve la fila de los domingos como {{Yo la veo como una confesión}}, el autor da a entender que",
+      "options": [
+        "el museo reconoce haber cometido un error en su administración.",
+        "el museo recibe más visitantes extranjeros que locales.",
+        "los vecinos del barrio sólo visitan el museo por los obsequios.",
+        "la fila revela que la entrada de pago aleja el resto de los días a un público que sí quiere ir."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: la «confesión» es interpretación del autor y no una declaración del museo.",
+        "Incorrecta: el texto dice expresamente que no es una fila de turistas.",
+        "Incorrecta: no se menciona obsequio alguno; van porque la entrada es gratuita.",
+        "Correcta: si tantas familias esperan el día gratuito, el cobro funciona como barrera el resto del tiempo."
+      ],
+      "solution": "La fila de familias del barrio que esperan el día gratuito sugiere que el cobro las disuade de ir otros días.",
+      "hint": "Piensa en quiénes forman la fila y por qué esperan ese día."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 4–5: «Quienes defienden el cobro permanente de boleto suelen ver esa fila como un éxito de la política cultural.»",
+        "Líneas 11–12: «Nadie cobra por entrar a una biblioteca de barrio ni por cruzar una plaza»",
+        "Líneas 2–4: «No es una fila de turistas: son familias del barrio que esperan al único día del mes en que la entrada es gratuita.»",
+        "Líneas 21–22: «la taquilla aportó apenas 9 % de su presupuesto»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: presenta la postura contraria, no apoya la interpretación del autor.",
+        "Incorrecta: forma parte de la analogía del segundo párrafo, no explica la fila.",
+        "Correcta: muestra que quienes hacen fila son vecinos que sólo acuden cuando la entrada es gratuita.",
+        "Incorrecta: se refiere al presupuesto, no al comportamiento del público."
+      ],
+      "solution": "Familias del barrio que aguardan el único día gratuito: la entrada de pago es el obstáculo.",
+      "hint": "Busca la oración que describe a quienes hacen la fila.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "Según los datos del tercer párrafo, ¿cuántas veces más visitantes, en promedio, recibe un domingo gratuito que uno de los otros días en que abrió el museo?",
+      "options": [
+        "Alrededor de 24 veces más.",
+        "Alrededor de 12 veces más.",
+        "Alrededor de 6 veces más.",
+        "Alrededor del doble."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: 18 000 ÷ 12 = 1 500 por domingo gratuito; 18 000 ÷ 288 = 62.5 por día de cobro; 1 500 ÷ 62.5 = 24.",
+        "Incorrecta: confunde el número de domingos gratuitos (12) con el cociente.",
+        "Incorrecta: no corresponde al cociente de los promedios.",
+        "Incorrecta: sólo sería así si se compararan totales de visitantes distintos."
+      ],
+      "solution": "Promedio en domingo gratuito: 1 500; promedio en día de cobro: 62.5. La razón es 24.",
+      "hint": "Calcula el promedio diario en cada grupo de días y compáralos."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "En {{el boleto se conserve para el visitante foráneo}}, la palabra «foráneo» se refiere al visitante",
+      "options": [
+        "que acude con frecuencia.",
+        "que no paga entrada.",
+        "que viene de otra localidad.",
+        "que sabe de arte."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: la palabra no indica frecuencia.",
+        "Incorrecta: precisamente se propone que el foráneo sí pague.",
+        "Correcta: se opone a quienes viven en el municipio.",
+        "Incorrecta: nada indica que se trate de un conocedor."
+      ],
+      "solution": "El contexto contrapone «quienes viven en el municipio» con el visitante foráneo, que paga.",
+      "hint": "Piensa en el grupo al que se opone en la misma oración."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál es la tesis del autor?",
+      "options": [
+        "Los museos deben ser gratuitos para todos, sin excepción.",
+        "La entrada del museo público debe ser libre para los residentes, porque el cobro aporta poco y aleja al público que debe servir.",
+        "El museo debe dejar de recibir turistas para atender mejor a los vecinos.",
+        "Los museos deberían financiarse sólo con donativos privados."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el autor aclara que el boleto se conserva para el visitante foráneo.",
+        "Correcta: resume su propuesta y sus razones principales.",
+        "Incorrecta: no propone excluir a los turistas.",
+        "Incorrecta: señala que el museo se sostiene sobre todo con subsidios municipales y no propone eliminarlos."
+      ],
+      "solution": "Propone entrada libre para residentes: la taquilla aporta apenas 9 % y el cobro aleja a los vecinos.",
+      "hint": "Relee el párrafo donde dice «Propongo»."
+    }
+  ]
+}

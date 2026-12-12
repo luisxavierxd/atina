@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0020",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "En una carrera de $5$ corredores se premia con medalla de oro, plata y bronce a los tres primeros lugares. ¿De cuántas maneras distintas pueden repartirse las medallas? Escribe el número.",
+  "answer": "60",
+  "accept": [],
+  "solution": "$$5\\cdot4\\cdot3=60$$",
+  "hint": "Cada medalla es distinta, así que importa el orden.",
+  "check": {
+    "answer": "60"
+  }
+}

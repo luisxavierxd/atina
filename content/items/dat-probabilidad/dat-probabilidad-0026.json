@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se lanzan dos dados comunes y se sabe que la suma es $8$. ¿Cuál es la probabilidad de que ambos dados muestren números pares?",
+  "options": [
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{5}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: usar $\\frac{3}{36}$, sin condicionar a que la suma sea $8$.",
+    "Error común: usar la probabilidad de ambos pares sin condición ($\\frac{9}{36}$).",
+    "Error común: suponer que es una probabilidad de $50\\,\\%$ por simetría.",
+    "Correcta: suma $8$: $(2,6),(3,5),(4,4),(5,3),(6,2)$; $3$ de $5$ tienen ambos pares."
+  ],
+  "solution": "El espacio muestral reducido son los $5$ resultados con suma $8$. De ellos, $(2,6),(4,4),(6,2)$ tienen ambos pares.\n$$\\frac35$$",
+  "hint": "Reduce el espacio muestral a los resultados con suma $8$.",
+  "check": {
+    "answer": "Rational(3,5)",
+    "options": [
+      "Rational(1,12)",
+      "Rational(1,4)",
+      "Rational(1,2)",
+      "Rational(3,5)"
+    ]
+  }
+}

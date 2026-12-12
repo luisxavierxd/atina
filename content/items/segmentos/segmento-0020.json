@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0020",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0020",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué enunciado repite información de otro y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Aporta más detalles que (3), no se puede eliminar sin pérdida.",
+        "Describe la llegada.",
+        "Repite lo que (2) ya narra con más detalle.",
+        "Explica la actitud de Andrés."
+      ],
+      "solution": "El enunciado (3) está contenido en (2).",
+      "hint": "Compara qué enunciado contiene al otro.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor integración de (5) y (6)?",
+      "options": [
+        "(5) y (6): Lucía quiso meter los pies en el agua, mientras que Andrés se quedó en la orilla porque no sabía nadar.",
+        "(5) y (6): Lucía quiso meter los pies en el agua, por lo tanto Andrés se quedó en la orilla.",
+        "(5) y (6): Lucía quiso meter los pies en el agua y Andrés porque no sabía nadar.",
+        "(5) y (6): Lucía quiso meter los pies en el agua, Andrés se quedó en la orilla, no sabía nadar."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Contrasta ambas actitudes y mantiene la causa.",
+        "La actitud de Lucía no causa la de Andrés.",
+        "Queda incompleta y confusa.",
+        "Comas en cadena."
+      ],
+      "solution": "La clave expresa contraste y conserva la causa.",
+      "hint": "Relaciona las acciones de ambos personajes.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para enriquecer la descripción?",
+      "options": [
+        "La presa fue construida para generar energía eléctrica y su cortina mide más de cien metros.",
+        "El silencio solo se rompía con el graznido de unos patos lejanos.",
+        "Lucía no sabía qué era una presa.",
+        "Mañana habrá clase de Historia."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es información técnica que rompe el tono narrativo.",
+        "Aporta una imagen coherente con la calma del agua.",
+        "Contradice que viajaba hacia ella.",
+        "No tiene relación con la escena."
+      ],
+      "solution": "La adición debe mantener tono y continuidad narrativa.",
+      "hint": "Piensa en el tono del relato.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué enunciado conviene insertar entre (6) y (7) para preparar el cierre?",
+      "options": [
+        "Andrés decidió ir nadando hasta el otro lado.",
+        "El camión ya había salido hacia otra ciudad.",
+        "Existen presas en muchos países.",
+        "Lucía recogió unas piedras lisas y se las guardó en el suéter."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Contradice que no sabía nadar.",
+        "Contradice que regresaron en él.",
+        "Dato ajeno al relato.",
+        "Es una acción natural previa al regreso."
+      ],
+      "solution": "Debe ser coherente con lo anterior y con (7).",
+      "hint": "Revisa que no contradiga otros enunciados.",
+      "operation": "adición"
+    }
+  ]
+}

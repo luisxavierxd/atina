@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0033",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-estructura",
+      "w": 1
+    }
+  ],
+  "b": 0.35,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "passageId": "lectura-0033",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué función cumple el segundo párrafo dentro de la crónica?",
+      "options": [
+        "Describe la construcción de la línea telefónica paso a paso.",
+        "Presenta las opiniones encontradas del pueblo antes de la llegada del aparato.",
+        "Cuenta la primera llamada que se hizo en el pueblo.",
+        "Resume lo que concluyó el cronista sobre el teléfono."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: la construcción de la línea se narra hasta el tercer párrafo.",
+        "Correcta: contrapone el entusiasmo de los comerciantes con la desconfianza de las ancianas.",
+        "Incorrecta: la primera llamada aparece en el cuarto párrafo.",
+        "Incorrecta: la conclusión del cronista está en el último párrafo."
+      ],
+      "solution": "El párrafo recoge la discusión previa en la plaza: los comerciantes celebran y las ancianas desconfían.",
+      "hint": "Fíjate en quiénes opinan y en qué momento de la historia ocurre."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En línea 19, la palabra «desproporcionado» se refiere a un timbre",
+      "options": [
+        "demasiado fuerte en relación con el tamaño de la caja.",
+        "demasiado antiguo para funcionar bien.",
+        "poco adecuado para llamar a una persona.",
+        "muy parecido al sonido de una campana."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: «desproporcionado» indica falta de proporción: un sonido grande para un objeto pequeño.",
+        "Incorrecta: no se habla de la antigüedad del aparato.",
+        "Incorrecta: el timbre sí cumple su función; el problema es su intensidad.",
+        "Incorrecta: el texto no compara el timbre con una campana."
+      ],
+      "solution": "La frase compara el sonido agudo con el tamaño de la caja: es excesivo para ella.",
+      "hint": "Piensa en qué se contrasta con «una caja tan pequeña»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "La comparación {{como se levanta a un animal dormido}} sugiere que el boticario tomó el auricular con",
+      "options": [
+        "violencia y enojo.",
+        "cuidado y cierto temor.",
+        "indiferencia y descuido.",
+        "rapidez y seguridad."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: nadie levanta con violencia a un animal que no quiere despertar.",
+        "Correcta: levantar a un animal dormido exige delicadeza y recelo ante lo que pueda pasar.",
+        "Incorrecta: lo hace con dos dedos y atención, no con descuido.",
+        "Incorrecta: dice «¿bueno?» tres veces; se muestra titubeante, no seguro."
+      ],
+      "solution": "La imagen del animal dormido, junto a las mujeres que se persignan, sugiere respeto y temor ante la novedad.",
+      "hint": "Imagina cómo se levanta a un animal para no despertarlo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué se puede inferir del hecho de que los vecinos hicieran fila «para escuchar» en lugar de negociar la sal?",
+      "options": [
+        "Que para ellos el teléfono era sobre todo una novedad asombrosa y un medio de oír voces lejanas.",
+        "Que los comerciantes dejaron de interesarse en vender sal.",
+        "Que el aparato no servía para comunicar asuntos de negocios.",
+        "Que el secretario municipal los había invitado a probarlo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: querían oír voces y su nombre a la distancia; valoraron la experiencia más que su utilidad comercial.",
+        "Incorrecta: el texto no dice que dejaran de vender; sólo que al inicio hicieron otra cosa.",
+        "Incorrecta: no se prueba que el aparato fuera inútil para los negocios.",
+        "Incorrecta: el secretario sólo probó la línea; no invitó a nadie."
+      ],
+      "solution": "Los vecinos pedían que les hablaran de lejos «con tal de oír su nombre»: les interesaba la experiencia de la voz distante.",
+      "hint": "Piensa en qué buscaban quienes pedían que les hablaran."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 6–8: «Los comerciantes, entusiasmados, calculaban cuántos viajes ahorrarían a la cabecera del distrito»",
+        "Líneas 22–24: «Era el secretario municipal, que sólo quería comprobar si la línea funcionaba.»",
+        "Líneas 26–28: «Algunos pedían que les hablaran de lejos con tal de oír su nombre en medio de un zumbido.»",
+        "Línea 30: «Hubo que mandar a un muchacho a buscarlo»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: muestra una expectativa comercial previa, no lo que hicieron los vecinos en la fila.",
+        "Incorrecta: se refiere a la primera llamada, no al comportamiento de los vecinos.",
+        "Correcta: pedir que les hablaran sólo para oír su nombre revela que valoraban la experiencia de la voz lejana.",
+        "Incorrecta: alude a un detalle de la llamada de doña Matilde."
+      ],
+      "solution": "La frase muestra que los vecinos querían oír su nombre desde lejos, no hacer negocios.",
+      "hint": "Busca lo que algunos vecinos pedían al hacer fila.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "La conclusión del cronista, {{no acortó las distancias: las volvió audibles}}, quiere decir que el teléfono",
+      "options": [
+        "permitió que los pueblos quedaran más cerca unos de otros en poco tiempo.",
+        "no eliminó la lejanía, pero hizo que se pudiera percibir y sentir a través de la voz.",
+        "resultó inútil porque la conexión era de mala calidad.",
+        "sirvió para hacer más ruidoso el pueblo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el cronista niega justamente que acortara las distancias.",
+        "Correcta: la distancia seguía ahí, pero ahora se oía; doña Matilde nota el envejecimiento de su hermano por su respiración.",
+        "Incorrecta: aunque hubo dificultades, la conclusión no habla de inutilidad.",
+        "Incorrecta: «audibles» no se refiere al ruido del pueblo."
+      ],
+      "solution": "La conversación entre doña Matilde y su hermano hace presente la distancia (once años) a través de la voz, sin suprimirla.",
+      "hint": "Relaciona la frase con lo que doña Matilde dijo de su hermano."
+    }
+  ]
+}

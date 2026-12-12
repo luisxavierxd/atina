@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0033",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Dos sensores de un puente fallan de forma independiente, con probabilidades $0.3$ y $0.4$. ¿Cuál es la probabilidad de que al menos uno funcione? Escribe la respuesta como decimal.",
+  "answer": "0.88",
+  "accept": [],
+  "solution": "Al menos uno funciona es el complemento de que ambos fallen.\n$$1-(0.3)(0.4)=1-0.12=0.88$$",
+  "hint": "Resta de $1$ la probabilidad de que ambos fallen.",
+  "check": {
+    "answer": "Rational(22,25)"
+  }
+}

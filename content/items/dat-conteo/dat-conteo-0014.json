@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "¿Cuántos números de $3$ cifras (del $100$ al $999$) son múltiplos de $5$?",
+  "options": [
+    "$90$",
+    "$180$",
+    "$200$",
+    "$900$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: usar sólo una opción para las unidades: $9\\cdot10$.",
+    "Correcta: centenas: $9$; decenas: $10$; unidades: $0$ o $5$: $9\\cdot10\\cdot2=180$.",
+    "Error común: permitir centena $0$: $10\\cdot10\\cdot2$.",
+    "Error común: contar todos los números de $3$ cifras."
+  ],
+  "solution": "La centena no puede ser $0$ ($9$ opciones), la decena tiene $10$ y las unidades $2$ ($0$ o $5$).\n$$9\\cdot10\\cdot2=180$$",
+  "hint": "Un múltiplo de $5$ termina en $0$ o en $5$.",
+  "check": {
+    "answer": "180",
+    "options": [
+      "90",
+      "180",
+      "200",
+      "900"
+    ]
+  }
+}

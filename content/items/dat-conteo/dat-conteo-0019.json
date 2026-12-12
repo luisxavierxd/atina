@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0019",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "En un torneo de futbol, cada uno de $4$ equipos juega contra cada uno de los otros $3$ dos veces (ida y vuelta). ¿Cuántos partidos se juegan en total? Escribe el número.",
+  "answer": "12",
+  "accept": [],
+  "solution": "Cada partido de ida y vuelta distingue local y visitante, así que cuenta el orden: $4\\cdot3=12$.\n$$4\\cdot3=12$$",
+  "hint": "Ida y vuelta significa que el orden (local, visitante) importa.",
+  "check": {
+    "answer": "12"
+  }
+}

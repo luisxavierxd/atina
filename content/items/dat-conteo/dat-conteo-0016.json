@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Tres mujeres y tres hombres se forman en una fila alternando mujer y hombre (no importa quién empieza). ¿De cuántas maneras pueden formarse?",
+  "options": [
+    "$36$",
+    "$72$",
+    "$144$",
+    "$720$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: olvidar que puede empezar cualquiera de los dos sexos.",
+    "Correcta: $2$ patrones (empieza mujer u hombre), $3!$ ordenar mujeres y $3!$ hombres: $2\\cdot6\\cdot6=72$.",
+    "Error común: multiplicar por $4$ en lugar de $2$ los patrones.",
+    "Error común: ignorar la condición: $6!$."
+  ],
+  "solution": "Hay $2$ patrones: MHMHMH o HMHMHM. En cada uno las mujeres se ordenan de $3!$ formas y los hombres de $3!$.\n$$2\\cdot6\\cdot6=72$$",
+  "hint": "Cuenta los patrones posibles y luego ordena a cada grupo.",
+  "check": {
+    "answer": "72",
+    "options": [
+      "36",
+      "72",
+      "144",
+      "720"
+    ]
+  }
+}

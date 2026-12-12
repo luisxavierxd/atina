@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Seis invitados, entre ellos una pareja, se sientan en $6$ sillas en fila. Si la pareja debe quedar junta, ¿de cuántas maneras pueden sentarse?",
+  "options": [
+    "$120$",
+    "$240$",
+    "$360$",
+    "$720$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: olvidar que la pareja puede intercambiar lugares.",
+    "Correcta: pareja como bloque: $5!$ ordenamientos, por $2$ órdenes internos: $2\\cdot120=240$.",
+    "Error común: dividir $6!$ entre $2$.",
+    "Error común: ignorar la condición: $6!$."
+  ],
+  "solution": "Tratamos a la pareja como un solo bloque: hay $5$ elementos, que se ordenan de $5!=120$ formas. La pareja se acomoda internamente de $2$ formas.\n$$120\\times2=240$$",
+  "hint": "Trata a la pareja como un solo objeto, pero recuerda su orden interno.",
+  "check": {
+    "answer": "240",
+    "options": [
+      "120",
+      "240",
+      "360",
+      "720"
+    ]
+  }
+}

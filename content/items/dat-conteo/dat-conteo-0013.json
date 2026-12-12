@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "En una fonda el menú del día incluye una sopa (3 opciones), un guisado (4 opciones) y, opcionalmente, un postre (2 opciones; puede no pedirse). ¿Cuántos menús distintos se pueden armar?",
+  "options": [
+    "$9$",
+    "$12$",
+    "$24$",
+    "$36$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: sumar $3+4+2$.",
+    "Error común: no contar los menús con postre: $3\\cdot4$.",
+    "Error común: hacer el postre obligatorio: $3\\cdot4\\cdot2$.",
+    "Correcta: el postre tiene $2+1=3$ posibilidades: $3\\cdot4\\cdot3=36$."
+  ],
+  "solution": "El postre se puede elegir de $2$ formas o no pedirse: $3$ posibilidades.\n$$3\\cdot4\\cdot3=36$$",
+  "hint": "No pedir postre también es una opción.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "9",
+      "12",
+      "24",
+      "36"
+    ]
+  }
+}

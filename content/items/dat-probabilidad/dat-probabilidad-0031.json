@@ -1,0 +1,28 @@
+{
+  "id": "dat-probabilidad-0031",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Una caja tiene $3$ pelotas rojas y $2$ azules. Se sacan dos al azar, una tras otra y sin reemplazo. ¿Cuál es la probabilidad de que las dos sean del mismo color? Escribe la respuesta como fracción o decimal.",
+  "answer": "2/5",
+  "accept": [
+    "8/20",
+    "0.4"
+  ],
+  "solution": "Ambas rojas: $\\frac35\\cdot\\frac24=\\frac{6}{20}$. Ambas azules: $\\frac25\\cdot\\frac14=\\frac{2}{20}$.\n$$\\frac{6}{20}+\\frac2{20}=\\frac{8}{20}=\\frac25$$",
+  "hint": "Suma la probabilidad de dos rojas y la de dos azules.",
+  "check": {
+    "answer": "Rational(2,5)"
+  }
+}

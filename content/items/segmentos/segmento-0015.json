@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0015",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.77,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0015",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "¿Cuál es la mejor integración de (2) y (3)?",
+      "options": [
+        "(2) y (3): Cada vez que se evoca un recuerdo, el cerebro lo reconstruye a partir de fragmentos, aunque pueden incorporarse detalles nuevos que nunca ocurrieron.",
+        "(2) y (3): Pueden incorporarse detalles nuevos que nunca ocurrieron, por lo que el cerebro reconstruye el recuerdo a partir de fragmentos.",
+        "(2) y (3): Cada vez que se evoca un recuerdo, el cerebro incorpora detalles nuevos que nunca ocurrieron.",
+        "(2) y (3): Cada vez que se evoca un recuerdo, el cerebro lo reconstruye a partir de fragmentos, por lo que pueden incorporarse detalles nuevos que nunca ocurrieron."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Marca una concesión que no existe.",
+        "Invierte la causalidad.",
+        "Pierde la idea de reconstrucción.",
+        "Presenta la consecuencia de la reconstrucción."
+      ],
+      "solution": "La clave conserva la reconstrucción y su consecuencia.",
+      "hint": "Identifica causa y consecuencia.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "¿Qué enunciado cierra mejor el párrafo después de (7)?",
+      "options": [
+        "Así, recordar y olvidar son procesos complementarios mediante los cuales la mente selecciona y reorganiza la información.",
+        "Así, el olvido es siempre preferible al recuerdo.",
+        "Así, recordar es un proceso que nunca se equivoca.",
+        "Así, olvidar y recordar son procesos opuestos que se anulan entre sí."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Sintetiza sin exagerar.",
+        "Generalización excesiva.",
+        "Contradice el texto.",
+        "Contradice la idea de que el olvido es útil."
+      ],
+      "solution": "El cierre debe sintetizar con precisión.",
+      "hint": "Evita absolutos.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Cuál reescritura de (4) la ejemplifica sin añadir afirmaciones sin sustento?",
+      "options": [
+        "(4): Por esta razón, dos testigos de un accidente siempre describen lo mismo.",
+        "(4): Por esta razón, dos testigos de un accidente pueden mentir sobre lo ocurrido.",
+        "(4): Por esta razón, dos testigos de un mismo accidente pueden describirlo de manera distinta, aun cuando ambos lo presenciaron.",
+        "(4): Por esta razón, dos testigos de un mismo accidente lo describen distinto porque uno presta menos atención."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Contradice la idea.",
+        "Cambia el sentido: no se trata de mentir.",
+        "Concreta con un caso verosímil y coherente.",
+        "Añade una causa sin sustento."
+      ],
+      "solution": "El ejemplo debe sostener la idea sin añadir causas nuevas.",
+      "hint": "Revisa que no cambie el sentido.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Cuál es la mejor integración de (6) y (7)?",
+      "options": [
+        "(6) y (7): El olvido, en consecuencia, no siempre es una falla del sistema, sino que permite descartar toda la información.",
+        "(6) y (7): El olvido, en consecuencia, no siempre es una falla del sistema, pues en ciertos casos permite descartar información irrelevante y concentrar los recursos en lo que resulta útil.",
+        "(6) y (7): El olvido no siempre es una falla del sistema; por lo tanto, en ciertos casos permite descartar información irrelevante.",
+        "(6) y (7): El olvido no siempre es una falla del sistema, aunque en ciertos casos permite descartar información irrelevante."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Exagera: no toda la información.",
+        "Explica con «pues» por qué no siempre es una falla.",
+        "Invierte la relación.",
+        "La concesión es incoherente."
+      ],
+      "solution": "La segunda idea explica la primera.",
+      "hint": "Identifica cuál enunciado explica a cuál.",
+      "operation": "integración"
+    }
+  ]
+}

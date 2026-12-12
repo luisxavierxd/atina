@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0014",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0014",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "¿Cuál es la mejor integración de (4) y (5)?",
+      "options": [
+        "(4) y (5): También influyen los hábitos de lectura, ya que la pantalla suele asociarse con la prisa; por ello, las notificaciones fragmentan la atención.",
+        "(4) y (5): También influyen los hábitos de lectura, pues la pantalla suele asociarse con la prisa y con interrupciones como las notificaciones, que fragmentan la atención del lector.",
+        "(4) y (5): También influyen los hábitos de lectura, ya que la pantalla suele asociarse con la prisa y las interrupciones, sin embargo las notificaciones fragmentan la atención.",
+        "(4) y (5): También influyen los hábitos de lectura, aunque las notificaciones fragmentan la atención del lector."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Invierte la relación: las notificaciones no son consecuencia de la prisa.",
+        "Subordina (5) como ejemplo de las interrupciones.",
+        "Introduce una oposición inexistente.",
+        "La concesión es incoherente y pierde información."
+      ],
+      "solution": "Las notificaciones ejemplifican las interrupciones mencionadas en (4).",
+      "hint": "Identifica la relación entre ambas ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Cuál reescritura de (7) concuerda mejor con lo que dice (3)?",
+      "options": [
+        "(7): Por consiguiente, lo decisivo no es solo el soporte, sino también las condiciones y la actitud con que se lee.",
+        "(7): Por consiguiente, el formato no influye en absoluto en la comprensión.",
+        "(7): Por consiguiente, lo decisivo es el formato en que se lee.",
+        "(7): Por consiguiente, las condiciones de lectura importan más que cualquier otro factor, incluido el soporte."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Respeta el «no únicamente» de (3).",
+        "Absoluto y contradice los estudios mencionados.",
+        "Contradice (3).",
+        "Sobredimensiona sin apoyo."
+      ],
+      "solution": "La conclusión debe ser matizada como el desarrollo.",
+      "hint": "Compara la conclusión con el planteamiento de (3).",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.7,
+      "stem": "¿Qué enunciado conviene insertar entre (2) y (3)?",
+      "options": [
+        "Estos resultados confirman que el papel es siempre superior.",
+        "Estos estudios prueban que la pantalla impide leer.",
+        "Estos estudios se hicieron con muchos lectores.",
+        "Estos hallazgos describen tendencias promedio, no una regla aplicable a cada lector."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Contradice (3).",
+        "Exagera.",
+        "No prepara el contraste.",
+        "Prepara el matiz que introduce (3)."
+      ],
+      "solution": "La adición debe abrir paso al «sin embargo».",
+      "hint": "Pregunta qué matiz espera el lector antes de (3).",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Cuál reescritura de (3) precisa mejor su relación con lo anterior y con lo que sigue?",
+      "options": [
+        "(3): Sin embargo, estas diferencias se deben exclusivamente al soporte material.",
+        "(3): Por lo tanto, estas diferencias no se deben únicamente al soporte material.",
+        "(3): No obstante, estas diferencias no obedecen solo al soporte material, sino también a otros factores.",
+        "(3): Sin embargo, estas diferencias no se deben al soporte material, sino a la prisa."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Contradice lo que sigue.",
+        "«Por lo tanto» no es adecuado.",
+        "Anuncia que habrá otros factores, que (4) desarrolla.",
+        "Excluye de manera absoluta el soporte."
+      ],
+      "solution": "La reescritura debe conservar el matiz y anunciar (4).",
+      "hint": "Revisa el matiz y el conector.",
+      "operation": "adición"
+    }
+  ]
+}

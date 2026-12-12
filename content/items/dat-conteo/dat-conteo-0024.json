@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0024",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se eligen $3$ personas de un grupo de $4$ hombres y $5$ mujeres para una comisión, de modo que haya al menos un hombre. ¿Cuántas comisiones distintas hay? Escribe el número.",
+  "answer": "74",
+  "accept": [],
+  "solution": "Total: $\\binom{9}{3}=84$. Sin hombres: $\\binom{5}{3}=10$.\n$$84-10=74$$",
+  "hint": "Resta del total las comisiones formadas sólo por mujeres.",
+  "check": {
+    "answer": "74"
+  }
+}

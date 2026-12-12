@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Tres amigos, Luis, Marta y Nora, se forman en la fila de un cine. ¿De cuántas maneras distintas pueden acomodarse?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$9$",
+    "$27$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: contar sólo las $3$ personas, sin considerar los órdenes.",
+    "Correcta: hay $3\\cdot2\\cdot1=6$ ordenamientos.",
+    "Error común: calcular $3\\times3$, permitiendo que una persona ocupe dos lugares.",
+    "Error común: calcular $3^3$, permitiendo repetir personas."
+  ],
+  "solution": "Primer lugar: $3$ opciones; segundo: $2$; tercero: $1$.\n$$3!=3\\cdot2\\cdot1=6$$",
+  "hint": "Cada lugar ocupado reduce en uno las personas disponibles.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "27"
+    ]
+  }
+}

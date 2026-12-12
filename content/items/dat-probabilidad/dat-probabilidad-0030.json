@@ -1,0 +1,27 @@
+{
+  "id": "dat-probabilidad-0030",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se lanzan dos dados comunes. ¿Cuál es la probabilidad de que el producto de los números obtenidos sea $12$? Escribe la respuesta como fracción.",
+  "answer": "1/9",
+  "accept": [
+    "4/36"
+  ],
+  "solution": "Parejas con producto $12$: $(2,6),(6,2),(3,4),(4,3)$.\n$$P=\\frac{4}{36}=\\frac19$$",
+  "hint": "Enlista las parejas de números cuyo producto es $12$.",
+  "check": {
+    "answer": "Rational(1,9)"
+  }
+}

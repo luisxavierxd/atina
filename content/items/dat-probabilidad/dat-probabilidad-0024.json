@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se elige una urna al azar lanzando una moneda. La urna A tiene $2$ bolas rojas y $2$ blancas; la urna B tiene $3$ rojas y $1$ blanca. Después se saca una bola de la urna elegida. ¿Cuál es la probabilidad de que sea roja?",
+  "options": [
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{5}{8}$",
+    "$\\frac{3}{4}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: dar la probabilidad de que sea blanca.",
+    "Error común: considerar sólo la urna A.",
+    "Correcta: $\\frac12\\cdot\\frac12+\\frac12\\cdot\\frac34=\\frac58$.",
+    "Error común: considerar sólo la urna B."
+  ],
+  "solution": "$$P=\\frac12\\cdot\\frac24+\\frac12\\cdot\\frac34=\\frac14+\\frac38=\\frac58$$",
+  "hint": "Calcula la probabilidad en cada urna y pondera por $\\frac12$.",
+  "check": {
+    "answer": "Rational(5,8)",
+    "options": [
+      "Rational(3,8)",
+      "Rational(1,2)",
+      "Rational(5,8)",
+      "Rational(3,4)"
+    ]
+  }
+}

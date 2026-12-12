@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "El candado de una bicicleta tiene $3$ ruedas y cada una muestra un dígito del $0$ al $9$. ¿Cuántas claves distintas se pueden formar?",
+  "options": [
+    "$30$",
+    "$100$",
+    "$720$",
+    "$1000$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: sumar $10+10+10$ en lugar de multiplicar.",
+    "Error común: usar sólo dos ruedas: $10^2$.",
+    "Error común: suponer que los dígitos no pueden repetirse: $10\\cdot9\\cdot8$.",
+    "Correcta: cada rueda tiene $10$ opciones: $10^3=1000$."
+  ],
+  "solution": "Los dígitos pueden repetirse.\n$$10\\times10\\times10=1000$$",
+  "hint": "¿Cuántas opciones tiene cada rueda, y se pueden repetir?",
+  "check": {
+    "answer": "1000",
+    "options": [
+      "30",
+      "100",
+      "720",
+      "1000"
+    ]
+  }
+}

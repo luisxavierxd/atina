@@ -113,6 +113,17 @@ function toQuestion(q, parts, problems) {
   };
 }
 
+/**
+ * Si el generador omitió `evidenceFor` en una pregunta de evidencia que dice “la pregunta
+ * anterior”, la relación es la pregunta inmediata anterior.
+ */
+export function inferEvidence(questions) {
+  questions.forEach((q, i) => {
+    if (!q.evidenceFor && i > 0 && q.skills[0]?.id === 'inf-evidencia' && /anterior/i.test(q.stem)) q.evidenceFor = questions[i - 1].qid;
+  });
+  return questions;
+}
+
 function yamlFront(obj) {
   return `---\n${YAML.stringify(obj).trimEnd()}\n---\n`;
 }
@@ -148,6 +159,7 @@ export function savePassage(r, fallback = {}, source = { model: MODEL, batch: BA
   const problems = [];
   const parts = r.passage.parts.map((p) => ({ label: p.label, lines: p.lines.map(String) }));
   const questions = r.questions.map((q) => toQuestion(q, parts, problems));
+  inferEvidence(questions);
   if (!questions.some((q) => q.evidenceFor)) problems.push('sin par de evidencia');
 
   const pdir = join(ROOT, 'content/passages');

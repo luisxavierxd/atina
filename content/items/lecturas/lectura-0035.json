@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0035",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-estructura",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "passageId": "lectura-0035",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué función cumple en el relato la escena de la terminal de la capital?",
+      "options": [
+        "Muestra lo que Inés imagina que ocurrió, aunque nadie se lo contó.",
+        "Anuncia lo que ocurrirá cuando Inés regrese a la cocina.",
+        "Retrocede al pasado de Chole para explicar el origen de los objetos que Inés encontró.",
+        "Describe el viaje que Inés hizo con su madre."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el narrador cuenta la escena como un hecho del pasado, no como imaginación de Inés.",
+        "Incorrecta: no anticipa el futuro; mira hacia atrás.",
+        "Correcta: es un retroceso que da sentido a la lata, la llave y las tapas.",
+        "Incorrecta: se trata del viaje de la abuela, no de Inés."
+      ],
+      "solution": "La escena ocurre «sesenta años antes» y alterna con la conversación del presente para explicar los objetos de la lata.",
+      "hint": "Fíjate en la frase con la que empieza el cuarto párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "La vendedora dice {{aquí no hace falta que suene}}. ¿Qué comunica con esa frase?",
+      "options": [
+        "Que la ciudad acoge a los recién llegados sin exigirles un origen conocido.",
+        "Que ella no recuerda ningún pueblo de la sierra.",
+        "Que Chole debe cambiar de nombre en la capital.",
+        "Que el lugar de donde viene Chole es poco importante y debe olvidarse."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: aunque no conoce el pueblo, le ofrece ayuda sin importar su procedencia.",
+        "Incorrecta: es verdad que no lo recuerda, pero la frase comunica algo más: que su origen no importa.",
+        "Incorrecta: nada sugiere cambio de nombre.",
+        "Incorrecta: no desprecia el lugar de origen; sólo señala que no es condición para ayudarla."
+      ],
+      "solution": "Tras decir que no conoce Los Tejocotes, la mujer le da un tamal; muestra una solidaridad que no exige credenciales.",
+      "hint": "Relaciona la frase con el gesto que sigue."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué representaban las tapas de refresco para Chole?",
+      "options": [
+        "Un juego que practicaba para olvidar el hambre.",
+        "Un registro de los días en que logró sostenerse sin deudas.",
+        "Un recuerdo de los refrescos que tomaba en su pueblo.",
+        "Un adorno para su primera vivienda."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto no habla de un juego.",
+        "Correcta: cada tapa marcaba un día de renta pagada sin pedir prestado.",
+        "Incorrecta: no se asocia con su pueblo.",
+        "Incorrecta: tenían una función práctica, no decorativa."
+      ],
+      "solution": "La madre explica que las tapas eran su «contabilidad»: cada una, un día de renta pagada sin deudas.",
+      "hint": "Atiende a lo que dice la madre de Inés al responder por las tapas."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 4–5: «Dentro había un puñado de tapas de refresco aplanadas, una llave sin cerradura y una fotografía de un camión»",
+        "Líneas 25–26: «Tenía un solo foco, y la familia de al lado pagaba la mitad de la luz»",
+        "Línea 6: «Todo olía a algo entre el óxido y el anís.»",
+        "Líneas 28–29: «Cada tapa era un día que había logrado pagar la renta sin pedir prestado.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: sólo enumera los objetos; no dice qué significaban.",
+        "Incorrecta: se refiere a las condiciones de la primera vivienda.",
+        "Incorrecta: describe el olor de la lata, no el significado de las tapas.",
+        "Correcta: la oración explica directamente qué marcaba cada tapa."
+      ],
+      "solution": "La madre afirma que cada tapa equivalía a un día de renta pagada sin pedir prestado.",
+      "hint": "Busca la oración que habla de lo que cada tapa significaba.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "Cuando Chole dice que en su pueblo {{llovía bonito}} y cambia de tema, esta expresión funciona como",
+      "options": [
+        "una descripción exacta del clima de su pueblo.",
+        "una manera amable de evitar contar un pasado doloroso.",
+        "una queja contra la vida en la capital.",
+        "una forma de presumir la riqueza de su familia."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: no pretende informar sobre el clima, sino cerrar la conversación.",
+        "Correcta: es una frase suave que evita hablar de lo difícil de su origen y su llegada.",
+        "Incorrecta: no critica la capital.",
+        "Incorrecta: nada sugiere riqueza; el relato muestra penurias."
+      ],
+      "solution": "Chole «nunca contó esa historia»; la frase suave le sirve para esquivar el tema.",
+      "hint": "Fíjate en lo que hace Chole inmediatamente después de decir la frase."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué idea expresa mejor el sentido del relato?",
+      "options": [
+        "Los objetos humildes pueden guardar la memoria del esfuerzo de quienes migraron.",
+        "Las personas que emigran del campo logran siempre una vida cómoda en la ciudad.",
+        "Los recuerdos dolorosos deben compartirse siempre con la familia.",
+        "Es mejor tirar las cosas viejas para no cargar con el pasado."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la lata de objetos baratos revela la historia de la llegada y del trabajo de Chole.",
+        "Incorrecta: el relato muestra dificultades y no promete comodidad.",
+        "Incorrecta: Chole nunca los contó y el relato no lo reprocha.",
+        "Incorrecta: Inés entiende justamente lo contrario."
+      ],
+      "solution": "La conclusión («guardaba pruebas de que había llegado») unifica los objetos y el esfuerzo de la migrante.",
+      "hint": "Piensa en lo que Inés entiende al final."
+    }
+  ]
+}

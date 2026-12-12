@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se lanzan dos dados comunes. ¿Cuál es la probabilidad de que salga al menos un $6$?",
+  "options": [
+    "$\\frac{5}{36}$",
+    "$\\frac{11}{36}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{25}{36}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: contar sólo cuando el primer dado es $6$ y el segundo no.",
+    "Correcta: $1-\\frac{25}{36}=\\frac{11}{36}$.",
+    "Error común: sumar $\\frac16+\\frac16$ sin quitar $(6,6)$ repetido.",
+    "Error común: dar la probabilidad de que no salga ningún $6$."
+  ],
+  "solution": "Ningún $6$: $\\frac56\\cdot\\frac56=\\frac{25}{36}$.\n$$1-\\frac{25}{36}=\\frac{11}{36}$$",
+  "hint": "Usa el evento complementario.",
+  "check": {
+    "answer": "Rational(11,36)",
+    "options": [
+      "Rational(5,36)",
+      "Rational(11,36)",
+      "Rational(1,3)",
+      "Rational(25,36)"
+    ]
+  }
+}

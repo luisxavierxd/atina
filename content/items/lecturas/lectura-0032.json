@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0032",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": -0.44,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "passageId": "lectura-0032",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué efecto tiene la comparación en líneas 11–12?",
+      "options": [
+        "Muestra que Don Efrén trata al proyector con familiaridad y cariño, como a un compañero que envejeció con él.",
+        "Indica que el proyector es un aparato peligroso que debe manejarse con cautela.",
+        "Sugiere que Don Efrén tiene prisa por deshacerse de una máquina inservible.",
+        "Revela que el proyector fue regalo de una persona querida que ya murió."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: saludar a un caballo viejo evoca trato afectuoso hacia un ser conocido y gastado por los años.",
+        "Incorrecta: el texto no habla de peligro; el gesto es de ternura, no de precaución.",
+        "Incorrecta: Don Efrén no quiere deshacerse de la máquina; la conoce y la estima.",
+        "Incorrecta: no se menciona ningún regalo ni persona fallecida."
+      ],
+      "solution": "La comparación con «saludar a un caballo viejo» y la frase sobre oír «el cansancio de las cosas» muestran un vínculo afectuoso y duradero con el proyector.",
+      "hint": "Piensa en cómo se trata a un animal viejo y conocido."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "En la oración línea 24, la expresión «no se alteró» significa que",
+      "options": [
+        "no se enojó con el público.",
+        "no se inquietó ni perdió la calma.",
+        "no cambió su aspecto físico.",
+        "no modificó el orden de la función."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto no menciona enojo; «alterarse» aquí no es enfadarse.",
+        "Correcta: «alterarse» es perturbarse, y lo que sigue (bajar con calma por una vela) confirma su serenidad.",
+        "Incorrecta: se refiere a su ánimo, no a su apariencia.",
+        "Incorrecta: «alterar» no se usa aquí con el sentido de cambiar un orden."
+      ],
+      "solution": "Tras el corte de la película, Don Efrén actúa con calma: baja, toma una vela y avisa que arreglará la cinta en un minuto.",
+      "hint": "Fíjate en lo que hace Don Efrén justo después."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué rasgo de Don Efrén se deduce de su reacción cuando la película se corta?",
+      "options": [
+        "Es indiferente al destino del cine.",
+        "Es temeroso de los reclamos del público.",
+        "Es sereno y competente en su oficio.",
+        "Es descuidado con el equipo del cine."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: su cuidado al reparar la cinta muestra interés, no indiferencia.",
+        "Incorrecta: el público apenas murmura y él no muestra miedo.",
+        "Correcta: resuelve el problema con calma y rapidez, como quien conoce bien su trabajo.",
+        "Incorrecta: contradice su trato cuidadoso del proyector y la película."
+      ],
+      "solution": "Ante el corte, resuelve sin alterarse con una vela y promete arreglarlo en un minuto: serenidad y dominio del oficio.",
+      "hint": "Observa qué hace y cómo habla ante la interrupción."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 23–24: «Un murmullo de decepción recorrió las butacas.»",
+        "Líneas 24–25: «Don Efrén no se alteró: bajó, tomó una vela del cajón de emergencias y la encendió en el pasillo.»",
+        "Líneas 10–11: «Subió a la cabina por la escalera de caracol, que crujía en el mismo escalón de siempre.»",
+        "Líneas 12–13: «Durante décadas había sabido, por el zumbido, si la lámpara estaba por fundirse»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: describe la reacción del público, no la de Don Efrén.",
+        "Correcta: muestra su calma y su manera práctica de resolver el imprevisto.",
+        "Incorrecta: describe un trayecto rutinario, no su actuación ante el problema.",
+        "Incorrecta: habla de su experiencia previa con la lámpara, no de su reacción al corte."
+      ],
+      "solution": "La acción de bajar y encender una vela sin alterarse es la prueba directa de su serenidad.",
+      "hint": "Busca la frase que describa su conducta en el momento del corte.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Cuál es la idea central del cuento?",
+      "options": [
+        "Los cines pequeños desaparecen porque el público prefiere otras formas de entretenimiento.",
+        "Un lugar con pocos asistentes conserva su sentido mientras alguien lo cuide y alguien lo valore.",
+        "Las películas mudas son más valiosas que las películas modernas.",
+        "Los empleados antiguos deben jubilarse cuando una empresa cierra."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto sugiere el declive, pero no es su idea central ni explica sus causas.",
+        "Correcta: Don Efrén cuida la función hasta el final y el niño y el hombre del abrigo valoran la experiencia, aunque sean pocos.",
+        "Incorrecta: la comedia muda es sólo la película de esa noche.",
+        "Incorrecta: el cuento no trata de jubilaciones."
+      ],
+      "solution": "La sala con once personas, la reparación de la cinta, el aplauso del niño y el agradecimiento del visitante muestran que el cine conserva su sentido por quienes lo sostienen.",
+      "hint": "Piensa en lo que Don Efrén concluye sobre las once personas y en el final."
+    }
+  ]
+}

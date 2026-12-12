@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Un club de ajedrez de Mérida tiene $7$ miembros y debe elegir presidente, secretario y tesorero, todos distintos. ¿De cuántas maneras puede hacerse?",
+  "options": [
+    "$21$",
+    "$35$",
+    "$210$",
+    "$343$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: multiplicar $7\\times3$.",
+    "Error común: usar combinación $\\binom{7}{3}$, ignorando que los cargos distinguen el orden.",
+    "Correcta: $7\\cdot6\\cdot5=210$, pues importa el cargo.",
+    "Error común: permitir que una persona ocupe varios cargos: $7^3$."
+  ],
+  "solution": "Importa quién ocupa cada cargo y no se repiten personas.\n$$7\\cdot6\\cdot5=210$$",
+  "hint": "Los cargos son distintos: el orden sí importa.",
+  "check": {
+    "answer": "210",
+    "options": [
+      "21",
+      "35",
+      "210",
+      "343"
+    ]
+  }
+}

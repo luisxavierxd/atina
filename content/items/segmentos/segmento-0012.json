@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0012",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.28,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0012",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.8,
+      "stem": "¿Qué enunciado debe eliminarse porque no se relaciona con el tema del párrafo?",
+      "options": [
+        "Eliminar el enunciado (1)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (3)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Presenta el tema; sin él no se sabe de qué trata el párrafo.",
+        "Cierra el ciclo y da sentido de continuidad.",
+        "Es una preferencia personal ajena a la explicación del ciclo del agua.",
+        "Describe una etapa necesaria del proceso."
+      ],
+      "solution": "El enunciado (5) habla de un gusto personal sobre el futbol y no aporta nada a la explicación del ciclo.",
+      "hint": "Busca la oración que no describe ninguna etapa del ciclo.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la mejor manera de integrar (3) y (4) en un solo enunciado?",
+      "options": [
+        "(3) y (4): El vapor sube a la atmósfera y, al enfriarse, forma pequeñas gotas que dan origen a las nubes.",
+        "(3) y (4): El vapor sube a la atmósfera y se enfría, sin embargo forma pequeñas gotas que dan origen a las nubes.",
+        "(3) y (4): El vapor sube a la atmósfera y se enfría, al enfriarse el vapor forma pequeñas gotas que dan origen a las nubes.",
+        "(3) y (4): El vapor sube a la atmósfera y forma las nubes."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Une las ideas en orden, sin repetir y con la relación temporal correcta.",
+        "«Sin embargo» marca oposición, que no existe entre ambas ideas.",
+        "Repite «enfriarse» y une con coma dos oraciones completas.",
+        "Elimina el enfriamiento y las gotas, información necesaria."
+      ],
+      "solution": "La clave fusiona ambas ideas con una subordinada temporal («al enfriarse») y conserva toda la información.",
+      "hint": "Revisa que el conector respete la relación entre las ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Cuál reescritura de (2) sustituye la enumeración por un término general sin cambiar el sentido?",
+      "options": [
+        "(2): El sol calienta los mares y el agua se convierte en vapor.",
+        "(2): El sol calienta las superficies de agua del planeta y esta se convierte en vapor.",
+        "(2): El sol calienta todo el planeta y todo se convierte en vapor.",
+        "(2): El sol calienta los mares, los ríos, los lagos y los océanos, y el agua se convierte en vapor."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Reduce la enumeración a un solo caso; eso no es generalizar.",
+        "«Superficies de agua» abarca mares, ríos y lagos.",
+        "Cambia el sentido: no todo se evapora.",
+        "Alarga la enumeración en lugar de resumirla."
+      ],
+      "solution": "Generalizar es reemplazar una lista por un término que la abarque; «superficies de agua» lo logra y conserva el sentido.",
+      "hint": "Un término general debe cubrir todos los casos y ninguno más.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué enunciado conviene agregar al final para cerrar el párrafo?",
+      "options": [
+        "Los helados se derriten cuando hace calor.",
+        "El agua es incolora, inodora e insípida.",
+        "Por eso es mejor lavar el coche con cubeta.",
+        "Gracias a este ciclo, el agua se renueva y está disponible para los seres vivos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Tema ajeno al ciclo del agua.",
+        "Es un dato cierto pero no cierra la idea del ciclo.",
+        "«Por eso» no tiene antecedente lógico en el texto.",
+        "Retoma el proceso y explica su importancia."
+      ],
+      "solution": "Un cierre debe retomar la idea central; la clave explica por qué el ciclo importa.",
+      "hint": "La adición debe conectar con lo dicho y cerrar.",
+      "operation": "adición"
+    }
+  ]
+}

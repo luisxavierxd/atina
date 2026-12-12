@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "De un grupo de $6$ estudiantes se elegirá una comisión de $2$ personas, sin cargos distintos. ¿Cuántas comisiones diferentes se pueden formar?",
+  "options": [
+    "$8$",
+    "$12$",
+    "$15$",
+    "$30$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: sumar $6+2$.",
+    "Error común: multiplicar $6\\times2$.",
+    "Correcta: $\\binom{6}{2}=\\frac{6\\cdot5}{2}=15$.",
+    "Error común: calcular $6\\cdot5$ sin dividir entre $2$, como si el orden importara."
+  ],
+  "solution": "El orden no importa, así que se usa una combinación.\n$$\\binom{6}{2}=15$$",
+  "hint": "¿La comisión {Ana, Beto} es distinta de {Beto, Ana}?",
+  "check": {
+    "answer": "15",
+    "options": [
+      "8",
+      "12",
+      "15",
+      "30"
+    ]
+  }
+}

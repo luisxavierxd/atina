@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "En una cuadrícula de calles, un repartidor va de la esquina inferior izquierda a la superior derecha avanzando sólo $4$ cuadras a la derecha y $3$ hacia arriba, en cualquier orden. ¿Cuántas rutas distintas hay?",
+  "options": [
+    "$12$",
+    "$21$",
+    "$35$",
+    "$70$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: multiplicar $4\\times3$.",
+    "Error común: calcular $\\binom{7}{2}$.",
+    "Correcta: elegir cuáles $3$ de los $7$ pasos son hacia arriba: $\\binom{7}{3}=35$.",
+    "Error común: calcular $\\binom{8}{4}$."
+  ],
+  "solution": "Cada ruta es una sucesión de $7$ pasos con $4$ D y $3$ A.\n$$\\binom{7}{3}=\\frac{7\\cdot6\\cdot5}{6}=35$$",
+  "hint": "Una ruta queda determinada por los lugares en que va hacia arriba.",
+  "check": {
+    "answer": "35",
+    "options": [
+      "12",
+      "21",
+      "35",
+      "70"
+    ]
+  }
+}

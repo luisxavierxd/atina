@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "De $7$ vecinos se elige un comité de $3$ personas. Ana y Beto son dos de ellos y no pueden estar juntos en el comité. ¿Cuántos comités son posibles?",
+  "options": [
+    "$5$",
+    "$25$",
+    "$30$",
+    "$35$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: contar sólo los comités que sí tienen a ambos.",
+    "Error común: restar dos veces los comités con ambos: $35-10$.",
+    "Correcta: $\\binom{7}{3}-\\binom{5}{1}=35-5=30$.",
+    "Error común: no aplicar la restricción."
+  ],
+  "solution": "Total: $\\binom{7}{3}=35$. Comités con Ana y Beto: falta elegir $1$ de los otros $5$, es decir $5$.\n$$35-5=30$$",
+  "hint": "Cuenta todos y resta los que incumplen la condición.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "5",
+      "25",
+      "30",
+      "35"
+    ]
+  }
+}

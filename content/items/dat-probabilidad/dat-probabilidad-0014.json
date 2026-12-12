@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se lanzan dos monedas justas. ¿Cuál es la probabilidad de que ambas caigan en águila?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{4}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: hay $4$ resultados igualmente probables y sólo uno es AA: $\\frac14$.",
+    "Error común: contar sólo $3$ resultados (AA, AS, SS), que no son igualmente probables.",
+    "Error común: sumar $\\frac12+\\frac12$ en lugar de multiplicar.",
+    "Error común: dar la probabilidad de al menos un sol."
+  ],
+  "solution": "$$P=\\frac12\\cdot\\frac12=\\frac14$$",
+  "hint": "Los lanzamientos son independientes: multiplica.",
+  "check": {
+    "answer": "Rational(1,4)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(1,3)",
+      "Rational(1,2)",
+      "Rational(3,4)"
+    ]
+  }
+}

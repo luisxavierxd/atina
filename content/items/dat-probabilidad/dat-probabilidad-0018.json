@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se lanzan tres monedas justas. ¿Cuál es la probabilidad de obtener al menos un águila?",
+  "options": [
+    "$\\frac{1}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{7}{8}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: dar la probabilidad de ningún águila (o de tres águilas).",
+    "Error común: suponer que basta una moneda y no combinar.",
+    "Error común: calcular $1-\\frac14$, usando sólo dos monedas.",
+    "Correcta: $1-P(\\text{ningún águila})=1-\\frac18=\\frac78$."
+  ],
+  "solution": "Complemento: las tres caen sol, con probabilidad $\\left(\\frac12\\right)^3=\\frac18$.\n$$1-\\frac18=\\frac78$$",
+  "hint": "Es más fácil calcular la probabilidad de que no haya ninguna águila.",
+  "check": {
+    "answer": "Rational(7,8)",
+    "options": [
+      "Rational(1,8)",
+      "Rational(1,2)",
+      "Rational(3,4)",
+      "Rational(7,8)"
+    ]
+  }
+}

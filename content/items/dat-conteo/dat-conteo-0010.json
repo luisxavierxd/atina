@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Una brigada de salud tiene $5$ enfermeras y $4$ enfermeros. ¿De cuántas maneras se puede formar un equipo con $2$ enfermeras y $1$ enfermero?",
+  "options": [
+    "$14$",
+    "$20$",
+    "$40$",
+    "$84$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: sumar $\\binom{5}{2}+4$.",
+    "Error común: usar $5\\cdot4$, sin tomar en cuenta que son $2$ enfermeras.",
+    "Correcta: $\\binom{5}{2}\\cdot4=10\\cdot4=40$.",
+    "Error común: elegir $3$ personas cualesquiera: $\\binom{9}{3}$."
+  ],
+  "solution": "Enfermeras: $\\binom{5}{2}=10$. Enfermero: $4$.\n$$10\\times4=40$$",
+  "hint": "Cuenta por separado cada grupo y luego combina.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "14",
+      "20",
+      "40",
+      "84"
+    ]
+  }
+}

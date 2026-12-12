@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "En una tómbola hay $20$ boletos numerados del $1$ al $20$. Si se extrae un boleto al azar, ¿cuál es la probabilidad de que su número sea múltiplo de $5$?",
+  "options": [
+    "$\\frac{1}{20}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{4}{5}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: considerar un solo resultado favorable.",
+    "Correcta: los múltiplos son $5,10,15,20$: $\\frac{4}{20}=\\frac{1}{5}$.",
+    "Error común: usar $\\frac{5}{20}$, tomando el $5$ como número de casos favorables.",
+    "Error común: dar la probabilidad del complemento."
+  ],
+  "solution": "Hay $4$ múltiplos de $5$ entre $1$ y $20$.\n$$P=\\frac{4}{20}=\\frac{1}{5}$$",
+  "hint": "Enlista los múltiplos de $5$ hasta $20$.",
+  "check": {
+    "answer": "Rational(1,5)",
+    "options": [
+      "Rational(1,20)",
+      "Rational(1,5)",
+      "Rational(1,4)",
+      "Rational(4,5)"
+    ]
+  }
+}

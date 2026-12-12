@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "En una tómbola de feria hay $9$ pelotas blancas y $6$ doradas. Si se saca una pelota al azar, ¿cuál es la probabilidad de que sea dorada?",
+  "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{2}{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: usar $\\frac{1}{6}$, como si sólo hubiera una pelota dorada.",
+    "Correcta: hay $6$ doradas de $15$: $\\frac{6}{15}=\\frac{2}{5}$.",
+    "Error común: es la probabilidad de sacar blanca ($\\frac{9}{15}$).",
+    "Error común: comparar doradas contra blancas ($\\frac{6}{9}$) en lugar de contra el total."
+  ],
+  "solution": "Casos favorables: $6$; casos posibles: $9+6=15$.\n$$P=\\frac{6}{15}=\\frac{2}{5}$$",
+  "hint": "Divide las pelotas doradas entre el total.",
+  "check": {
+    "answer": "Rational(2,5)",
+    "options": [
+      "Rational(1,6)",
+      "Rational(2,5)",
+      "Rational(3,5)",
+      "Rational(2,3)"
+    ]
+  }
+}

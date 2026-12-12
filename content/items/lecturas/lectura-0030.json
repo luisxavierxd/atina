@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0030",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "passageId": "lectura-0030",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál es la tesis central del texto?",
+      "options": [
+        "El tiempo de traslado es un costo real que debería contabilizarse en las decisiones urbanas.",
+        "Los trabajadores deberían mudarse cerca de su empleo aunque las viviendas sean caras.",
+        "El transporte público es más eficiente que los automóviles privados.",
+        "Las encuestas son el único modo de medir la calidad de vida en una ciudad."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el autor sostiene que el tiempo perdido se ignora y propone cuantificarlo.",
+        "El autor sostiene que muchos no pueden hacerlo.",
+        "El texto no compara tipos de transporte.",
+        "No se afirma eso; la encuesta es sólo un apoyo."
+      ],
+      "solution": "El autor muestra cifras de horas perdidas, critica que no se contabilicen y propone estimarlas en cada proyecto.",
+      "hint": "Piensa en qué propone el último párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué sugiere el autor al decir que el tiempo de traslado líneas 13–14?",
+      "options": [
+        "Que los planificadores no pagan nada por los pasajes.",
+        "Que quienes planifican no incluyen ese tiempo en sus cálculos de costos y por eso no pesa en sus decisiones.",
+        "Que el transporte público debería ser gratuito.",
+        "Que los habitantes no valoran su propio tiempo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El sentido es figurado: “gratuito” alude a que no se contabiliza.",
+        "Correcta: lo que no se contabiliza no entra en el cálculo de quienes deciden.",
+        "El autor no habla de tarifas.",
+        "El autor dice lo contrario: lo considera “carísimo” para los habitantes."
+      ],
+      "solution": "La oración contrasta el tiempo “gratuito” para planificadores con “carísimo” para quienes lo viven.",
+      "hint": "Observa la frase anterior sobre lo que se mide y lo que no."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 10–11: «rara vez se pregunta cuánto vale una hora que no puede dedicarse a estudiar»",
+        "Líneas 31–32: «Una ciudad que presume de eficiente debería poder decir cuánta vida de sus habitantes»",
+        "Líneas 4–5: «Quien pasa dos horas al día en trayecto, cinco días a la semana»",
+        "Líneas 21–22: «quien elige una vivienda barata en las afueras acepta el trayecto largo a cambio»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: indica que no se valora el tiempo en el cálculo de costos.",
+        "Es una ironía de la conclusión, no explica por qué el tiempo no pesa.",
+        "Es una cifra de ejemplo, no muestra que quienes planifican la ignoren.",
+        "Es la objeción que el autor refuta, no su evidencia."
+      ],
+      "solution": "Si “rara vez se pregunta” cuánto vale ese tiempo, no se incluye en las decisiones.",
+      "hint": "Busca dónde se dice lo que suele medirse y lo que casi no.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "Según la encuesta, ¿aproximadamente cuántos trabajadores dijeron que no encontraron vivienda asequible cerca de su empleo?",
+      "options": [
+        "Cerca de 580",
+        "Cerca de 910",
+        "Cerca de 1,540",
+        "Cerca de 2,400"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: 38 % de 2,400 es 912 trabajadores con trayectos largos, y 64 % de ellos es cerca de 584.",
+        "Es el número de quienes viajan más de noventa minutos, no de quienes respondieron lo del párrafo.",
+        "Resulta de aplicar el 64 % al total de encuestados y no al grupo que viaja más de noventa minutos.",
+        "Es el total de encuestados."
+      ],
+      "solution": "El 64 % se refiere sólo a quienes viajan más de noventa minutos: 0.38 × 2,400 = 912; 0.64 × 912 ≈ 584.",
+      "hint": "Identifica a qué grupo se refiere cada porcentaje."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "En línea 26, la palabra “abanico” se refiere a",
+      "options": [
+        "un objeto para dar aire",
+        "una gama de opciones",
+        "una cantidad de dinero",
+        "un grupo de personas"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es el sentido literal, que no cabe en el contexto.",
+        "Correcta: el autor habla de pocas opciones de vivienda disponibles.",
+        "No se habla de dinero, sino de alternativas.",
+        "No se refiere a personas."
+      ],
+      "solution": "El texto dice que quienes viajan lejos no encontraron vivienda pagable cerca: pocas alternativas.",
+      "hint": "Observa la oración sobre “elección”."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cómo responde el autor a la objeción de que nadie obliga a vivir lejos?",
+      "options": [
+        "Reconoce que los trabajadores prefieren viajar para vivir más tranquilos.",
+        "Señala que la mayoría de quienes viajan mucho no encontró una vivienda asequible cerca, por lo que no hay verdadera elección.",
+        "Afirma que la vivienda cercana siempre es más barata.",
+        "Propone que los trabajadores cambien de empleo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Reconoce lo contrario: no hay verdadera elección.",
+        "Correcta: usa el 64 % para mostrar que la oferta no es comparable.",
+        "No afirma eso.",
+        "No hace tal propuesta."
+      ],
+      "solution": "El autor dice que el argumento tendría fuerza “si la oferta fuera comparable”, pero el 64 % no encontró opciones.",
+      "hint": "Relee la respuesta del autor a la objeción."
+    }
+  ]
+}

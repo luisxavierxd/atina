@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0034",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "De una baraja española de $40$ cartas (10 de cada palo) se sacan dos cartas sin reemplazo. ¿Cuál es la probabilidad de que ambas sean de oros? Escribe la respuesta como fracción simplificada.",
+  "answer": "3/52",
+  "accept": [],
+  "solution": "$$\\frac{10}{40}\\cdot\\frac{9}{39}=\\frac{90}{1560}=\\frac{3}{52}$$",
+  "hint": "Después de sacar una carta de oros, quedan $9$ oros entre $39$ cartas.",
+  "check": {
+    "answer": "Rational(3,52)"
+  }
+}

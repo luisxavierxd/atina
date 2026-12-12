@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0018",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.02,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0018",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Qué enunciado se aparta de la discusión y debe eliminarse?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (1)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un argumento a favor del uniforme.",
+        "Es un argumento en contra y ayuda a la conclusión.",
+        "Habla de uniformes deportivos, no del escolar.",
+        "Plantea la polémica."
+      ],
+      "solution": "El enunciado (6) trata un tema distinto y no aporta a la argumentación.",
+      "hint": "Distingue entre argumentos y datos ajenos.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál es la mejor integración de (4) y (5)?",
+      "options": [
+        "(4) y (5): Otros sostienen que la libertad de elegir la ropa fomenta la identidad personal y señalan, además, que el uniforme puede resultar costoso para algunas familias.",
+        "(4) y (5): Otros sostienen que la libertad de elegir la ropa fomenta la identidad personal, por lo tanto el uniforme puede resultar costoso para algunas familias.",
+        "(4) y (5): Otros sostienen que la libertad de elegir la ropa fomenta la identidad personal, pero también señalan que el uniforme puede resultar costoso.",
+        "(4) y (5): Otros sostienen que el uniforme es costoso y fomenta la identidad personal."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Suma dos argumentos de la misma postura con un conector aditivo.",
+        "Presenta una consecuencia que no existe.",
+        "«Pero» introduce una oposición falsa: ambos argumentos van en el mismo sentido.",
+        "Atribuye al uniforme un efecto contrario al que se plantea."
+      ],
+      "solution": "Ambos son argumentos contra el uniforme y se suman con «además».",
+      "hint": "Identifica la relación lógica entre las dos ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué enunciado conviene agregar después de (5) para respaldar ese argumento?",
+      "options": [
+        "El uniforme puede costar dinero a algunas familias.",
+        "Por ejemplo, comprar varias piezas por ciclo escolar representa un gasto considerable en hogares con varios hijos.",
+        "Por lo tanto, el uniforme debe prohibirse.",
+        "Los uniformes de las escuelas privadas son más bonitos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Repite lo que ya dice (5).",
+        "Ejemplifica el costo y refuerza el argumento.",
+        "Concluye con una postura sin sustento previo.",
+        "Afirmación subjetiva ajena al costo."
+      ],
+      "solution": "Un ejemplo concreto respalda el argumento sin repetirlo.",
+      "hint": "Un buen apoyo es nuevo y pertinente.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (7) concreta mejor la idea final?",
+      "options": [
+        "(7): En conclusión, el uniforme debería ser obligatorio en todas las escuelas del país.",
+        "(7): En conclusión, la decisión debería considerar los gustos de todos en general.",
+        "(7): En conclusión, la decisión debería equilibrar la igualdad económica con la libertad de expresión de los estudiantes.",
+        "(7): En conclusión, la decisión debería depender únicamente de los padres de familia."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Toma partido de forma absoluta.",
+        "Es vaga.",
+        "Precisa qué igualdad y qué libertad se equilibran, de acuerdo con el texto.",
+        "Excluye a los demás actores."
+      ],
+      "solution": "Particularizar es volver precisa una idea general; la clave retoma lo argumentado.",
+      "hint": "Compara con los argumentos (2) y (4).",
+      "operation": "particularización"
+    }
+  ]
+}

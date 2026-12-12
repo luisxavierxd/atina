@@ -1,0 +1,28 @@
+{
+  "id": "dat-probabilidad-0029",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Una bolsa contiene $2$ canicas rojas, $3$ verdes y $5$ amarillas. Si se saca una al azar, ¿cuál es la probabilidad de que sea roja? Escribe la respuesta como fracción o decimal.",
+  "answer": "1/5",
+  "accept": [
+    "2/10",
+    "0.2"
+  ],
+  "solution": "Total: $2+3+5=10$.\n$$P=\\frac{2}{10}=\\frac15$$",
+  "hint": "Divide las canicas rojas entre el total de canicas.",
+  "check": {
+    "answer": "Rational(1,5)"
+  }
+}

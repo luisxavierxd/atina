@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0025",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se lanzan $4$ monedas justas. ¿Cuál es la probabilidad de obtener exactamente $2$ águilas?",
+  "options": [
+    "$\\frac{1}{16}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: considerar una sola secuencia, como AASS.",
+    "Error común: contar $4$ secuencias favorables en vez de $6$.",
+    "Correcta: $\\frac{\\binom42}{16}=\\frac{6}{16}=\\frac38$.",
+    "Error común: suponer que, como son $2$ de $4$, la probabilidad es $\\frac12$."
+  ],
+  "solution": "Hay $2^4=16$ secuencias; las favorables son $\\binom42=6$.\n$$\\frac{6}{16}=\\frac38$$",
+  "hint": "¿En cuántas posiciones puedes colocar las $2$ águilas?",
+  "check": {
+    "answer": "Rational(3,8)",
+    "options": [
+      "Rational(1,16)",
+      "Rational(1,4)",
+      "Rational(3,8)",
+      "Rational(1,2)"
+    ]
+  }
+}

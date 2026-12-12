@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0023",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "¿Cuántas ordenaciones distintas de las letras de la palabra CASAS se pueden formar? Escribe el número.",
+  "answer": "30",
+  "accept": [],
+  "solution": "Hay $5$ letras con la A repetida dos veces y la S repetida dos veces.\n$$\\frac{5!}{2!\\,2!}=\\frac{120}{4}=30$$",
+  "hint": "Divide entre las permutaciones de cada letra repetida.",
+  "check": {
+    "answer": "30"
+  }
+}

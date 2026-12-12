@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0028",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.53,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "passageId": "lectura-0028",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea principal del Texto A?",
+      "options": [
+        "Los asistentes de redacción deben prohibirse en las escuelas.",
+        "Los asistentes de redacción pueden incorporarse a la enseñanza si se acompañan de un buen diseño pedagógico.",
+        "Las calculadoras y los correctores ortográficos hicieron que los alumnos olvidaran lo aprendido.",
+        "Los textos escritos con asistente siempre son mejores que los escritos sin él."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El autor argumenta lo contrario.",
+        "Correcta: reconoce riesgos, pero propone manejarlos con estrategias de enseñanza.",
+        "Menciona esos temores como antecedente, pero no afirma que fueran ciertos.",
+        "“Siempre” exagera: el autor habla de la experiencia de un semestre."
+      ],
+      "solution": "El Texto A concluye que el riesgo se combate con diseño pedagógico y no con prohibiciones.",
+      "hint": "Fíjate en el último párrafo del Texto A."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué argumento ofrece el Texto A contra la prohibición de los asistentes?",
+      "options": [
+        "Que la prohibición volvería innecesarias las calculadoras.",
+        "Que los alumnos escribirían peor sin asistente.",
+        "Que prohibirlos llevaría a que se usaran a escondidas y sin orientación.",
+        "Que los profesores no podrían revisar los ensayos."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No se menciona esa relación.",
+        "El texto no afirma que escribirían peor, sino que se evita una guía.",
+        "Correcta: el autor dice que prohibir “sólo garantiza que se use a escondidas y sin guía”.",
+        "No se plantea ese problema de revisión."
+      ],
+      "solution": "La última oración del Texto A ofrece la razón: la prohibición no impide el uso y elimina la guía del docente.",
+      "hint": "Busca la frase que contiene “prohibir”."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "En el Texto B, línea 30 significa que la experiencia de la autora es",
+      "options": [
+        "más breve",
+        "menos favorable",
+        "más antigua",
+        "menos frecuente"
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no compara duración.",
+        "Correcta: “halagüeña” significa prometedora o favorable; la autora ve resultados menos positivos.",
+        "No se compara cuánto tiempo lleva cada docente.",
+        "No se habla de frecuencia."
+      ],
+      "solution": "La autora describe a continuación efectos negativos (ensayos parecidos, pérdida de voz), en contraste con el entusiasmo de su colega.",
+      "hint": "Observa qué describe la autora después de esa frase."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿En qué coinciden los dos textos?",
+      "options": [
+        "En que los asistentes deben prohibirse en el bachillerato.",
+        "En que los ensayos escritos con asistente tienen menos errores gramaticales.",
+        "En que el proceso de escritura debe evaluarse además del producto.",
+        "En que el asistente debe usarse sólo después del primer borrador."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Ninguno de los dos autores propone prohibirlos.",
+        "Correcta: A lo observa en la primera revisión y B afirma que “los errores gramaticales disminuyen”.",
+        "Esto lo plantea sólo el Texto A.",
+        "Esto lo propone sólo el Texto B."
+      ],
+      "solution": "A dice que los textos con asistente tenían menos errores; B admite que los errores disminuyen.",
+      "hint": "Busca un efecto que ambos autores reconocen aunque lo valoren distinto."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "Ante el dato del Texto A de que los estudiantes pasaron de dos a cuatro párrafos, ¿qué respondería probablemente la autora del Texto B?",
+      "options": [
+        "Que un texto más largo prueba que los alumnos pensaron más.",
+        "Que escribir más no garantiza que el pensamiento sea propio, pues los ensayos con asistente tienden a parecerse.",
+        "Que los alumnos deberían escribir menos para no depender del asistente.",
+        "Que la extensión de un ensayo no tiene relación con su calidad gramatical."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice la postura de la autora, que desconfía de la apariencia de competencia.",
+        "Correcta: B sostiene que con el asistente se pierde la voz propia aunque el texto sea más fluido.",
+        "B no propone escribir menos, sino demorar el uso del asistente.",
+        "Es un tema que B no discute."
+      ],
+      "solution": "La autora del B sostiene que los textos fluidos aparentan una competencia que no existe y que se parecen entre sí.",
+      "hint": "Piensa en qué critica el Texto B del texto “limpio y fluido”."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 25–26: «tiene una apariencia de competencia que no corresponde a ninguna competencia real»",
+        "Líneas 40–41: «Como el andamio, el asistente debe retirarse cuando el edificio puede sostenerse»",
+        "Líneas 31–33: «sus ensayos se parecen entre sí: la misma estructura de apertura, los mismos conectores, la misma cautela»",
+        "Líneas 38–39: «que el estudiante escriba primero solo, con sus tropiezos»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es una crítica general al texto fluido, pero no se refiere a que los ensayos se parezcan ni a su relación con la cantidad escrita.",
+        "Es la propuesta de la autora, no explica por qué la extensión no basta.",
+        "Correcta: describe la uniformidad de los ensayos con asistente, que respalda que escribir más no significa pensar por sí mismo.",
+        "Es una recomendación de método, no una observación sobre los ensayos."
+      ],
+      "solution": "La uniformidad de los ensayos muestra, según B, que más texto no equivale a más voz propia.",
+      "hint": "Busca la observación de B sobre cómo son los ensayos con asistente.",
+      "evidenceFor": "q5"
+    }
+  ]
+}

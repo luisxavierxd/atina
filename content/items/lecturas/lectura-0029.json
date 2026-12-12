@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0029",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "passageId": "lectura-0029",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los fabricantes venden aparatos cada vez más caros y menos durables.",
+        "Con base en sus registros, un técnico muestra que reparar suele costar menos que reemplazar, salvo en aparatos baratos.",
+        "Los clientes prefieren comprar aparatos nuevos porque las reparaciones son poco confiables.",
+        "La licuadora es el aparato que más conviene reparar."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Se menciona la obsolescencia, pero como un detalle y no como tema central.",
+        "Correcta: la libreta, la tabla y la regla del 50 % llevan a esa conclusión.",
+        "El 62 % de los clientes decidió reparar.",
+        "Es lo contrario: la licuadora es el caso que incumple la regla."
+      ],
+      "solution": "El texto presenta datos del taller y una regla sencilla que favorece reparar, excepto en la licuadora, cuyo precio nuevo es bajo.",
+      "hint": "Pregunta qué resume la tabla y la regla del técnico."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "En línea 18, la expresión “con holgura” significa",
+      "options": [
+        "con dificultad",
+        "con amplio margen",
+        "con lentitud",
+        "con descuido"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice el sentido: si la cumplen con dificultad, no estarían tan por debajo de la mitad.",
+        "Correcta: sus reparaciones cuestan entre 13 % y 19 %, muy por debajo del límite de 50 %.",
+        "No se habla de rapidez.",
+        "No se habla de descuido, sino de cifras."
+      ],
+      "solution": "La oración aclara que esas reparaciones cuestan entre 13 % y 19 % del precio nuevo, bastante menos del 50 % de la regla.",
+      "hint": "Compara los porcentajes con el límite de la regla."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "Según el texto, ¿aproximadamente cuántos de los clientes que no repararon lo hicieron por falta de refacciones?",
+      "options": [
+        "Cerca de 90",
+        "Cerca de 150",
+        "Cerca de 250",
+        "Cerca de 370"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: 41 % de 228 es cerca de 93.",
+        "Sería cerca de 65 % de 228.",
+        "Es más que el total de quienes no repararon (228).",
+        "Es el número de clientes que sí repararon."
+      ],
+      "solution": "Quienes no repararon son 600 − 372 = 228; 41 % de 228 es alrededor de 93.",
+      "hint": "Primero identifica el grupo de referencia del 41 %."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "Si se divide el costo de la reparación entre los años extra de uso, ¿qué aparato resulta con el menor costo por año adicional?",
+      "options": [
+        "Celular",
+        "Laptop",
+        "Lavadora",
+        "Licuadora"
+      ],
+      "answer": 3,
+      "explanations": [
+        "$900 entre 2 años son $450 por año.",
+        "$1,600 entre 3 años son cerca de $533 por año.",
+        "$1,200 entre 5 años son $240 por año, la segunda cifra más baja.",
+        "Correcta: $450 entre 2 años son $225 por año, el costo más bajo."
+      ],
+      "solution": "Costo por año: celular 450, laptop 533, lavadora 240 y licuadora 225; la licuadora es la más baja.",
+      "hint": "Calcula el cociente para los cuatro aparatos y compáralos."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "A partir del texto, ¿qué puede inferirse sobre la regla del 50 % del técnico?",
+      "options": [
+        "Es práctica para decidir rápido, pero puede dejar fuera casos que convenían por su duración.",
+        "Es un método exacto que da siempre la decisión más económica.",
+        "Es un método inútil, pues los clientes deciden sin considerarla.",
+        "Es una norma oficial que los fabricantes deben respetar."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la licuadora incumple la regla aunque su costo por año extra es el más bajo, pues la regla ignora la duración.",
+        "El técnico mismo reconoce que es un atajo.",
+        "El técnico dice que prefiere la regla a la intuición y los clientes llegan “con la cuenta hecha”.",
+        "Es una regla personal del técnico, no una norma."
+      ],
+      "solution": "La regla da prioridad a la rapidez, y el técnico admite que no distingue la duración que se gana con la reparación.",
+      "hint": "Relaciona la admisión del técnico con los datos de la licuadora."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 35–36: «aunque no distingue entre un aparato que durará dos años más y otro que durará cinco»",
+        "Líneas 16–17: «conviene reparar si la reparación cuesta menos de la mitad de un aparato nuevo»",
+        "Línea 37: «Antes la gente decidía por enojo»",
+        "Líneas 20–21: «por eso él suele aconsejar comprar otra»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: reconoce el límite de la regla, que no toma en cuenta cuánto durará el aparato reparado.",
+        "Enuncia la regla, pero no su limitación.",
+        "Muestra por qué el técnico valora la regla, no sus límites.",
+        "Describe una aplicación de la regla, no su limitación."
+      ],
+      "solution": "La frase indica que la regla no distingue la duración extra, que es lo que deja fuera casos como el de la licuadora.",
+      "hint": "Busca dónde el propio técnico reconoce algo sobre su regla.",
+      "evidenceFor": "q5"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Una alumna responde al azar $3$ preguntas de opción múltiple con $4$ opciones cada una. ¿Cuál es la probabilidad de que acierte exactamente una?",
+  "options": [
+    "$\\frac{1}{64}$",
+    "$\\frac{9}{64}$",
+    "$\\frac{27}{64}$",
+    "$\\frac{37}{64}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: calcular la probabilidad de acertar las tres.",
+    "Error común: olvidar multiplicar por $3$ posiciones.",
+    "Correcta: $3\\cdot\\frac14\\cdot\\left(\\frac34\\right)^2=\\frac{27}{64}$.",
+    "Error común: dar el complemento, $1-\\frac{27}{64}$."
+  ],
+  "solution": "Una posición acierta ($\\frac14$) y las otras dos fallan ($\\frac34$ cada una); hay $3$ posiciones posibles.\n$$3\\cdot\\frac14\\cdot\\frac9{16}=\\frac{27}{64}$$",
+  "hint": "¿En cuál de las tres preguntas acierta? Hay varias posibilidades.",
+  "check": {
+    "answer": "Rational(27,64)",
+    "options": [
+      "Rational(1,64)",
+      "Rational(9,64)",
+      "Rational(27,64)",
+      "Rational(37,64)"
+    ]
+  }
+}

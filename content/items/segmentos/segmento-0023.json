@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0023",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.03,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0023",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado repite una idea ya expresada y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (8)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Explica el efecto de la inflación y no está repetido.",
+        "Repite la explicación causal de (5).",
+        "Detalla el contenido de la canasta.",
+        "Explica el mecanismo de las tasas."
+      ],
+      "solution": "El enunciado (6) parafrasea lo que (5) ya dice.",
+      "hint": "Compara los contenidos de (5) y (6).",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál es la mejor integración de (7) y (8)?",
+      "options": [
+        "(7) y (8): Los bancos centrales suelen subir las tasas porque se reduce el consumo, lo que encarece los créditos.",
+        "(7) y (8): Los bancos centrales suelen subir las tasas de interés, aunque encarecen los créditos y reducen el consumo.",
+        "(7) y (8): Para frenar el alza de precios, los bancos suben las tasas, pues una tasa más alta abarata los créditos y modera la demanda.",
+        "(7) y (8): Para frenar el alza de precios, los bancos centrales suelen subir las tasas de interés, pues una tasa más alta encarece los créditos y reduce el consumo, lo que modera la demanda."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Invierte la causalidad.",
+        "Presenta una concesión falsa.",
+        "Error conceptual.",
+        "Mantiene la causalidad correcta."
+      ],
+      "solution": "El mecanismo se explica en el orden causal correcto.",
+      "hint": "Revisa el sentido de la causalidad.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura de (4) generaliza la lista sin cambiar el sentido?",
+      "options": [
+        "(4): Esa canasta incluye los principales rubros del gasto de los hogares.",
+        "(4): Esa canasta incluye alimentos y transporte.",
+        "(4): Esa canasta incluye todo lo que las personas compran.",
+        "(4): Esa canasta incluye productos de lujo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Abarca alimentos, transporte, vivienda y salud.",
+        "Omite elementos; no generaliza.",
+        "Excesivo: no incluye todo.",
+        "Cambia el sentido."
+      ],
+      "solution": "El término debe abarcar la lista sin exagerar.",
+      "hint": "Evita generalizaciones absolutas.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué enunciado conviene agregar después de (2) para ilustrar la idea?",
+      "options": [
+        "Por ejemplo, si los precios bajan, las personas ahorran más.",
+        "Por ejemplo, si el salario y los precios suben al doble, el poder de compra aumenta al doble.",
+        "Por ejemplo, si un kilo de tortillas cuesta más este año, con el mismo dinero se compra menos tortilla.",
+        "El dinero está hecho de papel o de metal."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Describe deflación; contradice el contexto.",
+        "Es falso: se mantiene.",
+        "Ejemplifica con un caso coherente con (2).",
+        "Dato ajeno."
+      ],
+      "solution": "El ejemplo debe ser coherente con el efecto descrito.",
+      "hint": "Verifica la coherencia del ejemplo.",
+      "operation": "adición"
+    }
+  ]
+}

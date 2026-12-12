@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Para ir de Puebla a Oaxaca hay $3$ rutas distintas, y de Oaxaca a Huatulco hay $4$ rutas distintas. ¿De cuántas formas se puede hacer el viaje completo de Puebla a Huatulco pasando por Oaxaca?",
+  "options": [
+    "$7$",
+    "$12$",
+    "$24$",
+    "$81$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: sumar las rutas ($3+4$) en lugar de multiplicarlas.",
+    "Correcta: cada ruta del primer tramo se combina con las $4$ del segundo: $3\\times4=12$.",
+    "Error común: multiplicar por un factor extra, como si hubiera un tercer tramo de $2$ rutas.",
+    "Error común: calcular $3^4$ en lugar de $3\\times4$."
+  ],
+  "solution": "Es un proceso en dos etapas.\n$$3\\times 4=12$$",
+  "hint": "Las rutas de cada tramo se combinan entre sí; piensa en multiplicar.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "7",
+      "12",
+      "24",
+      "81"
+    ]
+  }
+}

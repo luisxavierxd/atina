@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0026",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.07,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "passageId": "lectura-0026",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Las luciérnagas adultas viven tan pocas semanas que resulta imposible estudiarlas.",
+        "Un conteo voluntario de varios años sugiere que la luz artificial reduce los destellos de las luciérnagas.",
+        "Los faroles ámbar son menos dañinos que los blancos en todos los bosques.",
+        "La reserva de Cañada Clara necesita más voluntarios para conservar a sus larvas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un dato del texto, pero no resume el tema; además, el censo sí permite estudiarlas.",
+        "Correcta: el texto describe el censo, la tabla y la hipótesis de que el alumbrado reduce los destellos.",
+        "Se generaliza a todos los bosques algo que el texto sólo observa en tres senderos.",
+        "El texto no habla de falta de voluntarios ni se centra en las larvas."
+      ],
+      "solution": "El texto presenta el censo, compara tres senderos con distinto alumbrado y concluye que la luz parece afectar a las luciérnagas, aunque propone un experimento para comprobarlo.",
+      "hint": "Piensa en qué conecta la descripción del método, la tabla y el final del texto."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "En el enunciado líneas 21–22, la palabra “colinda” significa",
+      "options": [
+        "se opone a",
+        "limita con",
+        "compite con",
+        "se parece a"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Un sendero no “se opone” a un estacionamiento.",
+        "Correcta: “colindar” es tener un límite en común, estar junto a algo.",
+        "No se habla de competencia entre lugares.",
+        "No se compara el aspecto de ambos sitios."
+      ],
+      "solution": "El contexto describe la cercanía física del sendero y el estacionamiento: están pegados uno al otro.",
+      "hint": "Fíjate en que se explica por qué el Mirador recibe luz de los faroles."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "Según la tabla, ¿aproximadamente qué porcentaje disminuyó el conteo del sendero Capilla entre 2022 y 2024?",
+      "options": [
+        "Cerca de la mitad",
+        "Cerca de una cuarta parte",
+        "Cerca de tres cuartas partes",
+        "Menos de una décima parte"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: de 395 a 190 destellos hay una baja de alrededor de 52 %.",
+        "Una cuarta parte sería una baja de unos 100 destellos, y fue de más de 200.",
+        "Tres cuartas partes dejarían unos 100 destellos, no 190.",
+        "Una baja menor a 10 % sería de unos 40 destellos."
+      ],
+      "solution": "La baja fue de 395 − 190 = 205 destellos, que es cerca de 52 % de 395.",
+      "hint": "Compara las cifras de Capilla en 2022 y 2024 y calcula la diferencia respecto de la primera."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué comparación de la tabla apoya mejor la idea de que el tipo de alumbrado afecta a las luciérnagas?",
+      "options": [
+        "El sendero Mirador tuvo menos destellos que Arroyo en los cuatro años.",
+        "Arroyo y Capilla tuvieron conteos similares en 2021 y 2022.",
+        "Mirador casi no cambió, mientras que Arroyo aumentó cada año.",
+        "Capilla descendió de 395 a 262 tras el cambio de lámparas, mientras Arroyo siguió estable."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es cierto, pero no se sabe cómo era el Mirador antes de los faroles; la diferencia podría tener otras causas.",
+        "Es cierto, pero no muestra ningún efecto del alumbrado, pues entonces no había cambio de luz.",
+        "Arroyo no aumentó cada año (en 2024 bajó de 455 a 448) y la comparación no se relaciona con un cambio de luz.",
+        "Correcta: la caída en Capilla coincide con el cambio de lámparas, mientras el sendero sin luces permaneció estable."
+      ],
+      "solution": "Capilla perdió destellos sólo después de sustituir las lámparas ámbar por blancas; Arroyo, sin luces, se mantuvo entre 412 y 455.",
+      "hint": "Busca el sendero cuyas condiciones cambiaron en un año específico y compáralo con uno que no cambió."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Por qué los autores del censo consideran más reveladores los datos de Capilla que los del Mirador?",
+      "options": [
+        "Porque en Capilla trabajaron más voluntarios que en el Mirador.",
+        "Porque en el Mirador no se conoce el conteo previo a los faroles, de modo que su menor cifra podría deberse a otras características.",
+        "Porque las luciérnagas de Capilla pertenecen a una especie distinta de las del Mirador.",
+        "Porque las lámparas ámbar resultaron más dañinas que los faroles blancos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no menciona diferencias en el número de voluntarios.",
+        "Correcta: sin una medición anterior no se puede separar el efecto de la luz del de otras condiciones del sendero.",
+        "El texto no habla de especies distintas por sendero.",
+        "Ocurre lo contrario: la caída en Capilla siguió al cambio de ámbar a blanco."
+      ],
+      "solution": "En Mirador “nadie sabe cuántos destellos había allí antes”, mientras que en Capilla sí hay datos antes y después del cambio, con otras condiciones parecidas.",
+      "hint": "Recuerda qué dato existe para Capilla y falta para el Mirador."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 8–10: «permite que cualquiera participe y que los resultados puedan compararse de un año a otro»",
+        "Líneas 32–33: «nadie sabe cuántos destellos había allí antes de ellos»",
+        "Líneas 38–39: «la administración apagará los faroles del estacionamiento después de las diez de la noche»",
+        "Líneas 14–15: «Cada especie emplea un patrón propio de pulsos»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de la sencillez del método, no de la comparación entre senderos.",
+        "Correcta: señala que no hay conteo previo a los faroles en el Mirador.",
+        "Describe el experimento propuesto, no justifica la diferencia entre senderos.",
+        "Describe la comunicación entre luciérnagas, sin relación con la pregunta."
+      ],
+      "solution": "La frase “nadie sabe cuántos destellos había allí antes de ellos” explica por qué el Mirador no sirve como comparación causal.",
+      "hint": "Busca en el párrafo que habla de la prudencia de los autores.",
+      "evidenceFor": "q5"
+    }
+  ]
+}

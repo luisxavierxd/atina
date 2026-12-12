@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0021",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "¿Cuántos números de $3$ cifras (del $100$ al $999$) tienen todas sus cifras distintas? Escribe el número.",
+  "answer": "648",
+  "accept": [],
+  "solution": "Centenas: $9$ (no puede ser $0$); decenas: $9$ (cualquiera menos la centena); unidades: $8$.\n$$9\\cdot9\\cdot8=648$$",
+  "hint": "Empieza con la cifra que tiene la restricción de no ser $0$.",
+  "check": {
+    "answer": "648"
+  }
+}

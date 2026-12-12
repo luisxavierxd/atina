@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0032",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Se lanza una moneda justa $5$ veces. ¿Cuál es la probabilidad de obtener exactamente $2$ águilas? Escribe la respuesta como fracción.",
+  "answer": "5/16",
+  "accept": [],
+  "solution": "Secuencias favorables: $\\binom52=10$; totales: $2^5=32$.\n$$\\frac{10}{32}=\\frac{5}{16}$$",
+  "hint": "Cuenta de cuántas formas puedes elegir los $2$ lugares de las águilas.",
+  "check": {
+    "answer": "Rational(5,16)"
+  }
+}

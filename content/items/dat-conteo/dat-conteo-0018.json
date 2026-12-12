@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "De $5$ hombres y $4$ mujeres se forma un comité de $4$ personas con al menos $2$ mujeres. ¿Cuántos comités son posibles?",
+  "options": [
+    "$60$",
+    "$81$",
+    "$86$",
+    "$121$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: contar sólo los comités con exactamente $2$ mujeres.",
+    "Correcta: $\\binom{9}{4}-\\binom{5}{4}-4\\binom{5}{3}=126-5-40=81$.",
+    "Error común: restar $40$ pero olvidar restar $5$ del caso sin mujeres.",
+    "Error común: restar sólo el caso sin mujeres: $126-5$."
+  ],
+  "solution": "Total: $\\binom{9}{4}=126$. Sin mujeres: $\\binom{5}{4}=5$. Con $1$ mujer: $4\\cdot\\binom{5}{3}=40$.\n$$126-5-40=81$$\nVerificación: $60+20+1=81$.",
+  "hint": "Es más fácil restar los casos con $0$ o $1$ mujer del total.",
+  "check": {
+    "answer": "81",
+    "options": [
+      "60",
+      "81",
+      "86",
+      "121"
+    ]
+  }
+}

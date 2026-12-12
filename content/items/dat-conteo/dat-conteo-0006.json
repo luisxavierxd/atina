@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Una placa de bicicleta lleva dos letras distintas elegidas de $\\{A,B,C,D,E\\}$ (en orden) seguidas de un dígito del $0$ al $9$. ¿Cuántas placas distintas hay?",
+  "options": [
+    "$19$",
+    "$50$",
+    "$200$",
+    "$250$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: sumar $5+4+10$ en lugar de multiplicar.",
+    "Error común: omitir la elección de la segunda letra: $5\\cdot10$.",
+    "Correcta: $5\\cdot4\\cdot10=200$.",
+    "Error común: permitir letras repetidas: $5\\cdot5\\cdot10$."
+  ],
+  "solution": "Primera letra: $5$; segunda, distinta: $4$; dígito: $10$.\n$$5\\cdot4\\cdot10=200$$",
+  "hint": "La segunda letra no puede ser igual a la primera.",
+  "check": {
+    "answer": "200",
+    "options": [
+      "19",
+      "50",
+      "200",
+      "250"
+    ]
+  }
+}

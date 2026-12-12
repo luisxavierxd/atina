@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0017",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0017",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.6,
+      "stem": "¿Qué enunciado interrumpe la narración y debe eliminarse?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (1)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Explica cómo llegaron a la panadería.",
+        "Cierra la escena.",
+        "Ubica el momento y el lugar.",
+        "Introduce un asunto escolar que no tiene relación con la visita al mercado."
+      ],
+      "solution": "El enunciado (6) no forma parte de la secuencia en el mercado.",
+      "hint": "Pregunta si cada enunciado sigue la acción.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la mejor manera de integrar (3) y (4)?",
+      "options": [
+        "(3) y (4): Sofía eligió una concha de chocolate y su papá, un bolillo.",
+        "(3) y (4): Sofía eligió una concha de chocolate porque su papá eligió un bolillo.",
+        "(3) y (4): Sofía y su papá eligieron un bolillo.",
+        "(3) y (4): Sofía eligió una concha de chocolate, su papá eligió un bolillo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Evita repetir el verbo mediante elipsis y conserva ambas elecciones.",
+        "Crea una causalidad inexistente.",
+        "Pierde la concha de Sofía.",
+        "Une con coma dos oraciones y repite el verbo."
+      ],
+      "solution": "La elipsis del verbo une los enunciados sin perder información.",
+      "hint": "Evita repetir lo que ya se sabe.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Cuál reescritura de (5) resume la enumeración con un término general?",
+      "options": [
+        "(5): Después recorrieron los pasillos y compraron frutas y verduras.",
+        "(5): Después recorrieron los pasillos y compraron mucha comida.",
+        "(5): Después recorrieron los pasillos y compraron productos frescos.",
+        "(5): Después recorrieron los pasillos y compraron frutas, verduras, flores y otras cosas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Omite las flores; no generaliza.",
+        "Excluye las flores y cambia el sentido.",
+        "«Productos frescos» abarca frutas, verduras y flores.",
+        "Alarga la lista."
+      ],
+      "solution": "Un término general debe abarcar todos los elementos de la lista.",
+      "hint": "Verifica que ningún elemento quede fuera.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué enunciado conviene agregar después de (1) para ambientar la escena?",
+      "options": [
+        "Sofía tiene diez años y estudia el quinto grado.",
+        "Los comerciantes acomodaban su mercancía y saludaban a los primeros clientes.",
+        "Su papá trabaja en una oficina de seguros desde hace años.",
+        "Un mercado es un lugar donde hay un mercado."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Dato personal que no ambienta el mercado.",
+        "Describe el ambiente y es coherente con «puestos sin abrir».",
+        "Información ajena a la escena.",
+        "Es circular y vacío."
+      ],
+      "solution": "La adición debe enriquecer la escena sin romper la continuidad.",
+      "hint": "Elige lo que ambienta, no lo que distrae.",
+      "operation": "adición"
+    }
+  ]
+}

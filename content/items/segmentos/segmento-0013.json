@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0013",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.05,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0013",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la mejor integración de (1) y (2)?",
+      "options": [
+        "(1) y (2): Marcela encontró en el cajón del buró una carta que su abuelo nunca había enviado, con el papel amarillento y la tinta desvaída, pero todavía legible.",
+        "(1) y (2): Marcela encontró una carta amarillenta que su abuelo nunca envió porque la tinta estaba desvaída.",
+        "(1) y (2): Marcela encontró una carta que su abuelo nunca había enviado, el papel estaba amarillento y la tinta desvaída.",
+        "(1) y (2): Marcela encontró una carta ilegible en el cajón del buró."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Conserva ambos datos y el matiz de «aún se podía leer».",
+        "Inventa una causa.",
+        "Comas en cadena y se pierde que aún era legible.",
+        "Contradice el texto."
+      ],
+      "solution": "La clave conserva todos los datos y relaciona las ideas.",
+      "hint": "Compara los datos conservados.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué enunciado repite lo dicho en otro y puede eliminarse sin pérdida de información?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Presenta a Remedios.",
+        "Repite el contenido de (4).",
+        "Muestra la duda de Marcela.",
+        "Expresa la comprensión de Marcela."
+      ],
+      "solution": "El enunciado (5) resume lo que (4) ya narra.",
+      "hint": "Busca la oración que solo reitera.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué enunciado conviene insertar entre (7) y (8) para preparar el cierre?",
+      "options": [
+        "El abuelo había sido carpintero durante cuarenta años.",
+        "Marcela recordó que debía entregar la tarea de Física al día siguiente.",
+        "Pensó que quizá Remedios nunca supo cuánto la había recordado su abuelo.",
+        "Marcela tiró la carta a la basura por inútil."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Digresión que no encaja.",
+        "Rompe el tono.",
+        "Se enlaza con la comprensión previa y con su propósito de averiguar.",
+        "Contradice (8)."
+      ],
+      "solution": "Un enlace debe ser coherente con la emoción y la acción siguiente.",
+      "hint": "Revisa la coherencia con (7) y (8).",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (2) generaliza la descripción sin perder su sentido?",
+      "options": [
+        "(2): El papel estaba viejo.",
+        "(2): El papel y la tinta mostraban el paso del tiempo, por lo que el mensaje era ilegible.",
+        "(2): El papel estaba amarillento, la tinta, desvaída y todo estaba muy viejo.",
+        "(2): El papel y la tinta mostraban el paso del tiempo, aunque el mensaje seguía siendo legible."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Omite la tinta y la legibilidad.",
+        "Contradice el texto.",
+        "Alarga la descripción.",
+        "Resume los detalles y conserva la legibilidad."
+      ],
+      "solution": "Generalizar es resumir sin perder el sentido central.",
+      "hint": "Revisa que la idea de legibilidad se conserve.",
+      "operation": "generalización"
+    }
+  ]
+}

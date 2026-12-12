@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0019",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0019",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué enunciado repite información ya dada y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Repite lo que (2) ya dice sobre la clorofila como pigmento verde.",
+        "Resume el resultado del proceso.",
+        "Aporta uno de los tres elementos que luego se mencionan.",
+        "Explica la importancia del oxígeno."
+      ],
+      "solution": "El enunciado (6) repite lo que (2) ya establece.",
+      "hint": "Compara lo que dice cada enunciado sobre la clorofila.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor integración de (3) y (4)?",
+      "options": [
+        "(3) y (4): También toman agua del suelo por las raíces, pero toman dióxido de carbono del aire por los estomas.",
+        "(3) y (4): Toman agua por las raíces porque toman dióxido de carbono por los estomas.",
+        "(3) y (4): También toman agua y aire.",
+        "(3) y (4): También toman agua del suelo por las raíces y dióxido de carbono del aire por pequeños orificios llamados estomas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«Pero» introduce una oposición inexistente.",
+        "Crea una relación causal falsa.",
+        "Pierde las vías de entrada.",
+        "Evita repetir el verbo mediante elipsis y conserva los dos datos."
+      ],
+      "solution": "Se suman dos requisitos del proceso con un solo verbo.",
+      "hint": "Busca la relación entre ambas ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué enunciado conviene agregar después de (1) para explicar su importancia?",
+      "options": [
+        "Las plantas también pueden reproducirse mediante semillas.",
+        "Este proceso es la base de casi todas las cadenas alimentarias del planeta.",
+        "La fotosíntesis es la fotosíntesis de las plantas verdes.",
+        "Algunas plantas se utilizan para elaborar medicinas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Desvía el tema.",
+        "Explica por qué la fotosíntesis importa.",
+        "Es circular.",
+        "Es cierto, pero ajeno a la fotosíntesis."
+      ],
+      "solution": "La adición debe aportar información pertinente al tema.",
+      "hint": "Elige lo que da sentido a la definición.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuál reescritura de (5) particulariza «alimento» sin cometer errores científicos?",
+      "options": [
+        "(5): Con esos tres elementos fabrican proteínas y liberan nitrógeno.",
+        "(5): Con esos tres elementos fabrican alimentos y liberan gases.",
+        "(5): Con esos tres elementos fabrican glucosa, un azúcar que les sirve de energía, y liberan oxígeno.",
+        "(5): Con esos tres elementos fabrican glucosa, un metal que fortalece los tallos, y liberan oxígeno."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Datos incorrectos.",
+        "Generaliza en lugar de particularizar.",
+        "Concreta el alimento con datos correctos.",
+        "La glucosa no es un metal."
+      ],
+      "solution": "Particularizar es volver concreto lo general, siempre con exactitud.",
+      "hint": "Revisa que el dato añadido sea correcto.",
+      "operation": "particularización"
+    }
+  ]
+}

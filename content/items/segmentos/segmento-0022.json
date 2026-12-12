@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0022",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0022",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la mejor integración de (2) y (3)?",
+      "options": [
+        "(2) y (3): Algunos juegos de estrategia obligan a planear y administrar recursos; sin embargo, otros exigen coordinarse.",
+        "(2) y (3): Algunos juegos de estrategia obligan a planear, anticipar consecuencias y administrar recursos limitados y otros, de tipo cooperativo, exigen que los jugadores se coordinen para alcanzar un objetivo común.",
+        "(2) y (3): Algunos juegos de estrategia obligan a planear, anticipar consecuencias y administrar recursos limitados, por lo que otros, de tipo cooperativo, exigen coordinarse.",
+        "(2) y (3): Los juegos de estrategia y los cooperativos obligan a planear y coordinarse."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Marca oposición donde hay complemento y pierde información.",
+        "Suma dos tipos de juegos con beneficios complementarios.",
+        "Presenta una causa falsa.",
+        "Resume y pierde detalles necesarios."
+      ],
+      "solution": "La relación entre (2) y (3) es de adición.",
+      "hint": "Identifica la relación lógica entre ambos tipos de juego.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura de (4) concreta «estas habilidades» con precisión?",
+      "options": [
+        "(4): Estas habilidades, como la planeación y el trabajo en equipo, son valiosas en el estudio y en el trabajo.",
+        "(4): Estas habilidades, como la puntería y los reflejos, son valiosas en el estudio y en el trabajo.",
+        "(4): Estas habilidades son valiosas en general.",
+        "(4): Estas habilidades, como la planeación y el trabajo en equipo, son valiosas solo dentro del juego."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Retoma las habilidades mencionadas y concreta su utilidad.",
+        "Nombra habilidades que el texto no menciona.",
+        "No concreta.",
+        "Contradice «fuera de la pantalla»."
+      ],
+      "solution": "Particularizar exige conservar el referente y no inventar.",
+      "hint": "Verifica qué habilidades se mencionan en (2) y (3).",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado repite lo dicho en otro sin aportar información nueva?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Da los ejemplos concretos del perjuicio.",
+        "Introduce la matización del argumento.",
+        "Valora las habilidades descritas.",
+        "Parafrasea la consecuencia de (6) sin añadir nada."
+      ],
+      "solution": "Después de (6), (7) solo repite con otras palabras.",
+      "hint": "Busca la paráfrasis.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-cohesion",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Cuál reescritura de (5) mantiene el contraste y precisa de qué depende el beneficio?",
+      "options": [
+        "(5): Por lo tanto, el beneficio depende del tiempo y del tipo de juego.",
+        "(5): Además, el beneficio es seguro sin importar cuánto se juega.",
+        "(5): No obstante, el beneficio depende de cuánto se juega y de qué se juega.",
+        "(5): Sin embargo, el beneficio dependen del tiempo y del tipo de juego."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Presenta como consecuencia lo que es una matización.",
+        "Contradice el sentido.",
+        "Mantiene la oposición y precisa los dos factores.",
+        "Error de concordancia."
+      ],
+      "solution": "El conector debe indicar contraste y la concordancia debe ser correcta.",
+      "hint": "Revisa el conector y la concordancia.",
+      "operation": "integración"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0016",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.28,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "segmentId": "segmento-0016",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.6,
+      "stem": "¿Qué enunciado repite una indicación ya dada y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Indica un paso esencial: colocar el frijol.",
+        "Repite lo que ya dice (4) sobre la luz natural.",
+        "Es el primer paso del procedimiento.",
+        "Describe el resultado esperado."
+      ],
+      "solution": "El enunciado (5) vuelve a pedir luz natural, algo que (4) ya indica con mayor precisión.",
+      "hint": "Busca dos instrucciones que digan casi lo mismo.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál es la mejor manera de integrar (2) y (3)?",
+      "options": [
+        "(2) y (3): Primero pon el frijol entre el algodón y el vidrio, después humedece el algodón y colócalo en el vaso.",
+        "(2) y (3): Humedece el algodón porque pones el frijol entre el algodón y el vidrio.",
+        "(2) y (3): Primero humedece el algodón y colócalo en el vaso; después pon el frijol entre el algodón y el vidrio para poder observarlo.",
+        "(2) y (3): Primero humedece el algodón, después el frijol."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Invierte el orden de los pasos.",
+        "Inventa una relación de causa y omite el vaso.",
+        "Conserva el orden y los dos pasos.",
+        "Pierde información: ¿dónde se coloca cada cosa?"
+      ],
+      "solution": "La clave respeta la secuencia («primero… después») y conserva los datos de ubicación.",
+      "hint": "En un instructivo importa el orden de los pasos.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué enunciado conviene agregar después de (6)?",
+      "options": [
+        "Si notas moho en el algodón, cámbialo por uno limpio.",
+        "El frijol es un alimento muy popular en México.",
+        "Algunas personas prefieren sembrar flores.",
+        "El vaso puede comprarse en cualquier tienda a buen precio."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Es una indicación útil y coherente con el cuidado descrito.",
+        "Es un dato cierto, pero no ayuda al procedimiento.",
+        "Se aparta del procedimiento.",
+        "Dato comercial innecesario."
+      ],
+      "solution": "En un instructivo, una advertencia práctica complementa los pasos.",
+      "hint": "La adición debe servir a quien sigue las instrucciones.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Cuál reescritura de (1) sustituye la lista de materiales por un término general sin cambiar el sentido?",
+      "options": [
+        "(1): Para germinar un frijol en casa necesitas materiales costosos y difíciles de conseguir.",
+        "(1): Para germinar un frijol en casa solo necesitas agua.",
+        "(1): Para germinar un frijol en casa necesitas un vaso transparente, algodón y agua, entre otros materiales.",
+        "(1): Para germinar un frijol en casa solo necesitas materiales sencillos y fáciles de conseguir."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Contradice el «solo necesitas».",
+        "Reduce la lista; no generaliza.",
+        "Mantiene la lista y añade más; no la resume.",
+        "Resume la lista conservando su idea de sencillez."
+      ],
+      "solution": "Generalizar es reemplazar la enumeración por un término que la abarque, como «materiales sencillos».",
+      "hint": "Compara si el término general conserva el sentido original.",
+      "operation": "generalización"
+    }
+  ]
+}

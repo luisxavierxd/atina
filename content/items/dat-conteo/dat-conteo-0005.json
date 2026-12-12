@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "En un torneo escolar participan $5$ equipos y cada par de equipos se enfrenta exactamente una vez. ¿Cuántos partidos se juegan?",
+  "options": [
+    "$5$",
+    "$10$",
+    "$20$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: contar un partido por equipo.",
+    "Correcta: $\\binom{5}{2}=\\frac{5\\cdot4}{2}=10$ pares distintos.",
+    "Error común: calcular $5\\cdot4$ sin dividir entre $2$, contando cada partido dos veces.",
+    "Error común: calcular $5\\times5$, contando también partidos de un equipo contra sí mismo."
+  ],
+  "solution": "Un partido es un par de equipos y el orden no importa.\n$$\\binom{5}{2}=\\frac{5\\cdot4}{2}=10$$",
+  "hint": "Cada partido se cuenta dos veces si multiplicas $5\\cdot4$.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "5",
+      "10",
+      "20",
+      "25"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jg4n-cc"
+  },
+  "stem": "Una taquería de Guadalajara ofrece $4$ tipos de taco y $3$ aguas frescas. Si una persona pide un taco y un agua, ¿cuántas combinaciones distintas puede formar?",
+  "options": [
+    "$7$",
+    "$12$",
+    "$16$",
+    "$24$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: sumar $4+3$ en lugar de multiplicar.",
+    "Correcta: por el principio multiplicativo, $4\\times 3=12$.",
+    "Error común: multiplicar $4\\times 4$, usando dos veces el número de tacos.",
+    "Error común: multiplicar por un factor extra: $4\\times3\\times2$."
+  ],
+  "solution": "Cada taco se puede combinar con cualquiera de las aguas.\n$$4\\times 3=12$$",
+  "hint": "¿Cuántas aguas puedes elegir por cada taco?",
+  "check": {
+    "answer": "12",
+    "options": [
+      "7",
+      "12",
+      "16",
+      "24"
+    ]
+  }
+}
