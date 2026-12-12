@@ -1,0 +1,14 @@
+[
+  {
+    "mode": "Diagnóstico (P≈0.50)",
+    "rmseAt30": 0.363,
+    "itemsToReach035": 33,
+    "rmseBJoint": 0.189
+  },
+  {
+    "mode": "Zona de aprendizaje (P≈0.775)",
+    "rmseAt30": 0.414,
+    "itemsToReach035": 47,
+    "rmseBJoint": 0.204
+  }
+]
