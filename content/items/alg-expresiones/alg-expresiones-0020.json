@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium + claude-code",
+    "notes": "claude-code: clave verificada (3x+5)(x−4)=3x²−7x−20; el revisor se equivocó."
   },
   "stem": "Para todo $x \\neq 4$ y $x \\neq -4$, la expresión $\\frac{3x^2 + kx - 20}{x^2 - 16}$ se simplifica a una expresión de la forma $\\frac{ax + b}{x + 4}$, donde $a$, $b$ y $k$ son enteros. ¿Cuál es el valor de $k$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Para qué valor de $k$ el siguiente sistema de ecuaciones no tiene solución?\n\n$(k - 2)x + 3y = 6$\n\n$4x + (k + 2)y = -4$",
   "options": [

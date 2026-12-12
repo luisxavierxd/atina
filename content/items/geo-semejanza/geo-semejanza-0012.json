@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo, para un ángulo agudo $\\theta$, el cateto opuesto mide $5\\text{ cm}$, el cateto adyacente mide $12\\text{ cm}$ y la hipotenusa mide $13\\text{ cm}$. ¿Cuál es el valor de $\\cos\\theta$?",
+  "options": [
+    "$\\frac{5}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{12}{13}$",
+    "$\\frac{13}{12}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a $\\sin\\theta = \\frac{\\text{cateto opuesto}}{\\text{hipotenusa}}$, no a $\\cos\\theta$.",
+    "Corresponde a $\\tan\\theta = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}}$, no a $\\cos\\theta$.",
+    "Correcta: el coseno de un ángulo agudo es el cociente entre su cateto adyacente y la hipotenusa, $\\frac{12}{13}$.",
+    "Resulta de invertir la definición del coseno, dividiendo la hipotenusa entre el cateto adyacente."
+  ],
+  "solution": "En un triángulo rectángulo, el coseno de un ángulo agudo $\\theta$ se define como la razón entre el cateto adyacente y la hipotenusa:\n\n$$\\cos\\theta = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}}$$\n\nSustituyendo las medidas dadas:\n\n$$\\cos\\theta = \\frac{12}{13}$$",
+  "hint": "Recuerda que el coseno relaciona el cateto adyacente al ángulo con la hipotenusa.",
+  "check": {
+    "answer": "Rational(12,13)",
+    "options": [
+      "Rational(5,13)",
+      "Rational(5,12)",
+      "Rational(12,13)",
+      "Rational(13,12)"
+    ]
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Lucía vende bolsas de café artesanal a $160$ pesos cada una. Sus gastos fijos semanales son de $900$ pesos y producir cada bolsa le cuesta $85$ pesos. ¿Cuál es el menor número de bolsas que debe vender en una semana para obtener una ganancia mayor a $1500$ pesos?",
   "answer": "33",

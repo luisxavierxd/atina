@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Para decorar una plaza cívica con papel picado se recorta un banderín triangular cuya base mide $16\\text{ cm}$ y su altura mide $9\\text{ cm}$. ¿Cuál es el área del banderín, en $\\text{cm}^2$?",
   "options": [

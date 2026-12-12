@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un jardín rectangular mide $10$ m de largo y $6$ m de ancho. Alrededor de todo su contorno exterior se construye un andador de concreto de $2$ m de ancho uniforme. ¿Cuál es el área únicamente del andador, en $\\text{m}^2$?",
   "options": [

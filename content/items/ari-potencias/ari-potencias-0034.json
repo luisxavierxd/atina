@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un tanque de una planta purificadora en Monterrey almacena $125{,}000$ litros de agua. Si se llenan $3$ tanques iguales, ¿cómo se expresa el total de litros en notación científica?",
   "options": [

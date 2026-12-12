@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un museo, la entrada para adulto cuesta $45$ pesos y la entrada para estudiante cuesta $20$ pesos. Un sábado se vendieron $60$ boletos en total y se recaudaron $2050$ pesos. ¿Cuántos boletos de adulto se vendieron ese día?",
   "answer": "34",

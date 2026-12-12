@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una terminal de autobuses, la ruta A sale cada $15$ minutos, la ruta B cada $20$ minutos y la ruta C cada $24$ minutos. Si las tres rutas salieron juntas a las 7:00 a. m., ¿cuántos minutos deben transcurrir como mínimo para que vuelvan a salir juntas?",
   "answer": "120",

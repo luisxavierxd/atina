@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Cuál es la expresión simplificada equivalente a $(x + 4)(x - 4) - (x - 3)^2$?",
   "options": [

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La siguiente tabla muestra las temperaturas máximas registradas en Puebla durante cinco días:\n\n| Día | Temperatura máxima ($^\\circ\\text{C}$) |\n|---|---|\n| Lunes | $22$ |\n| Martes | $27$ |\n| Miércoles | $18$ |\n| Jueves | $29$ |\n| Viernes | $24$ |\n\n¿Cuál es el rango, en $^\\circ\\text{C}$, de las temperaturas registradas?",
+  "options": [
+    "$11$",
+    "$18$",
+    "$24$",
+    "$29$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el rango es la diferencia entre el valor máximo ($29$) y el valor mínimo ($18$), es decir, $29 - 18 = 11$.",
+    "Incorrecta: $18$ corresponde únicamente a la temperatura mínima registrada, sin calcular la diferencia con la máxima.",
+    "Incorrecta: $24$ es la mediana (y también la media aritmética, $\\frac{120}{5} = 24$) de las temperaturas, no el rango.",
+    "Incorrecta: $29$ corresponde únicamente a la temperatura máxima registrada, sin restarle la temperatura mínima."
+  ],
+  "solution": "El rango de un conjunto de datos se calcula restando el valor mínimo del valor máximo:\n\n- Temperatura máxima: $29\\ ^\\circ\\text{C}$ (jueves).\n- Temperatura mínima: $18\\ ^\\circ\\text{C}$ (miércoles).\n\nCalculamos la diferencia:\n$$\\text{Rango} = 29 - 18 = 11$$\n\nPor lo tanto, el rango es $11\\ ^\\circ\\text{C}$.",
+  "hint": "Ubica la temperatura más alta y la más baja en toda la tabla y calcula su diferencia.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "11",
+      "18",
+      "24",
+      "29"
+    ]
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Cuál es el valor de $x$ en el siguiente sistema de ecuaciones?\n$$y = 4x - 7$$\n$$y = 2x + 5$$",
   "options": [

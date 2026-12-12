@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un banderín con forma de triángulo tiene una base de $12\\text{ cm}$ y una altura de $9\\text{ cm}$. ¿Cuál es su área en $\\text{cm}^2$?",
   "options": [

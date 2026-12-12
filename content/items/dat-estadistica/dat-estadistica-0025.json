@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0025",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una encuesta realizada a $10$ familias de una colonia en Oaxaca, se registró cuántas mascotas tiene cada una:\n\n| Número de mascotas | Cantidad de familias |\n|---|---|\n| $0$ | $1$ |\n| $1$ | $4$ |\n| $2$ | $2$ |\n| $3$ | $2$ |\n| $4$ | $1$ |\n\n¿Cuál es la mediana del número de mascotas por familia?",
+  "options": [
+    "$1$",
+    "$1.5$",
+    "$1.8$",
+    "$2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $1$ es la moda (el valor con mayor frecuencia) o bien resulta de tomar únicamente el quinto dato sin promediarlo con el sexto.",
+    "Correcta: con $10$ familias, la mediana es el promedio del $5.^\\circ$ dato ($1$) y el $6.^\\circ$ dato ($2$), es decir, $\\frac{1 + 2}{2} = 1.5$.",
+    "Incorrecta: $1.8$ es la media aritmética del conjunto ($\\frac{18}{10} = 1.8$), no la mediana.",
+    "Incorrecta: resulta de buscar el centro de la primera columna ($0, 1, 2, 3, 4$) ignorando las frecuencias, o de tomar solo el sexto dato."
+  ],
+  "solution": "Desplegamos los $10$ datos ordenados según las frecuencias de la tabla:\n\n$$0, 1, 1, 1, 1, 2, 2, 3, 3, 4$$\n\nComo el número total de datos es par ($10$), la mediana es el promedio de los dos valores centrales, ubicados en las posiciones $5$ y $6$:\n- Posición $5$: $1$\n- Posición $6$: $2$\n\nCalculamos su promedio:\n$$\\text{Mediana} = \\frac{1 + 2}{2} = 1.5$$",
+  "hint": "Como hay $10$ familias en total, determina qué valores ocupan las posiciones $5$ y $6$ al ordenar los datos y promédialos.",
+  "check": {
+    "answer": "Rational(3,2)",
+    "options": [
+      "1",
+      "Rational(3,2)",
+      "Rational(9,5)",
+      "2"
+    ]
+  }
+}

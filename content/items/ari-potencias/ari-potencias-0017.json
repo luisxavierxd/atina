@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un laboratorio de materiales en la Ciudad de México se analizan fibras textiles cuyo diámetro es de $1.5 \\times 10^{-3}\\text{ mm}$. Si se colocan $k$ fibras idénticas una junto a la otra, sin espacios entre ellas, hasta cubrir un ancho total de $3.6 \\times 10^{-1}\\text{ mm}$, ¿cuál es el valor de $k$?",
   "answer": "240",

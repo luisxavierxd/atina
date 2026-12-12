@@ -131,3 +131,33 @@ describe('selector: habilidades dentro de sets', () => {
     expect(units.reduce((a, u) => a + u.items.filter((i) => i.skills[0].id === 'b').length, 0)).toBe(5);
   });
 });
+
+describe('F3: pares de evidencia', () => {
+  it('ningún par de evidencia se separa en 10,000 sesiones simuladas', () => {
+    const items: EngineItem[] = [];
+    for (let p = 0; p < 30; p++)
+      for (let q = 0; q < 5; q++)
+        items.push({ id: `s${p}:q${q}`, version: 1, skills: [{ id: ['a', 'b', 'c'][q % 3], w: 1 }], b: (p % 7) - 3 + q * 0.2, unit: `s${p}`, order: q, evidenceFor: q === 3 ? `s${p}:q2` : undefined });
+    for (let i = 0; i < 60; i++) items.push({ id: `x${i}`, version: 1, skills: [{ id: 'a', w: 1 }], b: i / 20 - 1.5, unit: `x${i}`, order: 0 });
+    const units = buildUnits(items);
+    const rng = mulberry32(99);
+    let served = 0;
+    for (let s = 0; s < 10_000; s++) {
+      const c = ctx({ units, rng, used: new Set(), state: { a: { mu: rng() * 2 - 1, sigma: 0.6, n: 5, correct: 3, lastSeen: 0 }, b: { mu: 0, sigma: 0.6, n: 5, correct: 3, lastSeen: 0 }, c: { mu: 0, sigma: 0.6, n: 5, correct: 3, lastSeen: 0 } } });
+      const order: string[] = [];
+      for (let k = 0; k < 6; k++) {
+        const p = pickToday(c);
+        if (!p) break;
+        c.used.add(p.unit.id);
+        order.push(...p.unit.items.map((it) => it.id));
+      }
+      for (const it of items.filter((x) => x.evidenceFor)) {
+        const i = order.indexOf(it.id);
+        if (i < 0) continue;
+        served++;
+        expect(order[i - 1]).toBe(it.evidenceFor);
+      }
+    }
+    expect(served).toBeGreaterThan(1000);
+  }, 60_000);
+});

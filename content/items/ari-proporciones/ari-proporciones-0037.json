@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un boleto de autobús regional cuesta $400$ pesos. Si la tarifa aumenta un $15\\%$, ¿cuál será el nuevo precio del boleto?",
   "options": [

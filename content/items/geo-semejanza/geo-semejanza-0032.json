@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo, el ángulo agudo $\\alpha$ tiene un cateto opuesto de $3\\text{ cm}$, un cateto adyacente de $4\\text{ cm}$ y una hipotenusa de $5\\text{ cm}$. ¿Cuál es el valor de $\\text{sen}(\\alpha)$?",
+  "options": [
+    "$\\frac{3}{5}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{5}{3}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el seno de un ángulo agudo se define como el cociente entre el cateto opuesto y la hipotenusa, es decir, $\\frac{3}{5}$.",
+    "Corresponde a $\\tan(\\alpha) = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}}$ en lugar del seno.",
+    "Corresponde a $\\cos(\\alpha) = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}}$ en lugar del seno.",
+    "Resulta de invertir la razón del seno, dividiendo la hipotenusa entre el cateto opuesto."
+  ],
+  "solution": "Por definición, en un triángulo rectángulo el seno de un ángulo agudo es:\n\n$$\\text{sen}(\\alpha) = \\frac{\\text{cateto opuesto}}{\\text{hipotenusa}}$$\n\nSustituyendo los valores del enunciado:\n\n$$\\text{sen}(\\alpha) = \\frac{3}{5}$$",
+  "hint": "Recuerda cuál de las razones trigonométricas relaciona el cateto opuesto con la hipotenusa.",
+  "check": {
+    "answer": "Rational(3,5)",
+    "options": [
+      "Rational(3,5)",
+      "Rational(3,4)",
+      "Rational(4,5)",
+      "Rational(5,3)"
+    ]
+  }
+}

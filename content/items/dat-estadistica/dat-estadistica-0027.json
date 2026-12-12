@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una papelería en León vendió cuadernos de cuatro precios distintos durante la mañana, como se muestra en la tabla:\n\n| Precio por cuaderno (pesos) | Cantidad vendida |\n|---|---|\n| $20$ | $6$ |\n| $30$ | $8$ |\n| $40$ | $4$ |\n| $70$ | $2$ |\n\n¿Cuál fue el precio promedio, en pesos, de los cuadernos vendidos?",
+  "options": [
+    "$30$",
+    "$33$",
+    "$35$",
+    "$40$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $30$ corresponde a la moda (el precio con más unidades vendidas) y a la mediana, no al precio promedio.",
+    "Correcta: el ingreso total es $6(20) + 8(30) + 4(40) + 2(70) = 660$ pesos entre $6 + 8 + 4 + 2 = 20$ cuadernos, lo que da $\\frac{660}{20} = 33$ pesos.",
+    "Incorrecta: proviene de calcular la mediana de los cuatro precios listados ($\\frac{30 + 40}{2} = 35$) sin tomar en cuenta las cantidades vendidas.",
+    "Incorrecta: proviene de promediar los cuatro precios directamente ($\\frac{20 + 30 + 40 + 70}{4} = 40$) sin ponderar por la cantidad de cuadernos vendidos."
+  ],
+  "solution": "Para calcular el precio promedio de todos los cuadernos vendidos, dividimos el ingreso total entre el total de cuadernos:\n\n1. Cantidad total de cuadernos:\n$$6 + 8 + 4 + 2 = 20$$\n\n2. Ingreso total (en pesos):\n$$6(20) + 8(30) + 4(40) + 2(70) = 120 + 240 + 160 + 140 = 660$$\n\n3. Precio promedio:\n$$\\frac{660}{20} = 33$$\n\nEl precio promedio fue de $33$ pesos.",
+  "hint": "Calcula primero el monto total recaudado y divídelo entre el número total de cuadernos vendidos, no entre $4$.",
+  "check": {
+    "answer": "33",
+    "options": [
+      "30",
+      "33",
+      "35",
+      "40"
+    ]
+  }
+}

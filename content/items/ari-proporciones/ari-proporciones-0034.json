@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un laboratorio escolar se tienen $10$ litros de una mezcla de alcohol y agua con una concentración de $20\\%$ de alcohol. ¿Cuántos litros de alcohol puro se deben agregar para obtener una mezcla con una concentración de $40\\%$ de alcohol? Expresa tu respuesta como fracción.",
   "answer": "10/3",

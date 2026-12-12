@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano de un terreno dibujado a escala $1:250$, un jardín rectangular mide $4$ cm de largo y $2.4$ cm de ancho. ¿Cuál es el área real del jardín en metros cuadrados?",
   "options": [

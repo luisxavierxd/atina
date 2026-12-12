@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Durante una semana, una biblioteca escolar prestó las siguientes cantidades de libros de poesía cada día: $1, 5, 2, 1, 4, 1, 7$. ¿Cuál es la moda de estos datos?",
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La moda es el dato que aparece con mayor frecuencia; en esta lista, el $1$ se repite $3$ veces, más que cualquier otro valor.",
+    "Incorrecta. Este valor corresponde a la mediana (el dato central al ordenar la lista: $1, 1, 1, 2, 4, 5, 7$), no a la moda.",
+    "Incorrecta. Este valor corresponde a la media aritmética ($\\frac{21}{7} = 3$), o bien a responder cuántas veces se repite la moda en lugar del valor de la moda.",
+    "Incorrecta. Este valor resulta de calcular el rango ($7 - 1 = 6$) en vez de identificar el dato más frecuente."
+  ],
+  "solution": "Contamos cuántas veces aparece cada dato en la lista $1, 5, 2, 1, 4, 1, 7$:\n- El $1$ aparece $3$ veces.\n- Los valores $2, 4, 5$ y $7$ aparecen $1$ vez cada uno.\n\nComo la moda es el dato con mayor frecuencia, la moda es $1$.",
+  "hint": "Identifica cuál es el número que se repite más veces en la lista, no cuántas veces aparece.",
+  "check": {
+    "answer": "1",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ]
+  }
+}

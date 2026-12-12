@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "La gráfica de una función cuadrática $f$ corta al eje $x$ en los puntos $(-1, 0)$ y $(7, 0)$, y su vértice tiene ordenada igual a $24$. ¿Cuál es el valor de la ordenada al origen de la gráfica de $f$?",
   "answer": "21/2",

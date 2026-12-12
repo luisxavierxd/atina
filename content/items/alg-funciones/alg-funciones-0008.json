@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "La recta $L_1$ tiene ecuación $3x - 2y = 12$. La recta $L_2$ es perpendicular a $L_1$ y corta al eje $y$ en el punto $(0, 5)$. ¿En qué valor de $x$ corta la recta $L_2$ al eje $x$?",
   "options": [

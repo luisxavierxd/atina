@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un artesano de Oaxaca elabora piezas de barro negro y estima que su ganancia diaria $G(x)$, en pesos, al producir y vender $x$ piezas está dada por $G(x) = -2x^2 + 80x - 300$. ¿Cuál es la ganancia máxima diaria, en pesos, que puede obtener?",
   "options": [

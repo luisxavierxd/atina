@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "El plano de un parque comunitario está dibujado a escala $1:400$. Si un andador mide $5\\text{ cm}$ en el plano, ¿cuántos metros mide en la realidad?",
   "options": [

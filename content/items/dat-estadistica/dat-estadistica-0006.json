@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una clínica comunitaria de Veracruz se registró la edad, en años, de $19$ niños que acudieron a consulta en una mañana. Los resultados se muestran en la siguiente tabla:\n\n| Edad (años) | Número de niños |\n| :---: | :---: |\n| $4$ | $2$ |\n| $5$ | $2$ |\n| $6$ | $3$ |\n| $7$ | $5$ |\n| $8$ | $7$ |\n\n¿Cuál es la mediana de las edades registradas?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al calcular la mediana de la columna de frecuencias ($2, 2, 3, 5, 7$) en lugar de la mediana de las edades.",
+    "Incorrecta. Resulta de elegir la fila central de las edades ($4, 5, 6, 7, 8$) sin tomar en cuenta cuántos niños tienen cada edad.",
+    "Correcta. Con $19$ datos, la mediana ocupa la posición $\\frac{19 + 1}{2} = 10$. Las frecuencias acumuladas son $2, 4, 7, 12$ y $19$, así que el décimo dato corresponde a $7$ años.",
+    "Incorrecta. Este valor es la moda, pues $8$ años es la edad con mayor frecuencia ($7$ niños), no la mediana."
+  ],
+  "solution": "Como hay $n = 19$ niños en total, la mediana corresponde al dato ubicado en la posición:\n$$\\frac{19 + 1}{2} = 10$$\n\nCalculamos las frecuencias acumuladas para ubicar el décimo dato:\n- Hasta $4$ años: $2$ niños (posiciones $1$ a $2$).\n- Hasta $5$ años: $2 + 2 = 4$ niños (posiciones $3$ a $4$).\n- Hasta $6$ años: $4 + 3 = 7$ niños (posiciones $5$ a $7$).\n- Hasta $7$ años: $7 + 5 = 12$ niños (posiciones $8$ a $12$).\n\nComo la posición $10$ cae entre la $8$ y la $12$, la mediana es $7$ años.",
+  "hint": "Con $19$ datos ordenados, determina qué posición ocupa el dato central y usa frecuencias acumuladas para encontrar a qué edad pertenece.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "3",
+      "6",
+      "7",
+      "8"
+    ]
+  }
+}

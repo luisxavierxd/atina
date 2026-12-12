@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un parque solar en Sonora genera $3.6 \\times 10^8$ watts de potencia en un día soleado. Si una vivienda promedio demanda $4.5 \\times 10^3$ watts en hora pico, ¿qué expresión en notación científica representa cuántas viviendas como esa puede abastecer simultáneamente el parque solar?",
   "options": [

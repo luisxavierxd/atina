@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un equipo de $4$ pintores tarda $12$ horas en pintar la fachada de una escuela. Si se integran $2$ pintores más y todos trabajan al mismo ritmo, ¿cuántas horas tardarán en pintar la misma fachada?",
   "options": [

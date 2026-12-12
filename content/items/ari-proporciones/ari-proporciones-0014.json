@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un taller de costura, $6$ costureras confeccionan $45$ uniformes escolares en $5$ días, trabajando todas al mismo ritmo y la misma jornada diaria. Si se contratan $4$ costureras más, ¿cuántos días tardará el equipo completo en confeccionar $135$ uniformes?",
   "options": [

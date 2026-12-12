@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0027",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos terrenos con forma triangular son semejantes. El terreno pequeño tiene un perímetro de $24\\text{ m}$ y un área de $18\\text{ m}^2$. Si el terreno grande tiene un perímetro de $40\\text{ m}$, ¿cuántos metros cuadrados mide el área del terreno grande?",
+  "answer": "50",
+  "accept": [],
+  "solution": "En dos figuras semejantes, la razón de los perímetros es igual a la razón de semejanza $k$, mientras que la razón de las áreas es igual a $k^2$.\n\n1. Calculamos la razón de semejanza $k$ a partir de los perímetros:\n$$k = \\frac{40}{24} = \\frac{5}{3}$$\n2. Elevamos al cuadrado para obtener la razón de áreas:\n$$k^2 = \\left(\\frac{5}{3}\\right)^2 = \\frac{25}{9}$$\n3. Multiplicamos el área del terreno pequeño por $k^2$:\n$$A_{\\text{grande}} = 18 \\times \\frac{25}{9} = 2 \\times 25 = 50\\text{ m}^2$$",
+  "hint": "Encuentra la razón de semejanza con los perímetros y recuerda que las áreas de figuras semejantes varían con el cuadrado de esa razón.",
+  "check": {
+    "answer": "50"
+  }
+}

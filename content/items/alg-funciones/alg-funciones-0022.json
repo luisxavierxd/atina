@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un servicio de mensajería en bicicleta cobra un costo total en pesos dado por la función $C(x) = 18x + 35$, donde $x$ representa los kilómetros recorridos. ¿Cuál es el valor de la ordenada al origen de la gráfica de esta función?",
   "answer": "35",

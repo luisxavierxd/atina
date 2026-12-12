@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Al factorizar el trinomio $x^2 + 13x + 36$, se obtiene el producto $(x + p)(x + q)$, donde $p > q$. ¿Cuál es el valor de $p$?",
   "answer": "9",

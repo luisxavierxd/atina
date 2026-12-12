@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Resuelve el siguiente sistema de ecuaciones:\n\n$y = 3x$\n$x + y = 20$\n\n¿Cuál es el valor de $y$?",
   "answer": "15",

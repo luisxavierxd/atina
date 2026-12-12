@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un cable tensor sujeta un poste vertical de electricidad desde un punto ubicado a $6\\text{ m}$ de altura hasta el suelo plano, formando un ángulo de $60^\\circ$ con el suelo. ¿Cuál es la longitud del cable?",
+  "options": [
+    "$2\\sqrt{3}\\text{ m}$",
+    "$3\\sqrt{3}\\text{ m}$",
+    "$4\\sqrt{3}\\text{ m}$",
+    "$12\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al usar $\\tan 60^\\circ = \\frac{6}{x}$, lo que da la distancia horizontal de la base del poste al anclaje y no la longitud del cable.",
+    "Resulta de multiplicar $6 \\cdot \\sin 60^\\circ = 6 \\cdot \\frac{\\sqrt{3}}{2}$ en lugar de dividir $6$ entre $\\sin 60^\\circ$.",
+    "Correcta: de $\\sin 60^\\circ = \\frac{6}{L}$ se despeja $L = \\frac{6}{\\sqrt{3}/2} = \\frac{12}{\\sqrt{3}} = 4\\sqrt{3}\\text{ m}$.",
+    "Proviene de confundir $\\sin 60^\\circ$ con $\\sin 30^\\circ = \\frac{1}{2}$, calculando $\\frac{6}{1/2} = 12\\text{ m}$."
+  ],
+  "solution": "El poste vertical, el suelo horizontal y el cable forman un triángulo rectángulo en el que la altura de $6\\text{ m}$ es el cateto opuesto al ángulo de $60^\\circ$ y la longitud del cable $L$ es la hipotenusa.\n\nUsamos la razón seno:\n\n$$\\sin 60^\\circ = \\frac{6}{L}$$\n\nComo $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$:\n\n$$\\frac{\\sqrt{3}}{2} = \\frac{6}{L} \\implies L = \\frac{12}{\\sqrt{3}}$$\n\nRacionalizamos el denominador:\n\n$$L = \\frac{12\\sqrt{3}}{3} = 4\\sqrt{3}\\text{ m}$$",
+  "hint": "Identifica qué razón trigonométrica relaciona el cateto opuesto a $60^\\circ$ con la hipotenusa, y recuerda el valor exacto de $\\sin 60^\\circ$.",
+  "check": {
+    "answer": "4*sqrt(3)",
+    "options": [
+      "2*sqrt(3)",
+      "3*sqrt(3)",
+      "4*sqrt(3)",
+      "12"
+    ]
+  }
+}

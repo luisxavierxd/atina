@@ -154,7 +154,7 @@ def repair_all() -> int:
         new = repair(item)
         if new != item:
             fixed += 1
-            f.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            f.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     return fixed
 
 
@@ -191,10 +191,11 @@ def main() -> int:
                     item["flags"] = flags
                 else:
                     item.pop("flags", None)
-                if item["status"] == "draft":
+                # Otras banderas (p. ej. de la revisión de otro modelo) siguen deteniendo el reactivo.
+                if item["status"] == "draft" and not flags:
                     item["status"] = "review"
         if promote:
-            f.write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            f.write_text(json.dumps(item, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(report))
     print(f"verificados {total}: {passed} pasan, {total - passed} fallan")
     return 1 if failed_published else 0

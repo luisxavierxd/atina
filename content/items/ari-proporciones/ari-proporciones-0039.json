@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una tienda de electrónica, una impresora cuesta $1\\,500$ pesos. Primero su precio aumenta un $20\\%$ y, al mes siguiente, al nuevo precio se le aplica un descuento del $30\\%$. ¿Cuál es el precio final de la impresora?",
   "options": [

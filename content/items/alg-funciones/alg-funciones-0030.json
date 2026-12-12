@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Sea $f$ una función lineal cuya gráfica tiene pendiente positiva. Si para todo número real $x$ se cumple que $f(f(x)) = 16x - 35$, ¿cuál es el valor de $x$ en el punto donde la gráfica de $f$ interseca al eje $x$?",
   "answer": "7/4",

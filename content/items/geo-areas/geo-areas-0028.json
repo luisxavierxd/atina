@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una pista deportiva está formada por un rectángulo de $80\\text{ m}$ de largo y $40\\text{ m}$ de ancho, con un semicírculo unido a cada uno de los dos lados de $40\\text{ m}$, de modo que dichos lados coinciden con los diámetros de los semicírculos. ¿Cuál es el perímetro exterior de la pista, en metros?",
   "options": [

@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0023",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "A la misma hora del día, en el patio horizontal de una escuela, un estudiante de $1.6\\text{ m}$ de estatura proyecta una sombra de $2\\text{ m}$, mientras que el asta bandera vertical proyecta una sombra de $10\\text{ m}$. ¿Cuál es la altura del asta bandera, en metros?",
+  "answer": "8",
+  "accept": [],
+  "solution": "A la misma hora del día, los rayos del sol llegan con el mismo ángulo de inclinación, por lo que el triángulo rectángulo formado por el estudiante y su sombra es semejante al formado por el asta bandera y su sombra.\n\nSea $h$ la altura del asta bandera:\n$$\\frac{h}{10} = \\frac{1.6}{2}$$\nDespejamos $h$:\n$$h = 10 \\times \\frac{1.6}{2} = 5 \\times 1.6 = 8\\text{ m}$$",
+  "hint": "Plantea una proporción que compare la altura de cada objeto con la longitud de su sombra.",
+  "check": {
+    "answer": "8"
+  }
+}

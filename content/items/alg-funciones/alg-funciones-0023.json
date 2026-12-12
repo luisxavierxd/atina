@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano, la gráfica de una función lineal pasa por los puntos $(3, 8)$ y $(7, 20)$. ¿Cuál es el valor de la pendiente de esta recta?",
   "answer": "3",

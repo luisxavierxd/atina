@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un grupo de estudiantes de Guadalajara renta una camioneta por $2400$ pesos en total, repartiendo el costo en partes iguales. Si al final $2$ estudiantes cancelan, cada uno de los restantes debe pagar $100$ pesos más. ¿Cuántos estudiantes había originalmente en el grupo?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un grupo de amigos acordó rentar una cabaña en Mazamitla por un costo total de $2700$ pesos, dividido en partes iguales. Antes del viaje se sumaron $3$ amigos más, por lo que cada persona pagó $30$ pesos menos de lo planeado originalmente. ¿Cuántos amigos conformaban el grupo original?",
   "answer": "15",

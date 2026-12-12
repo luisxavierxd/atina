@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un técnico en reparación de bicicletas cobra $180$ pesos por visita a domicilio más $65$ pesos por cada hora de trabajo. Si un cliente dispone de un presupuesto máximo de $500$ pesos, ¿cuál es el número máximo de horas completas que puede contratar al técnico?",
   "options": [

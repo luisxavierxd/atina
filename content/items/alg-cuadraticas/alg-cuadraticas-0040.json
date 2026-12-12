@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "La ecuación cuadrática $x^2 + (m - 1)x + (m + 2) = 0$ tiene exactamente una solución real y dicha solución es negativa. ¿Cuál es el valor de $m$?",
   "options": [

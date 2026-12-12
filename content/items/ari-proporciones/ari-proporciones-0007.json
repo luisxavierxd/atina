@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Para preparar $6$ litros de agua de horchata se necesitan $150$ gramos de arroz. Si se desean preparar $10$ litros con la misma concentración, ¿cuántos gramos de arroz se necesitan?",
   "options": [

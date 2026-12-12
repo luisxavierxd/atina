@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una cisterna con forma de prisma rectangular abierta por la parte superior (sin tapa) mide $4\\text{ m}$ de largo, $3\\text{ m}$ de ancho y $2\\text{ m}$ de altura interior. Se desea impermeabilizar todo su interior, es decir, el fondo y las cuatro paredes laterales. ¿Cuántos metros cuadrados se deben impermeabilizar?",
   "options": [

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el patio de una preparatoria en Puebla, un poste vertical de $6\\text{ m}$ de altura proyecta una sombra de $8\\text{ m}$ sobre el piso horizontal. A la misma hora, un árbol cercano proyecta una sombra de $12\\text{ m}$. ¿Cuál es la altura del árbol?",
+  "options": [
+    "$4\\text{ m}$",
+    "$9\\text{ m}$",
+    "$10\\text{ m}$",
+    "$16\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de plantear una proporcionalidad inversa ($6 \\times 8 = 12 \\times h \\Rightarrow h = 4$) en lugar de directa.",
+    "Correcta: los triángulos rectángulos formados son semejantes, así que $\\frac{h}{12} = \\frac{6}{8}$, de donde $h = 9\\text{ m}$.",
+    "Error aditivo: consiste en calcular que la sombra creció $12 - 8 = 4\\text{ m}$ y sumar esa diferencia a $6\\text{ m}$ ($6 + 4 = 10$).",
+    "Proviene de invertir la razón en la proporción ($\\frac{h}{12} = \\frac{8}{6} \\Rightarrow h = 16$)."
+  ],
+  "solution": "A la misma hora del día, los rayos solares inciden con el mismo ángulo, por lo que el poste y su sombra forman un triángulo rectángulo semejante al del árbol y su sombra. Si $h$ es la altura del árbol:\n\n$$\\frac{h}{12} = \\frac{6}{8}$$\n\nSimplificamos la fracción $\\frac{6}{8} = \\frac{3}{4}$ y despejamos $h$:\n\n$$h = 12 \\times \\frac{3}{4} = 9\\text{ m}$$",
+  "hint": "Plantea una proporción igualando la razón entre altura y sombra del poste con la del árbol.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "4",
+      "9",
+      "10",
+      "16"
+    ]
+  }
+}

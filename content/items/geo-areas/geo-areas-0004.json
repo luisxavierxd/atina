@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una fuente circular en una plaza pública tiene un diámetro de $12\\text{ m}$. ¿Cuál es el área que ocupa la fuente, en $\\text{m}^2$?",
   "options": [

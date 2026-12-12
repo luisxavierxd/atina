@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-w2mx"
+    "batch": "2026-12-12-w2mx",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una tienda de ropa aplicó un descuento del $20\\%$ a una chamarra. La semana siguiente aplicó un descuento adicional del $25\\%$ sobre el precio ya rebajado, con lo que el precio final fue de $660$ pesos. ¿Cuál era el precio original de la chamarra?",
   "options": [

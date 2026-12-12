@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: La notación '5 3a6' con espacios puede confundirse con un producto; conviene escribir 53a6."
   },
   "stem": "El número de cuatro dígitos $5\\,3a6$, donde $a$ representa el dígito de las decenas, es divisible entre $12$. ¿Cuál es el mayor valor posible de $a$?",
   "options": [

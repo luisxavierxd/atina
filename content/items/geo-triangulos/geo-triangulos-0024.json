@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "El frente del techo a dos aguas de una cabaña en Michoacán tiene forma de triángulo isósceles. Los dos lados inclinados son iguales y forman entre sí un ángulo de $104^\\circ$ en la parte superior. ¿Cuántos grados mide cada uno de los dos ángulos iguales en la base?",
   "answer": "38",

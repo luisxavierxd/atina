@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un conjunto de $5$ números enteros positivos, la media es $15$, la mediana es $14$ y la única moda es $12$. ¿Cuál es el mayor valor posible del rango de este conjunto?",
+  "options": [
+    "$9$",
+    "$10$",
+    "$11$",
+    "$22$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al suponer equivocadamente que el cuarto dato debe ser mayor que la media ($15$), tomando $16$ en lugar de $15$, lo que da el conjunto $\\{12, 12, 14, 16, 21\\}$ y rango $21 - 12 = 9$.",
+    "Correcta. Los tres primeros datos ordenados son necesariamente $12, 12, 14$; como $12$ es la única moda, el cuarto dato no puede repetirse con $14$, así que su valor mínimo es $15$, lo que deja al mayor en $22$ y da un rango de $22 - 12 = 10$.",
+    "Incorrecta. Resulta de omitir que $12$ es la única moda y elegir $14$ como cuarto dato, formando $\\{12, 12, 14, 14, 23\\}$, donde $14$ también sería moda y el rango daría $11$.",
+    "Incorrecta. Corresponde al mayor dato posible del conjunto ($22$), pero falta restarle el dato menor ($12$) para obtener el rango."
+  ],
+  "solution": "Sean los cinco enteros ordenados $x_1 \\le x_2 \\le x_3 \\le x_4 \\le x_5$.\n1. Como la mediana es $14$, se tiene $x_3 = 14$.\n2. Como la única moda es $12$ y $12 < 14$, el $12$ debe aparecer exactamente dos veces en las primeras dos posiciones: $x_1 = 12$ y $x_2 = 12$. Además, ningún otro número puede repetirse.\n3. Como la media es $15$, la suma total es $5 \\times 15 = 75$, por lo que:\n$$x_4 + x_5 = 75 - (12 + 12 + 14) = 37$$\n4. Para maximizar el rango $x_5 - x_1 = x_5 - 12$, debemos maximizar $x_5$ y, por tanto, minimizar $x_4$. Como $x_4$ es un entero mayor que $14$ (no puede ser $14$ porque entonces $12$ dejaría de ser la única moda), el menor valor posible es $x_4 = 15$, lo que da:\n$$x_5 = 37 - 15 = 22$$\n\nEl conjunto resultante es $\\{12, 12, 14, 15, 22\\}$ y su rango máximo es:\n$$22 - 12 = 10$$",
+  "hint": "Ordena los cinco enteros y usa la mediana y la condición de moda única para fijar los tres primeros valores; después, haz el cuarto valor tan pequeño como sea permitido.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "22"
+    ]
+  }
+}

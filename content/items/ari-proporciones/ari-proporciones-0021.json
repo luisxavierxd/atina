@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Ana, Beatriz y Carla aportan $200$, $350$ y $450$ pesos, respectivamente, para comprar ingredientes y vender tamales en una feria local. Si al final reparten una ganancia de $2400$ pesos de manera directamente proporcional a lo que aportó cada una, ¿cuánto recibe Beatriz?",
   "options": [

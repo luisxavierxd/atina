@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un mapa carretero, $4\\text{ cm}$ representan una distancia real de $10\\text{ km}$. Si dos municipios aparecen separados por $14\\text{ cm}$ en el mapa, ¿cuál es la distancia real en kilómetros entre ambos municipios?",
   "answer": "35",

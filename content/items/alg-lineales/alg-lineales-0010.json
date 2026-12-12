@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Para qué valor de la constante $k$ la ecuación en $x$, $3(kx - 2) + 4x = 7x - \\frac{1}{2}(4 - kx)$, no tiene solución?",
   "answer": "6/5",

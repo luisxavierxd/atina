@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Si el par $(x, y)$ es solución del sistema:\n\n$\\frac{x}{2} + \\frac{y}{3} = 1$\n\n$2x - 3y = 17$\n\n¿cuál es el valor de $x + y$?",
   "options": [

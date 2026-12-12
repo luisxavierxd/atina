@@ -1,0 +1,28 @@
+{
+  "id": "geo-semejanza-0029",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un terreno con forma de triángulo rectángulo cuyos catetos miden $6\\text{ m}$ y $10\\text{ m}$, se construirá una terraza cuadrada. Dos lados de la terraza coinciden con los catetos del terreno, uno de sus vértices está en el ángulo recto y el vértice opuesto toca la hipotenusa. ¿Cuántos metros mide cada lado de la terraza?",
+  "answer": "3.75",
+  "accept": [
+    "15/4",
+    "30/8"
+  ],
+  "solution": "Sea $s$ la longitud del lado del cuadrado. Al colocar la terraza en la esquina del ángulo recto, queda un triángulo rectángulo pequeño junto al cateto de $6\\text{ m}$, cuyos catetos miden $6 - s$ y $s$.\n\n1. Como el lado del cuadrado es paralelo al cateto de $10\\text{ m}$, el triángulo pequeño es semejante al triángulo original:\n$$\\frac{6 - s}{s} = \\frac{6}{10}$$\n2. Simplificamos $\\frac{6}{10} = \\frac{3}{5}$ y resolvemos para $s$:\n$$\\frac{6 - s}{s} = \\frac{3}{5} \\implies 5(6 - s) = 3s$$\n$$30 - 5s = 3s \\implies 30 = 8s \\implies s = \\frac{30}{8} = \\frac{15}{4} = 3.75\\text{ m}$$",
+  "hint": "Llama $s$ al lado del cuadrado e identifica uno de los triángulos rectángulos pequeños que quedan fuera del cuadrado; este triángulo es semejante al terreno completo.",
+  "check": {
+    "answer": "Rational(15,4)"
+  }
+}

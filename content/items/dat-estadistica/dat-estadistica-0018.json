@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una gráfica de barras muestra la cantidad de goles por partido anotados por un equipo universitario durante un torneo; la siguiente tabla resume las alturas de las barras, pero falta la correspondiente a $1$ gol:\n\n| Goles por partido | Número de partidos |\n|---|---|\n| $0$ | $2$ |\n| $1$ | $k$ |\n| $2$ | $4$ |\n| $3$ | $4$ |\n| $4$ | $5$ |\n\nSi la media aritmética del torneo fue exactamente de $2$ goles por partido, ¿cuál es el valor de $k$?",
+  "options": [
+    "$5$",
+    "$7$",
+    "$10$",
+    "$14$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: resulta de incluir $k$ en el total de partidos, pero olvidar sumar los $k$ goles en el numerador ($\\frac{40}{15 + k} = 2 \\implies k = 5$).",
+    "Error común: resulta de igualar el número de partidos por debajo y por encima de $2$ goles ($2 + k = 4 + 5 \\implies k = 7$), confundiendo la media con la mediana.",
+    "Correcta: al plantear $\\frac{40 + k}{15 + k} = 2$ se obtiene $40 + k = 30 + 2k$, de donde $k = 10$.",
+    "Error común: resulta de omitir los $2$ partidos con $0$ goles en el denominador ($\\frac{40 + k}{13 + k} = 2 \\implies k = 14$)."
+  ],
+  "solution": "Expresamos el total de partidos y el total de goles en términos de $k$:\n\n- Total de partidos: $2 + k + 4 + 4 + 5 = 15 + k$\n- Total de goles: $0(2) + 1(k) + 2(4) + 3(4) + 4(5) = 0 + k + 8 + 12 + 20 = 40 + k$\n\nComo la media es $2$ goles por partido:\n\n$$\\frac{40 + k}{15 + k} = 2$$\n\nMultiplicamos ambos lados por $15 + k$:\n\n$$40 + k = 2(15 + k)$$\n$$40 + k = 30 + 2k$$\n$$10 = k$$\n\nVerificación: con $k = 10$, hubo $25$ partidos y $50$ goles, así que la media es $\\frac{50}{25} = 2$.",
+  "hint": "Expresa tanto el total de goles como el total de partidos en función de $k$, sin olvidar incluir los partidos de $0$ goles en el total de partidos.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "5",
+      "7",
+      "10",
+      "14"
+    ]
+  }
+}

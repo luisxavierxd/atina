@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0019",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0019",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "En línea 4, la palabra «celo» significa",
+      "options": [
+        "envidia hacia las autoridades del pueblo.",
+        "cuidado esmerado y gran dedicación.",
+        "desconfianza ante la llegada de Ramiro.",
+        "prisa por terminar antes del anochecer."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. Aunque «celo» suele asociarse en otros contextos con los celos o la envidia, aquí describe la atención con la que el escribano revisa las actas.",
+        "Correcta. En el contexto del primer párrafo, «con celo» alude al esmero y a la diligencia con que don Aurelio cuida los documentos antiguos.",
+        "Incorrecta. En ese momento Ramiro aún no entra en escena y el narrador describe la actitud de don Aurelio como serena, no desconfiada.",
+        "Incorrecta. La prisa caracteriza a Ramiro en el segundo párrafo, mientras que don Aurelio obra con calma y sin apresurarse."
+      ],
+      "solution": "En el primer párrafo se presenta a don Aurelio inclinado sobre la mesa con una convicción serena; en ese contexto, «celo» significa cuidado esmerado y gran dedicación.",
+      "hint": "Revisa la descripción de don Aurelio y su actitud frente a las actas en el primer párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "Según el argumento de don Aurelio en el tercer párrafo, ¿por qué conviene resguardar los legajos antes que confiar únicamente en los caudales y el sello de plata?",
+      "options": [
+        "Porque los documentos contienen planos secretos para ocultar el dinero del municipio.",
+        "Porque las tropas recién llegadas suelen confiscar la plata pero respetan las actas antiguas.",
+        "Porque las actas conservan acuerdos y derechos comunitarios que perduran más allá de los cambios de mando.",
+        "Porque los regidores le ordenaron por escrito permanecer en el cabildo hasta el anochecer."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. El texto no menciona planos secretos ni relaciona los legajos con el escondite de los caudales.",
+        "Incorrecta. Don Aurelio no afirma que las tropas respeten los papeles; de hecho, los esconde justamente para evitar que se pierdan.",
+        "Correcta. El escribano señala que, a diferencia de la plata, los folios guardan linderos, acuerdos de paz y obras comunes que ningún gobernante pasajero borra con facilidad.",
+        "Incorrecta. El segundo párrafo indica que los regidores ya habían partido y en ningún lugar se menciona tal orden."
+      ],
+      "solution": "En el tercer párrafo, don Aurelio contrasta lo efímero de la plata con los folios donde constan los linderos, los acuerdos tras la sequía y lo que firmó toda la comarca.",
+      "hint": "Vuelve a leer la respuesta de don Aurelio a Ramiro en el tercer párrafo, donde compara la plata con el contenido de los folios."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Cuál es la función de la comparación «como quien abriga semillas antes de una helada» en línea 31?",
+      "options": [
+        "Sugerir que los archivos son un legado delicado que permitirá la recuperación futura del pueblo.",
+        "Indicar que la cosecha de Santa Eulalia del Valle se perdió por el frío de octubre.",
+        "Mostrar que don Aurelio guarda granos de siembra dentro de la sala del cabildo.",
+        "Señalar que los ejércitos destruirán de forma irreversible todos los campos de la comarca."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. Al comparar los volúmenes con semillas protegidas de una helada, el narrador destaca su fragilidad y su valor para reconstruir la vida comunitaria cuando pase el conflicto.",
+        "Incorrecta. La helada funciona en sentido figurado para referirse a la llegada de las tropas, no a un fenómeno climático real en el relato.",
+        "Incorrecta. Los granos se asocian históricamente con la alhóndiga mencionada después, pero en esta frase don Aurelio solo envuelve volúmenes de papel.",
+        "Incorrecta. La frase siguiente aclara que los ejércitos pasan como tormentas súbitas y luego se marchan, por lo que no se habla de una destrucción irreversible."
+      ],
+      "solution": "La comparación presenta los libros como semillas que deben protegerse durante la adversidad para que la comunidad pueda volver a ordenarse y prosperar una vez que pase el peligro.",
+      "hint": "Relaciona la imagen de las semillas con la explicación sobre las tormentas súbitas que aparece justo después en el cuarto párrafo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "A partir del desenlace del relato, puede inferirse que Ramiro",
+      "options": [
+        "ayuda a trasladar los tomos por temor a ser reprendido más adelante por los regidores.",
+        "reconoce el valor de los archivos y decide sumarse de manera genuina a su resguardo.",
+        "acepta cargar los libros solo porque ya no tiene tiempo de escapar con el tesoro.",
+        "permanece en el edificio con la intención de negociar personalmente con la caballería."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El texto no muestra miedo hacia los regidores; la decisión de Ramiro ocurre en silencio tras reflexionar frente a los estantes vacíos.",
+        "Correcta. Su cambio de actitud, al envolver los tomos restantes sin discutir y apretarlos contra el pecho, revela que comprendió la importancia de proteger la memoria del pueblo.",
+        "Incorrecta. Ramiro ya había asegurado la caja de caudales y pudo haberse marchado desde el segundo párrafo; su gesto final es voluntario.",
+        "Incorrecta. En lugar de quedarse a esperar a la caballería, Ramiro baja hacia el sótano de la antigua alhóndiga detrás de don Aurelio."
+      ],
+      "solution": "Aunque al inicio Ramiro consideraba los papeles «peso muerto», al quedarse solo frente a los estantes vacíos decide envolver los últimos tomos sin protestar y llevarlos con cuidado al escondite.",
+      "hint": "Compara la actitud inicial de Ramiro con sus acciones en las últimas oraciones del relato."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 14–15: «Deje esos papeles; ya aseguré la caja con los caudales y el sello de plata.»",
+        "Líneas 27–29: «Para él, aferrarse a aquellos cuadernos amarillentos resultaba una terquedad impropia de un hombre prudente.»",
+        "Líneas 38–39: «Ramiro se quedó solo un instante frente a los estantes casi vacíos.»",
+        "Líneas 41–43: «Sin replicar, los envolvió en el lienzo restante, los apretó contra el pecho y descendió tras don Aurelio hacia la penumbra del resguardo.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Este fragmento corresponde al inicio de la conversación y muestra el desprecio inicial de Ramiro hacia los documentos, no su cambio final.",
+        "Incorrecta. Esta cita expresa la incomprensión que Ramiro todavía sentía antes de escuchar por completo al escribano.",
+        "Incorrecta. Aunque señala el momento de pausa y reflexión de Ramiro, todavía no demuestra qué decisión toma respecto a los libros.",
+        "Correcta. El gesto de envolver los tomos sin replicar, apretarlos contra el pecho y seguir a don Aurelio prueba que asumió con convicción el cuidado del archivo."
+      ],
+      "solution": "La última oración del texto muestra de forma directa el cambio de Ramiro: deja de objetar, envuelve con cuidado los dos tomos restantes y sigue al escribano al resguardo.",
+      "hint": "Busca en el último párrafo la oración que muestra con acciones concretas el cambio de postura de Ramiro.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

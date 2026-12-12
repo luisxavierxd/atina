@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "La recta $L_1$ pasa por los puntos $(1, 5)$ y $(3, 1)$. Si la recta $L_2$ es perpendicular a $L_1$ y pasa por el punto $(4, -1)$, ¿en qué valor de $x$ corta la recta $L_2$ al eje $x$?",
   "options": [

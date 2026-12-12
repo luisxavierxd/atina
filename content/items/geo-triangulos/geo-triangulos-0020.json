@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un triángulo $ABC$, el lado $AC$ mide $12\\sqrt{2}\\text{ cm}$, el lado $BC$ mide $13\\text{ cm}$ y el ángulo interior en $A$ mide $45^\\circ$. Si el ángulo interior en $B$ es obtuso, ¿cuál es el área del triángulo $ABC$?",
   "options": [

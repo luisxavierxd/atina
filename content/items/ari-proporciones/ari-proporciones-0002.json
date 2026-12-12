@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-w2mx"
+    "batch": "2026-12-12-w2mx",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano a escala de un parque, una longitud de $4$ cm representa $60$ m en la realidad. Si un sendero mide $10$ cm en el plano, ¿cuántos metros mide en la realidad?",
   "options": [

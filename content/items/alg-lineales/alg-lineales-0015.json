@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Diego tiene $200$ pesos ahorrados y guarda $30$ pesos diarios, mientras que Sofía tiene $40$ pesos ahorrados y guarda $50$ pesos diarios. ¿Dentro de cuántos días tendrán ambos la misma cantidad de dinero?",
   "options": [

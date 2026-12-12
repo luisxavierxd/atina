@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una papelería, Valeria compró $4$ cuadernos del mismo precio y le aplicaron un descuento de $20$ pesos sobre el total de su compra. Si pagó $116$ pesos, ¿cuál es el precio original, en pesos, de cada cuaderno?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un terreno plano en Jalisco, un poste vertical de $12\\text{ m}$ de altura se sostiene con dos cables tensos sujetos desde su extremo superior hasta el suelo. El primer cable se ancla a $5\\text{ m}$ de la base del poste y el segundo se ancla a $9\\text{ m}$ de la misma base. ¿Cuántos metros mide la diferencia entre la longitud del cable más largo y la del más corto?",
   "answer": "2",

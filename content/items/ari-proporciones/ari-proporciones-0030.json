@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una jornada comunitaria, $6$ voluntarios tardan $10$ horas en pintar la barda de una escuela primaria trabajando al mismo ritmo. Si participan $15$ voluntarios trabajando al mismo ritmo, ¿cuántas horas tardarán en pintar la misma barda?",
   "answer": "4",

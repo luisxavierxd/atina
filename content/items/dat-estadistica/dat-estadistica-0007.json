@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un curso de biología, Sofía obtuvo las siguientes calificaciones en sus primeros cuatro exámenes parciales: $76, 84, 82$ y $78$. Si desea que su promedio final de los cinco exámenes sea exactamente $83$, ¿qué calificación debe obtener en el quinto examen?",
+  "options": [
+    "$86$",
+    "$92$",
+    "$95$",
+    "$98$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al promediar su promedio actual ($80$) con la calificación faltante como si tuvieran el mismo peso: $\\frac{80 + x}{2} = 83 \\Rightarrow x = 86$.",
+    "Incorrecta. Resulta de calcular los $12$ puntos faltantes en los primeros cuatro exámenes ($4 \\times 3 = 12$) y sumarlos al promedio actual ($80 + 12 = 92$) en vez de al promedio deseado ($83$).",
+    "Correcta. Para obtener un promedio de $83$ en $5$ exámenes necesita sumar $5 \\times 83 = 415$ puntos; como ya tiene $76 + 84 + 82 + 78 = 320$, requiere $415 - 320 = 95$.",
+    "Incorrecta. Se obtiene al multiplicar la diferencia de $3$ puntos por los $5$ exámenes ($5 \\times 3 = 15$) y sumarla a $83$, contando dos veces el quinto examen."
+  ],
+  "solution": "Primero calculamos la suma total de puntos necesaria para tener un promedio de $83$ en $5$ exámenes:\n$$5 \\times 83 = 415$$\n\nLuego sumamos las calificaciones que Sofía ya obtuvo en los primeros cuatro exámenes:\n$$76 + 84 + 82 + 78 = 320$$\n\nRestamos ambos resultados para hallar la calificación del quinto examen:\n$$415 - 320 = 95$$",
+  "hint": "Calcula cuántos puntos en total debe acumular Sofía entre los cinco exámenes y compáralo con la suma que lleva hasta ahora.",
+  "check": {
+    "answer": "95",
+    "options": [
+      "86",
+      "92",
+      "95",
+      "98"
+    ]
+  }
+}

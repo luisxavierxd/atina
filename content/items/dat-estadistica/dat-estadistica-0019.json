@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de cerámica en Tlaquepaque, el promedio de piezas vendidas de lunes a viernes fue de $20$ piezas diarias. El lunes se vendieron $15$ piezas, el martes $21$ y el miércoles $27$. Si el viernes se vendieron $9$ piezas más que el jueves, ¿cuál fue el rango de las ventas diarias de esos cinco días?",
+  "options": [
+    "$12$",
+    "$13$",
+    "$14$",
+    "$17$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: corresponde al rango calculado únicamente con los tres días conocidos ($27 - 15 = 12$), sin determinar las ventas del jueves y del viernes.",
+    "Correcta: las ventas del jueves y el viernes fueron $14$ y $23$ piezas; así, el máximo es $27$ y el mínimo es $14$, por lo que el rango es $27 - 14 = 13$.",
+    "Error común: corresponde a las ventas del jueves ($14$ piezas, el valor mínimo) en lugar de restar este mínimo al valor máximo.",
+    "Error común: resulta de despejar mal $2j + 9 = 37$ sumando $9$ en lugar de restarlo ($j = 23$, viernes $= 32$) y calcular $32 - 15 = 17$."
+  ],
+  "solution": "1. **Total de piezas en los cinco días:** como el promedio es $20$, el total vendido es:\n\n$$5 \\times 20 = 100$$\n\n2. **Suma de jueves y viernes:** las ventas de lunes a miércoles suman $15 + 21 + 27 = 63$, por lo que entre jueves y viernes se vendieron:\n\n$$100 - 63 = 37$$\n\n3. **Ventas de cada día faltante:** si $j$ representa las piezas vendidas el jueves, entonces el viernes se vendieron $j + 9$:\n\n$$j + (j + 9) = 37 \\implies 2j + 9 = 37 \\implies 2j = 28 \\implies j = 14$$\n\nAsí, el jueves se vendieron $14$ piezas y el viernes $14 + 9 = 23$ piezas.\n\n4. **Cálculo del rango:** las ventas de los cinco días son $15, 21, 27, 14, 23$. El máximo es $27$ y el mínimo es $14$:\n\n$$\\text{Rango} = 27 - 14 = 13$$",
+  "hint": "Usa el promedio para hallar cuántas piezas se vendieron entre jueves y viernes, determina cada una y luego busca el mínimo y el máximo de los cinco días.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "17"
+    ]
+  }
+}

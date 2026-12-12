@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Cuántos números enteros mayores que $40$ y menores que $300$ son divisibles entre $6$ y entre $9$ al mismo tiempo?",
   "answer": "14",

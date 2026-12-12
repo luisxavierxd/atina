@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: Equivale a 0.75. Mezcla fracción y decimal; conviene indicar el formato de respuesta."
   },
   "stem": "En la recta numérica, ¿qué número se encuentra exactamente a la mitad entre $\\frac{2}{5}$ y $1.1$?",
   "answer": "3/4",

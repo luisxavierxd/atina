@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una escalera de $13\\text{ m}$ de longitud se apoya contra una pared vertical. Si el pie de la escalera está sobre el piso horizontal a $5\\text{ m}$ de la base de la pared, ¿a qué altura sobre el piso toca la escalera la pared?",
   "options": [

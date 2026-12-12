@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una bodega de libros en Guadalajara se cuentan los ejemplares de una colección. Si se acomodan en cajas de $6$ libros, sobran $5$; si se acomodan en cajas de $8$, sobran $7$; si se acomodan en cajas de $9$, sobran $8$. Sin embargo, si se acomodan en cajas de $7$, no sobra ningún libro. ¿Cuál es la menor cantidad posible de libros que puede haber en la bodega?",
   "answer": "287",

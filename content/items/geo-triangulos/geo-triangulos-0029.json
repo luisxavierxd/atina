@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un levantamiento topográfico en Veracruz se mide un terreno triangular $ABC$ en el que el lado $AB$ mide $6\\text{ m}$, el lado $BC$ mide $10\\text{ m}$ y el ángulo $\\angle ABC$ mide $120^\\circ$. ¿Cuántos metros mide el lado $AC$?",
   "answer": "14",

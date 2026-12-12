@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En sus primeros tres exámenes parciales de Física, Sofía obtuvo $76$, $82$ y $88$ puntos. ¿Qué calificación necesita en el cuarto examen para que su promedio de los cuatro exámenes sea exactamente $85$ puntos?",
+  "options": [
+    "$82$",
+    "$85$",
+    "$88$",
+    "$94$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: corresponde al promedio de los tres exámenes actuales ($\\frac{76 + 82 + 88}{3} = 82$), no a la calificación necesaria en el cuarto.",
+    "Error común: proviene de pensar que basta con sacar $85$ en el último examen para obtener ese promedio general.",
+    "Error común: resulta de promediar el promedio actual ($82$) con la cuarta calificación ($\\frac{82 + x}{2} = 85 \\implies x = 88$), olvidando que $82$ representa tres exámenes.",
+    "Correcta: para promediar $85$ en cuatro exámenes necesita $4 \\times 85 = 340$ puntos en total; como lleva $246$, requiere $340 - 246 = 94$."
+  ],
+  "solution": "Para que el promedio de $4$ exámenes sea $85$, la suma total de las calificaciones debe ser:\n\n$$4 \\times 85 = 340$$\n\nLa suma de los primeros tres exámenes es:\n\n$$76 + 82 + 88 = 246$$\n\nPor lo tanto, la calificación necesaria en el cuarto examen es:\n\n$$340 - 246 = 94$$\n\nVerificación: $\\frac{76 + 82 + 88 + 94}{4} = \\frac{340}{4} = 85$.",
+  "hint": "Calcula cuántos puntos en total debe acumular en los cuatro exámenes y réstale los puntos que ya obtuvo.",
+  "check": {
+    "answer": "94",
+    "options": [
+      "82",
+      "85",
+      "88",
+      "94"
+    ]
+  }
+}

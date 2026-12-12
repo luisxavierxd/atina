@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "La gráfica de la función cuadrática $f(x) = ax^2 + bx + c$ interseca al eje $x$ en los puntos $(-2, 0)$ y $(4, 0)$, y al eje $y$ en el punto $(0, -16)$. ¿Cuál es el valor mínimo de la función $f(x)$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En la madrugada, la temperatura en Creel, Chihuahua, era de $-4$ grados Celsius. Al mediodía, la temperatura subió $11$ grados Celsius. ¿Cuál fue la temperatura al mediodía, en grados Celsius?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Para una función de teatro escolar se vendieron $50$ boletos en total. Cada boleto para adulto costó $60$ pesos y cada boleto para estudiante costó $40$ pesos. Si en total se recaudaron $2\\,400$ pesos, ¿cuántos boletos para adulto se vendieron?",
   "options": [

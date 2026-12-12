@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: Se asume que las horas extra aumentan el rendimiento proporcionalmente."
   },
   "stem": "Una cuadrilla de $12$ albañiles puede levantar una barda en $20$ días, trabajando todos al mismo ritmo y la misma cantidad de horas diarias. Después de trabajar $5$ días juntos, $4$ albañiles se retiran y los restantes aumentan en $25\\%$ sus horas diarias de trabajo hasta concluir la obra. ¿Cuántos días en total tomó levantar toda la barda?",
   "answer": "23",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "El patio rectangular de un centro cultural tiene un perímetro de $32\\text{ m}$ y su diagonal mide $12\\text{ m}$. ¿Cuál es el área del patio en $\\text{m}^2$?",
   "options": [

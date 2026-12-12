@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un terreno rectangular tiene un perímetro de $48\\text{ m}$. Si su largo aumentara en $6\\text{ m}$ y su ancho disminuyera en $3\\text{ m}$, el área del terreno no cambiaría. ¿Cuál es el área, en $\\text{m}^2$, del terreno original?",
   "options": [

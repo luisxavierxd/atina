@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Si $a$ es un entero positivo tal que el número $N = 2^3 \\times 3^a \\times 5$ tiene exactamente $32$ divisores positivos, ¿cuántos divisores positivos tiene el número $15N$?",
   "options": [

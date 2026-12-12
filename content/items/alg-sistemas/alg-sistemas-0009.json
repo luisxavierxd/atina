@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una olimpiada escolar de $48$ preguntas, cada respuesta correcta suma $3$ puntos, cada respuesta incorrecta resta $1$ punto y las preguntas sin responder no suman ni restan puntos. Si Sofía dejó $8$ preguntas sin responder y obtuvo $84$ puntos en total, ¿cuántas preguntas respondió correctamente?",
   "options": [

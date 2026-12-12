@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $\\triangle PQR$, se traza un segmento $ST$ paralelo al lado $QR$, con $S$ sobre $PQ$ y $T$ sobre $PR$. Si $PS = 12\\text{ cm}$, $SQ = 8\\text{ cm}$ y $QR = 30\\text{ cm}$, ¿cuánto mide el segmento $ST$?",
+  "options": [
+    "$12\\text{ cm}$",
+    "$18\\text{ cm}$",
+    "$20\\text{ cm}$",
+    "$22\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Proviene de usar $SQ$ en lugar de $PS$ en la razón con el lado completo ($\\frac{8}{20} \\times 30 = 12$).",
+    "Correcta: el lado completo mide $PQ = 12 + 8 = 20\\text{ cm}$, y como $\\triangle PST \\sim \\triangle PQR$, se tiene $\\frac{ST}{30} = \\frac{12}{20}$, de donde $ST = 18\\text{ cm}$.",
+    "Resulta de emplear la razón parcial $\\frac{SQ}{PS} = \\frac{8}{12}$ en lugar de usar el lado completo $PQ$ ($\\frac{8}{12} \\times 30 = 20$).",
+    "Error aditivo: consiste en restar $SQ$ a $QR$ ($30 - 8 = 22$) en lugar de usar semejanza."
+  ],
+  "solution": "Al ser $ST \\parallel QR$, los triángulos $\\triangle PST$ y $\\triangle PQR$ son semejantes por el criterio AA.\n\nPrimero sumamos los segmentos para obtener la longitud completa del lado $PQ$:\n\n$$PQ = PS + SQ = 12 + 8 = 20\\text{ cm}$$\n\nPlanteamos la proporción entre los lados correspondientes:\n\n$$\\frac{ST}{QR} = \\frac{PS}{PQ} \\Rightarrow \\frac{ST}{30} = \\frac{12}{20} = \\frac{3}{5}$$\n\nDespejamos $ST$:\n\n$$ST = 30 \\times \\frac{3}{5} = 18\\text{ cm}$$",
+  "hint": "Recuerda comparar el triángulo pequeño $\\triangle PST$ con el triángulo completo $\\triangle PQR$, por lo que necesitarás la medida total de $PQ$.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "12",
+      "18",
+      "20",
+      "22"
+    ]
+  }
+}

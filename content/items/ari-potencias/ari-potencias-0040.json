@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Si $a > 0$ y $a^{\\frac{1}{2}} - a^{-\\frac{1}{2}} = 3$, ¿cuál es el valor de $a + a^{-1}$?",
   "options": [

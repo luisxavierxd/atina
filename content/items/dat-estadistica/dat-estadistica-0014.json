@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una cafetería de Oaxaca se registró el número de tazas de café vendidas por hora durante ocho horas seguidas: $8, 17, 9, 15, 19, 11, 14, 11$. ¿Cuál es la mediana de estos datos?",
+  "options": [
+    "$12.5$",
+    "$13$",
+    "$14$",
+    "$17$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al ordenar los ocho datos ($8, 9, 11, 11, 14, 15, 17, 19$), los dos valores centrales son $11$ y $14$, y su promedio es $\\frac{11 + 14}{2} = 12.5$.",
+    "Error común: corresponde a la media aritmética ($\\frac{104}{8} = 13$) en vez de la mediana.",
+    "Error común: resulta de tomar únicamente el quinto dato ordenado ($14$) sin promediarlo con el cuarto ($11$).",
+    "Error común: resulta de promediar los dos datos centrales de la lista sin ordenarla previamente ($\\frac{15 + 19}{2} = 17$)."
+  ],
+  "solution": "Primero ordenamos los $8$ datos de menor a mayor:\n\n$$8,\\ 9,\\ 11,\\ 11,\\ 14,\\ 15,\\ 17,\\ 19$$\n\nComo la cantidad de datos es par ($8$), la **mediana** es el promedio del cuarto y el quinto dato:\n\n$$\\text{Mediana} = \\frac{11 + 14}{2} = \\frac{25}{2} = 12.5$$",
+  "hint": "Ordena primero los ocho números de menor a mayor y luego promedia los dos valores que quedan en el centro.",
+  "check": {
+    "answer": "Rational(25,2)",
+    "options": [
+      "Rational(25,2)",
+      "13",
+      "14",
+      "17"
+    ]
+  }
+}

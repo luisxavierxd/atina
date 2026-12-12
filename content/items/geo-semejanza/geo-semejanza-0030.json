@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0030",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo $ABC$, el ángulo recto está en $C$, el cateto $AC$ mide $8\\text{ cm}$ y el cateto $BC$ mide $6\\text{ cm}$. Sea $M$ el punto medio del cateto $AC$. Desde $M$ se traza un segmento perpendicular a la hipotenusa $AB$ que la interseca en el punto $P$. ¿Cuál es el valor de $\\tan(\\angle MBP)$?",
+  "answer": "6/17",
+  "accept": [],
+  "solution": "1. Calculamos la hipotenusa $AB$ de $\\triangle ABC$:\n$$AB = \\sqrt{8^2 + 6^2} = \\sqrt{64 + 36} = \\sqrt{100} = 10\\text{ cm}$$\n2. Como $M$ es el punto medio de $AC$, se tiene $AM = \\frac{8}{2} = 4\\text{ cm}$.\n\n3. Los triángulos rectángulos $\\triangle AMP$ (con ángulo recto en $P$) y $\\triangle ABC$ (con ángulo recto en $C$) comparten el ángulo agudo en $A$, así que son semejantes ($\\triangle AMP \\sim \\triangle ABC$). La razón entre sus hipotenusas es:\n$$k = \\frac{AM}{AB} = \\frac{4}{10} = \\frac{2}{5}$$\n4. Obtenemos los catetos de $\\triangle AMP$ multiplicando los catetos correspondientes de $\\triangle ABC$ por $k$:\n$$MP = \\frac{2}{5} \\cdot BC = \\frac{2}{5}(6) = \\frac{12}{5}\\text{ cm}$$\n$$AP = \\frac{2}{5} \\cdot AC = \\frac{2}{5}(8) = \\frac{16}{5}\\text{ cm}$$\n5. Calculamos el segmento $PB$ sobre la hipotenusa $AB$:\n$$PB = AB - AP = 10 - \\frac{16}{5} = \\frac{50 - 16}{5} = \\frac{34}{5}\\text{ cm}$$\n6. Finalmente, en el triángulo rectángulo $\\triangle MPB$ (con ángulo recto en $P$), la tangente de $\\angle MBP$ es:\n$$\\tan(\\angle MBP) = \\frac{MP}{PB} = \\frac{12/5}{34/5} = \\frac{12}{34} = \\frac{6}{17}$$",
+  "hint": "Calcula primero la hipotenusa $AB$ y usa la semejanza entre $\\triangle AMP$ y $\\triangle ABC$ para hallar las longitudes de $MP$ y $AP$; con eso podrás trabajar en el triángulo rectángulo $\\triangle MPB$.",
+  "check": {
+    "answer": "Rational(6,17)"
+  }
+}

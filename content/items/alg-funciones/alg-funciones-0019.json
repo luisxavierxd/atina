@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Sea $f$ una función lineal cuya gráfica es perpendicular a la recta $4x - 3y = 12$ y corta al eje $x$ en el punto $(2, 0)$. ¿Cuál es el valor de $f(7)$?",
   "options": [

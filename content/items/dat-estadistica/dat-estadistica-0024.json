@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una estudiante de preparatoria en Mérida anotó los minutos que tardó en llegar a la escuela durante $7$ días: $30, 14, 36, 24, 28, 14$ y $29$. ¿Cuál es la mediana de estos tiempos, en minutos?",
+  "options": [
+    "$14$",
+    "$24$",
+    "$25$",
+    "$28$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $14$ es la moda (el único dato que se repite), no la mediana.",
+    "Incorrecta: $24$ es el cuarto valor de la lista tal como fue dada, error que ocurre al olvidar ordenar los datos primero.",
+    "Incorrecta: $25$ es la media aritmética de los tiempos ($\\frac{175}{7} = 25$), no la mediana.",
+    "Correcta: al ordenar los $7$ datos de menor a mayor ($14, 14, 24, 28, 29, 30, 36$), el dato central en la cuarta posición es $28$."
+  ],
+  "solution": "Para hallar la mediana, primero ordenamos los $7$ datos de menor a mayor conservando los valores repetidos:\n\n$$14, 14, 24, 28, 29, 30, 36$$\n\nComo hay $7$ datos (un número impar), la mediana ocupa la posición $\\frac{7 + 1}{2} = 4$.\n\nEl cuarto dato de la lista ordenada es $28$.",
+  "hint": "Antes de buscar el valor que queda justo en medio, ordena todos los datos de menor a mayor sin omitir el repetido.",
+  "check": {
+    "answer": "28",
+    "options": [
+      "14",
+      "24",
+      "25",
+      "28"
+    ]
+  }
+}

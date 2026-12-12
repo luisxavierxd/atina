@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una papelería, una libreta cuesta $40$ pesos. Si hoy tiene un descuento del $25\\%$, ¿de cuántos pesos es el descuento?",
   "options": [

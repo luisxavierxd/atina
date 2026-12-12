@@ -1,6 +1,6 @@
 {
   "id": "alg-cuadraticas-0020",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -12,9 +12,11 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium + claude-code",
+    "notes": "claude-code: se aclara m ≠ 3 (con m = 3 la ecuación es lineal y también tiene una solución)."
   },
-  "stem": "La ecuación cuadrática $(m - 3)x^2 - 2mx + (m + 5) = 0$ tiene exactamente una solución real. ¿Cuál es el valor de esa solución?",
+  "stem": "La ecuación cuadrática $(m - 3)x^2 - 2mx + (m + 5) = 0$, con $m \neq 3$, tiene exactamente una solución real. ¿Cuál es el valor de esa solución?",
   "options": [
     "$-\\frac{5}{3}$",
     "$\\frac{5}{3}$",

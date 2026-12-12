@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-w2mx"
+    "batch": "2026-12-12-w2mx",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Para pintar las aulas de una escuela, $6$ pintores trabajando al mismo ritmo tardan $12$ días. Si se incorporan $3$ pintores más con el mismo ritmo de trabajo, ¿cuántos días tardarán en pintar las mismas aulas?",
   "options": [

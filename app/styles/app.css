@@ -184,10 +184,9 @@ details.distractors summary { cursor: pointer; font-weight: 700; min-height: 40p
 .reading__text { font-family: var(--font-read); font-size: 1.04rem; line-height: 1.75; }
 .reading__title { font: 600 1.15rem/1.3 var(--font-read); margin-bottom: 8px; }
 .reading__label { font: 700 0.8rem/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--sec); margin: 14px 0 6px; }
-.lines { list-style: none; margin: 0; padding: 0; counter-reset: none; }
-.line { display: grid; grid-template-columns: 2.6em 1fr; gap: 6px; min-height: 1.75em; }
-.line__n { font: 500 0.72rem/1.75rem var(--font-mono); color: var(--text-muted); text-align: right; user-select: none; }
-.line.is-cited { background: color-mix(in srgb, var(--sec) 16%, transparent); border-radius: 3px; }
+.numbered { position: relative; padding-left: 2.8em; margin: 0 0 0.9em; max-width: none; }
+.ln[data-mark]::before { content: attr(data-mark); position: absolute; left: 0; width: 2.2em; text-align: right; font: 500 0.72rem/1.75rem var(--font-mono); color: var(--text-muted); user-select: none; }
+.ln.is-cited { background: color-mix(in srgb, var(--sec) 22%, transparent); border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .notes { margin-top: 12px; font-size: 0.88rem; color: var(--text-muted); }
 .notes dt { display: inline; font-weight: 700; color: var(--text); }
 .notes dd { display: inline; margin: 0 0 0 4px; }
@@ -210,7 +209,7 @@ details.distractors summary { cursor: pointer; font-weight: 700; min-height: 40p
 .peek { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; max-height: 55vh; overflow: auto; background: var(--panel); border-top: 2px solid var(--sec); box-shadow: 0 -10px 30px rgba(0,0,0,.18); padding: 12px 16px calc(16px + env(safe-area-inset-bottom)); border-radius: 14px 14px 0 0; transform: translateY(100%); transition: transform .22s ease; }
 .peek.is-open { transform: none; }
 .peek__head { display: flex; justify-content: space-between; align-items: center; position: sticky; top: -12px; background: var(--panel); padding: 4px 0; }
-@media (min-width: 900px) { .peek { display: none; } }
+@media (min-width: 900px) { .peek, .peek-btn { display: none !important; } }
 
 /* ===== Simulacro ===== */
 .exam-bar { position: sticky; top: 56px; z-index: 6; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 0; background: var(--page); border-bottom: 1px solid var(--line); }

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Si $u$ y $v$ son números reales que satisfacen la igualdad $u^2 - 6uv + 13v^2 - 20v + 25 = 0$, ¿cuál es el valor de $u$?",
   "answer": "7.5",

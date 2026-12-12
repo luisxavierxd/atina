@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0025",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el triángulo $ABC$, se traza un segmento $DE$ paralelo al lado $BC$, con $D$ sobre el lado $AB$ y $E$ sobre el lado $AC$. Si $AD = 6\\text{ cm}$, $DB = 3\\text{ cm}$ y $DE = 8\\text{ cm}$, ¿cuántos centímetros mide el lado $BC$?",
+  "answer": "12",
+  "accept": [],
+  "solution": "Como $DE \\parallel BC$, los triángulos $\\triangle ADE$ y $\\triangle ABC$ tienen sus ángulos iguales y, por lo tanto, son semejantes ($\\triangle ADE \\sim \\triangle ABC$).\n\n1. Calculamos la longitud completa del lado $AB$:\n$$AB = AD + DB = 6 + 3 = 9\\text{ cm}$$\n2. Planteamos la proporción entre lados correspondientes:\n$$\\frac{AD}{AB} = \\frac{DE}{BC} \\implies \\frac{6}{9} = \\frac{8}{BC}$$\nSimplificamos $\\frac{6}{9} = \\frac{2}{3}$ y despejamos $BC$:\n$$\\frac{2}{3} = \\frac{8}{BC} \\implies 2 \\cdot BC = 24 \\implies BC = 12\\text{ cm}$$",
+  "hint": "Recuerda comparar el lado $AD$ del triángulo pequeño con el lado completo $AB$ del triángulo grande, no solo con el segmento $DB$.",
+  "check": {
+    "answer": "12"
+  }
+}

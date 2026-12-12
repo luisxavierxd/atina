@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Para comprar una bicicleta, Mateo ahorró la misma cantidad cada semana durante $4$ semanas. Después gastó $120$ pesos en un casco y le quedaron $680$ pesos. ¿Cuántos pesos ahorró cada semana?",
   "options": [

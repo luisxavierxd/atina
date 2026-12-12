@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0030",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un conjunto de $5$ números enteros positivos tiene una media aritmética de $15$, una mediana de $12$ y una única moda igual a $9$. ¿Cuál es el mayor valor posible del número más grande del conjunto?",
+  "options": [
+    "$30$",
+    "$32$",
+    "$33$",
+    "$36$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de suponer que la media ($15$) debe figurar como el cuarto dato ($9, 9, 12, 15, 30$), lo cual cumple las condiciones pero no maximiza el mayor elemento.",
+    "Correcta: los primeros tres datos deben ser $9, 9, 12$; para conservar a $9$ como moda única, el cuarto dato no puede ser $12$, así que su valor mínimo es $13$, dando un máximo de $75 - (9 + 9 + 12 + 13) = 32$.",
+    "Incorrecta: resulta de elegir $12$ como cuarto dato ($9, 9, 12, 12, 33$), pasando por alto que así el conjunto tendría dos modas ($9$ y $12$) y se incumple la condición de moda única.",
+    "Incorrecta: proviene de repetir el $9$ tres veces ($9, 9, 9, 12, 36$), lo cual cambia la mediana del conjunto a $9$ en lugar de $12$."
+  ],
+  "solution": "Ordenemos los $5$ enteros positivos de menor a mayor: $a \\le b \\le c \\le d \\le e$.\n\n1. Como la media es $15$, la suma de los cinco números es:\n$$a + b + c + d + e = 5 \\times 15 = 75$$\n\n2. Como la mediana es $12$, el dato central es $c = 12$.\n\n3. Como la única moda es $9$ y $9 < 12$, el $9$ solo puede aparecer en las posiciones $a$ y $b$. Para ser moda debe aparecer al menos dos veces, por lo que necesariamente $a = 9$ y $b = 9$.\n\n4. Para maximizar $e$, debemos minimizar $d$. Sabemos que $d \\ge c = 12$, pero si $d = 12$, entonces el $12$ aparecería dos veces y empataría con el $9$, violando la condición de moda única. Por lo tanto, el menor entero posible para $d$ es $13$.\n\n5. Sustituimos en la suma:\n$$e = 75 - (9 + 9 + 12 + 13) = 75 - 43 = 32$$\n\nEl conjunto $\\{9, 9, 12, 13, 32\\}$ cumple todas las condiciones, por lo que el mayor valor posible es $32$.",
+  "hint": "Ordena los cinco datos, determina cuántos de ellos deben ser $9$ sin alterar la mediana y cuida que el cuarto dato no cree una segunda moda.",
+  "check": {
+    "answer": "32",
+    "options": [
+      "30",
+      "32",
+      "33",
+      "36"
+    ]
+  }
+}

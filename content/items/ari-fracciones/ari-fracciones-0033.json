@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un taller de costura se tiene un rollo con $2\\frac{1}{4}$ metros de listón. Si se cortan tramos de $\\frac{3}{8}$ de metro cada uno, ¿cuántos tramos completos se obtienen?",
   "options": [

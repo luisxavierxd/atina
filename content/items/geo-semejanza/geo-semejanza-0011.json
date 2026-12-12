@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Los triángulos $\\triangle ABC$ y $\\triangle DEF$ son semejantes, donde los lados $AB$ y $DE$ son correspondientes, así como $BC$ y $EF$. Si $AB = 4\\text{ cm}$, $DE = 8\\text{ cm}$ y $BC = 6\\text{ cm}$, ¿cuál es la longitud del lado $EF$?",
+  "options": [
+    "$3\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$10\\text{ cm}$",
+    "$12\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Se obtiene al invertir la razón de semejanza y dividir $6$ entre $2$ en lugar de multiplicar.",
+    "Corresponde a asignar a $EF$ la misma medida que el lado $DE$ sin aplicar la proporción.",
+    "Resulta de aplicar una relación aditiva: sumar la diferencia $8 - 4 = 4$ a la longitud $BC = 6$.",
+    "Correcta: la razón de semejanza es $\\frac{DE}{AB} = \\frac{8}{4} = 2$, por lo que $EF = 6 \\times 2 = 12\\text{ cm}$."
+  ],
+  "solution": "Como los triángulos $\\triangle ABC$ y $\\triangle DEF$ son semejantes, sus lados correspondientes son proporcionales:\n\n$$\\frac{EF}{BC} = \\frac{DE}{AB}$$\n\nSustituimos los valores conocidos:\n\n$$\\frac{EF}{6} = \\frac{8}{4} = 2$$\n\nDespejamos $EF$:\n\n$$EF = 6 \\times 2 = 12\\text{ cm}$$",
+  "hint": "Calcula primero por cuánto se multiplicó el lado $AB$ para obtener $DE$, y aplica ese mismo factor al lado $BC$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "3",
+      "8",
+      "10",
+      "12"
+    ]
+  }
+}

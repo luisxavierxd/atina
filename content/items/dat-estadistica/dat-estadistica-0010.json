@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un entrenador registró las puntuaciones de un grupo de atletas en una prueba y obtuvo un promedio de $72$ puntos. Al revisar la lista, descubrió que la puntuación más alta, que era $92$, se había capturado por error como $68$, y además decidió excluir la puntuación más baja, que era $44$. Tras corregir el error y excluir ese dato, el nuevo promedio de los atletas restantes subió a $76$ puntos. ¿Cuántos atletas había originalmente en el grupo?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$13$",
+    "$14$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se obtiene al considerar únicamente el aumento de $24$ puntos por la corrección sin excluir el dato $44$ ni restar un atleta, resolviendo $72n + 24 = 76n \\Rightarrow n = 6$.",
+    "Incorrecta. Resulta de excluir la puntuación $44$ y reducir la cantidad de atletas a $n - 1$, pero olvidar la corrección de $68$ a $92$, planteando $72n - 44 = 76(n - 1) \\Rightarrow n = 8$.",
+    "Incorrecta. Corresponde al número de atletas que quedaron después de la exclusión ($n - 1 = 13$), pero la pregunta pide cuántos había originalmente.",
+    "Correcta. La suma original era $72n$; al corregir $68$ por $92$ se suman $24$ y al excluir $44$ se restan $44$, quedando $n - 1$ atletas con suma $72n - 20 = 76(n - 1)$, de donde $n = 14$."
+  ],
+  "solution": "Sea $n$ el número original de atletas. La suma original de sus puntuaciones es $72n$.\n1. Al corregir $68$ por $92$, la suma aumenta en $92 - 68 = 24$ puntos.\n2. Al excluir la puntuación de $44$, la suma disminuye en $44$ puntos y quedan $n - 1$ atletas.\n\nLa nueva suma es $72n + 24 - 44 = 72n - 20$. Como el nuevo promedio de los $n - 1$ atletas es $76$, planteamos la ecuación:\n$$\\frac{72n - 20}{n - 1} = 76$$\n$$72n - 20 = 76n - 76$$\n$$76 - 20 = 76n - 72n$$\n$$56 = 4n \\Rightarrow n = 14$$\n\nOriginalmente había $14$ atletas en el grupo.",
+  "hint": "Expresa la suma original como $72n$, ajusta esa suma con la diferencia de la corrección y con el dato excluido, e iguálala al producto del nuevo promedio por $n - 1$.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "6",
+      "8",
+      "13",
+      "14"
+    ]
+  }
+}

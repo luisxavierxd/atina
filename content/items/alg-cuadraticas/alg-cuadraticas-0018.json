@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Cuál es el menor valor entero de $k$ para el cual la ecuación $x^2 - 6x + k = 0$ no tiene soluciones reales?",
   "options": [

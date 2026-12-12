@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Para qué valor de $k$ el siguiente sistema de ecuaciones no tiene solución?\n$$4x - 6y = 10$$\n$$(k + 1)x + 9y = 12$$",
   "options": [

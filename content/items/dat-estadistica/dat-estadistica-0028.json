@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0028",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de fotografía en Veracruz presentaron una evaluación $20$ mujeres y $10$ hombres. El promedio general de los $30$ participantes fue de $78$ puntos, y el promedio de las mujeres fue de $84$ puntos. ¿Cuál fue el promedio de los hombres?",
+  "options": [
+    "$66$",
+    "$72$",
+    "$75$",
+    "$82$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la suma total es $30 \\times 78 = 2340$ y la de las mujeres es $20 \\times 84 = 1680$; restando quedan $660$ puntos para los $10$ hombres, por lo que su promedio es $\\frac{660}{10} = 66$.",
+    "Incorrecta: proviene de suponer que ambos grupos tienen el mismo tamaño y plantear $\\frac{84 + x}{2} = 78$, de donde $x = 72$.",
+    "Incorrecta: resulta de intercambiar los tamaños de los grupos al plantear la ecuación: $\\frac{30(78) - 10(84)}{20} = 75$.",
+    "Incorrecta: resulta de calcular un promedio ponderado entre $84$ y $78$ ($\\frac{20(84) + 10(78)}{30} = 82$), tratando $78$ como si fuera el promedio de los hombres."
+  ],
+  "solution": "Calculamos la suma total de puntos de los $30$ participantes:\n$$30 \\times 78 = 2340$$\n\nCalculamos la suma de puntos obtenida por las $20$ mujeres:\n$$20 \\times 84 = 1680$$\n\nRestamos para obtener la suma de puntos de los $10$ hombres:\n$$2340 - 1680 = 660$$\n\nFinalmente, dividimos entre los $10$ hombres:\n$$\\frac{660}{10} = 66$$\n\nEl promedio de los hombres fue de $66$ puntos.",
+  "hint": "Obtén la suma total de puntos de todo el grupo y réstale la suma de puntos de las mujeres antes de dividir entre la cantidad de hombres.",
+  "check": {
+    "answer": "66",
+    "options": [
+      "66",
+      "72",
+      "75",
+      "82"
+    ]
+  }
+}

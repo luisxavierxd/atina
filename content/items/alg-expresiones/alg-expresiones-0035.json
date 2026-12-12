@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un taller de carpintería en Puebla, se recorta un cuadrado de lado $x\\text{ cm}$ de una esquina de una lámina cuadrada de madera de lado $(x + 4)\\text{ cm}$. El área restante, en $\\text{cm}^2$, puede expresarse como $ax + b$. ¿Cuál es el valor de $a + b$?",
   "answer": "24",

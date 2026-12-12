@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un carpintero tiene una placa cuadrada de madera de lado $(x + 6)\\text{ cm}$ y le recorta en una esquina un cuadrado de lado $4\\text{ cm}$. ¿Qué expresión representa el área, en $\\text{cm}^2$, de la placa que queda?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Cuántos números enteros $x$ satisfacen la inecuación $2x - 9 \\le 11 - 2x < x + 23$?",
   "answer": "9",

@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: El distractor A (25°) corresponde al valor de x, no a un ángulo."
   },
   "stem": "Dos rectas paralelas son cortadas por una secante. Dos ángulos colaterales internos (ubicados del mismo lado de la secante y entre las paralelas) miden $(3x + 10)^\\circ$ y $(5x - 30)^\\circ$. ¿Cuánto mide el mayor de estos dos ángulos?",
   "options": [

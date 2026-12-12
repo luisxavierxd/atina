@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el triángulo rectángulo $\\triangle ABC$, con ángulo recto en $C$, se traza la altura $CD$ hacia la hipotenusa $AB$ (con $D$ sobre $AB$). Si $AD = 8\\text{ cm}$ y $\\cos(A) = \\frac{2}{3}$, ¿cuál es la longitud del cateto $BC$?",
+  "options": [
+    "$4\\sqrt{5}\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$6\\sqrt{5}\\text{ cm}$",
+    "$18\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la longitud de la altura $CD = \\sqrt{12^2 - 8^2} = 4\\sqrt{5}\\text{ cm}$, en lugar del cateto $BC$.",
+    "Es la longitud del cateto $AC$ que se obtiene en el primer paso usando $\\cos(A) = \\frac{AD}{AC}$, pero falta calcular $BC$.",
+    "Correcta: en $\\triangle ADC$ se obtiene $AC = 12\\text{ cm}$, luego en $\\triangle ABC$ se obtiene $AB = 18\\text{ cm}$, y por Pitágoras $BC = \\sqrt{18^2 - 12^2} = 6\\sqrt{5}\\text{ cm}$.",
+    "Corresponde a la hipotenusa $AB$ del triángulo $\\triangle ABC$ en lugar del cateto $BC$."
+  ],
+  "solution": "Como $CD$ es la altura sobre $AB$, el triángulo $\\triangle ADC$ es rectángulo en $D$, con hipotenusa $AC$ y cateto adyacente al ángulo $A$ igual a $AD = 8\\text{ cm}$.\n\nAplicamos la definición de coseno en $\\triangle ADC$:\n\n$$\\cos(A) = \\frac{AD}{AC} \\Rightarrow \\frac{2}{3} = \\frac{8}{AC} \\Rightarrow AC = \\frac{24}{2} = 12\\text{ cm}$$\n\nAhora aplicamos la misma razón $\\cos(A)$ en el triángulo rectángulo completo $\\triangle ABC$ (que es semejante a $\\triangle ADC$), donde $AC$ es el cateto adyacente y $AB$ la hipotenusa:\n\n$$\\cos(A) = \\frac{AC}{AB} \\Rightarrow \\frac{2}{3} = \\frac{12}{AB} \\Rightarrow AB = \\frac{36}{2} = 18\\text{ cm}$$\n\nFinalmente, usamos el teorema de Pitágoras en $\\triangle ABC$ para calcular $BC$:\n\n$$BC = \\sqrt{AB^2 - AC^2} = \\sqrt{18^2 - 12^2} = \\sqrt{324 - 144} = \\sqrt{180} = \\sqrt{36 \\times 5} = 6\\sqrt{5}\\text{ cm}$$",
+  "hint": "El ángulo $A$ pertenece a dos triángulos rectángulos semejantes: $\\triangle ADC$ y $\\triangle ABC$. Usa $\\cos(A)$ primero en el pequeño para hallar $AC$ y luego en el grande.",
+  "check": {
+    "answer": "6*sqrt(5)",
+    "options": [
+      "4*sqrt(5)",
+      "12",
+      "6*sqrt(5)",
+      "18"
+    ]
+  }
+}

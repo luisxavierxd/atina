@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el triángulo $\\triangle ABC$, se traza un segmento $DE$ paralelo al lado $BC$, con $D$ sobre $AB$ y $E$ sobre $AC$. Si $AD = 6\\text{ cm}$, $DB = 3\\text{ cm}$ y $BC = 12\\text{ cm}$, ¿cuál es la longitud del segmento $DE$?",
+  "options": [
+    "$6\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$9\\text{ cm}$",
+    "$18\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de usar la razón $\\frac{AD}{DB} = \\frac{6}{3} = 2$ como factor de semejanza y dividir $12$ entre $2$, olvidando sumar $AD + DB$.",
+    "Correcta: como $AB = 6 + 3 = 9\\text{ cm}$ y $\\triangle ADE \\sim \\triangle ABC$, se cumple $\\frac{DE}{12} = \\frac{6}{9}$, de donde $DE = 8\\text{ cm}$.",
+    "Proviene de un razonamiento aditivo: restar $DB = 3\\text{ cm}$ a la longitud $BC = 12\\text{ cm}$.",
+    "Se obtiene al invertir la razón de semejanza y calcular $12 \\times \\frac{9}{6} = 18\\text{ cm}$."
+  ],
+  "solution": "Como $DE \\parallel BC$, los triángulos $\\triangle ADE$ y $\\triangle ABC$ son semejantes por el criterio AA.\n\nEl lado completo $AB$ mide:\n\n$$AB = AD + DB = 6 + 3 = 9\\text{ cm}$$\n\nPlanteamos la proporción entre lados correspondientes:\n\n$$\\frac{DE}{BC} = \\frac{AD}{AB} \\implies \\frac{DE}{12} = \\frac{6}{9} = \\frac{2}{3}$$\n\nDespejamos $DE$:\n\n$$DE = 12 \\times \\frac{2}{3} = 8\\text{ cm}$$",
+  "hint": "El triángulo pequeño $\\triangle ADE$ es semejante al triángulo grande $\\triangle ABC$; asegúrate de usar la longitud total del lado $AB$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "18"
+    ]
+  }
+}

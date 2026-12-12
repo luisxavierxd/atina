@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un terreno plano tiene forma de trapecio rectángulo $ABCD$, con lados paralelos $AB$ y $DC$ y ángulos rectos en $A$ y en $D$. La base menor $AB$ mide $7\\text{ m}$, el lado $AD$ mide $8\\text{ m}$ y el ángulo interior en $C$ mide $45^\\circ$. ¿Cuál es el perímetro del terreno?",
   "options": [

@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0024",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una escalera recta apoyada sobre un muro vertical alcanza una altura de $12\\text{ m}$ desde el piso horizontal, y su base se encuentra a $5\\text{ m}$ del muro. Si $\\alpha$ es el ángulo agudo que forma la escalera con el piso, ¿cuál es el valor de $\\cos \\alpha$?",
+  "answer": "5/13",
+  "accept": [],
+  "solution": "La escalera, el muro y el piso forman un triángulo rectángulo con catetos de $5\\text{ m}$ (adyacente a $\\alpha$) y $12\\text{ m}$ (opuesto a $\\alpha$).\n\n1. Calculamos la longitud de la escalera (hipotenusa $L$) con el teorema de Pitágoras:\n$$L = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ m}$$\n2. Aplicamos la definición de coseno:\n$$\\cos \\alpha = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}} = \\frac{5}{13}$$",
+  "hint": "Primero calcula la longitud de la escalera usando el teorema de Pitágoras y luego divide el cateto adyacente al ángulo $\\alpha$ entre esa hipotenusa.",
+  "check": {
+    "answer": "Rational(5,13)"
+  }
+}

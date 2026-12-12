@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: El resultado a+b = 21.5 no es entero (a=8, b=13.5); el enunciado no indica el formato esperado."
   },
   "stem": "El siguiente sistema de ecuaciones en las variables $x$ y $y$ tiene infinitas soluciones:\n\n$ax + 9 = 6y$\n$9y = 12x + b$\n\n¿Cuál es el valor de $a + b$?",
   "answer": "43/2",

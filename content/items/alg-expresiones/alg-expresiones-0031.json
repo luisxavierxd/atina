@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Al simplificar la expresión $7x + 4x - 3x$, se obtiene una expresión de la forma $ax$. ¿Cuál es el valor de $a$?",
   "answer": "8",

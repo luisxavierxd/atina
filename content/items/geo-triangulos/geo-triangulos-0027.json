@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Las medidas de los tres ángulos interiores de un triángulo están en la razón $3 : 5 : 7$. ¿Cuántos grados mide el ángulo exterior adyacente al menor de los ángulos interiores del triángulo?",
   "answer": "144",

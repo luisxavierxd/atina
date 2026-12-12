@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Durante seis días, un estudiante en Guadalajara anotó los minutos que tardó en llegar a la escuela en camión: $30, 20, 36, 18, 26, 20$. ¿Cuál es la media aritmética, en minutos, de estos tiempos?",
+  "options": [
+    "$18$",
+    "$20$",
+    "$23$",
+    "$25$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: corresponde al rango de los tiempos ($36 - 18 = 18$), no a la media aritmética.",
+    "Error común: corresponde a la moda (el dato que se repite dos veces), en lugar de la media.",
+    "Error común: corresponde a la mediana de los datos ordenados ($\\frac{20 + 26}{2} = 23$).",
+    "Correcta: la suma de los seis tiempos es $150$ minutos y al dividir entre $6$ se obtiene $\\frac{150}{6} = 25$."
+  ],
+  "solution": "La **media aritmética** se obtiene sumando todos los datos y dividiendo entre el número total de observaciones:\n\n$$\\text{Suma} = 30 + 20 + 36 + 18 + 26 + 20 = 150$$\n\nComo hay $6$ datos:\n\n$$\\text{Media} = \\frac{150}{6} = 25$$\n\nLa media aritmética es **$25$** minutos.",
+  "hint": "Suma los seis tiempos registrados y divide el resultado entre la cantidad total de días.",
+  "check": {
+    "answer": "25",
+    "options": [
+      "18",
+      "20",
+      "23",
+      "25"
+    ]
+  }
+}

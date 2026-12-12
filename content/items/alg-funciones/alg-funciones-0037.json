@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un taller de serigrafía en Guadalajara cobra una cuota fija por preparar el bastidor más un precio constante por cada playera estampada. Si por $10$ playeras cobra $650$ pesos y por $25$ playeras cobra $1\\,250$ pesos, ¿cuál es el monto, en pesos, de la cuota fija?",
   "options": [

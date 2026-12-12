@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una tienda, una bicicleta recibe un primer descuento del $25\\%$. Al pagar en caja se aplica un segundo descuento sobre el precio ya rebajado, de modo que el descuento total acumulado equivale al $40\\%$ del precio original. ¿De qué porcentaje fue el segundo descuento?",
   "options": [

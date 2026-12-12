@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "La altura de una vela encendida, en centímetros, después de $t$ horas está modelada por la función $h(t) = 18 - 3t$. ¿Cuál es la pendiente de la gráfica de $h(t)$?",
   "options": [

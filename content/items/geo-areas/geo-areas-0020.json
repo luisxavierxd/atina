@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Para una exposición de arquitectura se construye una maqueta de una pirámide recta de base cuadrada. El perímetro de la base es de $40$ cm y la altura de cada cara triangular lateral es de $13$ cm. ¿Cuál es el volumen de la maqueta, en $\\text{cm}^3$?",
   "options": [

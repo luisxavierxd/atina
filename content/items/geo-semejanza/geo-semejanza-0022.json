@@ -1,0 +1,29 @@
+{
+  "id": "geo-semejanza-0022",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo agudo $\\theta$ mide $3\\text{ cm}$ y la hipotenusa mide $5\\text{ cm}$. ¿Cuál es el valor de $\\operatorname{sen} \\theta$?",
+  "answer": "3/5",
+  "accept": [
+    "0.6",
+    ".6",
+    "6/10"
+  ],
+  "solution": "Por definición, en un triángulo rectángulo el seno de un ángulo agudo es la razón entre su cateto opuesto y la hipotenusa:\n$$\\operatorname{sen} \\theta = \\frac{\\text{cateto opuesto}}{\\text{hipotenusa}} = \\frac{3}{5} = 0.6$$",
+  "hint": "Recuerda la definición de la razón seno en un triángulo rectángulo en términos del cateto opuesto y la hipotenusa.",
+  "check": {
+    "answer": "Rational(3,5)"
+  }
+}

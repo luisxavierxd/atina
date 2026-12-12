@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un cable tensor se sujeta en lo más alto de un poste vertical de $6\\text{ m}$ de altura en un parque de Querétaro y se ancla al suelo horizontal formando un ángulo de $60^\\circ$ con el piso. ¿A qué distancia de la base del poste está anclado el cable?",
+  "options": [
+    "$2\\sqrt{3}\\text{ m}$",
+    "$6\\text{ m}$",
+    "$4\\sqrt{3}\\text{ m}$",
+    "$6\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: se cumple $\\tan(60^\\circ) = \\frac{6}{x}$, por lo que $x = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}\\text{ m}$.",
+    "Equivale a suponer que los dos catetos miden lo mismo, lo cual solo sucede cuando el ángulo con el piso es de $45^\\circ$.",
+    "Resulta de plantear $\\text{sen}(60^\\circ) = \\frac{6}{L}$, obteniendo la longitud del cable (la hipotenusa) en vez de la distancia horizontal.",
+    "Proviene de multiplicar $6$ por $\\tan(60^\\circ) = \\sqrt{3}$ en lugar de dividir entre $\\sqrt{3}$."
+  ],
+  "solution": "El poste, el suelo y el cable forman un triángulo rectángulo. Respecto al ángulo de $60^\\circ$, el cateto opuesto es la altura del poste ($6\\text{ m}$) y el cateto adyacente es la distancia horizontal buscada ($x$).\n\nUsamos la tangente de $60^\\circ$:\n\n$$\\tan(60^\\circ) = \\frac{6}{x}$$\n\nComo $\\tan(60^\\circ) = \\sqrt{3}$, tenemos:\n\n$$\\sqrt{3} = \\frac{6}{x} \\Rightarrow x = \\frac{6}{\\sqrt{3}}$$\n\nRacionalizamos el denominador:\n\n$$x = \\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}\\text{ m}$$",
+  "hint": "Identifica cuál cateto conoces y cuál buscas respecto al ángulo de $60^\\circ$, y usa la razón tangente.",
+  "check": {
+    "answer": "2*sqrt(3)",
+    "options": [
+      "2*sqrt(3)",
+      "6",
+      "4*sqrt(3)",
+      "6*sqrt(3)"
+    ]
+  }
+}

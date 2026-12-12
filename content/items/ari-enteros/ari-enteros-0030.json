@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una bodega escolar hay más de $200$ y menos de $300$ libros. Si se empacan en cajas de $6$, de $8$ o de $10$ libros, siempre sobran $3$ libros. Si en cambio se empacan en cajas de $7$ libros, ¿cuántos libros sobrarán?",
   "options": [

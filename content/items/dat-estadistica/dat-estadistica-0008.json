@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una secundaria de Jalisco, tres grupos de tercer grado presentaron el mismo examen de matemáticas. La tabla muestra la cantidad de estudiantes y el promedio obtenido por cada grupo:\n\n| Grupo | Estudiantes | Promedio |\n| :---: | :---: | :---: |\n| A | $30$ | $70$ |\n| B | $10$ | $78$ |\n| C | $10$ | $92$ |\n\n¿Cuál es el promedio general considerando a todos los estudiantes de los tres grupos juntos?",
+  "options": [
+    "$76$",
+    "$78$",
+    "$80$",
+    "$81$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La suma total de calificaciones es $30(70) + 10(78) + 10(92) = 3800$, y al dividir entre los $50$ estudiantes en total resulta $\\frac{3800}{50} = 76$.",
+    "Incorrecta. Este valor es únicamente la mediana de los tres promedios de grupo ($70, 78, 92$), sin considerar la cantidad de estudiantes en cada uno.",
+    "Incorrecta. Se obtiene al calcular el promedio simple de los tres promedios ($\\frac{70 + 78 + 92}{3} = 80$), ignorando que el grupo A tiene más estudiantes.",
+    "Incorrecta. Resulta de promediar solamente el promedio menor y el promedio mayor ($\\frac{70 + 92}{2} = 81$)."
+  ],
+  "solution": "Calculamos la suma total de puntos acumulados por los tres grupos:\n- Grupo A: $30 \\times 70 = 2100$\n- Grupo B: $10 \\times 78 = 780$\n- Grupo C: $10 \\times 92 = 920$\n\nSumamos los puntos y el número total de estudiantes:\n$$\\text{Total de puntos} = 2100 + 780 + 920 = 3800$$\n$$\\text{Total de estudiantes} = 30 + 10 + 10 = 50$$\n\nDividimos para obtener el promedio general:\n$$\\text{Promedio general} = \\frac{3800}{50} = 76$$",
+  "hint": "Como los grupos tienen distinto número de estudiantes, obtén primero la suma total de puntos de cada grupo y divide el gran total entre todos los estudiantes.",
+  "check": {
+    "answer": "76",
+    "options": [
+      "76",
+      "78",
+      "80",
+      "81"
+    ]
+  }
+}

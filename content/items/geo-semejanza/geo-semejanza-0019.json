@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Desde un punto $A$ al nivel del suelo en una explanada plana, el ángulo de elevación hacia la cima de una torre de observación vertical es de $30^\\circ$. Al avanzar $24\\text{ m}$ en línea recta hacia la base de la torre hasta un punto $B$, el ángulo de elevación es de $60^\\circ$. ¿Cuál es la altura de la torre?",
+  "options": [
+    "$12\\text{ m}$",
+    "$8\\sqrt{3}\\text{ m}$",
+    "$12\\sqrt{3}\\text{ m}$",
+    "$24\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la distancia horizontal desde el punto $B$ hasta la base de la torre ($24\\cos 60^\\circ = 12\\text{ m}$), no a la altura.",
+    "Resulta de tomar $24\\text{ m}$ como la distancia total desde $A$ hasta la base y calcular $24\\tan 30^\\circ = 8\\sqrt{3}\\text{ m}$.",
+    "Correcta: al combinar $\\tan 60^\\circ = \\frac{h}{x}$ y $\\tan 30^\\circ = \\frac{h}{x+24}$ se obtiene $\\frac{2h}{\\sqrt{3}} = 24$, por lo que $h = 12\\sqrt{3}\\text{ m}$.",
+    "Resulta de tomar $24\\text{ m}$ como la distancia desde $B$ hasta la base y calcular $24\\tan 60^\\circ = 24\\sqrt{3}\\text{ m}$."
+  ],
+  "solution": "Sea $h$ la altura de la torre y $x$ la distancia horizontal desde el punto $B$ hasta la base de la torre. La distancia desde $A$ hasta la base es $x + 24$.\n\nDel triángulo rectángulo formado desde $B$:\n\n$$\\tan 60^\\circ = \\frac{h}{x} \\implies \\sqrt{3} = \\frac{h}{x} \\implies x = \\frac{h}{\\sqrt{3}}$$\n\nDel triángulo rectángulo formado desde $A$:\n\n$$\\tan 30^\\circ = \\frac{h}{x + 24} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{x + 24} \\implies x + 24 = h\\sqrt{3}$$\n\nSustituimos $x = \\frac{h}{\\sqrt{3}}$ en la segunda ecuación:\n\n$$\\frac{h}{\\sqrt{3}} + 24 = h\\sqrt{3}$$\n\n$$24 = h\\sqrt{3} - \\frac{h}{\\sqrt{3}} = \\frac{3h - h}{\\sqrt{3}} = \\frac{2h}{\\sqrt{3}}$$\n\nDespejamos $h$:\n\n$$h = \\frac{24\\sqrt{3}}{2} = 12\\sqrt{3}\\text{ m}$$",
+  "hint": "Llama $x$ a la distancia del punto $B$ a la base de la torre y expresa la altura $h$ mediante $\\tan 60^\\circ$ y $\\tan 30^\\circ$.",
+  "check": {
+    "answer": "12*sqrt(3)",
+    "options": [
+      "12",
+      "8*sqrt(3)",
+      "12*sqrt(3)",
+      "24*sqrt(3)"
+    ]
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una panadería, $2$ conchas y $1$ bolillo cuestan $29$ pesos, mientras que $1$ concha y $1$ bolillo cuestan $17$ pesos. ¿Cuánto cuesta una concha, en pesos?",
   "answer": "12",

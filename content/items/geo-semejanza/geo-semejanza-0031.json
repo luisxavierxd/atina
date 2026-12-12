@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0031",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Los triángulos $\\triangle ABC$ y $\\triangle DEF$ son semejantes ($\\triangle ABC \\sim \\triangle DEF$). En el triángulo $\\triangle ABC$, el lado $AB$ mide $3\\text{ cm}$ y el lado $BC$ mide $5\\text{ cm}$. Si el lado correspondiente $DE$ mide $12\\text{ cm}$, ¿cuánto mide el lado $EF$?",
+  "options": [
+    "$14\\text{ cm}$",
+    "$15\\text{ cm}$",
+    "$17\\text{ cm}$",
+    "$20\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error aditivo: consiste en calcular la diferencia $12 - 3 = 9$ y sumarla a $5$ ($5 + 9 = 14$) en lugar de usar proporcionalidad.",
+    "Resulta de multiplicar $BC$ por $AB$ ($5 \\times 3 = 15$) en lugar de multiplicar por la razón de semejanza.",
+    "Proviene de sumar dos medidas dadas ($5 + 12 = 17$) sin establecer la proporción entre lados correspondientes.",
+    "Correcta: la razón de semejanza es $k = \\frac{DE}{AB} = \\frac{12}{3} = 4$, por lo que $EF = 5 \\times 4 = 20\\text{ cm}$."
+  ],
+  "solution": "Como $\\triangle ABC \\sim \\triangle DEF$, sus lados correspondientes son proporcionales:\n\n$$\\frac{EF}{BC} = \\frac{DE}{AB}$$\n\nSustituimos los valores conocidos:\n\n$$\\frac{EF}{5} = \\frac{12}{3} = 4$$\n\nDespejamos $EF$:\n\n$$EF = 5 \\times 4 = 20\\text{ cm}$$",
+  "hint": "Calcula primero cuántas veces es más grande el lado $DE$ que el lado $AB$ y aplica ese mismo factor a $BC$.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "20"
+    ]
+  }
+}

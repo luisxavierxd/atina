@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Si $x$ y $y$ son números positivos tales que $x^3 y = 12$ y $x y^3 = 27$, ¿cuál es el valor de $xy$?",
   "options": [

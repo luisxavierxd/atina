@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un estante en una tienda de abarrotes soporta como máximo $28$ kg. Si ya tiene un recipiente que pesa $5$ kg y se quieren acomodar cajas de $3$ kg cada una, ¿cuál es el número máximo de cajas que se pueden colocar en el estante?",
   "options": [

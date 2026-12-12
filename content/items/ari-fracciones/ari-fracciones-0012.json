@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Para preparar agua fresca, Sofía mezcló $\\frac{1}{4}$ de litro de jugo de limón con $\\frac{1}{2}$ de litro de agua mineral. ¿Cuántos litros de mezcla obtuvo en total?",
   "options": [

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $\\triangle ABC$, el punto $D$ se ubica sobre el lado $AB$ y el punto $E$ sobre el lado $AC$, de modo que $\\angle ADE = \\angle ACB$. Si $AD = 6\\text{ cm}$, $AE = 10\\text{ cm}$ y $EC = 5\\text{ cm}$, ¿cuál es la longitud del segmento $DB$?",
+  "options": [
+    "$3\\text{ cm}$",
+    "$9\\text{ cm}$",
+    "$19\\text{ cm}$",
+    "$25\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Proviene de asumir erróneamente que $DE$ es paralelo a $BC$ y plantear $\\frac{AD}{DB} = \\frac{AE}{EC}$ ($\\frac{6}{DB} = \\frac{10}{5} \\Rightarrow DB = 3$).",
+    "Resulta de emparejar incorrectamente los lados correspondientes como $\\frac{AD}{AB} = \\frac{AE}{AC}$ ($\\frac{6}{AB} = \\frac{10}{15} \\Rightarrow AB = 9$) y además no restar $AD$.",
+    "Correcta: por el criterio AA, $\\triangle ADE \\sim \\triangle ACB$, así que $\\frac{AD}{AC} = \\frac{AE}{AB} \\Rightarrow \\frac{6}{15} = \\frac{10}{AB} \\Rightarrow AB = 25\\text{ cm}$, y $DB = 25 - 6 = 19\\text{ cm}$.",
+    "Corresponde a la longitud total del lado $AB$, olvidando restar $AD = 6\\text{ cm}$ para hallar $DB$."
+  ],
+  "solution": "Los triángulos $\\triangle ADE$ y $\\triangle ACB$ comparten el ángulo $\\angle A$ y además cumplen $\\angle ADE = \\angle ACB$. Por el criterio AA, son semejantes con correspondencia de vértices:\n\n$$\\triangle ADE \\sim \\triangle ACB$$\n\nPor lo tanto, el lado $AD$ corresponde a $AC$, y el lado $AE$ corresponde a $AB$. Primero calculamos $AC$:\n\n$$AC = AE + EC = 10 + 5 = 15\\text{ cm}$$\n\nPlanteamos la proporción:\n\n$$\\frac{AD}{AC} = \\frac{AE}{AB} \\Rightarrow \\frac{6}{15} = \\frac{10}{AB}$$\n\nSimplificamos $\\frac{6}{15} = \\frac{2}{5}$ y despejamos $AB$:\n\n$$\\frac{2}{5} = \\frac{10}{AB} \\Rightarrow AB = \\frac{50}{2} = 25\\text{ cm}$$\n\nFinalmente, restamos $AD$ para obtener $DB$:\n\n$$DB = AB - AD = 25 - 6 = 19\\text{ cm}$$",
+  "hint": "Fíjate con cuidado qué ángulos son iguales para escribir en el orden correcto los vértices de los dos triángulos semejantes; el segmento $DE$ no es paralelo a $BC$.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "3",
+      "9",
+      "19",
+      "25"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0020",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un torneo estatal de robótica en León, un conjunto de $5$ puntajes enteros positivos tiene una media aritmética de $16$, una mediana de $14$ y una moda única de $11$. ¿Cuál es el mayor valor posible para el puntaje más alto?",
+  "options": [
+    "$29$",
+    "$30$",
+    "$33$",
+    "$39$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: los cuatro menores puntajes mínimos que cumplen todas las condiciones son $11, 11, 14$ y $15$, cuya suma es $51$, dejando $80 - 51 = 29$ como puntaje máximo.",
+    "Error común: resulta de elegir $14$ como cuarto puntaje ($11, 11, 14, 14, 30$), sin notar que entonces $14$ también se repite dos veces y $11$ deja de ser la moda única.",
+    "Error común: resulta de repetir $11$ tres veces ($11, 11, 11, 14, 33$), lo cual hace que la mediana sea $11$ en vez de $14$.",
+    "Error común: resulta de incluir $11$ una sola vez y poner $1$ como dato mínimo ($1, 11, 14, 15, 39$), ignorando que para ser moda el $11$ debe aparecer al menos dos veces."
+  ],
+  "solution": "Sean los $5$ puntajes ordenados de menor a mayor $a \\le b \\le c \\le d \\le e$.\n\n1. **Condición de la media:** como la media es $16$, la suma de los $5$ puntajes es:\n\n$$a + b + c + d + e = 5 \\times 16 = 80$$\n\n2. **Condición de la mediana:** el tercer dato es $c = 14$.\n\n3. **Condición de la moda única:** como la moda es $11$ y $11 < 14 = c$, el $11$ solo puede ocupar las posiciones $a$ y $b$. Para ser moda debe aparecer al menos dos veces, por lo que necesariamente $a = 11$ y $b = 11$.\n\n4. **Mínimo valor para $d$:** como $d \\ge c = 14$ y $11$ es la **moda única** (con frecuencia $2$), ningún otro valor puede repetirse dos veces. Por lo tanto, $d$ no puede ser $14$; el menor entero posible es $d = 15$.\n\n5. **Máximo valor para $e$:**\n\n$$e = 80 - (11 + 11 + 14 + 15) = 80 - 51 = 29$$\n\nVerificación: el conjunto $11, 11, 14, 15, 29$ suma $80$ (media $16$), tiene mediana $14$ y moda única $11$.",
+  "hint": "Para maximizar el puntaje mayor, haz tan pequeños como sea posible los otros cuatro puntajes sin violar la mediana ni el hecho de que $11$ sea la única moda.",
+  "check": {
+    "answer": "29",
+    "options": [
+      "29",
+      "30",
+      "33",
+      "39"
+    ]
+  }
+}

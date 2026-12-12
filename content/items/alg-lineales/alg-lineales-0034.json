@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una papelería de Puebla, Camila compró $4$ cuadernos del mismo precio y una pluma de $20$ pesos. Si pagó $160$ pesos en total, ¿cuál fue el precio, en pesos, de cada cuaderno?",
   "options": [

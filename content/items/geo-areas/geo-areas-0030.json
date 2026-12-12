@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un cubo sólido de bronce tiene un área superficial total de $96\\text{ cm}^2$. Si el cubo se funde por completo y todo el bronce se vierte en un molde cilíndrico de $2\\text{ cm}$ de radio interior sin desperdiciar material, ¿cuál será la altura, en centímetros, del cilindro sólido obtenido?",
   "options": [

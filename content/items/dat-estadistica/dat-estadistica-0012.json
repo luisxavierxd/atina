@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La siguiente tabla muestra las temperaturas máximas registradas durante cinco días en Monterrey:\n\n| Día | Temperatura máxima ($^\\circ\\text{C}$) |\n|---|---|\n| Lunes | $28$ |\n| Martes | $34$ |\n| Miércoles | $26$ |\n| Jueves | $31$ |\n| Viernes | $36$ |\n\n¿Cuál es el rango, en grados Celsius, de las temperaturas máximas registradas?",
+  "options": [
+    "$5$",
+    "$8$",
+    "$10$",
+    "$31$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: resulta de restar únicamente las temperaturas de los dos últimos días ($36 - 31 = 5$) o de contar la cantidad de días registrados.",
+    "Error común: resulta de restar el último registro menos el primero ($36 - 28 = 8$) sin identificar cuál es el valor mínimo.",
+    "Correcta: el rango es la diferencia entre el valor máximo ($36$) y el valor mínimo ($26$), es decir, $36 - 26 = 10$.",
+    "Error común: corresponde a la media aritmética ($\\frac{155}{5}=31$) y a la mediana de las cinco temperaturas, no al rango."
+  ],
+  "solution": "El **rango** de un conjunto de datos se calcula restando el valor mínimo al valor máximo:\n\n$$\\text{Rango} = \\text{máximo} - \\text{mínimo}$$\n\nEn la tabla:\n- Temperatura máxima: $36^\\circ\\text{C}$ (viernes)\n- Temperatura mínima: $26^\\circ\\text{C}$ (miércoles)\n\nPor lo tanto:\n\n$$\\text{Rango} = 36 - 26 = 10$$",
+  "hint": "Identifica la temperatura más alta y la más baja en toda la tabla, y calcula su diferencia.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "5",
+      "8",
+      "10",
+      "31"
+    ]
+  }
+}

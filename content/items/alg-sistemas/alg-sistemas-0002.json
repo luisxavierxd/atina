@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el sistema de ecuaciones:\n\n$x + y = 8$\n\n$x - y = 2$\n\n¿cuál es el valor de $x$?",
   "options": [

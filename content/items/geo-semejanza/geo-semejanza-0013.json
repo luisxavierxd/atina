@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "A cierta hora de la tarde, un poste de alumbrado de $9\\text{ m}$ de altura proyecta una sombra de $6\\text{ m}$ sobre una calle horizontal. En ese mismo instante, una caseta de vigilancia de $3\\text{ m}$ de altura proyecta una sombra sobre la misma calle. ¿Cuál es la longitud de la sombra de la caseta?",
+  "options": [
+    "$2\\text{ m}$",
+    "$3\\text{ m}$",
+    "$4.5\\text{ m}$",
+    "$18\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: por semejanza de triángulos, $\\frac{x}{3} = \\frac{6}{9}$, de donde $x = \\frac{18}{9} = 2\\text{ m}$.",
+    "Se obtiene al calcular solo el factor de escala entre las alturas ($\\frac{9}{3} = 3$) y tomarlo como la longitud de la sombra.",
+    "Resulta de invertir la proporción al plantear $\\frac{x}{3} = \\frac{9}{6}$, obteniendo $x = 4.5\\text{ m}$.",
+    "Proviene de multiplicar la sombra del poste por $3$ ($6 \\times 3$) en lugar de dividirla entre $3$."
+  ],
+  "solution": "Como los rayos del sol inciden con el mismo ángulo en ambos objetos, los triángulos rectángulos formados por cada objeto y su sombra son semejantes.\n\nSea $x$ la longitud de la sombra de la caseta:\n\n$$\\frac{x}{3} = \\frac{6}{9}$$\n\nSimplificamos $\\frac{6}{9} = \\frac{2}{3}$ y despejamos $x$:\n\n$$x = 3 \\times \\frac{2}{3} = 2\\text{ m}$$",
+  "hint": "Plantea una proporción igualando la razón entre sombra y altura del poste con la de la caseta.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "3",
+      "Rational(9,2)",
+      "18"
+    ]
+  }
+}

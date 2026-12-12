@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una cafetería escolar en Querétaro vendió las siguientes cantidades de jugos naturales de lunes a viernes: $19, 11, 24, 12$ y $14$. ¿Cuál fue el promedio diario de jugos vendidos durante esos cinco días?",
+  "options": [
+    "$13$",
+    "$14$",
+    "$16$",
+    "$20$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $13$ es el rango de las ventas ($24 - 11 = 13$), no el promedio.",
+    "Incorrecta: $14$ es la mediana de los datos ordenados ($11, 12, 14, 19, 24$), no la media aritmética.",
+    "Correcta: la suma total es $19 + 11 + 24 + 12 + 14 = 80$ y al dividir entre los $5$ días se obtiene $\\frac{80}{5} = 16$.",
+    "Incorrecta: resulta de sumar correctamente los datos ($80$), pero dividir entre $4$ en lugar de entre los $5$ días."
+  ],
+  "solution": "La media aritmética (o promedio) se obtiene sumando todos los datos y dividiendo entre la cantidad total de días ($5$):\n\n$$\\text{Suma} = 19 + 11 + 24 + 12 + 14 = 80$$\n\n$$\\text{Promedio} = \\frac{80}{5} = 16$$\n\nEl promedio diario fue de $16$ jugos.",
+  "hint": "Suma las ventas de los cinco días y divide el resultado entre el número total de días.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "13",
+      "14",
+      "16",
+      "20"
+    ]
+  }
+}

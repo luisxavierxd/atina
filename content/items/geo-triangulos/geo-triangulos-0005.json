@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una escuadra metálica de taller tiene forma de triángulo rectángulo isósceles cuya hipotenusa mide $8\\text{ cm}$. ¿Cuál es la longitud de cada uno de sus catetos?",
   "options": [

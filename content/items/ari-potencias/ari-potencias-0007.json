@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un laboratorio de Guadalajara se analiza una muestra líquida que contiene $3.5 \\times 10^5$ bacterias por mililitro. Si un frasco tiene $4 \\times 10^2$ mililitros de esa muestra, ¿cuántas bacterias hay en total en el frasco?",
   "options": [

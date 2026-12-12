@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Dos rectas paralelas son cortadas por una recta transversal. Un par de ángulos alternos internos mide $(2x + 24)^\\circ$ y $(4x - 18)^\\circ$. ¿Cuánto mide el ángulo suplementario a cualquiera de estos dos ángulos?",
   "options": [

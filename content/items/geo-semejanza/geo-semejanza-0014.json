@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo, la hipotenusa mide $10\\text{ cm}$ y el cateto opuesto al ángulo agudo $\\alpha$ mide $8\\text{ cm}$. ¿Cuál es el valor de $\\tan\\alpha$?",
+  "options": [
+    "$\\frac{3}{5}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{4}{3}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Corresponde al valor de $\\cos\\alpha = \\frac{6}{10} = \\frac{3}{5}$ en lugar de $\\tan\\alpha$.",
+    "Se obtiene al invertir la razón de la tangente, dividiendo el cateto adyacente entre el opuesto ($\\frac{6}{8} = \\frac{3}{4}$).",
+    "Corresponde a $\\sin\\alpha = \\frac{8}{10} = \\frac{4}{5}$, calculado con los dos datos iniciales sin obtener el cateto faltante.",
+    "Correcta: por el teorema de Pitágoras el cateto adyacente mide $6\\text{ cm}$, por lo que $\\tan\\alpha = \\frac{8}{6} = \\frac{4}{3}$."
+  ],
+  "solution": "Primero hallamos la longitud del cateto adyacente $a$ mediante el teorema de Pitágoras:\n\n$$a = \\sqrt{10^2 - 8^2} = \\sqrt{100 - 64} = \\sqrt{36} = 6\\text{ cm}$$\n\nAhora calculamos la tangente de $\\alpha$:\n\n$$\\tan\\alpha = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}} = \\frac{8}{6} = \\frac{4}{3}$$",
+  "hint": "Antes de calcular la tangente, usa el teorema de Pitágoras para encontrar el cateto adyacente.",
+  "check": {
+    "answer": "Rational(4,3)",
+    "options": [
+      "Rational(3,5)",
+      "Rational(3,4)",
+      "Rational(4,5)",
+      "Rational(4,3)"
+    ]
+  }
+}

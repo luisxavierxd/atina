@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el triángulo rectángulo $\\triangle ABC$, el ángulo recto está en el vértice $C$. Si el cateto $AC$ mide $5\\text{ cm}$ y la hipotenusa $AB$ mide $13\\text{ cm}$, ¿cuál es el valor de $\\tan(A)$?",
+  "options": [
+    "$\\frac{5}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{12}{13}$",
+    "$\\frac{12}{5}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Corresponde a $\\cos(A) = \\frac{AC}{AB}$ en lugar de la tangente.",
+    "Resulta de invertir la razón de la tangente ($\\frac{\\text{cateto adyacente}}{\\text{cateto opuesto}}$), lo que equivale a $\\tan(B)$.",
+    "Corresponde a $\\text{sen}(A) = \\frac{BC}{AB}$ en lugar de $\\tan(A)$.",
+    "Correcta: por el teorema de Pitágoras $BC = \\sqrt{13^2 - 5^2} = 12\\text{ cm}$, y $\\tan(A) = \\frac{BC}{AC} = \\frac{12}{5}$."
+  ],
+  "solution": "Como el ángulo recto está en $C$, la hipotenusa es $AB = 13\\text{ cm}$ y los catetos son $AC = 5\\text{ cm}$ y $BC$. Primero hallamos $BC$ con el teorema de Pitágoras:\n\n$$BC = \\sqrt{AB^2 - AC^2} = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ cm}$$\n\nPara el ángulo $A$, el cateto opuesto es $BC = 12\\text{ cm}$ y el cateto adyacente es $AC = 5\\text{ cm}$. Entonces:\n\n$$\\tan(A) = \\frac{BC}{AC} = \\frac{12}{5}$$",
+  "hint": "Primero calcula el cateto opuesto al ángulo $A$ usando el teorema de Pitágoras y después aplica la definición de tangente.",
+  "check": {
+    "answer": "Rational(12,5)",
+    "options": [
+      "Rational(5,13)",
+      "Rational(5,12)",
+      "Rational(12,13)",
+      "Rational(12,5)"
+    ]
+  }
+}

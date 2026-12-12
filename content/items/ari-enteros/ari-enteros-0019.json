@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Dos números enteros positivos $a$ y $b$, tales que ninguno es múltiplo del otro, tienen un máximo común divisor igual a $12$ y un mínimo común múltiplo igual a $336$. ¿Cuál es el valor de $a + b$?",
   "answer": "132",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una papelería hay $60$ cuadernos en un estante y el $25\\%$ de ellos son de cuadrícula chica. ¿Cuántos cuadernos de cuadrícula chica hay en el estante?",
   "answer": "15",

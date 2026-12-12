@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una cooperativa de café en Chiapas hay entre $250$ y $300$ bolsas de café. Si las bolsas se agrupan de $6$ en $6$, de $8$ en $8$ o de $9$ en $9$, siempre sobran $5$ bolsas. Si en lugar de eso se agrupan de $11$ en $11$, ¿cuántas bolsas sobran?",
   "options": [

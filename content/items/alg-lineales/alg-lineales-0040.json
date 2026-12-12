@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Para qué valor de la constante $k$ la ecuación $\\frac{2k - 3}{4}x + 6 = 3(x + 1) + x + 2k$ no tiene solución?",
   "options": [

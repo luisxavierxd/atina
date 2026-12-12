@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0017",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0017",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "En la línea 8, la palabra «despejaba» significa más cercanamente",
+      "options": [
+        "vaciaba",
+        "apartaba",
+        "aclaraba",
+        "evitaba"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: «vaciaba» corresponde a despejar un lugar físico, no a atender las preguntas de los vecinos.",
+        "Incorrecta: aunque «despejar» puede significar retirar un obstáculo, aquí se refiere a explicar información.",
+        "Correcta: en el contexto de ayudar a comprender los avisos oficiales, «despejar cualquier duda» equivale a aclararla.",
+        "Incorrecta: don Baltazar respondía con paciencia a la gente en lugar de eludir sus dudas."
+      ],
+      "solution": "El primer párrafo explica que los vecinos confiaban en don Baltazar porque no solo recitaba los avisos, sino que «despejaba con paciencia cualquier duda», es decir, aclaraba las fechas, pagos o caminos.",
+      "hint": "Relee el final del primer párrafo y fíjate en qué hacía don Baltazar con las dudas de los vecinos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "En la línea 26, el narrador describe el aviso impreso como «una puerta cerrada sin llave» principalmente para resaltar que",
+      "options": [
+        "las autoridades habían prohibido a los vecinos acercarse a los portales de la plaza.",
+        "la información del pliego resultaba inaccesible para quienes no sabían leer.",
+        "los pobladores se negaban por terquedad a aceptar cualquier novedad del ayuntamiento.",
+        "la prensa de hierro había impreso los avisos con errores difíciles de descifrar."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: los vecinos estaban reunidos libremente frente al muro; no existía ninguna prohibición para acercarse.",
+        "Correcta: la metáfora expresa que, sin saber leer, la mayoría de los habitantes no tenía modo de acceder al mensaje escrito.",
+        "Incorrecta: el grupo miraba el pliego con desconcierto por no comprenderlo, no por rechazo caprichoso a la novedad.",
+        "Incorrecta: el narrador señala explícitamente que el papel «lucía limpio y elegante», sin mencionar fallas de impresión."
+      ],
+      "solution": "Justo antes de esa frase, el relato muestra a mujeres mayores y jornaleros mirando en silencio las letras diminutas con el ceño fruncido; así, «una puerta cerrada sin llave» simboliza que el contenido les resultaba inaccesible por no saber leer.",
+      "hint": "Observa cómo reaccionan los vecinos reunidos frente al muro en las oraciones previas a esa expresión."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "A partir del cuarto párrafo, ¿qué se puede inferir acerca de don Baltazar?",
+      "options": [
+        "Que valoraba ayudar a su comunidad por encima de recibir un pago.",
+        "Que buscaba avergonzar al presidente municipal frente a los vecinos.",
+        "Que pretendía demostrar que los avisos impresos contenían datos falsos.",
+        "Que esperaba que el ayuntamiento le devolviera de inmediato su sueldo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: al leer y explicar el pliego de manera voluntaria y desinteresada, muestra un compromiso genuino con sus vecinos.",
+        "Incorrecta: el texto indica que recibió la noticia sin rencor y leyó con su calma habitual, sin intención de humillar a nadie.",
+        "Incorrecta: don Baltazar leyó y aclaró el mismo aviso impreso sin poner en duda la veracidad de sus datos.",
+        "Incorrecta: el cuarto párrafo aclara expresamente que se acercó a leer el pliego sin esperar pago."
+      ],
+      "solution": "En el cuarto párrafo, don Baltazar se acerca voluntariamente al muro para leer y explicar el aviso impreso sin pedir autorización ni pago, lo que permite inferir que su prioridad era apoyar a los vecinos.",
+      "hint": "Revisa en qué condiciones decide don Baltazar leer el aviso cuando ve a la gente reunida frente al muro."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 1–2: «Durante treinta años, don Baltazar fue el pregonero de Santa Clara del Arroyo.»",
+        "Línea 19: «Don Baltazar recibió la noticia sin levantar la voz ni mostrar rencor.»",
+        "Líneas 31–32: «Poco a poco, los hombros tensos se relajaron y un murmullo de alivio recorrió la plaza.»",
+        "Líneas 28–29: «Sin pedir permiso ni esperar pago, don Baltazar se acercó al muro y comenzó a leer el pliego en voz alta.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: este fragmento solo informa el tiempo que desempeñó su oficio, pero no prueba que actuara de forma desinteresada.",
+        "Incorrecta: muestra que aceptó el cambio con serenidad, pero no evidencia que ayudara a los vecinos sin recibir salario.",
+        "Incorrecta: describe el alivio de los vecinos al escucharlo, pero no explica la motivación personal de don Baltazar.",
+        "Correcta: demuestra directamente que don Baltazar auxilió a la comunidad por iniciativa propia y sin buscar retribución económica."
+      ],
+      "solution": "La cita «Sin pedir permiso ni esperar pago, don Baltazar se acercó al muro y comenzó a leer el pliego en voz alta.» respalda de forma directa que actuó por compromiso con sus vecinos y no por dinero.",
+      "hint": "Busca la oración del cuarto párrafo que señala qué esperaba o no esperaba don Baltazar al acercarse al muro.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál enunciado expresa mejor la idea central de la lectura?",
+      "options": [
+        "La llegada de la imprenta obligó a los habitantes mayores a abandonar sus oficios tradicionales.",
+        "Los cambios tecnológicos benefician mejor a una comunidad cuando se integran con las prácticas que esta aún necesita.",
+        "Los gobiernos municipales suelen malgastar sus recursos al adquirir maquinaria moderna sin consultar al pueblo.",
+        "La lectura en voz alta impidió que los jóvenes de Santa Clara del Arroyo se interesaran por los avisos impresos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el relato no menciona artesanos desplazados ni que don Baltazar perdiera definitivamente su labor.",
+        "Correcta: sintetiza el aprendizaje del pueblo al mantener la prensa semanal junto con la lectura dominical del pregonero.",
+        "Incorrecta: la prensa sí resultó valiosa, pues motivó a varios jóvenes a practicar la lectura; el error inicial fue suprimir al pregonero.",
+        "Incorrecta: contradice el desenlace, donde se indica que varios muchachos comenzaron a practicar la lectura con los pliegos impresos."
+      ],
+      "solution": "En el último párrafo, el pueblo adopta una nueva costumbre que une la impresión semanal con la voz de don Baltazar, concluyendo que el progreso consiste en dejar que la letra impresa y la voz caminen juntas.",
+      "hint": "Relee el último párrafo, donde el narrador resume el aprendizaje que dejó la nueva costumbre en el pueblo."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0029",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un taller mecánico en Morelia registró la cantidad de servicios realizados durante $6$ semanas y ordenó los datos de menor a mayor: $7, 10, x, 16, 21, y$. Si la mediana de los seis datos es $14$ y su media aritmética es $16$, ¿cuál es el rango de estos datos?",
+  "options": [
+    "$18$",
+    "$21$",
+    "$23$",
+    "$30$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: proviene de restar los dos valores encontrados ($y - x = 30 - 12 = 18$) en lugar de restar el dato menor ($7$) al mayor ($30$).",
+    "Incorrecta: resulta de asignar directamente $x = 14$ sin promediarlo con $16$, con lo que se obtiene $y = 28$ y un rango erróneo de $28 - 7 = 21$.",
+    "Correcta: de la mediana se obtiene $\\frac{x + 16}{2} = 14 \\implies x = 12$; de la media se obtiene $y = 96 - 66 = 30$, y el rango es $30 - 7 = 23$.",
+    "Incorrecta: corresponde al valor del dato mayor ($y = 30$), pero omite restarle el dato menor ($7$) para calcular el rango."
+  ],
+  "solution": "1. Como hay $6$ datos ordenados de menor a mayor, la mediana es el promedio del $3.^\\circ$ y del $4.^\\circ$ dato:\n$$\\frac{x + 16}{2} = 14 \\implies x + 16 = 28 \\implies x = 12$$\nVerificamos el orden: $7 < 10 < 12 < 16 < 21$.\n\n2. Como la media de los $6$ datos es $16$, su suma total es:\n$$6 \\times 16 = 96$$\n\n3. Sumamos los primeros cinco datos y despejamos $y$:\n$$7 + 10 + 12 + 16 + 21 + y = 96 \\implies 66 + y = 96 \\implies y = 30$$\nVerificamos el orden: $21 < 30$.\n\n4. Calculamos el rango:\n$$\\text{Rango} = 30 - 7 = 23$$",
+  "hint": "Usa primero la mediana de los $6$ datos para despejar $x$, luego usa la media para hallar $y$ y al final calcula la diferencia entre el dato mayor y el menor.",
+  "check": {
+    "answer": "23",
+    "options": [
+      "18",
+      "21",
+      "23",
+      "30"
+    ]
+  }
+}

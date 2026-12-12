@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un mercado, Sofía compró $1.5$ kilogramos de jitomate y $2.25$ kilogramos de papa. ¿Cuántos kilogramos de verdura compró en total?",
   "answer": "3.75",

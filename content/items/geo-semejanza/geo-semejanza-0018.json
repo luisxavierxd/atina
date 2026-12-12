@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el triángulo rectángulo $\\triangle ABC$, con ángulo recto en $C$, se traza la altura $CD$ desde el vértice $C$ hasta la hipotenusa $AB$. Si $AD = 9\\text{ cm}$ y $DB = 16\\text{ cm}$, ¿cuál es la longitud del cateto $BC$?",
+  "options": [
+    "$12\\text{ cm}$",
+    "$12.5\\text{ cm}$",
+    "$15\\text{ cm}$",
+    "$20\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Corresponde a la longitud de la altura $CD = \\sqrt{9 \\times 16} = 12\\text{ cm}$ en lugar del cateto $BC$.",
+    "Resulta de calcular el promedio aritmético $\\frac{9 + 16}{2} = 12.5\\text{ cm}$ en lugar de usar semejanza.",
+    "Corresponde al otro cateto, $AC = \\sqrt{9 \\times 25} = 15\\text{ cm}$, obtenido usando el segmento $AD$ en vez de $DB$.",
+    "Correcta: por la semejanza $\\triangle CDB \\sim \\triangle ACB$ se cumple $BC^2 = DB \\cdot AB = 16 \\times 25 = 400$, de donde $BC = 20\\text{ cm}$."
+  ],
+  "solution": "La hipotenusa completa del triángulo $\\triangle ABC$ mide:\n\n$$AB = AD + DB = 9 + 16 = 25\\text{ cm}$$\n\nLos triángulos rectángulos $\\triangle CDB$ y $\\triangle ACB$ comparten el ángulo agudo en $B$, por lo que son semejantes ($\\triangle CDB \\sim \\triangle ACB$). Al igualar las razones entre cateto adyacente a $B$ e hipotenusa:\n\n$$\\frac{DB}{BC} = \\frac{BC}{AB}$$\n\nSustituimos los datos:\n\n$$BC^2 = DB \\cdot AB = 16 \\times 25 = 400$$\n\nTomamos la raíz cuadrada positiva:\n\n$$BC = \\sqrt{400} = 20\\text{ cm}$$",
+  "hint": "Compara el triángulo pequeño $\\triangle CDB$ con el triángulo completo $\\triangle ABC$; ambos son rectángulos y comparten el ángulo en $B$.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "12",
+      "Rational(25,2)",
+      "15",
+      "20"
+    ]
+  }
+}

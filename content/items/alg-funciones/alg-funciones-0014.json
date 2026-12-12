@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un técnico en refrigeración cobra una cuota fija por visita más $150$ pesos por cada hora de trabajo, de modo que el costo total es una función lineal de las horas trabajadas. Si por un servicio de $4$ horas cobró $850$ pesos en total, ¿de cuántos pesos es la cuota fija (la ordenada al origen de la función)?",
   "options": [

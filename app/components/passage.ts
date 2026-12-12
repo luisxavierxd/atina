@@ -12,18 +12,26 @@ export interface ReadingLayout {
   destroy: () => void;
 }
 
+/**
+ * Texto corrido que se adapta a cualquier ancho: cada línea fuente es un <span> en línea y su
+ * número (cada 5) va en el margen, a la altura del renglón visual donde empieza esa línea.
+ */
 function passageHtml(p: PassageData): string {
   let n = 0;
   const parts = p.parts
     .map((part) => {
-      const lines = part.lines
-        .map((l) => {
-          if (l.trim() === '') return `<li class="line" aria-hidden="true"><span class="line__n"></span><span>&nbsp;</span></li>`;
-          n++;
-          return `<li class="line" data-n="${n}"><span class="line__n">${n % 5 === 0 || n === 1 ? n : ''}</span><span>${esc(l)}</span></li>`;
-        })
-        .join('');
-      return `${part.label ? `<p class="reading__label">${esc(part.label)}</p>` : ''}<ol class="lines">${lines}</ol>`;
+      const paras: string[][] = [[]];
+      for (const l of part.lines) {
+        if (l.trim() === '') {
+          if (paras[paras.length - 1].length) paras.push([]);
+          continue;
+        }
+        n++;
+        const mark = n === 1 || n % 5 === 0 ? ` data-mark="${n}"` : '';
+        paras[paras.length - 1].push(`<span class="ln" data-n="${n}"${mark}>${esc(l.trim())}</span>`);
+      }
+      const body = paras.filter((x) => x.length).map((x) => `<p class="numbered">${x.join(' ')}</p>`).join('');
+      return `${part.label ? `<p class="reading__label">${esc(part.label)}</p>` : ''}${body}`;
     })
     .join('');
   const notes = Object.entries(p.notes ?? {});
@@ -75,7 +83,9 @@ export function readingLayout(container: HTMLElement, src: { passage?: PassageDa
     els.forEach((x) => x.classList.add('is-cited'));
     peekBtn.hidden = els.length === 0;
     if (els.length) {
-      peek.querySelector('.peek__body')!.innerHTML = `<ol class="${isSeg ? 'sentences' : 'lines'}">${els.map((x) => x.outerHTML).join('')}</ol>`;
+      peek.querySelector('.peek__body')!.innerHTML = isSeg
+        ? `<ol class="sentences">${els.map((x) => x.outerHTML).join('')}</ol>`
+        : `<p class="numbered">${els.map((x) => x.outerHTML.replace(/ data-mark="\d+"/, '') .replace('class="ln', `data-mark="${x.dataset.n}" class="ln`)).join(' ')}</p>`;
       if (matchMedia('(min-width: 900px)').matches) els[0].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
   };

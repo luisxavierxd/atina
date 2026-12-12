@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un depósito cilíndrico cerrado para agua tiene un radio de $3$ m y un volumen de $45\\pi\\text{ m}^3$. ¿Cuál es el área total de su superficie (incluyendo las dos tapas circulares), en $\\text{m}^2$?",
   "options": [

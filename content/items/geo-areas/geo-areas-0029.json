@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un frasco cilíndrico de $6\\text{ cm}$ de radio interior contiene agua de horchata hasta una altura de $8\\text{ cm}$. Si toda la bebida se vierte sin derramar nada en una jarra cilíndrica vacía más alta, de $4\\text{ cm}$ de radio interior, ¿qué altura, en centímetros, alcanzará el líquido en la jarra?",
   "options": [

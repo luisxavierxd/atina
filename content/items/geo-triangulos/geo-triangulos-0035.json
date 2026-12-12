@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un cable tenso sujeta la parte superior de un poste de alumbrado vertical al suelo plano, formando un ángulo de $60^\\circ$ con el piso. Si la distancia sobre el suelo desde la base del poste hasta el punto donde se ancla el cable es de $5\\text{ m}$, ¿cuál es la altura del poste, en metros?",
   "options": [

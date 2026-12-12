@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0026",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un cable tensor recto de $25\\text{ m}$ se sujeta desde la punta de una antena vertical hasta un anclaje en el suelo horizontal, formando con el suelo un ángulo agudo $\\theta$. Si $\\operatorname{sen} \\theta = \\frac{3}{5}$, ¿a cuántos metros de la base de la antena se encuentra el anclaje?",
+  "answer": "20",
+  "accept": [],
+  "solution": "El cable, la antena y el suelo forman un triángulo rectángulo cuya hipotenusa mide $25\\text{ m}$.\n\n1. Usamos $\\operatorname{sen} \\theta = \\frac{3}{5}$ para encontrar la altura $h$ de la antena (cateto opuesto a $\\theta$):\n$$\\frac{h}{25} = \\frac{3}{5} \\implies h = 25 \\times \\frac{3}{5} = 15\\text{ m}$$\n2. Aplicamos el teorema de Pitágoras para hallar la distancia horizontal $d$ entre la base de la antena y el anclaje (cateto adyacente):\n$$d = \\sqrt{25^2 - 15^2} = \\sqrt{625 - 225} = \\sqrt{400} = 20\\text{ m}$$",
+  "hint": "Primero usa el valor de $\\operatorname{sen} \\theta$ para hallar la altura de la antena y después emplea el teorema de Pitágoras para obtener la distancia horizontal.",
+  "check": {
+    "answer": "20"
+  }
+}

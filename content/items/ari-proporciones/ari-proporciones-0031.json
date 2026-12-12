@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un taller de cerámica, la razón entre el número de tazas y el número de platos producidos en un día es de $5$ a $3$. Si en total se produjeron $96$ piezas entre tazas y platos, ¿cuántas tazas más que platos se produjeron ese día?",
   "answer": "24",

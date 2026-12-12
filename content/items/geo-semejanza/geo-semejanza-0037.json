@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una paisajista en Monterrey diseña dos jardineras triangulares semejantes para una plaza pública. El lado más largo de la jardinera pequeña mide $6\\text{ m}$ y su área es de $16\\text{ m}^2$. Si el lado correspondiente de la jardinera grande mide $9\\text{ m}$, ¿cuál es el área de la jardinera grande?",
+  "options": [
+    "$19\\text{ m}^2$",
+    "$24\\text{ m}^2$",
+    "$36\\text{ m}^2$",
+    "$54\\text{ m}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error aditivo: consiste en sumar al área la diferencia entre los lados ($9 - 6 = 3$, dando $16 + 3 = 19$).",
+    "Error muy común: se multiplica el área por la razón lineal $k = \\frac{3}{2}$ ($16 \\times \\frac{3}{2} = 24$) sin elevarla al cuadrado.",
+    "Correcta: la razón lineal es $k = \\frac{9}{6} = \\frac{3}{2}$, por lo que las áreas guardan la razón $k^2 = \\frac{9}{4}$, y el área mayor es $16 \\times \\frac{9}{4} = 36\\text{ m}^2$.",
+    "Resulta de multiplicar el área por $k^3 = \\frac{27}{8}$ ($16 \\times \\frac{27}{8} = 54$), confundiendo la razón de áreas con la de volúmenes."
+  ],
+  "solution": "Primero calculamos la razón de semejanza $k$ entre la jardinera grande y la pequeña:\n\n$$k = \\frac{9}{6} = \\frac{3}{2}$$\n\nEn figuras semejantes, la razón entre sus áreas es igual al cuadrado de la razón de semejanza ($k^2$):\n\n$$k^2 = \\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}$$\n\nMultiplicamos el área de la jardinera pequeña por $k^2$:\n\n$$A_{\\text{grande}} = 16 \\times \\frac{9}{4} = 4 \\times 9 = 36\\text{ m}^2$$",
+  "hint": "Cuando las longitudes de una figura se multiplican por una razón $k$, piensa por qué factor se multiplica su área.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "19",
+      "24",
+      "36",
+      "54"
+    ]
+  }
+}

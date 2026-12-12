@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Considere el siguiente sistema de ecuaciones:\n\n$2x + y = 15$\n\n$x - 2y = 5$\n\n¿Cuál es el valor de $x$?",
   "options": [

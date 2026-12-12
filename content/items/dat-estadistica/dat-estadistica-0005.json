@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La siguiente tabla muestra la cantidad de libros que leyeron durante el semestre los $10$ integrantes de un club de lectura escolar:\n\n| Libros leídos | Estudiantes |\n| :---: | :---: |\n| $1$ | $2$ |\n| $2$ | $4$ |\n| $3$ | $3$ |\n| $5$ | $1$ |\n\n¿Cuál es la media aritmética de libros leídos por estudiante?",
+  "options": [
+    "$2$",
+    "$2.4$",
+    "$2.75$",
+    "$6$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este valor corresponde a la moda (y también a la mediana) de la distribución, ya que $2$ libros es el valor con mayor frecuencia, pero no es la media.",
+    "Correcta. El total de libros leídos es $1(2) + 2(4) + 3(3) + 5(1) = 24$, y al dividir entre los $10$ estudiantes se obtiene $\\frac{24}{10} = 2.4$.",
+    "Incorrecta. Resulta de promediar los cuatro números de la primera columna sin ponderarlos por las frecuencias: $\\frac{1 + 2 + 3 + 5}{4} = 2.75$.",
+    "Incorrecta. Se obtiene al calcular bien el total de libros ($24$), pero dividir entre las $4$ filas de la tabla en lugar de entre los $10$ estudiantes ($\\frac{24}{4} = 6$)."
+  ],
+  "solution": "Calculamos el total de libros multiplicando cada valor por su frecuencia:\n$$1(2) + 2(4) + 3(3) + 5(1) = 2 + 8 + 9 + 5 = 24$$\n\nEl número total de estudiantes es:\n$$2 + 4 + 3 + 1 = 10$$\n\nDividimos el total de libros entre el total de estudiantes:\n$$\\text{Media} = \\frac{24}{10} = 2.4$$",
+  "hint": "Multiplica cada cantidad de libros por el número de estudiantes que la leyó, suma esos productos y divide entre el total de estudiantes.",
+  "check": {
+    "answer": "Rational(12,5)",
+    "options": [
+      "2",
+      "Rational(12,5)",
+      "Rational(11,4)",
+      "6"
+    ]
+  }
+}

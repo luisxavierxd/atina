@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0021",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos triángulos son semejantes. Los lados del triángulo pequeño miden $3\\text{ cm}$, $4\\text{ cm}$ y $5\\text{ cm}$. Si el lado más corto del triángulo grande mide $9\\text{ cm}$, ¿cuántos centímetros mide el lado más largo del triángulo grande?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Como los triángulos son semejantes, sus lados correspondientes son proporcionales. El lado más corto del triángulo pequeño ($3\\text{ cm}$) corresponde al lado más corto del triángulo grande ($9\\text{ cm}$), así que la razón de semejanza es:\n$$k = \\frac{9}{3} = 3$$\nMultiplicamos el lado más largo del triángulo pequeño ($5\\text{ cm}$) por esta razón:\n$$5 \\times 3 = 15\\text{ cm}$$",
+  "hint": "Encuentra primero por qué número se multiplicó el lado más corto del triángulo pequeño para obtener $9\\text{ cm}$ y aplica ese mismo factor al lado más largo.",
+  "check": {
+    "answer": "15"
+  }
+}

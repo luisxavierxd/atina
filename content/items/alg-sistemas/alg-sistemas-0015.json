@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Dado el siguiente sistema de ecuaciones:\n\n$4x + 3y = 10$\n\n$2x + y = 2$\n\n¿Cuál es el valor de $x + y$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "¿Cuál es la suma de todas las fracciones irreducibles de la forma $\\frac{n}{15}$, donde $n$ es un entero positivo, que cumplen $0.3 < \\frac{n}{15} < 0.9\\overline{3}$ (la barra indica que el dígito $3$ se repite indefinidamente)?",
   "answer": "13/5",

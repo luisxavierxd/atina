@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "A las 6:00 a. m., la temperatura en Toluca era de $-4\\,^{\\circ}\\text{C}$. Al mediodía, la temperatura había subido $17\\,^{\\circ}\\text{C}$. ¿Cuál era la temperatura al mediodía, en grados Celsius?",
   "answer": "13",

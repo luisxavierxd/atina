@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un rollo de listón mide $12.6$ metros. Para adornar un salón, primero se cortan $4$ tiras de $1.35$ metros cada una y el resto del listón se divide en $6$ trozos iguales. ¿Cuántos metros mide cada uno de esos $6$ trozos?",
   "options": [

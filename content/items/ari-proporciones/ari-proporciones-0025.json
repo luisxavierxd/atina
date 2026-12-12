@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un taller de confección, $12$ costureras elaboran $54$ uniformes en $6$ días trabajando $9$ horas diarias. Se recibe un pedido de $108$ uniformes que debe entregarse en $8$ días con jornadas de $6$ horas diarias. Si todas trabajan al mismo ritmo individual, ¿cuántas costureras adicionales deben contratarse?",
   "options": [

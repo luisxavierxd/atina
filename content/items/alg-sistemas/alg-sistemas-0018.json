@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Si el par $(x, y)$ es solución del siguiente sistema de ecuaciones:\n\n$3x + 2y = 5$\n\n$2x - 3y = 12$\n\n¿Cuál es el valor de $x + 2y$?",
   "options": [

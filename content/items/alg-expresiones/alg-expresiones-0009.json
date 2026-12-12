@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un artesano en Oaxaca elabora marcos cuadrados de madera de lado $(2x + 5)$ centímetros y recorta en el centro una abertura cuadrada de lado $(x - 3)$ centímetros para colocar una fotografía (con $x > 3$). ¿Cuál expresión factorizada representa el área, en centímetros cuadrados, de la madera del marco?",
   "options": [

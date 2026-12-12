@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un grupo de $40$ estudiantes de secundaria, el $25\\%$ participa en el taller de ajedrez. ¿Cuántos estudiantes participan en ese taller?",
   "options": [

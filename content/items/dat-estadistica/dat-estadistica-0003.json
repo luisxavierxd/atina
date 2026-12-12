@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una gráfica de barras se registró la cantidad de piezas de pan dulce vendidas por tarde en una panadería de Oaxaca durante cinco días. Las alturas de las barras fueron: lunes $16$, martes $30$, miércoles $12$, jueves $24$ y viernes $18$. ¿Cuál es el promedio diario de piezas vendidas?",
+  "options": [
+    "$18$",
+    "$20$",
+    "$21$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este valor corresponde a la mediana (el dato central al ordenar $12, 16, 18, 24, 30$) o al rango ($30 - 12 = 18$), no al promedio.",
+    "Correcta. La suma total de las piezas vendidas es $16 + 30 + 12 + 24 + 18 = 100$, y al dividir entre los $5$ días se obtiene $\\frac{100}{5} = 20$.",
+    "Incorrecta. Se obtiene al promediar únicamente el dato menor y el mayor ($\\frac{12 + 30}{2} = 21$), ignorando los otros tres días.",
+    "Incorrecta. Resulta de sumar correctamente las $100$ piezas, pero dividir entre $4$ en lugar de entre los $5$ días registrados ($\\frac{100}{4} = 25$)."
+  ],
+  "solution": "Sumamos las cantidades correspondientes a los cinco días:\n$$16 + 30 + 12 + 24 + 18 = 100$$\n\nDividimos la suma total entre el número de días ($5$):\n$$\\text{Promedio} = \\frac{100}{5} = 20$$",
+  "hint": "Suma el total de piezas vendidas en los cinco días y divide el resultado entre la cantidad de días.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "18",
+      "20",
+      "21",
+      "25"
+    ]
+  }
+}

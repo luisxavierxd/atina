@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un parque comunitario se diseñaron dos jardineras triangulares semejantes. La jardinera menor tiene un área de $16\\text{ m}^2$ y uno de sus lados mide $8\\text{ m}$. Si el área de la jardinera mayor es de $36\\text{ m}^2$, ¿cuánto mide el lado correspondiente en la jardinera mayor?",
+  "options": [
+    "$12\\text{ m}$",
+    "$16\\text{ m}$",
+    "$18\\text{ m}$",
+    "$28\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la razón de áreas es $\\frac{36}{16} = \\frac{9}{4}$, por lo que la razón de semejanza lineal es $\\sqrt{\\frac{9}{4}} = \\frac{3}{2}$ y el lado mide $8 \\times \\frac{3}{2} = 12\\text{ m}$.",
+    "Resulta de restar las raíces de las áreas ($\\sqrt{36} - \\sqrt{16} = 6 - 4 = 2$) y usar esa diferencia como factor de escala ($8 \\times 2 = 16\\text{ m}$).",
+    "Se obtiene al multiplicar el lado directamente por la razón de áreas $\\frac{36}{16} = \\frac{9}{4}$ sin extraer raíz cuadrada ($8 \\times \\frac{9}{4} = 18\\text{ m}$).",
+    "Proviene de sumar la diferencia entre las áreas ($36 - 16 = 20$) a la longitud del lado ($8 + 20 = 28\\text{ m}$)."
+  ],
+  "solution": "En dos figuras semejantes con razón de semejanza $k$, la razón de sus áreas es $k^2$.\n\nCalculamos la razón de áreas:\n\n$$k^2 = \\frac{36}{16} = \\frac{9}{4}$$\n\nExtraemos la raíz cuadrada para hallar la razón lineal $k$:\n\n$$k = \\sqrt{\\frac{9}{4}} = \\frac{3}{2}$$\n\nMultiplicamos el lado de la jardinera menor por $k$:\n\n$$L = 8 \\times \\frac{3}{2} = 12\\text{ m}$$",
+  "hint": "Recuerda que la razón entre las áreas de dos triángulos semejantes es igual al cuadrado de la razón entre sus lados correspondientes.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "12",
+      "16",
+      "18",
+      "28"
+    ]
+  }
+}

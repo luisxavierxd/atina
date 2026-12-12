@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una librería de Monterrey se acomoda un lote de libros nuevos. Al formar paquetes de $6$, de $8$ o de $10$ libros, siempre sobran $3$ libros; sin embargo, al formar paquetes de $7$ libros no sobra ninguno. ¿Cuál es la menor cantidad posible de libros en el lote?",
   "options": [

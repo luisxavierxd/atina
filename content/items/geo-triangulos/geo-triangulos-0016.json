@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Dos rectas paralelas son cortadas por una secante. Un par de ángulos colaterales internos (ubicados entre las paralelas y del mismo lado de la secante) miden $(3x + 10)^\\circ$ y $(2x + 20)^\\circ$. ¿Cuánto mide el mayor de estos dos ángulos?",
   "options": [

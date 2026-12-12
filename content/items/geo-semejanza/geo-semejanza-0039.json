@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Desde un punto $A$ en un terreno horizontal en Oaxaca, una topógrafa observa el extremo superior de una antena vertical con un ángulo de elevación de $30^\\circ$. Luego camina $20\\text{ m}$ en línea recta hacia la base de la antena hasta un punto $B$, desde donde el ángulo de elevación es de $60^\\circ$. Despreciando la estatura de la topógrafa, ¿cuál es la altura de la antena?",
+  "options": [
+    "$10\\text{ m}$",
+    "$10\\sqrt{3}\\text{ m}$",
+    "$20\\text{ m}$",
+    "$20\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Corresponde a la distancia horizontal desde $B$ hasta la base de la antena, o a aplicar $\\text{sen}(30^\\circ) = \\frac{1}{2}$ directamente a los $20\\text{ m}$.",
+    "Correcta: al resolver el sistema $x = \\frac{h}{\\sqrt{3}}$ y $x + 20 = h\\sqrt{3}$ se obtiene $2h = 20\\sqrt{3}$, de donde $h = 10\\sqrt{3}\\text{ m}$.",
+    "Corresponde a la distancia desde $B$ hasta la cima de la antena (la hipotenusa del triángulo interior) o a suponer que la altura iguala la distancia recorrida.",
+    "Proviene de multiplicar $20$ por $\\tan(60^\\circ) = \\sqrt{3}$ directamente, u olvidar dividir entre $2$ en la ecuación $2h = 20\\sqrt{3}$."
+  ],
+  "solution": "Sea $h$ la altura de la antena y $x$ la distancia horizontal desde el punto $B$ hasta la base $C$ de la antena. Se forman dos triángulos rectángulos con la misma altura $h$.\n\nEn el triángulo interior (desde $B$, ángulo de $60^\\circ$):\n\n$$\\tan(60^\\circ) = \\frac{h}{x} \\Rightarrow \\sqrt{3} = \\frac{h}{x} \\Rightarrow x = \\frac{h}{\\sqrt{3}}$$\n\nEn el triángulo exterior (desde $A$, ángulo de $30^\\circ$ y base $x + 20$):\n\n$$\\tan(30^\\circ) = \\frac{h}{x + 20} \\Rightarrow \\frac{1}{\\sqrt{3}} = \\frac{h}{x + 20} \\Rightarrow x + 20 = h\\sqrt{3}$$\n\nSustituimos $x = \\frac{h}{\\sqrt{3}}$ en la segunda ecuación:\n\n$$\\frac{h}{\\sqrt{3}} + 20 = h\\sqrt{3}$$\n\nMultiplicamos toda la ecuación por $\\sqrt{3}$:\n\n$$h + 20\\sqrt{3} = 3h \\Rightarrow 2h = 20\\sqrt{3} \\Rightarrow h = 10\\sqrt{3}\\text{ m}$$",
+  "hint": "Llama $x$ a la distancia horizontal desde $B$ hasta la base de la antena y escribe una ecuación con la tangente para cada uno de los dos triángulos rectángulos.",
+  "check": {
+    "answer": "10*sqrt(3)",
+    "options": [
+      "10",
+      "10*sqrt(3)",
+      "20",
+      "20*sqrt(3)"
+    ]
+  }
+}

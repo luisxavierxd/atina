@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un curso de física en Monterrey, la calificación final es el promedio de $5$ exámenes parciales (en escala de $0$ a $100$). Después de presentar los primeros $4$ exámenes, Sofía tiene un promedio de $76$. ¿Qué calificación necesita obtener en el quinto examen para que su promedio final sea exactamente $80$?",
+  "options": [
+    "$80$",
+    "$84$",
+    "$92$",
+    "$96$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: obtener $80$ en el quinto examen no compensa los puntos faltantes de los cuatro exámenes anteriores; el promedio final quedaría en $76.8$.",
+    "Incorrecta: proviene de resolver $\\frac{76 + x}{2} = 80$, tratando el promedio de $4$ exámenes como si fuera una sola calificación.",
+    "Incorrecta: resulta de sumar $4 \\times 4 = 16$ al promedio actual ($76 + 16 = 92$), olvidando que el quinto examen también debe alcanzar $80$ y no $76$.",
+    "Correcta: para promediar $80$ en $5$ exámenes requiere $5 \\times 80 = 400$ puntos en total; como lleva $4 \\times 76 = 304$, necesita $400 - 304 = 96$."
+  ],
+  "solution": "Calculamos los puntos acumulados por Sofía en los primeros $4$ exámenes:\n$$4 \\times 76 = 304$$\n\nCalculamos los puntos totales necesarios para obtener un promedio de $80$ en los $5$ exámenes:\n$$5 \\times 80 = 400$$\n\nRestamos ambas cantidades para encontrar la calificación del quinto examen:\n$$400 - 304 = 96$$\n\nSofía necesita obtener $96$ en el quinto examen.",
+  "hint": "Multiplica cada promedio por la cantidad de exámenes correspondiente para comparar la suma de puntos actual con la suma total deseada.",
+  "check": {
+    "answer": "96",
+    "options": [
+      "80",
+      "84",
+      "92",
+      "96"
+    ]
+  }
+}

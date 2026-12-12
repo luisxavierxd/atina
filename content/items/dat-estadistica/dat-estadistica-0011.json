@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un grupo de estudiantes de una preparatoria en Puebla registró cuántos libros leyó cada uno durante el semestre: $4, 7, 5, 4, 6, 4, 5$. ¿Cuál es la moda de estos datos?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$7$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: corresponde al número de veces que se repite la moda ($3$ veces), no al valor del dato que más se repite.",
+    "Correcta: el número $4$ aparece $3$ veces, más que cualquier otro dato de la lista.",
+    "Error común: corresponde a la media aritmética ($\\frac{35}{7}=5$) y a la mediana, en lugar de la moda.",
+    "Error común: corresponde al valor máximo del conjunto, confundiendo la moda con el dato mayor."
+  ],
+  "solution": "La **moda** es el valor que aparece con mayor frecuencia en un conjunto de datos.\n\nContamos cuántas veces aparece cada número:\n- $4$: aparece $3$ veces\n- $5$: aparece $2$ veces\n- $6$: aparece $1$ vez\n- $7$: aparece $1$ vez\n\nComo $4$ es el dato que más se repite, la moda es **$4$**.",
+  "hint": "Cuenta cuántas veces se repite cada número de la lista e identifica cuál aparece más veces.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ]
+  }
+}

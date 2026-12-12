@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una preparatoria de Mérida, dos grupos presentaron el mismo examen de Matemáticas. El grupo A tiene $25$ estudiantes y obtuvo un promedio de $74$ puntos, mientras que el grupo B tiene $15$ estudiantes y obtuvo un promedio de $82$ puntos. ¿Cuál es el promedio general de los $40$ estudiantes?",
+  "options": [
+    "$76$",
+    "$77$",
+    "$78$",
+    "$79$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: proviene de promediar la media del grupo más grande ($74$) con el promedio simple ($78$), asignando un peso de $\\frac{3}{4}$ al grupo A en vez de $\\frac{5}{8}$.",
+    "Correcta: la suma total de puntos es $25(74) + 15(82) = 1850 + 1230 = 3080$, y al dividir entre $40$ estudiantes se obtiene $\\frac{3080}{40} = 77$.",
+    "Error común: resulta de calcular el promedio simple de las dos medias ($\\frac{74 + 82}{2} = 78$) sin ponderar por el número de estudiantes de cada grupo.",
+    "Error común: resulta de invertir los tamaños de los grupos al ponderar ($\\frac{15(74) + 25(82)}{40} = 79$)."
+  ],
+  "solution": "Calculamos la suma de los puntajes de cada grupo:\n\n- Grupo A: $25 \\times 74 = 1850$\n- Grupo B: $15 \\times 82 = 1230$\n\nSumamos ambos totales y dividimos entre los $40$ estudiantes:\n\n$$\\text{Promedio general} = \\frac{1850 + 1230}{25 + 15} = \\frac{3080}{40} = 77$$\n\nEl promedio general de los $40$ estudiantes es **$77$** puntos.",
+  "hint": "Calcula primero la suma total de puntos de cada grupo multiplicando su número de estudiantes por su promedio.",
+  "check": {
+    "answer": "77",
+    "options": [
+      "76",
+      "77",
+      "78",
+      "79"
+    ]
+  }
+}
