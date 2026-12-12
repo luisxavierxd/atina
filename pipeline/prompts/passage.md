@@ -21,6 +21,9 @@ REGLAS DE LAS PREGUNTAS
 6. `b` por pregunta entre −2.5 y 2.5 alrededor de la dificultad objetivo.
 7. Preguntas en el orden en que aparece la información en el texto.
 
+YA EXISTEN EN EL BANCO (no repitas estos temas, títulos ni planteamientos; busca otros distintos):
+{{AVOID}}
+
 FORMATO: responde SOLO con un objeto JSON (sin texto antes ni después, sin ```):
 {"passage":{"title":"…","topic":"{{TOPIC}}","kind":"{{KIND}}","paired":{{PAIRED}},"notes":{"término":"definición"},"parts":[{"label":"Texto A","lines":["…","…",""]}]},
  "questions":[{"qid":"q1","skill":"lec-idea","b":0.2,"stem":"…","options":["…","…","…","…"],"answer":1,"explanations":["…","…","…","…"],"solution":"…","hint":"…"},

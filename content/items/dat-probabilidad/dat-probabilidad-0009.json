@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-medium",
+    "batch": "2026-12-12-g64y"
+  },
+  "stem": "En un taller de cerámica en Oaxaca, una máquina pinta tazas de manera independiente y tiene una probabilidad de $\\frac{1}{4}$ de producir una taza con defecto. Si se revisan $3$ tazas, ¿cuál es la probabilidad de que **al menos dos** tazas salgan sin defecto?",
+  "options": [
+    "$\\frac{27}{64}$",
+    "$\\frac{9}{16}$",
+    "$\\frac{27}{32}$",
+    "$\\frac{63}{64}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: calcular únicamente la probabilidad de que las $3$ tazas salgan sin defecto ($\\frac{27}{64}$), omitiendo el caso de exactamente $2$ sin defecto.",
+    "Error común: olvidar que hay $3$ órdenes distintos para obtener $2$ tazas sin defecto y $1$ con defecto, sumando $\\frac{27}{64} + \\frac{9}{64} = \\frac{36}{64} = \\frac{9}{16}$.",
+    "Correcta: la probabilidad de $3$ sin defecto es $\\left(\\frac{3}{4}\\right)^3 = \\frac{27}{64}$ y la de exactamente $2$ sin defecto es $3 \\cdot \\left(\\frac{3}{4}\\right)^2 \\cdot \\frac{1}{4} = \\frac{27}{64}$; la suma es $\\frac{54}{64} = \\frac{27}{32}$.",
+    "Error común: calcular la probabilidad de que al menos una taza salga sin defecto ($1 - \\left(\\frac{1}{4}\\right)^3 = \\frac{63}{64}$)."
+  ],
+  "solution": "La probabilidad de que una taza salga sin defecto es $1 - \\frac{1}{4} = \\frac{3}{4}$. Que al menos dos salgan sin defecto significa que salen $2$ o $3$ sin defecto:\n\n- **Exactamente $3$ sin defecto:**\n$$\\left(\\frac{3}{4}\\right)^3 = \\frac{27}{64}$$\n- **Exactamente $2$ sin defecto y $1$ con defecto** (la taza defectuosa puede ser la 1.ª, la 2.ª o la 3.ª, es decir, $3$ formas):\n$$3 \\cdot \\left(\\frac{3}{4}\\right)^2 \\cdot \\frac{1}{4} = 3 \\cdot \\frac{9}{64} = \\frac{27}{64}$$\n\nSumando ambos resultados:\n$$P(\\text{al menos } 2 \\text{ sin defecto}) = \\frac{27}{64} + \\frac{27}{64} = \\frac{54}{64} = \\frac{27}{32}$$",
+  "hint": "Separa el evento en dos casos: exactamente $2$ tazas sin defecto (recuerda contar en qué posición puede quedar la defectuosa) y las $3$ tazas sin defecto.",
+  "check": {
+    "answer": "Rational(27,32)",
+    "options": [
+      "Rational(27,64)",
+      "Rational(9,16)",
+      "Rational(27,32)",
+      "Rational(63,64)"
+    ]
+  }
+}

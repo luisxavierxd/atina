@@ -12,6 +12,9 @@ REGLAS
 3. Si hay un hueco en la oración, márcalo con «___».
 4. `explanations` por opción, `solution` con la regla aplicada, `hint` que oriente sin dar la respuesta.
 
+YA EXISTEN EN EL BANCO (no repitas estos temas, títulos ni planteamientos; busca otros distintos):
+{{AVOID}}
+
 FORMATO: responde SOLO con un arreglo JSON (sin texto antes ni después, sin ```), cada elemento:
 {"type":"mc","b":0.5,"stem":"…","options":["…","…","…","…"],"answer":1,"explanations":["…","…","…","…"],"solution":"…","hint":"…"}
 

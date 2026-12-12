@@ -1,0 +1,19 @@
+# Metas del banco. pipeline/daily.mjs genera lo que falte, día con día, dentro de las cuotas.
+# Se pueden subir cuando se alcancen: el planificador siempre ataca el mayor déficit relativo.
+
+# Dificultad (b): proporción deseada por intervalo, para cubrir toda la escala.
+b_bins:
+  - { range: [-3.0, -1.5], share: 0.15 }
+  - { range: [-1.5, -0.5], share: 0.20 }
+  - { range: [-0.5, 0.5], share: 0.30 }
+  - { range: [0.5, 1.5], share: 0.20 }
+  - { range: [1.5, 3.0], share: 0.15 }
+
+matematicas:
+  per_skill: 150        # 16 habilidades × 150 = 2,400 reactivos
+  grid_share: 0.25      # respuesta abierta
+
+lectura:
+  passages: 150         # ~750 preguntas; 40 % literarias
+  segments: 100         # ~400 preguntas de operaciones textuales
+  cohesion_items: 150   # reactivos sueltos de red-cohesion

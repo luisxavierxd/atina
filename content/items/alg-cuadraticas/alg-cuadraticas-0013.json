@@ -9,7 +9,7 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
@@ -39,5 +39,8 @@
       "3",
       "5"
     ]
-  }
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-cuadraticas-0003"
+  ]
 }

@@ -9,7 +9,7 @@
     }
   ],
   "b": -1.8,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
@@ -39,5 +39,8 @@
       "7*x + 7",
       "10*x"
     ]
-  }
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-expresiones-0001"
+  ]
 }

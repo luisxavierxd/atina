@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-medium",
+    "batch": "2026-12-12-g64y"
+  },
+  "stem": "Para una rifa escolar se colocan en una bolsa $12$ tarjetas numeradas del $1$ al $12$. Si se extrae una tarjeta al azar, ¿cuál es la probabilidad de que el número sea múltiplo de $4$?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{4}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: los múltiplos de $4$ entre $1$ y $12$ son $4, 8$ y $12$, es decir, $3$ tarjetas de $12$, por lo que la probabilidad es $\\frac{3}{12} = \\frac{1}{4}$.",
+    "Error común: usar el número $4$ del enunciado como cantidad de resultados favorables ($\\frac{4}{12} = \\frac{1}{3}$).",
+    "Error común: contar todos los números pares del $1$ al $12$ ($\\frac{6}{12} = \\frac{1}{2}$) en lugar de solo los múltiplos de $4$.",
+    "Error común: calcular la probabilidad complementaria de que el número no sea múltiplo de $4$ ($\\frac{9}{12} = \\frac{3}{4}$)."
+  ],
+  "solution": "Listamos los múltiplos de $4$ entre $1$ y $12$: $4, 8$ y $12$. Hay $3$ resultados favorables de $12$ posibles.\n$$P(\\text{múltiplo de } 4) = \\frac{3}{12} = \\frac{1}{4}$$",
+  "hint": "Identifica cuáles números del $1$ al $12$ se dividen exactamente entre $4$ y divide esa cantidad entre $12$.",
+  "check": {
+    "answer": "Rational(1,4)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(1,3)",
+      "Rational(1,2)",
+      "Rational(3,4)"
+    ]
+  }
+}

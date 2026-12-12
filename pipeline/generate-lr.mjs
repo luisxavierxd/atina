@@ -5,15 +5,34 @@
 // citas literales: el modelo nunca cuenta líneas.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import YAML from 'yaml';
 import { askJson, batchId, bTargets, parseArgs, pool } from './agy.mjs';
+import { avoidList } from './generate.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const args = parseArgs(process.argv.slice(2));
-const MODEL = args.model ?? 'gemini-4-neon-high';
-const CONCURRENCY = Number(args.concurrency ?? 4);
-const BATCH = batchId();
+let MODEL = 'gemini-4-neon-high';
+let BATCH = batchId();
+/** Modelo y lote de esta corrida (lo llama daily.mjs o el CLI). */
+export function setRun({ model, batch }) {
+  if (model) MODEL = model;
+  if (batch) BATCH = batch;
+}
+
+/** Títulos ya usados (lecturas o segmentos), para que el modelo no repita temas. */
+function usedTitles(dir) {
+  const d = join(ROOT, 'content', dir);
+  if (!existsSync(d)) return '(ninguno todavía)';
+  const titles = readdirSync(d)
+    .filter((f) => f.endsWith('.md'))
+    .map((f) => /^title:\s*"?(.+?)"?\s*$/m.exec(readFileSync(join(d, f), 'utf8'))?.[1])
+    .filter(Boolean);
+  for (let i = titles.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [titles[i], titles[j]] = [titles[j], titles[i]];
+  }
+  return titles.length ? titles.slice(0, 60).map((t) => `- ${t}`).join('\n') : '(ninguno todavía)';
+}
 const skills = YAML.parse(readFileSync(join(ROOT, 'content/skills.yaml'), 'utf8')).skills;
 const skillIds = new Set(skills.map((s) => s.id));
 
@@ -98,11 +117,11 @@ function yamlFront(obj) {
   return `---\n${YAML.stringify(obj).trimEnd()}\n---\n`;
 }
 
-async function makePassage() {
+export async function makePassage(bTarget) {
   const literary = Math.random() < 0.4;
   const paired = !literary && Math.random() < 0.3;
   const topic = literary ? pick(['humanidades', 'historia', 'ciencias sociales']) : pick(TOPICS);
-  const b = +(Math.random() * 3 - 1.5).toFixed(1);
+  const b = bTarget ?? +(Math.random() * 3 - 1.5).toFixed(1);
   const nq = paired ? 6 : 5;
   const prompt = fill(readFileSync(join(ROOT, 'pipeline/prompts/passage.md'), 'utf8'), {
     NQ: nq,
@@ -112,6 +131,7 @@ async function makePassage() {
     B: b,
     PAIRED: paired,
     SKILLS: (literary ? LIT_SKILLS : NOLIT_SKILLS).join(', '),
+    AVOID: usedTitles('passages'),
   });
   const r = await askJson(prompt, MODEL, '{');
   const problems = [];
@@ -138,9 +158,12 @@ async function makePassage() {
   return `${id} (${meta.kind}${paired ? ', doble' : ''}, ${questions.length} preguntas${problems.length ? `, ${problems.length} problemas` : ''})`;
 }
 
-async function makeSegment() {
+export async function makeSegment(bTarget) {
+  // Con un banco grande, la mitad de los temas los elige el modelo (evitando los ya usados).
+  const topic = Math.random() < 0.5 ? pick(SEG_TOPICS) : 'un tema nuevo de tu elección (ciencia, sociedad, cultura o vida escolar en México)';
   const prompt = fill(readFileSync(join(ROOT, 'pipeline/prompts/segment.md'), 'utf8'), {
-    NS: 6 + Math.floor(Math.random() * 3), NQ: 4, TOPIC: pick(SEG_TOPICS), B: +(Math.random() * 3 - 1.5).toFixed(1),
+    NS: 6 + Math.floor(Math.random() * 3), NQ: 4, TOPIC: topic, B: bTarget ?? +(Math.random() * 3 - 1.5).toFixed(1),
+    AVOID: usedTitles('segments'),
   });
   const r = await askJson(prompt, MODEL, '{');
   const problems = [];
@@ -164,10 +187,14 @@ async function makeSegment() {
   return `${id} (${questions.length} preguntas${problems.length ? `, ${problems.length} problemas` : ''})`;
 }
 
-async function makeMc(skillId, n) {
+export async function makeMc(skillId, bs) {
   const skill = skills.find((s) => s.id === skillId);
+  const n = bs.length;
+  const prevDir = join(ROOT, 'content/items', skillId);
+  const prev = existsSync(prevDir) ? readdirSync(prevDir).map((f) => JSON.parse(readFileSync(join(prevDir, f), 'utf8'))) : [];
   const prompt = fill(readFileSync(join(ROOT, 'pipeline/prompts/lr-mc.md'), 'utf8'), {
-    N: n, SKILL_ID: skill.id, SKILL_NAME: skill.name, SKILL_DESC: skill.description, B_LIST: bTargets(n).join(', '),
+    N: n, SKILL_ID: skill.id, SKILL_NAME: skill.name, SKILL_DESC: skill.description, B_LIST: bs.join(', '),
+    AVOID: avoidList(prev),
   });
   const raw = await askJson(prompt, MODEL, '[');
   const dir = join(ROOT, 'content/items', skillId);
@@ -181,13 +208,18 @@ async function makeMc(skillId, n) {
   return `${skillId} +${raw.length}`;
 }
 
-const tasks = [];
-for (let i = 0; i < Number(args.passages ?? 0); i++) tasks.push(makePassage);
-for (let i = 0; i < Number(args.segments ?? 0); i++) tasks.push(makeSegment);
-for (let left = Number(args.mc ?? 0); left > 0; left -= 10) {
-  const n = Math.min(10, left);
-  tasks.push(() => makeMc('red-cohesion', n));
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const args = parseArgs(process.argv.slice(2));
+  setRun({ model: args.model });
+  const CONCURRENCY = Number(args.concurrency ?? 4);
+  const tasks = [];
+  for (let i = 0; i < Number(args.passages ?? 0); i++) tasks.push(() => makePassage());
+  for (let i = 0; i < Number(args.segments ?? 0); i++) tasks.push(() => makeSegment());
+  for (let left = Number(args.mc ?? 0); left > 0; left -= 10) {
+    const n = Math.min(10, left);
+    tasks.push(() => makeMc('red-cohesion', bTargets(n)));
+  }
+  console.log(`lote ${BATCH}: ${tasks.length} solicitudes con ${MODEL}, ${CONCURRENCY} en paralelo`);
+  const done = await pool(tasks.map((t) => async () => { const r = await t(); console.log('  ✓', r); return r; }), CONCURRENCY);
+  console.log(`listo: ${done.length}/${tasks.length}`);
 }
-console.log(`lote ${BATCH}: ${tasks.length} solicitudes con ${MODEL}, ${CONCURRENCY} en paralelo`);
-const done = await pool(tasks.map((t) => async () => { const r = await t(); console.log('  ✓', r); return r; }), CONCURRENCY);
-console.log(`listo: ${done.length}/${tasks.length}`);

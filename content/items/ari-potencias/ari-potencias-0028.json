@@ -9,7 +9,7 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
@@ -39,5 +39,8 @@
       "Rational(3,2)",
       "Rational(9,4)"
     ]
-  }
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0009"
+  ]
 }

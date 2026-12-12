@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-medium",
+    "batch": "2026-12-12-g64y"
+  },
+  "stem": "Se lanzan dos dados comunes de $6$ caras. ¿Cuál es la probabilidad de que la suma de los puntos obtenidos sea menor o igual que $9$?",
+  "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{13}{18}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{5}{6}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error común: calcular la probabilidad del evento complementario (que la suma sea mayor que $9$, que es $\\frac{6}{36} = \\frac{1}{6}$) y olvidar restarla de $1$.",
+    "Error común: excluir también los $4$ casos en que la suma es exactamente $9$, obteniendo $1 - \\frac{10}{36} = \\frac{26}{36} = \\frac{13}{18}$.",
+    "Error común: dividir $9$ entre la suma máxima $12$ ($\\frac{9}{12} = \\frac{3}{4}$), asumiendo erróneamente que todas las sumas son equiprobables.",
+    "Correcta: hay $36$ resultados posibles y solo $6$ dan una suma mayor que $9$, por lo que $P(\\text{suma} \\le 9) = 1 - \\frac{6}{36} = \\frac{30}{36} = \\frac{5}{6}$."
+  ],
+  "solution": "Al lanzar dos dados hay $6 \\times 6 = 36$ resultados igualmente probables. Es más rápido contar el complemento (suma mayor que $9$):\n- Suma $10$: $(4,6), (5,5), (6,4)$ ($3$ casos).\n- Suma $11$: $(5,6), (6,5)$ ($2$ casos).\n- Suma $12$: $(6,6)$ ($1$ caso).\n\nEn total son $3 + 2 + 1 = 6$ casos con suma mayor que $9$. Aplicando la regla del complemento:\n$$P(\\text{suma} \\le 9) = 1 - \\frac{6}{36} = \\frac{30}{36} = \\frac{5}{6}$$",
+  "hint": "Usa el evento complementario: cuenta cuántos pares de resultados dan una suma mayor que $9$ y réstalos del total de $36$.",
+  "check": {
+    "answer": "Rational(5,6)",
+    "options": [
+      "Rational(1,6)",
+      "Rational(13,18)",
+      "Rational(3,4)",
+      "Rational(5,6)"
+    ]
+  }
+}

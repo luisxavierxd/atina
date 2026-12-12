@@ -9,7 +9,7 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
@@ -39,5 +39,8 @@
       "25",
       "33"
     ]
-  }
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-enteros-0002"
+  ]
 }

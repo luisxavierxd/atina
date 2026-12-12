@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-medium",
+    "batch": "2026-12-12-g64y"
+  },
+  "stem": "En una preparatoria de Monterrey se encuestó a $40$ estudiantes sobre su taller favorito: $14$ eligieron música, $11$ pintura, $9$ teatro y el resto fotografía. Si se selecciona a un estudiante al azar, ¿cuál es la probabilidad de que su taller favorito sea fotografía o teatro?",
+  "options": [
+    "$\\frac{3}{20}$",
+    "$\\frac{9}{40}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{5}{8}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error común: calcular únicamente la probabilidad de fotografía ($\\frac{6}{40} = \\frac{3}{20}$) y olvidar sumar los estudiantes de teatro.",
+    "Error común: reportar únicamente la probabilidad de teatro ($\\frac{9}{40}$) sin incluir a los de fotografía.",
+    "Correcta: los estudiantes de fotografía son $40 - (14 + 11 + 9) = 6$; sumados a los $9$ de teatro dan $15$, por lo que la probabilidad es $\\frac{15}{40} = \\frac{3}{8}$.",
+    "Error común: calcular el evento complementario, es decir, la probabilidad de que el taller sea música o pintura ($\\frac{25}{40} = \\frac{5}{8}$)."
+  ],
+  "solution": "Primero hallamos cuántos estudiantes eligieron fotografía:\n$$40 - (14 + 11 + 9) = 40 - 34 = 6$$\nAhora sumamos quienes eligieron fotografía o teatro:\n$$6 + 9 = 15$$\nLa probabilidad buscada es:\n$$P(\\text{fotografía o teatro}) = \\frac{15}{40} = \\frac{3}{8}$$",
+  "hint": "Encuentra primero cuántos estudiantes corresponden a fotografía restando del total de $40$.",
+  "check": {
+    "answer": "Rational(3,8)",
+    "options": [
+      "Rational(3,20)",
+      "Rational(9,40)",
+      "Rational(3,8)",
+      "Rational(5,8)"
+    ]
+  }
+}

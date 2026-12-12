@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-medium",
+    "batch": "2026-12-12-g64y"
+  },
+  "stem": "Una bolsa contiene $9$ canicas verdes y $x$ canicas rojas. Si se extraen dos canicas al azar **con reposición**, la probabilidad de que ambas sean verdes es $\\frac{9}{16}$. ¿Cuál es el valor de $x$?",
+  "options": [
+    "$3$",
+    "$7$",
+    "$12$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: como hay reposición, $\\left(\\frac{9}{9+x}\\right)^2 = \\frac{9}{16}$, de donde $\\frac{9}{9+x} = \\frac{3}{4}$, así que $9 + x = 12$ y $x = 3$.",
+    "Error común: olvidar que son dos extracciones independientes y resolver $\\frac{9}{9+x} = \\frac{9}{16}$ sin sacar raíz cuadrada, obteniendo $x = 7$.",
+    "Error común: encontrar el total de canicas ($9 + x = 12$) y olvidar restar las $9$ canicas verdes, o plantear erróneamente $\\frac{9}{x} = \\frac{3}{4}$.",
+    "Error común: tomar el denominador de $\\frac{9}{16}$ directamente como el valor de $x$."
+  ],
+  "solution": "Al extraer con reposición, los dos eventos son independientes y cada uno tiene probabilidad $P(\\text{verde}) = \\frac{9}{9+x}$. Por lo tanto:\n$$\\left(\\frac{9}{9+x}\\right)^2 = \\frac{9}{16}$$\nSacando raíz cuadrada positiva en ambos lados:\n$$\\frac{9}{9+x} = \\frac{3}{4}$$\nMultiplicando en cruz:\n$$36 = 3(9 + x) \\implies 12 = 9 + x \\implies x = 3$$",
+  "hint": "Como las extracciones son con reposición, la probabilidad de sacar dos verdes es el cuadrado de la probabilidad de sacar una verde.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "7",
+      "12",
+      "16"
+    ]
+  }
+}

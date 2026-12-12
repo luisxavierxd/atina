@@ -23,6 +23,9 @@ REGLAS:
 7. `check.answer`: el valor de la clave como expresión de SymPy (ej. "Rational(3,4)", "2*sqrt(3)", "15"). Para opción múltiple, `check.options`: el valor SymPy de cada opción en orden, o null si la opción no es numérica (ej. una expresión con x se escribe como expresión SymPy en x; un enunciado verbal es null).
 8. Respuesta abierta (grid): la respuesta es un número POSITIVO que cabe en 4 columnas (dígitos, punto o diagonal): entero, decimal o fracción impropia (ej. "12", "2.5", "7/3"). Sin negativos, mixtos ni radicales. `answer` es la forma canónica más simple; `accept` lista otras formas que caben (ej. "14/6"). El enunciado debe pedir explícitamente el valor.
 
+YA EXISTEN EN EL BANCO (inicio de algunos enunciados de esta habilidad). No repitas sus planteamientos, contextos ni números; busca situaciones y estructuras distintas:
+{{AVOID}}
+
 FORMATO DE SALIDA: responde SOLO con un arreglo JSON (sin texto antes ni después, sin ```), cada elemento con esta forma exacta:
 {{SHAPE}}
 

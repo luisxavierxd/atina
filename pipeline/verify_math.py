@@ -172,6 +172,15 @@ def repair_all() -> int:
     return fixed
 
 
+DUP_MAX = 0.8
+
+
+def grams(text: str, n: int = 4) -> set:
+    """4-gramas de palabras del enunciado (sin LaTeX ni puntuación) para detectar casi duplicados."""
+    w = re.sub(r"[^a-záéíóúñü0-9 ]", " ", re.sub(r"\\[a-z]+", " ", text.lower())).split()
+    return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
 def main() -> int:
     promote = "--promote" in sys.argv
     if promote:
@@ -181,6 +190,7 @@ def main() -> int:
     only = sys.argv[sys.argv.index("--skill") + 1] if "--skill" in sys.argv else None
     total = passed = failed_published = 0
     report = []
+    seen_by_skill: dict[str, list] = {}
     for f in sorted(ITEMS.glob("*/*.json")):
         if not f.parent.name.startswith(MATH_PREFIXES) or (only and f.parent.name != only):
             continue
@@ -189,6 +199,14 @@ def main() -> int:
             continue
         total += 1
         probs = verify(item)
+        # Casi duplicado de un reactivo anterior de la misma habilidad (el más viejo se queda).
+        g = grams(item["stem"])
+        seen = seen_by_skill.setdefault(f.parent.name, [])
+        for other_id, og in seen:
+            if g and len(g & og) / len(g) > DUP_MAX:
+                probs.append(f"casi idéntico a {other_id}")
+                break
+        seen.append((item["id"], g))
         flags = [p for p in item.get("flags", []) if not p.startswith("sympy:")]
         if probs:
             report.append(f"✗ {item['id']}: " + "; ".join(probs))

@@ -82,6 +82,21 @@ o medir el criterio en el modo diagnóstico. La calibración sí cumple (≤ 0.2
    si la tasa de error supera 10 %, el lote no se publica.
 5. **Datos reales**: la calibración ajusta b y retira reactivos con discriminación negativa.
 
+## Banco grande, día con día
+
+`content/targets.yaml` fija las metas (hoy: 150 reactivos por habilidad de Matemáticas, 150 lecturas,
+100 segmentos y 150 reactivos de cohesión, repartidos en 5 intervalos de dificultad).
+`node pipeline/daily.mjs` genera lo que más falta mientras quede cuota de Gemini (deja una reserva),
+pasa los filtros, hace la revisión a ciegas si queda cuota de Claude y reconstruye el banco; si no
+hay cuota, no hace nada. Para que avance solo, prográmala cada 5 horas (Windows):
+
+```powershell
+schtasks /Create /TN "banco-admision" /SC HOURLY /MO 5 /TR "cmd /c cd /d E:\proyectos\examen && node pipeline\daily.mjs --commit >> .runs\daily.log 2>&1"
+```
+
+`node pipeline/plan.mjs` muestra el avance contra las metas. El generador recibe una muestra de los
+enunciados existentes para no repetirlos, y la verificación marca los casi duplicados.
+
 ## Telemetría anónima (opcional)
 
 Desactivada por defecto. Si el alumno la activa, al cerrar cada sesión se envía un paquete con un

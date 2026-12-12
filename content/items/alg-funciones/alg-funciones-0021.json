@@ -9,7 +9,7 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
@@ -22,5 +22,8 @@
   "hint": "Sustituye $x$ por $4$ en la expresión $3x + 5$ y realiza primero la multiplicación.",
   "check": {
     "answer": "17"
-  }
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-funciones-0001"
+  ]
 }

@@ -14,6 +14,9 @@ LAS PREGUNTAS
 - `explanations`: una por opción, en orden. `solution`: por qué la clave mejora el texto. `hint`: qué revisar.
 - `b` por pregunta entre −2.5 y 2.5 alrededor del objetivo.
 
+YA EXISTEN EN EL BANCO (no repitas estos temas, títulos ni planteamientos; busca otros distintos):
+{{AVOID}}
+
 FORMATO: responde SOLO con un objeto JSON (sin texto antes ni después, sin ```):
 {"segment":{"title":"…","sentences":["enunciado 1","enunciado 2","…"]},
  "questions":[{"qid":"q1","skill":"red-operaciones","operation":"elisión","b":-0.3,"stem":"¿Qué enunciado debe eliminarse porque repite información?","options":["Eliminar el enunciado (2)","…","…","…"],"answer":2,"explanations":["…","…","…","…"],"solution":"…","hint":"…"}]}

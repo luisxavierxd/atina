@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-medium",
+    "batch": "2026-12-12-g64y"
+  },
+  "stem": "Dos semáforos consecutivos en una avenida funcionan de manera independiente. La probabilidad de que un automóvil encuentre el primer semáforo en rojo es $\\frac{2}{5}$. Si la probabilidad de que encuentre **al menos uno** de los dos semáforos en rojo es $\\frac{7}{10}$, ¿cuál es la probabilidad de que encuentre **ambos** semáforos en rojo?",
+  "options": [
+    "$\\frac{3}{25}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{7}{25}$",
+    "$\\frac{1}{2}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error común: restar directamente $\\frac{7}{10} - \\frac{2}{5} = \\frac{3}{10}$ suponiendo eventos excluyentes para hallar la probabilidad del segundo semáforo, y luego multiplicar $\\frac{2}{5} \\cdot \\frac{3}{10} = \\frac{3}{25}$.",
+    "Correcta: usando complementos, $P(\\text{ninguno rojo}) = \\frac{3}{10} = \\frac{3}{5} \\cdot P(B')$, así que $P(B') = \\frac{1}{2}$ y $P(B) = \\frac{1}{2}$; luego $P(\\text{ambos rojos}) = \\frac{2}{5} \\cdot \\frac{1}{2} = \\frac{1}{5}$.",
+    "Error común: multiplicar directamente las dos fracciones dadas en el enunciado ($\\frac{2}{5} \\cdot \\frac{7}{10} = \\frac{7}{25}$).",
+    "Error común: detenerse al encontrar la probabilidad de que el segundo semáforo esté en rojo ($\\frac{1}{2}$) sin multiplicarla por la probabilidad del primero."
+  ],
+  "solution": "Sean $A$ y $B$ los eventos de encontrar en rojo el primer y el segundo semáforo, respectivamente. Sabemos que $P(A) = \\frac{2}{5}$, por lo que $P(A') = \\frac{3}{5}$.\n\nEl complemento de encontrar al menos uno en rojo es no encontrar ninguno en rojo:\n$$P(A' \\cap B') = 1 - \\frac{7}{10} = \\frac{3}{10}$$\nComo $A$ y $B$ son independientes, sus complementos también lo son:\n$$P(A') \\cdot P(B') = \\frac{3}{10} \\implies \\frac{3}{5} \\cdot P(B') = \\frac{3}{10} \\implies P(B') = \\frac{1}{2}$$\nDe aquí se obtiene $P(B) = 1 - \\frac{1}{2} = \\frac{1}{2}$. Finalmente, la probabilidad de que ambos estén en rojo es:\n$$P(A \\cap B) = P(A) \\cdot P(B) = \\frac{2}{5} \\cdot \\frac{1}{2} = \\frac{1}{5}$$",
+  "hint": "Usa el evento complementario ('ninguno en rojo') junto con la independencia para hallar primero la probabilidad del segundo semáforo.",
+  "check": {
+    "answer": "Rational(1,5)",
+    "options": [
+      "Rational(3,25)",
+      "Rational(1,5)",
+      "Rational(7,25)",
+      "Rational(1,2)"
+    ]
+  }
+}
