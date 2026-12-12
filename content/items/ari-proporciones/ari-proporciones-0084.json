@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un grupo de $12$ amigos planea rentar una cabaña de fin de semana y dividir el costo total en partes iguales, por lo que a cada uno le correspondería pagar $350$ pesos. Si al final se unen $3$ amigos más al viaje y el costo total de la cabaña no cambia, ¿cuántos pesos deberá pagar ahora cada persona?",
   "answer": "280",

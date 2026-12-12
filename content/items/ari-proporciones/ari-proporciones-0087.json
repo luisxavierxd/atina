@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una panadería, para preparar una mezcla de granos se combinan avena, ajonjolí y linaza en razón de $5:3:2$, respectivamente, según su masa. Si se utilizan $450$ gramos de ajonjolí, ¿cuántos kilogramos pesará en total la mezcla?",
   "answer": "1.5",

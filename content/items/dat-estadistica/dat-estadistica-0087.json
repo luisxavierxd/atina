@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un invernadero de jitomate en Culiacán se empacaron $20$ cajas en dos turnos, obteniendo un peso promedio total de $18$ kilogramos por caja. En el turno matutino se empacaron $12$ cajas con un peso promedio de $16$ kilogramos por caja. ¿Cuál fue el peso promedio, en kilogramos, de las cajas empacadas en el turno vespertino?",
   "answer": "21",

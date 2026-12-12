@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Si $x$ y $y$ son números reales distintos de cero tales que $x + y = 10$ y $\\frac{1}{x} + \\frac{1}{y} = \\frac{5}{6}$, ¿cuál es el valor de $\\frac{x}{y} + \\frac{y}{x}$?",
   "answer": "19/3",

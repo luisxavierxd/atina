@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un centro de rescate de aves en Mazatlán se registró el número de huevos encontrados en $15$ nidos, como se muestra en la tabla:\n\n| Huevos por nido | Número de nidos |\n| :---: | :---: |\n| $2$ | $6$ |\n| $3$ | $4$ |\n| $4$ | $2$ |\n| $5$ | $2$ |\n| $6$ | $1$ |\n\n¿Cuál es la mediana del número de huevos por nido?",
   "options": [

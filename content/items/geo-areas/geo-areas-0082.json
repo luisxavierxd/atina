@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller de fotografía en Querétaro se fabrica un marco rectangular de madera cuyas medidas exteriores son $16\\text{ cm}$ de ancho y $22\\text{ cm}$ de alto. En el centro tiene una abertura rectangular de $10\\text{ cm}$ de ancho y $16\\text{ cm}$ de alto para colocar la fotografía. ¿Cuál es el área de la superficie de madera del marco, en centímetros cuadrados?",
   "answer": "192",

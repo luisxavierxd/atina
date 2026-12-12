@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller de bicicletas en Guadalajara se anotó cuántas bicicletas se repararon cada día durante una semana: $10, 5, 18, 5, 8, 12, 5$. ¿Cuál es la moda del número de bicicletas reparadas por día?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller artesanal de Guadalajara, la cantidad de cera en kilogramos que queda disponible después de $d$ días de trabajo se modela mediante una función lineal $C(d)$. Al comenzar la semana ($d = 0$) hay $65$ kilogramos de cera, y al concluir el cuarto día ($d = 4$) quedan $47$ kilogramos. Según este modelo, ¿cuántos kilogramos de cera quedarán al concluir el séptimo día ($d = 7$)?",
   "answer": "33.5",

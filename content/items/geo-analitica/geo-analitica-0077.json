@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Al ascender por una carretera de montaña en Durango, la temperatura del aire disminuye de manera lineal con respecto a la altitud. A una altitud de $1{,}500\\text{ m}$ se registran $21^\\circ\\text{C}$, y a $2{,}100\\text{ m}$ se registran $17^\\circ\\text{C}$. De acuerdo con este modelo, ¿a qué altitud, en metros, la temperatura sería de $9^\\circ\\text{C}$?",
   "options": [

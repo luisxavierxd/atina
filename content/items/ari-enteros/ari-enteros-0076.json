@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Para una campaña escolar en Querétaro se recolectaron $90$ cuadernos, $126$ lápices y $162$ borradores. Se desea armar la mayor cantidad posible de paquetes idénticos sin que sobre ningún artículo. ¿Cuántos artículos en total contendrá cada paquete?",
   "options": [

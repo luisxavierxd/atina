@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano, una recta con pendiente negativa pasa por el punto $P(6, 8)$ y corta a los ejes coordenados en los puntos $A$ y $B$, formando con el origen un triángulo de área igual a $96$ unidades cuadradas. ¿Cuál es el perímetro de ese triángulo?",
   "answer": "48",

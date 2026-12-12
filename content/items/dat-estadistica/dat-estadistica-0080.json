@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un torneo estatal de ajedrez en Villahermosa cada participante obtuvo un puntaje entero del $1$ al $5$, como se muestra en la tabla, donde $a$ y $b$ representan cantidades desconocidas de participantes:\n\n| Puntaje | Cantidad de participantes |\n| :---: | :---: |\n| $1$ | $a$ |\n| $2$ | $2$ |\n| $3$ | $6$ |\n| $4$ | $b$ |\n| $5$ | $4$ |\n\nSi la media aritmética de los puntajes fue $3$ y la mediana fue $3.5$, ¿cuántos participantes hubo en total en el torneo?",
   "options": [

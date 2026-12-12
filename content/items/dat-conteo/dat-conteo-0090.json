@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una cafetería de San Luis Potosí se ofrece una promoción de desayuno con dos modalidades: un paquete dulce (que combina $1$ de $4$ tipos de pan con $1$ de $3$ bebidas calientes) o un paquete salado (que combina $1$ de $5$ tipos de chilaquiles con $1$ de $2$ aguas frescas). ¿Cuántos desayunos diferentes ofrece la promoción?",
   "options": [

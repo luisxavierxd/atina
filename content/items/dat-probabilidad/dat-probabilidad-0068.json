@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una florería de Xochimilco se preparó un ramo con $5$ rosas, $4$ girasoles y $6$ margaritas. Si se toma una flor del ramo al azar, ¿cuál es la probabilidad de que sea una rosa o un girasol?",
   "answer": "3/5",

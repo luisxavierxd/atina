@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una estación de renta de bicicletas en Mérida se cobra una tarifa fija de $\\$45$ más $\\$18$ por cada hora de uso. Si Camila pagó $\\$153$ en total, ¿cuántas horas rentó la bicicleta?",
   "options": [

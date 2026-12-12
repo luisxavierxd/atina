@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una fonda se prepara agua de jamaica mezclando $1\\frac{1}{4}$ litros de concentrado, $2.35$ litros de agua natural y $\\frac{3}{5}$ de litro de jarabe de azúcar. Si toda la bebida se reparte en partes iguales en $4$ botellas, ¿cuántos litros contiene cada botella?",
   "options": [

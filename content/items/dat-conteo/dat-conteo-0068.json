@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un laboratorio de física hay $7$ sensores distintos y se desea conectar exactamente un cable directo entre cada par de sensores. ¿Cuántos cables se necesitan en total?",
   "answer": "21",

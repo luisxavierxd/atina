@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un camión de mensajería cubre una ruta desde León hasta Tijuana dividida en tres tramos independientes. La probabilidad de sufrir un retraso en el primer tramo es $\\frac{1}{3}$, en el segundo tramo es $\\frac{1}{4}$ y en el tercero es $\\frac{1}{5}$. ¿Cuál es la probabilidad de que el camión sufra un retraso en **exactamente uno** de los tres tramos?",
   "options": [

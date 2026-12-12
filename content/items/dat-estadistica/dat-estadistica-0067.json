@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una artesana en Tonalá pintó piezas de barro durante cinco días de la semana. De lunes a jueves pintó $14, 18, 12$ y $16$ piezas, respectivamente. Si el promedio de piezas pintadas en los cinco días fue de $17$, ¿cuántas piezas pintó el viernes?",
   "options": [

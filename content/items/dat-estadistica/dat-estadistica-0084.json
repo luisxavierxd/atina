@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una pescadería de Mazatlán se registró la cantidad de kilogramos de pargo vendidos durante $6$ días consecutivos:\n\n| Día | Kilogramos vendidos |\n| :--- | :---: |\n| Martes | $18$ |\n| Miércoles | $22$ |\n| Jueves | $15$ |\n| Viernes | $27$ |\n| Sábado | $31$ |\n| Domingo | $25$ |\n\n¿Cuál es la media aritmética, en kilogramos, de las ventas diarias durante esos $6$ días?",
   "answer": "23",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un estacionamiento de Monterrey, cada boleto lleva un código formado por una letra tomada del conjunto $\\{A, B, C, D\\}$, seguida de $2$ dígitos distintos elegidos del conjunto $\\{1, 2, 3, 4, 5\\}$. ¿Cuántos códigos diferentes se pueden generar?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Para vaciar una alberca, $6$ bombas idénticas funcionando al mismo tiempo tardan $12$ horas. Si en otra ocasión solo funcionan $4$ de esas bombas, ¿cuántas horas tardará en vaciarse la alberca?",
   "options": [

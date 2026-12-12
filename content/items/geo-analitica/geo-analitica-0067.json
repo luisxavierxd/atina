@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un invernadero de Michoacán, un depósito de agua se vacía a ritmo constante. A las $2$ horas de abrir la válvula quedan $340\\text{ L}$ de agua, y a las $5$ horas quedan $220\\text{ L}$. Si la cantidad de agua se modela mediante una recta en el plano cartesiano, ¿cuántos litros contenía el depósito justo al abrir la válvula (en $t = 0$)?",
   "options": [

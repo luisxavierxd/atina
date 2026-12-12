@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una alberca rectangular en un centro deportivo de Cuernavaca mide $10\\text{ m}$ de ancho y $25\\text{ m}$ de largo. Su fondo tiene una pendiente uniforme: en un extremo mide $1.2\\text{ m}$ de profundidad y en el extremo opuesto mide $2.4\\text{ m}$. Si la alberca se llena de agua hasta quedar $0.3\\text{ m}$ por debajo del borde superior en toda su superficie, ¿cuántos metros cúbicos de agua contiene?",
   "answer": "375",

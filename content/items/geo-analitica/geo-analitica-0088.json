@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano del mapa de una región de Durango, una carretera recta sigue la ecuación $2x - y = 3$ y un centro de acopio se localiza en el punto $P(8, 2)$. Se construirá un camino recto desde $P$ hasta el punto $Q$ más cercano sobre la carretera. ¿Cuál es la coordenada $x$ del punto $Q$?",
   "answer": "3.6",

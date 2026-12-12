@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una fotocopiadora imprime $12$ hojas cada $3$ segundos a velocidad constante. ¿Cuántas hojas imprimirá en $15$ segundos?",
   "options": [

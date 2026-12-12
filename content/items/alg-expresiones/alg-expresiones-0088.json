@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Si $a$, $b$ y $c$ son números reales tales que $a + b + c = 8$ y $a^2 + b^2 + c^2 = 29$, ¿cuál es el valor de $ab + bc + ca$?",
   "answer": "35/2",

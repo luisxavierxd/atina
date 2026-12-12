@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller de diseño industrial en Hermosillo se fabrica un prototipo formado por un cono circular recto hueco de $4\\text{ cm}$ de radio en la base y $3\\text{ cm}$ de altura. En su interior se coloca la esfera maciza más grande posible, de modo que es tangente tanto a la base circular como a toda la superficie lateral interna del cono. Si el área superficial de esta esfera se expresa como $k\\pi\\text{ cm}^2$, ¿cuál es el valor de $k$?",
   "answer": "64/9",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un automóvil compacto consume $5$ litros de gasolina para recorrer $75\\text{ km}$ en carretera a velocidad constante. ¿Cuántos litros de gasolina consumirá para recorrer $120\\text{ km}$ en las mismas condiciones?",
   "answer": "8",

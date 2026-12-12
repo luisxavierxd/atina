@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una bodega apícola, un tambo metálico que contiene miel hasta $\\frac{2}{5}$ de su capacidad pesa $79$ kilogramos en total. Cuando el mismo tambo contiene miel hasta $\\frac{3}{4}$ de su capacidad, pesa $128$ kilogramos en total. ¿Cuánto pesa el tambo vacío, en kilogramos?",
   "answer": "23",

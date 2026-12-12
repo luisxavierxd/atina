@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano, los puntos $A(-3, 2)$, $B(6, -3)$, $C(7, 7)$ y $D$ son los vértices consecutivos de un paralelogramo $ABCD$. ¿Cuál es la longitud de la diagonal $BD$?",
   "answer": "17",

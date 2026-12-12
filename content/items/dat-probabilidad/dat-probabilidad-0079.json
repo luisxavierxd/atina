@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un juego de mesa organizado en una secundaria de Zacatecas, cada participante gira una ruleta dividida en $5$ sectores iguales, de los cuales $2$ son dorados, y de manera independiente extrae una ficha de una caja que contiene $3$ fichas cuadradas y $1$ ficha triangular. ¿Cuál es la probabilidad de que un participante obtenga **al menos uno** de estos resultados: un sector dorado o una ficha triangular?",
   "options": [

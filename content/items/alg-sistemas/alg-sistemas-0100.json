@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Si el largo de un terreno rectangular aumenta en $4$ metros y su ancho disminuye en $2$ metros, su área no cambia. En cambio, si el largo disminuye en $2$ metros y el ancho aumenta en $3$ metros, el área aumenta en $18$ metros cuadrados. ¿Cuál es el perímetro original del terreno, en metros?",
   "options": [

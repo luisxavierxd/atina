@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "El siguiente diagrama de tallo y hojas muestra las puntuaciones obtenidas por $10$ participantes en un concurso estatal de matemáticas en Tuxtla Gutiérrez, con las hojas ordenadas de menor a mayor en cada renglón (por ejemplo, $6 \\mid 4$ representa $64$ puntos):\n\n| Tallo | Hojas |\n| :---: | :--- |\n| $6$ | $4, 7, 9$ |\n| $7$ | $1, 3, k, 9$ |\n| $8$ | $2, 5, 8$ |\n\nSi $k$ representa un dígito desconocido y la mediana de las $10$ puntuaciones es $75.5$, ¿cuál es el valor de $k$?",
   "answer": "8",

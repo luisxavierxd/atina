@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano coordenado de un municipio de Hidalgo, dos pozos de agua se ubican en los puntos $A(-2, 1)$ y $B(6, 5)$. Se traza un canal recto a lo largo de la mediatriz del segmento $AB$, es decir, la recta perpendicular a $AB$ que pasa por su punto medio. ¿En qué valor de $y$ corta dicho canal al eje $y$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un puesto de bebidas en Cuernavaca venden $4$ sabores de jugo, cada uno en $2$ tamaños (chico y grande), y $3$ sabores de licuado, cada uno en $3$ tamaños (chico, mediano y grande). Si Carlos comprará una sola bebida (un jugo o un licuado), ¿cuántas opciones distintas tiene para elegir?",
   "options": [

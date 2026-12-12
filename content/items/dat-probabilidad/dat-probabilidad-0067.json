@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Los nombres de los $12$ meses del año se escriben en tarjetas iguales, una por mes, y se colocan boca abajo sobre una mesa. Si se selecciona una tarjeta al azar, ¿cuál es la probabilidad de elegir un mes que tenga exactamente $30$ días? Escribe tu respuesta como fracción.",
   "answer": "1/3",

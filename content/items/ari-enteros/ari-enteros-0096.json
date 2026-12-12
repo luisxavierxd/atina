@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el número entero de cuatro cifras $43d6$, la letra $d$ representa la cifra de las decenas (un dígito del $0$ al $9$). Si el número es divisible entre $12$, ¿cuál es el valor de $d$?",
   "options": [

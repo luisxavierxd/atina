@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una nevería de Colima se anotó el número de paletas de agua que compró cada uno de $9$ clientes durante una mañana:\n\n$$4,\\; 2,\\; 5,\\; 2,\\; 3,\\; 6,\\; 2,\\; 5,\\; 4$$\n\n¿Cuál es la moda de estos datos?",
   "answer": "2",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una caja de regalo cerrada con forma de cubo tiene aristas que miden $4\\text{ cm}$ cada una. ¿Cuántos centímetros cuadrados de papel se necesitan exactamente para forrar toda su superficie exterior, sin traslapes?",
   "options": [

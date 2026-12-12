@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una empacadora de café en Veracruz, el volumen de una caja con forma de prisma rectangular está dado por $(12x^3 + 11x^2 - 15x)\\text{ cm}^3$, donde $x > 1$. Si la altura mide $x\\text{ cm}$ y el largo mide $(3x + 5)\\text{ cm}$, entonces el ancho se expresa como $(ax - b)\\text{ cm}$, con $a$ y $b$ enteros positivos. ¿Cuál es el valor de $a + b$?",
   "answer": "7",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una competencia de tiro con arco en Hermosillo, un arquero participó en $6$ rondas y obtuvo una media de $45$ puntos por ronda, con un rango de $18$ puntos. Al descartar su puntuación más baja y su puntuación más alta, la media de las $4$ rondas restantes fue de $43$ puntos. ¿Cuál fue su puntuación más alta?",
   "options": [

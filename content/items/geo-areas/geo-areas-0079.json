@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una pieza de cartulina con forma de semicírculo de $6\\text{ cm}$ de radio se enrolla uniendo los dos radios de su borde recto, sin traslapes, para formar la superficie lateral de un cono circular recto cuyo vértice es el centro del semicírculo. ¿Cuál es el volumen del cono formado, en centímetros cúbicos?",
   "options": [

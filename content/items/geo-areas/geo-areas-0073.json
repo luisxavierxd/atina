@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una tapa metálica circular para un frasco de mermelada tiene un radio de $5\\text{ cm}$. ¿Cuál es el área de la tapa, en centímetros cuadrados?",
   "options": [

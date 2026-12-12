@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una tienda de especias a granel, el frasco $A$ contiene $\\frac{11}{12}$ de kilogramo más de pimienta que el frasco $B$. Si se pasan $0.3$ kilogramos de pimienta del frasco $A$ al frasco $B$, ¿cuántos kilogramos más contendrá ahora el frasco $A$ que el frasco $B$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Alrededor de una plaza circular hay $10$ bancas colocadas en orden consecutivo. Para una decoración se tenderá exactamente una cuerda recta entre cada par de bancas que no sean vecinas inmediatas (es decir, que no estén una junto a la otra). ¿Cuántas cuerdas se colocarán en total?",
   "answer": "35",

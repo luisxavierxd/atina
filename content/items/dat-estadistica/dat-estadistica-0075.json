@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller de danza folclórica en Campeche se preguntó a los integrantes cuántos hermanos tiene cada uno. La siguiente tabla resume las respuestas, donde $k$ representa una cantidad desconocida de integrantes:\n\n| Número de hermanos | Cantidad de integrantes |\n| :---: | :---: |\n| $0$ | $4$ |\n| $1$ | $5$ |\n| $2$ | $k$ |\n| $3$ | $3$ |\n\nSi la media aritmética del número de hermanos del grupo es $1.5$, ¿cuál es el valor de $k$?",
   "options": [

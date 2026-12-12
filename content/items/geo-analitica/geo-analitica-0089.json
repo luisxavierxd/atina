@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano, el punto $Q(a, b)$ es el punto simétrico de $P(2, 6)$ respecto a la recta $3y - x = 8$. ¿Cuál es el valor de $a + b$?",
   "answer": "4.8",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una competencia estatal de robótica en Mazatlán, un prototipo realiza $3$ pruebas independientes de recorrido. En cada prueba, la probabilidad de que complete el circuito sin salirse de la línea es $\\frac{2}{5}$. ¿Cuál es la probabilidad de que complete el circuito sin salirse de la línea en al menos $2$ de las $3$ pruebas?",
   "options": [

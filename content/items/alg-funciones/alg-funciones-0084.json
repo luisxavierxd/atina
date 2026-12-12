@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "La gráfica de la función cuadrática $f(x) = x^2 - 6x + 20$ es una parábola que abre hacia arriba. ¿Cuál es el valor mínimo que alcanza $f(x)$?",
   "answer": "11",

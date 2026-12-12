@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un hospital de Mérida, un frasco contiene $8.4 \\times 10^{-3}$ litros de un reactivo líquido. Si cada prueba requiere exactamente $1.2 \\times 10^{-4}$ litros, ¿cuántas pruebas se pueden realizar con un frasco completo?",
   "answer": "70",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Existen dos valores reales de $k$, con $k \\neq 0$, para los cuales la ecuación cuadrática $kx^2 - (k + 3)x + 4 = 0$ tiene exactamente una solución real. ¿Cuál es la suma de los dos valores de $x$ que corresponden a esas soluciones únicas?",
   "answer": "8/3",

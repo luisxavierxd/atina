@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Si $a$ y $b$ son números enteros positivos tales que $\\sqrt{12^a} \\cdot \\sqrt[3]{18^b} = 2^{13} \\cdot 3^{14}$, ¿cuál es el valor de $a + b$?",
   "answer": "23",

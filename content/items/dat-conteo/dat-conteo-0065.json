@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller de cerámica artesanal se fabrican tazas que pueden tener $3$ formas distintas y $5$ colores diferentes de esmalte. Si cada taza lleva una sola forma y un solo color, ¿cuántos modelos distintos de taza puede producir el taller?",
   "answer": "15",

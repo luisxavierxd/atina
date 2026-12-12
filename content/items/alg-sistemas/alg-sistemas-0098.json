@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una lancha navega por un río y recorre $45$ kilómetros a favor de la corriente en $1$ hora y $15$ minutos. Al regresar en contra de la corriente, recorre $21$ kilómetros en $1$ hora y $45$ minutos. Si tanto la velocidad de la lancha en agua tranquila como la velocidad de la corriente permanecen constantes, ¿cuál es la velocidad de la lancha en agua tranquila, en kilómetros por hora?",
   "options": [

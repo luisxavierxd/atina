@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "La gráfica de la función cuadrática $f(x) = x^2 - 5x + c$ corta al eje $x$ en dos puntos distintos $A$ y $B$, y tiene su vértice en $V$. Si el área del triángulo $AVB$ es igual a $8$ unidades cuadradas, ¿cuál es el valor de $c$?",
   "options": [

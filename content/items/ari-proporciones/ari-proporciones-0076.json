@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Dos electricistas, Diego y Sofía, realizaron juntos una instalación y cobraron $4{,}200$ pesos en total. Acordaron repartirse el pago en proporción directa a las horas que trabajó cada uno. Si Diego trabajó $5$ horas y Sofía trabajó $9$ horas, ¿cuántos pesos más recibió Sofía que Diego?",
   "options": [

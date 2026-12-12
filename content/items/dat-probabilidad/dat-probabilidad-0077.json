@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En su camino al trabajo en Guadalajara, un ciclista cruza dos semáforos que cambian de manera independiente. La probabilidad de encontrar el primer semáforo en verde es $\\frac{3}{5}$ y la de encontrar el segundo en verde es $\\frac{1}{4}$. ¿Cuál es la probabilidad de que encuentre el primer semáforo en verde y el segundo **no** esté en verde?",
   "options": [

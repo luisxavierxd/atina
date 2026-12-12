@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Tres personas se repartieron por completo un queso artesanal. Bruno se quedó con $\\frac{2}{5}$ del queso, Carla con $0.35$ del queso y Diego con el resto. Si la parte de Diego pesó $180$ gramos, ¿cuántos gramos pesó la parte de Bruno?",
   "answer": "288",

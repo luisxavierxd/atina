@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano, un punto $P(x, y)$ pertenece a la recta de ecuación $x - y - 2 = 0$ y se encuentra a la misma distancia de $A(-2, 1)$ que de $B(4, 5)$. ¿Cuál es el valor de $y$?",
   "options": [

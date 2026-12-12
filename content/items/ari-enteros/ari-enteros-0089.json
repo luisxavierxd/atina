@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un número entero positivo $N$ es múltiplo de $20$ y tiene exactamente $15$ divisores positivos. ¿Cuál es el menor valor posible de $N$?",
   "answer": "400",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una empacadora de mango en Escuinapa hay dos cajas, A y B. La caja A contiene $7$ mangos con un peso promedio de $340\\text{ g}$, y la caja B contiene cierta cantidad de mangos con un peso promedio de $272\\text{ g}$. Se traslada un mango de la caja A a la caja B; después del traslado, el peso promedio de la caja A aumenta en $4\\text{ g}$ y el peso promedio de la caja B también aumenta en $4\\text{ g}$. ¿Cuántos mangos había inicialmente en la caja B?",
   "options": [

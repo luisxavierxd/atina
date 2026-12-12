@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano coordenado de un tramo recto de vías férreas en Guanajuato, tres estaciones se localizan en los puntos $P(-2, 10)$, $Q(2, 7)$ y $R(10, k)$. Si los tres puntos son colineales, ¿cuál es el valor de $k$?",
   "options": [

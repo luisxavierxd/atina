@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una tortillería de barrio, el precio en pesos de $x$ kilogramos de tortillas está dado por la función $P(x) = 24x$. ¿Cuál es el valor de $P(3)$?",
   "answer": "72",

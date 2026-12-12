@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller de encuadernación en Zacatecas se acomodarán en fila, sobre una repisa, $6$ libros distintos: $4$ de historia y $2$ de poesía. Si los $2$ libros de poesía no deben quedar uno junto al otro, ¿de cuántas maneras distintas pueden ordenarse los $6$ libros?",
   "options": [

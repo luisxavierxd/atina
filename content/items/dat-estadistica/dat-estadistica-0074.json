@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un edificio habitacional de Toluca se encuestó a $10$ familias para saber cuántas mascotas tiene cada una. Los resultados se muestran en la tabla:\n\n| Número de mascotas | Cantidad de familias |\n| :---: | :---: |\n| $0$ | $2$ |\n| $1$ | $2$ |\n| $2$ | $2$ |\n| $3$ | $4$ |\n\n¿Cuál es la media aritmética del número de mascotas por familia?",
   "options": [

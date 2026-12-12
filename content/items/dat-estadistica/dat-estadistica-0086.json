@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el aeropuerto regional de Durango se registró la cantidad de maletas documentadas por cada uno de $20$ pasajeros de un vuelo:\n\n| Maletas documentadas | Número de pasajeros |\n| :---: | :---: |\n| $0$ | $3$ |\n| $1$ | $6$ |\n| $2$ | $5$ |\n| $3$ | $4$ |\n| $4$ | $2$ |\n\n¿Cuál es la media aritmética del número de maletas documentadas por pasajero?",
   "answer": "1.8",

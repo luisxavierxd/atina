@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Al cerrar una librería en Puebla, la caja contenía exactamente $32$ billetes, todos de $50$ pesos y de $200$ pesos. Si el monto total de esos billetes era de $3{,}400$ pesos, ¿cuántos billetes de $200$ pesos había en la caja?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un cine redujo el precio de sus entradas en un $20\\%$, y con ello logró que el ingreso total por taquilla aumentara un $12\\%$ respecto a la semana anterior. Si todas las entradas tienen el mismo precio, ¿en qué porcentaje aumentó la cantidad de entradas vendidas?",
   "options": [

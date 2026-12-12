@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una cancha recreativa está formada por un rectángulo central de $40\\text{ m}$ de largo y $20\\text{ m}$ de ancho, al que se le añade un semicírculo en cada uno de sus dos lados de $20\\text{ m}$, de modo que esos lados coinciden con los diámetros de los semicírculos. ¿Cuál es el perímetro exterior de la cancha, en metros?",
   "options": [

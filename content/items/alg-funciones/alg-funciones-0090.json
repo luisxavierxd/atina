@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano, la gráfica de una función cuadrática $f$ interseca al eje $y$ en el punto $(0, 24)$, es tangente al eje $x$ en un punto $(r, 0)$ con $r > 2$ y cumple que $f(2) = 6$. ¿Cuál es el valor de $f(7)$?",
   "answer": "27/2",

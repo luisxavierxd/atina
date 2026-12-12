@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un museo de historia en Zacatecas resumió en una gráfica de barras la cantidad de boletos vendidos durante cinco días consecutivos: martes tuvo una barra de altura $42$, miércoles de $18$, jueves de $40$, viernes de $38$ y sábado de $42$. ¿Cuál fue el promedio diario de boletos vendidos en esos cinco días?",
   "options": [

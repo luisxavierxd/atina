@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una florería se arman arreglos con rosas y girasoles a razón de $5:3$. Si en un pedido se utilizaron $24$ rosas más que girasoles, ¿cuántas flores se utilizaron en total en ese pedido?",
   "options": [

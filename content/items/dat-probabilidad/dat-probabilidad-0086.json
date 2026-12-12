@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una escuela de natación en Mérida, la probabilidad de que un estudiante principiante apruebe su evaluación de flotación en el primer intento es $\\frac{3}{8}$. ¿Cuál es la probabilidad de que no la apruebe en el primer intento?",
   "options": [

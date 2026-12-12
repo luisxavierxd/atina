@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una biblioteca escolar, la razón entre el número de libros de ciencias y el número de libros de literatura es de $3:5$. Si la biblioteca recibe una donación de $24$ libros de ciencias y ningún libro de literatura, la nueva razón pasa a ser de $7:9$. ¿Cuántos libros de literatura hay en la biblioteca?",
   "answer": "135",

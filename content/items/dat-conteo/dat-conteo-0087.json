@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una fonda de Querétaro, el plato combinado incluye exactamente $3$ guisados distintos a elegir de una lista de $7$ guisados disponibles. Si el orden en que se sirven no importa, ¿cuántas combinaciones diferentes de plato se pueden pedir?",
   "options": [

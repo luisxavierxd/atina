@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "¿Cuál es el valor de $\\left(1.6 + \\frac{2}{5}\\right) \\div \\frac{4}{9}$?",
   "answer": "4.5",

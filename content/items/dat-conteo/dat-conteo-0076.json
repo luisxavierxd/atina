@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un taller artesanal en León fabrica mochilas escolares eligiendo $2$ tamaños, $3$ tipos de cierre y $4$ colores de tela. ¿Cuántos modelos distintos de mochila puede fabricar?",
   "options": [

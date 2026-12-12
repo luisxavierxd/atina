@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un taller de mochilas en Puebla tiene gastos fijos mensuales de $\\$4\\,800$. Producir cada mochila cuesta $\\$80$ y se vende en $\\$200$. ¿Cuál es el mínimo número de mochilas que debe vender en un mes para obtener una ganancia superior a $\\$2\\,400$?",
   "options": [
