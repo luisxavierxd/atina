@@ -16,6 +16,8 @@ async function run(name, viewport, theme) {
   page.on('pageerror', (e) => errors.push(`[${name}] pageerror: ${e.message}`));
   page.on('console', (m) => m.type() === 'error' && errors.push(`[${name}] console: ${m.text()}`));
   const shot = (s) => page.screenshot({ path: `${OUT}/${name}-${s}.png`, fullPage: true });
+  // Salir del simulacro a medias pide confirmación: la prueba la acepta.
+  page.on('dialog', (d) => d.accept());
 
   await page.goto(URL);
   await page.waitForSelector('h1');

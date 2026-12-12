@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el triángulo rectángulo $\\triangle ABC$, con ángulo recto en $C$, se traza la altura $CD$ hacia la hipotenusa $AB$ (con $D$ sobre $AB$). Si $AD = 8\\text{ cm}$ y $\\cos(A) = \\frac{2}{3}$, ¿cuál es la longitud del cateto $BC$?",
   "options": [

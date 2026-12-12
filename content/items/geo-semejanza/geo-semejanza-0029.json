@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un terreno con forma de triángulo rectángulo cuyos catetos miden $6\\text{ m}$ y $10\\text{ m}$, se construirá una terraza cuadrada. Dos lados de la terraza coinciden con los catetos del terreno, uno de sus vértices está en el ángulo recto y el vértice opuesto toca la hipotenusa. ¿Cuántos metros mide cada lado de la terraza?",
   "answer": "3.75",

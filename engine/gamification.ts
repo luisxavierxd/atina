@@ -77,7 +77,7 @@ export function streak(events: readonly EngineEvent[], now: number): Streak {
       } else {
         const w = weekKey(t);
         const weekTaken = freezes.some((f) => weekKey(new Date(f + 'T12:00').getTime()) === w);
-        if (pending || weekTaken || n === 0) break;
+        if (pending || weekTaken) break;
         pending = { day: k, week: w };
       }
       t = addDays(t, -1);

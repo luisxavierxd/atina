@@ -32,6 +32,12 @@ class Store {
   events: EngineEvent[] = [];
   private cache: Derived | null = null;
   private listeners = new Set<() => void>();
+  private recordHooks = new Set<(ev: EngineEvent) => void>();
+
+  /** Avisa de cada evento nuevo registrado en esta visita (no de los importados ni recargados). */
+  onRecord(fn: (ev: EngineEvent) => void) {
+    this.recordHooks.add(fn);
+  }
 
   async init() {
     const [{ bank, calibration }, settings, events] = await Promise.all([fetchBank(), loadSettings(), loadEvents()]);
@@ -53,6 +59,7 @@ class Store {
     this.events.push(ev);
     await appendEvent(ev);
     this.emit();
+    for (const fn of this.recordHooks) fn(ev);
   }
 
   async updateSettings(patch: Partial<Settings>) {

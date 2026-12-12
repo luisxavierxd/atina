@@ -1,11 +1,12 @@
 // Muestra humana y publicación por lote (paso del dueño del proyecto).
 //   muestra:  vite-node pipeline/publish.ts -- sample --batch 2026-12-12-eti2 --n 20 > muestra.md
 //   publicar: vite-node pipeline/publish.ts -- publish --batch 2026-12-12-eti2 [--reject id1,id2]
+//             (usa el tamaño real de la muestra guardada en .muestras/<lote>.json)
 //   lotes:    vite-node pipeline/publish.ts -- batches
 // Sólo se publica lo que pasó los filtros automáticos y la revisión de otro modelo (status
 // review, con reviewer y sin banderas). Si la muestra tiene demasiados errores, no se publica
 // el lote: se rechazan los reactivos señalados y se regenera.
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -23,6 +24,16 @@ for (const dir of readdirSync(join(ROOT, 'content/items')))
     const file = join(ROOT, 'content/items', dir, f);
     all.push({ file, it: JSON.parse(readFileSync(file, 'utf8')) });
   }
+/** La muestra se guarda (fuera del repo) para que publish use su tamaño real. */
+const SAMPLES = join(ROOT, '.muestras');
+function shuffle<T>(xs: T[]): T[] {
+  const a = xs.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
 const ready = (it: Json) => it.status === 'review' && it.source?.reviewer && !(it.flags ?? []).length;
 
 if (cmd === 'batches') {
@@ -37,8 +48,11 @@ if (cmd === 'batches') {
 } else if (cmd === 'sample') {
   const batch = arg('batch');
   const n = Number(arg('n', '20'));
-  const pool = all.filter(({ it }) => ready(it) && (!batch || it.source.batch === batch));
-  const pick = pool.sort(() => Math.random() - 0.5).slice(0, n);
+  if (!batch) throw new Error('falta --batch');
+  const pool = all.filter(({ it }) => ready(it) && it.source.batch === batch);
+  const pick = shuffle(pool).slice(0, n);
+  mkdirSync(SAMPLES, { recursive: true });
+  writeFileSync(join(SAMPLES, `${batch}.json`), JSON.stringify(pick.map(({ it }) => it.id)));
   const L = 'ABCD';
   console.log(`# Muestra humana · lote ${batch ?? 'todos'} · ${pick.length} de ${pool.length}\n\nMarca los que tengan errores y publica con --reject id1,id2. Si fallan más del ${MAX_ERROR_RATE * 100} %, no publiques el lote.\n`);
   for (const { it } of pick) {
@@ -55,7 +69,11 @@ if (cmd === 'batches') {
   const batch = arg('batch');
   if (!batch) throw new Error('falta --batch');
   const reject = new Set((arg('reject', '') ?? '').split(',').filter(Boolean));
-  const sampleSize = Number(arg('sampled', '20'));
+  const sampleFile = join(SAMPLES, `${batch}.json`);
+  if (!existsSync(sampleFile)) throw new Error(`no hay muestra del lote ${batch}: corre primero "sample --batch ${batch}"`);
+  const sampled: string[] = JSON.parse(readFileSync(sampleFile, 'utf8'));
+  for (const id of reject) if (!sampled.includes(id)) console.warn(`⚠ ${id} no estaba en la muestra; se rechaza igual`);
+  const sampleSize = sampled.length;
   if (reject.size / Math.max(1, sampleSize) > MAX_ERROR_RATE) {
     console.error(`✗ ${reject.size} de ${sampleSize} con errores (> ${MAX_ERROR_RATE * 100} %): el lote ${batch} no se publica.`);
     process.exit(1);
@@ -76,5 +94,5 @@ if (cmd === 'batches') {
   }
   console.log(`lote ${batch}: ${pub} publicados, ${rej} rechazados`);
 } else {
-  console.log('uso: publish.ts batches | sample --batch B --n 20 | publish --batch B [--reject a,b] [--sampled 20]');
+  console.log('uso: publish.ts batches | sample --batch B --n 20 | publish --batch B [--reject a,b]');
 }

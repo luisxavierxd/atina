@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano de una reserva natural, una estación meteorológica se ubica en el punto $Q(1, 1)$ y un sendero recto sigue la ecuación $y = 2x + 1$. Se colocará un letrero en un punto $P(x, y)$ del sendero ubicado en el primer cuadrante, a una distancia exacta de $5$ unidades de la estación $Q$. ¿Cuál es el valor de la coordenada $x$ del punto $P$?",
   "answer": "12/5",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "El perímetro de una cancha rectangular de un deportivo es de $46\\text{ m}$ y su largo mide $15\\text{ m}$. ¿Cuál es el área, en metros cuadrados, de la cancha?",
   "answer": "120",

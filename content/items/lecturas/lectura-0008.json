@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q4: nota: Las referencias de línea de las opciones no coinciden con el texto. La cita de C («Sabía que nadie en el cabildo…») está en las líneas 35–37, no en 38–40. La cita de D («calcó con estilógrafo…») está en las líneas 29–31, no en 32–34. La cita de B («Sin embargo, apenas Aurelio cruzaba…») está en las  | llm: q5: nota: El enunciado dice que el pliego entintado está en la línea 47, pero el texto llega solo hasta la línea 46. El pliego se menciona en la línea 43. Hay que corregir la re"
   },
   "passageId": "lectura-0008",
   "questions": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Desde un punto $A$ al nivel del suelo en una explanada plana, el ángulo de elevación hacia la cima de una torre de observación vertical es de $30^\\circ$. Al avanzar $24\\text{ m}$ en línea recta hacia la base de la torre hasta un punto $B$, el ángulo de elevación es de $60^\\circ$. ¿Cuál es la altura de la torre?",
   "options": [

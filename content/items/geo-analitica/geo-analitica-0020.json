@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano, los puntos $A(-1, 1)$, $B(2, 3)$ y $C$ son los vértices de un triángulo rectángulo con ángulo recto en $B$. Si el vértice $C$ pertenece a la recta $x - 2y = 8$, ¿cuál es el valor del área del triángulo $ABC$?",
   "answer": "39/4",

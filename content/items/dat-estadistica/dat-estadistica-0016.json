@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una encuesta aplicada a $25$ estudiantes de una secundaria en Querétaro registró cuántos libros leyeron durante las vacaciones de verano. Los resultados se muestran en la siguiente tabla:\n\n| Libros leídos | Número de estudiantes |\n|---|---|\n| $0$ | $2$ |\n| $1$ | $6$ |\n| $2$ | $4$ |\n| $3$ | $6$ |\n| $4$ | $7$ |\n\n¿Cuál es la mediana del número de libros leídos por estos estudiantes?",
   "options": [

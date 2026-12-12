@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una artesanía de obsidiana tiene forma de pirámide recta de base cuadrada. Si cada lado de la base mide $16\\text{ cm}$ y el área superficial total de la pirámide (la base más sus cuatro caras triangulares) es de $800\\text{ cm}^2$, ¿cuál es el volumen, en centímetros cúbicos, de la artesanía?",
   "answer": "1280",

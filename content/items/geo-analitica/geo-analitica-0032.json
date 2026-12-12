@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano de un parque en Puebla, una fuente está ubicada en $P(-2, 5)$ y un quiosco en $Q(6, 1)$. Si se instala una banca exactamente en el punto medio del segmento $PQ$, ¿cuál es la coordenada $x$ de la banca?",
   "options": [

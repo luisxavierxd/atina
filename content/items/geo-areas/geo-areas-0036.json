@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una plaza pública hay una fuente circular de $4\\text{ m}$ de radio rodeada exteriormente por una banqueta de $3\\text{ m}$ de ancho uniforme, de modo que ambos bordes forman círculos concéntricos. Si el área de la banqueta es de $k\\pi\\text{ m}^2$, ¿cuál es el valor de $k$?",
   "answer": "33",

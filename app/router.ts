@@ -20,8 +20,27 @@ export const go = (hash: string) => {
 
 let root: HTMLElement;
 let guard: ((r: Route) => string | null) | null = null;
+let leaveGuard: { hash: string; ask: () => boolean } | null = null;
+let restoring = false;
+
+/** Mientras esté activo, salir de la vista pide confirmación (p. ej. a media prueba). */
+export function setLeaveGuard(ask: (() => boolean) | null) {
+  leaveGuard = ask ? { hash: location.hash, ask } : null;
+}
 
 async function render() {
+  if (restoring) {
+    restoring = false;
+    return;
+  }
+  if (leaveGuard && location.hash !== leaveGuard.hash) {
+    if (!leaveGuard.ask()) {
+      restoring = true;
+      location.hash = leaveGuard.hash;
+      return;
+    }
+    leaveGuard = null;
+  }
   const r = current();
   const redirect = guard?.(r);
   if (redirect && redirect !== r.path) {

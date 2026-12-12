@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Los triángulos $\\triangle ABC$ y $\\triangle DEF$ son semejantes ($\\triangle ABC \\sim \\triangle DEF$). En el triángulo $\\triangle ABC$, el lado $AB$ mide $3\\text{ cm}$ y el lado $BC$ mide $5\\text{ cm}$. Si el lado correspondiente $DE$ mide $12\\text{ cm}$, ¿cuánto mide el lado $EF$?",
   "options": [

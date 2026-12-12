@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Sobre una avenida recta representada por el eje $x$ en un plano cartesiano, se quiere instalar una antena de telecomunicaciones en un punto $P(a, 0)$ que esté a la misma distancia de dos comunidades ubicadas en $A(-2, 5)$ y $B(4, 3)$. ¿Cuál debe ser el valor de $a$?",
   "options": [

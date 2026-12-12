@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una encuesta realizada a $10$ familias de una colonia en Oaxaca, se registró cuántas mascotas tiene cada una:\n\n| Número de mascotas | Cantidad de familias |\n|---|---|\n| $0$ | $1$ |\n| $1$ | $4$ |\n| $2$ | $2$ |\n| $3$ | $2$ |\n| $4$ | $1$ |\n\n¿Cuál es la mediana del número de mascotas por familia?",
   "options": [

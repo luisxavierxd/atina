@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano coordenado de un huerto en Michoacán, una tubería recta de riego pasa por los puntos $(-1, 2)$ y $(5, 5)$ y se prolonga en línea recta hasta cruzar una cerca ubicada sobre la recta vertical $x = 10$. ¿Cuál es el valor de la coordenada $y$ del punto donde la tubería cruza la cerca?",
   "answer": "15/2",

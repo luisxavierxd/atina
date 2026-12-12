@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q2: nota: Los datos suman 640 (310+190+140), así que son consistentes. El enunciado dice 'tema más frecuente' y la opción A (310) es claramente la mayor. Ningún problema. | llm: q4: nota: Las referencias de línea no coinciden con el texto numerado. La opción A cita las líneas 16–17, pero la frase está en las líneas 15–16. La opción B cita las líneas 22–24, pero la frase está en las líneas 20–22. La opción C cita las líneas 31–33, pero la frase está en las líneas 28–30. La opción D ci"
   },
   "passageId": "lectura-0006",
   "questions": [

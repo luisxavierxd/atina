@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un triángulo rectángulo, el ángulo agudo $\\alpha$ tiene un cateto opuesto de $3\\text{ cm}$, un cateto adyacente de $4\\text{ cm}$ y una hipotenusa de $5\\text{ cm}$. ¿Cuál es el valor de $\\text{sen}(\\alpha)$?",
   "options": [

@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q4: nota: Las referencias de línea no coinciden con el texto numerado. La cita de C está en las líneas 22–24, no en 24–26. La cita de B está en las líneas 16–17, no en 17–18. La cita de D está en las líneas 32–33, no en 35–36. La cita de A está en las líneas 1–2 y es correcta. La clave sigue siendo C, porque "
   },
   "passageId": "lectura-0016",
   "questions": [

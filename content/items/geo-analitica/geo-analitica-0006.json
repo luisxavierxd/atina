@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un tinaco contiene cierta cantidad inicial de agua y comienza a llenarse a ritmo constante. A los $2$ minutos tiene $140$ litros y a los $6$ minutos tiene $260$ litros. Si la cantidad de agua $y$ (en litros) en función del tiempo $x$ (en minutos) se modela mediante una recta, ¿qué expresión representa a $y$ en términos de $x$?",
   "options": [

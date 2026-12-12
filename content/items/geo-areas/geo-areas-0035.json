@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un bloque cúbico de cantera tiene un volumen de $64\\text{ cm}^3$. ¿Cuál es el área superficial total, en centímetros cuadrados, del bloque?",
   "answer": "96",

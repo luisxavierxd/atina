@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "A la misma hora del día, en el patio horizontal de una escuela, un estudiante de $1.6\\text{ m}$ de estatura proyecta una sombra de $2\\text{ m}$, mientras que el asta bandera vertical proyecta una sombra de $10\\text{ m}$. ¿Cuál es la altura del asta bandera, en metros?",
   "answer": "8",

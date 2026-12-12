@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un triángulo rectángulo $\\triangle ABC$, con ángulo recto en $B$, se cumple que $\\tan A = \\frac{3}{4}$ y la hipotenusa $AC$ mide $25\\text{ cm}$. Dentro del triángulo se inscribe un cuadrado $BDEF$ de modo que $D$ está sobre el lado $AB$, $F$ sobre el lado $BC$ y $E$ sobre la hipotenusa $AC$. ¿Cuál es la longitud del lado del cuadrado?",
   "options": [

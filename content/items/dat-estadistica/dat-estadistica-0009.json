@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un conjunto de $5$ números enteros positivos, la media es $15$, la mediana es $14$ y la única moda es $12$. ¿Cuál es el mayor valor posible del rango de este conjunto?",
   "options": [

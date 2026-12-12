@@ -1,7 +1,7 @@
 // Un reactivo por pantalla. Modo práctica: retroalimentación al responder. Modo examen: sin
 // retroalimentación, sólo registra la respuesta. Opciones como burbujas A–D, tachar, marcar,
 // pista y ver solución (que cuenta como fallo, D6).
-import { checkGrid } from '../../engine/grid';
+import { checkGrid, isValidGridEntry } from '../../engine/grid';
 import type { Question } from '../content';
 import { md, esc } from '../md';
 import { ICON, LETTERS, announce } from '../ui';
@@ -78,9 +78,10 @@ export function renderItem(container: HTMLElement, o: ItemViewOptions) {
           if (o.mode === 'practice' && selected === i && i !== mc.answer) cls.push('is-wrong');
         }
         const why = locked && o.mode === 'practice' && (i === mc.answer || i === selected) ? `<div class="opt__why">${md(mc.explanations[i])}</div>` : '';
+        const state = locked && o.mode === 'practice' ? (i === mc.answer ? ' (respuesta correcta)' : selected === i ? ' (tu respuesta, incorrecta)' : '') : selected === i ? ' (elegida)' : '';
         return `<li><div class="${cls.join(' ')}" data-i="${i}">
           <button type="button" class="opt__main" ${locked ? 'disabled' : ''} aria-pressed="${selected === i}">
-            <span class="opt__letter" aria-hidden="true">${LETTERS[i]}</span><span class="visually-hidden">Opción ${LETTERS[i]}${struck.has(i) ? ', tachada' : ''}: </span><span class="opt__text">${md(txt, { inline: true })}</span>
+            <span class="opt__letter" aria-hidden="true">${LETTERS[i]}</span><span class="visually-hidden">Opción ${LETTERS[i]}${struck.has(i) ? ', tachada' : ''}: </span><span class="opt__text">${md(txt, { inline: true })}</span><span class="visually-hidden">${state}</span>
           </button>
           ${locked ? '' : `<button type="button" class="opt__strike" data-strike="${i}" aria-label="${struck.has(i) ? 'Quitar tachado de' : 'Tachar'} opción ${LETTERS[i]}" aria-pressed="${struck.has(i)}">${ICON.strike}</button>`}
         </div>${why}</li>`;
@@ -88,6 +89,9 @@ export function renderItem(container: HTMLElement, o: ItemViewOptions) {
       .join('');
   };
 
+  const gridOk = () => !!grid && isValidGridEntry(grid.value()).ok;
+  /** Redibujar reemplaza los botones: devuelve el foco al equivalente para no perderlo. */
+  const refocus = (sel: string) => optsEl?.querySelector<HTMLElement>(sel)?.focus();
   const responseNow = () => (isGrid ? grid!.value() : selected === null ? '' : String(selected));
 
   const finish = (usedSolution: boolean) => {
@@ -128,8 +132,9 @@ export function renderItem(container: HTMLElement, o: ItemViewOptions) {
   };
 
   if (isGrid) {
-    grid = gridInput((v) => o.onChange?.(v), () => {
-      if (o.mode === 'practice' && grid!.value()) finish(false);
+    // Una entrada inválida (p. ej. “1/”) no cuenta como respuesta: no se registra ni se califica.
+    grid = gridInput((v, ok) => o.onChange?.(ok ? v : ''), () => {
+      if (o.mode === 'practice' && gridOk()) finish(false);
     }, o.initial ?? '');
     el.querySelector('.grid-slot')!.append(grid.el);
   } else drawOptions();
@@ -142,6 +147,7 @@ export function renderItem(container: HTMLElement, o: ItemViewOptions) {
       struck.has(i) ? struck.delete(i) : struck.add(i);
       if (selected === i) selected = null;
       drawOptions();
+      refocus(`[data-strike="${i}"]`);
       return;
     }
     const opt = t.closest<HTMLElement>('.opt');
@@ -150,6 +156,7 @@ export function renderItem(container: HTMLElement, o: ItemViewOptions) {
       selected = i;
       struck.delete(i);
       drawOptions();
+      refocus(`[data-i="${i}"] .opt__main`);
       o.onChange?.(String(i));
       const mc = q as { options: string[] };
       if (o.onCite) o.onCite(citedRefs(q.stem + ' ' + mc.options[i]));
@@ -187,11 +194,11 @@ export function renderItem(container: HTMLElement, o: ItemViewOptions) {
     el,
     /** Práctica: confirma la respuesta elegida. */
     submit: () => {
-      if (isGrid ? grid!.value() === '' : selected === null) return false;
+      if (isGrid ? !gridOk() : selected === null) return false;
       finish(false);
       return true;
     },
-    hasResponse: () => (isGrid ? grid!.value() !== '' : selected !== null),
+    hasResponse: () => (isGrid ? gridOk() : selected !== null),
     isLocked: () => locked,
     destroy: () => document.removeEventListener('keydown', onKey),
   };

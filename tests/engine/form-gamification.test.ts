@@ -104,3 +104,13 @@ describe('racha: comodín sin día previo no se gasta', () => {
     expect(streak(ev, at(2026, 12, 4, 20)).freezeAvailableThisWeek).toBe(true);
   });
 });
+
+describe('racha: comodín antes de practicar hoy', () => {
+  it('ayer sin práctica y hoy aún no: el comodín mantiene la racha visible', () => {
+    // practicó lun 30 nov y mar 1 dic; mié 2 nada; jue 3 por la mañana aún nada
+    const ev = [...day(at(2026, 11, 30)), ...day(at(2026, 12, 1))];
+    const s = streak(ev, at(2026, 12, 3, 9));
+    expect(s.current).toBe(2);
+    expect(s.freezesUsed).toEqual(['2026-12-02']);
+  });
+});

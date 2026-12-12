@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano, la recta $\\ell_1$ pasa por los puntos $A(0, 3)$ y $B(2, 0)$. Una segunda recta $\\ell_2$ es perpendicular a $\\ell_1$, pasa por $B(2, 0)$ y corta al eje $y$ en el punto $C$. ¿Cuál es el área del triángulo $ABC$?",
   "options": [

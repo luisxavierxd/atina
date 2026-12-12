@@ -6,7 +6,7 @@ import { replay } from '../../engine/student';
 import { estimateExam, type ScoreBand } from '../../engine/scoring';
 import type { AnswerEvent } from '../../engine/types';
 import type { Route } from '../router';
-import { go } from '../router';
+import { go, setLeaveGuard } from '../router';
 import { store } from '../store';
 import { renderItem, type ItemHandle } from '../components/item-view';
 import { readingLayout, type ReadingLayout } from '../components/passage';
@@ -211,6 +211,8 @@ function runExam(root: HTMLElement, r: Route) {
         correct += ok ? 1 : 0;
         ms += tms;
         items.push({ id: it.id, skill: it.skills[0].id, correct: ok, answered: resp !== undefined, ms: tms });
+        // Todas cuentan para el puntaje del simulacro (en blanco = incorrecta); a la bitácora sólo
+        // van las respondidas, para no bajar el nivel ni la racha por preguntas nunca vistas.
         answers.push({ kind: 'answer', t, itemId: it.id, itemVersion: it.version, skills: it.skills, b: it.b, correct: ok, usedSolution: false, hintUsed: false, ms: tms, mode: 'exam', sessionId });
       }
       parts.push({ sectionId: p.sectionId, band: { score: 0, lo: 0, hi: 0 }, questions: p.questions, correct, reduced: p.reduced, ms });
@@ -221,7 +223,9 @@ function runExam(root: HTMLElement, r: Route) {
     for (const p of parts) p.band = est.sections[p.sectionId];
     const subs = Object.fromEntries(form.flatMap((p) => c.profile.sections.find((s) => s.id === p.sectionId)!.subscores).map((s) => [s, est.subscores[s]]));
     const result: ExamResult = { parts, subscores: subs, total: form.length === c.profile.sections.length && scale === 1 ? est.total : undefined, items };
-    for (const a of answers) await store.record(a);
+    setLeaveGuard(null);
+    const answeredIds = new Set(items.filter((x) => x.answered).map((x) => x.id));
+    for (const a of answers) if (answeredIds.has(a.itemId)) await store.record(a);
     await store.record({ kind: 'session', t: Date.now(), sessionId, mode: 'exam', phase: 'end', result });
     go(`#/resultado?s=${sessionId}`);
   }
@@ -232,12 +236,18 @@ function runExam(root: HTMLElement, r: Route) {
   window.addEventListener('beforeunload', beforeUnload);
 
   if (form.every((p) => p.questions === 0)) stage.innerHTML = '<p class="notice">Todavía no hay reactivos publicados para armar un simulacro.</p>';
-  else intro();
+  else {
+    setLeaveGuard(() => finished || confirm('Si sales ahora, este simulacro se pierde. ¿Salir?'));
+    intro();
+  }
 
   return () => {
     clearInterval(tick);
     handle?.destroy();
     window.removeEventListener('beforeunload', beforeUnload);
+    setLeaveGuard(null);
+    // Salida confirmada a medias: cierra la sesión (sin resultado) para no dejarla huérfana.
+    if (!finished) void store.record({ kind: 'session', t: Date.now(), sessionId, mode: 'exam', phase: 'end' });
   };
 }
 

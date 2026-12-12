@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un triángulo $\\triangle ABC$, el punto $D$ se ubica sobre el lado $AB$ y el punto $E$ sobre el lado $AC$, de modo que $\\angle ADE = \\angle ACB$. Si $AD = 6\\text{ cm}$, $AE = 10\\text{ cm}$ y $EC = 5\\text{ cm}$, ¿cuál es la longitud del segmento $DB$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano, el punto $B$ es el reflejo del punto $A(-1, 6)$ respecto a la recta $2x - y - 1 = 0$, es decir, el segmento $AB$ es perpendicular a dicha recta y su punto medio pertenece a ella. ¿Cuál es la coordenada $x$ del punto $B$?",
   "options": [

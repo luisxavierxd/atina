@@ -49,8 +49,9 @@ const priorB = (id: string) => prev[id]?.b ?? authorB.get(id) ?? 0;
 
 const packets = readPackets(arg('in')!);
 // Sólo respuestas a la versión vigente del reactivo (si cambió el texto, su dificultad se reinicia).
+// Ver la solución es fallo para el modelo del alumno, pero no dice nada de la dificultad: se excluye.
 const responses: (Response & { s: string })[] = packets.flatMap((p) =>
-  p.r.filter((r) => version.get(r.i) === r.iv).map((r) => ({ itemId: r.i, theta: r.th, y: r.c as 0 | 1, s: p.s })),
+  p.r.filter((r) => version.get(r.i) === r.iv && r.sol === 0).map((r) => ({ itemId: r.i, theta: r.th, y: r.c as 0 | 1, s: p.s })),
 );
 
 const cal =

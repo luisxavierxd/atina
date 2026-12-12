@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: nota: El enunciado no da k; hay que deducirlo con el ángulo recto en B (k = 6). Es resoluble, pero conviene aclararlo."
   },
   "stem": "En el plano cartesiano, los puntos $A(1, 6)$, $B(4, 5)$ y $C(k, 11)$ son los vértices de un triángulo rectángulo con el ángulo recto en $B$. ¿Cuál es la distancia entre los puntos $A$ y $C$?",
   "options": [

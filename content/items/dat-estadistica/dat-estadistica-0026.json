@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un curso de física en Monterrey, la calificación final es el promedio de $5$ exámenes parciales (en escala de $0$ a $100$). Después de presentar los primeros $4$ exámenes, Sofía tiene un promedio de $76$. ¿Qué calificación necesita obtener en el quinto examen para que su promedio final sea exactamente $80$?",
   "options": [

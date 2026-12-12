@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un jardinero diseña un macetero en forma de triángulo con una base de $12\\text{ m}$ y una altura de $9\\text{ m}$. ¿Cuál es el área, en metros cuadrados, del macetero?",
   "answer": "54",

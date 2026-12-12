@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el patio de una preparatoria en Puebla, un poste vertical de $6\\text{ m}$ de altura proyecta una sombra de $8\\text{ m}$ sobre el piso horizontal. A la misma hora, un árbol cercano proyecta una sombra de $12\\text{ m}$. ¿Cuál es la altura del árbol?",
   "options": [

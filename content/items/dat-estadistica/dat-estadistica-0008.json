@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En una secundaria de Jalisco, tres grupos de tercer grado presentaron el mismo examen de matemáticas. La tabla muestra la cantidad de estudiantes y el promedio obtenido por cada grupo:\n\n| Grupo | Estudiantes | Promedio |\n| :---: | :---: | :---: |\n| A | $30$ | $70$ |\n| B | $10$ | $78$ |\n| C | $10$ | $92$ |\n\n¿Cuál es el promedio general considerando a todos los estudiantes de los tres grupos juntos?",
   "options": [

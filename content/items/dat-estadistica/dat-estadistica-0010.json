@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un entrenador registró las puntuaciones de un grupo de atletas en una prueba y obtuvo un promedio de $72$ puntos. Al revisar la lista, descubrió que la puntuación más alta, que era $92$, se había capturado por error como $68$, y además decidió excluir la puntuación más baja, que era $44$. Tras corregir el error y excluir ese dato, el nuevo promedio de los atletas restantes subió a $76$ puntos. ¿Cuántos atletas había originalmente en el grupo?",
   "options": [

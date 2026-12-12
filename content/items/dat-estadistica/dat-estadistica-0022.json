@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "La siguiente tabla muestra las temperaturas máximas registradas en Puebla durante cinco días:\n\n| Día | Temperatura máxima ($^\\circ\\text{C}$) |\n|---|---|\n| Lunes | $22$ |\n| Martes | $27$ |\n| Miércoles | $18$ |\n| Jueves | $29$ |\n| Viernes | $24$ |\n\n¿Cuál es el rango, en $^\\circ\\text{C}$, de las temperaturas registradas?",
   "options": [

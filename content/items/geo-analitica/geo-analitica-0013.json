@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano de un parque comunitario, donde cada unidad representa $1\\text{ metro}$, una fuente se ubica en el punto $(1, 2)$ y una banca en el punto $(7, 10)$. ¿Cuál es la distancia, en metros, entre la fuente y la banca?",
   "answer": "10",

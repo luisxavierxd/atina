@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Dos terrenos con forma triangular son semejantes. El terreno pequeño tiene un perímetro de $24\\text{ m}$ y un área de $18\\text{ m}^2$. Si el terreno grande tiene un perímetro de $40\\text{ m}$, ¿cuántos metros cuadrados mide el área del terreno grande?",
   "answer": "50",

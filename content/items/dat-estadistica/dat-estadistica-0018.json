@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Una gráfica de barras muestra la cantidad de goles por partido anotados por un equipo universitario durante un torneo; la siguiente tabla resume las alturas de las barras, pero falta la correspondiente a $1$ gol:\n\n| Goles por partido | Número de partidos |\n|---|---|\n| $0$ | $2$ |\n| $1$ | $k$ |\n| $2$ | $4$ |\n| $3$ | $4$ |\n| $4$ | $5$ |\n\nSi la media aritmética del torneo fue exactamente de $2$ goles por partido, ¿cuál es el valor de $k$?",
   "options": [

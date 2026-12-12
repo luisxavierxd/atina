@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano de un campus universitario, la biblioteca se ubica en $A(6, 5)$ y una plaza en $M(2, 1)$ marca exactamente el punto medio del segmento que une la biblioteca con el auditorio, ubicado en $B(x, y)$. ¿Cuál es el valor de $x + y$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En un triángulo rectángulo, para un ángulo agudo $\\theta$, el cateto opuesto mide $5\\text{ cm}$, el cateto adyacente mide $12\\text{ cm}$ y la hipotenusa mide $13\\text{ cm}$. ¿Cuál es el valor de $\\cos\\theta$?",
   "options": [

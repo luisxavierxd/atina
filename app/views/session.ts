@@ -40,11 +40,15 @@ export function sessionView(root: HTMLElement, r: Route) {
   const used = new Set<string>();
   const skillsSeen = new Set<string>();
   let answered = 0;
+  /** Pregunta mostrada y aún sin responder (para detectar abandono). */
   let current: { handle: ItemHandle; shownAt: number; qid: string } | null = null;
+  /** Último reactivo dibujado, respondido o no: se destruye siempre al salir de él. */
+  let activeHandle: ItemHandle | null = null;
   let layout: ReadingLayout | null = null;
   let ended = false;
   const challengeUnits = plan.challengeSkill ? pickChallengeSet(ctx(), plan.challengeSkill) : [];
   const challengeResults: boolean[] = [];
+  const challengeTotal = challengeUnits.reduce((a, u) => a + u.items.filter((it) => it.skills.some((s) => s.id === plan.challengeSkill)).length, 0);
 
   function ctx(): SelectContext {
     const d = store.derived;
@@ -63,10 +67,9 @@ export function sessionView(root: HTMLElement, r: Route) {
   const main = root.querySelector<HTMLButtonElement>('[data-main]')!;
   const progress = root.querySelector<HTMLElement>('[data-progress]')!;
   const clock = root.querySelector<HTMLElement>('[data-clock]')!;
-  const tick = setInterval(() => {
-    clock.textContent = fmtDuration(Date.now() - t0);
-    if (Date.now() - t0 > plan.maxMs && !current) end();
-  }, 1000);
+  // Al agotarse el tiempo no se corta a media unidad: nextUnit() deja de dar reactivos y la
+  // sesión cierra cuando el alumno termina la lectura o el reactivo en curso.
+  const tick = setInterval(() => (clock.textContent = fmtDuration(Date.now() - t0)), 1000);
   progress.textContent = plan.mode === 'challenge' ? `0 / ${challengeUnits.reduce((a, u) => a + u.items.length, 0)}` : '';
 
   void store.record({ kind: 'session', t: t0, sessionId, mode: plan.mode, phase: 'start' });
@@ -113,7 +116,7 @@ export function sessionView(root: HTMLElement, r: Route) {
     const q = c.questions.get(qid)!;
     const host = layout ? layout.qPane : stage;
     host.innerHTML = '';
-    current?.handle.destroy();
+    activeHandle?.destroy();
     const skill = unit.items[idx].skills[0].id;
     const sec = secOfSkill(skill);
     const head = document.createElement('div');
@@ -133,7 +136,7 @@ export function sessionView(root: HTMLElement, r: Route) {
       mode: noFeedback ? 'exam' : 'practice',
       marked: store.settings.marked.includes(qid),
       onCite: layout ? layout.cite : undefined,
-      onChange: () => (main.disabled = false),
+      onChange: (v) => (main.disabled = v === ''),
       onMark: (m) => void store.updateSettings({ marked: m ? [...store.settings.marked, qid] : store.settings.marked.filter((x) => x !== qid) }),
       onAnswer: async (res) => {
         current = null;
@@ -150,6 +153,7 @@ export function sessionView(root: HTMLElement, r: Route) {
       },
     });
     current = { handle, shownAt: Date.now(), qid };
+    activeHandle = handle;
     main.disabled = !handle.hasResponse();
     if (noFeedback) {
       // Sin retroalimentación: “Siguiente” registra la respuesta; “No lo sé” cuenta como fallo.
@@ -191,7 +195,8 @@ export function sessionView(root: HTMLElement, r: Route) {
     if (plan.challengeSkill) {
       const correct = challengeResults.filter(Boolean).length;
       const total = challengeResults.length;
-      if (total) await store.record({ kind: 'challenge', t: Date.now(), skill: plan.challengeSkill, passed: total >= 5 && correct / total >= 0.8, score: correct });
+      // Terminar antes de responder todo el reto no cuenta como intento (no revoca nada).
+      if (total >= challengeTotal && total > 0) await store.record({ kind: 'challenge', t: Date.now(), skill: plan.challengeSkill, passed: total >= 5 && correct / total >= 0.8, score: correct });
     }
     await store.record({ kind: 'session', t: Date.now(), sessionId, mode: plan.mode, phase: 'end' });
     go(`#/resumen?s=${sessionId}`);
@@ -217,7 +222,7 @@ export function sessionView(root: HTMLElement, r: Route) {
   return () => {
     clearInterval(tick);
     document.removeEventListener('keydown', onKey);
-    current?.handle.destroy();
+    activeHandle?.destroy();
     if (ended) return;
     // Salir a media sesión: registra el abandono y cierra la sesión.
     ended = true;

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En sus primeros tres exámenes parciales de Física, Sofía obtuvo $76$, $82$ y $88$ puntos. ¿Qué calificación necesita en el cuarto examen para que su promedio de los cuatro exámenes sea exactamente $85$ puntos?",
   "options": [

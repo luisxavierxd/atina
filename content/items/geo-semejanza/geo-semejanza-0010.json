@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Desde un punto $A$ en un malecón horizontal, el ángulo de elevación hacia la cima de un faro vertical es de $30^\\circ$. Al avanzar $12\\text{ m}$ en línea recta hacia la base del faro hasta un punto $B$, el ángulo de elevación aumenta a $45^\\circ$. ¿Cuál es la altura del faro?",
   "options": [

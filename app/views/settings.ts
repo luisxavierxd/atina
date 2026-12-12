@@ -64,7 +64,8 @@ export function settingsView(root: HTMLElement) {
     void store.updateSettings({ weeklyGoal: Number.isFinite(n) && n > 0 ? n : null });
   };
   root.querySelector<HTMLInputElement>('#tel')!.onchange = (e) => store.updateSettings({ telemetry: (e.target as HTMLInputElement).checked });
-  root.addEventListener('click', async (e) => {
+  // Asignación (no addEventListener): #app vive toda la app y cada re-render sumaría otro listener.
+  root.onclick = async (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button');
     if (!b) return;
     if (b.dataset.theme) {
@@ -90,7 +91,7 @@ export function settingsView(root: HTMLElement) {
       location.hash = '#/';
       location.reload();
     }
-  });
+  };
   root.querySelector<HTMLInputElement>('[data-import]')!.onchange = async (e) => {
     const f = (e.target as HTMLInputElement).files?.[0];
     if (!f) return;

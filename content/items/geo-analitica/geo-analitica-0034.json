@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano de un ejido en Michoacán, donde cada unidad representa $1$ km, un pozo de agua está en $(-2, 1)$ y un almacén en $(7, 13)$. ¿Cuál es la distancia en línea recta, en kilómetros, entre el pozo y el almacén?",
   "options": [

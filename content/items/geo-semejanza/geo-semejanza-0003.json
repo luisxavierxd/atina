@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "A cierta hora de la tarde, una persona de $1.8\\text{ m}$ de estatura proyecta una sombra de $2.7\\text{ m}$ sobre una banqueta plana. En ese mismo instante, un poste de alumbrado público cercano proyecta una sombra de $9\\text{ m}$. ¿Cuál es la altura del poste?",
   "options": [

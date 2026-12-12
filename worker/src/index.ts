@@ -41,7 +41,7 @@ export async function handle(req: Request, env: Env): Promise<Response> {
   const len = Number(req.headers.get('content-length') ?? 0);
   if (len > MAX_BODY_BYTES) return json(413, { error: 'too_large' }, h);
   const text = await req.text();
-  if (text.length > MAX_BODY_BYTES) return json(413, { error: 'too_large' }, h);
+  if (new TextEncoder().encode(text).length > MAX_BODY_BYTES) return json(413, { error: 'too_large' }, h);
 
   let data: unknown;
   try {

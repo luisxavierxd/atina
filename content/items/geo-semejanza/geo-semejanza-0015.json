@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el triángulo $\\triangle ABC$, se traza un segmento $DE$ paralelo al lado $BC$, con $D$ sobre $AB$ y $E$ sobre $AC$. Si $AD = 6\\text{ cm}$, $DB = 3\\text{ cm}$ y $BC = 12\\text{ cm}$, ¿cuál es la longitud del segmento $DE$?",
   "options": [

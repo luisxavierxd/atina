@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "En el plano cartesiano de un parque, una fuente se ubica en el punto $(-2, 1)$ y un quiosco en el punto $(1, 5)$, donde cada unidad representa $1$ metro. ¿Cuál es la distancia, en metros, entre la fuente y el quiosco?",
   "options": [

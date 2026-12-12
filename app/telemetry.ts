@@ -12,13 +12,9 @@ export function telemetryEnabled() {
   return !!ENDPOINT && store.settings?.telemetry === true;
 }
 
-let lastLen = 0;
-store.subscribe(() => {
-  const evs = store.events;
-  if (evs.length === lastLen) return;
-  const newOnes = evs.slice(lastLen);
-  lastLen = evs.length;
-  for (const ev of newOnes) if (ev.kind === 'session' && ev.phase === 'end') void enqueue(ev.sessionId);
+// Sólo sesiones que terminan en esta visita: importar un respaldo nunca sube sesiones viejas.
+store.onRecord((ev) => {
+  if (ev.kind === 'session' && ev.phase === 'end') void enqueue(ev.sessionId);
 });
 
 async function enqueue(sessionId: string) {
@@ -32,7 +28,6 @@ async function enqueue(sessionId: string) {
 }
 
 export async function flushOutbox() {
-  lastLen = store.events.length;
   if (!telemetryEnabled()) {
     // Si el alumno la desactivó, se descarta lo pendiente.
     if (store.settings && !store.settings.telemetry) await db.outbox.clear();

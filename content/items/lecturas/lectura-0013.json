@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q4: nota: Las referencias de línea de las opciones no coinciden con la numeración del texto. La cita de doña Remedios está en las líneas 26–27, no en 28–29. La descripción de don Anselmo está en las líneas 29–30, no en 32–33. La cita de la opción D está en las líneas 32–34, no en 35–38. Además, el texto solo  | llm: q5: nota: El enunciado dice «línea 48», pero el texto termina en la línea 45. El contraste espejo/marco está en las líneas 43–45."
   },
   "passageId": "lectura-0013",
   "questions": [

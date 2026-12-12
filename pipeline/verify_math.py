@@ -37,6 +37,10 @@ def safe_parse(expr: str):
     for name in re.findall(r"[A-Za-z_]+", expr):
         if name not in ALLOWED_NAMES:
             raise ValueError(f"nombre no permitido {name!r} en {expr!r}")
+    # Evita que una expresión enorme (10^10^10, factorial(10^9)) cuelgue la verificación.
+    if len(expr) > 200 or re.search(r"(\^|\*\*)\s*\(?\s*\d{4,}", expr) or len(re.findall(r"\^|\*\*", expr)) > 4 \
+            or re.search(r"(\^|\*\*)[^+\-*/(),]*(\^|\*\*)", expr) or re.search(r"factorial\(\s*\d{3,}", expr):
+        raise ValueError(f"expresión demasiado grande para verificar: {expr!r}")
     return parse_expr(expr.replace("^", "**"), local_dict=LOCALS, transformations=TRANSFORMS, evaluate=True)
 
 
@@ -119,27 +123,37 @@ def verify(item: dict) -> list[str]:
                         problems.append(f"accept {alt} no es equivalente")
                 elif not ok2:
                     problems.append(f"accept {alt}: {why2}")
-        if key.is_number and key <= 0:
-            problems.append("la rejilla no admite respuestas ≤ 0")
+        try:
+            if key.is_number and key <= 0:
+                problems.append("la rejilla no admite respuestas ≤ 0")
+        except TypeError:
+            problems.append("check.answer no es un número comparable")
     return problems
 
 
 # Escapes JSON mal hechos por el generador: "\frac" escrito con una sola barra deja un
 # salto de página (\x0c) + "rac"; igual \t(imes), \b(eta), \r(ight), \n(eq). Se reparan de
 # forma determinista sólo cuando la letra siguiente forma un comando de LaTeX conocido.
-CONTROL_FIX = {"\x0c": "\\f", "\x08": "\\b", "\r": "\\r"}
+CONTROL_FIX = {"\x0c": "\\f", "\x08": "\\b"}
 LATEX_AFTER_TAB = re.compile("\t(?=(imes|ext|extbf|an|heta|riangle|o|op|ilde|frac)\\b|imes|ext|heta|riangle)")
 LATEX_AFTER_NL = re.compile("\n(?=(eq|abla|ot|u|leq|geq|mid|parallel|subset|ewline)\\b)")
+LATEX_AFTER_CR = re.compile("\r(?!\n)(?=ight|ho|angle|ceil|floor)")
+MATH = re.compile(r"\$[^$]*\$")
+
+
+def _fix_math(m):
+    s = LATEX_AFTER_TAB.sub(lambda _: "\\t", m.group(0))
+    s = LATEX_AFTER_NL.sub(lambda _: "\\n", s)
+    return LATEX_AFTER_CR.sub(lambda _: "\\r", s)
 
 
 def repair(value):
     if isinstance(value, str):
+        # \f y \b nunca son legítimos; \t, \n y \r sólo se reparan dentro de fórmulas ($…$),
+        # porque fuera de ellas un salto de línea (o "u otro") es texto normal.
         for bad, good in CONTROL_FIX.items():
             value = value.replace(bad, good)
-        value = LATEX_AFTER_TAB.sub(lambda m: "\\t", value)
-        if "$" in value:
-            value = LATEX_AFTER_NL.sub(lambda m: "\\n", value)
-        return value
+        return MATH.sub(_fix_math, value)
     if isinstance(value, list):
         return [repair(v) for v in value]
     if isinstance(value, dict):

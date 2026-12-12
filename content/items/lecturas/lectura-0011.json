@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q1: nota: Ninguno relevante. En el texto, 'intervenido' (línea 10) se refiere a un libro con anotaciones de lectores. Además, el enunciado cita la línea 11, pero la palabra aparece en la línea 10. | llm: q2: nota: La metáfora 'puente silencioso' está en la línea 28, no en la 31 como dice el enunciado. La clave es clara. | llm: q3: nota: Ninguno. Mateo dice que un ejemplar leído y anotado por la comunidad se vuelve irrepetible. | llm: q4: nota: Las referencias de línea no coinciden con el te"
   },
   "passageId": "lectura-0011",
   "questions": [

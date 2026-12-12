@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q3: nota: La referencia dice «línea 40», pero el informe de Miravalle se menciona en las líneas 35-39. La línea 40 corresponde a «palimpsesto». | llm: q4: nota: El enunciado termina en «sin», lo que es válido gramaticalmente. Los distractores B, C y D son claramente falsos, pero B contradice de forma directa el texto, que menciona maquetas y recorridos virtuales. | llm: q5: nota: Los rangos de líneas citados no coinciden con la numeración del texto. La opción A cita el pasaje de las líneas "
   },
   "passageId": "lectura-0012",
   "questions": [

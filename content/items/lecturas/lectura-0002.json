@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q4: nota: Las referencias de línea de las opciones no coinciden con el texto. El fragmento de la opción B está en las líneas 20–21, no en 22–23. El de la opción C está en las líneas 23–24, no en 24–26. El de la opción D está en las líneas 25–26, no en 27–28. La opción A (líneas 5–6) sí es correcta. La clave C | llm: q5: nota: Menor: en el texto el margen es el 'ancho margen izquierdo', y el enunciado lo cita como 'margen izquierdo'. Es coherente."
   },
   "passageId": "lectura-0002",
   "questions": [

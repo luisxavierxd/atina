@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-nchl"
+    "batch": "2026-12-12-nchl",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q1: nota: La palabra «acusan» está en la línea 12, no en la 13 como dice el enunciado. | llm: q4: nota: Las referencias de línea de las opciones no coinciden con la lectura: la cita de C está en las líneas 32–34 (no 35–36), la de B en 29–31 (no 32–34), la de A en 23–24 (no 25–26) y la de D en 34–35 (no 37–38). Además, la pregunta depende de la anterior (q3). | llm: q5: nota: La solicitud de exenciones fiscales está en las líneas 39–40, no en la 43 como indica el enunciado."
   },
   "passageId": "lectura-0001",
   "questions": [

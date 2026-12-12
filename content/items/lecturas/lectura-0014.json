@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "llm: q2: nota: La palabra «recelo» aparece en la línea 14 del texto, no en la 16 como dice el enunciado. La línea 16 contiene «apagara su oficio». | llm: q3: nota: El enunciado es largo y poco claro. La opción A es la única respaldada por el texto: los relatos cambiaban de boca en boca (líneas 5-6) y los bandos impresos evitaron discusiones sobre fechas y medidas (líneas 30-31). B, C y D son claramente falsas o contradicen el texto. | llm: q4: nota: Los números de línea de las opciones no coinci"
   },
   "passageId": "lectura-0014",
   "questions": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Durante seis días, un estudiante en Guadalajara anotó los minutos que tardó en llegar a la escuela en camión: $30, 20, 36, 18, 26, 20$. ¿Cuál es la media aritmética, en minutos, de estos tiempos?",
   "options": [

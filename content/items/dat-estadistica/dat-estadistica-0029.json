@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-eti2"
+    "batch": "2026-12-12-eti2",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "stem": "Un taller mecánico en Morelia registró la cantidad de servicios realizados durante $6$ semanas y ordenó los datos de menor a mayor: $7, 10, x, 16, 21, y$. Si la mediana de los seis datos es $14$ y su media aritmética es $16$, ¿cuál es el rango de estos datos?",
   "options": [

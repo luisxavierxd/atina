@@ -9,10 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "passageId": "lectura-0010",
   "questions": [
@@ -147,5 +148,10 @@
       "solution": "A lo largo del relato, y de forma explícita en el párrafo final, el narrador comprende que conservar el pasado no significa dejarlo como si nadie lo hubiera tocado, sino mantener legibles sus huellas para las generaciones futuras.",
       "hint": "Relee la reflexión final del narrador en el último párrafo y relaciónala con el episodio de las notas al margen."
     }
+  ],
+  "flags": [
+    "llm: q3: ambiguo según el revisor",
+    "llm: q3: nota: La inferencia sobre lo que Elena sabía al llegar se apoya en la escena final, no en su comportamiento inicial. Que quisiera borrar las notas es compatible con A, pero un lector podría considerar que D, o la falta de información, también es defendible. A es la mejor opción, aunque el reactivo es débi",
+    "llm: q4: nota: Las referencias de línea son incorrectas. El fragmento de la opción C («hojeara… eliminar las notas») está en las líneas 36–38, no en 39–41. El de la opción D («Nadie en su familia había advertido…») está en las líneas 42–43, no en 45–46. La opción D cita además con comillas un texto que no es liter"
   ]
 }

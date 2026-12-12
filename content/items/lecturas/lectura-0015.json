@@ -9,10 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "draft",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-bt6z"
+    "batch": "2026-12-12-bt6z",
+    "reviewer": "claude-sonnet-5-5-medium"
   },
   "passageId": "lectura-0015",
   "questions": [
@@ -147,5 +148,11 @@
       "solution": "El relato gira en torno al rescate del archivo de don Mateo y concluye mostrando que los documentos antiguos orientaron la reconstrucción del pueblo, confirmando que la historia es «una guía viva para su comunidad».",
       "hint": "Considera el desenlace del relato y la reflexión final de Sofía al ver a los vecinos consultar el antiguo mapa."
     }
+  ],
+  "flags": [
+    "llm: q1: nota: Ninguno relevante; 'celoso' aquí significa 'con esmero'. 'Envidiosa' es el otro sentido de la palabra, que no encaja con el contexto.",
+    "llm: q2: nota: La personificación ('la humedad ya trepaba en silencio por los viejos muros') está en la línea 15, no en la 16. La 16 es el diálogo de Sofía. Además, el enunciado no cita el fragmento y deja ver el recurso con una referencia errónea.",
+    "llm: q4: ambiguo según el revisor",
+    "llm: q4: nota: Los números de línea de las opciones C y D no coinciden con el texto: la cita de C está en las líneas 21–22 (no 23–24) y la de D en las 31–33 (no 35–37). La opción C tiene comillas dobles duplicadas al inicio y al final. D también es defendible como evidencia de la utilidad práctica, aunque C es más"
   ]
 }
