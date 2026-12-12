@@ -16,7 +16,8 @@ if (c.errors.length) {
 }
 
 const statuses = new Set(includeReview ? ['published', 'review'] : ['published']);
-const items = c.items.filter((it) => statuses.has(it.status));
+for (const [id, errs] of c.renderErrors) console.warn(`⚠ ${id} excluido (en revisión): ${errs[0]}`);
+const items = c.items.filter((it) => statuses.has(it.status) && !c.renderErrors.has(it.id));
 const usedPassages = new Set(items.flatMap((it) => (it.type === 'passage-set' ? [it.passageId] : [])));
 const usedSegments = new Set(items.flatMap((it) => (it.type === 'segment-set' ? [it.segmentId] : [])));
 

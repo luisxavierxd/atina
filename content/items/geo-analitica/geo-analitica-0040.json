@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, la recta $\\ell_1$ pasa por los puntos $A(0, 3)$ y $B(2, 0)$. Una segunda recta $\\ell_2$ es perpendicular a $\\ell_1$, pasa por $B(2, 0)$ y corta al eje $y$ en el punto $C$. ¿Cuál es el área del triángulo $ABC$?",
+  "options": [
+    "$\\frac{5}{3}$",
+    "$\\frac{13}{3}$",
+    "$6$",
+    "$\\frac{26}{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de olvidar cambiar el signo de la pendiente perpendicular ($m_2 = -\\frac{2}{3}$), obteniendo $C\\left(0, \\frac{4}{3}\\right)$ y base $3 - \\frac{4}{3} = \\frac{5}{3}$, o de restar $3 - \\frac{4}{3}$ al ignorar el signo negativo de la ordenada de $C$.",
+    "Correcta: la recta $\\ell_2$ tiene pendiente $\\frac{2}{3}$ y ecuación $y = \\frac{2}{3}x - \\frac{4}{3}$, por lo que $C\\left(0, -\\frac{4}{3}\\right)$; la base $AC$ sobre el eje $y$ mide $3 - \\left(-\\frac{4}{3}\\right) = \\frac{13}{3}$, la altura desde $B$ mide $2$, y el área es $\\frac{1}{2}\\left(\\frac{13}{3}\\right)(2) = \\frac{13}{3}$.",
+    "Resulta de cambiar el signo de la pendiente de $\\ell_1$ sin invertir la fracción ($m_2 = \\frac{3}{2}$), lo que da $C(0, -3)$, base $AC = 6$ y área $\\frac{6 \\times 2}{2} = 6$.",
+    "Resulta de hallar correctamente la base $\\frac{13}{3}$ y la altura $2$, pero olvidar dividir entre $2$ en la fórmula del área del triángulo."
+  ],
+  "solution": "1. Calculamos la pendiente de $\\ell_1$ con $A(0, 3)$ y $B(2, 0)$:\n\n$$m_1 = \\frac{0 - 3}{2 - 0} = -\\frac{3}{2}$$\n\n2. Como $\\ell_2$ es perpendicular a $\\ell_1$, su pendiente es:\n\n$$m_2 = \\frac{2}{3}$$\n\n3. Hallamos la ecuación de $\\ell_2$ que pasa por $B(2, 0)$:\n\n$$y - 0 = \\frac{2}{3}(x - 2) \\implies y = \\frac{2}{3}x - \\frac{4}{3}$$\n\n4. El punto $C$ es la intersección con el eje $y$ ($x = 0$), por lo que $C\\left(0, -\\frac{4}{3}\\right)$.\n\n5. Los vértices $A(0, 3)$ y $C\\left(0, -\\frac{4}{3}\\right)$ están sobre el eje $y$, así que podemos tomar $AC$ como base del triángulo:\n\n$$\\text{base} = 3 - \\left(-\\frac{4}{3}\\right) = \\frac{9}{3} + \\frac{4}{3} = \\frac{13}{3}$$\n\nLa altura correspondiente es la distancia horizontal de $B(2, 0)$ al eje $y$, que es $2$. Por lo tanto:\n\n$$\\text{Área} = \\frac{1}{2} \\cdot \\frac{13}{3} \\cdot 2 = \\frac{13}{3}$$",
+  "hint": "Encuentra primero las coordenadas del punto $C$ usando la pendiente perpendicular a $AB$. Luego observa que $A$ y $C$ están sobre el eje $y$, lo que facilita calcular la base y la altura del triángulo.",
+  "check": {
+    "answer": "Rational(13,3)",
+    "options": [
+      "Rational(5,3)",
+      "Rational(13,3)",
+      "6",
+      "Rational(26,3)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0040",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un silo agrícola está formado por un cilindro circular recto coronado en su parte superior por una semiesfera del mismo radio $r$ (sin pared entre el cilindro y la semiesfera) y apoyado sobre una base circular plana. Si la altura de la parte cilíndrica es el doble del radio ($h = 2r$), el área superficial exterior total del silo (incluyendo la base plana) es de $252\\pi\\text{ m}^2$ y su volumen total es de $k\\pi\\text{ m}^3$, ¿cuál es el valor de $k$?",
+  "answer": "576",
+  "accept": [],
+  "solution": "El área superficial exterior total del silo se compone de tres partes:\n- Base circular plana: $\\pi r^2$\n- Área lateral del cilindro: $2\\pi r h = 2\\pi r(2r) = 4\\pi r^2$\n- Superficie curva de la semiesfera: $\\frac{1}{2}(4\\pi r^2) = 2\\pi r^2$\n\nSumando las tres áreas e igualando a $252\\pi$:\n\n$$\\pi r^2 + 4\\pi r^2 + 2\\pi r^2 = 252\\pi \\implies 7\\pi r^2 = 252\\pi$$\n\nDividimos entre $7\\pi$:\n\n$$r^2 = \\frac{252}{7} = 36 \\implies r = 6\\text{ m}$$\n\nEntonces la altura de la parte cilíndrica es $h = 2(6) = 12\\text{ m}$. Ahora calculamos el volumen total sumando el volumen del cilindro y el de la semiesfera:\n\n$$V_{\\text{cil}} = \\pi r^2 h = \\pi (6^2)(12) = 36 \\times 12\\pi = 432\\pi\\text{ m}^3$$\n\n$$V_{\\text{semi}} = \\frac{1}{2} \\left(\\frac{4}{3}\\pi r^3\\right) = \\frac{2}{3}\\pi (6^3) = \\frac{2}{3}\\pi (216) = 144\\pi\\text{ m}^3$$\n\n$$V_{\\text{total}} = 432\\pi + 144\\pi = 576\\pi\\text{ m}^3$$\n\nPor lo tanto, el valor de $k$ es $576$.",
+  "hint": "Expresa en función de $r$ la suma de las tres superficies exteriores (base, pared lateral del cilindro y semiesfera) para hallar el radio antes de calcular el volumen.",
+  "check": {
+    "answer": "576"
+  }
+}

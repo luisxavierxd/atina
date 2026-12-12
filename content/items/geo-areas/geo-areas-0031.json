@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0031",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una escuela primaria de Oaxaca se va a pintar un mural con forma de cuadrado cuyo lado mide $7\\text{ m}$. ¿Cuál es el perímetro, en metros, del mural?",
+  "answer": "28",
+  "accept": [],
+  "solution": "El perímetro $P$ de un cuadrado se obtiene multiplicando la longitud de su lado $L$ por $4$:\n\n$$P = 4L = 4(7) = 28\\text{ m}$$\n\nPor lo tanto, el perímetro del mural es $28$.",
+  "hint": "Un cuadrado tiene cuatro lados de igual longitud; suma las medidas de todos sus lados.",
+  "check": {
+    "answer": "28"
+  }
+}

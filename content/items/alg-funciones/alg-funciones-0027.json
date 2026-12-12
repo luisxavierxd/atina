@@ -1,0 +1,31 @@
+{
+  "id": "alg-funciones-0027",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El chorro de agua de una fuente en un parque describe una parábola cuya altura en metros está dada por $h(x) = -\\frac{1}{2}x^2 + 3x + 2$, donde $x$ es la distancia horizontal en metros desde la boquilla. ¿Cuál es la altura máxima, en metros, que alcanza el chorro de agua?",
+  "answer": "13/2",
+  "accept": [
+    "6.5",
+    "6.50",
+    "26/4",
+    "39/6",
+    "52/8"
+  ],
+  "solution": "La función $h(x) = -\\frac{1}{2}x^2 + 3x + 2$ es cuadrática con $a = -\\frac{1}{2}$, $b = 3$ y $c = 2$. Como $a < 0$, la parábola abre hacia abajo y su altura máxima ocurre en el vértice.\n\n1. Hallamos la coordenada $x$ del vértice:\n\n$$x_v = -\\frac{b}{2a} = -\\frac{3}{2\\left(-\\frac{1}{2}\\right)} = -\\frac{3}{-1} = 3$$\n\n2. Evaluamos la función en $x = 3$ para obtener la altura máxima:\n\n$$h(3) = -\\frac{1}{2}(3)^2 + 3(3) + 2 = -\\frac{9}{2} + 9 + 2 = -\\frac{9}{2} + \\frac{22}{2} = \\frac{13}{2}$$\n\nPor lo tanto, la altura máxima es $\\frac{13}{2}$ metros (o $6.5$ metros).",
+  "hint": "Encuentra primero la coordenada $x$ del vértice de la parábola con $x_v = -\\frac{b}{2a}$ y después evalúa $h(x_v)$.",
+  "check": {
+    "answer": "Rational(13,2)"
+  }
+}

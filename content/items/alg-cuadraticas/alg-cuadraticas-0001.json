@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $x^2 - 16 = 0$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este error ocurre al aplicar la raíz cuadrada dos veces ($\\sqrt{\\sqrt{16}} = 2$) o dividir la solución correcta entre $2$.",
+    "Correcta. Al despejar $x^2 = 16$ y extraer la raíz cuadrada positiva se obtiene $x = \\sqrt{16} = 4$.",
+    "Este error surge al dividir $16$ entre $2$ en lugar de calcular su raíz cuadrada.",
+    "Este error aparece al pasar el $16$ sumando al lado derecho sin extraer la raíz cuadrada para despejar $x$."
+  ],
+  "solution": "Sumamos $16$ a ambos lados de la ecuación:\n\n$$x^2 = 16$$\n\nExtraemos la raíz cuadrada en ambos lados:\n\n$$x = \\pm\\sqrt{16} = \\pm 4$$\n\nComo se solicita la solución positiva, la respuesta es $4$.",
+  "hint": "Despeja $x^2$ sumando $16$ en ambos lados y luego calcula la raíz cuadrada positiva.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ]
+  }
+}

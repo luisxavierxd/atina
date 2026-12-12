@@ -1,0 +1,28 @@
+{
+  "id": "geo-analitica-0018",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, la recta $L$ es perpendicular al segmento que une los puntos $A(-1, 3)$ y $B(5, 7)$, y pasa por el punto medio de dicho segmento. ¿Cuál es el valor de la coordenada $x$ del punto donde la recta $L$ cruza el eje $x$?",
+  "answer": "16/3",
+  "accept": [
+    "32/6",
+    "48/9"
+  ],
+  "solution": "Primero hallamos el punto medio $M$ del segmento $AB$:\n\n$$M = \\left(\\frac{-1 + 5}{2}, \\frac{3 + 7}{2}\\right) = (2, 5)$$\n\nCalculamos la pendiente del segmento $AB$:\n\n$$m_{AB} = \\frac{7 - 3}{5 - (-1)} = \\frac{4}{6} = \\frac{2}{3}$$\n\nComo $L$ es perpendicular a $AB$, su pendiente es el recíproco negativo:\n\n$$m_L = -\\frac{3}{2}$$\n\nEscribimos la ecuación de $L$ que pasa por $M(2, 5)$:\n\n$$y - 5 = -\\frac{3}{2}(x - 2) \\Rightarrow y = -\\frac{3}{2}x + 8$$\n\nPara hallar el cruce con el eje $x$, sustituimos $y = 0$:\n\n$$0 = -\\frac{3}{2}x + 8 \\Rightarrow \\frac{3}{2}x = 8 \\Rightarrow x = \\frac{16}{3}$$\n\nPor lo tanto, la coordenada $x$ buscada es $\\frac{16}{3}$.",
+  "hint": "Encuentra primero el punto medio y la pendiente de $AB$; después usa la condición de perpendicularidad ($m_1 \\cdot m_2 = -1$) para obtener la ecuación de $L$.",
+  "check": {
+    "answer": "Rational(16,3)"
+  }
+}

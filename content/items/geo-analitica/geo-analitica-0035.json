@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El punto $M(3, -1)$ es el punto medio del segmento que une a $A(-1, 5)$ con $B(x, y)$. ¿Cuál es el valor de $y$?",
+  "options": [
+    "$-7$",
+    "$-3$",
+    "$2$",
+    "$7$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: como $\\frac{5 + y}{2} = -1$, se tiene $5 + y = -2$, de modo que $y = -7$.",
+    "Resulta de restar las ordenadas conocidas y dividir entre $2$: $\\frac{-1 - 5}{2} = -3$.",
+    "Resulta de aplicar la fórmula del punto medio a las ordenadas $5$ y $-1$ ($\\frac{5 + (-1)}{2} = 2$) como si $M$ fuera un extremo.",
+    "Resulta de hallar la coordenada $x$ del punto $B$ ($\\frac{-1 + x}{2} = 3 \\implies x = 7$) en lugar de la coordenada $y$."
+  ],
+  "solution": "La ordenada del punto medio cumple:\n\n$$y_M = \\frac{y_A + y_B}{2}$$\n\nSustituimos $y_M = -1$, $y_A = 5$ y $y_B = y$:\n\n$$-1 = \\frac{5 + y}{2}$$\n\nMultiplicamos ambos lados por $2$:\n\n$$-2 = 5 + y$$\n$$y = -2 - 5 = -7$$\n\nEl valor de $y$ es $-7$.",
+  "hint": "Plantea la ecuación del punto medio para la coordenada $y$ igualándola a $-1$, y despeja la incógnita.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "-3",
+      "2",
+      "7"
+    ]
+  }
+}

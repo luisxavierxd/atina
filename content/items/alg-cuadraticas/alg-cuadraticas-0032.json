@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $(x - 5)(x + 2) = 0$, ¿cuál es el mayor valor posible de $x$?",
+  "options": [
+    "$-5$",
+    "$-2$",
+    "$2$",
+    "$5$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error de signo al despejar $x - 5 = 0$: se conserva el signo que aparece dentro del paréntesis.",
+    "Es una solución válida de la ecuación ($x + 2 = 0$), pero es menor que $5$.",
+    "Error de signo al despejar $x + 2 = 0$ como $x = 2$ en lugar de $x = -2$.",
+    "Correcta: al igualar cada factor a cero se obtiene $x = 5$ y $x = -2$; el mayor de ambos es $5$."
+  ],
+  "solution": "Por la propiedad del producto cero, al menos uno de los factores debe valer $0$:\n\n1. $x - 5 = 0 \\implies x = 5$\n2. $x + 2 = 0 \\implies x = -2$\n\nComparando las dos soluciones, el mayor valor posible de $x$ es $5$.",
+  "hint": "Un producto de dos factores es cero cuando alguno de los dos factores es igual a cero.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-5",
+      "-2",
+      "2",
+      "5"
+    ]
+  }
+}

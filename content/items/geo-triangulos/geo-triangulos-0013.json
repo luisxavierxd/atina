@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para sujetar un poste vertical en un parque, se tiende un cable recto desde un punto en el suelo ubicado a $6\\text{ m}$ de la base del poste hasta un punto situado a $8\\text{ m}$ de altura sobre el poste. Si el suelo es horizontal y perpendicular al poste, ¿cuál es la longitud del cable?",
+  "options": [
+    "$10\\text{ m}$",
+    "$14\\text{ m}$",
+    "$24\\text{ m}$",
+    "$100\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: el poste, el suelo y el cable forman un triángulo rectángulo con catetos de $6\\text{ m}$ y $8\\text{ m}$, por lo que la hipotenusa mide $\\sqrt{6^2 + 8^2} = \\sqrt{100} = 10\\text{ m}$.",
+    "Incorrecto: resulta de sumar directamente los dos catetos ($6 + 8 = 14$) sin aplicar el teorema de Pitágoras.",
+    "Incorrecto: corresponde al área del triángulo ($\\frac{6 \\cdot 8}{2} = 24$) en lugar de la longitud de la hipotenusa.",
+    "Incorrecto: se obtiene al calcular $6^2 + 8^2 = 36 + 64 = 100$ y olvidar extraer la raíz cuadrada."
+  ],
+  "solution": "El poste y el suelo forman un ángulo recto, por lo que el cable es la hipotenusa $c$ de un triángulo rectángulo cuyos catetos miden $6\\text{ m}$ y $8\\text{ m}$.\n\nAplicamos el teorema de Pitágoras:\n$$c^2 = 6^2 + 8^2 = 36 + 64 = 100$$\nExtraemos la raíz cuadrada positiva:\n$$c = \\sqrt{100} = 10\\text{ m}$$\n\nEl cable mide $10\\text{ m}$.",
+  "hint": "Identifica los catetos y la hipotenusa del triángulo rectángulo que se forma y aplica el teorema de Pitágoras.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "10",
+      "14",
+      "24",
+      "100"
+    ]
+  }
+}

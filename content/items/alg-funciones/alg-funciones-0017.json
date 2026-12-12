@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el menor número entero que pertenece al dominio de la función real $f(x) = \\sqrt{3x - 14}$?",
+  "options": [
+    "$-4$",
+    "$0$",
+    "$4$",
+    "$5$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se obtiene por un error de signo al despejar $3x \\ge -14$ ($x \\ge -4.\\overline{6}$) y elegir el menor entero $-4$.",
+    "Incorrecta. Se obtiene al suponer que el dominio de cualquier función con raíz cuadrada exige simplemente $x \\ge 0$, sin analizar $3x - 14$.",
+    "Incorrecta. Se obtiene al truncar $\\frac{14}{3} = 4.\\overline{6}$ a $4$, sin comprobar que $3(4) - 14 = -2 < 0$ queda fuera del dominio.",
+    "Correcta. Para que $f(x)$ sea un número real se requiere $3x - 14 \\ge 0$, es decir, $x \\ge \\frac{14}{3} = 4.\\overline{6}$; el menor entero que cumple esta desigualdad es $5$."
+  ],
+  "solution": "Para que una raíz cuadrada produzca un número real, el radicando debe ser mayor o igual que cero:\n\n1. Planteamos la desigualdad: $3x - 14 \\ge 0$.\n2. Sumamos $14$: $3x \\ge 14$.\n3. Dividimos entre $3$: $x \\ge \\frac{14}{3} = 4.\\overline{6}$.\n\nComo $4 < 4.\\overline{6} < 5$, el menor número entero que pertenece al dominio es $5$.",
+  "hint": "Exige que la expresión dentro de la raíz sea mayor o igual que cero, despeja $x$ y busca el primer entero que cumpla esa condición.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-4",
+      "0",
+      "4",
+      "5"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una secante. Un par de ángulos colaterales internos (ubicados entre las paralelas y del mismo lado de la secante) miden $(3x + 10)^\\circ$ y $(2x + 20)^\\circ$. ¿Cuánto mide el mayor de estos dos ángulos?",
+  "options": [
+    "$30^\\circ$",
+    "$40^\\circ$",
+    "$80^\\circ$",
+    "$100^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto: $30$ es el valor de $x$, pero falta sustituirlo en la expresión del ángulo mayor.",
+    "Incorrecto: resulta de igualar ambos ángulos ($3x + 10 = 2x + 20$, de donde $x = 10$ y cada ángulo daría $40^\\circ$), confundiendo ángulos colaterales internos con alternos internos.",
+    "Incorrecto: corresponde a evaluar $2(30) + 20 = 80^\\circ$, que es la medida del ángulo menor y no del mayor.",
+    "Correcto: los ángulos colaterales internos suman $180^\\circ$, así que $5x + 30 = 180$ da $x = 30$, y el ángulo mayor mide $3(30) + 10 = 100^\\circ$."
+  ],
+  "solution": "Los ángulos colaterales internos entre paralelas son suplementarios, es decir, suman $180^\\circ$.\n\n1. Planteamos la ecuación:\n$$(3x + 10) + (2x + 20) = 180$$\n$$5x + 30 = 180$$\n2. Resolvemos para $x$:\n$$5x = 150$$\n$$x = 30$$\n3. Sustituimos $x = 30$ en ambas expresiones:\n- Primer ángulo: $3(30) + 10 = 100^\\circ$\n- Segundo ángulo: $2(30) + 20 = 80^\\circ$\n\nEl mayor de los dos ángulos mide $100^\\circ$.",
+  "hint": "Los ángulos colaterales internos entre rectas paralelas suman $180^\\circ$; una vez que halles $x$, evalúa ambos ángulos.",
+  "check": {
+    "answer": "100",
+    "options": [
+      "30",
+      "40",
+      "80",
+      "100"
+    ]
+  }
+}

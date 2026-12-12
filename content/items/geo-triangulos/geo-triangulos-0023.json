@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0023",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una recta transversal. Dos ángulos colaterales internos (ubicados entre las paralelas y del mismo lado de la transversal) miden $x^\\circ$ y $(2x + 30)^\\circ$. ¿Cuál es el valor de $x$?",
+  "answer": "50",
+  "accept": [],
+  "solution": "Los ángulos colaterales internos formados por dos rectas paralelas y una transversal son suplementarios, es decir, suman $180^\\circ$.\n\n1. Planteamos la ecuación:\n$$x + (2x + 30) = 180$$\n2. Simplificamos y despejamos $x$:\n$$3x + 30 = 180$$\n$$3x = 150$$\n$$x = \\frac{150}{3} = 50$$\n\nComprobación: los ángulos miden $50^\\circ$ y $2(50) + 30 = 130^\\circ$, y $50^\\circ + 130^\\circ = 180^\\circ$.",
+  "hint": "Los ángulos entre dos paralelas que están del mismo lado de la transversal son suplementarios.",
+  "check": {
+    "answer": "50"
+  }
+}

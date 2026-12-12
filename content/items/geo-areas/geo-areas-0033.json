@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0033",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una caja de madera para empaquetar dulces típicos tiene forma de prisma rectangular y mide $8\\text{ cm}$ de largo, $5\\text{ cm}$ de ancho y $6\\text{ cm}$ de alto. ¿Cuál es el volumen, en centímetros cúbicos, de la caja?",
+  "answer": "240",
+  "accept": [],
+  "solution": "El volumen $V$ de un prisma rectangular es el producto de su largo, ancho y alto:\n\n$$V = 8 \\times 5 \\times 6 = 40 \\times 6 = 240\\text{ cm}^3$$\n\nPor lo tanto, el volumen de la caja es $240$.",
+  "hint": "Multiplica las tres dimensiones de la caja: largo, ancho y alto.",
+  "check": {
+    "answer": "240"
+  }
+}

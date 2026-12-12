@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0029",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un frasco cilíndrico de $6\\text{ cm}$ de radio interior contiene agua de horchata hasta una altura de $8\\text{ cm}$. Si toda la bebida se vierte sin derramar nada en una jarra cilíndrica vacía más alta, de $4\\text{ cm}$ de radio interior, ¿qué altura, en centímetros, alcanzará el líquido en la jarra?",
+  "options": [
+    "$6$",
+    "$10$",
+    "$12$",
+    "$18$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error: resta a la altura original la diferencia entre los radios ($8 - (6 - 4) = 6$).",
+    "Error: suma a la altura original la diferencia entre los radios ($8 + (6 - 4) = 10$).",
+    "Error: plantea una relación inversamente proporcional lineal con el radio ($8 \\times \\frac{6}{4} = 12$), olvidando elevar los radios al cuadrado.",
+    "Correcta: al conservarse el volumen, $\\pi(6^2)(8) = \\pi(4^2)h$, de donde $288\\pi = 16\\pi h$ y $h = 18\\text{ cm}$."
+  ],
+  "solution": "El volumen del líquido es el mismo en ambos recipientes cilíndricos:\n\n$$V = \\pi r_1^2 h_1 = \\pi (6^2)(8) = 288\\pi\\text{ cm}^3$$\n\nEn la jarra de radio $r_2 = 4\\text{ cm}$ se cumple:\n\n$$\\pi (4^2) h_2 = 288\\pi \\implies 16 h_2 = 288 \\implies h_2 = \\frac{288}{16} = 18$$\n\nEl líquido alcanzará una altura de $18\\text{ cm}$.",
+  "hint": "Iguala el volumen del líquido en el primer cilindro con el volumen en el segundo; notarás que $\\pi$ se cancela.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "6",
+      "10",
+      "12",
+      "18"
+    ]
+  }
+}

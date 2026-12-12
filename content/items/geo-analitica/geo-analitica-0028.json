@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0028",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una recta $L_2$ es perpendicular a la recta $L_1$ cuya ecuación es $2x + 3y - 6 = 0$, y además pasa por el punto $(2, 6)$. ¿Cuál es la abscisa al origen (intersección con el eje $x$) de la recta $L_2$?",
+  "options": [
+    "$-2$",
+    "$3$",
+    "$6$",
+    "$11$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La pendiente de $L_1$ es $-\\frac{2}{3}$, así que $L_2$ tiene pendiente $\\frac{3}{2}$ y ecuación $y = \\frac{3}{2}x + 3$; haciendo $y = 0$ resulta $x = -2$.",
+    "Corresponde a la ordenada al origen de $L_2$ (cuando $x = 0$, $y = 3$), en lugar de la abscisa al origen (cuando $y = 0$).",
+    "Resulta de invertir la pendiente de $L_1$ sin cambiarle el signo ($m_2 = -\\frac{3}{2}$), lo que da $y = -\\frac{3}{2}x + 9$ e intersección $x = 6$.",
+    "Se obtiene al usar la misma pendiente que $L_1$ (condición de paralelismo, $m_2 = -\\frac{2}{3}$), resolviendo $0 - 6 = -\\frac{2}{3}(x - 2)$, que da $x = 11$."
+  ],
+  "solution": "1. Despejamos $y$ en $L_1$ para hallar su pendiente:\n   $3y = -2x + 6 \\Rightarrow y = -\\frac{2}{3}x + 2$\n   Entonces $m_1 = -\\frac{2}{3}$.\n\n2. Como $L_2 \\perp L_1$, su pendiente es el recíproco negativo:\n   $m_2 = \\frac{3}{2}$\n\n3. Escribimos la ecuación de $L_2$ usando el punto $(2, 6)$:\n   $y - 6 = \\frac{3}{2}(x - 2) \\Rightarrow y = \\frac{3}{2}x - 3 + 6 \\Rightarrow y = \\frac{3}{2}x + 3$\n\n4. Para hallar la abscisa al origen hacemos $y = 0$:\n   $0 = \\frac{3}{2}x + 3 \\Rightarrow \\frac{3}{2}x = -3 \\Rightarrow x = -2$.",
+  "hint": "Primero despeja $y$ en $L_1$ para obtener su pendiente; recuerda que dos rectas perpendiculares cumplen $m_1 m_2 = -1$ y que en el eje $x$ se tiene $y = 0$.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-2",
+      "3",
+      "6",
+      "11"
+    ]
+  }
+}

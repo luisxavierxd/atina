@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un patio rectangular mide $12\\text{ m}$ de largo y la distancia en línea recta entre dos esquinas opuestas (su diagonal) es de $13\\text{ m}$. ¿Cuál es el perímetro del patio?",
+  "options": [
+    "$17\\text{ m}$",
+    "$30\\text{ m}$",
+    "$34\\text{ m}$",
+    "$50\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a sumar únicamente un largo y un ancho ($12 + 5 = 17$), olvidando multiplicar por $2$ para obtener el perímetro completo.",
+    "Resulta de calcular el perímetro de uno de los triángulos rectángulos ($5 + 12 + 13 = 30$) en lugar del perímetro del rectángulo.",
+    "Correcta: por Pitágoras el ancho es $\\sqrt{13^2 - 12^2} = 5\\text{ m}$, así que el perímetro es $2(12 + 5) = 34\\text{ m}$.",
+    "Se obtiene al usar la diagonal ($13\\text{ m}$) como si fuera el ancho del rectángulo: $2(12 + 13) = 50\\text{ m}$."
+  ],
+  "solution": "La diagonal divide al patio rectangular en dos triángulos rectángulos cuya hipotenusa mide $13\\text{ m}$ y uno de sus catetos mide $12\\text{ m}$.\n\n1. Calculamos el ancho $a$ con el teorema de Pitágoras:\n$$a^2 + 12^2 = 13^2$$\n$$a^2 = 169 - 144 = 25 \\implies a = 5\\text{ m}$$\n2. Calculamos el perímetro del rectángulo:\n$$P = 2(12 + 5) = 2(17) = 34\\text{ m}$$\n\nEl perímetro del patio es $34\\text{ m}$.",
+  "hint": "Primero halla el ancho del patio usando la diagonal como la hipotenusa de un triángulo rectángulo, y después calcula el perímetro.",
+  "check": {
+    "answer": "34",
+    "options": [
+      "17",
+      "30",
+      "34",
+      "50"
+    ]
+  }
+}

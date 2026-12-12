@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La recta $\\ell_1$ tiene ecuación $y = \\frac{2}{3}x + 4$. Otra recta $\\ell_2$ es perpendicular a $\\ell_1$ y pasa por el punto $(6, 1)$. ¿Cuál es la ordenada al origen de $\\ell_2$?",
+  "options": [
+    "$-8$",
+    "$-3$",
+    "$5$",
+    "$10$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Resulta de invertir la pendiente pero olvidar cambiarle el signo ($m_2 = \\frac{3}{2}$), obteniendo $1 = \\frac{3}{2}(6) + b \\implies b = -8$.",
+    "Resulta de usar la misma pendiente de $\\ell_1$ como si fueran paralelas ($m_2 = \\frac{2}{3}$), obteniendo $1 = \\frac{2}{3}(6) + b \\implies b = -3$.",
+    "Resulta de cambiar el signo de la pendiente pero olvidar invertir la fracción ($m_2 = -\\frac{2}{3}$), obteniendo $1 = -\\frac{2}{3}(6) + b \\implies b = 5$.",
+    "Correcta: la pendiente perpendicular es $m_2 = -\\frac{3}{2}$; al sustituir $(6, 1)$ en $y = -\\frac{3}{2}x + b$ resulta $1 = -9 + b$, de donde $b = 10$."
+  ],
+  "solution": "De la ecuación $y = \\frac{2}{3}x + 4$, la pendiente de $\\ell_1$ es $m_1 = \\frac{2}{3}$.\n\nComo $\\ell_2$ es perpendicular a $\\ell_1$, su pendiente es el recíproco negativo de $m_1$:\n\n$$m_2 = -\\frac{1}{m_1} = -\\frac{3}{2}$$\n\nLa ecuación de $\\ell_2$ tiene la forma $y = -\\frac{3}{2}x + b$. Sustituimos el punto $(6, 1)$:\n\n$$1 = -\\frac{3}{2}(6) + b$$\n$$1 = -9 + b$$\n$$b = 10$$\n\nLa ordenada al origen de $\\ell_2$ es $10$.",
+  "hint": "Dos rectas perpendiculares tienen pendientes cuyo producto es $-1$. Halla primero la pendiente de $\\ell_2$ y luego sustituye $(6, 1)$ en $y = m_2 x + b$.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "-8",
+      "-3",
+      "5",
+      "10"
+    ]
+  }
+}

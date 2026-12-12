@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0026",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un terreno plano en Jalisco, un poste vertical de $12\\text{ m}$ de altura se sostiene con dos cables tensos sujetos desde su extremo superior hasta el suelo. El primer cable se ancla a $5\\text{ m}$ de la base del poste y el segundo se ancla a $9\\text{ m}$ de la misma base. ¿Cuántos metros mide la diferencia entre la longitud del cable más largo y la del más corto?",
+  "answer": "2",
+  "accept": [],
+  "solution": "Cada cable forma la hipotenusa de un triángulo rectángulo con el poste vertical de $12\\text{ m}$ y la distancia horizontal desde la base hasta su anclaje.\n\n1. Longitud del primer cable ($c_1$):\n$$c_1 = \\sqrt{12^2 + 5^2} = \\sqrt{144 + 25} = \\sqrt{169} = 13\\text{ m}$$\n2. Longitud del segundo cable ($c_2$):\n$$c_2 = \\sqrt{12^2 + 9^2} = \\sqrt{144 + 81} = \\sqrt{225} = 15\\text{ m}$$\n3. Diferencia entre las longitudes:\n$$15 - 13 = 2\\text{ m}$$",
+  "hint": "Calcula por separado la longitud de cada cable usando el teorema de Pitágoras y después resta los dos resultados.",
+  "check": {
+    "answer": "2"
+  }
+}

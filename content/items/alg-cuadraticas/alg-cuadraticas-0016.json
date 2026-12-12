@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un vivero de Xochimilco se va a construir una cama de cultivo rectangular con un área de $48\\text{ m}^2$. Si el largo debe medir $2\\text{ m}$ más que el ancho, ¿cuántos metros debe medir el largo?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$13$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Corresponde a la medida del ancho ($x = 6$), pero el enunciado pide la medida del largo ($x + 2$).",
+    "Correcto. Si $x$ es el ancho, entonces $x(x + 2) = 48$ da $x = 6$, por lo que el largo mide $6 + 2 = 8\\text{ m}$.",
+    "Surge de confundir el área con el perímetro, planteando $2x + 2(x + 2) = 48$, de donde resulta $x = 11$ y largo $13$.",
+    "Surge de sumar las dimensiones en lugar de multiplicarlas ($x + (x + 2) = 48$), obteniendo $x = 23$ y largo $25$."
+  ],
+  "solution": "1. Sea $x$ el ancho en metros ($x > 0$). Entonces el largo es $x + 2$.\n2. Planteamos la ecuación del área:\n$$x(x + 2) = 48$$\n$$x^2 + 2x - 48 = 0$$\n3. Factorizamos el trinomio:\n$$(x + 8)(x - 6) = 0$$\n4. Las soluciones son $x = -8$ y $x = 6$. Como una longitud debe ser positiva, el ancho es $x = 6\\text{ m}$.\n5. Calculamos el largo:\n$$x + 2 = 6 + 2 = 8\\text{ m}$$",
+  "hint": "Representa el ancho con $x$ y el largo con $x + 2$, multiplica ambas expresiones para igualar al área y recuerda responder por el largo.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "13",
+      "25"
+    ]
+  }
+}

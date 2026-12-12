@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una caja de cartón con forma de prisma rectangular mide $8\\text{ cm}$ de largo, $5\\text{ cm}$ de ancho y $4\\text{ cm}$ de altura. ¿Cuál es su volumen, en $\\text{cm}^3$?",
+  "options": [
+    "$17$",
+    "$40$",
+    "$92$",
+    "$160$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error: suma las tres dimensiones ($8 + 5 + 4 = 17$) en lugar de multiplicarlas.",
+    "Error: calcula únicamente el área de la base ($8 \\times 5 = 40$) y omite multiplicar por la altura.",
+    "Error: suma las áreas de tres caras distintas ($8 \\cdot 5 + 8 \\cdot 4 + 5 \\cdot 4 = 92$) en lugar de calcular el volumen.",
+    "Correcta: el volumen de un prisma rectangular es $V = 8 \\times 5 \\times 4 = 160\\text{ cm}^3$."
+  ],
+  "solution": "El volumen de un prisma rectangular es el producto de su largo, ancho y altura:\n\n$$V = 8 \\times 5 \\times 4 = 40 \\times 4 = 160$$\n\nEl volumen de la caja es $160\\text{ cm}^3$.",
+  "hint": "Calcula primero el área de la base rectangular y después multiplícala por la altura de la caja.",
+  "check": {
+    "answer": "160",
+    "options": [
+      "17",
+      "40",
+      "92",
+      "160"
+    ]
+  }
+}

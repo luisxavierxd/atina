@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una escalera de $13\\text{ m}$ de longitud se apoya contra una pared vertical. Si el pie de la escalera está sobre el piso horizontal a $5\\text{ m}$ de la base de la pared, ¿a qué altura sobre el piso toca la escalera la pared?",
+  "options": [
+    "$8\\text{ m}$",
+    "$12\\text{ m}$",
+    "$\\sqrt{194}\\text{ m}$",
+    "$18\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: resulta de restar directamente las longitudes ($13 - 5 = 8$) sin usar el teorema de Pitágoras.",
+    "Correcto: la escalera es la hipotenusa ($13\\text{ m}$) y la distancia a la pared es un cateto ($5\\text{ m}$), por lo que la altura es $\\sqrt{13^2 - 5^2} = \\sqrt{144} = 12\\text{ m}$.",
+    "Incorrecto: proviene de sumar los cuadrados ($\\sqrt{13^2 + 5^2} = \\sqrt{194}$) como si la altura buscada fuera la hipotenusa.",
+    "Incorrecto: se obtiene al sumar directamente las longitudes dadas ($13 + 5 = 18$)."
+  ],
+  "solution": "La escalera forma la hipotenusa ($13\\text{ m}$) de un triángulo rectángulo, la distancia horizontal es un cateto ($5\\text{ m}$) y la altura $h$ sobre la pared es el otro cateto.\n\n1. Planteamos el teorema de Pitágoras:\n$$5^2 + h^2 = 13^2$$\n$$25 + h^2 = 169$$\n2. Despejamos $h^2$ y sacamos raíz cuadrada:\n$$h^2 = 169 - 25 = 144$$\n$$h = \\sqrt{144} = 12\\text{ m}$$\n\nLa escalera toca la pared a una altura de $12\\text{ m}$.",
+  "hint": "Ten cuidado al identificar qué lado es la hipotenusa: la escalera es el lado más largo del triángulo rectángulo.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "8",
+      "12",
+      "sqrt(194)",
+      "18"
+    ]
+  }
+}

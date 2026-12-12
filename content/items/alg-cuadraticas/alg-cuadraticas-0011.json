@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $x^2 - 36 = 0$?",
+  "options": [
+    "$-6$",
+    "$6$",
+    "$18$",
+    "$36$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "$-6$ sí satisface la ecuación porque $(-6)^2 - 36 = 0$, pero el enunciado pide específicamente la solución positiva.",
+    "Correcto. Al despejar se obtiene $x^2 = 36$, cuyas soluciones son $x = 6$ y $x = -6$; la solución positiva es $6$.",
+    "Este error ocurre al dividir $36$ entre $2$ en lugar de calcular la raíz cuadrada de $36$.",
+    "Este error ocurre al despejar $x^2 = 36$ y olvidar extraer la raíz cuadrada."
+  ],
+  "solution": "1. Sumamos $36$ en ambos lados de la ecuación:\n$$x^2 = 36$$\n2. Extraemos la raíz cuadrada en ambos lados:\n$$x = \\pm\\sqrt{36} = \\pm 6$$\n3. Como se pide la solución positiva, elegimos $x = 6$.",
+  "hint": "Despeja $x^2$ y aplica la operación inversa de elevar al cuadrado.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-6",
+      "6",
+      "18",
+      "36"
+    ]
+  }
+}

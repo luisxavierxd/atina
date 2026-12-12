@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos avenidas paralelas en una ciudad son cruzadas por una calle recta transversal. Si uno de los ángulos agudos formados en la primera intersección mide $52^\\circ$, ¿cuánto mide cada ángulo obtuso formado en la segunda intersección?",
+  "options": [
+    "$38^\\circ$",
+    "$52^\\circ$",
+    "$128^\\circ$",
+    "$142^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: se obtiene al calcular el ángulo complementario ($90^\\circ - 52^\\circ = 38^\\circ$) en vez del suplementario.",
+    "Incorrecto: $52^\\circ$ es la medida de los ángulos agudos en ambas intersecciones, no de los ángulos obtusos.",
+    "Correcto: al cortar dos rectas paralelas con una transversal, cualquier ángulo agudo y cualquier ángulo obtuso son suplementarios, por lo que $180^\\circ - 52^\\circ = 128^\\circ$.",
+    "Incorrecto: proviene de sumar $90^\\circ + 52^\\circ = 142^\\circ$ en lugar de restar $52^\\circ$ a $180^\\circ$."
+  ],
+  "solution": "Cuando una recta transversal corta a dos rectas paralelas, todos los ángulos agudos que se forman son iguales entre sí y todos los ángulos obtusos son iguales entre sí; además, cada ángulo agudo es suplementario de cada ángulo obtuso.\n\nComo el ángulo agudo mide $52^\\circ$, cada ángulo obtuso mide:\n$$180^\\circ - 52^\\circ = 128^\\circ$$",
+  "hint": "En rectas paralelas cortadas por una transversal, los ángulos agudos y obtusos son suplementarios.",
+  "check": {
+    "answer": "128",
+    "options": [
+      "38",
+      "52",
+      "128",
+      "142"
+    ]
+  }
+}

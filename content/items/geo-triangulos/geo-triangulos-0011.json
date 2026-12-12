@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo, dos de sus ángulos interiores miden $40^\\circ$ y $65^\\circ$. ¿Cuánto mide el tercer ángulo interior?",
+  "options": [
+    "$25^\\circ$",
+    "$75^\\circ$",
+    "$105^\\circ$",
+    "$115^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: resulta de restar los dos ángulos dados ($65^\\circ - 40^\\circ = 25^\\circ$) en lugar de usar que los tres suman $180^\\circ$.",
+    "Correcto: la suma de los ángulos interiores de todo triángulo es $180^\\circ$, así que el tercer ángulo mide $180^\\circ - (40^\\circ + 65^\\circ) = 75^\\circ$.",
+    "Incorrecto: corresponde solo a la suma de los dos ángulos conocidos ($40^\\circ + 65^\\circ = 105^\\circ$), olvidando restar de $180^\\circ$.",
+    "Incorrecto: resulta de restar únicamente $65^\\circ$ a $180^\\circ$ ($180^\\circ - 65^\\circ = 115^\\circ$), omitiendo el ángulo de $40^\\circ$."
+  ],
+  "solution": "La suma de los tres ángulos interiores de cualquier triángulo es $180^\\circ$.\n\n1. Sumamos los dos ángulos conocidos:\n$$40^\\circ + 65^\\circ = 105^\\circ$$\n2. Restamos esa suma a $180^\\circ$ para obtener el tercer ángulo:\n$$180^\\circ - 105^\\circ = 75^\\circ$$\n\nPor lo tanto, el tercer ángulo mide $75^\\circ$.",
+  "hint": "Recuerda cuánto suman siempre los tres ángulos interiores de un triángulo.",
+  "check": {
+    "answer": "75",
+    "options": [
+      "25",
+      "75",
+      "105",
+      "115"
+    ]
+  }
+}

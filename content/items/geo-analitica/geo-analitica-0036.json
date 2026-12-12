@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una ruta de transporte colectivo en León, el costo $y$ (en pesos) varía linealmente con la distancia recorrida $x$ (en kilómetros). La recta que modela esta relación en el plano cartesiano pasa por los puntos $(2, 14)$ y $(6, 26)$. ¿Qué expresión en términos de $x$ corresponde a $y$?",
+  "options": [
+    "$2x + 10$",
+    "$3x + 8$",
+    "$3x + 12$",
+    "$3x + 20$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de calcular mal la pendiente dividiendo $26 - 14 = 12$ entre $6$ en vez de $6 - 2$ ($m = 2$), y luego sustituir $(2, 14)$ para obtener $b = 10$.",
+    "Correcta: la pendiente es $m = \\frac{26 - 14}{6 - 2} = 3$, y al sustituir $(2, 14)$ en $y = 3x + b$ se obtiene $14 = 6 + b$, es decir, $b = 8$, por lo que $y = 3x + 8$.",
+    "Resulta de plantear $y - 14 = 3(x - 2)$ pero olvidar multiplicar el $3$ por $-2$, escribiendo $y = 3x - 2 + 14 = 3x + 12$.",
+    "Resulta de cometer un error de signo en la forma punto-pendiente y plantear $y - 14 = 3(x + 2)$, obteniendo $y = 3x + 20$."
+  ],
+  "solution": "Primero calculamos la pendiente $m$ de la recta usando los dos puntos:\n\n$$m = \\frac{26 - 14}{6 - 2} = \\frac{12}{4} = 3$$\n\nAhora usamos la forma punto-pendiente con $(2, 14)$:\n\n$$y - 14 = 3(x - 2)$$\n$$y - 14 = 3x - 6$$\n$$y = 3x + 8$$\n\nVerificamos con $(6, 26)$: $3(6) + 8 = 18 + 8 = 26$. La expresión correcta es $3x + 8$.",
+  "hint": "Calcula primero la pendiente entre los dos puntos y después sustituye uno de ellos en $y = mx + b$ para encontrar $b$.",
+  "check": {
+    "answer": "3*x + 8",
+    "options": [
+      "2*x + 10",
+      "3*x + 8",
+      "3*x + 12",
+      "3*x + 20"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0013",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano de un parque comunitario, donde cada unidad representa $1\\text{ metro}$, una fuente se ubica en el punto $(1, 2)$ y una banca en el punto $(7, 10)$. ¿Cuál es la distancia, en metros, entre la fuente y la banca?",
+  "answer": "10",
+  "accept": [],
+  "solution": "Aplicamos la fórmula de la distancia entre dos puntos:\n\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\n\nSustituimos las coordenadas $(1, 2)$ y $(7, 10)$:\n\n$$d = \\sqrt{(7 - 1)^2 + (10 - 2)^2} = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$$\n\nLa distancia entre la fuente y la banca es $10$ metros.",
+  "hint": "Calcula primero las diferencias en $x$ y en $y$, y luego aplica el teorema de Pitágoras.",
+  "check": {
+    "answer": "10"
+  }
+}

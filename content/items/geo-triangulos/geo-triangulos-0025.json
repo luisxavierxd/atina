@@ -1,0 +1,31 @@
+{
+  "id": "geo-triangulos-0025",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una pieza de cerámica tiene forma de triángulo rectángulo isósceles (con ángulos de $45^\\circ$, $45^\\circ$ y $90^\\circ$) cuya hipotenusa mide $9\\text{ cm}$. ¿Cuántos centímetros mide la altura trazada desde el vértice del ángulo recto hacia la hipotenusa?",
+  "answer": "4.5",
+  "accept": [
+    "9/2",
+    "18/4",
+    "27/6",
+    "36/8",
+    "4.50"
+  ],
+  "solution": "Al trazar la altura $h$ desde el vértice del ángulo de $90^\\circ$ hacia la hipotenusa de un triángulo rectángulo isósceles, la simetría divide la hipotenusa en dos segmentos iguales de longitud:\n$$\\frac{9}{2} = 4.5\\text{ cm}$$\n\nAdemás, cada una de las dos mitades formadas es también un triángulo rectángulo con un ángulo de $45^\\circ$ y otro de $90^\\circ$, por lo que su tercer ángulo es $45^\\circ$. Así, cada triángulo menor es isósceles y sus catetos son iguales:\n$$h = \\frac{9}{2} = 4.5\\text{ cm}$$",
+  "hint": "Observa qué tipo de triángulos se forman cuando trazas la altura desde el ángulo de $90^\\circ$ hacia la hipotenusa de un triángulo de $45^\\circ$-$45^\\circ$-$90^\\circ$.",
+  "check": {
+    "answer": "Rational(9,2)"
+  }
+}

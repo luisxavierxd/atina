@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tanque cilíndrico para almacenar agua tiene un volumen de $48\\pi\\text{ m}^3$ y el radio de su base mide $4\\text{ m}$. ¿Cuál es la altura del tanque en metros?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$12$",
+    "$32$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. De $V = \\pi r^2 h$ se obtiene $48\\pi = \\pi(4^2)h = 16\\pi h$, de donde $h = \\frac{48\\pi}{16\\pi} = 3\\text{ m}$.",
+    "Incorrecta. Este valor resulta de dividir el volumen entre el perímetro de la base ($2\\pi r = 8\\pi$) en lugar de su área ($\\pi r^2 = 16\\pi$), obteniendo $\\frac{48}{8} = 6$.",
+    "Incorrecta. Este valor se obtiene al dividir $48$ entre el radio $4$ sin elevarlo al cuadrado ($\\frac{48}{4} = 12$).",
+    "Incorrecta. Este valor resulta de restar $r^2 = 16$ al coeficiente $48$ en lugar de dividir ($48 - 16 = 32$)."
+  ],
+  "solution": "El volumen $V$ de un cilindro circular recto de radio $r$ y altura $h$ está dado por:\n\n$$V = \\pi r^2 h$$\n\nSustituimos $V = 48\\pi$ y $r = 4$:\n\n$$48\\pi = \\pi (4)^2 h$$\n$$48\\pi = 16\\pi h$$\n\nDividimos ambos lados entre $16\\pi$:\n\n$$h = \\frac{48\\pi}{16\\pi} = 3\\text{ m}$$\n\nLa altura del tanque es **$3$** metros.",
+  "hint": "Calcula primero el área de la base circular con $\\pi r^2$ y luego divide el volumen entre esa área.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "6",
+      "12",
+      "32"
+    ]
+  }
+}

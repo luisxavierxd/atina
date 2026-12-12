@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un taller de serigrafía en Guadalajara cobra una cuota fija por preparar el bastidor más un precio constante por cada playera estampada. Si por $10$ playeras cobra $650$ pesos y por $25$ playeras cobra $1\\,250$ pesos, ¿cuál es el monto, en pesos, de la cuota fija?",
+  "options": [
+    "$40$",
+    "$150$",
+    "$250$",
+    "$400$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde al precio por cada playera (la pendiente del modelo lineal) y no a la cuota fija.",
+    "Incorrecta: resulta de suponer proporcionalidad directa con el segundo dato ($1\\,250 \\div 25 = 50$) y luego restar $650 - 50(10) = 150$.",
+    "Correcta: el costo por playera es $\\frac{1\\,250 - 650}{25 - 10} = 40$ pesos, y al sustituir en $C(10) = 650$ se obtiene la cuota fija $650 - 40(10) = 250$.",
+    "Incorrecta: corresponde al costo variable de las $10$ playeras ($40 \\times 10 = 400$), olvidando restarlo del total de $650$ pesos."
+  ],
+  "solution": "Modelamos el costo total como una función lineal $C(x) = mx + b$, donde $x$ es el número de playeras, $m$ es el precio por playera y $b$ es la cuota fija.\n\n1. Calculamos la pendiente $m$ usando los puntos $(10, 650)$ y $(25, 1\\,250)$:\n\n$$m = \\frac{1\\,250 - 650}{25 - 10} = \\frac{600}{15} = 40$$\n\n2. Sustituimos $m = 40$ y el punto $(10, 650)$ en $C(x) = mx + b$:\n\n$$650 = 40(10) + b$$\n$$650 = 400 + b$$\n$$b = 250$$\n\nVerificamos con $25$ playeras: $40(25) + 250 = 1\\,000 + 250 = 1\\,250$. La cuota fija es de $250$ pesos.",
+  "hint": "Primero encuentra cuánto cuesta cada playera adicional comparando la diferencia en cobro con la diferencia en playeras.",
+  "check": {
+    "answer": "250",
+    "options": [
+      "40",
+      "150",
+      "250",
+      "400"
+    ]
+  }
+}

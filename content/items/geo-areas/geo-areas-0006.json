@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una caja cúbica para empacar artesanías tiene un área superficial total de $96\\text{ cm}^2$. ¿Cuál es su volumen en $\\text{cm}^3$?",
+  "options": [
+    "$48$",
+    "$64$",
+    "$256$",
+    "$384$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este valor resulta de obtener correctamente la arista $a = 4$, pero calcular la suma de las $12$ aristas ($12 \\times 4 = 48$) o multiplicar el área de una cara por $3$ ($16 \\times 3 = 48$) en lugar de elevar $a$ al cubo.",
+    "Correcta. Como un cubo tiene $6$ caras iguales, cada cara mide $\\frac{96}{6} = 16\\text{ cm}^2$, su arista es $a = \\sqrt{16} = 4\\text{ cm}$ y su volumen es $V = 4^3 = 64\\text{ cm}^3$.",
+    "Incorrecta. Este valor se obtiene al elevar al cuadrado el área de una cara ($16^2 = 256$) en lugar de calcular su raíz cuadrada para hallar la arista y elevarla al cubo.",
+    "Incorrecta. Este valor resulta de multiplicar el área superficial total por la arista ($96 \\times 4 = 384$) en vez de multiplicar el área de una sola base por la altura."
+  ],
+  "solution": "1. Un cubo tiene $6$ caras cuadradas congruentes. El área de una sola cara es:\n\n$$A_{\\text{cara}} = \\frac{96}{6} = 16\\text{ cm}^2$$\n\n2. La longitud de cada arista $a$ es la raíz cuadrada del área de una cara:\n\n$$a = \\sqrt{16} = 4\\text{ cm}$$\n\n3. Finalmente, calculamos el volumen del cubo:\n\n$$V = a^3 = 4^3 = 64\\text{ cm}^3$$\n\nEl volumen de la caja es **$64$** $\\text{cm}^3$.",
+  "hint": "Divide el área superficial total entre el número de caras del cubo para encontrar primero el área de una cara y después la longitud de su arista.",
+  "check": {
+    "answer": "64",
+    "options": [
+      "48",
+      "64",
+      "256",
+      "384"
+    ]
+  }
+}

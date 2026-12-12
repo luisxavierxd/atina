@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0029",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un levantamiento topográfico en Veracruz se mide un terreno triangular $ABC$ en el que el lado $AB$ mide $6\\text{ m}$, el lado $BC$ mide $10\\text{ m}$ y el ángulo $\\angle ABC$ mide $120^\\circ$. ¿Cuántos metros mide el lado $AC$?",
+  "answer": "14",
+  "accept": [],
+  "solution": "Prolongamos el lado $CB$ más allá del vértice $B$ y trazamos la perpendicular desde $A$ hasta esa prolongación, llamando $D$ al pie de la altura ($AD \\perp CD$).\n\n1. El ángulo $\\angle ABD$ es suplementario a $\\angle ABC = 120^\\circ$:\n$$\\angle ABD = 180^\\circ - 120^\\circ = 60^\\circ$$\n2. Así, $\\triangle ADB$ es un triángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$ con hipotenusa $AB = 6\\text{ m}$. Sus catetos miden:\n$$BD = \\frac{6}{2} = 3\\text{ m}, \\qquad AD = 3\\sqrt{3}\\text{ m}$$\n3. En el triángulo rectángulo $ADC$, la base completa mide:\n$$DC = DB + BC = 3 + 10 = 13\\text{ m}$$\n4. Aplicamos el teorema de Pitágoras en $\\triangle ADC$:\n$$AC^2 = AD^2 + DC^2 = (3\\sqrt{3})^2 + 13^2 = 27 + 169 = 196$$\n$$AC = \\sqrt{196} = 14\\text{ m}$$",
+  "hint": "Prolonga uno de los lados conocidos a partir del vértice $B$ y traza una altura exterior para formar un triángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$ y un triángulo rectángulo mayor.",
+  "check": {
+    "answer": "14"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una recta secante. Si un par de ángulos correspondientes miden $(2x + 10)^\\circ$ y $70^\\circ$, ¿cuál es el valor de $x$?",
+  "options": [
+    "$30$",
+    "$40$",
+    "$50$",
+    "$60$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: los ángulos correspondientes entre paralelas son iguales, así que $2x + 10 = 70$, de donde $2x = 60$ y $x = 30$.",
+    "Resulta de sumar $10$ en lugar de restarlo al despejar ($2x = 70 + 10 = 80$, por lo que $x = 40$).",
+    "Se obtiene al suponer erróneamente que los ángulos correspondientes suman $180^\\circ$ ($2x + 10 + 70 = 180$).",
+    "Corresponde a restar $70 - 10 = 60$ y olvidar dividir entre $2$."
+  ],
+  "solution": "Cuando dos rectas paralelas son cortadas por una secante, los ángulos correspondientes tienen la misma medida.\n\n1. Igualamos las medidas de ambos ángulos:\n$$2x + 10 = 70$$\n2. Restamos $10$ en ambos lados:\n$$2x = 60$$\n3. Dividimos entre $2$:\n$$x = 30$$\n\nEl valor de $x$ es $30$.",
+  "hint": "Identifica si los ángulos correspondientes entre paralelas son iguales o suplementarios antes de plantear la ecuación.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "30",
+      "40",
+      "50",
+      "60"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "geo-analitica-0020",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, los puntos $A(-1, 1)$, $B(2, 3)$ y $C$ son los vértices de un triángulo rectángulo con ángulo recto en $B$. Si el vértice $C$ pertenece a la recta $x - 2y = 8$, ¿cuál es el valor del área del triángulo $ABC$?",
+  "answer": "39/4",
+  "accept": [
+    "9.75",
+    "78/8"
+  ],
+  "solution": "Primero calculamos la pendiente del cateto $AB$:\n\n$$m_{AB} = \\frac{3 - 1}{2 - (-1)} = \\frac{2}{3}$$\n\nComo el ángulo recto está en $B$, el cateto $BC$ es perpendicular a $AB$, por lo que su pendiente es $m_{BC} = -\\frac{3}{2}$. La ecuación de la recta que contiene a $BC$ y pasa por $B(2, 3)$ es:\n\n$$y - 3 = -\\frac{3}{2}(x - 2) \\Rightarrow 2y - 6 = -3x + 6 \\Rightarrow 3x + 2y = 12$$\n\nEl vértice $C$ es la intersección de $3x + 2y = 12$ y $x - 2y = 8$. Sumamos ambas ecuaciones:\n\n$$4x = 20 \\Rightarrow x = 5$$\n\nSustituimos $x = 5$ en $x - 2y = 8$:\n\n$$5 - 2y = 8 \\Rightarrow -2y = 3 \\Rightarrow y = -\\frac{3}{2}$$\n\nAsí, $C\\left(5, -\\frac{3}{2}\\right)$. Ahora calculamos las longitudes de los catetos $AB$ y $BC$:\n\n$$AB = \\sqrt{(2 - (-1))^2 + (3 - 1)^2} = \\sqrt{3^2 + 2^2} = \\sqrt{13}$$\n\n$$BC = \\sqrt{(5 - 2)^2 + \\left(-\\frac{3}{2} - 3\\right)^2} = \\sqrt{3^2 + \\left(-\\frac{9}{2}\\right)^2} = \\sqrt{9 + \\frac{81}{4}} = \\sqrt{\\frac{117}{4}} = \\frac{3\\sqrt{13}}{2}$$\n\nFinalmente, calculamos el área del triángulo rectángulo:\n\n$$\\text{Área} = \\frac{1}{2} \\cdot AB \\cdot BC = \\frac{1}{2} \\cdot \\sqrt{13} \\cdot \\frac{3\\sqrt{13}}{2} = \\frac{3 \\cdot 13}{4} = \\frac{39}{4} = 9.75$$\n\nPor lo tanto, el área del triángulo $ABC$ es $\\frac{39}{4}$ (o $9.75$).",
+  "hint": "Encuentra la ecuación de la recta perpendicular a $AB$ que pasa por $B$, intersécala con $x - 2y = 8$ para hallar $C$ y luego calcula el área usando las longitudes de los catetos $AB$ y $BC$.",
+  "check": {
+    "answer": "Rational(39,4)"
+  }
+}

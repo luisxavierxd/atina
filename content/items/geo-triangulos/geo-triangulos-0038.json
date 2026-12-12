@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $ABC$, se traza un segmento $DE$ paralelo al lado $BC$, de modo que el punto $D$ está sobre el lado $AB$ y el punto $E$ está sobre el lado $AC$. Si $AD = DE$ y el ángulo $\\angle BDE$ mide $124^\\circ$, ¿cuánto mide el ángulo $\\angle ACB$?",
+  "options": [
+    "$56^\\circ$",
+    "$62^\\circ$",
+    "$68^\\circ$",
+    "$118^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: corresponde a la medida de $\\angle ADE = 180^\\circ - 124^\\circ = 56^\\circ$, que es igual a $\\angle ABC$ y no a $\\angle ACB$.",
+    "Correcta: como $\\angle ADE = 56^\\circ$ y $AD = DE$, se cumple $\\angle AED = (180^\\circ - 56^\\circ)/2 = 62^\\circ$; por ser $DE \\parallel BC$, los ángulos correspondientes $\\angle ACB$ y $\\angle AED$ son iguales.",
+    "Incorrecta: proviene de suponer que $\\angle ADE = 56^\\circ$ es uno de los ángulos iguales del triángulo isósceles $ADE$ y calcular $180^\\circ - 2(56^\\circ) = 68^\\circ$.",
+    "Incorrecta: calcula el suplemento de $\\angle AED$ ($180^\\circ - 62^\\circ = 118^\\circ$), confundiendo ángulos correspondientes con suplementarios."
+  ],
+  "solution": "1. Como $D$ está sobre el segmento $AB$, los ángulos $\\angle ADE$ y $\\angle BDE$ forman un ángulo llano:\n$$\\angle ADE = 180^\\circ - 124^\\circ = 56^\\circ$$\n\n2. En el triángulo $ADE$, como $AD = DE$, los ángulos opuestos a esos lados son iguales: $\\angle DAE = \\angle AED$. Usamos la suma de ángulos interiores:\n$$2\\angle AED + 56^\\circ = 180^\\circ \\implies 2\\angle AED = 124^\\circ \\implies \\angle AED = 62^\\circ$$\n\n3. Dado que $DE \\parallel BC$ y el lado $AC$ actúa como transversal, $\\angle ACB$ y $\\angle AED$ son ángulos correspondientes y por tanto iguales:\n$$\\angle ACB = 62^\\circ$$",
+  "hint": "Primero obtén $\\angle ADE$, luego usa la condición $AD = DE$ en el triángulo $ADE$ y finalmente relaciona ese resultado con $\\angle ACB$ usando las paralelas.",
+  "check": {
+    "answer": "62",
+    "options": [
+      "56",
+      "62",
+      "68",
+      "118"
+    ]
+  }
+}

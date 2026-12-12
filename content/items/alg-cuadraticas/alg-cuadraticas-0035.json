@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor del discriminante de la ecuación cuadrática $2x^2 - 3x + 4 = 0$?",
+  "options": [
+    "$-41$",
+    "$-23$",
+    "$-7$",
+    "$41$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Proviene de calcular $(-3)^2$ como $-9$ en lugar de $9$, obteniendo $-9 - 32 = -41$.",
+    "Correcta: con $a = 2$, $b = -3$ y $c = 4$, se obtiene $\\Delta = (-3)^2 - 4(2)(4) = 9 - 32 = -23$.",
+    "Resulta de usar $b^2 - 2ac$ en vez de $b^2 - 4ac$, lo que da $9 - 16 = -7$.",
+    "Error de signo en la fórmula del discriminante: sumar $4ac$ en lugar de restarlo ($9 + 32 = 41$)."
+  ],
+  "solution": "En la ecuación $2x^2 - 3x + 4 = 0$, los coeficientes son $a = 2$, $b = -3$ y $c = 4$.\n\nSustituimos en la fórmula del discriminante $\\Delta = b^2 - 4ac$:\n\n$$\\Delta = (-3)^2 - 4(2)(4) = 9 - 32 = -23$$",
+  "hint": "Identifica $a$, $b$ y $c$ con sus signos y sustitúyelos en $b^2 - 4ac$.",
+  "check": {
+    "answer": "-23",
+    "options": [
+      "-41",
+      "-23",
+      "-7",
+      "41"
+    ]
+  }
+}

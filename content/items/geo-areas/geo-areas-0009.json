@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El patio rectangular de un centro cultural tiene un perímetro de $32\\text{ m}$ y su diagonal mide $12\\text{ m}$. ¿Cuál es el área del patio en $\\text{m}^2$?",
+  "options": [
+    "$56$",
+    "$64$",
+    "$72$",
+    "$112$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Si los lados son $a$ y $b$, se cumple $a + b = 16$ y $a^2 + b^2 = 144$; usando $(a + b)^2 = a^2 + b^2 + 2ab$ se despeja $ab = \\frac{256 - 144}{2} = 56\\text{ m}^2$.",
+    "Incorrecta. Este valor supone que el patio es un cuadrado de perímetro $32\\text{ m}$ (lado $8\\text{ m}$ y área $8^2 = 64$), lo cual contradice que la diagonal mida $12\\text{ m}$.",
+    "Incorrecta. Este valor supone que el patio es un cuadrado de diagonal $12\\text{ m}$ y calcula su área como $\\frac{12^2}{2} = 72$, lo cual contradice que el perímetro sea $32\\text{ m}$.",
+    "Incorrecta. Este valor se obtiene al calcular $(a + b)^2 - (a^2 + b^2) = 256 - 144 = 112$, que corresponde a $2ab$, olvidando dividir entre $2$ para hallar el área $ab$."
+  ],
+  "solution": "Sean $a$ y $b$ las longitudes de los lados del patio rectangular. Buscamos su área $A = ab$.\n\n1. A partir del perímetro:\n\n$$2(a + b) = 32 \\implies a + b = 16$$\n\n2. Por el teorema de Pitágoras aplicado a la diagonal:\n\n$$a^2 + b^2 = 12^2 = 144$$\n\n3. Elevamos al cuadrado la primera ecuación:\n\n$$(a + b)^2 = 16^2$$\n$$a^2 + 2ab + b^2 = 256$$\n\n4. Sustituimos $a^2 + b^2 = 144$:\n\n$$144 + 2ab = 256$$\n$$2ab = 256 - 144 = 112$$\n$$ab = \\frac{112}{2} = 56\\text{ m}^2$$\n\nEl área del patio es **$56$** $\\text{m}^2$.",
+  "hint": "No necesitas calcular $a$ y $b$ por separado: expresa $a + b$ a partir del perímetro, $a^2 + b^2$ a partir de la diagonal, y relaciona ambas expresiones con $(a + b)^2$.",
+  "check": {
+    "answer": "56",
+    "options": [
+      "56",
+      "64",
+      "72",
+      "112"
+    ]
+  }
+}

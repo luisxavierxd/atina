@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0024",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dada la función $g(x) = 2x^2 - 5x + 1$, ¿cuál es el valor de $g(-2)$?",
+  "answer": "19",
+  "accept": [],
+  "solution": "Sustituimos $x = -2$ en la función, cuidando los signos:\n\n$$g(-2) = 2(-2)^2 - 5(-2) + 1$$\n\nCalculamos primero la potencia y las multiplicaciones:\n\n$$g(-2) = 2(4) + 10 + 1 = 8 + 10 + 1 = 19$$\n\nPor lo tanto, $g(-2) = 19$.",
+  "hint": "Recuerda que al elevar un número negativo al cuadrado el resultado es positivo, y que el producto de dos negativos también es positivo.",
+  "check": {
+    "answer": "19"
+  }
+}

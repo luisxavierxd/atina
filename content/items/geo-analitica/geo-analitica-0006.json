@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tinaco contiene cierta cantidad inicial de agua y comienza a llenarse a ritmo constante. A los $2$ minutos tiene $140$ litros y a los $6$ minutos tiene $260$ litros. Si la cantidad de agua $y$ (en litros) en función del tiempo $x$ (en minutos) se modela mediante una recta, ¿qué expresión representa a $y$ en términos de $x$?",
+  "options": [
+    "$20x + 100$",
+    "$30x + 20$",
+    "$30x + 80$",
+    "$30x + 140$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al calcular la pendiente dividiendo el aumento de $120$ litros entre $6$ en lugar de $6 - 2 = 4$, lo que da $m = 20$, y después ajustar $b = 140 - 20(2) = 100$.",
+    "Se obtiene al hallar correctamente $m = 30$, pero restar el incremento total de $120$ litros a $140$ ($140 - 120 = 20$) en lugar de restar $30(2) = 60$.",
+    "Correcta. La pendiente es $m = \\frac{260 - 140}{6 - 2} = 30$ y, sustituyendo $(2, 140)$, resulta $b = 140 - 30(2) = 80$, por lo que $y = 30x + 80$.",
+    "Se obtiene al tomar $140$ directamente como la ordenada al origen $b$, sin considerar que ese volumen corresponde a $x = 2$ minutos y no a $x = 0$."
+  ],
+  "solution": "Los datos del enunciado corresponden a dos puntos de la recta: $(2, 140)$ y $(6, 260)$.\n\n1. Calculamos la pendiente (tasa de llenado en litros por minuto):\n$$m = \\frac{260 - 140}{6 - 2} = \\frac{120}{4} = 30$$\n\n2. Sustituimos $m = 30$ y el punto $(2, 140)$ en la forma $y = mx + b$:\n$$140 = 30(2) + b$$\n$$140 = 60 + b \\implies b = 80$$\n\n3. Verificamos con el segundo punto: $30(6) + 80 = 180 + 80 = 260$.\n\nPor lo tanto, la expresión que representa a $y$ en términos de $x$ es $30x + 80$.",
+  "hint": "Representa la información como los puntos $(2, 140)$ y $(6, 260)$; calcula primero cuántos litros entran por minuto y luego determina cuánta agua había al minuto $0$.",
+  "check": {
+    "answer": "30*x + 80",
+    "options": [
+      "20*x + 100",
+      "30*x + 20",
+      "30*x + 80",
+      "30*x + 140"
+    ]
+  }
+}

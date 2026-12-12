@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0024",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de la solución positiva de la ecuación $x^2 - 2x - 48 = 0$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Buscamos dos números enteros cuyo producto sea $-48$ y cuya suma sea $-2$. Esos números son $-8$ y $6$, pues $(-8)(6) = -48$ y $-8 + 6 = -2$.\n\nFactorizamos la ecuación:\n\n$$(x - 8)(x + 6) = 0$$\n\nIgualamos cada factor a cero:\n\n$$x - 8 = 0 \\implies x = 8$$\n\n$$x + 6 = 0 \\implies x = -6$$\n\nLa solución positiva es $8$.",
+  "hint": "Factoriza el trinomio buscando dos números que multiplicados den $-48$ y sumados den $-2$.",
+  "check": {
+    "answer": "8"
+  }
+}

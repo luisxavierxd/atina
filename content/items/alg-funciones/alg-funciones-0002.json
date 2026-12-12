@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La altura de una vela encendida, en centímetros, después de $t$ horas está modelada por la función $h(t) = 18 - 3t$. ¿Cuál es la pendiente de la gráfica de $h(t)$?",
+  "options": [
+    "$-18$",
+    "$-3$",
+    "$3$",
+    "$18$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este valor toma la ordenada al origen $18$ y le cambia el signo, confundiéndola con la pendiente.",
+    "Correcta: al reescribir la función en la forma $h(t) = mt + b$, se tiene $h(t) = -3t + 18$, por lo que la pendiente es $m = -3$.",
+    "Este resultado omite el signo negativo que acompaña al término $-3t$; como la vela se consume, la pendiente debe ser negativa.",
+    "Este valor corresponde a la ordenada al origen (la altura inicial de la vela), no a la pendiente."
+  ],
+  "solution": "Una función lineal tiene la forma $h(t) = mt + b$, donde $m$ es la pendiente y $b$ es la ordenada al origen.\n\nReordenamos los términos de $h(t) = 18 - 3t$:\n\n$h(t) = -3t + 18$\n\nEl coeficiente de la variable $t$ es $-3$, por lo que la pendiente de la gráfica es $-3$.",
+  "hint": "Reordena la expresión a la forma $mt + b$ y observa qué número, con todo y su signo, multiplica a $t$.",
+  "check": {
+    "answer": "-3",
+    "options": [
+      "-18",
+      "-3",
+      "3",
+      "18"
+    ]
+  }
+}

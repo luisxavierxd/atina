@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un depósito de agua en Monterrey se llena a razón constante de $6$ litros por minuto. Si el volumen de agua $V(t)$ (en litros) se modela mediante una función lineal respecto al tiempo $t$ (en minutos) y a los $5$ minutos contiene $78$ litros, ¿cuál es la ordenada al origen de la gráfica de $V(t)$?",
+  "options": [
+    "$13$",
+    "$30$",
+    "$48$",
+    "$108$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado se obtiene al dividir $78$ entre $6$, lo cual no corresponde al volumen inicial del depósito.",
+    "Este valor es solo la cantidad de agua que ingresó durante los $5$ minutos ($6 \\cdot 5 = 30$), sin restarla del total actual.",
+    "Correcta: como $V(t) = 6t + b$ y $V(5) = 78$, se tiene $6(5) + b = 78$, de donde $b = 78 - 30 = 48$.",
+    "Este error ocurre al sumar $30$ en lugar de restarlo cuando se despeja $b$, calculando $78 + 30 = 108$."
+  ],
+  "solution": "La razón constante de llenado es la pendiente $m = 6$, por lo que la función lineal tiene la forma:\n\n$V(t) = 6t + b$\n\ndonde $b$ es la ordenada al origen (el volumen inicial cuando $t = 0$).\n\nSustituimos el dato $V(5) = 78$:\n\n$6(5) + b = 78$\n\n$30 + b = 78$\n\n$b = 78 - 30 = 48$.",
+  "hint": "Escribe la función como $V(t) = mt + b$ usando la razón de llenado como pendiente $m$, sustituye $t = 5$ con $V(5) = 78$ y despeja $b$.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "13",
+      "30",
+      "48",
+      "108"
+    ]
+  }
+}

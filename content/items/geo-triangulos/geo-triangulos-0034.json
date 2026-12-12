@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo isósceles, el ángulo desigual (opuesto a la base) mide $44^\\circ$. ¿Cuánto mide cada uno de los dos ángulos iguales?",
+  "options": [
+    "$44^\\circ$",
+    "$68^\\circ$",
+    "$92^\\circ$",
+    "$136^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: supone que todos los ángulos del triángulo son iguales, lo cual solo ocurre en un triángulo equilátero de $60^\\circ$.",
+    "Correcta: los dos ángulos iguales suman $180^\\circ - 44^\\circ = 136^\\circ$, así que cada uno mide $136^\\circ \\div 2 = 68^\\circ$.",
+    "Incorrecta: ocurre al tomar $44^\\circ$ como uno de los ángulos iguales y calcular el tercer ángulo como $180^\\circ - 2(44^\\circ) = 92^\\circ$.",
+    "Incorrecta: corresponde a la suma de los dos ángulos iguales ($180^\\circ - 44^\\circ = 136^\\circ$), olvidando dividir entre $2$."
+  ],
+  "solution": "Sea $x$ la medida de cada uno de los dos ángulos iguales del triángulo isósceles. Como los tres ángulos interiores suman $180^\\circ$:\n\n$$2x + 44^\\circ = 180^\\circ$$\n$$2x = 180^\\circ - 44^\\circ = 136^\\circ$$\n$$x = \\frac{136^\\circ}{2} = 68^\\circ$$\n\nCada uno de los ángulos iguales mide $68^\\circ$.",
+  "hint": "Resta el ángulo conocido de $180^\\circ$ para saber cuánto suman juntos los dos ángulos iguales.",
+  "check": {
+    "answer": "68",
+    "options": [
+      "44",
+      "68",
+      "92",
+      "136"
+    ]
+  }
+}

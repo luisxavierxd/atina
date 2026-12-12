@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Sea la función $f(x) = 3x - 5$. ¿Cuál es el valor de $f(4)$?",
+  "options": [
+    "$-3$",
+    "$2$",
+    "$7$",
+    "$17$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado se obtiene al restar primero $4 - 5 = -1$ y después multiplicar por $3$, lo cual incumple la jerarquía de operaciones.",
+    "Este resultado proviene de sumar $3 + 4$ en lugar de multiplicar $3 \\cdot 4$, obteniendo $3 + 4 - 5 = 2$.",
+    "Correcta: al sustituir $x = 4$ en la regla de correspondencia se obtiene $f(4) = 3(4) - 5 = 12 - 5 = 7$.",
+    "Este resultado ocurre al sumar $5$ en lugar de restarlo, calculando $3(4) + 5 = 17$."
+  ],
+  "solution": "Sustituimos $x = 4$ en la expresión de $f(x)$:\n\n$f(4) = 3(4) - 5$\n\nPrimero efectuamos la multiplicación y después la resta:\n\n$f(4) = 12 - 5 = 7$.",
+  "hint": "Reemplaza $x$ por $4$ en la función y aplica la jerarquía de operaciones: primero multiplica y luego resta.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-3",
+      "2",
+      "7",
+      "17"
+    ]
+  }
+}

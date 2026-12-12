@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La gráfica de una función cuadrática $f(x) = ax^2 + bx + c$ corta al eje $x$ en los puntos $(2, 0)$ y $(6, 0)$, y su vértice tiene coordenadas $(h, 8)$. ¿Cuál es el valor de $f(0)$?",
+  "options": [
+    "$-24$",
+    "$-12$",
+    "$8$",
+    "$24$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: por simetría $h = \\frac{2 + 6}{2} = 4$; usando $f(x) = a(x - 2)(x - 6)$ y $f(4) = 8$ se obtiene $a = -2$, de modo que $f(0) = -2(-2)(-6) = -24$.",
+    "Este error resulta de asumir $a = -1$ sin usar la ordenada del vértice para hallar el coeficiente principal, calculando $-(-2)(-6) = -12$.",
+    "Este valor confunde la ordenada al origen $f(0)$ con la ordenada del vértice ($8$).",
+    "Este error ocurre al tomar $a = 2$ positivo por un descuido de signo al resolver $-4a = 8$, obteniendo $2(-2)(-6) = 24$."
+  ],
+  "solution": "1. Por la simetría de la parábola, la abscisa del vértice es el punto medio entre las intersecciones con el eje $x$:\n\n$h = \\frac{2 + 6}{2} = 4$\n\nPor tanto, el vértice es $(4, 8)$.\n\n2. Escribimos la función en forma factorizada usando sus raíces $x = 2$ y $x = 6$:\n\n$f(x) = a(x - 2)(x - 6)$\n\n3. Sustituimos el vértice $(4, 8)$ para encontrar $a$:\n\n$8 = a(4 - 2)(4 - 6) = a(2)(-2) = -4a \\implies a = -2$\n\n4. Evaluamos en $x = 0$:\n\n$f(0) = -2(0 - 2)(0 - 6) = -2(-2)(-6) = -24$.",
+  "hint": "Encuentra primero $h$ como el punto medio de las dos raíces, escribe $f(x) = a(x - 2)(x - 6)$ para determinar $a$ con el vértice y después calcula $f(0)$.",
+  "check": {
+    "answer": "-24",
+    "options": [
+      "-24",
+      "-12",
+      "8",
+      "24"
+    ]
+  }
+}

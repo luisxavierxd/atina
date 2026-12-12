@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La gráfica de la función cuadrática $f(x) = ax^2 + bx + c$ interseca al eje $x$ en los puntos $(-2, 0)$ y $(4, 0)$, y al eje $y$ en el punto $(0, -16)$. ¿Cuál es el valor mínimo de la función $f(x)$?",
+  "options": [
+    "$-18$",
+    "$-16$",
+    "$-9$",
+    "$1$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. A partir de las raíces se escribe $f(x) = a(x + 2)(x - 4)$; con $f(0) = -8a = -16$ resulta $a = 2$. El vértice está en el punto medio $x = 1$, donde $f(1) = 2(3)(-3) = -18$.",
+    "Incorrecta. Se obtiene al confundir el valor mínimo de la parábola con su ordenada al origen $(0, -16)$.",
+    "Incorrecta. Se obtiene al suponer que $a = 1$ (ignorando el punto $(0, -16)$) y evaluar $(1 + 2)(1 - 4) = -9$.",
+    "Incorrecta. Corresponde a la coordenada $x$ del vértice ($x_v = \\frac{-2 + 4}{2} = 1$), pero omite evaluarla en la función."
+  ],
+  "solution": "Usamos la forma factorizada de la función cuadrática con las intersecciones en el eje $x$:\n\n1. Como las raíces son $x = -2$ y $x = 4$, escribimos $f(x) = a(x + 2)(x - 4)$.\n2. Usamos la ordenada al origen $(0, -16)$ para hallar $a$:\n   $$f(0) = a(0 + 2)(0 - 4) = -8a = -16 \\implies a = 2$$\n   Como $a = 2 > 0$, la parábola abre hacia arriba y tiene un mínimo en su vértice.\n3. Por simetría de la parábola, la coordenada $x$ del vértice es el punto medio de las raíces:\n   $$x_v = \\frac{-2 + 4}{2} = 1$$\n4. Evaluamos $f(1)$:\n   $$f(1) = 2(1 + 2)(1 - 4) = 2(3)(-3) = -18$$\n\nEl valor mínimo de la función es $-18$.",
+  "hint": "Escribe la función en forma factorizada $f(x) = a(x - r_1)(x - r_2)$, determina $a$ con $(0, -16)$ y usa la simetría entre las raíces para ubicar el vértice.",
+  "check": {
+    "answer": "-18",
+    "options": [
+      "-18",
+      "-16",
+      "-9",
+      "1"
+    ]
+  }
+}

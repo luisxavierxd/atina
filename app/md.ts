@@ -19,6 +19,42 @@ function inline(s: string): string {
     .replace(/`([^`]+)`/g, '<code>$1</code>');
 }
 
+const UL = /^\s*[-*•]\s+/;
+const OL = /^\s*\d+[.)]\s+/;
+const HELD = /^\s*\u0000\d+\u0000\s*$/;
+const kindOf = (l: string) => (UL.test(l) ? 'ul' : OL.test(l) ? 'ol' : 'p');
+
+/** Un bloque puede mezclar renglones de párrafo con listas: se agrupan por rachas. */
+function block(b: string): string {
+  const lines = b.split('\n').filter((l) => l.trim() !== '');
+  const out: string[] = [];
+  let i = 0;
+  while (i < lines.length) {
+    const kind = kindOf(lines[i]);
+    const run: string[] = [];
+    while (i < lines.length && kindOf(lines[i]) === kind) run.push(lines[i++]);
+    if (kind === 'p') {
+      // Una fórmula en bloque sola en su renglón no va dentro de <p>.
+      let para: string[] = [];
+      const flush = () => {
+        if (para.length) out.push(`<p>${inline(para.join('<br>'))}</p>`);
+        para = [];
+      };
+      for (const l of run) {
+        if (HELD.test(l)) {
+          flush();
+          out.push(l.trim());
+        } else para.push(l);
+      }
+      flush();
+    } else {
+      const re = kind === 'ul' ? UL : OL;
+      out.push(`<${kind}>${run.map((l) => `<li>${inline(l.replace(re, ''))}</li>`).join('')}</${kind}>`);
+    }
+  }
+  return out.join('');
+}
+
 /** Markdown a HTML seguro (el contenido se escapa antes de dar formato). */
 export function md(src: string, opts: { inline?: boolean } = {}): string {
   const math: string[] = [];
@@ -27,21 +63,7 @@ export function md(src: string, opts: { inline?: boolean } = {}): string {
     .replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => hold(renderMath(t, true)))
     .replace(/\$((?:\\\$|[^$\n])+?)\$/g, (_, t) => hold(renderMath(t, false)));
   s = esc(s).replace(/\\\$/g, '$');
-  let html: string;
-  if (opts.inline) html = inline(s.replace(/\n+/g, ' '));
-  else {
-    const blocks = s.split(/\n{2,}/);
-    html = blocks
-      .map((b) => {
-        const lines = b.split('\n').filter((l) => l.trim() !== '');
-        if (lines.length && lines.every((l) => /^\s*[-*]\s+/.test(l))) return `<ul>${lines.map((l) => `<li>${inline(l.replace(/^\s*[-*]\s+/, ''))}</li>`).join('')}</ul>`;
-        if (lines.length && lines.every((l) => /^\s*\d+[.)]\s+/.test(l))) return `<ol>${lines.map((l) => `<li>${inline(l.replace(/^\s*\d+[.)]\s+/, ''))}</li>`).join('')}</ol>`;
-        const only = b.trim();
-        if (/^\u0000\d+\u0000$/.test(only)) return only;
-        return `<p>${inline(lines.join('<br>'))}</p>`;
-      })
-      .join('');
-  }
+  const html = opts.inline ? inline(s.replace(/\n+/g, ' ')) : s.split(/\n{2,}/).map(block).join('');
   return html.replace(/\u0000(\d+)\u0000/g, (_, i) => math[Number(i)]);
 }
 

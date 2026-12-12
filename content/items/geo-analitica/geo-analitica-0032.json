@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano de un parque en Puebla, una fuente está ubicada en $P(-2, 5)$ y un quiosco en $Q(6, 1)$. Si se instala una banca exactamente en el punto medio del segmento $PQ$, ¿cuál es la coordenada $x$ de la banca?",
+  "options": [
+    "$-4$",
+    "$2$",
+    "$3$",
+    "$4$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de restar las abscisas en lugar de sumarlas: $\\frac{-2 - 6}{2} = -4$.",
+    "Correcta: la abscisa del punto medio es el promedio de las coordenadas en $x$, es decir, $x_M = \\frac{-2 + 6}{2} = \\frac{4}{2} = 2$.",
+    "Resulta de calcular la coordenada $y$ del punto medio ($\\frac{5 + 1}{2} = 3$) en lugar de la coordenada $x$.",
+    "Resulta de sumar correctamente las abscisas ($-2 + 6 = 4$) pero olvidar dividir entre $2$."
+  ],
+  "solution": "La coordenada $x$ del punto medio de un segmento con extremos $(x_1, y_1)$ y $(x_2, y_2)$ se obtiene promediando sus abscisas:\n\n$$x_M = \\frac{x_1 + x_2}{2}$$\n\nSustituimos $x_1 = -2$ y $x_2 = 6$:\n\n$$x_M = \\frac{-2 + 6}{2} = \\frac{4}{2} = 2$$\n\nLa coordenada $x$ de la banca es $2$.",
+  "hint": "Para hallar la coordenada $x$ del punto medio, promedia únicamente las primeras coordenadas de ambos puntos.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "-4",
+      "2",
+      "3",
+      "4"
+    ]
+  }
+}

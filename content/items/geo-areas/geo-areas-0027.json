@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una cisterna con forma de prisma rectangular abierta por la parte superior (sin tapa) mide $4\\text{ m}$ de largo, $3\\text{ m}$ de ancho y $2\\text{ m}$ de altura interior. Se desea impermeabilizar todo su interior, es decir, el fondo y las cuatro paredes laterales. ¿Cuántos metros cuadrados se deben impermeabilizar?",
+  "options": [
+    "$24$",
+    "$26$",
+    "$40$",
+    "$52$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error: calcula el volumen de la cisterna ($4 \\times 3 \\times 2 = 24$) en lugar del área de las superficies interiores.",
+    "Error: suma el fondo y solo dos paredes ($4 \\cdot 3 + 4 \\cdot 2 + 3 \\cdot 2 = 26$), olvidando las otras dos paredes opuestas.",
+    "Correcta: el fondo mide $4 \\times 3 = 12\\text{ m}^2$ y las cuatro paredes miden $2(4 \\times 2) + 2(3 \\times 2) = 16 + 12 = 28\\text{ m}^2$, para un total de $12 + 28 = 40\\text{ m}^2$.",
+    "Error: calcula el área superficial completa de las $6$ caras ($2(12 + 8 + 6) = 52$), sin tomar en cuenta que la cisterna no tiene tapa."
+  ],
+  "solution": "Se suman las áreas de las $5$ caras interiores:\n\n- Fondo: $4 \\times 3 = 12\\text{ m}^2$\n- Dos paredes largas: $2(4 \\times 2) = 16\\text{ m}^2$\n- Dos paredes cortas: $2(3 \\times 2) = 12\\text{ m}^2$\n\nSumando todas las superficies:\n\n$$A = 12 + 16 + 12 = 40\\text{ m}^2$$",
+  "hint": "Cuenta cuántas caras se van a impermeabilizar: el fondo aparece una sola vez, mientras que cada tipo de pared aparece dos veces.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "24",
+      "26",
+      "40",
+      "52"
+    ]
+  }
+}

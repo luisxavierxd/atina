@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n$$y = 3x$$\n$$2x + y = 30$$\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$15$",
+    "$18$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Es el valor de $x$ ($5x = 30 \\Rightarrow x = 6$), pero se solicita el valor de $y$.",
+    "Incorrecta. Corresponde a calcular $2x = 2(6) = 12$ en lugar de $y = 3x$.",
+    "Incorrecta. Surge de multiplicar los coeficientes en vez de sumarlos al reducir $2x + 3x$ (escribiendo $6x = 30 \\Rightarrow x = 5$) y calcular después $y = 3(5) = 15$.",
+    "Correcta. Al sustituir $y = 3x$ en la segunda ecuación se obtiene $5x = 30$, de donde $x = 6$ y finalmente $y = 3(6) = 18$."
+  ],
+  "solution": "Usamos el método de sustitución reemplazando $y = 3x$ en la segunda ecuación:\n\n$$2x + 3x = 30$$\n$$5x = 30$$\n$$x = \\frac{30}{5} = 6$$\n\nAhora calculamos $y$:\n\n$$y = 3(6) = 18$$\n\nComprobación: $2(6) + 18 = 12 + 18 = 30$. El valor de $y$ es **$18$**.",
+  "hint": "Sustituye $y$ por $3x$ en la segunda ecuación para hallar $x$, y no olvides calcular $y$ al final.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "6",
+      "12",
+      "15",
+      "18"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano de un sistema de riego agrícola en Sinaloa, dos válvulas se localizan en los puntos $A(-1, 2)$ y $B(5, 6)$. Se traza un canal recto a lo largo de la mediatriz del segmento $AB$ (la recta perpendicular a $AB$ que pasa por su punto medio). ¿En qué valor de $x$ corta este canal al eje horizontal?",
+  "options": [
+    "$-4$",
+    "$-\\frac{2}{3}$",
+    "$\\frac{14}{3}$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resulta de usar la misma pendiente del segmento $AB$ ($m = \\frac{2}{3}$) en lugar de la perpendicular, obteniendo $y - 4 = \\frac{2}{3}(x - 2)$ y al hacer $y = 0$, $x = -4$.",
+    "Resulta de invertir la pendiente de $AB$ pero olvidar cambiar el signo ($m = \\frac{3}{2}$), obteniendo $y - 4 = \\frac{3}{2}(x - 2)$ y al hacer $y = 0$, $x = -\\frac{2}{3}$.",
+    "Correcta: el punto medio es $M(2, 4)$ y la pendiente perpendicular es $-\\frac{3}{2}$, así que la mediatriz es $y = -\\frac{3}{2}x + 7$; al hacer $y = 0$ resulta $x = \\frac{14}{3}$.",
+    "Resulta de calcular la ordenada al origen de la mediatriz (haciendo $x = 0$) en lugar de la intersección con el eje horizontal (haciendo $y = 0$)."
+  ],
+  "solution": "1. Hallamos el punto medio $M$ del segmento $AB$:\n\n$$M = \\left(\\frac{-1 + 5}{2}, \\frac{2 + 6}{2}\\right) = (2, 4)$$\n\n2. Calculamos la pendiente del segmento $AB$:\n\n$$m_{AB} = \\frac{6 - 2}{5 - (-1)} = \\frac{4}{6} = \\frac{2}{3}$$\n\n3. Como la mediatriz es perpendicular a $AB$, su pendiente es:\n\n$$m_{\\perp} = -\\frac{3}{2}$$\n\n4. Escribimos la ecuación de la mediatriz que pasa por $M(2, 4)$:\n\n$$y - 4 = -\\frac{3}{2}(x - 2)$$\n$$y = -\\frac{3}{2}x + 3 + 4 = -\\frac{3}{2}x + 7$$\n\n5. El corte con el eje horizontal ocurre cuando $y = 0$:\n\n$$0 = -\\frac{3}{2}x + 7 \\implies \\frac{3}{2}x = 7 \\implies x = \\frac{14}{3}$$",
+  "hint": "Obtén primero el punto medio y la pendiente de $AB$, encuentra la ecuación de la recta perpendicular que pasa por ese punto medio, y luego sustituye $y = 0$.",
+  "check": {
+    "answer": "Rational(14,3)",
+    "options": [
+      "-4",
+      "Rational(-2,3)",
+      "Rational(14,3)",
+      "7"
+    ]
+  }
+}

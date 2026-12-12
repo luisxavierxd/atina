@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor del discriminante de la ecuación cuadrática $2x^2 + 7x + 3 = 0$?",
+  "options": [
+    "$-17$",
+    "$-10$",
+    "$25$",
+    "$73$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Surge de omitir elevar $b$ al cuadrado y calcular $7 - 4(2)(3) = 7 - 24 = -17$.",
+    "Surge de confundir $b^2$ con $2b$, calculando $2(7) - 4(2)(3) = 14 - 24 = -10$.",
+    "Correcto. Con $a = 2$, $b = 7$ y $c = 3$, el discriminante es $\\Delta = b^2 - 4ac = 7^2 - 4(2)(3) = 49 - 24 = 25$.",
+    "Surge de sumar $4ac$ en lugar de restarlo, calculando $49 + 24 = 73$."
+  ],
+  "solution": "1. Identificamos los coeficientes de $ax^2 + bx + c = 0$: $a = 2$, $b = 7$ y $c = 3$.\n2. Sustituimos en la fórmula del discriminante $\\Delta = b^2 - 4ac$:\n$$\\Delta = 7^2 - 4(2)(3) = 49 - 24 = 25$$",
+  "hint": "Identifica los coeficientes $a$, $b$ y $c$ en $ax^2 + bx + c = 0$ y evalúa $b^2 - 4ac$.",
+  "check": {
+    "answer": "25",
+    "options": [
+      "-17",
+      "-10",
+      "25",
+      "73"
+    ]
+  }
+}

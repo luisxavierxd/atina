@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0024",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El frente del techo a dos aguas de una cabaña en Michoacán tiene forma de triángulo isósceles. Los dos lados inclinados son iguales y forman entre sí un ángulo de $104^\\circ$ en la parte superior. ¿Cuántos grados mide cada uno de los dos ángulos iguales en la base?",
+  "answer": "38",
+  "accept": [],
+  "solution": "En un triángulo isósceles, los ángulos opuestos a los lados iguales tienen la misma medida. Llamemos $\\alpha$ a cada ángulo de la base.\n\n1. Como los ángulos interiores suman $180^\\circ$:\n$$104^\\circ + 2\\alpha = 180^\\circ$$\n2. Restamos $104^\\circ$ a ambos lados:\n$$2\\alpha = 76^\\circ$$\n3. Dividimos entre $2$:\n$$\\alpha = \\frac{76^\\circ}{2} = 38^\\circ$$\n\nCada ángulo de la base mide $38^\\circ$.",
+  "hint": "Resta el ángulo superior a $180^\\circ$ y reparte el resultado en partes iguales entre los dos ángulos de la base.",
+  "check": {
+    "answer": "38"
+  }
+}

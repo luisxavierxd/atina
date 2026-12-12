@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $ABC$, se ubica un punto $D$ sobre el lado $BC$ de tal manera que $AB = BD$ y $AD = DC$. Si el ángulo $\\angle C$ mide $34^\\circ$, ¿cuánto mide el ángulo $\\angle B$?",
+  "options": [
+    "$44^\\circ$",
+    "$68^\\circ$",
+    "$102^\\circ$",
+    "$112^\\circ$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: en $\\triangle ADC$ se obtiene $\\angle DAC = 34^\\circ$, luego el ángulo exterior $\\angle ADB = 68^\\circ$; como $AB = BD$, también $\\angle BAD = 68^\\circ$, y finalmente $\\angle B = 180^\\circ - 2(68^\\circ) = 44^\\circ$.",
+    "Corresponde a la medida de $\\angle ADB = 68^\\circ$, confundiendo cuáles son los dos ángulos iguales en el triángulo isósceles $ABD$.",
+    "Resulta de calcular el ángulo interior completo $\\angle BAC = 68^\\circ + 34^\\circ = 102^\\circ$ en lugar de $\\angle B$.",
+    "Se obtiene al restar $68^\\circ$ una sola vez de $180^\\circ$ (hallando $\\angle ADC = 112^\\circ$) en vez de restar los dos ángulos iguales de $\\triangle ABD$."
+  ],
+  "solution": "Analizamos los dos triángulos isósceles formados al trazar el segmento $AD$.\n\n1. En $\\triangle ADC$, como $AD = DC$, los ángulos opuestos a esos lados son iguales:\n$$\\angle DAC = \\angle C = 34^\\circ$$\n2. El ángulo $\\angle ADB$ es un ángulo exterior de $\\triangle ADC$ (pues $D$ está sobre el lado $BC$), por lo que equivale a la suma de los dos ángulos interiores no adyacentes:\n$$\\angle ADB = \\angle DAC + \\angle C = 34^\\circ + 34^\\circ = 68^\\circ$$\n3. En $\\triangle ABD$, como $AB = BD$, los ángulos opuestos a esos lados son iguales:\n$$\\angle BAD = \\angle ADB = 68^\\circ$$\n4. Por suma de ángulos interiores en $\\triangle ABD$:\n$$\\angle B = 180^\\circ - (68^\\circ + 68^\\circ) = 180^\\circ - 136^\\circ = 44^\\circ$$\n\nEl ángulo $\\angle B$ mide $44^\\circ$.",
+  "hint": "Empieza en el triángulo isósceles $ADC$ para hallar $\\angle DAC$ y usa la propiedad del ángulo exterior en el vértice $D$ para pasar al triángulo $ABD$.",
+  "check": {
+    "answer": "44",
+    "options": [
+      "44",
+      "68",
+      "102",
+      "112"
+    ]
+  }
+}

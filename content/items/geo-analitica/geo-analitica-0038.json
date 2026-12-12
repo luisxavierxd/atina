@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, la distancia entre los puntos $A(-1, -3)$ y $B(k, 5)$ es $10$. Si $k$ es un número negativo, ¿cuál es el valor de $k$?",
+  "options": [
+    "$-7$",
+    "$-6$",
+    "$-5$",
+    "$-3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: de $(k + 1)^2 + (5 - (-3))^2 = 10^2$ se obtiene $(k + 1)^2 = 36$; como $k < 0$, se toma $k + 1 = -6$, de donde $k = -7$.",
+    "Resulta de llegar correctamente a $k + 1 = -6$ pero olvidar restar $1$ para despejar $k$.",
+    "Resulta de cometer un error de signo al plantear $(k - 1)^2 = 36$ en lugar de $(k + 1)^2 = 36$, obteniendo $k - 1 = -6 \\implies k = -5$.",
+    "Resulta de omitir los cuadrados en la fórmula de distancia y resolver $|k + 1| + 8 = 10$, lo que da $k + 1 = -2 \\implies k = -3$."
+  ],
+  "solution": "Aplicamos la fórmula de distancia entre $A(-1, -3)$ y $B(k, 5)$:\n\n$$\\sqrt{(k - (-1))^2 + (5 - (-3))^2} = 10$$\n\nElevamos al cuadrado ambos lados y simplificamos:\n\n$$(k + 1)^2 + 8^2 = 100$$\n$$(k + 1)^2 + 64 = 100$$\n$$(k + 1)^2 = 36$$\n\nExtraemos raíz cuadrada:\n\n$$k + 1 = 6 \\quad \\text{o} \\quad k + 1 = -6$$\n\nDe aquí obtenemos $k = 5$ o $k = -7$. Como el enunciado indica que $k$ es negativo, concluimos que $k = -7$.",
+  "hint": "Sustituye los puntos en la fórmula de distancia, eleva ambos lados al cuadrado y recuerda que una ecuación de la forma $(k + 1)^2 = 36$ tiene dos soluciones.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "-6",
+      "-5",
+      "-3"
+    ]
+  }
+}

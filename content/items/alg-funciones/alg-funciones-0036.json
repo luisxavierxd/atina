@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El costo diario $C(x)$ (en miles de pesos) de operar una empacadora de aguacate en Michoacán en función de las $x$ toneladas procesadas se modela mediante $C(x) = x^2 - 6x + 14$. ¿Cuál es el costo diario mínimo, en miles de pesos?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$14$",
+    "$41$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: corresponde a la cantidad de toneladas $x = 3$ donde ocurre el mínimo, no al costo mínimo $C(3)$.",
+    "Correcta: la parábola abre hacia arriba, su vértice tiene abscisa $x = -\\frac{-6}{2(1)} = 3$ y el costo mínimo es $C(3) = 3^2 - 6(3) + 14 = 5$.",
+    "Incorrecta: es el valor de la ordenada al origen $C(0) = 14$, no el mínimo de la parábola.",
+    "Incorrecta: surge de un error de signo en la abscisa del vértice ($x = -3$), al evaluar $C(-3) = (-3)^2 - 6(-3) + 14 = 41$."
+  ],
+  "solution": "Como el coeficiente principal es $a = 1 > 0$, la gráfica de $C(x) = x^2 - 6x + 14$ es una parábola que abre hacia arriba y su valor mínimo está en el vértice.\n\n1. Hallamos la coordenada $x$ del vértice con $a = 1$ y $b = -6$:\n\n$$x_v = -\\frac{b}{2a} = -\\frac{-6}{2(1)} = 3$$\n\n2. Evaluamos $C(x)$ en $x = 3$:\n\n$$C(3) = 3^2 - 6(3) + 14 = 9 - 18 + 14 = 5$$\n\nEl costo diario mínimo es de $5$ mil pesos.",
+  "hint": "Calcula primero la coordenada $x$ del vértice de la parábola y luego evalúa la función en ese valor.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "3",
+      "5",
+      "14",
+      "41"
+    ]
+  }
+}

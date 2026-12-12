@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano de un ejido en Michoacán, donde cada unidad representa $1$ km, un pozo de agua está en $(-2, 1)$ y un almacén en $(7, 13)$. ¿Cuál es la distancia en línea recta, en kilómetros, entre el pozo y el almacén?",
+  "options": [
+    "$12$",
+    "$13$",
+    "$15$",
+    "$21$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resulta de calcular únicamente el desplazamiento vertical ($13 - 1 = 12$) e ignorar el desplazamiento horizontal.",
+    "Resulta de cometer un error de signo al restar la coordenada negativa ($7 - 2 = 5$ en vez de $7 - (-2) = 9$), lo que lleva a $\\sqrt{5^2 + 12^2} = 13$.",
+    "Correcta: las diferencias son $7 - (-2) = 9$ y $13 - 1 = 12$, por lo que $d = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15$.",
+    "Resulta de sumar directamente las distancias horizontal y vertical ($9 + 12 = 21$) en lugar de aplicar la fórmula de distancia."
+  ],
+  "solution": "Usamos la fórmula de la distancia entre dos puntos:\n\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\n\nCalculamos cada diferencia con cuidado en los signos:\n\n$$x_2 - x_1 = 7 - (-2) = 9$$\n$$y_2 - y_1 = 13 - 1 = 12$$\n\nSustituimos en la fórmula:\n\n$$d = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15$$\n\nLa distancia en línea recta es de $15$ km.",
+  "hint": "Calcula primero las diferencias horizontal y vertical poniendo atención al signo negativo de $-2$, y luego aplica el teorema de Pitágoras.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "21"
+    ]
+  }
+}

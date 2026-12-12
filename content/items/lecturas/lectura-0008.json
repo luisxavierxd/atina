@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0008",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0008",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "En línea 8, ¿qué significado adquiere la palabra «dócil»?",
+      "options": [
+        "Obediente ante las disposiciones cívicas de los vecinos.",
+        "Ajustable sin resistencia a los criterios de orden oficial.",
+        "Pacífica tras resolverse una disputa sobre linderos.",
+        "Fácil de recorrer gracias al trazado recto de sus calles."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el adjetivo no califica la conducta cívica de los vecinos ni normas creadas por ellos, sino la representación espacial que exige el cabildo.",
+        "Correcta: en el contexto del primer párrafo, «dócil» alude a un espacio que se deja someter y encuadrar en los polígonos, trazos limpios y números exactos del registro oficial.",
+        "Incorrecta: el texto no menciona ningún conflicto previo entre vecinos que haya sido pacificado.",
+        "Incorrecta: el pasaje se refiere a la conveniencia administrativa del plano en la oficina, no a la comodidad física para caminar por el barrio."
+      ],
+      "solution": "En el primer párrafo, el cabildo concibe el barrio como válido solo cuando se reduce a polígonos cerrados, trazos limpios y números exactos; por ello, «dócil» significa moldeable o ajustable a ese orden oficial.",
+      "hint": "Revisa cómo describe el cierre del primer párrafo las exigencias del cabildo respecto al barrio."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "Al comparar los puestos del tianguis con «una marea terca» (línea 17), ¿qué busca sugerir principalmente el narrador?",
+      "options": [
+        "Que el comercio callejero causa un deterioro físico comparable al de las inundaciones de agosto.",
+        "Que los vendedores se organizan en secreto para desafiar abiertamente la autoridad del licenciado Morales.",
+        "Que la actividad comercial del barrio se extiende de forma reiterada y persistente más allá de los límites normativos.",
+        "Que el tianguis solo prospera cuando las condiciones del arroyo permiten el paso de los comerciantes."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el texto no señala daños materiales causados por el tianguis; las lluvias de agosto aparecen más adelante con otro propósito.",
+        "Incorrecta: la imagen de la marea remite a un avance orgánico y cotidiano, no a una conspiración deliberada contra un funcionario.",
+        "Correcta: «marea» evoca el vaivén periódico de cada jueves y «terca» subraya su insistencia frente a unas ordenanzas que no logran contenerlo.",
+        "Incorrecta: el arroyo se menciona como referencia geográfica seca al inicio del párrafo, sin relación causal con la prosperidad del mercado."
+      ],
+      "solution": "El símil «como una marea terca», vinculado con «cada jueves» y con «ordenanzas municipales», sugiere que el tianguis reaparece de modo constante e incontenible, desbordando las reglas formales.",
+      "hint": "Observa la frecuencia con que ocurre el tianguis y cómo reaccionan ante él las ordenanzas municipales en ese mismo párrafo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué se puede inferir sobre la postura de Aurelio frente a las exigencias oficiales de su trabajo?",
+      "options": [
+        "Cree que sus anotaciones marginales convencerán al cabildo de suspender el nuevo cobro predial.",
+        "Decide incumplir las instrucciones de su superior para entregar un mapa basado únicamente en los acuerdos vecinales.",
+        "Atribuye las imprecisiones de los planos a la desconfianza de los habitantes hacia los funcionarios municipales.",
+        "Considera una cuestión de honestidad registrar las prácticas comunitarias del barrio, aun sabiendo que las autoridades ignorarán ese apunte."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: el texto indica explícitamente que Aurelio sabe que nadie en el cabildo consultará sus marcas a lápiz.",
+        "Incorrecta: Aurelio sí cumple con la encomienda oficial y calca con tinta china las manzanas reglamentarias para el licenciado Morales.",
+        "Incorrecta: los vecinos no obstaculizan su labor —doña Eduviges incluso le ofrece agua de limón—; el desfase nace de los criterios rígidos del catastro.",
+        "Correcta: aunque elabora el plano reglamentario y asume que sus trazos de grafito pasarán inadvertidos para el cabildo, decide incluirlos porque omitirlos le resultaría una forma de falsedad."
+      ],
+      "solution": "En el cuarto párrafo, Aurelio cumple el encargo en tinta, pero añade a lápiz la vereda, el pozo común y las esquinas inundables porque, pese a saber que el cabildo no leerá esas marcas, dejarlas fuera le parecería una falsedad.",
+      "hint": "Presta atención a lo que hace Aurelio con el lápiz de grafito al regresar a su escritorio y al motivo íntimo que lo impulsa."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 3–5: «Como agrimensor municipal, tenía el encargo de actualizar la cartografía antes de que el cabildo aprobara el nuevo cobro predial.»",
+        "Líneas 10–11: «Sin embargo, apenas Aurelio cruzaba la barranca del arroyo seco, las reglas de la oficina empezaban a resquebrajarse.»",
+        "Líneas 38–40: «Sabía que nadie en el cabildo consultaría aquellas marcas tenues, pero omitirlas del pliego le habría parecido una forma callada de falsedad.»",
+        "Líneas 32–34: «calcó con estilógrafo de tinta china las manzanas reglamentarias que el licenciado Morales aguardaba para la sesión del viernes.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: este fragmento solo expone la tarea laboral asignada a Aurelio, no su juicio personal frente a ella.",
+        "Incorrecta: muestra el desajuste entre las normas administrativas y la realidad del barrio, pero no la convicción ética con que Aurelio decide anotar esa realidad.",
+        "Correcta: demuestra directamente que Aurelio incluye sus apuntes por honestidad («omitirlas del pliego le habría parecido una forma callada de falsedad») pese a saber que el cabildo no los consultará.",
+        "Incorrecta: únicamente evidencia que Aurelio cumplió con el plano oficial en tinta, sin explicar su postura hacia las prácticas comunitarias."
+      ],
+      "solution": "La cita sobre «aquellas marcas tenues» prueba tanto que Aurelio sabe que las autoridades las ignorarán como que considera deshonesto excluir del plano la vida cotidiana del barrio.",
+      "hint": "Busca la oración del cuarto párrafo que explica la razón personal por la que Aurelio decide conservar sus apuntes a lápiz.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "En el cierre del relato, ¿qué sugiere el contraste simbólico entre el pliego entintado (línea 47) y las marcas de grafito?",
+      "options": [
+        "Que la representación institucional goza de reconocimiento oficial, pero no agota ni reemplaza los lazos reales que estructuran la comunidad.",
+        "Que los documentos conservados en los archivos públicos pierden vigencia antes que las costumbres de los barrios.",
+        "Que la labor cartográfica carece de utilidad mientras los pobladores no regularicen sus propiedades.",
+        "Que el cabildo terminará integrando los acuerdos vecinales dentro del mismo mapa fiscal."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la tinta simboliza la versión oficial que se exhibe como verdad fija en la vitrina, mientras el grafito alude a los acuerdos cotidianos que, aunque efímeros en el papel, sostienen las fronteras reales de la comunidad.",
+        "Incorrecta: invierte la imagen del texto, donde es el grafito el que se borra con el tiempo mientras el pliego entintado permanece resguardado en la vitrina.",
+        "Incorrecta: el desenlace no culpa a los vecinos ni declara inútil la cartografía; más bien reflexiona sobre los límites de toda representación administrativa.",
+        "Incorrecta: el relato subraya la separación persistente entre ambas ciudades y advierte que el grafito se irá borrando sin ser atendido por las autoridades."
+      ],
+      "solution": "El contraste entre el pliego entintado en la vitrina y el grafito que se borra, seguido de la intuición final de Aurelio, sugiere que las normas oficiales tienen legitimidad formal pero no logran abarcar los acuerdos sociales que realmente articulan al barrio.",
+      "hint": "Relaciona el destino del pliego entintado y del grafito con la última oración del relato."
+    }
+  ]
+}

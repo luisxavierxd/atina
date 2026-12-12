@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un grupo de estudiantes de Guadalajara renta una camioneta por $2400$ pesos en total, repartiendo el costo en partes iguales. Si al final $2$ estudiantes cancelan, cada uno de los restantes debe pagar $100$ pesos más. ¿Cuántos estudiantes había originalmente en el grupo?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$10$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Corresponde a la cantidad de estudiantes que quedaron tras las cancelaciones ($8 - 2 = 6$), no al grupo original; también surge de invertir los signos al factorizar $(n + 8)(n - 6) = 0$.",
+    "Correcta: al resolver $\\frac{2400}{n - 2} - \\frac{2400}{n} = 100$ se llega a $n^2 - 2n - 48 = 0$, cuya solución positiva es $n = 8$.",
+    "Se obtiene al sumar $2$ a $8$, creyendo que $8$ era el número final de estudiantes y no el original.",
+    "Proviene de dividir $2400$ entre $100$ (obteniendo $24$) y dividir ese resultado entre $2$ sin plantear la relación cuadrática."
+  ],
+  "solution": "Sea $n$ el número original de estudiantes ($n > 2$). Originalmente cada uno pagaría $\\frac{2400}{n}$ pesos, y al cancelar $2$ personas cada restante paga $\\frac{2400}{n - 2}$ pesos.\n\nLa diferencia es de $100$ pesos:\n\n$$\\frac{2400}{n - 2} - \\frac{2400}{n} = 100$$\n\nDividimos toda la ecuación entre $100$:\n\n$$\\frac{24}{n - 2} - \\frac{24}{n} = 1$$\n\nMultiplicamos por $n(n - 2)$:\n\n$$24n - 24(n - 2) = n(n - 2)$$\n$$24n - 24n + 48 = n^2 - 2n$$\n$$n^2 - 2n - 48 = 0$$\n\nFactorizamos:\n\n$$(n - 8)(n + 6) = 0$$\n\nComo $n$ debe ser positivo, $n = 8$. Verificación: con $8$ estudiantes pagan $300$ pesos cada uno; con $6$, pagan $400$ pesos ($100$ pesos más).",
+  "hint": "Expresa el pago por persona antes y después de las cancelaciones en función de $n$ y plantea que su diferencia es $100$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $y$ en el siguiente sistema de ecuaciones?\n$$x + y = 14$$\n$$x - y = 6$$",
+  "options": [
+    "$4$",
+    "$8$",
+    "$10$",
+    "$20$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al restar la segunda ecuación de la primera se elimina $x$ y se obtiene $2y = 8$, por lo que $y = 4$.",
+    "Incorrecta. Al restar ambas ecuaciones se obtiene $2y = 8$, pero se olvida dividir entre $2$ para despejar $y$.",
+    "Incorrecta. Corresponde al valor de $x$ ($2x = 20 \\Rightarrow x = 10$), pero el problema pide el valor de $y$.",
+    "Incorrecta. Es el resultado de sumar $14 + 6 = 20$, que equivale a $2x$, sin despejar $y$."
+  ],
+  "solution": "Restamos la segunda ecuación de la primera para eliminar $x$:\n\n$$(x + y) - (x - y) = 14 - 6$$\n$$x + y - x + y = 8$$\n$$2y = 8$$\n$$y = \\frac{8}{2} = 4$$\n\nComprobación: con $y = 4$, se tiene $x = 10$; así, $10 + 4 = 14$ y $10 - 4 = 6$. El valor de $y$ es **$4$**.",
+  "hint": "Resta la segunda ecuación de la primera para eliminar $x$ en un solo paso.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "8",
+      "10",
+      "20"
+    ]
+  }
+}

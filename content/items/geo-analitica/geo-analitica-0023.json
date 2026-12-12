@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la pendiente de la recta que pasa por los puntos $P(1, 5)$ y $Q(4, -1)$?",
+  "options": [
+    "$-2$",
+    "$-\\frac{1}{2}$",
+    "$\\frac{4}{3}$",
+    "$2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La pendiente es $m = \\frac{-1 - 5}{4 - 1} = \\frac{-6}{3} = -2$.",
+    "Resulta de invertir la fórmula de la pendiente, dividiendo el cambio en $x$ entre el cambio en $y$: $\\frac{4 - 1}{-1 - 5} = -\\frac{1}{2}$.",
+    "Se comete un error de signo en el numerador al calcular $-1 + 5 = 4$ en vez de $-1 - 5 = -6$, obteniendo $\\frac{4}{3}$.",
+    "Proviene de invertir el orden de la resta solo en el numerador ($\\frac{5 - (-1)}{4 - 1} = 2$) o de omitir el signo negativo final."
+  ],
+  "solution": "Usamos la fórmula de la pendiente entre $P(x_1, y_1)$ y $Q(x_2, y_2)$:\n\n$m = \\frac{y_2 - y_1}{x_2 - x_1}$\n\nSustituimos $P(1, 5)$ y $Q(4, -1)$:\n\n$m = \\frac{-1 - 5}{4 - 1} = \\frac{-6}{3} = -2$.",
+  "hint": "Divide el cambio vertical ($y_2 - y_1$) entre el cambio horizontal ($x_2 - x_1$) respetando el mismo orden de los puntos.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-2",
+      "Rational(-1,2)",
+      "Rational(4,3)",
+      "2"
+    ]
+  }
+}

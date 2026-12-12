@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo $ABC$, con ángulo recto en $C$, el cateto opuesto al ángulo $A$ mide $3\\text{ cm}$, el cateto adyacente mide $4\\text{ cm}$ y la hipotenusa mide $5\\text{ cm}$. ¿Cuál es el valor de $\\cos A$?",
+  "options": [
+    "$\\frac{3}{5}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{5}{4}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $\\frac{3}{5}$ corresponde a $\\sin A$ (cateto opuesto entre hipotenusa), no a $\\cos A$.",
+    "Incorrecta: $\\frac{3}{4}$ corresponde a $\\tan A$ (cateto opuesto entre cateto adyacente).",
+    "Correcta: el coseno de un ángulo agudo es la razón entre el cateto adyacente y la hipotenusa, es decir, $\\cos A = \\frac{4}{5}$.",
+    "Incorrecta: $\\frac{5}{4}$ resulta de invertir la razón del coseno (hipotenusa entre cateto adyacente, que es $\\sec A$)."
+  ],
+  "solution": "En un triángulo rectángulo, el coseno de un ángulo agudo se define como:\n\n$$\\cos A = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}}$$\n\nSustituyendo las medidas dadas:\n\n$$\\cos A = \\frac{4}{5}$$",
+  "hint": "Recuerda la definición de coseno en un triángulo rectángulo: relaciona el cateto adyacente con la hipotenusa.",
+  "check": {
+    "answer": "Rational(4,5)",
+    "options": [
+      "Rational(3,5)",
+      "Rational(3,4)",
+      "Rational(4,5)",
+      "Rational(5,4)"
+    ]
+  }
+}

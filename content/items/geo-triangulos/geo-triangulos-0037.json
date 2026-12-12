@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Sobre un terreno plano se instalan dos postes verticales de telecomunicaciones separados $12\\text{ m}$ entre sí. Uno mide $5\\text{ m}$ de altura y el otro mide $14\\text{ m}$. Si se tiende un cable recto desde la punta de un poste hasta la punta del otro, ¿cuál es la longitud del cable, en metros?",
+  "options": [
+    "$9$",
+    "$13$",
+    "$15$",
+    "$21$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde únicamente a la diferencia de alturas entre los dos postes ($14 - 5 = 9\\text{ m}$).",
+    "Incorrecta: resulta de aplicar el teorema de Pitágoras con la altura del poste menor ($5\\text{ m}$) en vez de la diferencia de alturas ($\\sqrt{5^2 + 12^2} = 13\\text{ m}$).",
+    "Correcta: al trazar una horizontal desde la punta del poste menor se forma un triángulo rectángulo de catetos $12\\text{ m}$ y $14 - 5 = 9\\text{ m}$, cuya hipotenusa es $\\sqrt{9^2 + 12^2} = 15\\text{ m}$.",
+    "Incorrecta: proviene de sumar directamente la diferencia de alturas con la separación horizontal ($9 + 12 = 21\\text{ m}$) en lugar de usar Pitágoras."
+  ],
+  "solution": "Trazamos un segmento horizontal desde la punta del poste de $5\\text{ m}$ hasta el poste de $14\\text{ m}$. Esto forma un triángulo rectángulo cuya hipotenusa es el cable:\n\n1. Cateto horizontal (separación entre postes): $12\\text{ m}$.\n2. Cateto vertical (diferencia de alturas): $14 - 5 = 9\\text{ m}$.\n3. Aplicamos el teorema de Pitágoras para la longitud $c$ del cable:\n\n$$c = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15$$\n\nLa longitud del cable es $15\\text{ m}$.",
+  "hint": "Imagina una línea horizontal a la altura del poste más bajo para formar un triángulo rectángulo en la parte superior.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "9",
+      "13",
+      "15",
+      "21"
+    ]
+  }
+}

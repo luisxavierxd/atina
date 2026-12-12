@@ -2,6 +2,7 @@
 import { MASTERY_LABEL, type Mastery } from '../engine/mastery';
 import { esc } from './md';
 import { store } from './store';
+import { APP } from './brand';
 
 const svg = (d: string, extra = '') =>
   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${extra}>${d}</svg>`;
@@ -13,7 +14,7 @@ export const ICON = {
   back: svg('<path d="M15 18l-6-6 6-6"/>'),
   chev: svg('<path d="M9 6l6 6-6 6"/>'),
   gear: svg('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/>'),
-  strike: svg('<path d="M5 12h14"/><path d="M8 6h8M8 18h8" opacity=".35"/>'),
+  strike: svg('<path d="M4 17l3.5-10L11 17M5.3 13.5h4.4M14 17V7h3a2.5 2.5 0 0 1 0 5h-3m0 0h3.5a2.5 2.5 0 0 1 0 5H14"/><path d="M2 12h20" stroke-width="2.2"/>'),
   flag: svg('<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>'),
   bulb: svg('<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>'),
   eye: svg('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'),
@@ -44,6 +45,9 @@ export function bubble(level: Mastery, sec?: SecKey, up = false) {
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 
+/** “1 habilidad”, “2 habilidades”. */
+export const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
 export function fmtDuration(ms: number): string {
   const s = Math.max(0, Math.round(ms / 1000));
   const m = Math.floor(s / 60);
@@ -60,7 +64,7 @@ export function daysUntil(date: string | null): number | null {
 
 export function topbar(opts: { back?: string; title?: string } = {}) {
   return `<header class="topbar"><div class="topbar__in">
-    ${opts.back ? `<a class="back" href="${opts.back}">${ICON.back}<span>${esc(opts.title ?? 'Volver')}</span></a><span style="margin-right:auto"></span>` : `<a class="topbar__brand" href="#/">${ICON.logo}<span>${esc(store.content.profile.name)}<small>Práctica adaptativa</small></span></a>`}
+    ${opts.back ? `<a class="back" href="${opts.back}">${ICON.back}<span>${esc(opts.title ?? 'Volver')}</span></a><span style="margin-right:auto"></span>` : `<a class="topbar__brand" href="#/">${ICON.logo}<span>${esc(APP.name)}<small>${esc(store.content.profile.name)} · no oficial</small></span></a>`}
     <a class="icon-btn" href="#/ajustes" aria-label="Ajustes">${ICON.gear}</a>
   </div></header>`;
 }

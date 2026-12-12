@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n$$3x - 4y = 10$$\n$$2x + 5y = -1$$\n¿Cuál es el valor de $x - y$?",
+  "options": [
+    "$-3$",
+    "$1$",
+    "$2$",
+    "$3$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de invertir el orden de la resta y calcular $y - x = -1 - 2 = -3$.",
+    "Incorrecta. Surge de cometer un error de signo al sustituir $y = -1$ en $x - y$ (calculando $2 - 1 = 1$), o bien de calcular $x + y$.",
+    "Incorrecta. Corresponde únicamente al valor de $x$, olvidando restar el valor de $y$.",
+    "Correcta. Al resolver el sistema se obtiene $x = 2$ y $y = -1$, por lo que $x - y = 2 - (-1) = 3$."
+  ],
+  "solution": "Para eliminar $x$, multiplicamos la primera ecuación por $2$ y la segunda por $3$:\n\n$$6x - 8y = 20$$\n$$6x + 15y = -3$$\n\nRestamos la primera ecuación de la segunda:\n\n$$(6x + 15y) - (6x - 8y) = -3 - 20$$\n$$23y = -23 \\Rightarrow y = -1$$\n\nSustituimos $y = -1$ en $2x + 5y = -1$:\n\n$$2x + 5(-1) = -1 \\Rightarrow 2x - 5 = -1 \\Rightarrow 2x = 4 \\Rightarrow x = 2$$\n\nFinalmente calculamos $x - y$:\n\n$$x - y = 2 - (-1) = 2 + 1 = 3$$\n\nComprobación: $3(2) - 4(-1) = 6 + 4 = 10$ y $2(2) + 5(-1) = 4 - 5 = -1$. La respuesta es **$3$**.",
+  "hint": "Multiplica cada ecuación por un número adecuado para eliminar $x$, halla $x$ y $y$, y ten cuidado con los signos al evaluar $x - y$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-3",
+      "1",
+      "2",
+      "3"
+    ]
+  }
+}

@@ -18,14 +18,26 @@ export const sectionScore = (n: Normal, line: ScoreLine, scale: [number, number]
 export const subscoreScore = (n: Normal, line: ScoreLine, scale: [number, number]) => band(n, line, scale, 1);
 
 /**
- * Combina habilidades en un nivel compuesto: media ponderada de μ y σ de la media
- * (suponiendo independencia), con piso para no prometer más precisión de la real.
+ * Correlación supuesta entre los errores de nivel de habilidades hermanas. Las habilidades de
+ * una persona no son independientes: promediar 20 priors N(0,1) como si lo fueran daría un
+ * intervalo falsamente angosto antes de responder nada.
  */
-export function composite(states: { s: SkillState; w: number }[], floor = 0.15): Normal {
+export const SKILL_RHO = 0.7;
+export const SECTION_RHO = 0.5;
+
+/**
+ * Combina habilidades en un nivel compuesto: media ponderada de μ; varianza de la media con
+ * correlación ρ entre pares, con piso para no prometer más precisión de la real.
+ */
+export function composite(states: { s: SkillState; w: number }[], floor = 0.15, rho = SKILL_RHO): Normal {
   const W = states.reduce((a, x) => a + x.w, 0);
   if (W === 0) return { mu: 0, sigma: 1 };
   const mu = states.reduce((a, x) => a + x.w * x.s.mu, 0) / W;
-  const v = states.reduce((a, x) => a + (x.w * x.s.sigma) ** 2, 0) / (W * W);
+  const a = states.map((x) => x.w * x.s.sigma);
+  const sum = a.reduce((p, x) => p + x, 0);
+  const sq = a.reduce((p, x) => p + x * x, 0);
+  // Σ_i Σ_j ρ_ij a_i a_j con ρ_ii = 1 y ρ_ij = ρ: (1 − ρ)·Σa² + ρ·(Σa)²
+  const v = ((1 - rho) * sq + rho * sum * sum) / (W * W);
   return { mu, sigma: Math.max(floor, Math.sqrt(v)) };
 }
 
@@ -48,18 +60,16 @@ export function estimateExam(profile: ExamProfile, skills: Skill[], state: Recor
       subscores[sub] = { ...subscoreScore(th, profile.scoreMap.subscore, profile.subscoreScale), theta: th };
       subParts.push({ s: { ...fallback, mu: th.mu, sigma: th.sigma }, w: profile.subscoreWeights[sub] ?? 1 });
     }
-    const th = composite(subParts);
+    const th = composite(subParts, 0.15, SKILL_RHO);
     sections[sec.id] = { ...sectionScore(th, profile.scoreMap.section, sec.scale), theta: th };
   }
   const parts = Object.values(sections);
-  const total: ScoreBand = {
-    score: parts.reduce((a, p) => a + p.score, 0),
-    // Las partes son independientes: el intervalo total suma en cuadratura.
-    lo: 0,
-    hi: 0,
-  };
-  const halfSq = parts.reduce((a, p) => a + ((p.hi - p.lo) / 2) ** 2, 0);
-  const half = Math.round(Math.sqrt(halfSq) / 10) * 10;
+  const total: ScoreBand = { score: parts.reduce((a, p) => a + p.score, 0), lo: 0, hi: 0 };
+  // Las partes están correlacionadas (ρ entre secciones): suman entre cuadratura y suma lineal.
+  const halves = parts.map((p) => (p.hi - p.lo) / 2);
+  const hs = halves.reduce((a, h) => a + h, 0);
+  const hsq = halves.reduce((a, h) => a + h * h, 0);
+  const half = Math.round(Math.sqrt((1 - SECTION_RHO) * hsq + SECTION_RHO * hs * hs) / 10) * 10;
   total.lo = Math.max(profile.total[0], total.score - half);
   total.hi = Math.min(profile.total[1], total.score + half);
   return { total, sections, subscores };

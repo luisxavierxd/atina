@@ -1,0 +1,28 @@
+{
+  "id": "alg-cuadraticas-0030",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $r$ y $s$ son las dos soluciones de la ecuación $2x^2 - 7x + 4 = 0$, ¿cuál es el valor de $r^2 + s^2$?",
+  "answer": "33/4",
+  "accept": [
+    "8.25",
+    "66/8"
+  ],
+  "solution": "Primero verificamos que las soluciones sean reales: $\\Delta = (-7)^2 - 4(2)(4) = 49 - 32 = 17 > 0$.\n\nPara una ecuación cuadrática $ax^2 + bx + c = 0$, la suma y el producto de sus raíces $r$ y $s$ cumplen:\n\n$$r + s = -\\frac{b}{a} = -\\frac{-7}{2} = \\frac{7}{2}$$\n\n$$rs = \\frac{c}{a} = \\frac{4}{2} = 2$$\n\nUsamos la identidad algebraica $(r + s)^2 = r^2 + 2rs + s^2$ para despejar $r^2 + s^2$:\n\n$$r^2 + s^2 = (r + s)^2 - 2rs = \\left(\\frac{7}{2}\\right)^2 - 2(2) = \\frac{49}{4} - 4 = \\frac{49 - 16}{4} = \\frac{33}{4}$$\n\nPor lo tanto, el valor de $r^2 + s^2$ es $\\frac{33}{4}$ (o $8.25$).",
+  "hint": "Expresa $r^2 + s^2$ en términos de $r + s$ y $rs$ usando $(r + s)^2 = r^2 + 2rs + s^2$, y calcula la suma y el producto de las raíces a partir de los coeficientes.",
+  "check": {
+    "answer": "Rational(33,4)"
+  }
+}

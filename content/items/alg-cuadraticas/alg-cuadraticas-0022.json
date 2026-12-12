@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0022",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de la solución positiva de la ecuación $(x - 6)(x + 4) = 0$?",
+  "answer": "6",
+  "accept": [],
+  "solution": "Por la propiedad del producto cero, al menos uno de los factores debe ser igual a cero:\n\n$$x - 6 = 0 \\quad \\text{o} \\quad x + 4 = 0$$\n\nDespejamos $x$ en cada caso:\n\n$$x = 6 \\quad \\text{o} \\quad x = -4$$\n\nPor lo tanto, la solución positiva es $6$.",
+  "hint": "Cuando el producto de dos factores es cero, iguala cada factor a cero por separado.",
+  "check": {
+    "answer": "6"
+  }
+}

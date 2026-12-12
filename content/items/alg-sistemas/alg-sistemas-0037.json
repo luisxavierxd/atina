@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En la caja de una cafetería hay $30$ billetes en total, todos de $50$ pesos y de $200$ pesos. Si el monto total es de $3\\,300$ pesos, ¿cuántos billetes de $200$ pesos hay en la caja?",
+  "options": [
+    "$9$",
+    "$12$",
+    "$18$",
+    "$22$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Al restar $x + y = 30$ de $x + 4y = 66$, se omite restar $y$ de $4y$ y se resuelve $4y = 36 \\Rightarrow y = 9$ (o se divide el excedente $1\\,800$ entre $200$ en vez de entre $150$).",
+    "Correcta. El sistema $x + y = 30$ y $50x + 200y = 3\\,300$ (equivalente a $x + 4y = 66$) produce $3y = 36$, de donde $y = 12$ billetes de $200$ pesos.",
+    "Incorrecta. Corresponde a la cantidad de billetes de $50$ pesos ($x = 18$), no a la de billetes de $200$ pesos.",
+    "Incorrecta. Resulta de dividir directamente $3\\,300$ entre la diferencia de denominaciones ($200 - 50 = 150$), sin descontar el valor de $30$ billetes de $50$ pesos."
+  ],
+  "solution": "Sea $x$ la cantidad de billetes de $50$ pesos y $y$ la cantidad de billetes de $200$ pesos. Planteamos el sistema:\n\n$$x + y = 30$$\n$$50x + 200y = 3\\,300$$\n\nDividimos la segunda ecuación entre $50$ para simplificar los números:\n\n$$x + 4y = 66$$\n\nRestamos la primera ecuación de esta última:\n\n$$(x + 4y) - (x + y) = 66 - 30$$\n$$3y = 36 \\Rightarrow y = 12$$\n\nComprobación: entonces $x = 30 - 12 = 18$, y el monto es $18(50) + 12(200) = 900 + 2\\,400 = 3\\,300$ pesos. Hay **$12$** billetes de $200$ pesos.",
+  "hint": "Plantea una ecuación para la cantidad total de billetes y otra para el dinero total; luego divide la segunda entre $50$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "9",
+      "12",
+      "18",
+      "22"
+    ]
+  }
+}

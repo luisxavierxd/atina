@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0036",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una plaza pública hay una fuente circular de $4\\text{ m}$ de radio rodeada exteriormente por una banqueta de $3\\text{ m}$ de ancho uniforme, de modo que ambos bordes forman círculos concéntricos. Si el área de la banqueta es de $k\\pi\\text{ m}^2$, ¿cuál es el valor de $k$?",
+  "answer": "33",
+  "accept": [],
+  "solution": "El radio del círculo interior (la fuente) es $r = 4\\text{ m}$. Al sumar el ancho de la banqueta, el radio del círculo exterior es:\n\n$$R = 4 + 3 = 7\\text{ m}$$\n\nEl área de la banqueta es la diferencia entre el área del círculo mayor y el área del círculo menor:\n\n$$A = \\pi R^2 - \\pi r^2 = \\pi(7^2 - 4^2) = \\pi(49 - 16) = 33\\pi\\text{ m}^2$$\n\nPor lo tanto, el valor de $k$ es $33$.",
+  "hint": "Calcula el radio del círculo exterior sumando el ancho de la banqueta y resta el área de la fuente al área total.",
+  "check": {
+    "answer": "33"
+  }
+}

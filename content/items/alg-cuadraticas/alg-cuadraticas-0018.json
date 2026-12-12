@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el menor valor entero de $k$ para el cual la ecuación $x^2 - 6x + k = 0$ no tiene soluciones reales?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Surge de confundir $(-6)^2$ con $2(6) = 12$ en el discriminante, planteando $12 - 4k < 0$ ($k > 3$) y eligiendo el entero $4$.",
+    "Surge de invertir el sentido de la desigualdad ($k < 9$) y tomar el entero anterior; con $k = 8$ la ecuación tiene dos soluciones reales.",
+    "Surge de plantear $\\Delta = 0$ en lugar de $\\Delta < 0$; con $k = 9$ la ecuación $(x - 3)^2 = 0$ sí tiene una solución real ($x = 3$).",
+    "Correcto. Para que no existan soluciones reales debe cumplirse $\\Delta = 36 - 4k < 0$, es decir, $k > 9$, por lo que el menor entero es $10$."
+  ],
+  "solution": "1. Una ecuación cuadrática no tiene soluciones reales cuando su discriminante es estrictamente menor que cero ($\\Delta < 0$).\n2. Con $a = 1$, $b = -6$ y $c = k$, planteamos la desigualdad:\n$$(-6)^2 - 4(1)(k) < 0$$\n$$36 - 4k < 0$$\n3. Despejamos $k$:\n$$36 < 4k \\implies k > 9$$\n4. El menor número entero mayor que $9$ es $k = 10$.",
+  "hint": "Plantea la condición que debe cumplir el discriminante $b^2 - 4ac$ para que la raíz cuadrada de la fórmula general no sea un número real.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "4",
+      "8",
+      "9",
+      "10"
+    ]
+  }
+}

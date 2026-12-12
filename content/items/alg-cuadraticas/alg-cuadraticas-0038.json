@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $x^2 - 4x = 8$?",
+  "options": [
+    "$-2 + 2\\sqrt{3}$",
+    "$2 + \\sqrt{3}$",
+    "$2 + 2\\sqrt{3}$",
+    "$2 + 4\\sqrt{3}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error de signo en $-b$ al usar la fórmula general: se tomó $-4$ en lugar de $-(-4) = 4$.",
+    "Proviene de simplificar mal el radical $\\sqrt{48}$ como $2\\sqrt{3}$ en vez de $4\\sqrt{3}$, obteniendo $\\frac{4 + 2\\sqrt{3}}{2} = 2 + \\sqrt{3}$.",
+    "Correcta: reescribiendo como $x^2 - 4x - 8 = 0$ se obtiene $x = \\frac{4 \\pm 4\\sqrt{3}}{2} = 2 \\pm 2\\sqrt{3}$, cuya solución positiva es $2 + 2\\sqrt{3}$.",
+    "Resulta de dividir entre $2$ únicamente el término $4$ y olvidar dividir $4\\sqrt{3}$ entre $2$."
+  ],
+  "solution": "Primero igualamos la ecuación a cero:\n\n$$x^2 - 4x - 8 = 0$$\n\nAplicamos la fórmula general con $a = 1$, $b = -4$ y $c = -8$:\n\n$$x = \\frac{-(-4) \\pm \\sqrt{(-4)^2 - 4(1)(-8)}}{2(1)} = \\frac{4 \\pm \\sqrt{16 + 32}}{2} = \\frac{4 \\pm \\sqrt{48}}{2}$$\n\nSimplificamos el radical $\\sqrt{48} = \\sqrt{16 \\cdot 3} = 4\\sqrt{3}$ y dividimos ambos términos entre $2$:\n\n$$x = \\frac{4 \\pm 4\\sqrt{3}}{2} = 2 \\pm 2\\sqrt{3}$$\n\nComo $2\\sqrt{3} = \\sqrt{12} > 2$, tenemos que $2 - 2\\sqrt{3} < 0$. Así, la solución positiva es $2 + 2\\sqrt{3}$.",
+  "hint": "Pasa el $8$ al lado izquierdo, aplica la fórmula general y simplifica $\\sqrt{48}$ sacando el mayor cuadrado perfecto.",
+  "check": {
+    "answer": "2 + 2*sqrt(3)",
+    "options": [
+      "-2 + 2*sqrt(3)",
+      "2 + sqrt(3)",
+      "2 + 2*sqrt(3)",
+      "2 + 4*sqrt(3)"
+    ]
+  }
+}

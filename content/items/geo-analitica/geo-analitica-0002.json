@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la pendiente de la recta que pasa por los puntos $P(1, 2)$ y $Q(3, 8)$?",
+  "options": [
+    "$-3$",
+    "$\\frac{1}{3}$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene por un error de signo al invertir el orden de la resta solo en el numerador o solo en el denominador: $\\frac{2 - 8}{3 - 1} = -3$.",
+    "Se obtiene al invertir la fórmula de la pendiente, dividiendo el cambio en $x$ entre el cambio en $y$: $\\frac{3 - 1}{8 - 2} = \\frac{2}{6} = \\frac{1}{3}$.",
+    "Correcta. La pendiente es el cociente del cambio en $y$ entre el cambio en $x$: $m = \\frac{8 - 2}{3 - 1} = \\frac{6}{2} = 3$.",
+    "Se obtiene al calcular únicamente la diferencia de las ordenadas ($8 - 2 = 6$) y omitir la división entre $3 - 1$."
+  ],
+  "solution": "La pendiente $m$ de la recta que pasa por $P(x_1, y_1)$ y $Q(x_2, y_2)$ está dada por:\n\n$$m = \\frac{y_2 - y_1}{x_2 - x_1}$$\n\nAl sustituir $P(1, 2)$ y $Q(3, 8)$:\n\n$$m = \\frac{8 - 2}{3 - 1} = \\frac{6}{2} = 3$$\n\nLa pendiente de la recta es $3$.",
+  "hint": "Divide el cambio vertical ($y_2 - y_1$) entre el cambio horizontal ($x_2 - x_1$) manteniendo el mismo orden de los puntos.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-3",
+      "Rational(1,3)",
+      "3",
+      "6"
+    ]
+  }
+}

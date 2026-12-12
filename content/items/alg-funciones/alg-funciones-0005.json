@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para la función $f(x) = \\frac{x + 4}{3x + 5}$, ¿qué valor de $x$ NO pertenece a su dominio?",
+  "options": [
+    "$-4$",
+    "$-\\frac{5}{3}$",
+    "$-\\frac{3}{5}$",
+    "$\\frac{5}{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este valor anula el numerador ($x + 4 = 0$), pero $f(-4) = 0$ sí está definida y pertenece al dominio.",
+    "Correcta: el dominio excluye los valores que anulan el denominador; al resolver $3x + 5 = 0$ se obtiene $x = -\\frac{5}{3}$.",
+    "Este error ocurre al invertir la fracción cuando se despeja $x$ de la ecuación $3x = -5$.",
+    "Este resultado surge al olvidar cambiar el signo del $5$ cuando se despeja $3x + 5 = 0$."
+  ],
+  "solution": "Una función racional no está definida cuando su denominador es igual a cero.\n\nIgualamos el denominador a cero:\n\n$3x + 5 = 0$\n\nDespejamos $x$:\n\n$3x = -5$\n\n$x = -\\frac{5}{3}$\n\nPor lo tanto, $x = -\\frac{5}{3}$ no pertenece al dominio de $f$.",
+  "hint": "Una fracción no está definida cuando su denominador vale cero; identifica qué valor de $x$ anula únicamente al denominador.",
+  "check": {
+    "answer": "Rational(-5,3)",
+    "options": [
+      "-4",
+      "Rational(-5,3)",
+      "Rational(-3,5)",
+      "Rational(5,3)"
+    ]
+  }
+}

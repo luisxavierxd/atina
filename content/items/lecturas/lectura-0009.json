@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0009",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0009",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "En la línea 4, la palabra «retratar» se emplea con el sentido de",
+      "options": [
+        "fotografiar con fidelidad",
+        "justificar públicamente",
+        "representar o describir",
+        "imitar sin cambios"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: toma el sentido literal y moderno de capturar una imagen fotográfica, lo cual no corresponde a decretos ni crónicas escritas.",
+        "Incorrecta: el texto no señala que las fuentes oficiales busquen defender o disculpar decisiones, sino que únicamente abarcan un sector reducido.",
+        "Correcta: en el contexto del primer párrafo, los documentos oficiales describen o representan solo las acciones de las autoridades, ofreciendo una visión parcial.",
+        "Incorrecta: no alude a copiar o reproducir una conducta, sino a dar cuenta por escrito de ciertos hechos."
+      ],
+      "solution": "En el primer párrafo se explica que los documentos oficiales ofrecen una «mirada incompleta» porque muestran o describen solo las decisiones de unos cuantos; por ello, «retratar» significa «representar o describir».",
+      "hint": "Relee la oración completa en el primer párrafo y sustituye «retratar» por cada opción para ver cuál conserva el sentido sobre lo que muestran las fuentes oficiales."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "De acuerdo con los datos del Archivo de la Vida Diaria de San Marcos de la Breña, la mayor parte de los materiales reunidos consiste en",
+      "options": [
+        "cartas personales y libretas de cuentas domésticas",
+        "programas de fiestas locales y recibos comerciales",
+        "decretos municipales e informes de autoridades",
+        "libros escolares antiguos sin anotaciones"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el segundo párrafo indica que alrededor del sesenta y cinco por ciento del acervo corresponde a cartas personales y libretas de cuentas domésticas.",
+        "Incorrecta: estos materiales forman parte del porcentaje restante (cerca del treinta y cinco por ciento), no de la mayoría.",
+        "Incorrecta: el texto menciona esos documentos en el primer párrafo como ejemplos de fuentes oficiales, no como el contenido principal del archivo comunitario.",
+        "Incorrecta: contradice el texto, pues los libros escolares del archivo sí contienen marginalia y además pertenecen a la parte minoritaria del conjunto."
+      ],
+      "solution": "En el segundo párrafo se especifica que, de los cerca de mil cuatrocientos documentos reunidos, «alrededor del sesenta y cinco por ciento corresponde a cartas personales y libretas de cuentas domésticas».",
+      "hint": "Busca en el segundo párrafo el porcentaje que describe cómo se distribuyen los documentos donados por las familias."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "A partir de la lectura, se puede inferir que los responsables del archivo comunitario",
+      "options": [
+        "rechazan cualquier documento que presente humedad o tintas borrosas",
+        "limitan la difusión de ciertos datos personales aunque los documentos hayan sido donados",
+        "exigen que las familias descifren previamente las abreviaturas de sus cartas",
+        "restringen la consulta de las colecciones únicamente a historiadores universitarios"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: contradice el cuarto párrafo, donde se afirma que los papeles húmedos o con tintas desvanecidas se someten a una limpieza cuidadosa antes de digitalizarse.",
+        "Correcta: al acordar con las familias qué nombres deben reservarse antes de abrir las cartas al público, el equipo restringe ciertos datos personales pese a contar con la donación.",
+        "Incorrecta: el texto señala que descifrar trazos y abreviaturas es parte de la labor especializada que requiere paleografía y paciencia, no un requisito impuesto a los donantes.",
+        "Incorrecta: el cuarto párrafo menciona explícitamente que las cartas se abren «a la consulta pública», no solo a especialistas."
+      ],
+      "solution": "En el cuarto párrafo se explica que, por responsabilidad ética, el equipo acuerda con las familias qué nombres reservar antes de permitir la consulta pública de una carta, lo cual permite inferir que no se divulgan sin filtro todos los datos personales contenidos en las donaciones.",
+      "hint": "Fíjate en la parte del texto donde se describen los retos técnicos y éticos de preparar los documentos donados para su consulta."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 13–14: «el proyecto reunió cerca de mil cuatrocientos documentos donados por familias de la región.»",
+        "Líneas 31–33: «Muchos papeles llegan doblados, húmedos o escritos con tintas desvanecidas que exigen una limpieza cuidadosa antes de su digitalización.»",
+        "Líneas 33–35: «descifrar trazos apresurados y abreviaturas caseras requiere conocimientos de paleografía y paciencia para comparar varias páginas de un mismo autor.»",
+        "Líneas 37–38: «el equipo acuerda con las familias qué nombres deben reservarse para proteger la intimidad de personas aún vivas.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: únicamente señala la cantidad de documentos reunidos y su procedencia, sin mencionar restricciones sobre los datos personales.",
+        "Incorrecta: describe los cuidados físicos previos a la digitalización, no el manejo de la información personal.",
+        "Incorrecta: se refiere a la dificultad de lectura y al uso de la paleografía, pero no a la privacidad de los donantes o terceros.",
+        "Correcta: demuestra directamente que el equipo decide, junto con las familias, omitir ciertos nombres de documentos donados para resguardar la intimidad de personas vivas."
+      ],
+      "solution": "La cita de la cuarta opción respalda la inferencia de la pregunta anterior porque evidencia que el equipo restringe la divulgación de nombres propios con el fin de proteger la intimidad de personas aún vivas.",
+      "hint": "Identifica el fragmento del cuarto párrafo que explica la medida ética adoptada antes de mostrar las cartas al público.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Cuál enunciado expresa mejor la idea principal de la lectura?",
+      "options": [
+        "Los archivos oficiales han perdido utilidad y deben sustituirse por colecciones familiares.",
+        "Rescatar escritos cotidianos enriquece la historia al mostrar experiencias que las fuentes oficiales omiten.",
+        "La digitalización de cartas antiguas resulta demasiado lenta para los proyectos universitarios.",
+        "La reconstrucción del pasado depende sobre todo de los registros comerciales de las panaderías."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: contradice el quinto párrafo, donde el autor afirma que las colecciones comunitarias complementan a los archivos oficiales, lejos de sustituirlos.",
+        "Correcta: sintetiza la tesis central desarrollada a lo largo del texto: los papeles cotidianos amplían la memoria colectiva y revelan la vida de la gente común.",
+        "Incorrecta: aunque se mencionan retos de conservación y lectura, el texto no sostiene que la digitalización sea demasiado lenta ni que impida los proyectos universitarios.",
+        "Incorrecta: toma un ejemplo particular del tercer párrafo como si fuera la idea general de toda la lectura."
+      ],
+      "solution": "Desde el primer párrafo hasta la conclusión, el texto argumenta que conservar y analizar documentos cotidianos complementa los registros oficiales y permite comprender la historia desde la experiencia de la gente común.",
+      "hint": "Revisa la idea que se plantea en el primer párrafo y que se retoma como conclusión en el último."
+    }
+  ]
+}

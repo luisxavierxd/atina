@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dada la función $f(x) = 3x + 2$, ¿cuál es el valor de $f(4)$?",
+  "options": [
+    "$9$",
+    "$10$",
+    "$14$",
+    "$18$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al sumar $3 + 4 + 2 = 9$ en lugar de multiplicar $3$ por $4$.",
+    "Incorrecta. Se obtiene al restar $2$ en lugar de sumarlo: $3(4) - 2 = 10$.",
+    "Correcta. Al sustituir $x = 4$ en la expresión, se obtiene $f(4) = 3(4) + 2 = 12 + 2 = 14$.",
+    "Incorrecta. Se obtiene al sumar $4 + 2 = 6$ antes de multiplicar por $3$, calculando $3(4 + 2) = 18$."
+  ],
+  "solution": "Para evaluar $f(4)$, sustituimos $x = 4$ en la regla de correspondencia:\n\n1. $f(4) = 3(4) + 2$\n2. Multiplicamos primero: $3(4) = 12$\n3. Sumamos $2$: $12 + 2 = 14$\n\nPor lo tanto, $f(4) = 14$.",
+  "hint": "Sustituye $x$ por $4$ en la expresión $3x + 2$ y respeta la jerarquía de operaciones.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "9",
+      "10",
+      "14",
+      "18"
+    ]
+  }
+}

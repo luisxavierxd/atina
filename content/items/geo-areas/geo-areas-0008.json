@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un terreno agrícola tiene forma de trapecio isósceles cuyas bases paralelas miden $10\\text{ m}$ y $22\\text{ m}$. Si cada uno de los dos lados no paralelos mide $10\\text{ m}$, ¿cuál es el área del terreno en $\\text{m}^2$?",
+  "options": [
+    "$96$",
+    "$128$",
+    "$160$",
+    "$256$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este valor resulta de usar la proyección horizontal de cada extremo ($6\\text{ m}$) como si fuera la altura del trapecio: $\\frac{10 + 22}{2} \\times 6 = 96$.",
+    "Correcta. Cada triángulo rectángulo de los extremos tiene cateto base $\\frac{22 - 10}{2} = 6\\text{ m}$ e hipotenusa $10\\text{ m}$, por lo que $h = \\sqrt{10^2 - 6^2} = 8\\text{ m}$ y $A = \\frac{(10 + 22) \\times 8}{2} = 128\\text{ m}^2$.",
+    "Incorrecta. Este valor se obtiene al sustituir el lado inclinado ($10\\text{ m}$) como si fuera la altura perpendicular del trapecio: $\\frac{10 + 22}{2} \\times 10 = 160$.",
+    "Incorrecta. Este valor resulta de hallar correctamente $h = 8\\text{ m}$, pero olvidar dividir entre $2$ en la fórmula del área del trapecio: $(10 + 22) \\times 8 = 256$."
+  ],
+  "solution": "1. Al trazar las alturas desde los vértices de la base menor hacia la base mayor, el trapecio isósceles queda dividido en un rectángulo central de base $10\\text{ m}$ y dos triángulos rectángulos congruentes en los extremos.\n\n2. La base horizontal $x$ de cada triángulo rectángulo mide:\n\n$$x = \\frac{22 - 10}{2} = \\frac{12}{2} = 6\\text{ m}$$\n\n3. Aplicamos el teorema de Pitágoras con hipotenusa $10\\text{ m}$ y cateto $6\\text{ m}$ para hallar la altura $h$:\n\n$$h = \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\sqrt{64} = 8\\text{ m}$$\n\n4. Calculamos el área del trapecio:\n\n$$A = \\frac{(B + b) \\times h}{2} = \\frac{(22 + 10) \\times 8}{2} = 16 \\times 8 = 128\\text{ m}^2$$\n\nEl área del terreno es **$128$** $\\text{m}^2$.",
+  "hint": "Traza dos alturas para formar triángulos rectángulos en los extremos del trapecio y usa el teorema de Pitágoras para calcular la altura perpendicular.",
+  "check": {
+    "answer": "128",
+    "options": [
+      "96",
+      "128",
+      "160",
+      "256"
+    ]
+  }
+}

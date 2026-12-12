@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0022",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una estación de transporte de Guadalajara se construye una rampa recta de acceso con forma de triángulo rectángulo. Su base horizontal mide $8\\text{ m}$ y su altura vertical es de $6\\text{ m}$. ¿Cuántos metros mide la longitud de la rampa?",
+  "answer": "10",
+  "accept": [],
+  "solution": "La longitud de la rampa corresponde a la hipotenusa $c$ de un triángulo rectángulo con catetos $a = 8\\text{ m}$ y $b = 6\\text{ m}$.\n\nAplicamos el teorema de Pitágoras:\n$$c^2 = 8^2 + 6^2$$\n$$c^2 = 64 + 36 = 100$$\n$$c = \\sqrt{100} = 10$$\n\nLa rampa mide $10\\text{ m}$.",
+  "hint": "Usa el teorema de Pitágoras tomando la base horizontal y la altura vertical como los catetos.",
+  "check": {
+    "answer": "10"
+  }
+}

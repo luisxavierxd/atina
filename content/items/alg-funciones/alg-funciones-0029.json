@@ -1,0 +1,30 @@
+{
+  "id": "alg-funciones-0029",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La gráfica de una función cuadrática $f$ corta al eje $x$ en los puntos $(-1, 0)$ y $(7, 0)$, y su vértice tiene ordenada igual a $24$. ¿Cuál es el valor de la ordenada al origen de la gráfica de $f$?",
+  "answer": "21/2",
+  "accept": [
+    "10.5",
+    "42/4",
+    "63/6",
+    "84/8"
+  ],
+  "solution": "1. Como la parábola es simétrica respecto a su eje vertical, la coordenada $x$ del vértice es el punto medio de las intersecciones con el eje $x$:\n\n$$x_v = \\frac{-1 + 7}{2} = \\frac{6}{2} = 3$$\n\nAsí, el vértice es el punto $(3, 24)$.\n\n2. Escribimos la función en forma factorizada usando sus raíces $x = -1$ y $x = 7$:\n\n$$f(x) = a(x + 1)(x - 7)$$\n\n3. Sustituimos el vértice $(3, 24)$ para determinar el coeficiente $a$:\n\n$$24 = a(3 + 1)(3 - 7) = a(4)(-4) = -16a$$\n$$a = -\\frac{24}{16} = -\\frac{3}{2}$$\n\n4. La ordenada al origen es $f(0)$:\n\n$$f(0) = -\\frac{3}{2}(0 + 1)(0 - 7) = -\\frac{3}{2}(-7) = \\frac{21}{2}$$\n\nPor lo tanto, la ordenada al origen de la gráfica de $f$ es $\\frac{21}{2}$ (o $10.5$).",
+  "hint": "Usa la simetría de la parábola para hallar la coordenada $x$ del vértice a partir de las dos raíces, expresa $f(x)$ en forma factorizada y encuentra el coeficiente principal.",
+  "check": {
+    "answer": "Rational(21,2)"
+  }
+}

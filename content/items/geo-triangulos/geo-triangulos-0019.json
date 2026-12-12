@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un terreno plano tiene forma de trapecio rectángulo $ABCD$, con lados paralelos $AB$ y $DC$ y ángulos rectos en $A$ y en $D$. La base menor $AB$ mide $7\\text{ m}$, el lado $AD$ mide $8\\text{ m}$ y el ángulo interior en $C$ mide $45^\\circ$. ¿Cuál es el perímetro del terreno?",
+  "options": [
+    "$(30 + 8\\sqrt{2})\\text{ m}$",
+    "$(30 + 8\\sqrt{3})\\text{ m}$",
+    "$46\\text{ m}$",
+    "$(38 + 8\\sqrt{2})\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: al trazar la altura desde $B$ hasta $DC$ se forma un rectángulo de $7 \\times 8$ y un triángulo $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ de catetos $8\\text{ m}$ e hipotenusa $8\\sqrt{2}\\text{ m}$, así que $DC = 7 + 8 = 15\\text{ m}$ y el perímetro es $7 + 8 + 15 + 8\\sqrt{2} = (30 + 8\\sqrt{2})\\text{ m}$.",
+    "Incorrecto: resulta de confundir la hipotenusa del triángulo $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ con $8\\sqrt{3}$ en lugar de $8\\sqrt{2}$.",
+    "Incorrecto: proviene de tomar el lado oblicuo $BC$ como el doble de la altura ($2 \\cdot 8 = 16\\text{ m}$, como en un triángulo $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$) y sumar $7 + 8 + 15 + 16 = 46\\text{ m}$.",
+    "Incorrecto: se obtiene al incluir también la altura auxiliar interior de $8\\text{ m}$ dentro de la suma del perímetro ($30 + 8 + 8\\sqrt{2} = 38 + 8\\sqrt{2}$)."
+  ],
+  "solution": "Trazamos desde el vértice $B$ una perpendicular al lado $DC$ que lo corta en un punto $E$.\n\n1. Como $AB \\parallel DC$ y los ángulos en $A$, $D$ y $E$ son rectos, el cuadrilátero $ABED$ es un rectángulo:\n$$DE = AB = 7\\text{ m}, \\qquad BE = AD = 8\\text{ m}$$\n2. El triángulo $BEC$ es rectángulo en $E$ con $\\angle C = 45^\\circ$, por lo que es un triángulo notable $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$:\n$$EC = BE = 8\\text{ m}, \\qquad BC = 8\\sqrt{2}\\text{ m}$$\n3. La base mayor mide:\n$$DC = DE + EC = 7 + 8 = 15\\text{ m}$$\n4. Sumamos los cuatro lados exteriores del trapecio para obtener el perímetro:\n$$P = AB + AD + DC + BC = 7 + 8 + 15 + 8\\sqrt{2} = (30 + 8\\sqrt{2})\\text{ m}$$",
+  "hint": "Traza una altura desde $B$ hacia la base mayor $DC$ para dividir el trapecio en un rectángulo y un triángulo rectángulo notable.",
+  "check": {
+    "answer": "30+8*sqrt(2)",
+    "options": [
+      "30+8*sqrt(2)",
+      "30+8*sqrt(3)",
+      "46",
+      "38+8*sqrt(2)"
+    ]
+  }
+}

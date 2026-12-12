@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0011",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0011",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "En la línea 11, la palabra \"intervenido\" se usa con el sentido más cercano a",
+      "options": [
+        "prohibido por una autoridad.",
+        "modificado por sus lectores.",
+        "reparado por un especialista.",
+        "prestado por la biblioteca."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El texto no menciona censura ni prohibiciones; se refiere a marcas dejadas en las páginas.",
+        "Correcta. En el contexto, Emilia descarta libros subrayados o anotados, es decir, alterados por quienes los usaron.",
+        "Incorrecta. Aunque el relato comienza en un taller de encuadernación, aquí el término alude a rayones y subrayados, no a restauraciones.",
+        "Incorrecta. La narradora revisa volúmenes familiares antes de donarlos, no ejemplares ya prestados por una biblioteca."
+      ],
+      "solution": "En el segundo párrafo, Emilia señala que apartaba libros con renglones subrayados porque creía que un ejemplar intervenido perdía su pulcritud; por ello, \"intervenido\" significa modificado por sus lectores.",
+      "hint": "Revisa los ejemplos de marcas que Emilia menciona justo antes de esa oración."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "En la línea 31, la metáfora del \"puente silencioso\" sirve principalmente para",
+      "options": [
+        "destacar la calma que reinaba en el taller cerrado del abuelo.",
+        "describir una construcción antigua que aparece en el libro del valle.",
+        "ilustrar cómo las notas conectaban a lectores de generaciones distintas.",
+        "sugerir que los familiares preferían no hablar entre sí de sus recuerdos."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. Aunque la metáfora incluye el adjetivo \"silencioso\", no describe el ambiente del taller, sino la función comunicativa de los márgenes.",
+        "Incorrecta. El libro menciona arcos de cantera y un quiosco, pero aquí \"puente\" es una imagen figurada y no una obra arquitectónica.",
+        "Correcta. La narradora compara los márgenes anotados con un puente porque enlazan testimonios de la bisabuela, el abuelo y otras manos de épocas diversas.",
+        "Incorrecta. El adjetivo \"silencioso\" alude a que la comunicación ocurre por escrito sobre el papel, no a una falta de diálogo entre familiares."
+      ],
+      "solution": "En el cuarto párrafo, Emilia descubre apuntes de su bisabuela, su abuelo y otras manos en el mismo libro y describe los márgenes como un \"puente silencioso que unía distintas épocas\", destacando la conexión intergeneracional.",
+      "hint": "Observa qué elementos se enumeran justo antes de la expresión y qué verbo sigue a \"puente silencioso\"."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "A partir de lo que expresa el tío Mateo al examinar el libro, se puede inferir que para él el mayor valor de un ejemplar reside en",
+      "options": [
+        "el rastro irrepetible que dejan en él los lectores de una comunidad.",
+        "la antigüedad de su imprenta y la rareza de su edición original.",
+        "su estado físico perfecto y la conservación intacta de sus bordes.",
+        "la cantidad de mapas y dibujos técnicos que contiene en su interior."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. Mateo contrapone los libros impecables impresos por millares con el carácter único que adquiere un ejemplar cuando la comunidad lo lee y lo anota.",
+        "Incorrecta. Mateo no resalta la fecha de impresión ni la rareza editorial, sino el contraste entre libros producidos en serie y libros anotados.",
+        "Incorrecta. Ese era el criterio inicial de Emilia antes de cambiar de parecer, no el de su tío Mateo.",
+        "Incorrecta. Aunque señala un mapa descolorido, lo valioso para él es la corrección escrita en el margen por los vecinos, no la cantidad de ilustraciones."
+      ],
+      "solution": "En el quinto párrafo, Mateo afirma que los libros impecables se imprimen por millares, mientras que un ejemplar leído y anotado por la comunidad se vuelve irrepetible, lo que revela que valora ante todo esa huella colectiva.",
+      "hint": "Busca el comentario final del tío Mateo en el quinto párrafo, donde compara dos tipos de libros."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 11–12: «Pensaba que un libro intervenido perdía su pulcritud y, por lo tanto, su valor para futuros lectores.»",
+        "Líneas 19–20: «Él se acercó con calma, ajustó sus lentes redondos y pasó la yema de los dedos sobre una fecha escrita junto al colofón.»",
+        "Líneas 33–34: «Mi tío tomó una lupa y me señaló cómo la tinta más reciente dialogaba con los trazos antiguos.»",
+        "Líneas 36–38: «Mateo comentó que los libros impecables se imprimen por millares, pero un ejemplar leído y anotado por la comunidad se vuelve irrepetible.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Este fragmento expresa la postura inicial de Emilia, opuesta a lo que valora su tío Mateo.",
+        "Incorrecta. Esta cita describe únicamente la acción física de Mateo al observar el libro, sin revelar su criterio sobre el valor de los ejemplares.",
+        "Incorrecta. Aunque muestra el interés de Mateo por la relación entre distintas notas, no explica por qué un libro anotado vale más que uno intacto.",
+        "Correcta. Esta cita expresa directamente la idea de Mateo de que la lectura y las anotaciones comunitarias vuelven único e irrepetible a un libro."
+      ],
+      "solution": "La cuarta opción recoge de forma explícita la comparación que hace Mateo entre los libros impecables producidos en masa y el valor irrepetible de un ejemplar anotado por la comunidad.",
+      "hint": "Elige la cita en la que el tío Mateo explica directamente qué distingue a un libro anotado de uno intacto.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Cuál enunciado resume mejor la idea central del relato?",
+      "options": [
+        "Los talleres familiares de encuadernación son indispensables para reparar los ejemplares antiguos de una biblioteca.",
+        "Las anotaciones hechas por generaciones de lectores convierten un libro en un testimonio vivo de la memoria colectiva.",
+        "Es preferible conservar los libros heredados dentro de la familia en lugar de donarlos a instituciones públicas.",
+        "Los registros oficiales de un pueblo suelen contener imprecisiones que solo los historiadores pueden corregir."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El taller del abuelo es solo el escenario inicial; la narración no trata sobre técnicas ni sobre la necesidad de reparar libros.",
+        "Correcta. A lo largo del relato, Emilia pasa de rechazar los libros rayados a comprender que las notas marginales preservan la historia compartida de la comunidad.",
+        "Incorrecta. Al contrario, Emilia coloca el volumen en la caja de honor destinada a la vitrina principal de la biblioteca pública.",
+        "Incorrecta. Aunque la bisabuela corrige una fecha, el relato destaca el aporte cotidiano de cualquier lector que recuerda, no la labor exclusiva de historiadores."
+      ],
+      "solution": "El relato muestra la transformación de Emilia al descubrir que las notas en los márgenes guardan recuerdos de varias generaciones y concluye que la historia de un pueblo también vive en las huellas cotidianas de quienes leen y recuerdan.",
+      "hint": "Fíjate en lo que Emilia comprende en el último párrafo después de revisar el volumen junto a su tío."
+    }
+  ]
+}

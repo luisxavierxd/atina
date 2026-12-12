@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la solución mayor de la ecuación $x^2 + 24 = 11x$?",
+  "options": [
+    "$-3$",
+    "$3$",
+    "$8$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este error ocurre al pasar $11x$ al lado izquierdo sin cambiarle el signo ($x^2 + 11x + 24 = 0$), cuyas soluciones son $-8$ y $-3$, eligiendo la mayor.",
+    "Este valor es la solución menor de la ecuación en lugar de la mayor.",
+    "Correcta. Al reescribir la ecuación como $x^2 - 11x + 24 = 0$ y factorizar $(x - 3)(x - 8) = 0$, las soluciones son $3$ y $8$; la mayor es $8$.",
+    "Este error surge al elegir los divisores $12$ y $2$ de $24$ sin comprobar que su suma sea $11$."
+  ],
+  "solution": "Restamos $11x$ en ambos lados para escribir la ecuación en forma estándar:\n\n$$x^2 - 11x + 24 = 0$$\n\nBuscamos dos números cuyo producto sea $24$ y cuya suma sea $-11$: son $-3$ y $-8$. Factorizamos:\n\n$$(x - 3)(x - 8) = 0$$\n\nDe aquí obtenemos $x = 3$ y $x = 8$. La solución mayor es $8$.",
+  "hint": "Primero pasa todos los términos a un mismo lado para igualar la ecuación a cero, y luego factoriza.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-3",
+      "3",
+      "8",
+      "12"
+    ]
+  }
+}

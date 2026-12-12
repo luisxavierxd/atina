@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0002",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para decorar el patio de una escuela se recortan dos banderines triangulares semejantes. Los lados del banderín pequeño miden $3\\text{ cm}$, $5\\text{ cm}$ y $7\\text{ cm}$. Si el lado más corto del banderín grande mide $12\\text{ cm}$, ¿cuánto mide su lado más largo?",
+  "options": [
+    "$16\\text{ cm}$",
+    "$20\\text{ cm}$",
+    "$21\\text{ cm}$",
+    "$28\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: se obtiene al sumar la diferencia $12 - 3 = 9$ al lado mayor ($7 + 9 = 16$), aplicando un cambio aditivo en lugar de proporcional.",
+    "Incorrecta: corresponde a multiplicar por $4$ el lado mediano ($5 \\times 4 = 20$) en lugar del lado más largo.",
+    "Incorrecta: resulta de multiplicar el lado mayor por el lado menor del banderín pequeño ($7 \\times 3 = 21$) en vez de usar la razón de semejanza.",
+    "Correcta: la razón de semejanza es $\\frac{12}{3} = 4$, por lo que el lado más largo mide $7 \\times 4 = 28\\text{ cm}$."
+  ],
+  "solution": "En triángulos semejantes, los lados correspondientes son proporcionales. Calculamos la razón de semejanza $k$ comparando los lados más cortos:\n\n$$k = \\frac{12}{3} = 4$$\n\nMultiplicamos el lado más largo del banderín pequeño por $k$:\n\n$$7 \\times 4 = 28\\text{ cm}$$",
+  "hint": "Primero calcula cuántas veces es más grande el lado menor del segundo banderín respecto al del primero.",
+  "check": {
+    "answer": "28",
+    "options": [
+      "16",
+      "20",
+      "21",
+      "28"
+    ]
+  }
+}

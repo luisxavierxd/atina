@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0028",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $ABC$, los ángulos interiores en $B$ y en $C$ miden $\\angle B = 65^\\circ$ y $\\angle C = 49^\\circ$. Se elige un punto $P$ sobre el lado $AB$ y se traza una recta paralela al lado $BC$ que corta al lado $AC$ en un punto $Q$, de modo que los segmentos $PB$ y $PQ$ tienen la misma longitud ($PB = PQ$). ¿Cuántos grados mide el ángulo $\\angle BQC$?",
+  "answer": "98.5",
+  "accept": [],
+  "solution": "1. Como $PQ \\parallel BC$, los ángulos colaterales internos $\\angle BPQ$ y $\\angle B$ son suplementarios:\n$$\\angle BPQ = 180^\\circ - 65^\\circ = 115^\\circ$$\n2. En el triángulo $BPQ$, como $PB = PQ$, el triángulo es isósceles con vértice en $P$, por lo que:\n$$\\angle PBQ = \\angle PQB = \\frac{180^\\circ - 115^\\circ}{2} = \\frac{65^\\circ}{2} = 32.5^\\circ$$\n3. Como $PQ \\parallel BC$ y $BQ$ es una transversal, los ángulos alternos internos son iguales (o bien $\\angle QBC = \\angle B - \\angle PBQ$):\n$$\\angle QBC = 65^\\circ - 32.5^\\circ = 32.5^\\circ$$\n4. Finalmente, en el triángulo $BQC$, la suma de ángulos interiores es $180^\\circ$:\n$$\\angle BQC = 180^\\circ - 32.5^\\circ - 49^\\circ = 98.5^\\circ$$",
+  "hint": "Usa el paralelismo entre $PQ$ y $BC$ para hallar $\\angle BPQ$, aprovecha que el triángulo $BPQ$ es isósceles para encontrar $\\angle QBC$ y luego trabaja en el triángulo $BQC$.",
+  "check": {
+    "answer": "Rational(197,2)"
+  }
+}

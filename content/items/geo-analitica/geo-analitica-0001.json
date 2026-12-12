@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, ¿cuál es la coordenada $x$ del punto medio del segmento cuyos extremos son $A(2, 5)$ y $B(10, 9)$?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$7$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se obtiene al restar las coordenadas $x$ en lugar de sumarlas: $\\frac{10 - 2}{2} = 4$.",
+    "Correcta. La coordenada $x$ del punto medio es el promedio de las abscisas: $\\frac{2 + 10}{2} = \\frac{12}{2} = 6$.",
+    "Se obtiene al calcular el promedio de las coordenadas $y$ en lugar de las coordenadas $x$: $\\frac{5 + 9}{2} = 7$.",
+    "Se obtiene al sumar las coordenadas $x$ ($2 + 10 = 12$) y olvidar dividir el resultado entre $2$."
+  ],
+  "solution": "La coordenada $x$ del punto medio $M(x_M, y_M)$ de un segmento con extremos $A(x_1, y_1)$ y $B(x_2, y_2)$ se calcula mediante el promedio de sus abscisas:\n\n$$x_M = \\frac{x_1 + x_2}{2}$$\n\nAl sustituir $x_1 = 2$ y $x_2 = 10$:\n\n$$x_M = \\frac{2 + 10}{2} = \\frac{12}{2} = 6$$\n\nPor lo tanto, la coordenada $x$ del punto medio es $6$.",
+  "hint": "Recuerda que cada coordenada del punto medio es el promedio de las coordenadas correspondientes de los dos extremos.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "12"
+    ]
+  }
+}

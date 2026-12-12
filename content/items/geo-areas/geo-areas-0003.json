@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una caja de madera con forma de prisma rectangular mide $8\\text{ cm}$ de largo, $5\\text{ cm}$ de ancho y $4\\text{ cm}$ de alto. ¿Cuál es su volumen en $\\text{cm}^3$?",
+  "options": [
+    "$17$",
+    "$68$",
+    "$80$",
+    "$160$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Este valor resulta de sumar las tres dimensiones ($8 + 5 + 4 = 17$) en lugar de multiplicarlas.",
+    "Incorrecta. Este valor corresponde a la suma de las longitudes de las $12$ aristas del prisma ($4(8 + 5 + 4) = 68$), no al volumen.",
+    "Incorrecta. Este valor resulta de dividir el producto de las dimensiones entre $2$ innecesariamente ($\\frac{8 \\times 5 \\times 4}{2} = 80$).",
+    "Correcta. El volumen de un prisma rectangular es el producto de su largo, ancho y alto: $V = 8 \\times 5 \\times 4 = 160\\text{ cm}^3$."
+  ],
+  "solution": "El volumen $V$ de un prisma rectangular se calcula multiplicando sus tres dimensiones (largo $l$, ancho $a$ y alto $h$):\n\n$$V = l \\times a \\times h$$\n\nSustituimos los datos:\n\n$$V = 8 \\times 5 \\times 4 = 40 \\times 4 = 160\\text{ cm}^3$$\n\nEl volumen de la caja es **$160$** $\\text{cm}^3$.",
+  "hint": "El volumen de un prisma rectangular se obtiene multiplicando el área de su base por su altura.",
+  "check": {
+    "answer": "160",
+    "options": [
+      "17",
+      "68",
+      "80",
+      "160"
+    ]
+  }
+}

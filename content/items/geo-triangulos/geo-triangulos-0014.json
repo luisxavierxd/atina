@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo isósceles, el ángulo desigual mide $44^\\circ$. ¿Cuánto mide cada uno de los otros dos ángulos interiores?",
+  "options": [
+    "$22^\\circ$",
+    "$46^\\circ$",
+    "$68^\\circ$",
+    "$136^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: se obtiene al dividir entre $2$ el ángulo dado ($\\frac{44^\\circ}{2} = 22^\\circ$) sin restarlo primero de $180^\\circ$.",
+    "Incorrecto: resulta de calcular $90^\\circ - 44^\\circ = 46^\\circ$, confundiendo la suma de ángulos del triángulo con $90^\\circ$.",
+    "Correcto: los otros dos ángulos son iguales y juntos suman $180^\\circ - 44^\\circ = 136^\\circ$, por lo que cada uno mide $\\frac{136^\\circ}{2} = 68^\\circ$.",
+    "Incorrecto: representa la suma de los dos ángulos iguales ($180^\\circ - 44^\\circ = 136^\\circ$), olvidando dividir entre $2$."
+  ],
+  "solution": "En un triángulo isósceles hay dos ángulos interiores iguales. Llamemos $x$ a la medida de cada uno de ellos.\n\n1. Como la suma de los ángulos interiores es $180^\\circ$:\n$$44^\\circ + x + x = 180^\\circ$$\n2. Despejamos $2x$:\n$$2x = 180^\\circ - 44^\\circ = 136^\\circ$$\n3. Dividimos entre $2$:\n$$x = \\frac{136^\\circ}{2} = 68^\\circ$$\n\nCada uno de los otros dos ángulos mide $68^\\circ$.",
+  "hint": "Resta el ángulo desigual a $180^\\circ$ y reparte el resultado en dos partes iguales.",
+  "check": {
+    "answer": "68",
+    "options": [
+      "22",
+      "46",
+      "68",
+      "136"
+    ]
+  }
+}

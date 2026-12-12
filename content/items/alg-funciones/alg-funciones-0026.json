@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0026",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tinaco se llena con agua a una razón constante. A los $4$ minutos de abrir la llave contiene $130$ litros, y a los $10$ minutos contiene $280$ litros. Si el volumen de agua en litros es una función lineal del tiempo en minutos, ¿cuántos litros de agua tenía el tinaco en el instante en que se abrió la llave?",
+  "answer": "30",
+  "accept": [],
+  "solution": "Modelamos el volumen de agua como la función lineal $V(t) = mt + b$, donde $t$ es el tiempo en minutos, $m$ es la razón de llenado (pendiente) y $b$ es el volumen inicial en $t = 0$.\n\n1. Calculamos la pendiente usando los puntos $(4, 130)$ y $(10, 280)$:\n\n$$m = \\frac{280 - 130}{10 - 4} = \\frac{150}{6} = 25$$\n\n2. Sustituimos $m = 25$ y el punto $(4, 130)$ en $V(t) = 25t + b$:\n\n$$130 = 25(4) + b$$\n$$130 = 100 + b$$\n$$b = 30$$\n\nVerificamos con $t = 10$: $V(10) = 25(10) + 30 = 280$. Por lo tanto, el tinaco tenía $30$ litros al inicio.",
+  "hint": "Calcula primero cuántos litros entran cada minuto y luego usa uno de los tiempos dados para hallar la cantidad inicial en $t = 0$.",
+  "check": {
+    "answer": "30"
+  }
+}

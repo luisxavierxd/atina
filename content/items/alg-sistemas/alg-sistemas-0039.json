@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Para qué valor de $k$ el siguiente sistema de ecuaciones no tiene solución?\n$$4x - 6y = 10$$\n$$(k + 1)x + 9y = 12$$",
+  "options": [
+    "$-7$",
+    "$-6$",
+    "$-5$",
+    "$5$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Para que el sistema no tenga solución, los coeficientes de $x$ y $y$ deben ser proporcionales ($\\frac{k+1}{4} = \\frac{9}{-6} = -\\frac{3}{2}$) y los términos independientes no ($\\frac{12}{10} = \\frac{6}{5} \\neq -\\frac{3}{2}$). Así, $k + 1 = -6$ y $k = -7$.",
+    "Incorrecta. Corresponde al valor del coeficiente completo $(k + 1)$ que debe acompañar a $x$, olvidando despejar $k$.",
+    "Incorrecta. Proviene de un error de signo al despejar $k$ en $k + 1 = -6$, sumando $1$ en lugar de restarlo ($-6 + 1 = -5$).",
+    "Incorrecta. Surge de omitir el signo negativo del coeficiente $-6$ de $y$, planteando $\\frac{k+1}{4} = \\frac{9}{6} = \\frac{3}{2}$, lo que lleva a $k + 1 = 6$ y $k = 5$."
+  ],
+  "solution": "Un sistema lineal $2 \\times 2$ no tiene solución cuando sus rectas son paralelas y distintas; es decir, los coeficientes de $x$ y $y$ son proporcionales, pero los términos independientes no guardan esa misma razón:\n\n$$\\frac{k + 1}{4} = \\frac{9}{-6} \\neq \\frac{12}{10}$$\n\nSimplificamos la razón conocida:\n\n$$\\frac{9}{-6} = -\\frac{3}{2}$$\n\nComo $\\frac{12}{10} = \\frac{6}{5} \\neq -\\frac{3}{2}$, la condición de los términos independientes se cumple. Ahora despejamos $k$:\n\n$$\\frac{k + 1}{4} = -\\frac{3}{2}$$\n$$k + 1 = 4 \\cdot \\left(-\\frac{3}{2}\\right) = -6$$\n$$k = -6 - 1 = -7$$\n\nComprobación: con $k = -7$, la primera ecuación se reduce a $2x - 3y = 5$ y la segunda a $-6x + 9y = 12$, es decir, $2x - 3y = -4$, lo cual es imposible. El valor de $k$ es **$-7$**.",
+  "hint": "Recuerda que un sistema $2 \\times 2$ no tiene solución cuando las razones de los coeficientes de $x$ y $y$ son iguales, pero distintas a la razón de los términos independientes.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "-6",
+      "-5",
+      "5"
+    ]
+  }
+}

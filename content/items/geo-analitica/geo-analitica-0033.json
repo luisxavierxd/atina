@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una recta en el plano cartesiano tiene ecuación $6x - 2y = 8$. ¿Cuál es la pendiente de esta recta?",
+  "options": [
+    "$-4$",
+    "$-3$",
+    "$\\frac{1}{3}$",
+    "$3$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Resulta de confundir la pendiente con la ordenada al origen ($b = -4$) al reescribir la ecuación como $y = 3x - 4$.",
+    "Resulta de cometer un error de signo al despejar $y$, dividiendo $6$ entre $-2$ sin cambiar el signo al pasar $6x$ al otro lado de la igualdad.",
+    "Resulta de invertir el cociente de coeficientes y calcular $\\frac{2}{6} = \\frac{1}{3}$ en lugar de $\\frac{6}{2}$.",
+    "Correcta: al despejar $y$ se obtiene $-2y = -6x + 8$, de donde $y = 3x - 4$; el coeficiente de $x$ es la pendiente, $m = 3$."
+  ],
+  "solution": "Reescribimos la ecuación en la forma pendiente-ordenada al origen ($y = mx + b$) despejando $y$:\n\n$$6x - 2y = 8$$\n$$-2y = -6x + 8$$\n\nDividimos toda la ecuación entre $-2$:\n\n$$y = 3x - 4$$\n\nLa pendiente corresponde al coeficiente de $x$, por lo que $m = 3$.",
+  "hint": "Despeja $y$ para expresar la recta en la forma $y = mx + b$ e identifica el coeficiente de $x$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-4",
+      "-3",
+      "Rational(1,3)",
+      "3"
+    ]
+  }
+}

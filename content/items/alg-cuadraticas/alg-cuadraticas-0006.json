@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la solución negativa de la ecuación $3x^2 - 7x - 6 = 0$?",
+  "options": [
+    "$-3$",
+    "$-\\frac{3}{2}$",
+    "$-\\frac{2}{3}$",
+    "$\\frac{2}{3}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este error ocurre al cambiar el signo de la otra solución ($x = 3$) tras factorizar con signos invertidos.",
+    "Este error surge al invertir la fracción al despejar $3x + 2 = 0$, dividiendo $3$ entre $2$ en lugar de $2$ entre $3$.",
+    "Correcta. Al factorizar $(3x + 2)(x - 3) = 0$, las soluciones son $x = -\\frac{2}{3}$ y $x = 3$; la solución negativa es $-\\frac{2}{3}$.",
+    "Este error aparece al olvidar cambiar el signo al despejar $3x + 2 = 0$."
+  ],
+  "solution": "Factorizamos el trinomio $3x^2 - 7x - 6 = 0$. Buscamos dos números cuyo producto sea $3(-6) = -18$ y cuya suma sea $-7$; son $-9$ y $2$:\n\n$$3x^2 - 9x + 2x - 6 = 0$$\n$$3x(x - 3) + 2(x - 3) = 0$$\n$$(3x + 2)(x - 3) = 0$$\n\nIgualamos cada factor a cero:\n\n$$3x + 2 = 0 \\implies x = -\\frac{2}{3}$$\n$$x - 3 = 0 \\implies x = 3$$\n\nLa solución negativa es $-\\frac{2}{3}$.",
+  "hint": "Puedes factorizar buscando dos números que multipliquen $3 \\times (-6) = -18$ y sumen $-7$, o bien aplicar la fórmula general.",
+  "check": {
+    "answer": "Rational(-2,3)",
+    "options": [
+      "-3",
+      "Rational(-3,2)",
+      "Rational(-2,3)",
+      "Rational(2,3)"
+    ]
+  }
+}

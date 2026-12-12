@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una estructura metálica, las vigas horizontales $AB$ y $DE$ son paralelas y miden $6\\text{ m}$ y $9\\text{ m}$, respectivamente. Las barras diagonales $AE$ y $BD$ se cruzan en un punto $C$ situado entre ambas vigas. Si la longitud total de la barra $BD$ es de $30\\text{ m}$, ¿cuánto mide el segmento $CD$?",
+  "options": [
+    "$12\\text{ m}$",
+    "$15\\text{ m}$",
+    "$18\\text{ m}$",
+    "$20\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $12\\text{ m}$ es la longitud del segmento $BC$, no del segmento $CD$ que se pide.",
+    "Incorrecta: proviene de suponer erróneamente que el punto de cruce $C$ divide a la barra $BD$ a la mitad ($30 \\div 2 = 15$).",
+    "Correcta: como $\\triangle ABC \\sim \\triangle EDC$, se cumple $\\frac{BC}{CD} = \\frac{6}{9} = \\frac{2}{3}$; junto con $BC + CD = 30$, se obtiene $CD = \\frac{3}{5}(30) = 18\\text{ m}$.",
+    "Incorrecta: resulta de aplicar directamente la razón $\\frac{6}{9} = \\frac{2}{3}$ a la barra completa ($30 \\times \\frac{2}{3} = 20$), sin tomar en cuenta que $30$ es la suma de $BC$ y $CD$."
+  ],
+  "solution": "Al ser $AB \\parallel DE$, los ángulos alternos internos son iguales ($\\angle BAC = \\angle DEC$ y $\\angle ABC = \\angle EDC$) y los ángulos en $C$ son opuestos por el vértice. Por lo tanto, $\\triangle ABC \\sim \\triangle EDC$.\n\nLa razón entre los segmentos correspondientes de la barra $BD$ es:\n\n$$\\frac{BC}{CD} = \\frac{AB}{DE} = \\frac{6}{9} = \\frac{2}{3}$$\n\nComo $BC + CD = 30$, expresamos $BC = 30 - x$ con $x = CD$:\n\n$$\\frac{30 - x}{x} = \\frac{2}{3} \\implies 3(30 - x) = 2x \\implies 90 - 3x = 2x \\implies 5x = 90 \\implies x = 18\\text{ m}$$",
+  "hint": "Demuestra que los triángulos $ABC$ y $EDC$ son semejantes y usa que $BC + CD = 30$ para plantear una ecuación con la razón $\\frac{BC}{CD}$.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "20"
+    ]
+  }
+}

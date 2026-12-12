@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0039",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una artesanía de obsidiana tiene forma de pirámide recta de base cuadrada. Si cada lado de la base mide $16\\text{ cm}$ y el área superficial total de la pirámide (la base más sus cuatro caras triangulares) es de $800\\text{ cm}^2$, ¿cuál es el volumen, en centímetros cúbicos, de la artesanía?",
+  "answer": "1280",
+  "accept": [],
+  "solution": "Primero calculamos el área de la base cuadrada:\n\n$$A_{\\text{base}} = 16^2 = 256\\text{ cm}^2$$\n\nRestamos esta área al área superficial total para obtener el área lateral (las $4$ caras triangulares congruentes):\n\n$$A_{\\text{lat}} = 800 - 256 = 544\\text{ cm}^2$$\n\nEl área de cada cara triangular es:\n\n$$A_{\\text{cara}} = \\frac{544}{4} = 136\\text{ cm}^2$$\n\nSi $l$ es la altura de cada cara triangular (apotema de la pirámide), entonces:\n\n$$\\frac{16 \\cdot l}{2} = 136 \\implies 8l = 136 \\implies l = 17\\text{ cm}$$\n\nLa altura vertical $h$ de la pirámide forma un triángulo rectángulo con la mitad del lado de la base ($\\frac{16}{2} = 8\\text{ cm}$) y la apotema $l = 17\\text{ cm}$:\n\n$$h = \\sqrt{17^2 - 8^2} = \\sqrt{289 - 64} = \\sqrt{225} = 15\\text{ cm}$$\n\nPor último, calculamos el volumen de la pirámide:\n\n$$V = \\frac{1}{3} A_{\\text{base}} \\cdot h = \\frac{1}{3}(256)(15) = 256 \\times 5 = 1280\\text{ cm}^3$$\n\nPor lo tanto, el volumen de la artesanía es $1280$.",
+  "hint": "Resta el área de la base al área total para encontrar la altura inclinada de cada cara triangular y luego aplica el teorema de Pitágoras para hallar la altura vertical.",
+  "check": {
+    "answer": "1280"
+  }
+}

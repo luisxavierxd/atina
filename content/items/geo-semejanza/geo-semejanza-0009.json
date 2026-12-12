@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo $ABC$, con ángulo recto en $C$, se traza la altura $CD$ desde el vértice $C$ hasta la hipotenusa $AB$. Si el cateto $AC$ mide $15\\text{ cm}$ y la altura $CD$ mide $12\\text{ cm}$, ¿cuál es el área del triángulo $ABC$?",
+  "options": [
+    "$54\\text{ cm}^2$",
+    "$90\\text{ cm}^2$",
+    "$108\\text{ cm}^2$",
+    "$150\\text{ cm}^2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $54\\text{ cm}^2$ es únicamente el área del subtriángulo rectángulo $ADC$ ($\\frac{9 \\times 12}{2} = 54$).",
+    "Incorrecta: se obtiene al calcular $\\frac{15 \\times 12}{2} = 90$, tomando erróneamente al cateto $AC$ como la base correspondiente a la altura $CD$.",
+    "Incorrecta: proviene de duplicar el área del triángulo $ADC$ ($2 \\times 54 = 108$), asumiendo que $D$ es el punto medio de la hipotenusa $AB$.",
+    "Correcta: en $\\triangle ADC$ se obtiene $AD = 9\\text{ cm}$; por semejanza $\\triangle ADC \\sim \\triangle ACB$, la hipotenusa mide $AB = \\frac{15^2}{9} = 25\\text{ cm}$, y el área es $\\frac{25 \\times 12}{2} = 150\\text{ cm}^2$."
+  ],
+  "solution": "Primero, en el triángulo rectángulo $ADC$ (recto en $D$), aplicamos el teorema de Pitágoras para hallar $AD$:\n\n$$AD = \\sqrt{AC^2 - CD^2} = \\sqrt{15^2 - 12^2} = \\sqrt{225 - 144} = \\sqrt{81} = 9\\text{ cm}$$\n\nLos triángulos $ADC$ y $ACB$ son rectángulos y comparten el ángulo $A$, así que $\\triangle ADC \\sim \\triangle ACB$. Planteamos la proporción de lados correspondientes:\n\n$$\\frac{AB}{AC} = \\frac{AC}{AD} \\implies \\frac{AB}{15} = \\frac{15}{9} \\implies AB = \\frac{225}{9} = 25\\text{ cm}$$\n\nFinalmente, calculamos el área del triángulo $ABC$ tomando la hipotenusa $AB$ como base y $CD$ como altura:\n\n$$\\text{Área} = \\frac{AB \\times CD}{2} = \\frac{25 \\times 12}{2} = 150\\text{ cm}^2$$",
+  "hint": "Encuentra primero el segmento $AD$ con el teorema de Pitágoras y después usa la semejanza entre los triángulos $ADC$ y $ACB$ para hallar la hipotenusa $AB$.",
+  "check": {
+    "answer": "150",
+    "options": [
+      "54",
+      "90",
+      "108",
+      "150"
+    ]
+  }
+}

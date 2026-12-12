@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un herrero corta una placa metálica con forma de triángulo rectángulo cuya hipotenusa mide $12\\text{ cm}$ y uno de sus ángulos agudos mide $30^\\circ$. ¿Cuál es el área de la placa metálica?",
+  "options": [
+    "$18\\text{ cm}^2$",
+    "$18\\sqrt{2}\\text{ cm}^2$",
+    "$18\\sqrt{3}\\text{ cm}^2$",
+    "$36\\sqrt{3}\\text{ cm}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: corresponde a tomar ambos catetos iguales a $6\\text{ cm}$ ($\\frac{6 \\cdot 6}{2} = 18$), olvidando el factor $\\sqrt{3}$ del cateto mayor.",
+    "Incorrecto: surge de confundir la razón de lados del triángulo $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$ con la de $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$, usando $6\\sqrt{2}$ en vez de $6\\sqrt{3}$ para el segundo cateto.",
+    "Correcto: en un triángulo $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$ con hipotenusa $12\\text{ cm}$, los catetos miden $6\\text{ cm}$ y $6\\sqrt{3}\\text{ cm}$, por lo que el área es $\\frac{6 \\cdot 6\\sqrt{3}}{2} = 18\\sqrt{3}\\text{ cm}^2$.",
+    "Incorrecto: resulta de multiplicar los dos catetos ($6 \\cdot 6\\sqrt{3} = 36\\sqrt{3}$) y olvidar dividir entre $2$ en la fórmula del área."
+  ],
+  "solution": "Como el triángulo es rectángulo y tiene un ángulo agudo de $30^\\circ$, el otro ángulo agudo mide $60^\\circ$; se trata de un triángulo notable $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$, cuyos lados guardan la proporción $1 : \\sqrt{3} : 2$.\n\n1. El cateto opuesto a $30^\\circ$ mide la mitad de la hipotenusa:\n$$a = \\frac{12}{2} = 6\\text{ cm}$$\n2. El cateto opuesto a $60^\\circ$ mide $a\\sqrt{3}$:\n$$b = 6\\sqrt{3}\\text{ cm}$$\n3. Calculamos el área del triángulo rectángulo:\n$$A = \\frac{a \\cdot b}{2} = \\frac{6 \\cdot 6\\sqrt{3}}{2} = 18\\sqrt{3}\\text{ cm}^2$$",
+  "hint": "Usa las proporciones del triángulo notable $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$ para hallar ambos catetos antes de calcular el área.",
+  "check": {
+    "answer": "18*sqrt(3)",
+    "options": [
+      "18",
+      "18*sqrt(2)",
+      "18*sqrt(3)",
+      "36*sqrt(3)"
+    ]
+  }
+}

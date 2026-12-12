@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0010",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0010",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "En la expresión «coser lomos vencidos» (línea 3), la palabra «vencidos» se refiere a que los lomos estaban:",
+      "options": [
+        "caducados según la fecha de publicación.",
+        "debilitados y deteriorados por el desgaste.",
+        "derrotados por técnicas modernas de impresión.",
+        "manchados por la humedad y el engrudo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: confunde «vencido» con la acepción de un plazo caducado, que no aplica a la reparación física de un libro.",
+        "Correcta: en el contexto del taller de encuadernación, un lomo «vencido» ha cedido por el uso y necesita ser cosido para recuperar firmeza.",
+        "Incorrecta: toma el sentido de «derrotado», ajeno al estado físico de las partes de un libro.",
+        "Incorrecta: retoma elementos del ambiente del taller mencionados antes, pero no corresponde al significado de «vencidos»."
+      ],
+      "solution": "El narrador describe tareas de restauración física («coser lomos vencidos y alisar esquinas dobladas»), por lo que «vencidos» significa que los lomos habían cedido y estaban debilitados por el desgaste.",
+      "hint": "Observa las acciones de restauración que acompañan a la frase en el primer párrafo para deducir en qué estado se encontraban los libros."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "A partir de la línea 30, ¿con qué propósito contrasta don Aurelio una «estatua encerrada en una vitrina» con una «plaza» donde distintas épocas se cruzan?",
+      "options": [
+        "Para sugerir que los libros antiguos deben exhibirse en museos antes de repararse.",
+        "Para criticar a los lectores que escriben en los libros en lugar de cuidarlos.",
+        "Para mostrar que un libro leído es un espacio vivo de intercambio y no un objeto intocable.",
+        "Para explicar por qué el taller de encuadernación recibe obras de diferentes ciudades."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: interpreta literalmente la imagen de la vitrina y atribuye a don Aurelio una idea que él precisamente rechaza.",
+        "Incorrecta: invierte la postura del abuelo, quien valora las anotaciones marginales como huella del pensamiento lector.",
+        "Correcta: la antítesis entre un objeto inmóvil y aislado (la estatua) y un lugar abierto de encuentro (la plaza) ilustra que la lectura genera un diálogo a través del tiempo.",
+        "Incorrecta: confunde el valor simbólico de «plaza» con el origen geográfico de los clientes del taller."
+      ],
+      "solution": "Don Aurelio opone la estatua en vitrina (rígida e intocable) a la plaza (lugar de encuentro y discusión) para defender que un libro conserva el diálogo activo entre lectores de distintas épocas.",
+      "hint": "Relaciona las dos imágenes del tercer párrafo con lo que don Aurelio dice inmediatamente después sobre borrar el grafito."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué se puede inferir sobre Elena cuando llevó el libro por primera vez al taller?",
+      "options": [
+        "No había notado quiénes habían escrito las anotaciones en los márgenes.",
+        "Pensaba vender el volumen antiguo en cuanto quedara como nuevo.",
+        "Desconfiaba de que el narrador supiera reparar una encuadernación antigua.",
+        "Sabía que su madre había rayado el libro, pero quería borrar sus comentarios."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: su reacción conmovida al revisar la página y el hecho de que nadie en su familia hubiera advertido ese diálogo permiten inferir que al pedir borrar las notas desconocía su autoría.",
+        "Incorrecta: el texto no menciona ninguna intención comercial ni sugiere que Elena quisiera vender el ejemplar.",
+        "Incorrecta: Elena entrega el libro con un encargo preciso, pero en ningún momento duda de la capacidad del taller.",
+        "Incorrecta: contradice directamente el relato, pues se afirma que nadie en su familia había advertido aquel intercambio entre su abuelo y su madre."
+      ],
+      "solution": "Al volver por el libro, Elena se conmueve al reconocer la caligrafía de su abuelo y su madre, y se señala que nadie en su familia había advertido ese diálogo; de ello se infiere que el martes ignoraba de quién eran esas notas.",
+      "hint": "Compara la petición inicial de Elena en el primer párrafo con su reacción al ver la página señalada en el cuarto párrafo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 4–5: «Un martes de julio llegó la profesora Elena con un tomo de ensayos del siglo pasado envuelto en una tela gris.»",
+        "Líneas 8–10: «borrar con cuidado todas las marcas de lápiz que cubrían los márgenes, pues quería que el volumen luciera impecable, casi intacto.»",
+        "Líneas 39–41: «don Aurelio le pidió que hojeara aquel ensayo sobre la memoria antes de decidir si deseaba eliminar las notas.»",
+        "Líneas 45–46: «Nadie en su familia había advertido aquel diálogo escondido entre dos generaciones.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: solo describe la llegada de Elena y el aspecto externo del libro, sin informar sobre su conocimiento de las notas.",
+        "Incorrecta: indica qué deseaba Elena originalmente, pero por sí solo no demuestra si conocía o no a los autores de las marcas.",
+        "Incorrecta: muestra la precaución de don Aurelio al devolver el libro, no lo que Elena sabía antes de revisarlo.",
+        "Correcta: confirma que ningún miembro de la familia —incluida Elena— se había percatado antes del intercambio escrito en los márgenes."
+      ],
+      "solution": "La frase «Nadie en su familia había advertido aquel diálogo escondido entre dos generaciones» prueba directamente que Elena desconocía quiénes habían escrito las notas cuando pidió borrarlas.",
+      "hint": "Busca en el cuarto párrafo la oración que revela que el intercambio escrito en los márgenes había pasado desapercibido hasta ese momento.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Cuál de las siguientes opciones expresa mejor la idea central del relato?",
+      "options": [
+        "Preservar el pasado implica resguardar las huellas humanas que le dan sentido, no borrarlas.",
+        "Los oficios tradicionales como la encuadernación corren el riesgo de desaparecer por falta de aprendices.",
+        "Las personas suelen descuidar los libros heredados cuando no conocen el valor económico de las ediciones antiguas.",
+        "Un buen restaurador debe obedecer siempre las instrucciones del cliente sin cuestionarlas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: resume el aprendizaje del narrador y la enseñanza de don Aurelio a partir de la restauración del libro y las notas familiares.",
+        "Incorrecta: el texto no trata sobre la desaparición del oficio; de hecho, el narrador aprende activamente junto a su abuelo.",
+        "Incorrecta: introduce un criterio económico ausente en la narración, donde el valor del libro es afectivo e histórico.",
+        "Incorrecta: contradice el desenlace del cuento, pues precisamente cuestionar la orden inicial permitió salvar un legado familiar."
+      ],
+      "solution": "A lo largo del relato, y de forma explícita en el párrafo final, el narrador comprende que conservar el pasado no significa dejarlo como si nadie lo hubiera tocado, sino mantener legibles sus huellas para las generaciones futuras.",
+      "hint": "Relee la reflexión final del narrador en el último párrafo y relaciónala con el episodio de las notas al margen."
+    }
+  ]
+}

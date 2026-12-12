@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0006",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un parque público se construirán dos jardines triangulares semejantes cuyas bases miden $6\\text{ m}$ y $10\\text{ m}$, respectivamente. Si el área del jardín grande es de $75\\text{ m}^2$, ¿cuál es el área del jardín pequeño?",
+  "options": [
+    "$9\\text{ m}^2$",
+    "$27\\text{ m}^2$",
+    "$45\\text{ m}^2$",
+    "$71\\text{ m}^2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al elevar al cuadrado solo el denominador de la razón ($75 \\times \\frac{3}{25} = 9$).",
+    "Correcta: la razón de semejanza es $\\frac{6}{10} = \\frac{3}{5}$, por lo que la razón de áreas es $\\left(\\frac{3}{5}\\right)^2 = \\frac{9}{25}$ y el área pequeña es $75 \\times \\frac{9}{25} = 27\\text{ m}^2$.",
+    "Incorrecta: corresponde a multiplicar el área por la razón lineal sin elevarla al cuadrado ($75 \\times \\frac{3}{5} = 45$).",
+    "Incorrecta: resulta de restar la diferencia de las bases ($10 - 6 = 4$) al área del jardín grande ($75 - 4 = 71$)."
+  ],
+  "solution": "Calculamos la razón de semejanza $k$ del jardín pequeño respecto al jardín grande:\n\n$$k = \\frac{6}{10} = \\frac{3}{5}$$\n\nLa razón entre las áreas de dos figuras semejantes es igual al cuadrado de su razón de semejanza:\n\n$$k^2 = \\left(\\frac{3}{5}\\right)^2 = \\frac{9}{25}$$\n\nMultiplicamos el área del jardín grande por $k^2$:\n\n$$\\text{Área pequeña} = 75 \\times \\frac{9}{25} = 3 \\times 9 = 27\\text{ m}^2$$",
+  "hint": "Cuando dos triángulos son semejantes con razón $k$, sus áreas no están en razón $k$, sino en razón $k^2$.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "9",
+      "27",
+      "45",
+      "71"
+    ]
+  }
+}

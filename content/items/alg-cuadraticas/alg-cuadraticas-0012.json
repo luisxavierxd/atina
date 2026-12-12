@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0012",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $(x - 7)(x + 3) = 0$, ¿cuál es la solución mayor de la ecuación?",
+  "options": [
+    "$-7$",
+    "$-3$",
+    "$3$",
+    "$7$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Surge de tomar el $-7$ del factor $(x - 7)$ directamente sin cambiar el signo al despejar $x - 7 = 0$.",
+    "Es una solución válida de la ecuación (proviene de $x + 3 = 0$), pero corresponde a la solución menor, no a la mayor.",
+    "Surge de tomar el $+3$ del factor $(x + 3)$ sin despejar correctamente $x + 3 = 0$.",
+    "Correcto. Al igualar cada factor a cero se obtiene $x = 7$ y $x = -3$; entre ambas soluciones, la mayor es $7$."
+  ],
+  "solution": "1. Por la propiedad del producto cero, al menos uno de los factores debe ser cero:\n$$x - 7 = 0 \\quad \\text{o} \\quad x + 3 = 0$$\n2. Despejamos cada ecuación:\n$$x = 7 \\quad \\text{o} \\quad x = -3$$\n3. Comparamos las dos soluciones: como $7 > -3$, la solución mayor es $7$.",
+  "hint": "Cuando un producto es igual a cero, iguala cada factor entre paréntesis a cero y despeja $x$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-7",
+      "-3",
+      "3",
+      "7"
+    ]
+  }
+}

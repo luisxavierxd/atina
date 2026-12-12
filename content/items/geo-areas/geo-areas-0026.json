@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el interior de un patio rectangular de $12\\text{ m}$ de largo por $8\\text{ m}$ de ancho hay una jardinera rectangular de $5\\text{ m}$ de largo por $4\\text{ m}$ de ancho. Si se va a colocar adoquín en todo el patio excepto en la jardinera, ¿cuántos metros cuadrados se cubrirán con adoquín?",
+  "options": [
+    "$28$",
+    "$76$",
+    "$96$",
+    "$116$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error: resta primero las dimensiones y luego multiplica ($(12 - 5)(8 - 4) = 7 \\times 4 = 28$).",
+    "Correcta: al área total del patio ($12 \\times 8 = 96$) se le resta el área de la jardinera ($5 \\times 4 = 20$), obteniendo $96 - 20 = 76\\text{ m}^2$.",
+    "Error: calcula únicamente el área total del patio ($12 \\times 8 = 96$) sin descontar la jardinera.",
+    "Error: suma las dos áreas ($96 + 20 = 116$) en lugar de restarlas."
+  ],
+  "solution": "Se calcula el área total del patio y el área de la jardinera por separado:\n\n$$A_{\\text{patio}} = 12 \\times 8 = 96\\text{ m}^2$$\n$$A_{\\text{jardinera}} = 5 \\times 4 = 20\\text{ m}^2$$\n\nEl área por cubrir con adoquín es la diferencia:\n\n$$A = 96 - 20 = 76\\text{ m}^2$$",
+  "hint": "Calcula por separado el área de cada rectángulo antes de restar.",
+  "check": {
+    "answer": "76",
+    "options": [
+      "28",
+      "76",
+      "96",
+      "116"
+    ]
+  }
+}

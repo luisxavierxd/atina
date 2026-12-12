@@ -107,7 +107,7 @@ h2 { font-size: clamp(1.2rem, 3.4vw, 1.5rem); }
 a.bubble-card:hover { border-color: var(--sec, var(--accent)); }
 .bubble-card__txt { display: grid; line-height: 1.2; font-size: 0.9rem; }
 .bubble-card__txt small { color: var(--text-muted); font-size: 0.78rem; }
-.bubble { --fill: 0; position: relative; flex: 0 0 auto; width: 30px; height: 22px; border-radius: 50%; border: 2px solid var(--sec, var(--bubble-line)); overflow: hidden; background: transparent; }
+.bubble { --fill: 0; position: relative; display: inline-block; vertical-align: middle; flex: 0 0 auto; width: 30px; height: 22px; border-radius: 50%; border: 2px solid var(--sec, var(--bubble-line)); overflow: hidden; background: transparent; }
 .bubble::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--fill) * 100%); background: var(--sec, var(--accent)); transition: height 0.6s cubic-bezier(.2,.8,.2,1); }
 .bubble[data-level="nuevo"] { --fill: 0; border-style: dashed; }
 .bubble[data-level="progreso"] { --fill: 0.34; }

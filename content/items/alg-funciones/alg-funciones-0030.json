@@ -1,0 +1,28 @@
+{
+  "id": "alg-funciones-0030",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Sea $f$ una función lineal cuya gráfica tiene pendiente positiva. Si para todo número real $x$ se cumple que $f(f(x)) = 16x - 35$, ¿cuál es el valor de $x$ en el punto donde la gráfica de $f$ interseca al eje $x$?",
+  "answer": "7/4",
+  "accept": [
+    "1.75",
+    "14/8"
+  ],
+  "solution": "1. Como $f$ es una función lineal con pendiente positiva, la escribimos como $f(x) = mx + b$ con $m > 0$.\n\n2. Calculamos la composición $f(f(x))$:\n\n$$f(f(x)) = m(mx + b) + b = m^2x + mb + b = m^2x + b(m + 1)$$\n\n3. Igualamos coeficientes con $16x - 35$:\n\n- Para el término lineal: $m^2 = 16$. Como $m > 0$, se obtiene $m = 4$.\n- Para el término constante: $b(m + 1) = -35$. Sustituyendo $m = 4$, resulta $5b = -35$, de donde $b = -7$.\n\nAsí, $f(x) = 4x - 7$ (verificamos: $f(f(x)) = 4(4x - 7) - 7 = 16x - 35$).\n\n4. Para hallar el valor de $x$ donde la gráfica corta al eje $x$, resolvemos $f(x) = 0$:\n\n$$4x - 7 = 0$$\n$$x = \\frac{7}{4}$$\n\nPor lo tanto, el valor pedido es $\\frac{7}{4}$ (o $1.75$).",
+  "hint": "Plantea $f(x) = mx + b$ con $m > 0$, desarrolla $f(f(x))$ e iguala los coeficientes con $16x - 35$ para encontrar $m$ y $b$ antes de buscar la raíz de $f$.",
+  "check": {
+    "answer": "Rational(7,4)"
+  }
+}

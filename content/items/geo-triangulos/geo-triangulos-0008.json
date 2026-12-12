@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0008",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una pieza decorativa de madera tiene forma de triángulo equilátero y su altura mide $9\\text{ cm}$. ¿Cuál es el perímetro de la pieza?",
+  "options": [
+    "$6\\sqrt{3}\\text{ cm}$",
+    "$9\\sqrt{3}\\text{ cm}$",
+    "$18\\sqrt{3}\\text{ cm}$",
+    "$27\\sqrt{3}\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la longitud de un solo lado del triángulo equilátero ($6\\sqrt{3}\\text{ cm}$), olvidando multiplicar por $3$ para hallar el perímetro.",
+    "Resulta de calcular la mitad de un lado ($3\\sqrt{3}\\text{ cm}$) y multiplicarla por $3$, en lugar de usar la medida completa del lado.",
+    "Correcta: la altura divide al triángulo en dos triángulos de $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$, de donde el lado mide $\\frac{18}{\\sqrt{3}} = 6\\sqrt{3}\\text{ cm}$ y el perímetro es $3(6\\sqrt{3}) = 18\\sqrt{3}\\text{ cm}$.",
+    "Proviene de multiplicar la altura por $\\sqrt{3}$ para estimar el lado ($9\\sqrt{3}\\text{ cm}$) en vez de dividir entre $\\frac{\\sqrt{3}}{2}$, y luego multiplicar por $3$."
+  ],
+  "solution": "Al trazar la altura de un triángulo equilátero de lado $L$, este se divide en dos triángulos rectángulos congruentes de $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$ con hipotenusa $L$, base $\\frac{L}{2}$ y altura $9\\text{ cm}$.\n\n1. En un triángulo de $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$, el cateto opuesto a $60^\\circ$ mide $\\frac{\\sqrt{3}}{2}$ de la hipotenusa:\n$$\\frac{L\\sqrt{3}}{2} = 9$$\n2. Despejamos $L$ y racionalizamos:\n$$L = \\frac{18}{\\sqrt{3}} = \\frac{18\\sqrt{3}}{3} = 6\\sqrt{3}\\text{ cm}$$\n3. Multiplicamos por $3$ para obtener el perímetro:\n$$P = 3(6\\sqrt{3}) = 18\\sqrt{3}\\text{ cm}$$\n\nEl perímetro de la pieza es $18\\sqrt{3}\\text{ cm}$.",
+  "hint": "La altura de un triángulo equilátero lo divide en dos triángulos notables de $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$; úsalo para hallar el lado y luego calcula el perímetro.",
+  "check": {
+    "answer": "18*sqrt(3)",
+    "options": [
+      "6*sqrt(3)",
+      "9*sqrt(3)",
+      "18*sqrt(3)",
+      "27*sqrt(3)"
+    ]
+  }
+}

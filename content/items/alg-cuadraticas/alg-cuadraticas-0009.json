@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Para qué valor de $k$ la ecuación $(k - 2)x^2 + (3k - 6)x + 6 = 0$ tiene exactamente una solución real?",
+  "options": [
+    "$-\\frac{2}{3}$",
+    "$2$",
+    "$\\frac{8}{3}$",
+    "$\\frac{14}{3}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este error ocurre al plantear el discriminante con signo positivo ($b^2 + 4ac = 0$), obteniendo $9(k - 2)^2 + 24(k - 2) = 0$.",
+    "Este error surge al aceptar $k = 2$ sin verificar que anula los coeficientes de $x^2$ y de $x$, reduciendo la ecuación a $6 = 0$, la cual no tiene solución.",
+    "Este error aparece al omitir el factor $4$ en el discriminante y resolver $b^2 - ac = 0$, es decir $9(k - 2)^2 - 6(k - 2) = 0$.",
+    "Correcta. Al igualar el discriminante a cero resulta $3(k - 2)(3k - 14) = 0$; descartando $k = 2$ (pues anula el término cuadrático y produce $6 = 0$), el único valor válido es $k = \\frac{14}{3}$."
+  ],
+  "solution": "Para que una ecuación cuadrática tenga exactamente una solución real, su coeficiente principal debe ser distinto de cero ($k - 2 \\neq 0$, es decir $k \\neq 2$) y su discriminante debe ser igual a cero.\n\nNotamos que $3k - 6 = 3(k - 2)$ y planteamos $\\Delta = b^2 - 4ac = 0$:\n\n$$[3(k - 2)]^2 - 4(k - 2)(6) = 0$$\n$$9(k - 2)^2 - 24(k - 2) = 0$$\n\nFactorizamos $3(k - 2)$:\n\n$$3(k - 2)[3(k - 2) - 8] = 0$$\n$$3(k - 2)(3k - 14) = 0$$\n\nDe aquí resultan $k = 2$ y $k = \\frac{14}{3}$. Si $k = 2$, la ecuación queda $0x^2 + 0x + 6 = 0$, o sea $6 = 0$, que no tiene solución. Por lo tanto, el único valor que cumple la condición es $k = \\frac{14}{3}$.",
+  "hint": "Iguala el discriminante a cero para encontrar los posibles valores de $k$, y después verifica si alguno de ellos hace que el término $x^2$ desaparezca.",
+  "check": {
+    "answer": "Rational(14,3)",
+    "options": [
+      "Rational(-2,3)",
+      "2",
+      "Rational(8,3)",
+      "Rational(14,3)"
+    ]
+  }
+}

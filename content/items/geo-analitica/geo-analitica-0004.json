@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la pendiente de la recta cuya ecuación es $3x - 2y - 8 = 0$?",
+  "options": [
+    "$-\\frac{3}{2}$",
+    "$-\\frac{2}{3}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{2}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Se obtiene al omitir el signo negativo del término $-2y$ al despejar $y$, dividiendo $-3$ entre $2$ en lugar de $-2$.",
+    "Se obtiene al dividir el coeficiente de $y$ entre el de $x$ sin despejar adecuadamente la ecuación ($\\frac{-2}{3}$).",
+    "Se obtiene al invertir la fracción resultante de la pendiente, dividiendo $2$ entre $3$ en lugar de $3$ entre $2$.",
+    "Correcta. Al despejar $y$ se obtiene $2y = 3x - 8$, es decir, $y = \\frac{3}{2}x - 4$, cuya pendiente es $\\frac{3}{2}$."
+  ],
+  "solution": "Para identificar la pendiente, escribimos la ecuación en forma pendiente-ordenada al origen $y = mx + b$ despejando $y$:\n\n$$3x - 2y - 8 = 0$$\n$$3x - 8 = 2y$$\n$$y = \\frac{3}{2}x - 4$$\n\nEl coeficiente de $x$ corresponde a la pendiente, por lo tanto $m = \\frac{3}{2}$.",
+  "hint": "Despeja la variable $y$ para llevar la ecuación a la forma $y = mx + b$ y observa el coeficiente de $x$.",
+  "check": {
+    "answer": "Rational(3,2)",
+    "options": [
+      "Rational(-3,2)",
+      "Rational(-2,3)",
+      "Rational(2,3)",
+      "Rational(3,2)"
+    ]
+  }
+}

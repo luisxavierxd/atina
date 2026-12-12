@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un taller de enmarcado de Guadalajara se coloca un marco de ancho uniforme $x$ centímetros alrededor de una fotografía rectangular que mide $10\\text{ cm}$ de ancho por $15\\text{ cm}$ de largo. Si el área total del cuadro (fotografía más marco) es de $300\\text{ cm}^2$, ¿cuántos centímetros mide el ancho $x$ del marco?",
+  "options": [
+    "$2.5$",
+    "$3$",
+    "$5$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Las dimensiones totales son $(10 + 2x)$ y $(15 + 2x)$, por lo que $(10 + 2x)(15 + 2x) = 300$ se reduce a $2x^2 + 25x - 75 = 0$, cuya solución positiva es $x = 2.5$.",
+    "Surge de omitir las cuatro esquinas del marco y plantear $50x = 150$, obteniendo $x = 3$.",
+    "Surge de sumar $x$ una sola vez a cada dimensión en lugar de $2x$, planteando $(10 + x)(15 + x) = 300$, lo que da $x = 5$.",
+    "Surge de dividir el área total ($300$) entre el perímetro de la fotografía ($50$), sin restar el área de la fotografía ni considerar las esquinas."
+  ],
+  "solution": "1. Como el marco rodea los cuatro lados, tanto el ancho como el largo aumentan en $2x$:\n$$\\text{Ancho total} = 10 + 2x, \\quad \\text{Largo total} = 15 + 2x$$\n2. Igualamos el área total a $300$:\n$$(10 + 2x)(15 + 2x) = 300$$\n$$150 + 50x + 4x^2 = 300$$\n$$4x^2 + 50x - 150 = 0$$\n3. Dividimos toda la ecuación entre $2$:\n$$2x^2 + 25x - 75 = 0$$\n4. Factorizamos buscando dos números cuyo producto sea $2(-75) = -150$ y cuya suma sea $25$ ($30$ y $-5$):\n$$(2x - 5)(x + 15) = 0$$\n5. Las soluciones son $x = \\frac{5}{2} = 2.5$ y $x = -15$. Como $x > 0$, el ancho del marco es $2.5\\text{ cm}$.",
+  "hint": "El marco se agrega a ambos extremos del ancho y a ambos extremos del largo, así que cada dimensión de la fotografía aumenta en $2x$.",
+  "check": {
+    "answer": "Rational(5,2)",
+    "options": [
+      "Rational(5,2)",
+      "3",
+      "5",
+      "6"
+    ]
+  }
+}

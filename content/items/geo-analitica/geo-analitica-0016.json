@@ -1,0 +1,31 @@
+{
+  "id": "geo-analitica-0016",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano coordenado de un huerto en Michoacán, una tubería recta de riego pasa por los puntos $(-1, 2)$ y $(5, 5)$ y se prolonga en línea recta hasta cruzar una cerca ubicada sobre la recta vertical $x = 10$. ¿Cuál es el valor de la coordenada $y$ del punto donde la tubería cruza la cerca?",
+  "answer": "15/2",
+  "accept": [
+    "7.5",
+    "7.50",
+    "30/4",
+    "45/6",
+    "60/8"
+  ],
+  "solution": "Primero calculamos la pendiente de la recta que representa la tubería:\n\n$$m = \\frac{5 - 2}{5 - (-1)} = \\frac{3}{6} = \\frac{1}{2}$$\n\nUsamos la forma punto-pendiente con el punto $(5, 5)$:\n\n$$y - 5 = \\frac{1}{2}(x - 5) \\Rightarrow y = \\frac{1}{2}x + \\frac{5}{2}$$\n\nEvaluamos en $x = 10$:\n\n$$y = \\frac{1}{2}(10) + \\frac{5}{2} = 5 + \\frac{5}{2} = \\frac{15}{2} = 7.5$$\n\nPor lo tanto, el valor de la coordenada $y$ es $\\frac{15}{2}$ (o $7.5$).",
+  "hint": "Determina primero la pendiente con los dos puntos dados, obtén la ecuación de la recta y finalmente sustituye $x = 10$.",
+  "check": {
+    "answer": "Rational(15,2)"
+  }
+}

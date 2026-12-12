@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dada la función $g(x) = x^2 - 3x + 2$, ¿cuál es el valor de $g(-2)$?",
+  "options": [
+    "$-8$",
+    "$0$",
+    "$4$",
+    "$12$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: surge de evaluar $(-2)^2$ como $-4$ y $-3(-2)$ como $-6$, dando $-4 - 6 + 2 = -8$.",
+    "Incorrecta: ocurre al calcular $(-2)^2 = 4$, pero equivocarse en el signo de $-3(-2)$ y escribir $4 - 6 + 2 = 0$.",
+    "Incorrecta: proviene de calcular $(-2)^2$ como $-4$, obteniendo $-4 + 6 + 2 = 4$.",
+    "Correcta: al sustituir $x = -2$ con paréntesis se obtiene $(-2)^2 - 3(-2) + 2 = 4 + 6 + 2 = 12$."
+  ],
+  "solution": "Sustituimos $x = -2$ usando paréntesis para cuidar los signos:\n\n$$g(-2) = (-2)^2 - 3(-2) + 2$$\n\nCalculamos cada término:\n- $(-2)^2 = 4$\n- $-3(-2) = +6$\n\nSumamos los resultados:\n\n$$g(-2) = 4 + 6 + 2 = 12$$",
+  "hint": "Al sustituir un número negativo, colócalo entre paréntesis para no equivocarte en el cuadrado ni en el producto.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "-8",
+      "0",
+      "4",
+      "12"
+    ]
+  }
+}

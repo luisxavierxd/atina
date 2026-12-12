@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0025",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor del discriminante de la ecuación cuadrática $2x^2 - 5x - 3 = 0$?",
+  "answer": "49",
+  "accept": [],
+  "solution": "Para una ecuación de la forma $ax^2 + bx + c = 0$, el discriminante es $\\Delta = b^2 - 4ac$.\n\nIdentificamos los coeficientes: $a = 2$, $b = -5$ y $c = -3$.\n\nSustituimos en la fórmula:\n\n$$\\Delta = (-5)^2 - 4(2)(-3) = 25 - (-24) = 25 + 24 = 49$$\n\nEl valor del discriminante es $49$.",
+  "hint": "Identifica $a$, $b$ y $c$ con sus signos y sustitúyelos en la expresión $b^2 - 4ac$.",
+  "check": {
+    "answer": "49"
+  }
+}

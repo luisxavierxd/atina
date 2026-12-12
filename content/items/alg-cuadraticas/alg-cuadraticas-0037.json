@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la menor solución de la ecuación $3x^2 - 7x + 2 = 0$?",
+  "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$",
+    "$1$",
+    "$2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al factorizar como $(3x - 1)(x - 2) = 0$ se obtienen $x = \\frac{1}{3}$ y $x = 2$; la menor es $\\frac{1}{3}$.",
+    "Se obtiene al dividir entre $a = 3$ en lugar de $2a = 6$ al aplicar la fórmula general: $\\frac{7 - 5}{3} = \\frac{2}{3}$.",
+    "Proviene de dividir solo entre $2$ en vez de $2a = 6$ en la fórmula general: $\\frac{7 - 5}{2} = 1$.",
+    "Es la mayor solución de la ecuación, no la menor."
+  ],
+  "solution": "Aplicamos la fórmula general con $a = 3$, $b = -7$ y $c = 2$:\n\n$$x = \\frac{-(-7) \\pm \\sqrt{(-7)^2 - 4(3)(2)}}{2(3)} = \\frac{7 \\pm \\sqrt{49 - 24}}{6} = \\frac{7 \\pm \\sqrt{25}}{6} = \\frac{7 \\pm 5}{6}$$\n\nLas dos soluciones son:\n- $x_1 = \\frac{7 + 5}{6} = \\frac{12}{6} = 2$\n- $x_2 = \\frac{7 - 5}{6} = \\frac{2}{6} = \\frac{1}{3}$\n\nLa menor solución es $\\frac{1}{3}$.",
+  "hint": "Usa la fórmula general cuidando que el denominador es $2a$, o factoriza el trinomio como $(3x + p)(x + q) = 0$.",
+  "check": {
+    "answer": "Rational(1,3)",
+    "options": [
+      "Rational(1,3)",
+      "Rational(2,3)",
+      "1",
+      "2"
+    ]
+  }
+}

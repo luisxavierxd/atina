@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0013",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0013",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En la línea 4, la palabra «asentar» se emplea con el sentido de",
+      "options": [
+        "establecer de forma definitiva a los pobladores en un terreno.",
+        "confirmar mediante pruebas la veracidad de una información.",
+        "registrar por escrito una información en un documento oficial.",
+        "apoyar con firmeza un argumento para evitar objeciones."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. Aunque «asentar» puede significar fijar residencia, aquí el complemento directo son «los datos de cada vivienda», no los habitantes.",
+        "Incorrecta. El texto indica que Mateo debía recabar e inscribir información para el padrón, no auditar la veracidad de registros previos.",
+        "Correcta. En el contexto de las cédulas censales y la actualización del padrón municipal, «asentar» significa anotar o registrar oficialmente por escrito.",
+        "Incorrecta. Ese sentido figurado se aplica a ideas o bases de un razonamiento, no al llenado de cédulas censales."
+      ],
+      "solution": "En el primer párrafo se señala que Mateo llevaba cédulas censales para actualizar el padrón municipal; por ello, «asentar los datos» significa registrarlos por escrito en un documento oficial.",
+      "hint": "Observa qué documentos lleva Mateo consigo y con qué propósito municipal debe trabajar los datos de cada vivienda en el primer párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "Dentro del desarrollo del relato, ¿cuál es la función principal del encuentro con doña Remedios?",
+      "options": [
+        "Ilustrar cómo las dinámicas reales de los hogares desbordan las categorías rígidas del censo.",
+        "Demostrar que los habitantes de El Arenal rechazan con hostilidad la presencia de las autoridades.",
+        "Explicar las causas económicas por las cuales las familias abandonaron las parcelas de la sierra.",
+        "Probar que el trabajo cooperativo en el barrio había sustituido por completo los ingresos salariales."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. El testimonio de doña Remedios —migración temporal, oficios múltiples y medidor compartido— ejemplifica de manera concreta por qué la vida del barrio no cabe en una sola casilla censal.",
+        "Incorrecta. Contradice el relato, pues se precisa que doña Remedios «sonrió sin aspereza» y respondió con franqueza a las preguntas de Mateo.",
+        "Incorrecta. El abandono de las parcelas agotadas se menciona en el segundo párrafo, pero doña Remedios describe la organización actual de su hogar, no su salida de la sierra.",
+        "Incorrecta. Exagera y contradice un detalle del texto: su hijo trabaja en campos agrícolas del norte y envía dinero cada quincena."
+      ],
+      "solution": "El tercer párrafo introduce a doña Remedios para mostrar con un caso concreto —migración estacional, pluriempleo y servicios compartidos— que preguntas como «jefe de familia» y «único oficio principal» simplifican en exceso la realidad social.",
+      "hint": "Relee el tercer párrafo y compara lo que Mateo intenta anotar con la variedad de actividades y arreglos familiares que describe doña Remedios."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "A partir del cuarto párrafo, ¿qué se puede inferir acerca de la carencia de alumbrado y drenaje en El Arenal?",
+      "options": [
+        "Responde principalmente a la animadversión personal de don Anselmo hacia los nuevos pobladores.",
+        "Se vincula con un sistema administrativo que excluye del presupuesto aquello que no se ajusta a sus categorías.",
+        "Ocurre porque los vecinos de la colonia prefieren resolver sus necesidades mediante el tequio sin apoyo oficial.",
+        "Se resolverá automáticamente en cuanto las cédulas de Mateo sean capturadas en el sistema estatal."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El narrador aclara expresamente que don Anselmo «no hablaba por desprecio», sino guiado por su apego a las estadísticas uniformes.",
+        "Correcta. La advertencia de don Anselmo sobre las casillas y el presupuesto, seguida del pensamiento silencioso de Mateo sobre las calles sin servicios, permite inferir que la rigidez del registro contribuye a dejar fuera a la colonia.",
+        "Incorrecta. Confunde una estrategia comunitaria con una preferencia: que los vecinos se organicen en tequio para reparar una tubería no implica que rechacen el alumbrado ni el drenaje.",
+        "Incorrecta. Precisamente porque el sistema estatal exige uniformidad y descarta las anotaciones al margen, la captura oficial no garantiza que se reconozcan las necesidades del barrio."
+      ],
+      "solution": "Al oír que lo que no cabe en una casilla no existe para el presupuesto y ver tachada su nota, Mateo piensa en las calles sin alumbrado ni drenaje; de ahí se infiere que la exclusión presupuestal está ligada a la rigidez de los formatos administrativos.",
+      "hint": "Fíjate en la reacción silenciosa de Mateo justo después de la afirmación de don Anselmo sobre las casillas y el presupuesto."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 13–14: «El Arenal, una colonia levantada durante la última década por familias que abandonaron parcelas agotadas de la sierra.»",
+        "Líneas 28–29: «—Si apunta un solo renglón por techo —dijo—, dejará a medio barrio sin historia.»",
+        "Líneas 32–33: «No hablaba por desprecio, sino con el rigor obstinado de treinta años dedicados a comparar estadísticas anuales.»",
+        "Líneas 35–38: «—Entienda, joven: si no entra en una casilla, para el presupuesto simplemente no existe —sentenció mientras tachaba una nota sobre los patios compartidos.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Este fragmento explica el origen reciente de la colonia, pero no menciona el registro administrativo ni el presupuesto.",
+        "Incorrecta. Aunque señala el sesgo del formulario censal, alude a la memoria del barrio y no establece la conexión con la asignación presupuestal de servicios.",
+        "Incorrecta. Describe el perfil profesional de don Anselmo, pero no el mecanismo por el cual se excluye del presupuesto aquello que escapa a las categorías oficiales.",
+        "Correcta. Vincula directamente la rigidez de las casillas del formulario con la inexistencia para el presupuesto mientras se suprime una nota sobre la organización real del barrio."
+      ],
+      "solution": "La cita correcta expresa de forma directa la regla burocrática que condiciona el presupuesto a las casillas del formulario, a la vez que muestra cómo se eliminan los datos sobre los patios compartidos.",
+      "hint": "Busca en el cuarto párrafo la frase exacta en la que don Anselmo relaciona las casillas del formulario con los recursos públicos.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "En la línea 48, el contraste metafórico entre el espejo y el marco sirve principalmente para sugerir que los datos",
+      "options": [
+        "carecen de cualquier utilidad cuando se estudia a comunidades pequeñas o recientes.",
+        "no reflejan la realidad de manera neutra, sino que seleccionan qué aspectos se hacen visibles.",
+        "se vuelven más confiables cuando se combinan estadísticas oficiales con testimonios literarios.",
+        "cambian constantemente porque los habitantes modifican sus declaraciones ante el gobierno."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El relato no niega el valor de los datos; Mateo sigue registrando información en sus cuadernos, pero con conciencia crítica de sus límites.",
+        "Correcta. Frente a la idea del espejo como reflejo neutral y fiel, el marco representa un recorte que decide qué realidades quedan a la luz y cuáles permanecen en la penumbra.",
+        "Incorrecta. El contraste metafórico no trata sobre mezclar estadísticas con literatura, sino sobre el carácter selectivo de los instrumentos de medición social.",
+        "Incorrecta. La limitación que señala la metáfora reside en el diseño de los registros y categorías, no en declaraciones cambiantes de los habitantes."
+      ],
+      "solution": "La oposición entre «espejo transparente» y «marco» contrapone la ilusión de un reflejo neutral con la realidad de un encuadre selectivo que decide «qué vidas quedan a la luz y cuáles permanecen en la penumbra».",
+      "hint": "Piensa en la diferencia entre lo que hace un espejo y lo que hace un marco, y relaciona esa imagen con la frase que cierra el último párrafo."
+    }
+  ]
+}

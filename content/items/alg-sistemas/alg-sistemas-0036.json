@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones y determina el valor de $y$:\n$$3x - 2y = -15$$\n$$x + y = 5$$",
+  "options": [
+    "$-1$",
+    "$4$",
+    "$6$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde al valor de $x$ ($x = -1$) y no al de $y$.",
+    "Incorrecta. Se obtiene al cometer un error de signo al despejar $y$ en $-1 + y = 5$, restando $1$ en vez de sumarlo ($5 - 1 = 4$).",
+    "Correcta. Al multiplicar la segunda ecuación por $2$ y sumarla con la primera resulta $5x = -5$, es decir, $x = -1$; al sustituir en $x + y = 5$ se obtiene $y = 6$.",
+    "Incorrecta. Surge de multiplicar por $2$ solo el lado izquierdo de la segunda ecuación ($2x + 2y = 5$), lo que conduce a $5x = -10 \\Rightarrow x = -2$ y $y = 7$."
+  ],
+  "solution": "Multiplicamos la segunda ecuación por $2$ para igualar el coeficiente de $y$ con signo contrario:\n\n$$2(x + y) = 2(5) \\Rightarrow 2x + 2y = 10$$\n\nSumamos esta ecuación con la primera:\n\n$$(3x - 2y) + (2x + 2y) = -15 + 10$$\n$$5x = -5 \\Rightarrow x = -1$$\n\nSustituimos $x = -1$ en $x + y = 5$:\n\n$$-1 + y = 5 \\Rightarrow y = 6$$\n\nComprobación: $3(-1) - 2(6) = -3 - 12 = -15$ y $-1 + 6 = 5$. El valor de $y$ es **$6$**.",
+  "hint": "Multiplica toda la segunda ecuación por $2$ (incluyendo el $5$) y súmala con la primera para eliminar $y$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-1",
+      "4",
+      "6",
+      "7"
+    ]
+  }
+}

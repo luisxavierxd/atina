@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una escuadra metálica de taller tiene forma de triángulo rectángulo isósceles cuya hipotenusa mide $8\\text{ cm}$. ¿Cuál es la longitud de cada uno de sus catetos?",
+  "options": [
+    "$4\\text{ cm}$",
+    "$4\\sqrt{2}\\text{ cm}$",
+    "$4\\sqrt{3}\\text{ cm}$",
+    "$8\\sqrt{2}\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de dividir la hipotenusa entre $2$, confundiendo la relación del triángulo de $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ con la del de $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$.",
+    "Correcta: en un triángulo de $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$, la hipotenusa es $\\sqrt{2}$ veces un cateto, por lo que cada cateto mide $\\frac{8}{\\sqrt{2}} = 4\\sqrt{2}\\text{ cm}$.",
+    "Se obtiene al utilizar la raíz $\\sqrt{3}$ propia del triángulo de $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$ en lugar de $\\sqrt{2}$.",
+    "Proviene de multiplicar la hipotenusa por $\\sqrt{2}$ en lugar de dividirla entre $\\sqrt{2}$."
+  ],
+  "solution": "Un triángulo rectángulo isósceles tiene ángulos de $45^\\circ$, $45^\\circ$ y $90^\\circ$, por lo que sus dos catetos tienen la misma longitud $x$.\n\n1. Aplicamos el teorema de Pitágoras (o la razón $1:1:\\sqrt{2}$):\n$$x^2 + x^2 = 8^2 \\implies 2x^2 = 64 \\implies x^2 = 32$$\n2. Extraemos la raíz cuadrada y simplificamos:\n$$x = \\sqrt{32} = \\sqrt{16 \\cdot 2} = 4\\sqrt{2}$$\n\nCada cateto mide $4\\sqrt{2}\\text{ cm}$.",
+  "hint": "Como los dos catetos miden igual, llama $x$ a su longitud y plantea $x^2 + x^2 = 8^2$, o recuerda la razón $1:1:\\sqrt{2}$ del triángulo notable de $45^\\circ$.",
+  "check": {
+    "answer": "4*sqrt(2)",
+    "options": [
+      "4",
+      "4*sqrt(2)",
+      "4*sqrt(3)",
+      "8*sqrt(2)"
+    ]
+  }
+}

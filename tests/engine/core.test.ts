@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { pCorrect, kalmanUpdate } from '../../engine/irt';
 import { replay, DEFAULT_PRIOR } from '../../engine/student';
-import { sectionScore, subscoreScore } from '../../engine/scoring';
+import { composite, sectionScore, subscoreScore } from '../../engine/scoring';
 import { masteryLevel } from '../../engine/mastery';
 import type { AnswerEvent } from '../../engine/types';
 
@@ -94,5 +94,17 @@ describe('mastery', () => {
     const s = { ...base, n: 30, mu: 1.8, sigma: 0.3 };
     expect(masteryLevel(s, 0)).toBe('competente');
     expect(masteryLevel({ ...s, challengePassedAt: 5 }, 0)).toBe('dominado');
+  });
+});
+
+describe('scoring: compuesto con correlación', () => {
+  it('sin datos, el intervalo del compuesto no se angosta por promediar muchas habilidades', () => {
+    const s = { mu: 0, sigma: 1, n: 0, correct: 0, lastSeen: 0 };
+    const c20 = composite(Array.from({ length: 20 }, () => ({ s, w: 1 })));
+    expect(c20.sigma).toBeGreaterThan(0.8);
+  });
+  it('con ρ = 0 se recupera la independencia', () => {
+    const s = { mu: 0, sigma: 1, n: 0, correct: 0, lastSeen: 0 };
+    expect(composite([{ s, w: 1 }, { s, w: 1 }, { s, w: 1 }, { s, w: 1 }], 0, 0).sigma).toBeCloseTo(0.5);
   });
 });

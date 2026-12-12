@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0031",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $x^2 = 36$?",
+  "options": [
+    "$-6$",
+    "$6$",
+    "$18$",
+    "$72$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "$-6$ cumple $(-6)^2 = 36$, pero es una solución negativa y el enunciado pide la solución positiva.",
+    "Correcta: al extraer la raíz cuadrada positiva de $36$ se obtiene $x = 6$, pues $6^2 = 36$.",
+    "Se obtiene al dividir $36$ entre $2$ en lugar de calcular su raíz cuadrada.",
+    "Se obtiene al multiplicar $36$ por $2$ en lugar de calcular su raíz cuadrada."
+  ],
+  "solution": "Para resolver $x^2 = 36$, se extrae la raíz cuadrada en ambos lados:\n\n$$x = \\pm\\sqrt{36} = \\pm 6$$\n\nLas dos soluciones son $x = -6$ y $x = 6$. Como se pide la solución positiva, la respuesta es $6$.",
+  "hint": "Busca un número positivo que multiplicado por sí mismo dé $36$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-6",
+      "6",
+      "18",
+      "72"
+    ]
+  }
+}

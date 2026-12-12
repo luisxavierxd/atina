@@ -9,7 +9,7 @@
     }
   ],
   "b": -0.2,
-  "status": "draft",
+  "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2"
@@ -26,7 +26,7 @@
     "Correcta. Al sumarse $3$ pintores habrá $9$ en total; como la proporción es inversa, tardan $\\frac{6 \\times 12}{9} = 8$ horas.",
     "Incorrecta. Se obtiene al restar directamente los $3$ pintores adicionales a las $12$ horas ($12 - 3 = 9$).",
     "Incorrecta. Proviene de aplicar regla de tres directa en lugar de inversa: $\\frac{9 \\times 12}{6} = 18$.",
-    "Incorrecta. Resulta de aplicar la proporción inversa usando solo los $3$ pintores adicionales ($\frac{6 \\times 12}{3} = 24$) en lugar del total de $9$."
+    "Incorrecta. Resulta de aplicar la proporción inversa usando solo los $3$ pintores adicionales ($\\frac{6 \\times 12}{3} = 24$) en lugar del total de $9$."
   ],
   "solution": "A mayor número de pintores, menor es el tiempo necesario, por lo que se trata de una proporción inversa.\n1. Total de pintores después de la incorporación:\n$$6 + 3 = 9\\text{ pintores}$$\n2. Trabajo total en horas-pintor:\n$$6 \\times 12 = 72$$\n3. Tiempo con $9$ pintores:\n$$\\frac{72}{9} = 8\\text{ horas}$$\nTerminarán el trabajo en **$8$ horas**.",
   "hint": "Primero determina cuántos pintores habrá en total y recuerda que, al haber más trabajadores, el tiempo debe disminuir.",

@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Para qué valor de $x$ NO está definida la función $g(x) = \\frac{3x + 6}{x - 4}$?",
+  "options": [
+    "$-4$",
+    "$-2$",
+    "$0$",
+    "$4$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se obtiene por un error de signo al despejar $x - 4 = 0$ como $x = -4$.",
+    "Incorrecta. Se obtiene al igualar a cero el numerador ($3x + 6 = 0 \\implies x = -2$) en lugar del denominador.",
+    "Incorrecta. Se obtiene al suponer que cualquier función racional se indefine en $x = 0$, aunque $g(0) = -\\frac{3}{2}$ sí está definido.",
+    "Correcta. Una función racional no está definida cuando su denominador es igual a cero; al resolver $x - 4 = 0$ se obtiene $x = 4$."
+  ],
+  "solution": "Una expresión racional deja de estar definida cuando su denominador vale cero:\n\n1. Igualamos el denominador a cero: $x - 4 = 0$.\n2. Despejamos $x$: $x = 4$.\n\nPara $x = 4$ el denominador es $0$, por lo que $g(x)$ no está definida en $x = 4$.",
+  "hint": "Recuerda que en una fracción nunca se puede dividir entre cero; identifica qué parte de $g(x)$ debe anularse.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-4",
+      "-2",
+      "0",
+      "4"
+    ]
+  }
+}

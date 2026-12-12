@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0027",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una escuela de Puebla se construirá un huerto rectangular con un área de $154$ metros cuadrados. Si el largo mide $3$ metros más que el ancho, ¿cuántos metros mide el ancho del huerto?",
+  "answer": "11",
+  "accept": [],
+  "solution": "Sea $x$ la medida del ancho en metros. Entonces el largo mide $x + 3$ metros.\n\nEl área del rectángulo es el producto del ancho por el largo:\n\n$$x(x + 3) = 154$$\n\nDesarrollamos y llevamos a la forma estándar:\n\n$$x^2 + 3x - 154 = 0$$\n\nComo $154 = 14 \\cdot 11$ y $14 - 11 = 3$, factorizamos:\n\n$$(x + 14)(x - 11) = 0$$\n\nLas soluciones son $x = -14$ y $x = 11$. Como una longitud debe ser positiva, el ancho mide $11$ metros.",
+  "hint": "Llama $x$ al ancho y $x + 3$ al largo; plantea la ecuación del área y resuelve la cuadrática.",
+  "check": {
+    "answer": "11"
+  }
+}

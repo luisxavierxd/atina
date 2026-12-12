@@ -14,3 +14,12 @@ describe('md', () => {
     expect(h).toContain('cuesta $50');
   });
 });
+
+describe('md: bloques mixtos', () => {
+  it('párrafo seguido de lista en el mismo bloque', () => {
+    const h = md('Descomponemos:\n- $36 = 2^2$\n- $48 = 2^4$');
+    expect(h).toMatch(/<p>Descomponemos:<\/p><ul><li>/);
+    expect(h.match(/<li>/g)).toHaveLength(2);
+  });
+  it('fórmula en bloque no queda dentro de <p>', () => expect(md('Así:\n$$x=1$$')).not.toMatch(/<p>[^<]*<span class="katex-display/));
+});

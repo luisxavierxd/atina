@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0025",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, una recta tiene pendiente $-2$ y pasa por el punto $(3, 4)$. Si su ecuación se escribe en la forma $y = mx + b$, ¿cuál de las siguientes expresiones corresponde a $mx + b$?",
+  "options": [
+    "$-2x - 2$",
+    "$-2x + 1$",
+    "$-2x + 4$",
+    "$-2x + 10$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Al despejar $b$ de $4 = -2(3) + b$, se comete un error de signo pasando el $-6$ restando ($b = 4 - 6 = -2$).",
+    "Al usar la forma punto-pendiente $y - 4 = -2(x - 3)$, se olvida multiplicar $-2$ por $-3$ y se escribe $y - 4 = -2x - 3$, llegando a $-2x + 1$.",
+    "Se toma erróneamente la ordenada del punto $(3, 4)$ como si fuera la ordenada al origen $b$.",
+    "Correcta. Al sustituir $m = -2$ y $(3, 4)$ en $y = mx + b$ se obtiene $4 = -2(3) + b$, de donde $b = 10$ y la expresión es $-2x + 10$."
+  ],
+  "solution": "1. Partimos de la forma pendiente-ordenada al origen $y = mx + b$ con $m = -2$:\n   $y = -2x + b$\n\n2. Como la recta pasa por $(3, 4)$, sustituimos $x = 3$ y $y = 4$:\n   $4 = -2(3) + b$\n   $4 = -6 + b$\n   $b = 4 + 6 = 10$\n\n3. Por lo tanto, la ecuación es $y = -2x + 10$ y la expresión buscada es $-2x + 10$.",
+  "hint": "Sustituye $m = -2$, $x = 3$ y $y = 4$ en $y = mx + b$ para encontrar el valor de $b$.",
+  "check": {
+    "answer": "-2*x + 10",
+    "options": [
+      "-2*x - 2",
+      "-2*x + 1",
+      "-2*x + 4",
+      "-2*x + 10"
+    ]
+  }
+}

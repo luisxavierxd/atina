@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un cable tensor se sujeta desde la parte superior de un poste vertical de $12\\text{ m}$ de altura hasta un anclaje en el suelo horizontal, formando un ángulo de $60^\\circ$ con el suelo. ¿A qué distancia de la base del poste se encuentra el anclaje?",
+  "options": [
+    "$4\\sqrt{3}\\text{ m}$",
+    "$6\\sqrt{3}\\text{ m}$",
+    "$8\\sqrt{3}\\text{ m}$",
+    "$12\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: como $\\tan 60^\\circ = \\frac{12}{d}$, se tiene $d = \\frac{12}{\\sqrt{3}} = \\frac{12\\sqrt{3}}{3} = 4\\sqrt{3}\\text{ m}$.",
+    "Incorrecta: se obtiene al calcular $12 \\sin 60^\\circ = 12 \\cdot \\frac{\\sqrt{3}}{2} = 6\\sqrt{3}$, tratando la altura del poste como si fuera la hipotenusa.",
+    "Incorrecta: corresponde a la longitud del cable ($\\frac{12}{\\sin 60^\\circ} = 8\\sqrt{3}\\text{ m}$) en lugar de la distancia horizontal en el suelo.",
+    "Incorrecta: resulta de multiplicar por $\\tan 60^\\circ = \\sqrt{3}$ en vez de dividir ($12\\sqrt{3}$)."
+  ],
+  "solution": "El poste, el suelo y el cable forman un triángulo rectángulo en el que:\n- El cateto opuesto al ángulo de $60^\\circ$ es la altura del poste ($12\\text{ m}$).\n- El cateto adyacente al ángulo de $60^\\circ$ es la distancia horizontal $d$.\n\nUsamos la tangente de $60^\\circ$:\n\n$$\\tan 60^\\circ = \\frac{12}{d} \\implies \\sqrt{3} = \\frac{12}{d}$$\n\nDespejamos $d$ y racionalizamos el denominador:\n\n$$d = \\frac{12}{\\sqrt{3}} = \\frac{12\\sqrt{3}}{3} = 4\\sqrt{3}\\text{ m}$$",
+  "hint": "Identifica qué razón trigonométrica relaciona el cateto opuesto (altura) con el cateto adyacente (distancia en el suelo) y recuerda que $\\tan 60^\\circ = \\sqrt{3}$.",
+  "check": {
+    "answer": "4*sqrt(3)",
+    "options": [
+      "4*sqrt(3)",
+      "6*sqrt(3)",
+      "8*sqrt(3)",
+      "12*sqrt(3)"
+    ]
+  }
+}

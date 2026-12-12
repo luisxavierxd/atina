@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0039",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la suma de todos los valores enteros de $x$ que pertenecen al dominio de la función $f(x) = \\frac{\\sqrt{7 - x}}{(x - 4)\\sqrt{x - 1}}$?",
+  "options": [
+    "$16$",
+    "$23$",
+    "$24$",
+    "$27$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de excluir por error $x = 7$ (pensar que el numerador no puede ser cero), sumando $2 + 3 + 5 + 6 = 16$.",
+    "Correcta: las condiciones $7 - x \\ge 0$, $x - 1 > 0$ y $x - 4 \\neq 0$ dejan los enteros $2, 3, 5, 6$ y $7$, cuya suma es $2 + 3 + 5 + 6 + 7 = 23$.",
+    "Incorrecta: proviene de incluir $x = 1$ al plantear $x - 1 \\ge 0$ sin notar que $\\sqrt{x - 1}$ está en el denominador ($1 + 2 + 3 + 5 + 6 + 7 = 24$).",
+    "Incorrecta: ocurre al olvidar excluir $x = 4$, valor que anula el factor $(x - 4)$ del denominador ($2 + 3 + 4 + 5 + 6 + 7 = 27$)."
+  ],
+  "solution": "Para que $f(x)$ esté definida en los números reales deben cumplirse tres condiciones simultáneamente:\n\n1. El radicando del numerador debe ser no negativo:\n\n$$7 - x \\ge 0 \\implies x \\le 7$$\n\n2. El radicando del denominador debe ser estrictamente positivo (para que la raíz sea real y el denominador no sea cero):\n\n$$x - 1 > 0 \\implies x > 1$$\n\n3. El factor lineal del denominador no puede ser cero:\n\n$$x - 4 \\neq 0 \\implies x \\neq 4$$\n\nCombinando las tres condiciones, $x \\in (1, 7] \\setminus \\{4\\}$. Los valores enteros en este dominio son:\n\n$$2, 3, 5, 6, 7$$\n\nSu suma es:\n\n$$2 + 3 + 5 + 6 + 7 = 23$$",
+  "hint": "Plantea por separado las condiciones de cada raíz y revisa qué valores hacen cero al denominador; recuerda que el numerador sí puede valer cero.",
+  "check": {
+    "answer": "23",
+    "options": [
+      "16",
+      "23",
+      "24",
+      "27"
+    ]
+  }
+}

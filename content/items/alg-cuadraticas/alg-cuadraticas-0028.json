@@ -1,0 +1,28 @@
+{
+  "id": "alg-cuadraticas-0028",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si la ecuación cuadrática $3x^2 - 10x + k = 0$ tiene exactamente una solución real, ¿cuál es el valor de $k$?",
+  "answer": "25/3",
+  "accept": [
+    "50/6",
+    "75/9"
+  ],
+  "solution": "Una ecuación cuadrática tiene exactamente una solución real cuando su discriminante es igual a cero:\n\n$$\\Delta = b^2 - 4ac = 0$$\n\nSustituimos $a = 3$, $b = -10$ y $c = k$:\n\n$$(-10)^2 - 4(3)(k) = 0$$\n\n$$100 - 12k = 0$$\n\n$$12k = 100 \\implies k = \\frac{100}{12} = \\frac{25}{3}$$\n\nPor lo tanto, el valor de $k$ es $\\frac{25}{3}$.",
+  "hint": "Recuerda que una ecuación cuadrática tiene una única solución real si y solo si su discriminante $b^2 - 4ac$ es cero.",
+  "check": {
+    "answer": "Rational(25,3)"
+  }
+}

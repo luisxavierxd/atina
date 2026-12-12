@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un terreno rectangular para un huerto escolar mide $8\\text{ m}$ de largo y $5\\text{ m}$ de ancho. ¿Cuántos metros de malla se necesitan para rodear todo su perímetro?",
+  "options": [
+    "$13$",
+    "$26$",
+    "$40$",
+    "$52$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Este valor resulta de sumar únicamente un largo y un ancho ($8 + 5 = 13$), omitiendo los otros dos lados del rectángulo.",
+    "Correcta. El perímetro de un rectángulo es la suma de sus cuatro lados: $P = 2(8 + 5) = 2(13) = 26\\text{ m}$.",
+    "Incorrecta. Este valor corresponde al área del terreno ($8 \\times 5 = 40\\text{ m}^2$) en lugar de su perímetro.",
+    "Incorrecta. Este valor resulta de multiplicar la suma del largo y el ancho por $4$ en vez de por $2$ ($4(8 + 5) = 52$)."
+  ],
+  "solution": "El perímetro $P$ de un rectángulo de largo $l$ y ancho $a$ se calcula sumando sus cuatro lados:\n\n$$P = 2(l + a)$$\n\nSustituimos $l = 8\\text{ m}$ y $a = 5\\text{ m}$:\n\n$$P = 2(8 + 5) = 2(13) = 26\\text{ m}$$\n\nPor lo tanto, se necesitan **$26$** metros de malla.",
+  "hint": "Recuerda que un rectángulo tiene dos lados de largo y dos lados de ancho; suma las longitudes de los cuatro lados.",
+  "check": {
+    "answer": "26",
+    "options": [
+      "13",
+      "26",
+      "40",
+      "52"
+    ]
+  }
+}

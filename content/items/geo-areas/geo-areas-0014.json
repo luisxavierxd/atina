@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un plato circular de talavera mide $16$ cm de diámetro. ¿Cuál es el área de su superficie, en $\\text{cm}^2$?",
+  "options": [
+    "$16\\pi$",
+    "$32\\pi$",
+    "$64\\pi$",
+    "$256\\pi$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Resulta de calcular la circunferencia del plato ($C = \\pi d = 16\\pi$) en lugar de su área.",
+    "Incorrecto. Resulta de sustituir el diámetro en la fórmula de la circunferencia $2\\pi r$ ($2\\pi \\cdot 16 = 32\\pi$).",
+    "Correcto. El radio es la mitad del diámetro ($r = \\frac{16}{2} = 8$ cm), por lo que el área es $A = \\pi r^2 = \\pi(8^2) = 64\\pi\\text{ cm}^2$.",
+    "Incorrecto. Resulta de usar el diámetro en lugar del radio en la fórmula del área ($\\pi \\cdot 16^2 = 256\\pi$)."
+  ],
+  "solution": "Primero hallamos el radio a partir del diámetro:\n$$r = \\frac{16}{2} = 8\\text{ cm}$$\n\nDespués aplicamos la fórmula del área del círculo:\n$$A = \\pi r^2 = \\pi(8^2) = 64\\pi$$\n\nEl área de la superficie del plato es $64\\pi\\text{ cm}^2$.",
+  "hint": "Antes de aplicar $A = \\pi r^2$, obtén el radio a partir del diámetro dado.",
+  "check": {
+    "answer": "64*pi",
+    "options": [
+      "16*pi",
+      "32*pi",
+      "64*pi",
+      "256*pi"
+    ]
+  }
+}

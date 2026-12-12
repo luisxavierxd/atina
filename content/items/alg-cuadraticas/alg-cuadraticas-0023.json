@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0023",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de la solución distinta de cero de la ecuación $2x^2 - 18x = 0$?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Factorizamos el factor común $2x$ en el lado izquierdo:\n\n$$2x(x - 9) = 0$$\n\nIgualamos cada factor a cero:\n\n$$2x = 0 \\implies x = 0$$\n\n$$x - 9 = 0 \\implies x = 9$$\n\nLa solución distinta de cero es $9$.",
+  "hint": "Extrae el factor común $2x$ en el lado izquierdo de la ecuación.",
+  "check": {
+    "answer": "9"
+  }
+}

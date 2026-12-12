@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una plaza pública de Querétaro se construirá un jardín rectangular de $4\\text{ m}$ por $8\\text{ m}$, rodeado en sus cuatro lados por un andador de adoquín de ancho uniforme de $x$ metros. Si el área del andador debe ser igual al área del jardín, ¿cuál es el valor de $x$?",
+  "options": [
+    "$\\sqrt{17} - 3$",
+    "$2\\sqrt{17} - 6$",
+    "$2\\sqrt{17} - 3$",
+    "$\\sqrt{17} + 3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Las dimensiones totales son $(4 + 2x)$ y $(8 + 2x)$, y el área total es $64\\text{ m}^2$; al resolver $x^2 + 6x - 8 = 0$ y tomar la raíz positiva se obtiene $x = \\sqrt{17} - 3$.",
+    "Este error ocurre al sumar $x$ una sola vez a cada dimensión, planteando $(4 + x)(8 + x) = 64$, en lugar de agregar $2x$ por rodear ambos extremos de cada lado.",
+    "Este error surge al simplificar $\\frac{-6 + 2\\sqrt{17}}{2}$ dividiendo solo el $-6$ entre $2$ y dejando intacto $2\\sqrt{17}$.",
+    "Este error aparece al cambiar incorrectamente el signo de $-b$ en la fórmula general, calculando $\\frac{6 + 2\\sqrt{17}}{2}$."
+  ],
+  "solution": "El área del jardín es $4 \\times 8 = 32\\text{ m}^2$. Como el área del andador debe ser igual a la del jardín, el área total del rectángulo exterior (jardín más andador) es:\n\n$$32 + 32 = 64\\text{ m}^2$$\n\nDebido a que el andador rodea los cuatro lados, aumenta $2x$ metros tanto al ancho como al largo del jardín. Así, las dimensiones exteriores son $4 + 2x$ y $8 + 2x$:\n\n$$(4 + 2x)(8 + 2x) = 64$$\n$$32 + 24x + 4x^2 = 64$$\n$$4x^2 + 24x - 32 = 0$$\n\nDividimos toda la ecuación entre $4$:\n\n$$x^2 + 6x - 8 = 0$$\n\nAplicamos la fórmula general:\n\n$$x = \\frac{-6 \\pm \\sqrt{6^2 - 4(1)(-8)}}{2(1)} = \\frac{-6 \\pm \\sqrt{36 + 32}}{2} = \\frac{-6 \\pm \\sqrt{68}}{2}$$\n\nComo $\\sqrt{68} = \\sqrt{4 \\cdot 17} = 2\\sqrt{17}$:\n\n$$x = \\frac{-6 \\pm 2\\sqrt{17}}{2} = -3 \\pm \\sqrt{17}$$\n\nComo $x$ es una longitud positiva y $\\sqrt{17} > 3$, descartamos $-3 - \\sqrt{17}$ y concluimos que $x = \\sqrt{17} - 3$.",
+  "hint": "Recuerda que un borde uniforme alrededor de los cuatro lados agrega $2x$ a cada dimensión, y que el área del rectángulo grande es la suma del área del jardín y la del andador.",
+  "check": {
+    "answer": "sqrt(17) - 3",
+    "options": [
+      "sqrt(17) - 3",
+      "2*sqrt(17) - 6",
+      "2*sqrt(17) - 3",
+      "sqrt(17) + 3"
+    ]
+  }
+}

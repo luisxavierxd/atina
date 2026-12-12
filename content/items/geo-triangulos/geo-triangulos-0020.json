@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0020",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $ABC$, el lado $AC$ mide $12\\sqrt{2}\\text{ cm}$, el lado $BC$ mide $13\\text{ cm}$ y el ángulo interior en $A$ mide $45^\\circ$. Si el ángulo interior en $B$ es obtuso, ¿cuál es el área del triángulo $ABC$?",
+  "options": [
+    "$30\\text{ cm}^2$",
+    "$42\\text{ cm}^2$",
+    "$84\\text{ cm}^2$",
+    "$102\\text{ cm}^2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: $30\\text{ cm}^2$ corresponde solo al área del triángulo rectángulo auxiliar formado fuera de $\\triangle ABC$ ($\\frac{5 \\cdot 12}{2} = 30$).",
+    "Correcto: al trazar la altura $CD$ a la prolongación de $AB$, $\\triangle ADC$ ($45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$) da $AD = CD = 12\\text{ cm}$ y Pitágoras en $\\triangle BDC$ da $BD = 5\\text{ cm}$; como $\\angle B$ es obtuso, $AB = 12 - 5 = 7\\text{ cm}$ y el área es $\\frac{7 \\cdot 12}{2} = 42\\text{ cm}^2$.",
+    "Incorrecto: resulta de multiplicar la base $AB = 7\\text{ cm}$ por la altura $CD = 12\\text{ cm}$ ($7 \\cdot 12 = 84$) y olvidar dividir entre $2$.",
+    "Incorrecto: proviene de sumar $AB = 12 + 5 = 17\\text{ cm}$ (que corresponde al caso en que $\\angle B$ es agudo) y calcular $\\frac{17 \\cdot 12}{2} = 102\\text{ cm}^2$."
+  ],
+  "solution": "Trazamos la altura desde $C$ hasta la recta que contiene al lado $AB$ y llamamos $D$ al pie de la perpendicular.\n\n1. Como $\\angle A = 45^\\circ$ es agudo y $\\angle B$ es obtuso, el punto $D$ queda sobre la prolongación de $AB$ más allá de $B$ (es decir, $B$ queda entre $A$ y $D$).\n2. En el triángulo rectángulo $ADC$ ($45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$), la hipotenusa es $AC = 12\\sqrt{2}\\text{ cm}$, por lo que sus catetos miden:\n$$AD = CD = \\frac{12\\sqrt{2}}{\\sqrt{2}} = 12\\text{ cm}$$\n3. En el triángulo rectángulo $BDC$, la hipotenusa es $BC = 13\\text{ cm}$ y el cateto vertical es $CD = 12\\text{ cm}$. Por el teorema de Pitágoras:\n$$BD = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5\\text{ cm}$$\n4. Como $B$ está entre $A$ y $D$, la base $AB$ mide:\n$$AB = AD - BD = 12 - 5 = 7\\text{ cm}$$\n5. Finalmente, el área del triángulo $ABC$ es:\n$$A = \\frac{AB \\cdot CD}{2} = \\frac{7 \\cdot 12}{2} = 42\\text{ cm}^2$$",
+  "hint": "Traza la altura desde $C$ hacia la recta $AB$; recuerda que cuando el ángulo en $B$ es obtuso, el pie de esa altura cae fuera del segmento $AB$.",
+  "check": {
+    "answer": "42",
+    "options": [
+      "30",
+      "42",
+      "84",
+      "102"
+    ]
+  }
+}

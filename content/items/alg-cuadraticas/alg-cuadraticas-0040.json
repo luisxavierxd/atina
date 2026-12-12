@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La ecuación cuadrática $x^2 + (m - 1)x + (m + 2) = 0$ tiene exactamente una solución real y dicha solución es negativa. ¿Cuál es el valor de $m$?",
+  "options": [
+    "$-7$",
+    "$-3$",
+    "$-1$",
+    "$7$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error de signo al factorizar $m^2 - 6m - 7 = 0$ como $(m + 7)(m - 1) = 0$ y tomar el valor negativo.",
+    "Es el valor de la solución negativa $x = -3$ que resulta cuando $m = 7$, pero el problema pide el valor de $m$, no el de $x$.",
+    "También anula el discriminante, pero al sustituir $m = -1$ la ecuación queda $x^2 - 2x + 1 = 0$, cuya única solución es $x = 1$, que es positiva.",
+    "Correcta: igualar el discriminante a cero da $m = 7$ o $m = -1$, y solo con $m = 7$ la ecuación $x^2 + 6x + 9 = 0$ tiene una solución negativa ($x = -3$)."
+  ],
+  "solution": "Para que la ecuación cuadrática tenga exactamente una solución real, su discriminante debe ser cero. Aquí $a = 1$, $b = m - 1$ y $c = m + 2$:\n\n$$\\Delta = (m - 1)^2 - 4(1)(m + 2) = 0$$\n$$m^2 - 2m + 1 - 4m - 8 = 0$$\n$$m^2 - 6m - 7 = 0$$\n$$(m - 7)(m + 1) = 0$$\n\nObtenemos dos candidatos: $m = 7$ y $m = -1$. Verificamos el signo de la solución única en cada caso:\n\n- Si $m = -1$: $x^2 - 2x + 1 = 0 \\implies (x - 1)^2 = 0 \\implies x = 1$ (positiva, no cumple).\n- Si $m = 7$: $x^2 + 6x + 9 = 0 \\implies (x + 3)^2 = 0 \\implies x = -3$ (negativa, sí cumple).\n\nPor lo tanto, $m = 7$.",
+  "hint": "Iguala el discriminante a cero para encontrar los posibles valores de $m$ y luego sustituye cada uno para comprobar cuál produce una solución negativa para $x$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-7",
+      "-3",
+      "-1",
+      "7"
+    ]
+  }
+}

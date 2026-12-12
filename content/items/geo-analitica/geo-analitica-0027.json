@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un taller de carpintería en Puebla cobra una tarifa fija por diseño más un costo constante por cada silla fabricada. Por un pedido de $3$ sillas cobra $2\\,000$ pesos y por un pedido de $8$ sillas cobra $3\\,500$ pesos. Si el costo total $y$ se relaciona linealmente con el número de sillas $x$, ¿cuál es la tarifa fija por diseño (ordenada al origen), en pesos?",
+  "options": [
+    "$300$",
+    "$900$",
+    "$1\\,100$",
+    "$1\\,700$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la pendiente ($m = 300$), es decir, el costo por cada silla adicional, en lugar de la tarifa fija por diseño.",
+    "Es el costo variable de fabricar $3$ sillas ($3 \\times 300 = 900$), pero falta restarlo del cobro total de $2\\,000$ pesos.",
+    "Correcta. La pendiente es $m = \\frac{3\\,500 - 2\\,000}{8 - 3} = 300$, y al sustituir $(3, 2\\,000)$ en $y = 300x + b$ se obtiene $b = 2\\,000 - 900 = 1\\,100$.",
+    "Se obtiene al restar el costo de una sola silla al primer pedido ($2\\,000 - 300 = 1\\,700$) en vez de restar el costo de las $3$ sillas."
+  ],
+  "solution": "1. Identificamos dos puntos de la recta: $(3, 2\\,000)$ y $(8, 3\\,500)$.\n\n2. Calculamos la pendiente (costo por silla):\n   $m = \\frac{3\\,500 - 2\\,000}{8 - 3} = \\frac{1\\,500}{5} = 300$\n\n3. Sustituimos $m = 300$ y el punto $(3, 2\\,000)$ en $y = mx + b$ para hallar la ordenada al origen (tarifa fija):\n   $2\\,000 = 300(3) + b$\n   $2\\,000 = 900 + b$\n   $b = 1\\,100$.",
+  "hint": "Representa cada pedido como un punto $(x, y)$, calcula primero el costo por silla (la pendiente) y luego despeja el término constante $b$.",
+  "check": {
+    "answer": "1100",
+    "options": [
+      "300",
+      "900",
+      "1100",
+      "1700"
+    ]
+  }
+}

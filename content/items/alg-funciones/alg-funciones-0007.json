@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un artesano de Oaxaca elabora piezas de barro negro y estima que su ganancia diaria $G(x)$, en pesos, al producir y vender $x$ piezas está dada por $G(x) = -2x^2 + 80x - 300$. ¿Cuál es la ganancia máxima diaria, en pesos, que puede obtener?",
+  "options": [
+    "$20$",
+    "$500$",
+    "$800$",
+    "$1100$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este valor es la abscisa del vértice ($x = 20$ piezas), es decir, cuántas piezas debe vender, pero no la ganancia máxima.",
+    "Correcta: el vértice ocurre en $x = -\\frac{80}{2(-2)} = 20$, y al evaluar se obtiene $G(20) = -2(20)^2 + 80(20) - 300 = -800 + 1600 - 300 = 500$.",
+    "Este resultado omite restar el término independiente $-300$ al evaluar, calculando únicamente $-800 + 1600 = 800$.",
+    "Este error surge al sumar $300$ en lugar de restarlo al evaluar en $x = 20$, obteniendo $-800 + 1600 + 300 = 1100$."
+  ],
+  "solution": "Como el coeficiente principal es $a = -2 < 0$, la gráfica de $G(x)$ es una parábola que abre hacia abajo y su máximo se alcanza en el vértice.\n\n1. Calculamos la abscisa del vértice con $a = -2$ y $b = 80$:\n\n$h = -\\frac{b}{2a} = -\\frac{80}{2(-2)} = \\frac{-80}{-4} = 20$\n\n2. Evaluamos $G(20)$ para hallar la ganancia máxima:\n\n$G(20) = -2(20)^2 + 80(20) - 300$\n\n$G(20) = -2(400) + 1600 - 300 = -800 + 1600 - 300 = 500$.",
+  "hint": "Encuentra primero la coordenada $x$ del vértice mediante $x = -\\frac{b}{2a}$ y luego sustituye ese valor en $G(x)$.",
+  "check": {
+    "answer": "500",
+    "options": [
+      "20",
+      "500",
+      "800",
+      "1100"
+    ]
+  }
+}

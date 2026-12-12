@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0035",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un bloque cúbico de cantera tiene un volumen de $64\\text{ cm}^3$. ¿Cuál es el área superficial total, en centímetros cuadrados, del bloque?",
+  "answer": "96",
+  "accept": [],
+  "solution": "El volumen de un cubo de arista $a$ es $V = a^3$. Como $V = 64\\text{ cm}^3$:\n\n$$a = \\sqrt[3]{64} = 4\\text{ cm}$$\n\nUn cubo tiene $6$ caras cuadradas congruentes, cada una de área $a^2 = 4^2 = 16\\text{ cm}^2$. Así, el área superficial total es:\n\n$$A_T = 6a^2 = 6(16) = 96\\text{ cm}^2$$\n\nPor lo tanto, el área superficial total del bloque es $96$.",
+  "hint": "Determina primero la medida de una arista del cubo a partir de su volumen y luego calcula el área de sus seis caras.",
+  "check": {
+    "answer": "96"
+  }
+}

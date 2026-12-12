@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una recta transversal. Si uno de los ángulos obtusos que se forman mide $128^\\circ$, ¿cuánto mide cualquiera de los ángulos agudos que se forman?",
+  "options": [
+    "$38^\\circ$",
+    "$52^\\circ$",
+    "$64^\\circ$",
+    "$128^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de restar $90^\\circ$ al ángulo dado ($128^\\circ - 90^\\circ = 38^\\circ$) en vez de buscar su suplemento.",
+    "Correcta: al cortar dos paralelas con una transversal, cualquier ángulo agudo es suplementario a cualquier ángulo obtuso, así que mide $180^\\circ - 128^\\circ = 52^\\circ$.",
+    "Incorrecta: proviene de dividir el ángulo obtuso entre $2$ ($128^\\circ \\div 2 = 64^\\circ$), lo cual no corresponde a la relación entre ángulos suplementarios.",
+    "Incorrecta: supone que todos los ángulos formados entre paralelas son iguales; solo los obtusos miden $128^\\circ$."
+  ],
+  "solution": "Cuando una transversal corta a dos rectas paralelas (de forma no perpendicular), se forman cuatro ángulos obtusos iguales entre sí y cuatro ángulos agudos iguales entre sí. Además, cada ángulo agudo es suplementario con cada ángulo obtuso:\n\n$$180^\\circ - 128^\\circ = 52^\\circ$$\n\nPor lo tanto, cada ángulo agudo mide $52^\\circ$.",
+  "hint": "En rectas paralelas cortadas por una transversal, un ángulo agudo y un ángulo obtuso siempre son suplementarios.",
+  "check": {
+    "answer": "52",
+    "options": [
+      "38",
+      "52",
+      "64",
+      "128"
+    ]
+  }
+}

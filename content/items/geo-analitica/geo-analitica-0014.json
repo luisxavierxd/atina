@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0014",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una recta en el plano cartesiano tiene pendiente $-2$ y pasa por el punto $(4, 1)$. ¿Cuál es el valor de su ordenada al origen?",
+  "answer": "9",
+  "accept": [],
+  "solution": "La ecuación de la recta en forma pendiente-ordenada al origen es $y = mx + b$, donde $m = -2$ y $b$ es la ordenada al origen.\n\nSustituimos el punto $(4, 1)$ en la ecuación:\n\n$$1 = -2(4) + b$$\n$$1 = -8 + b$$\n$$b = 1 + 8 = 9$$\n\nPor lo tanto, el valor de la ordenada al origen es $9$.",
+  "hint": "Sustituye la pendiente $m = -2$ y las coordenadas del punto $(4, 1)$ en la ecuación $y = mx + b$ para despejar $b$.",
+  "check": {
+    "answer": "9"
+  }
+}

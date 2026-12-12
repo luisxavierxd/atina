@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un técnico en refrigeración cobra una cuota fija por visita más $150$ pesos por cada hora de trabajo, de modo que el costo total es una función lineal de las horas trabajadas. Si por un servicio de $4$ horas cobró $850$ pesos en total, ¿de cuántos pesos es la cuota fija (la ordenada al origen de la función)?",
+  "options": [
+    "$250$",
+    "$600$",
+    "$700$",
+    "$1450$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Las $4$ horas de trabajo cuestan $150(4) = 600$ pesos, así que la cuota fija es $b = 850 - 600 = 250$ pesos.",
+    "Incorrecta. Corresponde solo al cobro por las $4$ horas de trabajo ($150 \\times 4 = 600$), omitiendo restarlo del costo total.",
+    "Incorrecta. Se obtiene al restar únicamente el costo de una hora ($850 - 150 = 700$) en lugar de las $4$ horas.",
+    "Incorrecta. Se obtiene al sumar $850 + 600 = 1450$ en lugar de restar $600$ a $850$ al despejar la cuota fija."
+  ],
+  "solution": "Modelamos el costo total $C(h)$ para $h$ horas de trabajo como $C(h) = 150h + b$, donde $b$ es la cuota fija:\n\n1. Sustituimos $h = 4$ y $C(4) = 850$: $150(4) + b = 850$.\n2. Multiplicamos: $600 + b = 850$.\n3. Despejamos $b$: $b = 850 - 600 = 250$.\n\nLa cuota fija por visita es de $250$ pesos.",
+  "hint": "Plantea la función lineal $C(h) = 150h + b$, sustituye los datos del servicio de $4$ horas y despeja $b$.",
+  "check": {
+    "answer": "250",
+    "options": [
+      "250",
+      "600",
+      "700",
+      "1450"
+    ]
+  }
+}

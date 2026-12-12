@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una caja rectangular de madera para empacar aguacates mide $5$ dm de largo, $4$ dm de ancho y $3$ dm de alto. ¿Cuál es su volumen, en $\\text{dm}^3$?",
+  "options": [
+    "$12$",
+    "$20$",
+    "$30$",
+    "$60$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Resulta de sumar las tres dimensiones ($5 + 4 + 3 = 12$) en lugar de multiplicarlas.",
+    "Incorrecto. Resulta de calcular únicamente el área de la base ($5 \\times 4 = 20$), omitiendo multiplicar por la altura.",
+    "Incorrecto. Resulta de multiplicar las tres dimensiones y dividir entre $2$ ($\\frac{5 \\times 4 \\times 3}{2} = 30$), aplicando erróneamente un factor de un prisma triangular.",
+    "Correcto. El volumen de un prisma rectangular es el producto de sus tres dimensiones: $V = 5 \\times 4 \\times 3 = 60\\text{ dm}^3$."
+  ],
+  "solution": "La caja tiene forma de prisma rectangular, por lo que su volumen es:\n$$V = \\text{largo} \\times \\text{ancho} \\times \\text{alto}$$\n\nSustituimos los valores:\n$$V = 5 \\times 4 \\times 3 = 20 \\times 3 = 60$$\n\nEl volumen de la caja es $60\\text{ dm}^3$.",
+  "hint": "El volumen de un prisma rectangular se obtiene multiplicando el área de su base por la altura.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "12",
+      "20",
+      "30",
+      "60"
+    ]
+  }
+}

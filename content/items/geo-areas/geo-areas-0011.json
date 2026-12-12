@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un huerto escolar rectangular mide $7$ m de largo y $4$ m de ancho. ¿Cuántos metros de malla se necesitan para cercar todo su contorno?",
+  "options": [
+    "$11$",
+    "$18$",
+    "$22$",
+    "$28$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Resulta de sumar solo un largo y un ancho ($7 + 4 = 11$), olvidando los otros dos lados del rectángulo.",
+    "Incorrecto. Resulta de duplicar únicamente el largo y sumar un solo ancho ($2 \\times 7 + 4 = 18$).",
+    "Correcto. El perímetro de un rectángulo es $P = 2(\\text{largo} + \\text{ancho}) = 2(7 + 4) = 2(11) = 22$ m.",
+    "Incorrecto. Resulta de multiplicar el largo por el ancho ($7 \\times 4 = 28$), lo que corresponde al área y no al perímetro."
+  ],
+  "solution": "Para cercar todo el contorno del huerto necesitamos calcular su perímetro.\n\nUn rectángulo tiene dos lados de $7$ m y dos lados de $4$ m:\n$$P = 2(7 + 4) = 2(11) = 22$$\n\nSe necesitan $22$ metros de malla.",
+  "hint": "Recuerda que cercar el contorno corresponde al perímetro y que un rectángulo tiene dos pares de lados iguales.",
+  "check": {
+    "answer": "22",
+    "options": [
+      "11",
+      "18",
+      "22",
+      "28"
+    ]
+  }
+}

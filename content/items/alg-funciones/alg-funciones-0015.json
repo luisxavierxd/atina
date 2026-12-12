@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La gráfica de la función cuadrática $f(x) = x^2 - 6x + 11$ es una parábola que abre hacia arriba. ¿Cuál es el valor mínimo de $f(x)$?",
+  "options": [
+    "$-3$",
+    "$2$",
+    "$3$",
+    "$11$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al olvidar el signo negativo en $x_v = -\\frac{b}{2a}$, calculando $\\frac{-6}{2} = -3$ y tomándolo como resultado.",
+    "Correcta. El vértice se ubica en $x_v = -\\frac{-6}{2(1)} = 3$ y el valor mínimo es $f(3) = 3^2 - 6(3) + 11 = 2$.",
+    "Incorrecta. Corresponde a la coordenada $x$ del vértice ($x_v = 3$), pero falta evaluarla en $f(x)$ para obtener el valor mínimo.",
+    "Incorrecta. Se obtiene al confundir el valor mínimo de la parábola con su ordenada al origen $f(0) = 11$."
+  ],
+  "solution": "Como el coeficiente principal es $a = 1 > 0$, el valor mínimo de la parábola se alcanza en su vértice:\n\n1. Hallamos la abscisa del vértice: $x_v = -\\frac{b}{2a} = -\\frac{-6}{2(1)} = 3$.\n2. Evaluamos la función en $x = 3$:\n   $$f(3) = 3^2 - 6(3) + 11 = 9 - 18 + 11 = 2$$\n\nPor lo tanto, el valor mínimo de $f(x)$ es $2$.",
+  "hint": "Calcula primero la coordenada $x$ del vértice con $x_v = -\\frac{b}{2a}$ y luego evalúa la función en ese valor.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "-3",
+      "2",
+      "3",
+      "11"
+    ]
+  }
+}

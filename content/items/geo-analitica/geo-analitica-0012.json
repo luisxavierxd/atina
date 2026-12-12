@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0012",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, el perfil de una rampa recta pasa por los puntos $(1, 2)$ y $(4, 11)$. ¿Cuál es el valor de la pendiente de la recta que representa a la rampa?",
+  "answer": "3",
+  "accept": [],
+  "solution": "Usamos la fórmula de la pendiente entre dos puntos $(x_1, y_1)$ y $(x_2, y_2)$:\n\n$$m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{11 - 2}{4 - 1} = \\frac{9}{3} = 3$$\n\nPor lo tanto, la pendiente es $3$.",
+  "hint": "Divide el cambio vertical ($y_2 - y_1$) entre el cambio horizontal ($x_2 - x_1$).",
+  "check": {
+    "answer": "3"
+  }
+}

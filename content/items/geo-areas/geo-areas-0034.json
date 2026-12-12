@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0034",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "El perímetro de una cancha rectangular de un deportivo es de $46\\text{ m}$ y su largo mide $15\\text{ m}$. ¿Cuál es el área, en metros cuadrados, de la cancha?",
+  "answer": "120",
+  "accept": [],
+  "solution": "Primero hallamos el ancho $a$ usando la fórmula del perímetro de un rectángulo:\n\n$$2(15 + a) = 46$$\n\nDividimos entre $2$:\n\n$$15 + a = 23 \\implies a = 23 - 15 = 8\\text{ m}$$\n\nAhora calculamos el área:\n\n$$A = 15 \\times 8 = 120\\text{ m}^2$$\n\nPor lo tanto, el área de la cancha es $120$.",
+  "hint": "Usa el perímetro para encontrar primero cuánto mide el ancho de la cancha y después calcula el área.",
+  "check": {
+    "answer": "120"
+  }
+}

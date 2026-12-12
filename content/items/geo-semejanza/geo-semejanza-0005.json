@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $ABC$, se traza un segmento $DE$ paralelo al lado $BC$, de modo que $D$ está sobre el lado $AB$ y $E$ está sobre el lado $AC$. Si $AD = 6\\text{ cm}$, $DB = 3\\text{ cm}$ y $DE = 8\\text{ cm}$, ¿cuál es la longitud del lado $BC$?",
+  "options": [
+    "$4\\text{ cm}$",
+    "$11\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$16\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de plantear $\\frac{BC}{8} = \\frac{DB}{AD} = \\frac{3}{6}$, usando el segmento $DB$ en lugar del lado completo $AB$.",
+    "Incorrecta: proviene de sumar $DE + DB = 8 + 3 = 11$, aplicando un razonamiento aditivo en vez de proporcional.",
+    "Correcta: como $DE \\parallel BC$, $\\triangle ADE \\sim \\triangle ABC$ y $AB = 6 + 3 = 9\\text{ cm}$, por lo que $BC = 8 \\times \\frac{9}{6} = 12\\text{ cm}$.",
+    "Incorrecta: se obtiene al usar la razón $\\frac{AD}{DB} = \\frac{6}{3} = 2$ como factor de escala ($8 \\times 2 = 16$)."
+  ],
+  "solution": "Como $DE \\parallel BC$, los triángulos $ADE$ y $ABC$ tienen los mismos ángulos y por tanto son semejantes ($\\triangle ADE \\sim \\triangle ABC$).\n\nCalculamos la longitud completa del lado $AB$:\n\n$$AB = AD + DB = 6 + 3 = 9\\text{ cm}$$\n\nEstablecemos la proporción entre lados correspondientes:\n\n$$\\frac{BC}{DE} = \\frac{AB}{AD} \\implies \\frac{BC}{8} = \\frac{9}{6} = \\frac{3}{2}$$\n\nDespejamos $BC$:\n\n$$BC = 8 \\times \\frac{3}{2} = 12\\text{ cm}$$",
+  "hint": "Los triángulos $ADE$ y $ABC$ son semejantes; fíjate cuánto mide el lado completo $AB$ del triángulo grande.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "4",
+      "11",
+      "12",
+      "16"
+    ]
+  }
+}

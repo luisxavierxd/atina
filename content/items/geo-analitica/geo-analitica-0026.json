@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano de un campus universitario, la biblioteca se ubica en $A(6, 5)$ y una plaza en $M(2, 1)$ marca exactamente el punto medio del segmento que une la biblioteca con el auditorio, ubicado en $B(x, y)$. ¿Cuál es el valor de $x + y$?",
+  "options": [
+    "$-8$",
+    "$-5$",
+    "$7$",
+    "$19$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de calcular $M - A = (2 - 6, 1 - 5) = (-4, -4)$ olvidando multiplicar las coordenadas del punto medio por $2$, lo que da $-4 + (-4) = -8$.",
+    "Correcta. De $\\frac{6 + x}{2} = 2$ y $\\frac{5 + y}{2} = 1$ se obtiene $x = -2$ y $y = -3$, cuya suma es $-2 + (-3) = -5$.",
+    "Proviene del error frecuente de calcular el punto medio entre $A$ y $M$, obteniendo $(4, 3)$ cuya suma es $4 + 3 = 7$.",
+    "Se obtiene al intercambiar los papeles de $A$ y $M$, calculando $2A - M = (10, 9)$, cuya suma es $19$."
+  ],
+  "solution": "1. Usamos la fórmula del punto medio para cada coordenada:\n   $\\frac{6 + x}{2} = 2 \\Rightarrow 6 + x = 4 \\Rightarrow x = -2$\n   $\\frac{5 + y}{2} = 1 \\Rightarrow 5 + y = 2 \\Rightarrow y = -3$\n\n2. Sumamos las coordenadas de $B(-2, -3)$:\n   $x + y = -2 + (-3) = -5$.",
+  "hint": "Plantea las ecuaciones del punto medio igualadas a $2$ y a $1$, y despeja las coordenadas desconocidas $x$ y $y$.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-8",
+      "-5",
+      "7",
+      "19"
+    ]
+  }
+}

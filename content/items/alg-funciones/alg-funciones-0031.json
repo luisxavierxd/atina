@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0031",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $f(x) = 3x + 4$, ¿cuál es el valor de $f(5)$?",
+  "options": [
+    "$12$",
+    "$15$",
+    "$19$",
+    "$27$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de sumar $3 + 5 + 4 = 12$ en lugar de multiplicar $3$ por $5$.",
+    "Incorrecta: corresponde a calcular solo $3(5) = 15$ y olvidar sumar el término constante $4$.",
+    "Correcta: al sustituir $x = 5$ en la función se obtiene $f(5) = 3(5) + 4 = 15 + 4 = 19$.",
+    "Incorrecta: proviene de sumar $5 + 4 = 9$ antes de multiplicar por $3$, obteniendo $3(9) = 27$."
+  ],
+  "solution": "Sustituimos $x = 5$ en la regla de correspondencia de la función:\n\n$$f(5) = 3(5) + 4$$\n\nRespetando la jerarquía de operaciones, primero multiplicamos y luego sumamos:\n\n$$f(5) = 15 + 4 = 19$$",
+  "hint": "Sustituye $x$ por $5$ y realiza primero la multiplicación antes de sumar.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "12",
+      "15",
+      "19",
+      "27"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0028",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una pista deportiva está formada por un rectángulo de $80\\text{ m}$ de largo y $40\\text{ m}$ de ancho, con un semicírculo unido a cada uno de los dos lados de $40\\text{ m}$, de modo que dichos lados coinciden con los diámetros de los semicírculos. ¿Cuál es el perímetro exterior de la pista, en metros?",
+  "options": [
+    "$160 + 20\\pi$",
+    "$160 + 40\\pi$",
+    "$240 + 40\\pi$",
+    "$160 + 80\\pi$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error: suma únicamente la longitud de un semicírculo ($20\\pi$) o confunde el radio con el diámetro al calcular la circunferencia.",
+    "Correcta: el borde exterior consta de dos tramos rectos de $80\\text{ m}$ ($160\\text{ m}$) y dos semicírculos que juntos forman una circunferencia de diámetro $40\\text{ m}$ ($40\\pi\\text{ m}$), dando $160 + 40\\pi$.",
+    "Error: suma también los dos lados interiores de $40\\text{ m}$ del rectángulo ($2(80 + 40) + 40\\pi = 240 + 40\\pi$), los cuales no forman parte del borde exterior.",
+    "Error: calcula dos circunferencias completas de diámetro $40\\text{ m}$ ($2 \\times 40\\pi = 80\\pi$) en lugar de dos semicírculos."
+  ],
+  "solution": "El perímetro exterior de la pista está formado por:\n\n1. Los dos lados rectos de $80\\text{ m}$:\n$$2 \\times 80 = 160\\text{ m}$$\n2. Los dos arcos semicirculares de diámetro $40\\text{ m}$, que al juntarse equivalen a una circunferencia completa:\n$$C = \\pi d = 40\\pi\\text{ m}$$\n\nLos lados de $40\\text{ m}$ quedan en el interior de la figura, por lo que no se cuentan. Por tanto:\n\n$$P = 160 + 40\\pi\\text{ m}$$",
+  "hint": "Los dos semicírculos juntos forman un círculo completo, y los lados de $40\\text{ m}$ quedan por dentro de la figura.",
+  "check": {
+    "answer": "160 + 40*pi",
+    "options": [
+      "160 + 20*pi",
+      "160 + 40*pi",
+      "240 + 40*pi",
+      "160 + 80*pi"
+    ]
+  }
+}

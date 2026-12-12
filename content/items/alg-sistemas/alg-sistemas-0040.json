@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un terreno rectangular tiene un perímetro de $48\\text{ m}$. Si su largo aumentara en $6\\text{ m}$ y su ancho disminuyera en $3\\text{ m}$, el área del terreno no cambiaría. ¿Cuál es el área, en $\\text{m}^2$, del terreno original?",
+  "options": [
+    "$108$",
+    "$128$",
+    "$140$",
+    "$144$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Surge de un error de signo al pasar $-18$ al lado derecho en $-3L + 6A - 18 = 0$ (obteniendo $-L + 2A = -6$), lo que produce $A = 6\\text{ m}$, $L = 18\\text{ m}$ y un área de $108\\text{ m}^2$.",
+    "Incorrecta. Resulta de omitir el término constante $-18$ al desarrollar $(L + 6)(A - 3) = LA$ (planteando $-L + 2A = 0$), lo que lleva a $A = 8\\text{ m}$, $L = 16\\text{ m}$ y un área de $128\\text{ m}^2$.",
+    "Correcta. De $L + A = 24$ y $(L + 6)(A - 3) = LA$ (que se simplifica a $-L + 2A = 6$) se obtiene $A = 10\\text{ m}$ y $L = 14\\text{ m}$, por lo que el área original es $14 \\times 10 = 140\\text{ m}^2$.",
+    "Incorrecta. Se obtiene al suponer que el terreno es un cuadrado de perímetro $48\\text{ m}$ ($12\\text{ m}$ de lado), ignorando la condición sobre la conservación del área."
+  ],
+  "solution": "Sean $L$ el largo y $A$ el ancho originales del terreno (en metros).\n\n1. Del perímetro:\n$$2L + 2A = 48 \\Rightarrow L + A = 24$$\n\n2. De la condición sobre el área:\n$$(L + 6)(A - 3) = LA$$\n$$LA - 3L + 6A - 18 = LA$$\n$$-3L + 6A = 18$$\n\nDividimos entre $3$:\n$$-L + 2A = 6$$\n\n3. Sumamos las dos ecuaciones lineales:\n$$(L + A) + (-L + 2A) = 24 + 6$$\n$$3A = 30 \\Rightarrow A = 10\\text{ m}$$\n\nEntonces $L = 24 - 10 = 14\\text{ m}$.\n\n4. Calculamos el área original:\n$$\\text{Área} = L \\cdot A = 14 \\times 10 = 140\\text{ m}^2$$\n\nComprobación: el perímetro es $2(14 + 10) = 48\\text{ m}$, y al modificar las dimensiones quedan $20\\text{ m}$ y $7\\text{ m}$, cuya área también es $20 \\times 7 = 140\\text{ m}^2$. La respuesta es **$140$**.",
+  "hint": "Expresa el perímetro y la igualdad $(L + 6)(A - 3) = LA$; al desarrollar el producto se cancelará el término $LA$ y quedará un sistema lineal $2 \\times 2$.",
+  "check": {
+    "answer": "140",
+    "options": [
+      "108",
+      "128",
+      "140",
+      "144"
+    ]
+  }
+}

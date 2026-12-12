@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0038",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un terreno ejidal tiene forma de trapecio isósceles cuyas bases paralelas miden $10\\text{ m}$ y $22\\text{ m}$, y cada uno de sus dos lados no paralelos mide $10\\text{ m}$. ¿Cuál es el área, en metros cuadrados, del terreno?",
+  "answer": "128",
+  "accept": [],
+  "solution": "Al trazar las dos alturas desde los extremos de la base menor hacia la base mayor, el trapecio se divide en un rectángulo central de base $10\\text{ m}$ y dos triángulos rectángulos congruentes en los costados.\n\nLa base de cada triángulo rectángulo mide:\n\n$$\\frac{22 - 10}{2} = \\frac{12}{2} = 6\\text{ m}$$\n\nComo la hipotenusa de cada triángulo es el lado no paralelo de $10\\text{ m}$, aplicamos el teorema de Pitágoras para hallar la altura $h$:\n\n$$h = \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\sqrt{64} = 8\\text{ m}$$\n\nFinalmente, calculamos el área del trapecio:\n\n$$A = \\frac{B + b}{2} \\cdot h = \\frac{22 + 10}{2} \\cdot 8 = 16 \\cdot 8 = 128\\text{ m}^2$$\n\nPor lo tanto, el área del terreno es $128$.",
+  "hint": "Traza dos alturas para formar triángulos rectángulos en los extremos del trapecio y utiliza el teorema de Pitágoras para hallar la altura.",
+  "check": {
+    "answer": "128"
+  }
+}

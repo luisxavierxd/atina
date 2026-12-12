@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0018",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $ABC$, los lados $AB$ y $AC$ tienen la misma longitud. Si se prolonga el lado $BC$ más allá de $C$ hasta un punto $D$ de modo que el ángulo exterior $\\angle ACD$ mide $136^\\circ$, ¿cuánto mide el ángulo interior $\\angle BAC$?",
+  "options": [
+    "$44^\\circ$",
+    "$68^\\circ$",
+    "$88^\\circ$",
+    "$92^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto: $44^\\circ$ es la medida del ángulo interior $\\angle ACB$ (suplementario de $136^\\circ$), que coincide con $\\angle ABC$, pero no es $\\angle BAC$.",
+    "Incorrecto: proviene de dividir $136^\\circ$ entre $2$ ($68^\\circ$), suponiendo equivocadamente que $\\angle BAC$ y $\\angle ABC$ son los ángulos iguales del triángulo isósceles.",
+    "Incorrecto: corresponde a la suma de los dos ángulos iguales de la base ($44^\\circ + 44^\\circ = 88^\\circ$), omitiendo restar de $180^\\circ$.",
+    "Correcto: $\\angle ACB = 180^\\circ - 136^\\circ = 44^\\circ$; como $AB = AC$, entonces $\\angle ABC = 44^\\circ$, y por suma de ángulos $\\angle BAC = 180^\\circ - 2(44^\\circ) = 92^\\circ$."
+  ],
+  "solution": "1. Como $D$ está en la prolongación del lado $BC$, los ángulos $\\angle ACB$ y $\\angle ACD$ son suplementarios:\n$$\\angle ACB = 180^\\circ - 136^\\circ = 44^\\circ$$\n2. Dado que $AB = AC$, el triángulo $ABC$ es isósceles con base $BC$, así que los ángulos opuestos a esos lados son iguales:\n$$\\angle ABC = \\angle ACB = 44^\\circ$$\n3. Aplicamos la suma de ángulos interiores en $\\triangle ABC$:\n$$\\angle BAC = 180^\\circ - (44^\\circ + 44^\\circ) = 180^\\circ - 88^\\circ = 92^\\circ$$\n\n(También se verifica con el teorema del ángulo exterior: $\\angle BAC + \\angle ABC = 92^\\circ + 44^\\circ = 136^\\circ$.)",
+  "hint": "Primero obtén el ángulo interior en $C$ usando ángulos suplementarios y luego identifica cuáles dos ángulos son iguales porque $AB = AC$.",
+  "check": {
+    "answer": "92",
+    "options": [
+      "44",
+      "68",
+      "88",
+      "92"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0012",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0012",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "En la línea 8 del Texto A, la palabra «legibilidad» se refiere a",
+      "options": [
+        "la claridad para comprender cómo era y funcionaba un espacio histórico.",
+        "la facilidad para leer en voz alta las inscripciones grabadas en piedra.",
+        "la autorización oficial necesaria para restaurar un monumento protegido.",
+        "la solidez estructural que recuperan los muros tras una reconstrucción."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. En el primer párrafo se señala que las piedras dispersas causan perplejidad y dificultan imaginar el espacio; devolver «legibilidad» significa hacerlo claro y comprensible para el visitante.",
+        "Incorrecta. Toma el término en un sentido literal relacionado con leer textos escritos, pero el párrafo habla de comprender columnas, estucos y usos del espacio, no inscripciones.",
+        "Incorrecta. Confunde «legibilidad» con «legalidad»; el texto no aborda permisos ni trámites administrativos en ese fragmento.",
+        "Incorrecta. Aunque se mencione reconstruir, «legibilidad» alude a la posibilidad de interpretar el lugar, no a la resistencia física de los materiales."
+      ],
+      "solution": "El párrafo contrapone la perplejidad ante piedras dispersas con las reconstrucciones que permiten comprender el espacio; por ello, «legibilidad» equivale a claridad interpretativa.",
+      "hint": "Observa qué problema enfrenta el visitante al inicio del Texto A y qué buscan resolver las reconstrucciones integrales."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "De acuerdo con el estudio citado en el Texto A, ¿qué conclusión se respalda con los resultados de la encuesta?",
+      "options": [
+        "La mayoría de los visitantes prefiere recorrer los recintos históricos sin leer cédulas breves.",
+        "Un porcentaje mayor de visitantes comprendió la organización social del lugar al recorrer un espacio reconstruido que al ver solo ruinas.",
+        "Los cuatro recintos históricos evaluados en Valdeluna aumentaron sus visitas en un 74 % tras ser restituidos.",
+        "Solo el 31 % de los encuestados logró identificar la época exacta en que fueron construidas las ruinas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. El estudio no midió si los visitantes preferían prescindir de las cédulas, sino su nivel de comprensión en dos condiciones distintas.",
+        "Correcta. El estudio reporta que el 74 % comprendió la organización social tras recorrer un salón restituido a escala real, frente al 31 % que solo observó ruinas sin volumen con cédulas breves.",
+        "Incorrecta. Confunde el porcentaje de visitantes que comprendieron la organización social con un supuesto incremento en el número total de visitantes.",
+        "Incorrecta. Distorsiona lo medido por la encuesta: el 31 % se refiere a comprender la organización social del lugar, no a fechar la construcción de las ruinas."
+      ],
+      "solution": "El segundo párrafo del Texto A indica que el 74 % comprendió la organización social del lugar al recorrer el salón restituido, frente al 31 % que únicamente observó ruinas sin volumen.",
+      "hint": "Revisa en el segundo párrafo del Texto A qué porcentaje corresponde a cada condición de visita y qué fue exactamente lo que se midió."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué función cumple la mención del informe de la Cátedra de Teoría de la Conservación de Miravalle (línea 40) en el Texto B?",
+      "options": [
+        "Probar que las excavaciones recientes han hecho innecesarios los recorridos virtuales.",
+        "Demostrar que mantener ruinas sin intervenir resulta más económico que reconstruirlas.",
+        "Respaldar con un dato empírico la afirmación de que las reconstrucciones parten de suposiciones falibles.",
+        "Contrastar las técnicas artesanales antiguas con los métodos de construcción contemporáneos."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. El autor del Texto B valora positivamente los recorridos virtuales en el párrafo final y no afirma que las excavaciones los vuelvan innecesarios.",
+        "Incorrecta. El informe no compara costos económicos entre conservar y reconstruir.",
+        "Correcta. El informe se introduce justo después de señalar «la fragilidad de nuestras suposiciones» para mostrar con cifras que la mayoría de los proyectos revisados debieron corregirse al surgir nueva evidencia.",
+        "Incorrecta. Aunque menciona tejados, vanos y colores, no busca oponer técnicas constructivas de distintas épocas, sino evidenciar errores en las hipótesis reconstructoras."
+      ],
+      "solution": "El segundo párrafo del Texto B abre afirmando que el peligro radica en la fragilidad de las suposiciones y cita de inmediato el informe de Miravalle para sustentar esa idea con hechos.",
+      "hint": "Lee la oración inmediatamente anterior a la mención del informe en el segundo párrafo del Texto B."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "A partir del Texto B, puede inferirse que su autor considera posible acercar el patrimonio al público sin",
+      "options": [
+        "modificar físicamente los restos antiguos que han sobrevivido.",
+        "recurrir a herramientas tecnológicas ni a apoyos didácticos externos.",
+        "permitir que los visitantes se acerquen a las zonas con ruinas.",
+        "llevar a cabo nuevas excavaciones en los edificios derrumbados."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. El autor sostiene que existen recursos complementarios que permiten al público imaginar los edificios perdidos sin alterar la materia original del monumento.",
+        "Incorrecta. Contradice el último párrafo, donde el autor recomienda explícitamente recorridos virtuales portátiles, maquetas táctiles y salas anexas.",
+        "Incorrecta. En ningún momento propone restringir el acceso del público a las ruinas; por el contrario, rechaza resignarse a que el público las ignore.",
+        "Incorrecta. Las nuevas excavaciones se presentan como una fuente que corrige errores previos, no como una práctica que deba evitarse."
+      ],
+      "solution": "En el tercer párrafo del Texto B, el autor señala que maquetas, recorridos virtuales y salas anexas permiten comprender el volumen perdido sin alterar ningún bloque antiguo.",
+      "hint": "Busca en el último párrafo del Texto B qué alternativas propone el autor para que el público comprenda una ruina."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 34–35: «En la práctica, el monumento se convierte en una escenografía que promete claridad, pero pierde rigor.»",
+        "Líneas 42–45: «Además, toda arquitectura antigua funciona como un palimpsesto: conserva en sus grietas, añadidos y derrumbes la huella de incendios, abandonos y usos cambiantes.»",
+        "Líneas 45–46: «Borrar esas cicatrices para devolver el edificio a un supuesto estado original suprime siglos enteros de historia viva.»",
+        "Líneas 49–51: «Hoy existen maquetas táctiles, recorridos virtuales portátiles y salas de interpretación anexas que permiten imaginar el volumen perdido sin alterar un solo bloque antiguo.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. Este fragmento critica el efecto de las reconstrucciones sobre el rigor histórico, pero no muestra cómo acercar el patrimonio sin modificar el original.",
+        "Incorrecta. Describe el valor histórico de las huellas acumuladas en un edificio antiguo, sin mencionar alternativas para acercarlo al público.",
+        "Incorrecta. Explica lo que se pierde al eliminar las marcas del paso del tiempo, pero no indica cómo ayudar al visitante a comprender la ruina sin intervenirla.",
+        "Correcta. Enumera recursos concretos que permiten al público imaginar el edificio original «sin alterar un solo bloque antiguo», lo que sustenta directamente la inferencia anterior."
+      ],
+      "solution": "La cuarta cita demuestra que el autor propone medios alternativos (maquetas, recorridos virtuales y salas anexas) para acercar el patrimonio sin tocar la estructura original.",
+      "hint": "Elige la cita del Texto B que muestre cómo ayudar al público a imaginar el edificio sin tocar los restos antiguos.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿En qué punto discrepan principalmente los autores del Texto A y del Texto B?",
+      "options": [
+        "En si los visitantes actuales muestran interés genuino por aprender sobre el pasado.",
+        "En si conviene reconstruir físicamente las edificaciones antiguas para facilitar su comprensión.",
+        "En si los oficios artesanales tradicionales deben integrarse en la formación de arquitectos.",
+        "En si las instituciones académicas deben realizar encuestas dentro de recintos históricos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. Ambos textos parten de la preocupación por que el público comprenda el patrimonio; no debaten si los visitantes tienen interés.",
+        "Correcta. El Texto A defiende las reconstrucciones integrales para devolver legibilidad a los espacios históricos, mientras que el Texto B las rechaza por sacrificar rigor y propone recursos externos que dejen intacta la ruina.",
+        "Incorrecta. El Texto A menciona la preservación de oficios artesanales como beneficio secundario, pero el Texto B no discute su enseñanza escolar ni arquitectónica.",
+        "Incorrecta. Aunque el Texto A cita una encuesta, el Texto B no cuestiona la validez de encuestar visitantes, sino la intervención física de los monumentos."
+      ],
+      "solution": "El desacuerdo central opone la defensa de las reconstrucciones físicas para hacer comprensible el pasado (Texto A) al rechazo de completar las ruinas en favor de conservarlas intactas y explicarlas con medios externos (Texto B).",
+      "hint": "Compara la tesis principal que defiende cada autor respecto a qué debe hacerse con un monumento reducido a ruinas."
+    }
+  ]
+}

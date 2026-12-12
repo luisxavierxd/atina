@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano de un parque urbano, una fuente se ubica en $A(3, 2)$ y un quiosco en $B(11, 8)$. Si se coloca una banca exactamente en el punto medio del segmento que une ambos lugares, ¿cuál es la abscisa (coordenada $x$) de la banca?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$7$",
+    "$14$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resulta de restar las abscisas y dividir entre $2$: $\\frac{11 - 3}{2} = 4$, en lugar de sumarlas.",
+    "Corresponde a la ordenada (coordenada $y$) del punto medio: $\\frac{2 + 8}{2} = 5$, pero se pide la abscisa.",
+    "Correcta. La abscisa del punto medio es el promedio de las abscisas: $x_m = \\frac{3 + 11}{2} = \\frac{14}{2} = 7$.",
+    "Se obtiene al sumar las abscisas ($3 + 11 = 14$) y olvidar dividir el resultado entre $2$."
+  ],
+  "solution": "La coordenada $x$ del punto medio $M(x_m, y_m)$ entre $A(x_1, y_1)$ y $B(x_2, y_2)$ se calcula con:\n\n$x_m = \\frac{x_1 + x_2}{2}$\n\nSustituimos las abscisas $x_1 = 3$ y $x_2 = 11$:\n\n$x_m = \\frac{3 + 11}{2} = \\frac{14}{2} = 7$.",
+  "hint": "La coordenada $x$ del punto medio es el promedio de las primeras coordenadas de ambos puntos.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "14"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor del discriminante de la ecuación $2x^2 - 5x - 3 = 0$?",
+  "options": [
+    "$-1$",
+    "$1$",
+    "$31$",
+    "$49$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este error ocurre al calcular $(-5)^2$ como $-25$, obteniendo $-25 + 24 = -1$.",
+    "Este error surge al omitir el signo negativo de $c = -3$ y restar $25 - 24 = 1$.",
+    "Este error aparece al olvidar el factor $4$ en la fórmula y calcular $b^2 - ac = 25 - (2)(-3) = 31$.",
+    "Correcta. Con $a = 2$, $b = -5$ y $c = -3$, el discriminante es $\\Delta = (-5)^2 - 4(2)(-3) = 25 + 24 = 49$."
+  ],
+  "solution": "En la ecuación $2x^2 - 5x - 3 = 0$, identificamos los coeficientes $a = 2$, $b = -5$ y $c = -3$.\n\nSustituimos en la fórmula del discriminante $\\Delta = b^2 - 4ac$:\n\n$$\\Delta = (-5)^2 - 4(2)(-3) = 25 - (-24) = 25 + 24 = 49$$",
+  "hint": "Recuerda que el discriminante se calcula con $b^2 - 4ac$ y cuida los signos negativos de $b$ y $c$.",
+  "check": {
+    "answer": "49",
+    "options": [
+      "-1",
+      "1",
+      "31",
+      "49"
+    ]
+  }
+}

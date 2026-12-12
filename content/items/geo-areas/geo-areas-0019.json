@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una plaza circular de $12$ m de diámetro se construye una explanada cuadrada inscrita en el círculo (sus cuatro vértices tocan el borde de la plaza) y el resto de la plaza se cubre con pasto. ¿Cuál es el área cubierta con pasto, en $\\text{m}^2$?",
+  "options": [
+    "$36\\pi - 72$",
+    "$36\\pi - 36$",
+    "$144\\pi - 144$",
+    "$144\\pi - 72$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. El radio es $6$ m, así que el círculo tiene área $36\\pi\\text{ m}^2$. Como la diagonal del cuadrado inscrito es igual al diámetro ($12$ m), su área es $\\frac{12^2}{2} = 72\\text{ m}^2$, y el área con pasto es $36\\pi - 72\\text{ m}^2$.",
+    "Incorrecto. Calcula bien el área del círculo ($36\\pi$), pero toma el radio ($6$ m) como si fuera el lado del cuadrado inscrito ($6^2 = 36$).",
+    "Incorrecto. Usa el diámetro ($12$ m) tanto como radio del círculo ($\\pi \\cdot 12^2 = 144\\pi$) como lado del cuadrado ($12^2 = 144$).",
+    "Incorrecto. Obtiene correctamente el área del cuadrado ($72\\text{ m}^2$), pero usa el diámetro en lugar del radio para el área del círculo ($\\pi \\cdot 12^2 = 144\\pi$)."
+  ],
+  "solution": "1. Calculamos el área de la plaza circular. Como el diámetro es $12$ m, el radio es $r = 6$ m:\n$$A_{\\text{círculo}} = \\pi r^2 = \\pi(6^2) = 36\\pi\\text{ m}^2$$\n\n2. Al estar el cuadrado inscrito en el círculo, su diagonal coincide con el diámetro ($d = 12$ m). Si $l$ es el lado del cuadrado:\n$$l^2 + l^2 = 12^2 \\implies 2l^2 = 144 \\implies l^2 = 72$$\nPor lo tanto, el área del cuadrado es $A_{\\text{cuadrado}} = 72\\text{ m}^2$.\n\n3. Restamos el área de la explanada cuadrada al área del círculo:\n$$A_{\\text{pasto}} = 36\\pi - 72\\text{ m}^2$$",
+  "hint": "En un cuadrado inscrito en un círculo, el diámetro del círculo no es el lado del cuadrado, sino su diagonal.",
+  "check": {
+    "answer": "36*pi - 72",
+    "options": [
+      "36*pi - 72",
+      "36*pi - 36",
+      "144*pi - 144",
+      "144*pi - 72"
+    ]
+  }
+}

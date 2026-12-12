@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo $ABC$ con ángulo recto en $B$, el ángulo $\\angle A$ mide $30^\\circ$ y la hipotenusa $AC$ mide $12\\text{ cm}$. Sobre el cateto $AB$ se ubica un punto $D$ tal que $CD = AD$. ¿Cuál es la longitud, en centímetros, del segmento $BD$?",
+  "options": [
+    "$2\\sqrt{3}$",
+    "$3\\sqrt{3}$",
+    "$6$",
+    "$4\\sqrt{3}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: en $\\triangle ABC$ se tiene $BC = 6$ y $\\angle ACB = 60^\\circ$; como $CD = AD$, resulta $\\angle ACD = 30^\\circ$, así que $\\angle BCD = 30^\\circ$ y en $\\triangle CBD$ se obtiene $BD = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}$.",
+    "Incorrecta: supone erróneamente que $D$ es el punto medio del cateto $AB = 6\\sqrt{3}$, dividiendo esa longitud entre $2$.",
+    "Incorrecta: confunde el triángulo $CBD$ con un triángulo de $45^\\circ$-$45^\\circ$-$90^\\circ$ y asume que $BD = BC = 6$.",
+    "Incorrecta: corresponde a la longitud del segmento $AD$ (o $CD$), que mide $6\\sqrt{3} - 2\\sqrt{3} = 4\\sqrt{3}$, en lugar de la longitud de $BD$."
+  ],
+  "solution": "1. En el triángulo rectángulo $ABC$ ($30^\\circ$-$60^\\circ$-$90^\\circ$) con $\\angle B = 90^\\circ$, $\\angle A = 30^\\circ$ e hipotenusa $AC = 12$:\n- $\\angle ACB = 90^\\circ - 30^\\circ = 60^\\circ$\n- $BC = \\frac{12}{2} = 6$ (cateto opuesto a $30^\\circ$)\n- $AB = 6\\sqrt{3}$ (cateto opuesto a $60^\\circ$)\n\n2. Como $CD = AD$, el triángulo $ADC$ es isósceles, por lo que sus ángulos opuestos a esos lados son iguales:\n$$\\angle ACD = \\angle A = 30^\\circ$$\n\n3. Restamos para hallar $\\angle BCD$:\n$$\\angle BCD = \\angle ACB - \\angle ACD = 60^\\circ - 30^\\circ = 30^\\circ$$\n\n4. Así, el triángulo rectángulo $CBD$ también es de $30^\\circ$-$60^\\circ$-$90^\\circ$, con $\\angle BDC = 60^\\circ$. El cateto conocido $BC = 6$ es opuesto al ángulo de $60^\\circ$, por lo que el cateto $BD$ (opuesto a $30^\\circ$) mide:\n$$BD = \\frac{6}{\\sqrt{3}} = \\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}$$\n\n(Comprobación por Pitágoras: $AD = 6\\sqrt{3} - 2\\sqrt{3} = 4\\sqrt{3}$ y $CD = \\sqrt{6^2 + (2\\sqrt{3})^2} = \\sqrt{36 + 12} = \\sqrt{48} = 4\\sqrt{3} = AD$.)",
+  "hint": "Usa la condición $CD = AD$ para encontrar los ángulos del triángulo $ADC$ y descubre qué tipo de triángulo notable es $CBD$.",
+  "check": {
+    "answer": "2*sqrt(3)",
+    "options": [
+      "2*sqrt(3)",
+      "3*sqrt(3)",
+      "6",
+      "4*sqrt(3)"
+    ]
+  }
+}

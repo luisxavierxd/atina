@@ -1,0 +1,25 @@
+{
+  "id": "geo-analitica-0015",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, el punto $M(5, 4)$ es el punto medio del segmento $PQ$. Si el extremo $P$ tiene coordenadas $(2, -3)$ y el extremo $Q$ tiene coordenadas $(x, y)$, ¿cuál es el valor de $y$?",
+  "answer": "11",
+  "accept": [],
+  "solution": "La coordenada $y$ del punto medio satisface:\n\n$$\\frac{y_P + y_Q}{2} = y_M$$\n\nSustituimos $y_P = -3$, $y_Q = y$ y $y_M = 4$:\n\n$$\\frac{-3 + y}{2} = 4$$\n$$-3 + y = 8$$\n$$y = 8 + 3 = 11$$\n\nPor lo tanto, el valor de $y$ es $11$.",
+  "hint": "Plantea la ecuación del promedio para las coordenadas $y$ e iguálala a $4$, cuidando el signo negativo de $-3$.",
+  "check": {
+    "answer": "11"
+  }
+}

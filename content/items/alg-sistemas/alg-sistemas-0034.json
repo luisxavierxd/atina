@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de $x$ en el siguiente sistema de ecuaciones?\n$$y = 4x - 7$$\n$$y = 2x + 5$$",
+  "options": [
+    "$-1$",
+    "$2$",
+    "$6$",
+    "$17$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resulta de un error de signo al pasar $-7$ al lado derecho: $2x = 5 - 7 = -2$, lo que da $x = -1$.",
+    "Incorrecta. Proviene de sumar los términos con $x$ en lugar de restarlos al agruparlos ($4x + 2x = 12 \\Rightarrow 6x = 12 \\Rightarrow x = 2$).",
+    "Correcta. Al igualar ambas expresiones se obtiene $4x - 7 = 2x + 5$, luego $2x = 12$ y por lo tanto $x = 6$.",
+    "Incorrecta. Corresponde al valor de $y$ ($y = 2(6) + 5 = 17$), no al de $x$."
+  ],
+  "solution": "Como la variable $y$ está despejada en ambas ecuaciones, aplicamos igualación:\n\n$$4x - 7 = 2x + 5$$\n$$4x - 2x = 5 + 7$$\n$$2x = 12$$\n$$x = \\frac{12}{2} = 6$$\n\nComprobación: $4(6) - 7 = 17$ y $2(6) + 5 = 17$. El valor de $x$ es **$6$**.",
+  "hint": "Iguala las dos expresiones que equivalen a $y$ y agrupa los términos con $x$ de un lado.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-1",
+      "2",
+      "6",
+      "17"
+    ]
+  }
+}

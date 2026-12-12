@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un tinaco se llena con una llave de flujo constante, de modo que el volumen de agua $V(t)$ en litros es una función lineal del tiempo $t$ en minutos. A los $4$ minutos contiene $110$ litros y a los $10$ minutos contiene $230$ litros. ¿Cuántos litros contendrá a los $15$ minutos?",
+  "options": [
+    "$270$",
+    "$300$",
+    "$330$",
+    "$345$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al calcular correctamente la tasa de $20$ litros por minuto, pero restar los $30$ litros iniciales en vez de sumarlos: $20(15) - 30 = 270$.",
+    "Incorrecta. Se obtiene al multiplicar la tasa de $20$ litros por minuto por $15$ minutos ($300$), olvidando los $30$ litros iniciales del tinaco.",
+    "Correcta. La tasa de llenado es $m = \\frac{230 - 110}{10 - 4} = 20$ litros por minuto y el volumen inicial es $b = 110 - 20(4) = 30$ litros, por lo que $V(15) = 20(15) + 30 = 330$.",
+    "Incorrecta. Se obtiene al aplicar una regla de tres directa con el dato de $10$ minutos ($\\frac{230}{10} \\times 15 = 345$), suponiendo erróneamente que el tinaco estaba vacío al inicio."
+  ],
+  "solution": "Al ser $V(t) = mt + b$ una función lineal, usamos los puntos $(4, 110)$ y $(10, 230)$:\n\n1. Calculamos la pendiente (tasa de llenado):\n   $$m = \\frac{230 - 110}{10 - 4} = \\frac{120}{6} = 20$$\n2. Hallamos la ordenada al origen $b$ usando $(4, 110)$:\n   $$110 = 20(4) + b \\implies b = 110 - 80 = 30$$\n3. Evaluamos $V(t) = 20t + 30$ en $t = 15$:\n   $$V(15) = 20(15) + 30 = 300 + 30 = 330$$\n\nA los $15$ minutos el tinaco contendrá $330$ litros.",
+  "hint": "Encuentra primero cuántos litros entran por minuto (la pendiente) y verifica si el tinaco ya tenía agua en $t = 0$.",
+  "check": {
+    "answer": "330",
+    "options": [
+      "270",
+      "300",
+      "330",
+      "345"
+    ]
+  }
+}

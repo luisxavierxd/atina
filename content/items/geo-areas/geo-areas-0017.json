@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un jardín rectangular mide $10$ m de largo y $6$ m de ancho. Alrededor de todo su contorno exterior se construye un andador de concreto de $2$ m de ancho uniforme. ¿Cuál es el área únicamente del andador, en $\\text{m}^2$?",
+  "options": [
+    "$36$",
+    "$64$",
+    "$80$",
+    "$140$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Resulta de sumar solo $2$ m en vez de $4$ m a cada dimensión del jardín ($(10 + 2)(6 + 2) - 60 = 96 - 60 = 36$).",
+    "Incorrecto. Resulta de multiplicar el perímetro del jardín por el ancho del andador ($2(10 + 6) \\times 2 = 64$), omitiendo los cuatro cuadrados de $2 \\times 2$ m de las esquinas.",
+    "Correcto. El rectángulo exterior mide $(10 + 4) = 14$ m por $(6 + 4) = 10$ m, con área $140\\text{ m}^2$; al restar el jardín ($10 \\times 6 = 60\\text{ m}^2$) se obtiene $140 - 60 = 80\\text{ m}^2$.",
+    "Incorrecto. Corresponde al área total del rectángulo exterior ($14 \\times 10 = 140\\text{ m}^2$), sin restar el área del jardín."
+  ],
+  "solution": "1. Calculamos el área del jardín:\n$$A_{\\text{jardín}} = 10 \\times 6 = 60\\text{ m}^2$$\n\n2. Como el andador de $2$ m rodea el jardín por ambos extremos del largo y del ancho, cada dimensión aumenta en $2 + 2 = 4$ m:\n$$\\text{Largo exterior} = 10 + 4 = 14\\text{ m}, \\qquad \\text{Ancho exterior} = 6 + 4 = 10\\text{ m}$$\n\n3. Calculamos el área total exterior y restamos el área del jardín:\n$$A_{\\text{exterior}} = 14 \\times 10 = 140\\text{ m}^2$$\n$$A_{\\text{andador}} = 140 - 60 = 80\\text{ m}^2$$",
+  "hint": "Al rodear el jardín por los cuatro lados, tanto el largo como el ancho crecen dos veces el ancho del andador.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "36",
+      "64",
+      "80",
+      "140"
+    ]
+  }
+}

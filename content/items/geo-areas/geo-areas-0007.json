@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un jardín rectangular mide $9\\text{ m}$ de largo y $6\\text{ m}$ de ancho. Si se construye a su alrededor un andador de ancho uniforme de $2\\text{ m}$, ¿cuál es el área del andador en $\\text{m}^2$?",
+  "options": [
+    "$34$",
+    "$60$",
+    "$76$",
+    "$130$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este valor resulta de sumar $2\\text{ m}$ una sola vez al largo y al ancho en lugar de sumarlo a ambos lados: $(9 + 2)(6 + 2) - 54 = 88 - 54 = 34$.",
+    "Incorrecta. Este valor se obtiene al multiplicar el perímetro del jardín por el ancho del andador ($30 \\times 2 = 60$), omitiendo las cuatro esquinas cuadradas de $2\\text{ m} \\times 2\\text{ m}$.",
+    "Correcta. El rectángulo exterior mide $(9 + 4)\\text{ m}$ por $(6 + 4)\\text{ m}$, con un área de $13 \\times 10 = 130\\text{ m}^2$; al restar el jardín ($54\\text{ m}^2$), el andador mide $130 - 54 = 76\\text{ m}^2$.",
+    "Incorrecta. Este valor corresponde al área total que incluye tanto el jardín como el andador ($13 \\times 10 = 130\\text{ m}^2$), omitiendo restar el área del jardín."
+  ],
+  "solution": "1. Calculamos el área del jardín interior:\n\n$$A_{\\text{jardín}} = 9 \\times 6 = 54\\text{ m}^2$$\n\n2. Como el andador rodea todo el jardín con un ancho de $2\\text{ m}$, se agregan $2\\text{ m}$ en cada extremo (es decir, $4\\text{ m}$ en total) tanto al largo como al ancho:\n\n$$l_{\\text{ext}} = 9 + 2(2) = 13\\text{ m}, \\qquad a_{\\text{ext}} = 6 + 2(2) = 10\\text{ m}$$\n\n3. Calculamos el área total exterior:\n\n$$A_{\\text{total}} = 13 \\times 10 = 130\\text{ m}^2$$\n\n4. Restamos el área del jardín al área total:\n\n$$A_{\\text{andador}} = 130 - 54 = 76\\text{ m}^2$$\n\nEl área del andador es **$76$** $\\text{m}^2$.",
+  "hint": "Encuentra las dimensiones del rectángulo exterior teniendo en cuenta que el ancho del andador se agrega por ambos lados del largo y por ambos lados del ancho.",
+  "check": {
+    "answer": "76",
+    "options": [
+      "34",
+      "60",
+      "76",
+      "130"
+    ]
+  }
+}

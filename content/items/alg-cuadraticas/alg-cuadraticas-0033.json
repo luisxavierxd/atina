@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la solución distinta de cero de la ecuación $3x^2 - 12x = 0$?",
+  "options": [
+    "$-4$",
+    "$2$",
+    "$4$",
+    "$9$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error de signo al despejar $x - 4 = 0$ como $x = -4$.",
+    "Proviene de sacar raíz cuadrada a $4$ pensando erróneamente que la ecuación es $x^2 = 4$ en vez de factorizar el término común.",
+    "Correcta: al factorizar $3x(x - 4) = 0$ resultan $x = 0$ y $x = 4$, así que la solución distinta de cero es $4$.",
+    "Se obtiene al restar $12 - 3 = 9$ en lugar de dividir $12$ entre $3$."
+  ],
+  "solution": "Factorizamos el factor común $3x$ en el lado izquierdo:\n\n$$3x(x - 4) = 0$$\n\nIgualando cada factor a cero:\n- $3x = 0 \\implies x = 0$\n- $x - 4 = 0 \\implies x = 4$\n\nPor lo tanto, la solución distinta de cero es $4$.",
+  "hint": "Saca el factor común de los dos términos antes de despejar $x$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-4",
+      "2",
+      "4",
+      "9"
+    ]
+  }
+}

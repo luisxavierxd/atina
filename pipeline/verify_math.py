@@ -124,8 +124,46 @@ def verify(item: dict) -> list[str]:
     return problems
 
 
+# Escapes JSON mal hechos por el generador: "\frac" escrito con una sola barra deja un
+# salto de página (\x0c) + "rac"; igual \t(imes), \b(eta), \r(ight), \n(eq). Se reparan de
+# forma determinista sólo cuando la letra siguiente forma un comando de LaTeX conocido.
+CONTROL_FIX = {"\x0c": "\\f", "\x08": "\\b", "\r": "\\r"}
+LATEX_AFTER_TAB = re.compile("\t(?=(imes|ext|extbf|an|heta|riangle|o|op|ilde|frac)\\b|imes|ext|heta|riangle)")
+LATEX_AFTER_NL = re.compile("\n(?=(eq|abla|ot|u|leq|geq|mid|parallel|subset|ewline)\\b)")
+
+
+def repair(value):
+    if isinstance(value, str):
+        for bad, good in CONTROL_FIX.items():
+            value = value.replace(bad, good)
+        value = LATEX_AFTER_TAB.sub(lambda m: "\\t", value)
+        if "$" in value:
+            value = LATEX_AFTER_NL.sub(lambda m: "\\n", value)
+        return value
+    if isinstance(value, list):
+        return [repair(v) for v in value]
+    if isinstance(value, dict):
+        return {k: repair(v) for k, v in value.items()}
+    return value
+
+
+def repair_all() -> int:
+    fixed = 0
+    for f in sorted(ITEMS.glob("*/*.json")):
+        item = json.loads(f.read_text(encoding="utf-8"))
+        new = repair(item)
+        if new != item:
+            fixed += 1
+            f.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return fixed
+
+
 def main() -> int:
     promote = "--promote" in sys.argv
+    if promote:
+        n = repair_all()
+        if n:
+            print(f"escapes reparados en {n} archivos")
     only = sys.argv[sys.argv.index("--skill") + 1] if "--skill" in sys.argv else None
     total = passed = failed_published = 0
     report = []

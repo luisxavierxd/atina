@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0015",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0015",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "En la línea 7, la palabra «celoso» se refiere a que don Mateo cuidaba los documentos de manera",
+      "options": [
+        "envidiosa.",
+        "cuidadosa.",
+        "secreta.",
+        "desconfiada."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta. Aunque «celoso» suele usarse como sinónimo de envidioso, en este contexto se refiere a la dedicación con la que don Mateo protege el archivo.",
+        "Correcta. Acompañada de «esmero», la palabra «celoso» expresa que don Mateo atendía los documentos con gran cuidado y diligencia.",
+        "Incorrecta. El texto no indica que don Mateo ocultara los papeles en secreto; incluso los muestra a su nieta y luego a las autoridades.",
+        "Incorrecta. Si bien los vecinos no valoraban el archivo, la frase destaca el esmero y la dedicación del escribano, no una actitud de desconfianza."
+      ],
+      "solution": "La expresión «con un esmero celoso» contrasta el desinterés de los vecinos con el cuidado atento y dedicado que don Mateo tenía por el archivo del pueblo.",
+      "hint": "Revisa el final del primer párrafo y observa cómo se contrasta la actitud de don Mateo con la de los vecinos que veían los legajos como papel viejo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En la línea 16, el narrador emplea una personificación con el propósito de",
+      "options": [
+        "destacar que la casa había sido abandonada años atrás.",
+        "explicar cómo se construían las paredes tradicionales del valle.",
+        "transmitir que el agua avanzaba de forma constante y amenazante.",
+        "mostrar que la lluvia ya había dejado de caer sobre el pueblo."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. La vivienda no estaba abandonada; don Mateo vivía ahí y guardaba el archivo en su sala.",
+        "Incorrecta. Mencionar los muros de adobe sitúa el escenario, pero el verbo «trepaba» no busca explicar una técnica de construcción.",
+        "Correcta. Atribuir a la humedad la acción de trepar en silencio sugiere un avance continuo e inquietante que aumenta la urgencia de rescatar los documentos.",
+        "Incorrecta. Lejos de indicar que la lluvia terminó, la imagen muestra que la creciente seguía afectando la vivienda."
+      ],
+      "solution": "Al decir que «la humedad ya trepaba en silencio por los viejos muros de adobe», el narrador le atribuye a la humedad una acción propia de un ser vivo para enfatizar que el peligro avanzaba sin detenerse.",
+      "hint": "Fíjate en la acción que realiza la humedad al final del segundo párrafo y piensa en qué sensación crea mientras Sofía intenta convencer a su abuelo de salir."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "Según la lectura, ¿qué se puede inferir sobre la utilidad práctica de conservar los documentos antiguos del pueblo?",
+      "options": [
+        "Ayudan a tomar decisiones seguras sobre el uso de la tierra y la prevención de daños.",
+        "Permiten demostrar legalmente quién es el dueño de las huertas cercanas a la orilla.",
+        "Sirven para recordar las fechas exactas en que se construyeron los puentes de piedra.",
+        "Facilitan la enseñanza de la lectura y la escritura en la escuela de la loma."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta. El antiguo mapa registra los terrenos que el río suele inundar y permite decidir dónde sembrar y reconstruir de forma segura.",
+        "Incorrecta. Aunque se mencionan actas y huertas cubiertas de lodo, el texto no plantea disputas legales sobre la propiedad de la tierra.",
+        "Incorrecta. El puente de piedra se menciona al describir los daños de la inundación, no como un dato registrado en los documentos.",
+        "Incorrecta. La escuela de la loma funcionó únicamente como refugio para resguardar los paquetes, no como un lugar donde se usaran para enseñar a leer."
+      ],
+      "solution": "Don Mateo explica que el mapa antiguo indica qué suelos se inundan y dónde conviene sembrar, lo que demuestra que los registros históricos orientan decisiones seguras para prevenir daños.",
+      "hint": "Vuelve a leer la explicación que don Mateo le da a Sofía cuando le muestra el mapa dibujado cien años atrás."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 2–4: «Durante cuarenta años, el anciano escribano había reunido actas, mapas trazados a tinta y cartas de antiguos pobladores en un enorme arcón de cedro.»",
+        "Líneas 14–15: «Su nieta Sofía lo encontró atando paquetes de documentos con cordeles de cáñamo»",
+        "Líneas 23–24: ««Si estas hojas se pierden», dijo con voz serena, «nadie recordará dónde conviene sembrar ni qué suelos deben dejarse libres para el agua».»",
+        "Líneas 35–37: «Cuando por fin bajaron las aguas, el puente de piedra se había derrumbado y muchas huertas cercanas a la orilla quedaron cubiertas de lodo.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta. Este fragmento describe qué documentos había recopilado don Mateo y dónde los guardaba, pero no explica su utilidad práctica.",
+        "Incorrecta. La cita solo muestra la acción que realizaba don Mateo para rescatar los paquetes antes de la inundación.",
+        "Correcta. Las palabras de don Mateo muestran de forma directa que los documentos ayudan a elegir dónde sembrar y qué terrenos evitar ante las crecidas del río.",
+        "Incorrecta. Este fragmento describe las consecuencias materiales de la tormenta, sin señalar para qué sirven los documentos antiguos."
+      ],
+      "solution": "La tercera cita respalda la inferencia anterior porque explica de manera explícita que perder el mapa impediría recordar dónde sembrar y qué suelos deben quedar libres para el agua.",
+      "hint": "Busca el fragmento en el que don Mateo explica las consecuencias concretas de perder los documentos.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál es la idea principal de la lectura?",
+      "options": [
+        "Las tormentas de otoño suelen destruir los puentes y las cosechas de los valles.",
+        "Los habitantes de San Lorenzo del Río prefirieron mudarse a la escuela de la loma.",
+        "El oficio de escribano desapareció cuando las autoridades aprendieron a leer mapas.",
+        "La memoria histórica de una comunidad tiene un valor práctico que orienta su futuro."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta. La crecida del río es el suceso que desencadena el conflicto, pero no constituye la idea central del relato.",
+        "Incorrecta. Los vecinos subieron a la loma por seguridad durante la inundación, pero después reconstruyeron sus viviendas en el pueblo.",
+        "Incorrecta. El relato no menciona que el oficio de escribano desapareciera ni que las autoridades dejaran de recurrir a don Mateo.",
+        "Correcta. A lo largo de la narración, el rescate del archivo y el uso posterior del mapa muestran que conservar la historia ayuda a guiar las decisiones futuras de la comunidad."
+      ],
+      "solution": "El relato gira en torno al rescate del archivo de don Mateo y concluye mostrando que los documentos antiguos orientaron la reconstrucción del pueblo, confirmando que la historia es «una guía viva para su comunidad».",
+      "hint": "Considera el desenlace del relato y la reflexión final de Sofía al ver a los vecinos consultar el antiguo mapa."
+    }
+  ]
+}

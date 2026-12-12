@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0028",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, la recta $L_1$ corresponde a la gráfica de la función $f(x) = \\frac{3}{5}x - 2$. Otra recta $L_2$ es perpendicular a $L_1$ y pasa por el punto $(6, 3)$. ¿Cuál es el valor de la ordenada al origen de la recta $L_2$?",
+  "answer": "13",
+  "accept": [],
+  "solution": "1. La pendiente de $L_1$ es $m_1 = \\frac{3}{5}$.\n\n2. Como $L_2$ es perpendicular a $L_1$, su pendiente $m_2$ es el recíproco negativo de $m_1$:\n\n$$m_2 = -\\frac{1}{m_1} = -\\frac{5}{3}$$\n\n3. Escribimos la ecuación de $L_2$ como $y = -\\frac{5}{3}x + b$ y sustituimos el punto $(6, 3)$ para hallar la ordenada al origen $b$:\n\n$$3 = -\\frac{5}{3}(6) + b$$\n$$3 = -10 + b$$\n$$b = 13$$\n\nPor lo tanto, la ordenada al origen de $L_2$ es $13$.",
+  "hint": "El producto de las pendientes de dos rectas perpendiculares es $-1$. Una vez que tengas la pendiente de $L_2$, usa el punto $(6, 3)$ para despejar $b$.",
+  "check": {
+    "answer": "13"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0014",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0014",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "En la línea 6, la comparación sirve para destacar que las noticias",
+      "options": [
+        "se perdían o se alteraban al transmitirse de persona en persona.",
+        "llegaban con abundancia gracias al trabajo de los arrieros.",
+        "viajaban con rapidez desde las ciudades hasta las montañas.",
+        "se guardaban con cuidado para evitar conflictos en la plaza."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la imagen del agua que se derrama ilustra que, al pasar de boca en boca, parte de la información se perdía o se modificaba.",
+        "Incorrecta: el texto no usa el agua para hablar de abundancia, sino de pérdida al cambiar de recipiente.",
+        "Incorrecta: el primer párrafo afirma lo contrario, pues señala que las noticias llegaban despacio al pueblo.",
+        "Incorrecta: derramar agua sugiere descuido o transformación involuntaria, no resguardo cuidadoso."
+      ],
+      "solution": "La comparación explica la frase anterior, donde se indica que los relatos «iban cambiando poco a poco de boca en boca», es decir, perdían precisión en cada transmisión oral.",
+      "hint": "Relee la oración completa del primer párrafo para ver qué ocurría con los relatos cuando los vecinos los repetían."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En la línea 16, la palabra «recelo» se refiere a",
+      "options": [
+        "indiferencia ante un objeto desconocido.",
+        "admiración por una herramienta moderna.",
+        "desconfianza frente a algo que genera temor.",
+        "enojo por el costo de instalar el taller."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: los pobladores no se mostraron indiferentes, pues hablaron y manifestaron preocupación por la prensa.",
+        "Incorrecta: el contexto describe dudas y temores, no entusiasmo ni admiración.",
+        "Correcta: en el párrafo se explica enseguida que don Braulio temía perder su oficio y que los ancianos compartían su inquietud, lo cual corresponde a desconfianza.",
+        "Incorrecta: el texto nunca menciona el precio ni el costo del taller como causa de molestia."
+      ],
+      "solution": "Las oraciones siguientes aclaran el sentido de «recelo» al describir el temor de don Braulio y la inquietud de los ancianos ante la imprenta.",
+      "hint": "Observa los sentimientos que expresan don Braulio y los ancianos justo después de esa frase en el tercer párrafo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "A partir de lo ocurrido después de la tormenta, se puede inferir que los bandos impresos resolvieron un problema que el pueblo tenía desde antes porque",
+      "options": [
+        "permitieron que la información circulara con exactitud y sin distorsiones.",
+        "lograron que todos los habitantes aprendieran a leer con rapidez.",
+        "evitaron que los jinetes tuvieran que recorrer los ranchos aislados.",
+        "reemplazaron las reuniones de los vecinos en los espacios públicos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: al inicio los relatos cambiaban de boca en boca, mientras que con los bandos impresos los datos quedaron fijos y nadie discutió sobre las fechas ni las medidas.",
+        "Incorrecta: el último párrafo aclara que seguía habiendo personas que no sabían leer y dependían de otros vecinos.",
+        "Incorrecta: contradice el relato, pues varios jinetes sí salieron al amanecer a repartir las hojas por los ranchos.",
+        "Incorrecta: contradice la lectura, ya que los vecinos siguieron reuniéndose para escuchar la lectura en voz alta."
+      ],
+      "solution": "En contraste con las noticias orales que cambiaban al repetirse, los bandos impresos conservaron datos uniformes sobre fechas y cantidades de grano.",
+      "hint": "Compara la forma en que circulaban los anuncios en el primer párrafo con la reacción de los vecinos en el último."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 25–27: «El ayuntamiento necesitaba avisar con urgencia sobre los caminos cerrados y organizar el reparto de maíz y agua limpia.»",
+        "Líneas 28–29: «Entonces, don Fermín y Elena trabajaron toda la noche a la luz de dos velas.»",
+        "Líneas 32–33: «Al salir el sol, varios jinetes repartieron las hojas por los ranchos y pegaron otras en las puertas de la iglesia.»",
+        "Líneas 34–35: «por primera vez nadie discutió sobre las fechas ni las medidas de grano.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: este fragmento expone la necesidad causada por la tormenta, pero no el efecto que tuvieron los bandos sobre la exactitud de los datos.",
+        "Incorrecta: muestra el esfuerzo nocturno del impresor y su nieta, no la solución al problema previo de distorsión.",
+        "Incorrecta: describe cómo se distribuyeron los avisos, sin señalar qué cambió en la precisión de la información.",
+        "Correcta: la expresión «por primera vez» demuestra que antes había confusiones o desacuerdos sobre los datos y que los bandos impresos evitaron esas distorsiones."
+      ],
+      "solution": "El fragmento evidencia directamente que los avisos impresos eliminaron los desacuerdos sobre datos concretos, un problema que existía antes de la llegada de la imprenta.",
+      "hint": "Busca en el último párrafo la frase que muestre un cambio inédito en la manera como el pueblo recibió los datos de un aviso.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Cuál de las siguientes opciones expresa mejor la idea central de la lectura?",
+      "options": [
+        "Las tormentas del siglo XIX solían aislar los ranchos y frenar el comercio local.",
+        "La prensa escrita reemplazó a los pregoneros en cuanto los vecinos aprendieron a leer.",
+        "Una nueva tecnología puede convivir con las tradiciones de un pueblo y fortalecerlas.",
+        "El oficio de impresor era más respetado que cualquier otro trabajo en las provincias."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: la tormenta es solo el episodio que desencadena el clímax, y el relato no trata sobre el comercio.",
+        "Incorrecta: contradice el desenlace, donde el pregonero y el impresor colaboran y muchos vecinos aún no saben leer.",
+        "Correcta: la historia muestra cómo la imprenta, inicialmente vista con desconfianza, termina complementando la tradición oral del pregonero en beneficio de la comunidad.",
+        "Incorrecta: el texto no compara el prestigio de distintos oficios ni afirma que el impresor fuera superior a otros trabajadores."
+      ],
+      "solution": "A lo largo del relato se supera el temor de que la imprenta desplace al pregonero, hasta demostrar en el desenlace que la palabra impresa y la voz trabajan juntas para el pueblo.",
+      "hint": "Piensa en el conflicto inicial entre el pregonero y la imprenta, y en la forma como se resuelve al final del cuento."
+    }
+  ]
+}

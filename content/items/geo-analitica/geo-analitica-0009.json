@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0009",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano de una región, dos clínicas se ubican en los puntos $A(-1, 3)$ y $B(5, 7)$. Se planea construir una estación de ambulancias en un punto $P(k, 0)$ sobre una carretera recta que coincide con el eje $x$, de modo que $P$ quede a la misma distancia de $A$ que de $B$. ¿Cuál debe ser el valor de $k$?",
+  "options": [
+    "$2$",
+    "$\\frac{7}{3}$",
+    "$\\frac{16}{3}$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene al calcular únicamente la coordenada $x$ del punto medio de $AB$ ($\\frac{-1 + 5}{2} = 2$), ignorando que las clínicas tienen distintas ordenadas ($3$ y $7$).",
+    "Se obtiene al plantear la igualdad de distancias pero olvidar elevar al cuadrado las coordenadas $y$: $(k + 1)^2 + 3 = (k - 5)^2 + 7$, lo que lleva a $12k = 28$ y $k = \\frac{7}{3}$.",
+    "Correcta. Al igualar los cuadrados de las distancias, $(k + 1)^2 + 3^2 = (k - 5)^2 + 7^2$, se obtiene $2k + 10 = -10k + 74$, es decir, $12k = 64$ y $k = \\frac{16}{3}$.",
+    "Se obtiene por un error de signo al escribir $(k - 1)^2$ en lugar de $(k - (-1))^2 = (k + 1)^2$, lo que da $8k = 64$ y $k = 8$ (también coincide con la ordenada al origen de la mediatriz de $AB$)."
+  ],
+  "solution": "Para que $P(k, 0)$ equidiste de $A(-1, 3)$ y $B(5, 7)$, sus distancias al cuadrado deben ser iguales:\n\n$$(k - (-1))^2 + (0 - 3)^2 = (k - 5)^2 + (0 - 7)^2$$\n$$(k + 1)^2 + 9 = (k - 5)^2 + 49$$\n\nDesarrollamos ambos binomios al cuadrado:\n\n$$k^2 + 2k + 1 + 9 = k^2 - 10k + 25 + 49$$\n$$k^2 + 2k + 10 = k^2 - 10k + 74$$\n\nRestamos $k^2$ en ambos lados y despejamos $k$:\n\n$$2k + 10 = -10k + 74$$\n$$12k = 64$$\n$$k = \\frac{64}{12} = \\frac{16}{3}$$\n\nPor lo tanto, el valor de $k$ debe ser $\\frac{16}{3}$.",
+  "hint": "Iguala el cuadrado de la distancia de $P(k, 0)$ a $A$ con el cuadrado de la distancia de $P(k, 0)$ a $B$; notarás que el término $k^2$ se cancela.",
+  "check": {
+    "answer": "Rational(16,3)",
+    "options": [
+      "2",
+      "Rational(7,3)",
+      "Rational(16,3)",
+      "8"
+    ]
+  }
+}

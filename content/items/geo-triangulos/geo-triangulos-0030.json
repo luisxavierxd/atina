@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0030",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo $ABC$, los lados miden $AB = 5\\text{ cm}$, $BC = 6\\text{ cm}$ y $AC = 7\\text{ cm}$. Se traza la altura $BD$ perpendicular al lado $AC$, con $D$ sobre el segmento $AC$. ¿Cuántos centímetros mide el segmento $AD$? (Expresa el resultado como fracción).",
+  "answer": "19/7",
+  "accept": [],
+  "solution": "Sea $x = AD$ y $h = BD$. Como $D$ está sobre el segmento $AC$ de longitud $7\\text{ cm}$, se tiene que $DC = 7 - x$.\n\nLa altura $BD$ divide a $\\triangle ABC$ en dos triángulos rectángulos: $\\triangle ADB$ y $\\triangle CDB$. Aplicamos el teorema de Pitágoras en ambos para expresar $h^2$:\n\n1. En $\\triangle ADB$:\n$$h^2 = 5^2 - x^2 = 25 - x^2$$\n2. En $\\triangle CDB$:\n$$h^2 = 6^2 - (7 - x)^2 = 36 - (49 - 14x + x^2) = -13 + 14x - x^2$$\n3. Igualamos ambas expresiones de $h^2$:\n$$25 - x^2 = -13 + 14x - x^2$$\n$$25 = -13 + 14x$$\n$$38 = 14x$$\n$$x = \\frac{38}{14} = \\frac{19}{7}$$\n\nPor lo tanto, el segmento $AD$ mide $\\frac{19}{7}\\text{ cm}$.",
+  "hint": "Llama $x$ a la longitud de $AD$ y $(7 - x)$ a la de $DC$; luego expresa el cuadrado de la altura $BD$ usando el teorema de Pitágoras en los dos triángulos rectángulos e iguala ambas expresiones.",
+  "check": {
+    "answer": "Rational(19,7)"
+  }
+}

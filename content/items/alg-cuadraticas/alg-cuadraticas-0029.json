@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0029",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un grupo de amigos acordó rentar una cabaña en Mazamitla por un costo total de $2700$ pesos, dividido en partes iguales. Antes del viaje se sumaron $3$ amigos más, por lo que cada persona pagó $30$ pesos menos de lo planeado originalmente. ¿Cuántos amigos conformaban el grupo original?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Sea $n$ el número original de amigos ($n > 0$). Originalmente, cada persona pagaría $\\frac{2700}{n}$ pesos. Al sumarse $3$ amigos, cada persona paga $\\frac{2700}{n + 3}$ pesos.\n\nLa diferencia entre ambos pagos es de $30$ pesos:\n\n$$\\frac{2700}{n} - \\frac{2700}{n + 3} = 30$$\n\nDividimos toda la ecuación entre $30$:\n\n$$\\frac{90}{n} - \\frac{90}{n + 3} = 1$$\n\nMultiplicamos ambos lados por $n(n + 3)$:\n\n$$90(n + 3) - 90n = n(n + 3)$$\n\n$$90n + 270 - 90n = n^2 + 3n$$\n\n$$n^2 + 3n - 270 = 0$$\n\nComo $270 = 18 \\cdot 15$ y $18 - 15 = 3$, factorizamos:\n\n$$(n + 18)(n - 15) = 0$$\n\nObtenemos $n = -18$ o $n = 15$. Como el número de personas debe ser positivo, el grupo original estaba conformado por $15$ amigos.",
+  "hint": "Si $n$ es la cantidad inicial de amigos, expresa el pago por persona antes y después de que se unan $3$ personas, e iguala su diferencia a $30$.",
+  "check": {
+    "answer": "15"
+  }
+}

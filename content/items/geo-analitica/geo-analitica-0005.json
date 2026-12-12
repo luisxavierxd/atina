@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0005",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, el punto $M(2, 1)$ es el punto medio del segmento $AB$. Si las coordenadas del extremo $A$ son $(5, 4)$, ¿cuál es la coordenada $y$ del punto $B$?",
+  "options": [
+    "$-3$",
+    "$-2$",
+    "$-1$",
+    "$\\frac{5}{2}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se obtiene al olvidar el divisor $2$ en la fórmula del punto medio y resolver $4 + y_B = 1$, lo que da $y_B = -3$.",
+    "Correcta. De $\\frac{4 + y_B}{2} = 1$ se obtiene $4 + y_B = 2$, por lo que $y_B = 2 - 4 = -2$.",
+    "Se obtiene al calcular la coordenada $x$ del punto $B$ en lugar de su coordenada $y$, resolviendo $\\frac{5 + x_B}{2} = 2$.",
+    "Se obtiene al calcular el punto medio entre $A$ y $M$ mediante $\\frac{4 + 1}{2} = \\frac{5}{2}$, tratando a $M$ como extremo en lugar de punto medio."
+  ],
+  "solution": "Como $M(2, 1)$ es el punto medio de $A(5, 4)$ y $B(x_B, y_B)$, se cumple la igualdad para la coordenada $y$:\n\n$$\\frac{y_A + y_B}{2} = y_M$$\n\nAl sustituir $y_A = 4$ y $y_M = 1$:\n\n$$\\frac{4 + y_B}{2} = 1$$\n$$4 + y_B = 2$$\n$$y_B = 2 - 4 = -2$$\n\nPor lo tanto, la coordenada $y$ de $B$ es $-2$.",
+  "hint": "Plantea la fórmula del punto medio para la coordenada $y$, sustituye los valores de $A$ y $M$, y despeja $y_B$.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-3",
+      "-2",
+      "-1",
+      "Rational(5,2)"
+    ]
+  }
+}

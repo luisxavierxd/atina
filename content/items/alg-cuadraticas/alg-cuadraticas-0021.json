@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0021",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $x^2 - 49 = 0$ y $x > 0$, ¿cuál es el valor de $x$?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Sumamos $49$ en ambos lados de la ecuación:\n\n$$x^2 = 49$$\n\nExtraemos la raíz cuadrada en ambos lados:\n\n$$x = \\pm\\sqrt{49} = \\pm 7$$\n\nComo la condición indica que $x > 0$, el valor de $x$ es $7$.",
+  "hint": "Despeja $x^2$ sumando $49$ a ambos lados y luego obtén la raíz cuadrada positiva.",
+  "check": {
+    "answer": "7"
+  }
+}

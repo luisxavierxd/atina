@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una recta transversal. Un par de ángulos alternos internos mide $(2x + 24)^\\circ$ y $(4x - 18)^\\circ$. ¿Cuánto mide el ángulo suplementario a cualquiera de estos dos ángulos?",
+  "options": [
+    "$21^\\circ$",
+    "$66^\\circ$",
+    "$82^\\circ$",
+    "$114^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde únicamente al valor de la incógnita $x = 21$, sin sustituir para hallar la medida del ángulo.",
+    "Incorrecta: es la medida de cada uno de los ángulos alternos internos ($66^\\circ$), pero el problema pide su ángulo suplementario.",
+    "Incorrecta: surge de igualar la suma de ambos ángulos a $180^\\circ$ ($6x + 6 = 180 \\implies x = 29$) y sustituir en $2x + 24$, confundiendo ángulos alternos internos con conjugados internos.",
+    "Correcta: al igualar los ángulos alternos internos se obtiene $x = 21$, cada ángulo mide $66^\\circ$ y su suplemento es $180^\\circ - 66^\\circ = 114^\\circ$."
+  ],
+  "solution": "Los ángulos alternos internos entre paralelas tienen la misma medida:\n\n$$2x + 24 = 4x - 18$$\n$$24 + 18 = 4x - 2x$$\n$$42 = 2x \\implies x = 21$$\n\nSustituimos $x = 21$ para hallar la medida de cada ángulo alterno interno:\n\n$$2(21) + 24 = 42 + 24 = 66^\\circ$$\n\nFinalmente, calculamos su ángulo suplementario:\n\n$$180^\\circ - 66^\\circ = 114^\\circ$$",
+  "hint": "Primero recuerda si los ángulos alternos internos son iguales o suplementarios, halla $x$, calcula el ángulo y luego resta de $180^\\circ$.",
+  "check": {
+    "answer": "114",
+    "options": [
+      "21",
+      "66",
+      "82",
+      "114"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano de un parque, una fuente se ubica en el punto $(-2, 1)$ y un quiosco en el punto $(1, 5)$, donde cada unidad representa $1$ metro. ¿Cuál es la distancia, en metros, entre la fuente y el quiosco?",
+  "options": [
+    "$5$",
+    "$\\sqrt{37}$",
+    "$7$",
+    "$25$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Las diferencias son $1 - (-2) = 3$ y $5 - 1 = 4$, por lo que $d = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$.",
+    "Se obtiene al sumar las coordenadas en lugar de restarlas dentro de la fórmula de la distancia: $\\sqrt{(-2 + 1)^2 + (1 + 5)^2} = \\sqrt{1 + 36} = \\sqrt{37}$.",
+    "Se obtiene al sumar directamente los desplazamientos horizontal y vertical ($3 + 4 = 7$) en vez de aplicar la fórmula de la distancia.",
+    "Se obtiene al calcular $3^2 + 4^2 = 25$ y olvidar extraer la raíz cuadrada al final."
+  ],
+  "solution": "Usamos la fórmula de la distancia entre dos puntos $A(x_1, y_1)$ y $B(x_2, y_2)$:\n\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\n\nAl sustituir $(-2, 1)$ y $(1, 5)$:\n\n$$d = \\sqrt{(1 - (-2))^2 + (5 - 1)^2} = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$$\n\nLa distancia entre la fuente y el quiosco es de $5$ metros.",
+  "hint": "Calcula primero los desplazamientos horizontal y vertical prestando atención al signo negativo en $x_1 = -2$, y luego aplica el teorema de Pitágoras.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "sqrt(37)",
+      "7",
+      "25"
+    ]
+  }
+}

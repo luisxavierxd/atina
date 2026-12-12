@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es la menor solución de la ecuación $x^2 + 2x - 15 = 0$?",
+  "options": [
+    "$-5$",
+    "$-3$",
+    "$3$",
+    "$5$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la ecuación se factoriza como $(x + 5)(x - 3) = 0$, cuyas soluciones son $x = -5$ y $x = 3$; la menor es $-5$.",
+    "Se obtiene al invertir los signos en la factorización escribiendo $(x - 5)(x + 3) = 0$ y elegir la raíz negativa.",
+    "Es una solución de la ecuación, pero es la mayor, no la menor.",
+    "Proviene de no cambiar el signo al despejar $x + 5 = 0$ o de invertir los signos en la factorización."
+  ],
+  "solution": "Buscamos dos números cuyo producto sea $-15$ y cuya suma sea $2$. Esos números son $5$ y $-3$, por lo que:\n\n$$(x + 5)(x - 3) = 0$$\n\nIgualando cada factor a cero:\n- $x + 5 = 0 \\implies x = -5$\n- $x - 3 = 0 \\implies x = 3$\n\nComo $-5 < 3$, la menor solución es $-5$.",
+  "hint": "Factoriza el trinomio buscando dos números que multiplicados den $-15$ y sumados den $2$.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-5",
+      "-3",
+      "3",
+      "5"
+    ]
+  }
+}

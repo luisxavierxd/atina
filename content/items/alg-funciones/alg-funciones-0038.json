@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La recta $L_1$ pasa por los puntos $(1, 5)$ y $(3, 1)$. Si la recta $L_2$ es perpendicular a $L_1$ y pasa por el punto $(4, -1)$, ¿en qué valor de $x$ corta la recta $L_2$ al eje $x$?",
+  "options": [
+    "$-3$",
+    "$2$",
+    "$\\frac{7}{2}$",
+    "$6$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a la ordenada al origen ($y = -3$) de $L_2$ en lugar de su intersección con el eje $x$.",
+    "Incorrecta: surge de tomar $m_2 = -\\frac{1}{2}$ (sin cambiar el signo al recíproco), lo que da la recta $y = -\\frac{1}{2}x + 1$ con corte en $x = 2$.",
+    "Incorrecta: resulta de usar la misma pendiente $m_2 = -2$ (como si $L_2$ fuera paralela a $L_1$), obteniendo $y = -2x + 7$ y corte en $x = \\frac{7}{2}$.",
+    "Correcta: la pendiente de $L_1$ es $-2$, la de $L_2$ es $\\frac{1}{2}$, su ecuación es $y = \\frac{1}{2}x - 3$ y al hacer $y = 0$ se obtiene $x = 6$."
+  ],
+  "solution": "Seguimos cuatro pasos:\n\n1. Calculamos la pendiente de $L_1$ con $(1, 5)$ y $(3, 1)$:\n\n$$m_1 = \\frac{1 - 5}{3 - 1} = \\frac{-4}{2} = -2$$\n\n2. Como $L_2$ es perpendicular a $L_1$, su pendiente es el recíproco negativo de $m_1$:\n\n$$m_2 = -\\frac{1}{-2} = \\frac{1}{2}$$\n\n3. Escribimos la ecuación de $L_2$ que pasa por $(4, -1)$:\n\n$$y - (-1) = \\frac{1}{2}(x - 4)$$\n$$y + 1 = \\frac{1}{2}x - 2$$\n$$y = \\frac{1}{2}x - 3$$\n\n4. Para hallar el corte con el eje $x$, hacemos $y = 0$:\n\n$$0 = \\frac{1}{2}x - 3 \\implies \\frac{1}{2}x = 3 \\implies x = 6$$",
+  "hint": "Obtén la pendiente de $L_1$, aplica la condición de perpendicularidad ($m_1 m_2 = -1$) para hallar la ecuación de $L_2$ y luego haz $y = 0$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-3",
+      "2",
+      "Rational(7,2)",
+      "6"
+    ]
+  }
+}

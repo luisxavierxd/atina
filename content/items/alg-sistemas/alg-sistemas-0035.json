@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En una papelería, Sofía compró $3$ cuadernos y $2$ plumas por $95$ pesos. Ese mismo día, Mateo compró $1$ cuaderno y $2$ plumas iguales por $45$ pesos. ¿Cuál es el precio, en pesos, de un cuaderno?",
+  "options": [
+    "$10$",
+    "$25$",
+    "$35$",
+    "$50$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Corresponde al precio de una pluma ($10$ pesos), no al de un cuaderno.",
+    "Correcta. Al restar la compra de Mateo a la de Sofía se eliminan las $2$ plumas y queda que $2$ cuadernos cuestan $95 - 45 = 50$ pesos, por lo que cada cuaderno cuesta $25$ pesos.",
+    "Incorrecta. Resulta de sumar los montos ($95 + 45 = 140$) y dividir entre el total de cuadernos ($4$), omitiendo el costo de las plumas.",
+    "Incorrecta. Es la diferencia entre los dos totales ($95 - 45 = 50$), que equivale al costo de $2$ cuadernos, sin dividir entre $2$."
+  ],
+  "solution": "Sea $c$ el precio de un cuaderno y $p$ el precio de una pluma. Planteamos el sistema:\n\n$$3c + 2p = 95$$\n$$c + 2p = 45$$\n\nRestamos la segunda ecuación de la primera para eliminar $p$:\n\n$$(3c + 2p) - (c + 2p) = 95 - 45$$\n$$2c = 50$$\n$$c = \\frac{50}{2} = 25$$\n\nComprobación: de $25 + 2p = 45$ se obtiene $p = 10$; así, $3(25) + 2(10) = 75 + 20 = 95$. Un cuaderno cuesta **$25$** pesos.",
+  "hint": "Observa que ambos compraron la misma cantidad de plumas; resta las dos ecuaciones para eliminarlas.",
+  "check": {
+    "answer": "25",
+    "options": [
+      "10",
+      "25",
+      "35",
+      "50"
+    ]
+  }
+}

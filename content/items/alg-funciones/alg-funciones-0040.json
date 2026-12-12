@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0040",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "La gráfica de una función cuadrática $f$ tiene su vértice en $V(3, -8)$ y corta al eje $y$ en el punto $(0, 10)$. Si una recta $L$ pasa por el vértice $V$ y por la intersección de $f$ con el eje $x$ que tiene mayor abscisa, ¿cuál es la ordenada al origen de la recta $L$?",
+  "options": [
+    "$-20$",
+    "$-14$",
+    "$4$",
+    "$20$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la parábola es $f(x) = 2(x - 3)^2 - 8$, su corte con el eje $x$ de mayor abscisa es $(5, 0)$, la recta $L$ tiene ecuación $y = 4x - 20$ y su ordenada al origen es $-20$.",
+    "Incorrecta: surge de resolver $(x - 3)^2 = 4$ olvidando extraer la raíz cuadrada ($x - 3 = 4 \\implies x = 7$), lo que produce la recta $y = 2x - 14$.",
+    "Incorrecta: resulta de usar la intersección con el eje $x$ de menor abscisa, $(1, 0)$, en lugar de $(5, 0)$, obteniendo la recta $y = -4x + 4$.",
+    "Incorrecta: proviene de un error de signo al despejar $b$ en $0 = 4(5) + b$ y concluir $b = 20$ en lugar de $b = -20$."
+  ],
+  "solution": "Resolvemos el problema por etapas:\n\n1. Como el vértice es $V(3, -8)$, la forma canónica de la función cuadrática es:\n\n$$f(x) = a(x - 3)^2 - 8$$\n\n2. Usamos el corte con el eje $y$ en $(0, 10)$ para hallar $a$:\n\n$$10 = a(0 - 3)^2 - 8 \\implies 18 = 9a \\implies a = 2$$\n\nAsí, $f(x) = 2(x - 3)^2 - 8$.\n\n3. Buscamos las intersecciones con el eje $x$ haciendo $f(x) = 0$:\n\n$$2(x - 3)^2 - 8 = 0 \\implies (x - 3)^2 = 4 \\implies x - 3 = \\pm 2$$\n\nObtenemos $x = 1$ y $x = 5$. El punto con mayor abscisa es $(5, 0)$.\n\n4. Hallamos la ecuación de la recta $L$ que pasa por $V(3, -8)$ y $(5, 0)$:\n\n$$m = \\frac{0 - (-8)}{5 - 3} = \\frac{8}{2} = 4$$\n\n$$y - 0 = 4(x - 5) \\implies y = 4x - 20$$\n\nLa ordenada al origen de la recta $L$ es $-20$.",
+  "hint": "Escribe la función cuadrática en forma de vértice $f(x) = a(x - h)^2 + k$, determina $a$ con el punto $(0, 10)$ y luego halla los cortes con el eje $x$.",
+  "check": {
+    "answer": "-20",
+    "options": [
+      "-20",
+      "-14",
+      "4",
+      "20"
+    ]
+  }
+}

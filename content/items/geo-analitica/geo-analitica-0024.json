@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un mapa coordenado en kilómetros, una clínica rural está en el punto $A(-1, -2)$ y una escuela en $B(3, 1)$. ¿Cuál es la distancia en línea recta, en kilómetros, entre la clínica y la escuela?",
+  "options": [
+    "$\\sqrt{5}$",
+    "$\\sqrt{7}$",
+    "$5$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se obtiene por errores de signo al restar las coordenadas negativas ($3 - 1 = 2$ y $1 - 2 = -1$), dando $\\sqrt{2^2 + (-1)^2} = \\sqrt{5}$.",
+    "Resulta de olvidar elevar al cuadrado las diferencias dentro de la raíz cuadrada: $\\sqrt{4 + 3} = \\sqrt{7}$.",
+    "Correcta. Las diferencias son $\\Delta x = 3 - (-1) = 4$ y $\\Delta y = 1 - (-2) = 3$, por lo que $d = \\sqrt{4^2 + 3^2} = \\sqrt{25} = 5$.",
+    "Se obtiene al sumar las diferencias en cada eje ($4 + 3 = 7$) en lugar de aplicar la fórmula de la distancia."
+  ],
+  "solution": "1. Calculamos las diferencias en cada coordenada:\n   $\\Delta x = 3 - (-1) = 4$\n   $\\Delta y = 1 - (-2) = 3$\n\n2. Aplicamos la fórmula de la distancia:\n   $d = \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5$.",
+  "hint": "Ten cuidado al restar coordenadas negativas; después aplica el teorema de Pitágoras con los cambios en $x$ y en $y$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "sqrt(5)",
+      "sqrt(7)",
+      "5",
+      "7"
+    ]
+  }
+}

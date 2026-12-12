@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para decorar una plaza cívica con papel picado se recorta un banderín triangular cuya base mide $16\\text{ cm}$ y su altura mide $9\\text{ cm}$. ¿Cuál es el área del banderín, en $\\text{cm}^2$?",
+  "options": [
+    "$25$",
+    "$72$",
+    "$144$",
+    "$288$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error: suma la base y la altura ($16 + 9 = 25$) en lugar de aplicar la fórmula del área.",
+    "Correcta: el área de un triángulo es $A = \\frac{16 \\times 9}{2} = 8 \\times 9 = 72\\text{ cm}^2$.",
+    "Error: multiplica base por altura ($16 \\times 9 = 144$), olvidando dividir entre $2$.",
+    "Error: multiplica por $2$ en lugar de dividir entre $2$ ($2 \\times 16 \\times 9 = 288$)."
+  ],
+  "solution": "El área de un triángulo se obtiene multiplicando la base por la altura y dividiendo entre $2$:\n\n$$A = \\frac{b \\cdot h}{2} = \\frac{16 \\times 9}{2} = 8 \\times 9 = 72$$\n\nEl área del banderín es $72\\text{ cm}^2$.",
+  "hint": "El área de un triángulo es la mitad del área de un rectángulo con la misma base y la misma altura.",
+  "check": {
+    "answer": "72",
+    "options": [
+      "25",
+      "72",
+      "144",
+      "288"
+    ]
+  }
+}

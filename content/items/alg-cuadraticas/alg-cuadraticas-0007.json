@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un terreno comunitario de Puebla se trazará un huerto rectangular cuya área debe ser de $96\\text{ m}^2$. Si el largo mide $4\\text{ m}$ más que el ancho, ¿cuántos metros mide el largo del huerto?",
+  "options": [
+    "$8$",
+    "$12$",
+    "$16$",
+    "$24$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este valor corresponde al ancho del huerto ($x = 8$), pero se omitió sumar los $4\\text{ m}$ adicionales para hallar el largo.",
+    "Correcta. Al plantear $x(x + 4) = 96$ se obtiene $x = 8\\text{ m}$ para el ancho, por lo que el largo mide $8 + 4 = 12\\text{ m}$.",
+    "Este error ocurre al tomar el valor positivo $12$ del factor $(x + 12)$ como si fuera el ancho y sumarle $4$ metros.",
+    "Este error surge al dividir directamente el área entre la diferencia de lados ($96 \\div 4 = 24$)."
+  ],
+  "solution": "Sea $x$ el ancho del huerto en metros. Entonces el largo mide $x + 4$. Como el área es de $96\\text{ m}^2$, planteamos:\n\n$$x(x + 4) = 96$$\n$$x^2 + 4x - 96 = 0$$\n\nFactorizamos buscando dos números que multiplicados den $-96$ y sumados den $4$, que son $12$ y $-8$:\n\n$$(x + 12)(x - 8) = 0$$\n\nLas soluciones son $x = -12$ y $x = 8$. Como una longitud no puede ser negativa, el ancho es $x = 8\\text{ m}$. Por lo tanto, el largo mide:\n\n$$8 + 4 = 12\\text{ m}$$",
+  "hint": "Representa el ancho con $x$ y el largo con $x + 4$, multiplica ambas dimensiones para igualar a $96$, y al final recuerda responder lo que mide el largo.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "24"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0007",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-bt6z"
+  },
+  "passageId": "lectura-0007",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "En la línea 2 del Texto A, la palabra \"sostenida\" se usa con el sentido de:",
+      "options": [
+        "apoyada físicamente",
+        "defendida con argumentos",
+        "continua y duradera",
+        "lenta y moderada"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: toma el sentido literal y físico de sostener un objeto, que no corresponde a un proceso económico.",
+        "Incorrecta: alude a sostener una idea o postura en un debate, pero aquí se describe la situación comercial del puerto.",
+        "Correcta: en el contexto de \"la primera mitad del siglo XVIII\" y el arribo semanal de barcazas, indica una bonanza constante a lo largo del tiempo.",
+        "Incorrecta: confunde continuidad con lentitud; el párrafo describe un \"bullicioso centro mercantil\" que recibía decenas de barcazas cada semana."
+      ],
+      "solution": "El Texto A señala que el puerto vivió esa prosperidad durante toda la primera mitad del siglo XVIII con decenas de barcazas cada semana, por lo que \"sostenida\" significa continua y duradera.",
+      "hint": "Lee la primera oración del Texto A y observa durante cuánto tiempo mantuvo San Aurelio su actividad comercial."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "Según el Texto A, ¿qué ocurrió directamente a raíz de la tala intensiva iniciada en 1752?",
+      "options": [
+        "Las lluvias arrastraron sedimentos al río y redujeron la profundidad del canal.",
+        "El cabildo prohibió el paso de barcazas pesadas por los muelles de piedra.",
+        "Las autoridades provinciales aumentaron los impuestos al comercio de grano.",
+        "Los comerciantes dejaron de comprar lana y sal en las lomas del norte."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el segundo párrafo del Texto A explica que la tala dejó los terrenos sin vegetación, las lluvias llevaron lodo y arena al río Vereda y el azolve disminuyó la profundidad del canal.",
+        "Incorrecta: el texto menciona que las barcazas encallaban, no que el cabildo prohibiera su circulación.",
+        "Incorrecta: el alza de impuestos se menciona en el Texto B y ocurrió en 1764 para costear guarniciones militares, no a causa de la tala.",
+        "Incorrecta: combina palabras del primer y segundo párrafos para crear un dato que no aparece en la lectura."
+      ],
+      "solution": "En el segundo párrafo del Texto A se indica que la tala dejó el suelo sin vegetación, lo que permitió que las lluvias arrastraran lodo y arena al río Vereda y que el azolve bajara la profundidad del canal de tres metros a uno.",
+      "hint": "Revisa el segundo párrafo del Texto A, justo después de la mención del año 1752."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "En el Texto B, ¿con qué propósito menciona el autor las obras de dragado de la línea 29?",
+      "options": [
+        "Para demostrar que el cabildo desperdició recursos en proyectos innecesarios.",
+        "Para mostrar que el azolve no impidió por sí solo la navegación durante esos años.",
+        "Para confirmar que las lluvias de verano destruyeron los muelles de San Aurelio.",
+        "Para explicar por qué se construyó un camino real hacia Villa de los Pinos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el autor no critica el gasto en dragado; al contrario, destaca que permitió mantener abierto el canal.",
+        "Correcta: el autor presenta las obras de dragado entre 1761 y 1766 como evidencia de que el río siguió siendo navegable casi todo el año, debilitando la tesis de que el azolve fue la única causa del declive.",
+        "Incorrecta: el Texto B nunca afirma que las lluvias destruyeran los muelles.",
+        "Incorrecta: la apertura del camino real se menciona en el segundo párrafo como una medida administrativa aparte, no como consecuencia del dragado."
+      ],
+      "solution": "El autor del Texto B cita las obras de dragado pagadas entre 1761 y 1766 para demostrar que el canal central siguió abierto y navegable casi todo el año, por lo que el azolve no basta para explicar el desplome comercial.",
+      "hint": "Fíjate en cómo el primer párrafo del Texto B responde a la explicación centrada únicamente en el azolve."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "A partir del Texto B, puede inferirse que el cierre definitivo del tráfico fluvial en 1769 habría podido evitarse o retrasarse si:",
+      "options": [
+        "la tala en las lomas del norte se hubiera suspendido antes de 1762.",
+        "los mercaderes hubieran usado botes pequeños para transportar lana y sal.",
+        "el cabildo hubiera conservado suficientes ingresos fiscales para costear el dragado.",
+        "el gobernador hubiera clausurado la aduana de la capital regional."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: retoma el argumento ambiental del Texto A, pero no la causa directa del cese del tráfico en 1769 expuesta en el Texto B.",
+        "Incorrecta: mezcla una práctica descrita en el Texto A con el tema del Texto B, sin explicar el freno definitivo de 1769.",
+        "Correcta: el Texto B explica que la navegación solo se detuvo por completo en 1769 cuando el cabildo se quedó sin ingresos fiscales para seguir pagando el dragado, de modo que contar con esos fondos habría permitido mantener el canal abierto.",
+        "Incorrecta: el texto no sugiere que cerrar la aduana de la capital fuera la condición para mantener el tráfico fluvial."
+      ],
+      "solution": "Según el último párrafo del Texto B, el tráfico fluvial se detuvo por completo en 1769 porque el cabildo se quedó sin ingresos fiscales para pagar el dragado; por ello, conservar esos ingresos habría permitido sostener la navegación.",
+      "hint": "Busca en el último párrafo del Texto B qué hecho concreto provocó que el tráfico en el río se detuviera en 1769."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 29–31: «Con esos trabajos, el canal central permaneció abierto y navegable para embarcaciones medianas de carga durante casi todos los meses de cada año.»",
+        "Líneas 35–37: «Ese año, el gobernador provincial elevó la alcabala en los muelles de San Aurelio del cuatro al ocho por ciento para costear guarniciones militares.»",
+        "Líneas 42–44: «Ante un cobro portuario tan elevado y una carretera más rápida y barata, los mayoristas optaron por la ruta que protegía mejor sus ganancias.»",
+        "Líneas 44–46: «El tráfico fluvial solo se detuvo por completo en 1769, cuando el cabildo quedó sin ingresos fiscales para seguir pagando el dragado del río.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: solo muestra que el dragado funcionó entre 1761 y 1766, pero no indica por qué se detuvo el tráfico en 1769.",
+        "Incorrecta: explica el aumento de impuestos en 1764, no la falta de recursos del cabildo para continuar con el dragado en 1769.",
+        "Incorrecta: describe la decisión económica de los mayoristas, pero no conecta el cierre del tráfico en 1769 con la financiación del dragado.",
+        "Correcta: vincula directamente el cese total del tráfico fluvial en 1769 con la falta de ingresos fiscales del cabildo para seguir pagando el dragado."
+      ],
+      "solution": "El cuarto fragmento indica de manera explícita que la navegación se detuvo por completo en 1769 cuando el cabildo perdió los ingresos fiscales necesarios para pagar el dragado del río.",
+      "hint": "Elige el fragmento que menciona el año 1769 y explica la relación entre los ingresos del cabildo y el dragado.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿En qué se diferencian principalmente los argumentos del Texto A y del Texto B sobre el declive de San Aurelio?",
+      "options": [
+        "El Texto A atribuye la caída del puerto al azolve provocado por la tala, mientras que el Texto B la explica por el alza de impuestos y la apertura de una ruta terrestre.",
+        "El Texto A sostiene que el comercio decayó por rivalidades políticas, mientras que el Texto B afirma que las lluvias destruyeron el puerto.",
+        "El Texto A niega que hubiera rutas terrestres en la provincia, mientras que el Texto B niega que existiera azolve en el río Vereda.",
+        "El Texto A estudia el puerto durante la primera mitad del siglo XVIII, mientras que el Texto B analiza su recuperación después de 1769."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: resume fielmente la postura central de cada texto: el Texto A señala una causa ambiental (tala y azolve) y el Texto B plantea causas fiscales y de infraestructura (alcabala más alta y camino real empedrado).",
+        "Incorrecta: tergiversa ambos textos; el Texto A descarta las rivalidades políticas como causa principal y el Texto B no atribuye el declive a las lluvias.",
+        "Incorrecta: exagera las posturas; el Texto A menciona que los mercaderes buscaron rutas terrestres y el Texto B reconoce que los bancos de lodo dificultaban el paso en época de secas.",
+        "Incorrecta: ambos textos analizan el declive ocurrido en la década de 1760 y ninguno habla de una recuperación posterior a 1769."
+      ],
+      "solution": "El Texto A defiende que el deterioro ambiental causado por la tala provocó el azolve del río y ahuyentó a los mercaderes, mientras que el Texto B sostiene que el aumento de la alcabala y el nuevo camino real provocaron la salida de los comerciantes y, solo después, la obstrucción del canal.",
+      "hint": "Compara la causa principal del declive que defiende el segundo y tercer párrafo de cada texto."
+    }
+  ]
+}

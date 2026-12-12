@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo rectángulo, la hipotenusa mide $13\\text{ cm}$ y uno de sus catetos mide $12\\text{ cm}$. Si $\\theta$ es el ángulo agudo opuesto al cateto de $12\\text{ cm}$, ¿cuál es el valor de $\\cos\\theta$?",
+  "options": [
+    "$\\frac{5}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{12}{13}$",
+    "$\\frac{12}{5}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: por el teorema de Pitágoras el cateto adyacente mide $\\sqrt{13^2 - 12^2} = 5\\text{ cm}$, así que $\\cos\\theta = \\frac{5}{13}$.",
+    "Incorrecta: $\\frac{5}{12}$ divide el cateto adyacente entre el cateto opuesto ($\\cot\\theta$) en lugar de dividir entre la hipotenusa.",
+    "Incorrecta: $\\frac{12}{13}$ utiliza el cateto opuesto dado sin calcular el cateto adyacente, obteniendo $\\sin\\theta$.",
+    "Incorrecta: $\\frac{12}{5}$ corresponde a $\\tan\\theta$ (cateto opuesto entre cateto adyacente)."
+  ],
+  "solution": "Primero hallamos la longitud del cateto adyacente $a$ usando el teorema de Pitágoras:\n\n$$a = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5\\text{ cm}$$\n\nAhora calculamos $\\cos\\theta$ como el cociente del cateto adyacente entre la hipotenusa:\n\n$$\\cos\\theta = \\frac{5}{13}$$",
+  "hint": "Antes de calcular el coseno, usa el teorema de Pitágoras para encontrar el cateto adyacente al ángulo $\\theta$.",
+  "check": {
+    "answer": "Rational(5,13)",
+    "options": [
+      "Rational(5,13)",
+      "Rational(5,12)",
+      "Rational(12,13)",
+      "Rational(12,5)"
+    ]
+  }
+}

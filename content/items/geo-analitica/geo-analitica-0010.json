@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0010",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, el punto $B$ es el reflejo del punto $A(-1, 6)$ respecto a la recta $2x - y - 1 = 0$, es decir, el segmento $AB$ es perpendicular a dicha recta y su punto medio pertenece a ella. ¿Cuál es la coordenada $x$ del punto $B$?",
+  "options": [
+    "$\\frac{13}{5}$",
+    "$\\frac{7}{2}$",
+    "$\\frac{21}{5}$",
+    "$\\frac{31}{5}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Se obtiene al encontrar correctamente la abscisa del punto medio $M$ ($x_M = \\frac{13}{5}$), pero detenerse ahí sin hallar la coordenada del punto reflejado $B$.",
+    "Se obtiene al usar $-2$ como pendiente de la perpendicular (cambiar signo sin tomar el recíproco), lo cual produce $x_M = \\frac{5}{4}$ y $x_B = \\frac{7}{2}$.",
+    "Se obtiene por un error de signo al despejar $x_B$ de $\\frac{-1 + x_B}{2} = \\frac{13}{5}$, restando $1$ en lugar de sumarlo: $\\frac{26}{5} - 1 = \\frac{21}{5}$.",
+    "Correcta. La recta perpendicular por $A$ es $y = -\\frac{1}{2}x + \\frac{11}{2}$, que interseca a $y = 2x - 1$ en $x_M = \\frac{13}{5}$; luego $\\frac{-1 + x_B}{2} = \\frac{13}{5}$ implica $x_B = \\frac{31}{5}$."
+  ],
+  "solution": "1. Expresamos la recta dada en forma pendiente-ordenada al origen:\n$$2x - y - 1 = 0 \\implies y = 2x - 1$$\nSu pendiente es $m_1 = 2$.\n\n2. La recta que contiene al segmento $AB$ es perpendicular a la recta dada, por lo que su pendiente es $m_2 = -\\frac{1}{2}$. Como pasa por $A(-1, 6)$, su ecuación es:\n$$y - 6 = -\\frac{1}{2}(x - (-1)) = -\\frac{1}{2}x - \\frac{1}{2}$$\n$$y = -\\frac{1}{2}x + \\frac{11}{2}$$\n\n3. El punto medio $M(x_M, y_M)$ de $AB$ es la intersección de ambas rectas. Igualamos las expresiones de $y$:\n$$2x - 1 = -\\frac{1}{2}x + \\frac{11}{2}$$\nMultiplicamos toda la ecuación por $2$:\n$$4x - 2 = -x + 11 \\implies 5x = 13 \\implies x_M = \\frac{13}{5}$$\n\n4. Aplicamos la fórmula del punto medio para la abscisa con $x_A = -1$:\n$$\\frac{-1 + x_B}{2} = \\frac{13}{5}$$\n$$-1 + x_B = \\frac{26}{5}$$\n$$x_B = \\frac{26}{5} + 1 = \\frac{31}{5}$$\n\nPor lo tanto, la coordenada $x$ del punto $B$ es $\\frac{31}{5}$.",
+  "hint": "Encuentra primero la ecuación de la recta perpendicular que pasa por $A(-1, 6)$, halla su intersección $M$ con la recta dada y finalmente usa que $M$ es el punto medio de $AB$.",
+  "check": {
+    "answer": "Rational(31,5)",
+    "options": [
+      "Rational(13,5)",
+      "Rational(7,2)",
+      "Rational(21,5)",
+      "Rational(31,5)"
+    ]
+  }
+}

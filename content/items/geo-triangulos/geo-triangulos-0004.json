@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un banderín decorativo para una feria escolar tiene forma de triángulo isósceles. Si cada uno de los dos ángulos iguales mide $38^\\circ$, ¿cuánto mide el tercer ángulo del banderín?",
+  "options": [
+    "$38^\\circ$",
+    "$52^\\circ$",
+    "$76^\\circ$",
+    "$104^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Supone que los tres ángulos del triángulo son iguales, confundiendo un triángulo isósceles con uno equilátero.",
+    "Resulta de calcular el complemento de un solo ángulo ($90^\\circ - 38^\\circ = 52^\\circ$).",
+    "Corresponde únicamente a la suma de los dos ángulos iguales ($38^\\circ + 38^\\circ$), sin restarla de $180^\\circ$.",
+    "Correcta: los dos ángulos iguales suman $2(38^\\circ) = 76^\\circ$, por lo que el tercer ángulo mide $180^\\circ - 76^\\circ = 104^\\circ$."
+  ],
+  "solution": "Un triángulo isósceles tiene dos ángulos iguales y la suma de sus tres ángulos interiores es $180^\\circ$.\n\n1. Sumamos los dos ángulos iguales:\n$$38^\\circ + 38^\\circ = 76^\\circ$$\n2. Restamos esta suma a $180^\\circ$:\n$$180^\\circ - 76^\\circ = 104^\\circ$$\n\nEl tercer ángulo mide $104^\\circ$.",
+  "hint": "Primero suma los dos ángulos que miden lo mismo y luego utiliza la suma total de los ángulos de un triángulo.",
+  "check": {
+    "answer": "104",
+    "options": [
+      "38",
+      "52",
+      "76",
+      "104"
+    ]
+  }
+}

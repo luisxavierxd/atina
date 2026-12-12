@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dada la función $g(x) = x^2 - 4x + 1$, ¿cuál es el valor de $g(-2)$?",
+  "options": [
+    "$-11$",
+    "$-3$",
+    "$5$",
+    "$13$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este resultado se obtiene al calcular $(-2)^2$ como $-4$ y no cambiar el signo en $-4(-2)$, operando $-4 - 8 + 1 = -11$.",
+    "Este error ocurre al evaluar bien $(-2)^2 = 4$, pero olvidar que $-4(-2) = +8$, calculando $4 - 8 + 1 = -3$.",
+    "Este error aparece al escribir $(-2)^2 = -4$ en lugar de $+4$, obteniendo $-4 + 8 + 1 = 5$.",
+    "Correcta: al sustituir $x = -2$ con paréntesis se obtiene $g(-2) = (-2)^2 - 4(-2) + 1 = 4 + 8 + 1 = 13$."
+  ],
+  "solution": "Sustituimos $x = -2$ usando paréntesis para cuidar los signos:\n\n$g(-2) = (-2)^2 - 4(-2) + 1$\n\nCalculamos cada término: $(-2)^2 = 4$ y $-4(-2) = 8$.\n\n$g(-2) = 4 + 8 + 1 = 13$.",
+  "hint": "Usa paréntesis al sustituir $x = -2$, recordando que el cuadrado de un número negativo es positivo y que negativo por negativo da positivo.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "-11",
+      "-3",
+      "5",
+      "13"
+    ]
+  }
+}

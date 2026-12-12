@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0034",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un camión de carga circula a velocidad constante por una carretera federal que sale de Puebla. La gráfica del kilómetro $d$ en el que se encuentra respecto al tiempo $t$ (en horas) es una recta que pasa por los puntos $(2, 160)$ y $(5, 340)$. ¿Cuál es la pendiente de esta recta?",
+  "options": [
+    "$36$",
+    "$60$",
+    "$68$",
+    "$80$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de restar $340 - 160 = 180$ y dividir entre $5$ en lugar de dividir entre $5 - 2 = 3$.",
+    "Correcta: la pendiente es $m = \\frac{340 - 160}{5 - 2} = \\frac{180}{3} = 60$.",
+    "Incorrecta: proviene de dividir $\\frac{340}{5} = 68$, suponiendo que la recta pasa por el origen $(0, 0)$.",
+    "Incorrecta: se obtiene al dividir $\\frac{160}{2} = 80$, suponiendo proporcionalidad directa desde el origen."
+  ],
+  "solution": "La pendiente $m$ de la recta que pasa por $(t_1, d_1) = (2, 160)$ y $(t_2, d_2) = (5, 340)$ se calcula con la fórmula:\n\n$$m = \\frac{d_2 - d_1}{t_2 - t_1}$$\n\nSustituimos las coordenadas:\n\n$$m = \\frac{340 - 160}{5 - 2} = \\frac{180}{3} = 60$$\n\nLa pendiente de la recta es $60$ (es decir, $60$ km/h).",
+  "hint": "Calcula el cociente entre el cambio en la coordenada vertical y el cambio en la coordenada horizontal usando ambos puntos.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "36",
+      "60",
+      "68",
+      "80"
+    ]
+  }
+}

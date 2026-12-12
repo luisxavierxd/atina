@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0021",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Si $f(x) = 3x + 5$, ¿cuál es el valor de $f(4)$?",
+  "answer": "17",
+  "accept": [],
+  "solution": "Para evaluar $f(4)$, sustituimos $x = 4$ en la regla de la función:\n\n$$f(4) = 3(4) + 5 = 12 + 5 = 17$$\n\nPor lo tanto, el valor de $f(4)$ es $17$.",
+  "hint": "Sustituye $x$ por $4$ en la expresión $3x + 5$ y realiza primero la multiplicación.",
+  "check": {
+    "answer": "17"
+  }
+}

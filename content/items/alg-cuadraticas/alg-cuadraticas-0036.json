@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Para un huerto comunitario en Oaxaca, se cerca un terreno rectangular cuyo ancho mide $4$ metros menos que su largo. Si el área del terreno es de $45$ metros cuadrados, ¿cuántos metros mide el largo?",
+  "options": [
+    "$5$",
+    "$7$",
+    "$9$",
+    "$13$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde al ancho del terreno ($9 - 4 = 5$), no al largo; también se obtiene al invertir los signos al factorizar como $(x + 9)(x - 5) = 0$.",
+    "Proviene de plantear $x^2 - 4 = 45$ omitiendo la $x$ en el término lineal, lo que lleva a $x^2 = 49$ y $x = 7$.",
+    "Correcta: al plantear $x(x - 4) = 45$ se obtiene $(x - 9)(x + 5) = 0$, y como la longitud es positiva, el largo mide $9$ metros.",
+    "Resulta de pensar que $9$ es el ancho y sumarle $4$ metros ($9 + 4 = 13$)."
+  ],
+  "solution": "Sea $x$ la medida del largo en metros. Entonces el ancho mide $x - 4$ metros.\n\nComo el área es el producto del largo por el ancho:\n\n$$x(x - 4) = 45$$\n$$x^2 - 4x - 45 = 0$$\n\nFactorizamos buscando dos números que multiplicados den $-45$ y sumados den $-4$:\n\n$$(x - 9)(x + 5) = 0$$\n\nLas soluciones son $x = 9$ y $x = -5$. Como una longitud debe ser positiva, el largo mide $9$ metros (y el ancho $5$ metros, con $9 \\times 5 = 45$).",
+  "hint": "Llama $x$ al largo, expresa el ancho como $x - 4$ y escribe la ecuación del área.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "13"
+    ]
+  }
+}

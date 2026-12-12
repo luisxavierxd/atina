@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0004",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Una recta pasa por los puntos $A(2, 9)$ y $B(6, 1)$. ¿Cuál es la pendiente de esta recta?",
+  "options": [
+    "$-2$",
+    "$-\\frac{1}{2}$",
+    "$\\frac{1}{2}$",
+    "$2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: aplicando la fórmula de la pendiente se obtiene $m = \\frac{1 - 9}{6 - 2} = \\frac{-8}{4} = -2$.",
+    "Este error proviene de invertir el numerador y el denominador en la fórmula de la pendiente, calculando $\\frac{6 - 2}{1 - 9} = -\\frac{1}{2}$.",
+    "Este resultado combina dos errores: invertir la fórmula de la pendiente y restar las coordenadas en distinto orden ($\\frac{6 - 2}{9 - 1} = \\frac{1}{2}$).",
+    "Este error ocurre al restar las coordenadas en orden inconsistente, calculando $\\frac{9 - 1}{6 - 2} = \\frac{8}{4} = 2$."
+  ],
+  "solution": "La pendiente de la recta que pasa por $(x_1, y_1)$ y $(x_2, y_2)$ es:\n\n$m = \\frac{y_2 - y_1}{x_2 - x_1}$\n\nCon $A(2, 9)$ y $B(6, 1)$:\n\n$m = \\frac{1 - 9}{6 - 2} = \\frac{-8}{4} = -2$.",
+  "hint": "Divide el cambio en $y$ entre el cambio en $x$, manteniendo el mismo orden de los puntos en el numerador y en el denominador.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-2",
+      "Rational(-1,2)",
+      "Rational(1,2)",
+      "2"
+    ]
+  }
+}

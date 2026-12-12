@@ -18,6 +18,8 @@ export interface Content {
   passages: Record<string, Passage>;
   segments: Record<string, Segment>;
   errors: string[];
+  /** Errores de render (KaTeX) por reactivo: bloquean si está publicado; si está en revisión, se excluye. */
+  renderErrors: Map<string, string[]>;
 }
 
 const readJson = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
@@ -128,6 +130,7 @@ export function loadContent(root: string): Content {
     }
 
   const items: Item[] = [];
+  const renderErrors = new Map<string, string[]>();
   const seen = new Set<string>();
   const idir = join(dir, 'items');
   if (existsSync(idir))
@@ -153,9 +156,13 @@ export function loadContent(root: string): Content {
           for (const q of it.questions) if (q.evidenceFor && !qids.has(q.evidenceFor)) errors.push(`${where}: ${q.qid}.evidenceFor apunta a ${q.evidenceFor} inexistente`);
           if (it.type === 'segment-set') for (const q of it.questions) if (!q.operation) errors.push(`${where}: ${q.qid} sin operación de redacción`);
         }
-        if (it.status !== 'draft') for (const e of texts(it).flatMap(katexErrors)) errors.push(`${where}: ${e}`);
+        if (it.status !== 'draft') {
+          const errs = texts(it).flatMap(katexErrors);
+          if (errs.length && it.status === 'published') errors.push(...errs.map((e) => `${where}: ${e}`));
+          else if (errs.length) renderErrors.set(it.id, errs);
+        }
         items.push(it);
       }
     }
-  return { skills, exams, items, passages, segments, errors };
+  return { skills, exams, items, passages, segments, errors, renderErrors };
 }

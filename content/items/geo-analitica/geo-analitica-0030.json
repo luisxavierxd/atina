@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0030",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En el plano cartesiano, los puntos $A(1, 6)$, $B(4, 5)$ y $C(k, 11)$ son los vértices de un triángulo rectángulo con el ángulo recto en $B$. ¿Cuál es la distancia entre los puntos $A$ y $C$?",
+  "options": [
+    "$\\sqrt{26}$",
+    "$\\sqrt{34}$",
+    "$2\\sqrt{10}$",
+    "$5\\sqrt{2}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Resulta de invertir la pendiente de $AB$ sin cambiarle el signo ($m_{BC} = -3$), lo que da $k = 2$ y una distancia errónea $\\sqrt{(2 - 1)^2 + (11 - 6)^2} = \\sqrt{26}$.",
+    "Se obtiene al suponer que el cateto $BC$ es vertical ($k = 4$), calculando $\\sqrt{(4 - 1)^2 + (11 - 6)^2} = \\sqrt{34}$.",
+    "Corresponde a la longitud del cateto $BC$ ($\\sqrt{(6 - 4)^2 + (11 - 5)^2} = \\sqrt{40} = 2\\sqrt{10}$) en lugar de la distancia entre $A$ y $C$.",
+    "Correcta. De $m_{AB} = -\\frac{1}{3}$ se deduce $m_{BC} = 3$, por lo que $\\frac{11 - 5}{k - 4} = 3$ da $k = 6$; así, $AC = \\sqrt{(6 - 1)^2 + (11 - 6)^2} = \\sqrt{50} = 5\\sqrt{2}$."
+  ],
+  "solution": "1. Calculamos la pendiente del lado $AB$:\n   $m_{AB} = \\frac{5 - 6}{4 - 1} = -\\frac{1}{3}$\n\n2. Como el ángulo recto está en $B$, los segmentos $AB$ y $BC$ son perpendiculares, por lo que:\n   $m_{BC} = 3$\n\n3. Usamos $B(4, 5)$ y $C(k, 11)$ para encontrar $k$:\n   $\\frac{11 - 5}{k - 4} = 3 \\Rightarrow \\frac{6}{k - 4} = 3 \\Rightarrow k - 4 = 2 \\Rightarrow k = 6$\n\n4. Calculamos la distancia entre $A(1, 6)$ y $C(6, 11)$:\n   $d(A, C) = \\sqrt{(6 - 1)^2 + (11 - 6)^2} = \\sqrt{5^2 + 5^2} = \\sqrt{50} = 5\\sqrt{2}$.",
+  "hint": "El ángulo recto en $B$ indica que los lados $AB$ y $BC$ son perpendiculares. Usa sus pendientes para hallar $k$ antes de calcular la distancia $AC$.",
+  "check": {
+    "answer": "5*sqrt(2)",
+    "options": [
+      "sqrt(26)",
+      "sqrt(34)",
+      "2*sqrt(10)",
+      "5*sqrt(2)"
+    ]
+  }
+}

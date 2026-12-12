@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0021",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "En un triángulo, dos de sus ángulos interiores miden $45^\\circ$ y $65^\\circ$. ¿Cuántos grados mide el tercer ángulo interior?",
+  "answer": "70",
+  "accept": [],
+  "solution": "La suma de los ángulos interiores de cualquier triángulo es $180^\\circ$.\n\n1. Sumamos los dos ángulos conocidos:\n$$45^\\circ + 65^\\circ = 110^\\circ$$\n2. Restamos este resultado a $180^\\circ$:\n$$180^\\circ - 110^\\circ = 70^\\circ$$\n\nPor lo tanto, el tercer ángulo mide $70^\\circ$.",
+  "hint": "Recuerda cuánto suman siempre los tres ángulos interiores de un triángulo y resta los dos valores dados.",
+  "check": {
+    "answer": "70"
+  }
+}

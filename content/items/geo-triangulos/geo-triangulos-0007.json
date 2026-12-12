@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una secante. Dos ángulos colaterales internos (ubicados del mismo lado de la secante y entre las paralelas) miden $(3x + 10)^\\circ$ y $(5x - 30)^\\circ$. ¿Cuánto mide el mayor de estos dos ángulos?",
+  "options": [
+    "$25^\\circ$",
+    "$70^\\circ$",
+    "$85^\\circ$",
+    "$95^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Corresponde únicamente al valor de $x = 25$, sin sustituirlo en las expresiones para hallar los ángulos.",
+    "Resulta de igualar ambas expresiones ($3x + 10 = 5x - 30 \\implies x = 20$) en lugar de sumarlas a $180^\\circ$, obteniendo $3(20) + 10 = 70^\\circ$.",
+    "Se obtiene al calcular correctamente el ángulo menor ($3(25) + 10 = 85^\\circ$) en lugar del ángulo mayor.",
+    "Correcta: los ángulos colaterales internos suman $180^\\circ$, lo que da $x = 25$; al sustituir se obtienen $85^\\circ$ y $95^\\circ$, siendo $95^\\circ$ el mayor."
+  ],
+  "solution": "Los ángulos colaterales internos entre rectas paralelas son suplementarios, es decir, suman $180^\\circ$.\n\n1. Planteamos la ecuación:\n$$(3x + 10) + (5x - 30) = 180$$\n$$8x - 20 = 180$$\n$$8x = 200 \\implies x = 25$$\n2. Sustituimos $x = 25$ en cada expresión:\n- Primer ángulo: $3(25) + 10 = 75 + 10 = 85^\\circ$\n- Segundo ángulo: $5(25) - 30 = 125 - 30 = 95^\\circ$\n\nEl mayor de los dos ángulos mide $95^\\circ$.",
+  "hint": "Recuerda que los ángulos colaterales internos entre paralelas son suplementarios (suman $180^\\circ$), y verifica cuál de los dos ángulos es el mayor después de hallar $x$.",
+  "check": {
+    "answer": "95",
+    "options": [
+      "25",
+      "70",
+      "85",
+      "95"
+    ]
+  }
+}

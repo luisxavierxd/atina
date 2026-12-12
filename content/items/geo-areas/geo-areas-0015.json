@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0015",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Un terreno con forma de trapecio tiene una base menor de $14$ m, una altura de $10$ m y una base mayor que mide $8$ m más que la base menor. ¿Cuál es el área del terreno, en $\\text{m}^2$?",
+  "options": [
+    "$110$",
+    "$180$",
+    "$220$",
+    "$360$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Resulta de tomar $8$ m como la medida de la base mayor en lugar de sumarlo a $14$ m ($\\frac{(14 + 8) \\times 10}{2} = 110$).",
+    "Correcto. La base mayor mide $14 + 8 = 22$ m y el área del trapecio es $A = \\frac{(14 + 22) \\times 10}{2} = \\frac{36 \\times 10}{2} = 180\\text{ m}^2$.",
+    "Incorrecto. Resulta de hallar la base mayor ($22$ m) y multiplicarla por la altura ($22 \\times 10 = 220$), como si el terreno fuera un rectángulo.",
+    "Incorrecto. Resulta de sumar correctamente ambas bases y multiplicar por la altura ($(14 + 22) \\times 10 = 360$), pero olvidar dividir entre $2$."
+  ],
+  "solution": "1. Determinamos la longitud de la base mayor:\n$$B = 14 + 8 = 22\\text{ m}$$\n\n2. Aplicamos la fórmula del área de un trapecio:\n$$A = \\frac{(B + b) \\cdot h}{2} = \\frac{(22 + 14) \\times 10}{2} = \\frac{36 \\times 10}{2} = 180$$\n\nEl área del terreno es $180\\text{ m}^2$.",
+  "hint": "Calcula primero cuánto mide la base mayor y luego promedia las dos bases antes de multiplicar por la altura.",
+  "check": {
+    "answer": "180",
+    "options": [
+      "110",
+      "180",
+      "220",
+      "360"
+    ]
+  }
+}

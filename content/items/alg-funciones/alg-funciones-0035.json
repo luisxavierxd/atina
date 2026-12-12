@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Para qué valor real de $x$ NO está definida la función $f(x) = \\frac{x - 8}{3x - 4}$?",
+  "options": [
+    "$-\\frac{4}{3}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{3}$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de cometer un error de signo al despejar $3x - 4 = 0$ y escribir $3x = -4$.",
+    "Incorrecta: proviene de invertir el numerador y el denominador al despejar $x$ en $3x = 4$.",
+    "Correcta: una función racional no está definida cuando su denominador es cero; de $3x - 4 = 0$ se obtiene $x = \\frac{4}{3}$.",
+    "Incorrecta: corresponde a igualar a cero el numerador $x - 8 = 0$, valor en el cual la función sí está definida y vale $0$."
+  ],
+  "solution": "Una función racional deja de estar definida únicamente cuando su denominador es igual a cero. Planteamos la ecuación:\n\n$$3x - 4 = 0$$\n\nSumamos $4$ en ambos lados:\n\n$$3x = 4$$\n\nDividimos entre $3$:\n\n$$x = \\frac{4}{3}$$\n\nPor lo tanto, la función no está definida en $x = \\frac{4}{3}$.",
+  "hint": "Identifica qué parte de la fracción no puede valer cero e iguálala a $0$ para despejar $x$.",
+  "check": {
+    "answer": "Rational(4,3)",
+    "options": [
+      "Rational(-4,3)",
+      "Rational(3,4)",
+      "Rational(4,3)",
+      "8"
+    ]
+  }
+}

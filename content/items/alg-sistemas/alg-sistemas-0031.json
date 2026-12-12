@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0031",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "Dado el siguiente sistema de ecuaciones:\n$$y = 3$$\n$$x + 2y = 10$$\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$7$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de obtener $x = 4$ y dividir entre $2$ innecesariamente, como si el coeficiente de $x$ fuera $2$.",
+    "Correcta. Al sustituir $y = 3$ en la segunda ecuación se obtiene $x + 2(3) = 10$, es decir, $x + 6 = 10$, de donde $x = 4$.",
+    "Incorrecta. Surge de sustituir $y = 3$ olvidando multiplicarlo por $2$, lo que lleva a $x + 3 = 10$ y $x = 7$.",
+    "Incorrecta. Se obtiene al sumar $6$ en lugar de restarlo al despejar $x$ en $x + 6 = 10$ ($10 + 6 = 16$)."
+  ],
+  "solution": "Sustituimos $y = 3$ en la segunda ecuación:\n\n$$x + 2(3) = 10$$\n$$x + 6 = 10$$\n$$x = 10 - 6 = 4$$\n\nComprobación: $4 + 2(3) = 4 + 6 = 10$. El valor de $x$ es **$4$**.",
+  "hint": "Reemplaza la letra $y$ por $3$ en la segunda ecuación y despeja $x$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "2",
+      "4",
+      "7",
+      "16"
+    ]
+  }
+}

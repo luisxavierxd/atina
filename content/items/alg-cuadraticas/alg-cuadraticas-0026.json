@@ -1,0 +1,30 @@
+{
+  "id": "alg-cuadraticas-0026",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-12-eti2"
+  },
+  "stem": "¿Cuál es el valor de la solución positiva de la ecuación $2x^2 + 5x - 12 = 0$?",
+  "answer": "3/2",
+  "accept": [
+    "1.5",
+    "6/4",
+    "9/6",
+    "12/8"
+  ],
+  "solution": "Aplicamos la fórmula general con $a = 2$, $b = 5$ y $c = -12$:\n\n$$x = \\frac{-5 \\pm \\sqrt{5^2 - 4(2)(-12)}}{2(2)} = \\frac{-5 \\pm \\sqrt{25 + 96}}{4} = \\frac{-5 \\pm \\sqrt{121}}{4} = \\frac{-5 \\pm 11}{4}$$\n\nObtenemos las dos soluciones:\n\n$$x_1 = \\frac{-5 + 11}{4} = \\frac{6}{4} = \\frac{3}{2}, \\quad x_2 = \\frac{-5 - 11}{4} = \\frac{-16}{4} = -4$$\n\nLa solución positiva es $\\frac{3}{2}$ (o $1.5$).",
+  "hint": "Aplica la fórmula general o factoriza el trinomio como $(2x + p)(x + q) = 0$.",
+  "check": {
+    "answer": "Rational(3,2)"
+  }
+}
