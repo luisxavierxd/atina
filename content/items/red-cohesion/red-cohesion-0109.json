@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «Ayer, cada uno de los participantes ___ su gafete en la entrada».",
+  "options": [
+    "recibieron",
+    "recibió",
+    "recibimos",
+    "recibiste"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Cada uno» es singular, aunque el complemento esté en plural.",
+    "Correcta. El núcleo del sujeto es «cada uno» (singular).",
+    "La primera persona del plural no concuerda con un sujeto de tercera persona.",
+    "La segunda persona no concuerda con el sujeto."
+  ],
+  "solution": "Con «cada uno de + sustantivo plural» el verbo va en singular porque «uno» es el núcleo del sujeto.",
+  "hint": "Busca el núcleo del sujeto, no el último sustantivo."
+}

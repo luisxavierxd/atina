@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0146",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "¿Cuál oración evita el pleonasmo?",
+  "options": [
+    "Subió arriba para revisar el techo.",
+    "Salió afuera para tomar aire.",
+    "Subió a revisar el techo.",
+    "Volvió a repetir la lección otra vez."
+  ],
+  "answer": 2,
+  "explanations": [
+    "«Subir arriba» es redundante.",
+    "«Salir afuera» es redundante.",
+    "Correcta. No repite información.",
+    "«Volver a repetir» y «otra vez» repiten la misma idea."
+  ],
+  "solution": "Se evita repetir en el complemento lo que el verbo ya expresa.",
+  "hint": "Hay verbos que ya incluyen la dirección."
+}

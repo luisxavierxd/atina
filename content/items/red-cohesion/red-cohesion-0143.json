@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «Entre el niño y su madre ___ una gran complicidad».",
+  "options": [
+    "existen",
+    "existe",
+    "existían",
+    "existieron"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Plural; el sujeto («una gran complicidad») es singular.",
+    "Correcta. Concuerda con el sujeto singular pospuesto.",
+    "Plural y en pasado imperfecto.",
+    "Plural y en pretérito."
+  ],
+  "solution": "El sujeto es «una gran complicidad»; «entre el niño y su madre» es un complemento.",
+  "hint": "Busca el sujeto aunque vaya al final."
+}

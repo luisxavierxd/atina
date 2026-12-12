@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «Esta invitación es para ___, no para mi hermano».",
+  "options": [
+    "mi",
+    "mí",
+    "me",
+    "yo"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Mi» sin tilde es el posesivo; aquí hace falta el pronombre tónico.",
+    "Correcta. Tras preposición se usa el pronombre personal «mí», con tilde diacrítica.",
+    "«Me» es pronombre átono y no va después de preposición.",
+    "Tras «para» no se usa «yo», sino «mí»."
+  ],
+  "solution": "El pronombre personal tónico de primera persona tras preposición es «mí» y se distingue con tilde del posesivo «mi».",
+  "hint": "Distingue el posesivo del pronombre."
+}

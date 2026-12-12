@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «Yo no ___ la respuesta a esa pregunta».",
+  "options": [
+    "se",
+    "sé",
+    "sè",
+    "sey"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Se» sin tilde es pronombre; aquí hace falta el verbo.",
+    "Correcta. «Sé» es primera persona de «saber» y lleva tilde diacrítica.",
+    "El acento grave no se usa en español.",
+    "«Sey» no es una forma válida."
+  ],
+  "solution": "«Sé» (del verbo saber o ser) se distingue con tilde del pronombre «se».",
+  "hint": "Se trata de una forma conjugada de «saber»."
+}

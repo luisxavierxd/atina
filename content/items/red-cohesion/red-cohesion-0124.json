@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «Son las ocho y ___ no llega el autobús».",
+  "options": [
+    "aun",
+    "aún",
+    "aúm",
+    "a un"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sin tilde significa «incluso» y no cabe aquí.",
+    "Correcta. «Aún» equivale a «todavía» y lleva tilde.",
+    "«Aúm» no existe.",
+    "«A un» es preposición más artículo."
+  ],
+  "solution": "«Aún» (todavía) lleva tilde; «aun» (incluso) no.",
+  "hint": "¿Podrías sustituirlo por «todavía»?"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0144",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Llámame, cuando llegues a casa.",
+    "Cuando llegues a casa, llámame.",
+    "Cuando, llegues a casa llámame.",
+    "Cuando llegues, a casa llámame."
+  ],
+  "answer": 1,
+  "explanations": [
+    "No se separa con coma una subordinada pospuesta de este tipo.",
+    "Correcta. La subordinada antepuesta se separa con coma.",
+    "La coma interrumpe la subordinada.",
+    "La coma parte la subordinada en dos."
+  ],
+  "solution": "La subordinada temporal antepuesta se separa con coma de la principal.",
+  "hint": "¿Qué oración va primero?"
+}

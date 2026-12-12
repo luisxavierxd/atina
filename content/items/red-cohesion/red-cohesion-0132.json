@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «Ella no fue a la fiesta y yo ___ no».",
+  "options": [
+    "tampoco",
+    "también",
+    "tan poco",
+    "tan bien"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. «Tampoco» añade una negación a otra negación previa.",
+    "«También» añade una afirmación.",
+    "«Tan poco» es cuantificador y no encaja.",
+    "«Tan bien» expresa modo."
+  ],
+  "solution": "«Tampoco» es el adverbio de negación que se suma a otra negación.",
+  "hint": "La oración anterior es negativa."
+}

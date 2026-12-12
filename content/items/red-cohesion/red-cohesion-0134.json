@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige el conector adecuado: «La fotosíntesis es un proceso autótrofo; ___, la planta produce su propio alimento».",
+  "options": [
+    "es decir",
+    "sin embargo",
+    "en cambio",
+    "aunque"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. «Es decir» introduce una aclaración de lo anterior.",
+    "«Sin embargo» marca una oposición que no existe.",
+    "«En cambio» contrasta dos ideas.",
+    "«Aunque» introduce una concesión."
+  ],
+  "solution": "«Es decir» introduce una reformulación o aclaración de lo dicho.",
+  "hint": "La segunda frase explica la primera."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «___ está tu mochila, junto a la puerta».",
+  "options": [
+    "Hay",
+    "Ahí",
+    "Ay",
+    "Ahy"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Hay» es forma del verbo haber y no indica lugar.",
+    "Correcta. «Ahí» es adverbio de lugar.",
+    "«Ay» es una interjección.",
+    "«Ahy» no existe."
+  ],
+  "solution": "«Ahí» indica lugar; «hay» es del verbo haber; «ay» es una interjección.",
+  "hint": "La palabra indica lugar."
+}

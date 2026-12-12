@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige el conector que completa el enunciado: «Marta domina el inglés; ___, habla con fluidez el francés».",
+  "options": [
+    "además",
+    "aunque",
+    "porque",
+    "sin embargo"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. «Además» suma una información a la anterior.",
+    "«Aunque» introduce una concesión y no cabe con este sentido tras punto y coma.",
+    "«Porque» marca causa y el segundo dato no explica el primero.",
+    "«Sin embargo» expresa oposición, pero aquí no hay contraste."
+  ],
+  "solution": "Cuando dos datos se suman en la misma dirección, se usa un conector aditivo como «además».",
+  "hint": "¿Las dos ideas se oponen o se suman?"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la palabra correcta: «El tribunal ___ al acusado por falta de pruebas».",
+  "options": [
+    "absorbió",
+    "absolvió",
+    "absorvió",
+    "abjuró"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Absorber» significa embeber o asimilar; no se aplica a juicios.",
+    "Correcta. «Absolver» es declarar libre de culpa.",
+    "«Absorvió» es una forma mal escrita.",
+    "«Abjurar» es renunciar solemnemente a una creencia."
+  ],
+  "solution": "«Absolver» (declarar libre de cargo) no debe confundirse con «absorber» (empapar, asimilar).",
+  "hint": "Piensa en el veredicto del juez."
+}

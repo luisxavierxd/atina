@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0145",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «Te presto el libro con tal de que lo ___ pronto».",
+  "options": [
+    "devuelves",
+    "devuelvas",
+    "devolviste",
+    "devolverás"
+  ],
+  "answer": 1,
+  "explanations": [
+    "El indicativo no va tras «con tal de que».",
+    "Correcta. La locución condicional exige subjuntivo.",
+    "El pretérito no encaja con la condición.",
+    "El futuro de indicativo no se usa tras esta locución."
+  ],
+  "solution": "«Con tal de que» introduce una condición y exige subjuntivo.",
+  "hint": "Es una condición."
+}

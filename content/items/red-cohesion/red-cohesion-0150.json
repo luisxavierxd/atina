@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0150",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Mi hermano estudia medicina; mi hermana derecho.",
+    "Mi hermano estudia medicina: mi hermana, derecho.",
+    "Mi hermano estudia medicina; mi hermana, derecho.",
+    "Mi hermano, estudia medicina; mi hermana derecho."
+  ],
+  "answer": 2,
+  "explanations": [
+    "Falta la coma que sustituye al verbo elidido.",
+    "Los dos puntos no corresponden: no hay explicación ni enumeración.",
+    "Correcta. Punto y coma entre las oraciones y coma por elipsis verbal.",
+    "La coma tras el sujeto lo separa del verbo."
+  ],
+  "solution": "Se escribe coma en lugar del verbo omitido en el segundo miembro.",
+  "hint": "En el segundo miembro falta un verbo."
+}

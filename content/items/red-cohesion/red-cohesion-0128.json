@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «Se trata ___ un asunto muy delicado».",
+  "options": [
+    "de que",
+    "que",
+    "en",
+    "de"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Con un sustantivo no se emplea «de que».",
+    "«Que» sobra y deja la preposición sin escribir.",
+    "«Tratarse» no rige «en».",
+    "Correcta. «Tratarse de» + sustantivo."
+  ],
+  "solution": "El verbo pronominal «tratarse» rige la preposición «de»; ante sustantivo se escribe «de» sin «que».",
+  "hint": "¿Qué preposición pide «tratarse»?"
+}

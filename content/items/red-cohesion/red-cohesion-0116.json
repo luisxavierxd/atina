@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "El río Lerma el más largo del centro del país, nace en el Estado de México.",
+    "El río Lerma, el más largo del centro del país nace en el Estado de México.",
+    "El río Lerma, el más largo del centro del país, nace en el Estado de México.",
+    "El río, Lerma el más largo del centro del país, nace en el Estado de México."
+  ],
+  "answer": 2,
+  "explanations": [
+    "Falta la primera coma que abre la aposición.",
+    "Falta la coma que cierra la aposición.",
+    "Correcta. La aposición explicativa va entre comas.",
+    "La primera coma rompe el nombre propio y deja la aposición sin abrir."
+  ],
+  "solution": "Las aposiciones y las explicaciones intercaladas se escriben entre comas.",
+  "hint": "Identifica el inciso explicativo."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige el conector adecuado: «___, abre la aplicación; luego, escribe tu usuario y tu contraseña».",
+  "options": [
+    "Primero",
+    "Finalmente",
+    "En conclusión",
+    "Por último"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Inicia la serie, y «luego» sigue el orden.",
+    "«Finalmente» cierra una serie, pero aquí aún hay pasos por venir.",
+    "«En conclusión» introduce el cierre de un argumento, no un paso inicial.",
+    "«Por último» marca el paso final, no el primero."
+  ],
+  "solution": "Los marcadores de orden abren con «primero», continúan con «luego» o «después» y cierran con «por último».",
+  "hint": "Observa que a continuación aparece «luego»."
+}

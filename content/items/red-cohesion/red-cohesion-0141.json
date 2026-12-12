@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «Lo ___ lo resolveremos mañana; ahora terminemos esto».",
+  "options": [
+    "de más",
+    "demás",
+    "de mas",
+    "demas"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«De más» significa «en exceso» y no equivale a «restante».",
+    "Correcta. «Lo demás» es lo restante.",
+    "«De mas» mezcla preposición con conjunción.",
+    "Falta la tilde en «demás»."
+  ],
+  "solution": "«Demás» (restante) se escribe en una palabra y con tilde; «de más» significa «en exceso».",
+  "hint": "Equivale a «lo restante»."
+}

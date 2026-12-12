@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «___ los resultados del diagnóstico, se modificó el plan de estudios».",
+  "options": [
+    "En base a",
+    "Con base en",
+    "A base en",
+    "Con base a"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«En base a» se considera calco poco recomendable.",
+    "Correcta. «Con base en» es la locución preferida.",
+    "«A base en» no existe.",
+    "Régimen preposicional incorrecto."
+  ],
+  "solution": "La locución recomendada por la RAE es «con base en» (también «sobre la base de»).",
+  "hint": "Es una locución fija."
+}

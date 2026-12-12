@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «El candidato respondió con seguridad ___ no tenía experiencia».",
+  "options": [
+    "a pesar que",
+    "a pesar de que",
+    "a pesar de",
+    "pesar de que"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Omite la preposición «de», lo que constituye queísmo.",
+    "Correcta. La locución completa es «a pesar de que» ante verbo conjugado.",
+    "«A pesar de» se usa con sustantivo o infinitivo, no con verbo conjugado.",
+    "Falta la preposición inicial «a»."
+  ],
+  "solution": "«A pesar de que» introduce una oración con verbo conjugado; «a pesar de» se usa con sustantivos o infinitivos.",
+  "hint": "Después del hueco hay un verbo conjugado."
+}

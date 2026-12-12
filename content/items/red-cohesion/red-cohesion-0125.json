@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "¿Qué opción está correctamente puntuada?",
+  "options": [
+    "Niños no corran, en el pasillo.",
+    "Niños, no corran en el pasillo.",
+    "Niños no, corran en el pasillo.",
+    "Niños; no corran, en el pasillo."
+  ],
+  "answer": 1,
+  "explanations": [
+    "Falta la coma tras el vocativo y sobra la que separa el complemento.",
+    "Correcta. El vocativo se separa con coma del resto de la oración.",
+    "La coma rompe la orden «no corran» y deja el vocativo sin aislar.",
+    "El punto y coma es inapropiado y la coma final separa el complemento."
+  ],
+  "solution": "El vocativo se aísla del resto de la oración con coma.",
+  "hint": "¿A quién se dirige el hablante?"
+}

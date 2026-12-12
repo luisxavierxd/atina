@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la opción correcta: «Es probable ___ llueva durante la tarde».",
+  "options": [
+    "de que",
+    "que",
+    "en que",
+    "a que"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Es probable de que» es dequeísmo.",
+    "Correcta. El adjetivo introduce una subordinada sustantiva sin preposición.",
+    "«En que» no es régimen de «probable».",
+    "«A que» tampoco lo es."
+  ],
+  "solution": "El adjetivo «probable» introduce su sujeto oracional con «que», sin preposición.",
+  "hint": "Sustituye la subordinada por «eso» y mira si hace falta preposición."
+}

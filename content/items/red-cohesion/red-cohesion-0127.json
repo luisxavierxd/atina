@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la forma correcta: «___ tres años que no veo a mis primos».",
+  "options": [
+    "Hacen",
+    "Hace",
+    "Hizo",
+    "Hicieron"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Hacer» en expresiones temporales es impersonal y no se pluraliza.",
+    "Correcta. Tercera persona del singular e impersonal.",
+    "El pretérito no encaja con «no veo» en presente.",
+    "El plural es incorrecto en uso impersonal."
+  ],
+  "solution": "El verbo «hacer» en expresiones de tiempo es impersonal y va en tercera persona del singular.",
+  "hint": "Es una expresión de tiempo transcurrido."
+}

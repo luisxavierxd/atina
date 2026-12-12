@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0149",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Elige la palabra correcta: «El reglamento ___ el uso de plaguicidas altamente tóxicos».",
+  "options": [
+    "prescribe",
+    "proscribe",
+    "suscribe",
+    "inscribe"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Prescribir» es ordenar o recetar.",
+    "Correcta. «Proscribir» es prohibir.",
+    "«Suscribir» es firmar.",
+    "«Inscribir» es anotar o registrar."
+  ],
+  "solution": "«Proscribir» (prohibir) y «prescribir» (ordenar) son parónimos.",
+  "hint": "El sentido es de prohibición."
+}

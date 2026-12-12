@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-6bgk-cc"
+  },
+  "stem": "Ordena los enunciados para formar un párrafo coherente.\n1. A su vez, el frijol fija nitrógeno en el suelo, nutriente que el maíz necesita para crecer.\n2. De esta manera, el sistema se sostiene sin depender de fertilizantes industriales.\n3. La milpa es un sistema agrícola mesoamericano en el que se siembran juntos maíz, frijol y calabaza.\n4. La calabaza, con sus hojas anchas, cubre la tierra y conserva la humedad.\n5. Cada planta aporta algo a las demás: el maíz sirve de tutor al frijol para que trepe.",
+  "options": [
+    "3-1-5-4-2",
+    "5-3-1-4-2",
+    "3-5-4-1-2",
+    "3-5-1-4-2"
+  ],
+  "answer": 3,
+  "explanations": [
+    "«A su vez» presupone la contribución del maíz que se describe en 5.",
+    "Falta presentar el tema: 3 debe abrir el párrafo.",
+    "«A su vez» pierde su referente si va después de la calabaza.",
+    "Correcta. Tema, aporte del maíz, aporte recíproco del frijol, de la calabaza y cierre."
+  ],
+  "solution": "Se presenta la milpa, se detalla la aportación de cada planta (con «a su vez» tras la del maíz) y se cierra con «de esta manera».",
+  "hint": "Identifica quién aporta primero y quién lo hace «a su vez»."
+}
