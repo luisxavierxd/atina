@@ -75,14 +75,21 @@ function locate(parts, fragment) {
 
 const lineRef = ({ from, to }) => (from === to ? `línea ${from}` : `líneas ${from}–${to}`);
 
-function resolveRefs(text, parts, problems) {
-  return text.replace(/\{\{L:([^}]+)\}\}/g, (_, frag) => {
+/**
+ * Cambia cada {{L:fragmento}} por su línea. Si el marcador se usa como referencia («en la
+ * {{L:…}}») queda «línea N»; si ocupa el lugar de la palabra evaluada («la expresión {{L:…}}
+ * significa»), se conserva el texto: «fragmento» (línea N). Comillas alrededor del marcador se absorben.
+ */
+export function resolveRefs(text, parts, problems) {
+  return text.replace(/([«“"]?)\{\{L:([^}]+)\}\}([»”"]?)/g, (_m, _open, frag, _close, offset, whole) => {
     const r = locate(parts, frag);
     if (!r) {
       problems.push(`referencia no encontrada: «${frag}»`);
       return '(línea ?)';
     }
-    return lineRef(r);
+    const before = whole.slice(Math.max(0, offset - 12), offset);
+    if (/\b(en la|en las|la|las)\s*$/i.test(before) && !_open) return lineRef(r);
+    return `«${frag.trim()}» (${lineRef(r)})`;
   });
 }
 

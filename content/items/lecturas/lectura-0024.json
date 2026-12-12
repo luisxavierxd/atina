@@ -9,11 +9,10 @@
     }
   ],
   "b": 0.38,
-  "status": "draft",
+  "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "batch": "2026-12-12-sue0-cc"
   },
   "passageId": "lectura-0024",
   "questions": [
@@ -52,7 +51,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "En el tercer párrafo, línea 18 significa en el contexto",
+      "stem": "En el tercer párrafo, «someterse» (línea 18) significa en el contexto",
       "options": [
         "ceder y aceptar la nueva hora",
         "esconderse para evitar el cambio",
@@ -148,9 +147,5 @@
       "solution": "Resta los dos años que da el texto.",
       "hint": "Localiza las fechas de la línea férrea y de la ley."
     }
-  ],
-  "flags": [
-    "llm: q2: ambiguo según el revisor",
-    "llm: q2: nota: Falta la palabra o expresión entrecomillada («someterse») en el enunciado: dice «línea 18 significa en el contexto» sin indicar qué palabra de la línea se evalúa."
   ]
 }

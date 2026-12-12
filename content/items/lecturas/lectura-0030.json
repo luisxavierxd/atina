@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q2: nota: El enunciado está incompleto o truncado: dice «al decir que el tiempo de traslado líneas 13–14?» y omite la cita textual o la frase específica («se vuelve gratuito para quienes diseñan la ciudad y carísimo para quienes la habitan») así como la preposición «en las»."
+    "batch": "2026-12-12-jg4n-cc"
   },
   "passageId": "lectura-0030",
   "questions": [
@@ -53,7 +51,7 @@
         }
       ],
       "b": 0.6,
-      "stem": "¿Qué sugiere el autor al decir que el tiempo de traslado líneas 13–14?",
+      "stem": "¿Qué sugiere el autor al decir que el tiempo de traslado «se vuelve gratuito para quienes diseñan la ciudad» (líneas 13–14)?",
       "options": [
         "Que los planificadores no pagan nada por los pasajes.",
         "Que quienes planifican no incluyen ese tiempo en sus cálculos de costos y por eso no pesa en sus decisiones.",
@@ -132,7 +130,7 @@
         }
       ],
       "b": 0.2,
-      "stem": "En línea 26, la palabra “abanico” se refiere a",
+      "stem": "En «con un abanico tan estrecho» (línea 26), la palabra “abanico” se refiere a",
       "options": [
         "un objeto para dar aire",
         "una gama de opciones",

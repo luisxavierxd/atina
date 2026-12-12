@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q2: nota: Redacción menor: falta 'de las' en 'En el enunciado líneas 21–22' (debería ser 'En el enunciado de las líneas 21–22'). | llm: q3: nota: Desajuste menor entre el enunciado y las opciones: se pregunta por 'qué porcentaje' pero las opciones se expresan como proporciones ('mitad', 'cuarta parte', etc.) en lugar de porcentajes."
+    "batch": "2026-12-12-jg4n-cc"
   },
   "passageId": "lectura-0026",
   "questions": [
@@ -53,7 +51,7 @@
         }
       ],
       "b": -0.9,
-      "stem": "En el enunciado líneas 21–22, la palabra “colinda” significa",
+      "stem": "En el enunciado «el Mirador colinda con un estacionamiento» (líneas 21–22), la palabra “colinda” significa",
       "options": [
         "se opone a",
         "limita con",

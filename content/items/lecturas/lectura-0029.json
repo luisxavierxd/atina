@@ -12,8 +12,7 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "batch": "2026-12-12-jg4n-cc"
   },
   "passageId": "lectura-0029",
   "questions": [
@@ -52,7 +51,7 @@
         }
       ],
       "b": -0.2,
-      "stem": "En línea 18, la expresión “con holgura” significa",
+      "stem": "En «la cumplen con holgura» (línea 18), la expresión “con holgura” significa",
       "options": [
         "con dificultad",
         "con amplio margen",

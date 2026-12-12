@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q2: nota: En el enunciado falta citar la expresión específica («se marchita») de la línea 23."
+    "batch": "2026-12-12-sue0-cc"
   },
   "passageId": "lectura-0021",
   "questions": [
@@ -53,7 +51,7 @@
         }
       ],
       "b": 0.2,
-      "stem": "En el contexto del quinto párrafo, línea 23 significa que la sobremesa",
+      "stem": "En el contexto del quinto párrafo, «se marchita» (línea 23) significa que la sobremesa",
       "options": [
         "se vuelve más breve de lo planeado",
         "pierde su vitalidad y su naturalidad",

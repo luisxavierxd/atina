@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q2: nota: En el enunciado falta la preposición y el artículo: «En la oración línea 24» debe ser «En la oración de la línea 24»."
+    "batch": "2026-12-12-jg4n-cc"
   },
   "passageId": "lectura-0032",
   "questions": [
@@ -27,7 +25,7 @@
         }
       ],
       "b": -0.6,
-      "stem": "¿Qué efecto tiene la comparación en líneas 11–12?",
+      "stem": "¿Qué efecto tiene la comparación en «Pasó la mano por el proyector como quien saluda a un caballo viejo» (líneas 11–12)?",
       "options": [
         "Muestra que Don Efrén trata al proyector con familiaridad y cariño, como a un compañero que envejeció con él.",
         "Indica que el proyector es un aparato peligroso que debe manejarse con cautela.",
@@ -53,7 +51,7 @@
         }
       ],
       "b": -0.9,
-      "stem": "En la oración línea 24, la expresión «no se alteró» significa que",
+      "stem": "En la oración «Don Efrén no se alteró» (línea 24), la expresión «no se alteró» significa que",
       "options": [
         "no se enojó con el público.",
         "no se inquietó ni perdió la calma.",

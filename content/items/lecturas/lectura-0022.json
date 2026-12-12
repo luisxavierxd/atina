@@ -9,11 +9,10 @@
     }
   ],
   "b": 0.38,
-  "status": "draft",
+  "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-sue0-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "batch": "2026-12-12-sue0-cc"
   },
   "passageId": "lectura-0022",
   "questions": [
@@ -52,7 +51,7 @@
         }
       ],
       "b": -0.4,
-      "stem": "En el cuarto párrafo, línea 20 el caudal significa que",
+      "stem": "En el cuarto párrafo, la expresión «se subestima el caudal» (línea 20) significa que el caudal",
       "options": [
         "se calcula como menor de lo que realmente es",
         "se mide con aparatos muy precisos",
@@ -148,9 +147,5 @@
       "solution": "En el último párrafo, ella reconoce una limitación geográfica del estudio.",
       "hint": "Lee dónde se muestra su cautela."
     }
-  ],
-  "flags": [
-    "llm: q2: ambiguo según el revisor",
-    "llm: q2: nota: Error en el enunciado: pregunta por el significado de «el caudal», pero la opción A define «se subestima». Falta el verbo «se subestima» (y comillas/puntuación adecuada, ej. «se subestima el caudal» o «se subestima»). Literalmente ninguna opción define «el caudal»."
   ]
 }

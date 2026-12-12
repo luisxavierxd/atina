@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q3: nota: Presenta marcadores de formato sin renderizar ({{...}}) en lugar de comillas o cursivas. | llm: q6: nota: Presenta marcadores de formato sin renderizar ({{...}}) en lugar de comillas o cursivas."
+    "batch": "2026-12-12-jg4n-cc"
   },
   "passageId": "lectura-0033",
   "questions": [
@@ -53,7 +51,7 @@
         }
       ],
       "b": 0,
-      "stem": "En línea 19, la palabra «desproporcionado» se refiere a un timbre",
+      "stem": "En «desproporcionado para una caja tan pequeña» (línea 19), la palabra «desproporcionado» se refiere a un timbre",
       "options": [
         "demasiado fuerte en relación con el tamaño de la caja.",
         "demasiado antiguo para funcionar bien.",

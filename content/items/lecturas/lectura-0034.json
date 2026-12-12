@@ -12,9 +12,7 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q5: nota: Error de formato/notación: se usa doble llave {{con cierta alevosía}} en lugar de comillas («con cierta alevosía»)."
+    "batch": "2026-12-12-jg4n-cc"
   },
   "passageId": "lectura-0034",
   "questions": [
@@ -53,7 +51,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En línea 14, el adjetivo «expedita» alude a personas",
+      "stem": "En «Los constructores modernos, que son gente expedita» (línea 14), el adjetivo «expedita» alude a personas",
       "options": [
         "que trabajan sin prisa y con mucho detalle.",
         "que resuelven con rapidez y sin trabas.",

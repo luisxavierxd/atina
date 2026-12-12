@@ -12,8 +12,7 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "batch": "2026-12-12-jg4n-cc"
   },
   "passageId": "lectura-0031",
   "questions": [
@@ -78,7 +77,7 @@
         }
       ],
       "b": -0.7,
-      "stem": "En línea 24, la palabra “recelo” significa",
+      "stem": "En «miraron el tianguis con recelo» (línea 24), la palabra “recelo” significa",
       "options": [
         "alegría",
         "desconfianza",
