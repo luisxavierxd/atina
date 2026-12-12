@@ -91,8 +91,11 @@ pasa los filtros, hace la revisión a ciegas si queda cuota de Claude y reconstr
 hay cuota, no hace nada. Para que avance solo, prográmala cada 5 horas (Windows):
 
 ```powershell
-schtasks /Create /TN "banco-admision" /SC HOURLY /MO 5 /TR "cmd /c cd /d E:\proyectos\examen && node pipeline\daily.mjs --commit >> .runs\daily.log 2>&1"
+schtasks /Create /TN "banco-admision" /SC HOURLY /MO 5 /TR "E:\proyectos\examen\scripts\daily.cmd"
 ```
+
+Ya está registrada en esta máquina. El registro queda en `.runs/daily.log`; para quitarla:
+`schtasks /Delete /TN "banco-admision" /F`.
 
 `node pipeline/plan.mjs` muestra el avance contra las metas. El generador recibe una muestra de los
 enunciados existentes para no repetirlos, y la verificación marca los casi duplicados.
