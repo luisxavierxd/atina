@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0039",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.33,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0039",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué enunciado debe eliminarse porque repite la idea de otro sin agregar información?",
+      "options": [
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Aporta un argumento distinto: el copiado.",
+        "Presenta la objeción principal a la tarea excesiva.",
+        "Repite la propuesta de (5) con otras palabras.",
+        "Expone la postura de los defensores; sin ella no hay debate."
+      ],
+      "solution": "El enunciado (6) no añade nada nuevo después de (5).",
+      "hint": "Busca la oración que dice lo mismo que otra.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál reescritura de (3) sustituye la enumeración por un término general?",
+      "options": [
+        "(3): Sin embargo, una cantidad excesiva de tareas deja poco tiempo para dormir.",
+        "(3): Sin embargo, una cantidad excesiva de tareas deja poco tiempo para el descanso y la vida personal.",
+        "(3): Sin embargo, una cantidad excesiva de tareas deja poco tiempo para dormir, convivir, practicar deporte, leer o salir a jugar.",
+        "(3): Sin embargo, una cantidad excesiva de tareas deja poco tiempo para todo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Reduce los casos a uno solo.",
+        "Resume dormir, convivir y practicar deporte en «descanso y vida personal».",
+        "Alarga la enumeración en lugar de generalizarla.",
+        "Generaliza en exceso y se vuelve inexacta."
+      ],
+      "solution": "Un término como «descanso y vida personal» abarca los tres casos sin exagerar.",
+      "hint": "Busca una expresión que cubra los ejemplos sin pasarse.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Cuál reescritura de (7) precisa mejor en qué consiste la retroalimentación?",
+      "options": [
+        "(7): Los maestros, por su parte, deberían revisar las tareas y, en clase, señalar los errores más comunes y explicar cómo corregirlos.",
+        "(7): Los maestros, por su parte, deberían revisar las tareas y entregarlas con calificación sin comentarios.",
+        "(7): Los maestros, por su parte, deberían revisar tareas importantes para que los estudiantes mejoren.",
+        "(7): Los maestros, por su parte, deberían dejar menos tarea para tener menos trabajo de revisión."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Concreta qué hace la retroalimentación sin cambiar la idea.",
+        "Contradice la idea de dar retroalimentación.",
+        "Sigue siendo general: no precisa en qué consiste.",
+        "Cambia el sentido y atribuye una causa que el texto no plantea."
+      ],
+      "solution": "Particularizar es sustituir «dar retroalimentación» por acciones específicas.",
+      "hint": "Distingue entre lo general y lo concreto.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué enunciado conviene agregar después de (2) para ejemplificar el beneficio de la tarea?",
+      "options": [
+        "Las tareas en casa son una invención reciente que muchos países ya han abandonado.",
+        "Los estudiantes que hacen tareas largas suelen sacar peores calificaciones.",
+        "Mi maestra de historia deja trabajos en equipo cada viernes.",
+        "Por ejemplo, resolver ejercicios de matemáticas en casa ayuda a notar qué temas todavía generan dudas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es una afirmación sin respaldo que contradice el tono del párrafo.",
+        "Argumento contrario que corresponde a (3), no a (2).",
+        "Anécdota personal que no desarrolla la idea.",
+        "Ejemplifica el repaso de lo aprendido mencionado en (2)."
+      ],
+      "solution": "El ejemplo concreto desarrolla la postura de los defensores.",
+      "hint": "La adición debe seguir la línea argumentativa de (2).",
+      "operation": "adición"
+    }
+  ]
+}

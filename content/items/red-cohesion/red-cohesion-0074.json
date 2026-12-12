@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0074",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Ordena los enunciados. 1. Por ello, propusieron nombrarlo en honor de la región. 2. Durante meses analizaron las muestras en el laboratorio. 3. Los investigadores del instituto recibieron fragmentos de roca traídos de la cordillera. 4. Los resultados revelaron un mineral desconocido.",
+  "options": [
+    "3-4-2-1",
+    "2-3-4-1",
+    "3-2-4-1",
+    "3-2-1-4"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Hay resultados antes del análisis.",
+    "Analizan muestras antes de recibirlas.",
+    "Orden: recepción, análisis, resultado, propuesta.",
+    "«Por ello» aparece antes de los resultados."
+  ],
+  "solution": "«Por ello» cierra la secuencia causal; los resultados siguen al análisis.",
+  "hint": "Los hechos siguen un proceso cronológico."
+}

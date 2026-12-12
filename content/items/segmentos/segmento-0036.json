@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0036",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0036",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.8,
+      "stem": "¿Qué enunciado debe eliminarse porque no forma parte de las instrucciones?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (8)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es un paso necesario: el drenaje evita que se pudran las raíces.",
+        "Indica la luz necesaria, un paso del procedimiento.",
+        "Cierra el instructivo con el resultado esperado.",
+        "Es una anécdota personal que no ayuda a armar el huerto."
+      ],
+      "solution": "El enunciado (7) cuenta una anécdota de la vecina y rompe la secuencia de pasos.",
+      "hint": "Identifica la oración que no es una instrucción.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál reescritura de (4) sustituye la lista de plantas por un término general?",
+      "options": [
+        "(4): Después siembra semillas de cilantro, rábano, lechuga, espinaca, acelga y zanahoria y cúbrelas con tierra.",
+        "(4): Después siembra las semillas de las hortalizas que elijas y cúbrelas con una capa delgada de tierra.",
+        "(4): Después siembra algo y cúbrelo con tierra.",
+        "(4): Después siembra semillas de cilantro y cúbrelas con una capa delgada de tierra."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Amplía la lista en lugar de generalizarla.",
+        "Reemplaza la lista por «hortalizas» y conserva el paso de cubrir las semillas.",
+        "Es demasiado vaga y pierde que se trata de semillas de hortalizas.",
+        "Reduce la lista a un solo ejemplo (particulariza)."
+      ],
+      "solution": "«Hortalizas» agrupa cilantro, rábano, lechuga y espinaca sin perder precisión.",
+      "hint": "Busca una palabra que abarque todas las plantas citadas.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Cuál es la mejor forma de integrar los enunciados (5) y (6)?",
+      "options": [
+        "(5) y (6): Coloca las macetas en un lugar donde les dé el sol varias horas y riega la tierra con regularidad, sin encharcarla, para que las raíces no se pudran.",
+        "(5) y (6): Coloca las macetas en un lugar donde les dé el sol varias horas, pero riega la tierra con regularidad, para que las raíces no se pudran.",
+        "(5) y (6): Coloca las macetas al sol porque riegas la tierra con regularidad.",
+        "(5) y (6): Coloca las macetas en un lugar con sol, riega la tierra con regularidad, sin encharcarla, para que las raíces no se pudran, es importante."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Une dos cuidados con «y» y conserva la finalidad del riego.",
+        "«Pero» sugiere oposición entre dos cuidados complementarios y omite «sin encharcarla».",
+        "Establece una causa falsa y cambia a segunda persona.",
+        "Encadena comas y añade una frase suelta."
+      ],
+      "solution": "La clave sintetiza ambos pasos con coordinación y mantiene la advertencia del riego.",
+      "hint": "Revisa el conector y que no se pierda ningún dato.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué enunciado conviene agregar después de (5) para completar el cuidado de la luz?",
+      "options": [
+        "Las macetas de plástico son más baratas que las de barro.",
+        "El sol sale por el oriente y se oculta por el poniente.",
+        "Si el sol es muy fuerte al mediodía, mueve las macetas a un lugar con sombra parcial.",
+        "En tiendas especializadas se venden muchas herramientas de jardinería."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Compara materiales y no completa la indicación de luz.",
+        "Dato obvio y ajeno al procedimiento.",
+        "Complementa la indicación sobre el sol con una precaución útil.",
+        "Introduce un asunto comercial ajeno."
+      ],
+      "solution": "Es información nueva, pertinente y en forma de instrucción.",
+      "hint": "La adición debe seguir el mismo registro instructivo.",
+      "operation": "adición"
+    }
+  ]
+}

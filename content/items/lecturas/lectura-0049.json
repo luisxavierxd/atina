@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0049",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0049",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "El hielo natural era mejor que el producido por máquinas y nunca debió abandonarse.",
+        "Las máquinas de hielo fracasaron porque eran caras y ruidosas.",
+        "El comercio de hielo natural, pese a sus pérdidas, creó hábitos e infraestructura que facilitaron la adopción de la refrigeración mecánica.",
+        "El comercio de hielo desapareció sin dejar ninguna huella."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto no afirma que fuera mejor; las máquinas tenían una ventaja decisiva.",
+        "Aunque eran caras al principio, terminaron imponiéndose.",
+        "Resume la historia y la tesis final.",
+        "Dejó costumbres e infraestructura, según el último párrafo."
+      ],
+      "solution": "El último párrafo afirma que el comercio de hielo preparó las costumbres y la infraestructura de la refrigeración.",
+      "hint": "Piensa en la conclusión del último párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "En el fragmento «línea 12», la palabra «merma» significa:",
+      "options": [
+        "la pérdida de una parte de lo que se tenía.",
+        "el aumento del precio de un producto.",
+        "el cuidado con que se guardaba algo.",
+        "la demanda de un producto."
+      ],
+      "answer": 0,
+      "explanations": [
+        "La oración explica que la mitad de la carga se derretía.",
+        "El texto no habla de precios en esa oración.",
+        "El cuidado era el aserrín; la merma es lo que se perdía a pesar de él.",
+        "No se habla de cuánta gente quería el hielo."
+      ],
+      "solution": "La frase siguiente dice que la mitad de la carga se derretía antes de llegar.",
+      "hint": "Lee lo que se dice después de los dos puntos."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cómo está organizado el texto?",
+      "options": [
+        "Presenta dos teorías opuestas y elige una al final.",
+        "Sigue un orden cronológico: describe el comercio, sus dificultades, su declive y cierra con una interpretación de su legado.",
+        "Compara el hielo natural con el artificial punto por punto.",
+        "Cuenta una anécdota personal y luego la generaliza."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay dos teorías enfrentadas.",
+        "Va del origen del negocio a su declive y a su legado.",
+        "No compara punto por punto, narra una evolución.",
+        "No hay anécdota personal."
+      ],
+      "solution": "Cada párrafo avanza en el tiempo: cosecha, conservación, auge, declive e interpretación.",
+      "hint": "Piensa en el tema de cada párrafo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué puede inferirse sobre por qué las máquinas de hielo terminaron imponiéndose pese a ser caras al principio?",
+      "options": [
+        "Porque eran más baratas desde el primer día.",
+        "Porque los lagos se habían contaminado por completo.",
+        "Porque los hospitales dejaron de necesitar hielo.",
+        "Porque permitían producir hielo sin depender del invierno ni de viajes largos con pérdidas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto dice que eran caras al principio.",
+        "No se menciona contaminación.",
+        "No hay evidencia de que los hospitales dejaran de usarlo.",
+        "Eliminaban la dependencia del clima y de las pérdidas en el trayecto."
+      ],
+      "solution": "El texto señala que «producían hielo en cualquier lugar y en cualquier estación».",
+      "hint": "Piensa en los problemas del hielo natural y en lo que resolvían las máquinas."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 27–28: «producían hielo en cualquier lugar y en cualquier estación, sin necesidad de buscarlo en lagos lejanos ni de perderlo en el camino»",
+        "Líneas 8–9: «Las bodegas se construían con paredes gruesas de madera y se rellenaban los huecos con aserrín»",
+        "Líneas 14–15: «Las carnicerías, las cervecerías y los hospitales pagaban por el hielo»",
+        "Línea 26: «Al principio eran caras y ruidosas»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Menciona las ventajas de las máquinas frente al hielo natural.",
+        "Describe la conservación del hielo natural.",
+        "Habla de los clientes del hielo.",
+        "Menciona un inconveniente de las máquinas, no la razón de su éxito."
+      ],
+      "solution": "El fragmento correcto señala que las máquinas producían hielo sin importar lugar ni estación.",
+      "hint": "Busca la «ventaja decisiva» de las máquinas.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué sostiene el autor en el último párrafo?",
+      "options": [
+        "Que la refrigeración mecánica fue un invento sin relación con el comercio de hielo.",
+        "Que el hielo natural seguiría siendo la única opción en el futuro.",
+        "Que la refrigeración mecánica no solo reemplazó al hielo natural, sino que se apoyó en lo que ese comercio había creado.",
+        "Que los clientes no aceptaron la refrigeración mecánica al principio."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Dice lo contrario: fue su antecesor.",
+        "Se habla de su declive, no de su permanencia.",
+        "Es su tesis: el comercio de hielo preparó costumbres e infraestructura.",
+        "Dice que los clientes ya dependían del frío y que se adoptó con rapidez."
+      ],
+      "solution": "El texto afirma que preparó las costumbres y la infraestructura que permitieron la rápida adopción.",
+      "hint": "Fíjate en la frase que empieza «El comercio de hielo no solo fue…»."
+    }
+  ]
+}

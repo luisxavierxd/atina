@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0034",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0034",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3) en uno solo?",
+      "options": [
+        "(2) y (3): Sus defensores argumentan que elimina traslados largos, aunque también pueden recoger a sus hijos o acudir a citas médicas.",
+        "(2) y (3): Sus defensores argumentan que el trabajo remoto elimina traslados largos, lo que ahorra tiempo y dinero y reduce el tráfico, y que además permite recoger a los hijos, acudir a citas médicas o hacer trámites sin descuidar las tareas.",
+        "(2) y (3): Sus defensores argumentan que elimina traslados largos, ahorra tiempo y dinero y reduce el tráfico, por lo tanto pueden hacer trámites.",
+        "(2) y (3): Sus defensores argumentan que el trabajo remoto elimina traslados largos y pueden hacer trámites, los críticos dicen que no."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Aunque» presenta como oposición lo que es suma de ventajas y omite datos.",
+        "Reúne ambos argumentos de los defensores sin repetir el sujeto.",
+        "«Por lo tanto» establece una consecuencia injustificada.",
+        "Mezcla la postura de los críticos y deja comas entre cláusulas."
+      ],
+      "solution": "La clave suma ambos argumentos con «y que» y conserva todos los datos.",
+      "hint": "Revisa que se mantenga el sujeto («sus defensores») y no se mezclen posturas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Cuál reescritura de (3) sustituye la enumeración de actividades por un término general sin cambiar el sentido?",
+      "options": [
+        "(3): También señalan que quienes trabajan desde casa pueden compaginar mejor sus tareas con sus asuntos personales y familiares.",
+        "(3): También señalan que quienes trabajan desde casa pueden hacer lo que quieran sin descuidar sus tareas.",
+        "(3): También señalan que quienes trabajan desde casa pueden recoger a sus hijos, acudir a citas médicas, hacer trámites y otras cosas.",
+        "(3): También señalan que quienes trabajan desde casa pueden ver series en sus ratos libres."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Resume las actividades en «asuntos personales y familiares».",
+        "Sobregeneraliza y cambia el sentido.",
+        "Mantiene la enumeración.",
+        "Particulariza con un caso ajeno al original."
+      ],
+      "solution": "Generalizar implica un término que incluya hijos, citas médicas y trámites.",
+      "hint": "Busca una categoría que abarque los tres ejemplos.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Cuál reescritura de (6) concreta el «modelo intermedio» de forma coherente con el resto?",
+      "options": [
+        "(6): Quizá lo que más conviene es un modelo mixto, con todos los días presenciales para coordinar al equipo.",
+        "(6): Quizá lo que más conviene es un modelo mixto, que aproveche las ventajas de ambas modalidades.",
+        "(6): Quizá lo que más conviene es un modelo mixto, con algunos días presenciales para coordinar al equipo y otros remotos para tareas que exigen concentración.",
+        "(6): Quizá lo que más conviene es un modelo mixto, con días remotos para quienes vivan lejos y presenciales solo para el personal directivo."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No es mixto: elimina la modalidad remota.",
+        "Reformula sin concretar.",
+        "Define el modelo con ventajas de ambas modalidades.",
+        "Introduce un criterio que cambia el sentido y que (7) no respalda."
+      ],
+      "solution": "Particulariza con días presenciales y remotos y sus finalidades.",
+      "hint": "Pregúntate cuál opción describe de verdad un modelo mixto.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 2,
+      "stem": "¿Qué enunciado conviene agregar después de (5) para ejemplificar el riesgo de que la jornada se prolongue?",
+      "options": [
+        "Las empresas que no permiten el trabajo remoto suelen tener mejores ganancias.",
+        "Las computadoras portátiles se popularizaron desde los años noventa.",
+        "Los empleados remotos suelen preferir el café de su casa al de la oficina.",
+        "Por ejemplo, muchas personas siguen contestando mensajes y correos por la noche porque la computadora permanece encendida en la sala."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Afirmación no respaldada que contradice la neutralidad del texto.",
+        "Dato tangencial que no ejemplifica la jornada.",
+        "Detalle trivial.",
+        "Ejemplifica la extensión de la jornada."
+      ],
+      "solution": "La adición ilustra con un ejemplo concreto el riesgo señalado en (5).",
+      "hint": "Busca el ejemplo que muestra una jornada prolongada.",
+      "operation": "adición"
+    }
+  ]
+}

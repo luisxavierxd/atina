@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0085",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la opción correcta: «El diagnóstico se hizo ___ los análisis clínicos».",
+  "options": [
+    "con base en",
+    "en base a",
+    "a base a",
+    "en base de"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Forma normativa: «con base en» o «sobre la base de».",
+    "Calco censurado.",
+    "Locución inexistente.",
+    "Locución inexistente."
+  ],
+  "solution": "La RAE recomienda «con base en» y rechaza «en base a».",
+  "hint": "Existe una locución normativa distinta de «en base a»."
+}

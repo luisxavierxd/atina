@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0068",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "¿En cuál oración el uso de la coma es incorrecto?",
+  "options": [
+    "Cuando llegues, avísame.",
+    "Mi primo, que vive en Monterrey, llega mañana.",
+    "Los alumnos que terminaron antes, salieron al recreo.",
+    "Quería ir al cine, pero se quedó dormido."
+  ],
+  "answer": 2,
+  "explanations": [
+    "Correcta: subordinada antepuesta.",
+    "Correcta: explicativa entre comas.",
+    "Separa el sujeto del verbo.",
+    "Correcta: coma antes de «pero»."
+  ],
+  "solution": "No se escribe coma entre el sujeto y el verbo.",
+  "hint": "Una de las comas separa dos elementos que forman una sola unidad."
+}

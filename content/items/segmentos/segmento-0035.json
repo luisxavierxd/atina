@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0035",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.18,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0035",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.7,
+      "stem": "¿Qué enunciado debe eliminarse porque interrumpe el relato sin aportar al tema?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (8)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Presenta el trayecto y a Beto, que ayuda a entender la escena.",
+        "Es un dato sobre la tienda que no tiene relación con el primer día de clases.",
+        "Muestra el ambiente de llegada y el origen de la confusión.",
+        "Es el cierre que muestra el cambio de ánimo del narrador."
+      ],
+      "solution": "El enunciado (5) rompe la continuidad del relato con un asunto ajeno.",
+      "hint": "Busca el dato que no avanza la historia.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (6) y (7)?",
+      "options": [
+        "(6) y (7): Una maestra muy amable se acercó y me preguntó cómo me llamaba, por eso me acompañó hasta mi salón.",
+        "(6) y (7): Una maestra muy amable se acercó y me preguntó cómo me llamaba, después una maestra me acompañó hasta mi salón.",
+        "(6) y (7): Una maestra muy amable se acercó, me preguntó cómo me llamaba y después me acompañó hasta mi salón, que estaba en el segundo piso.",
+        "(6) y (7): Una maestra se acercó y me acompañó hasta mi salón."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Por eso» sugiere una causa que el texto no plantea.",
+        "Repite «una maestra» como si fueran personas distintas y usa coma entre cláusulas.",
+        "Enlaza las acciones en orden y evita repetir el sujeto.",
+        "Elimina que preguntó su nombre y que el salón estaba en el segundo piso."
+      ],
+      "solution": "La clave suma las tres acciones con una sola persona como sujeto y no pierde datos.",
+      "hint": "Verifica que no cambie el sujeto ni se omitan datos.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Cuál reescritura de (2) vuelve más concreta la idea sin cambiar su sentido?",
+      "options": [
+        "(2): Mi mamá me preparó muchas cosas para el recreo y me repitió que no me preocupara por nada.",
+        "(2): Mi mamá siempre me preparaba el almuerzo desde que yo estaba en primaria y no se preocupaba.",
+        "(2): Mi mamá me preparó un sándwich de frijoles y me dio dinero para comprar útiles nuevos.",
+        "(2): Mi mamá me preparó un sándwich de frijoles para el recreo y me repitió que no me preocupara por nada."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Sigue siendo vaga.",
+        "Cambia el sentido: el consejo de «no preocuparse» se dirige a él, no a ella.",
+        "Añade información ajena y elimina el consejo.",
+        "Sustituye «algo» por un alimento concreto."
+      ],
+      "solution": "Particularizar es concretar lo general; «algo» pasa a ser «un sándwich de frijoles».",
+      "hint": "Fíjate en la palabra más vaga del enunciado.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para mostrar cómo se sentía el narrador?",
+      "options": [
+        "Entre tanto ruido y tantas caras nuevas, sentí que el estómago se me encogía.",
+        "La escuela tiene tres edificios y un patio central de cemento.",
+        "Mi primo me dijo que la próxima semana habría examen de matemáticas.",
+        "Todos los estudiantes usan uniforme azul y blanco."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Aporta la emoción del narrador y encaja con el contexto de (4).",
+        "Describe el lugar pero no el sentir del narrador.",
+        "Introduce otro asunto que rompe la secuencia.",
+        "Dato sin relación con lo que siente el narrador."
+      ],
+      "solution": "La adición debe continuar la escena y reforzar el estado de ánimo planteado.",
+      "hint": "Piensa qué información falta para entender sus nervios.",
+      "operation": "adición"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0041",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.52,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0041",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué enunciado debe eliminarse porque solo repite en términos vagos lo ya dicho?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Aporta el papel social de las pulquerías, información nueva.",
+        "No añade datos nuevos a lo expuesto; repite la importancia e historia que (1) ya plantea.",
+        "Explica cómo se obtiene el aguamiel, necesario para entender el proceso.",
+        "Informa sobre la situación actual de las pulquerías."
+      ],
+      "solution": "(7) es una conclusión redundante respecto de (1).",
+      "hint": "Busca el enunciado que no aporta ningún dato.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Cuál reescritura de (6) sustituye la lista de frutas por un término general?",
+      "options": [
+        "(6): En la actualidad se han reabierto muchas, y se venden pulques curados con diversas frutas.",
+        "(6): En la actualidad se han reabierto muchas, y se venden pulques curados de guayaba.",
+        "(6): En la actualidad se han reabierto muchas, y se venden pulques curados de guayaba, fresa, tuna, mango, piña y nuez.",
+        "(6): En la actualidad se han reabierto muchas, y se vende toda clase de bebidas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Resume la lista en «diversas frutas».",
+        "Reduce la lista a un ejemplo.",
+        "Amplía la lista y agrega ingredientes.",
+        "Pierde que se trata de pulques curados con fruta."
+      ],
+      "solution": "Generalizar con «diversas frutas» conserva el sentido sin enumerar.",
+      "hint": "Busca la palabra que abarca guayaba, fresa, tuna y mango.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Cuál reescritura de (2) la vuelve más precisa sin contradecir otros enunciados?",
+      "options": [
+        "(2): De sus hojas se obtienen muchos productos útiles, y de su centro, un líquido dulce.",
+        "(2): De sus hojas se obtiene fibra para elaborar cuerdas, y de su centro, un líquido dulce llamado pulque.",
+        "(2): De sus hojas se obtiene fibra para elaborar cuerdas y tejidos, y de su centro, un líquido dulce llamado aguamiel.",
+        "(2): De sus hojas se obtiene fibra para elaborar cuerdas y de su centro, el tequila."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Más vaga que el original.",
+        "Llama pulque al líquido, que según (4) solo aparece tras la fermentación.",
+        "Concreta el uso de la fibra y es coherente con el resto.",
+        "Confunde productos: el tequila no se obtiene del centro del maguey pulquero ni sin destilación."
+      ],
+      "solution": "Particulariza el uso de la fibra y mantiene consistente el proceso.",
+      "hint": "Revisa que lo añadido no choque con lo siguiente.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para describir el producto?",
+      "options": [
+        "Hoy muchas personas prefieren beber refrescos embotellados.",
+        "El tequila también se produce a partir del agave, pero se destila.",
+        "El maguey puede crecer hasta tres metros de altura en climas áridos.",
+        "Su sabor es ligeramente ácido y su consistencia, espesa, lo que lo distingue de otras bebidas fermentadas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Cambia el tema hacia otra bebida.",
+        "Aunque relacionado, se desvía hacia otra bebida.",
+        "Describe la planta, no el pulque.",
+        "Aporta características del pulque, tema de (4)."
+      ],
+      "solution": "La adición describe el pulque, que es el tema del enunciado anterior.",
+      "hint": "Fíjate en qué sustantivo cierra (4).",
+      "operation": "adición"
+    }
+  ]
+}

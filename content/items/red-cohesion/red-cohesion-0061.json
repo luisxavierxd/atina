@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0061",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige el conector adecuado: «La presa alcanzó su capacidad máxima; ___, las autoridades abrieron las compuertas».",
+  "options": [
+    "no obstante",
+    "en consecuencia",
+    "sin embargo",
+    "en cambio"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es adversativo; aquí no hay oposición.",
+    "Introduce el resultado lógico de la primera oración.",
+    "Es adversativo; la segunda idea no contradice la primera.",
+    "Marca contraste entre dos cosas, no consecuencia."
+  ],
+  "solution": "La apertura de las compuertas es efecto de que la presa se llenó; se requiere un conector consecutivo («en consecuencia»).",
+  "hint": "¿La segunda oración se opone a la primera o es su resultado?"
+}

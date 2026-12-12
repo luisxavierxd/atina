@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige el conector adecuado: «Se aprobó el reglamento ___ nadie lo hubiera leído completo».",
+  "options": [
+    "puesto que",
+    "de modo que",
+    "ya que",
+    "aun cuando"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es causal y exige indicativo; el sentido sería ilógico.",
+    "Es consecutivo y no se usa con ese subjuntivo.",
+    "Es causal y exige indicativo.",
+    "Es concesivo y rige subjuntivo («hubiera leído»)."
+  ],
+  "solution": "El verbo en subjuntivo y el sentido de obstáculo superado piden un conector concesivo: «aun cuando».",
+  "hint": "Fíjate en el modo del verbo que sigue al hueco."
+}

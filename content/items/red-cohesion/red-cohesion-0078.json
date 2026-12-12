@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0078",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "El plan es viable, sin embargo requiere más recursos.",
+    "El plan es viable; sin embargo, requiere más recursos.",
+    "El plan es viable sin embargo, requiere más recursos.",
+    "El plan es viable; sin embargo requiere, más recursos."
+  ],
+  "answer": 1,
+  "explanations": [
+    "Falta la coma posterior al conector.",
+    "Conector adversativo entre oraciones: punto y coma delante y coma detrás.",
+    "Falta separación previa.",
+    "Coma entre verbo y complemento."
+  ],
+  "solution": "Los conectores como «sin embargo» van precedidos de punto o punto y coma y seguidos de coma.",
+  "hint": "Ubica el conector y revisa qué signo lo antecede y lo sigue."
+}

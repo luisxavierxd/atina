@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0032",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.08,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0032",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado debe eliminarse por su tono inadecuado y porque no sustenta la petición?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Ofrece colaboración, lo cual fortalece la solicitud.",
+        "Explica las consecuencias sociales del deterioro.",
+        "Plantea una solicitud concreta con su justificación.",
+        "Es un reproche informal a una persona que no contribuye a la solicitud."
+      ],
+      "solution": "El enunciado (4) acusa a otra persona en lugar de sustentar la petición.",
+      "hint": "Piensa en el registro formal y el propósito.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (5) y (6)?",
+      "options": [
+        "(5) y (6): Por lo anterior, proponemos organizar una jornada vecinal, por lo tanto solicitamos que se repare el alumbrado.",
+        "(5) y (6): Por lo anterior, proponemos organizar una jornada vecinal para limpiar el área y reparar las bancas con materiales que el comité pueda gestionar, y solicitamos asimismo que se repare el alumbrado, pues la falta de luz favorece la inseguridad.",
+        "(5) y (6): Por lo anterior, proponemos organizar una jornada vecinal para limpiar el área y reparar las bancas, aunque la falta de luz favorece la inseguridad.",
+        "(5) y (6): Por lo anterior, proponemos organizar una jornada vecinal para limpiar el área y reparar las bancas, solicitamos que se repare el alumbrado, la falta de luz favorece la inseguridad."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Introduce una falsa consecuencia y pierde información.",
+        "Suma ambas peticiones, conserva los datos y la causa.",
+        "«Aunque» presenta como oposición lo que es un argumento a favor y omite la petición del alumbrado.",
+        "Encadena tres cláusulas con comas sin conectores."
+      ],
+      "solution": "La clave coordina las peticiones y mantiene el «pues» causal del alumbrado.",
+      "hint": "Verifica que se conserven ambas peticiones y la justificación.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál reescritura de (8) concreta mejor la petición de reunión?",
+      "options": [
+        "(8): Agradeceremos que nos informe qué día de la próxima semana, por la tarde, podría reunirse con nosotros en el parque para acordar los detalles de la jornada.",
+        "(8): Agradeceremos que nos responda pronto para ponernos de acuerdo.",
+        "(8): Agradeceremos que nos informe qué día y hora le resultan convenientes, aunque preferiríamos hacerlo sin su presencia.",
+        "(8): Agradeceremos que nos informe cuándo podría reunirse con nosotros, o mande a cualquier persona del comité sin avisarnos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Concreta cuándo, dónde y para qué, con tono formal.",
+        "Más vaga: no precisa fecha ni lugar.",
+        "Contradice el propósito de la reunión.",
+        "Resta formalidad y precisión."
+      ],
+      "solution": "Particularizar convierte «cuándo» en un día, momento y lugar posibles.",
+      "hint": "Busca la opción que añade datos útiles sin contradicciones.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué enunciado conviene agregar después de (3) para ampliar las consecuencias del deterioro?",
+      "options": [
+        "El parque tiene una fuente que lleva años sin funcionar y que cuesta mucho reparar.",
+        "Hace años en el parque se organizaban festivales muy divertidos.",
+        "Los niños han perdido un espacio seguro para jugar y los adultos mayores, un lugar donde caminar y convivir.",
+        "Seguramente el comité no ha visto el parque porque nunca viene."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Aporta un dato nuevo pero se aparta de las consecuencias para las familias.",
+        "Es nostalgia sin relación con las consecuencias actuales.",
+        "Concreta quiénes dejaron de usar el parque, coherente con (3).",
+        "Es una acusación infundada, de tono inadecuado."
+      ],
+      "solution": "La adición amplía la consecuencia ya enunciada, con tono formal.",
+      "hint": "Debe prolongar lo que dice (3).",
+      "operation": "adición"
+    }
+  ]
+}

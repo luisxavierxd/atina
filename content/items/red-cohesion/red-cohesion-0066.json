@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0066",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige el conector adecuado: «Escribió con tal claridad ___ nadie tuvo dudas».",
+  "options": [
+    "como",
+    "porque",
+    "que",
+    "aunque"
+  ],
+  "answer": 2,
+  "explanations": [
+    "No completa la correlación «tal... que».",
+    "Invertiría la relación lógica.",
+    "La estructura consecutiva «tal... que» expresa consecuencia.",
+    "Es concesivo; no expresa consecuencia."
+  ],
+  "solution": "La construcción consecutiva intensiva usa «tal/tan/tanto... que».",
+  "hint": "Observa la palabra «tal» antes del hueco."
+}

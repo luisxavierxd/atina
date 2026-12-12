@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0069",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Ordena los enunciados. 1. Al llegar, notó que la puerta estaba entreabierta. 2. Camila regresó a su casa después de una larga jornada. 3. Dudó un momento y luego entró con cautela. 4. Dentro, todo parecía en su lugar, pero había un sobre sobre la mesa.",
+  "options": [
+    "1-2-3-4",
+    "2-3-1-4",
+    "2-1-3-4",
+    "2-1-4-3"
+  ],
+  "answer": 2,
+  "explanations": [
+    "«Al llegar» presupone que ya se mencionó el regreso.",
+    "Dudar antes de notar la puerta.",
+    "Presentación, descubrimiento, reacción y hallazgo.",
+    "Describe el interior antes de entrar."
+  ],
+  "solution": "El orden es cronológico: regreso, llegada, duda, entrada y hallazgo.",
+  "hint": "Sigue los movimientos del personaje."
+}

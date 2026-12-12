@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0063",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "¿Qué oración tiene correctamente puestas las comas vocativas?",
+  "options": [
+    "Señores, pasajeros les pedimos abrochar, sus cinturones.",
+    "Señores pasajeros, les pedimos abrochar sus cinturones.",
+    "Señores pasajeros les pedimos, abrochar sus cinturones.",
+    "Señores pasajeros les pedimos abrochar sus cinturones,"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Las comas cortan el vocativo y los complementos.",
+    "El vocativo se separa con coma del resto.",
+    "Separa el verbo de su complemento.",
+    "Coma final sin función."
+  ],
+  "solution": "El vocativo («Señores pasajeros») se aísla con coma al inicio de la oración.",
+  "hint": "Identifica a quién se dirige el hablante."
+}

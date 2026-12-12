@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0050",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0050",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "Al inicio del texto, la narradora cuenta que su tía decía que «una red se parece a una conversación». ¿Qué función tiene esta comparación en el cuento?",
+      "options": [
+        "Describe con humor cómo hablaba la tía mientras pescaba en el muelle.",
+        "Explica por qué la narradora era demasiado pequeña para pescar con los adultos.",
+        "Anticipa la idea de que las partes de una red dependen unas de otras, que más adelante la narradora comprenderá.",
+        "Muestra que la tía prefería conversar a trabajar con las redes."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: la frase no es una broma ni describe la forma de hablar de la tía.",
+        "Incorrecta: la edad de la narradora no se relaciona con la comparación.",
+        "Correcta: la comparación se retoma al final, cuando la narradora entiende que cada nudo sostiene a los vecinos.",
+        "Incorrecta: la tía trabaja con atención en todo el texto; la frase no la opone al trabajo."
+      ],
+      "solution": "La narradora dice que «todavía no entendía de qué hablaba» y, tras remendar, concluye: «cada nudo mío sostenía a los de al lado».",
+      "hint": "Compara la frase del primer párrafo con lo que la narradora entiende la noche del primer día."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "En la oración línea 9, la palabra «remendar» significa",
+      "options": [
+        "arreglar lo roto con puntadas o nudos",
+        "tender la red para que se seque",
+        "guardar la red en la lancha",
+        "lanzar la red al agua"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la niña recibe aguja e hilo y trabaja sobre los agujeros de la red.",
+        "Incorrecta: tender la red no implica aguja ni hilo.",
+        "Incorrecta: guardar la red no es lo que hace la niña con la aguja.",
+        "Incorrecta: la tía dice precisamente que ese día no irán a pescar."
+      ],
+      "solution": "La aguja, el hilo y los agujeros de la red muestran que remendar es repararla.",
+      "hint": "Fíjate en los objetos que la tía pone en las manos de la niña."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Por qué se puede inferir que don Eusebio no dijo nada ante el trabajo de la narradora?",
+      "options": [
+        "Porque estaba molesto de que una niña tocara las redes.",
+        "Porque no encontró errores que corregir en el remiendo.",
+        "Porque tenía prisa por llegar a su lancha.",
+        "Porque pensaba que la tía debía regañar a la niña."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: nada indica enojo; la tía sonríe ante su silencio.",
+        "Correcta: la tía explica que quien calla es porque no encontró nada que arreglar.",
+        "Incorrecta: el texto no menciona prisa de don Eusebio; se detiene a mirar.",
+        "Incorrecta: la tía afirma que si fuera malo lo habría corregido."
+      ],
+      "solution": "La tía lo interpreta como señal de aprobación: «el que calla es que no encontró nada que arreglar».",
+      "hint": "Busca cómo reacciona la tía y qué responde cuando la niña pregunta."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 22–23: «Don Eusebio se detuvo a mirar mi trabajo, torció la boca y no dijo nada; luego siguió su camino»",
+        "Líneas 28–30: «Mi remiendo era feo: los nudos quedaron disparejos y uno de ellos se veía muy apretado.»",
+        "Líneas 15–16: «Con prisa no se arregla nada —dijo ella sin levantar la vista de su propia aguja»",
+        "Líneas 26–27: «Si fuera malo, te habría corregido. Aquí el que calla es que no encontró nada que arreglar.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: describe el silencio, pero no lo explica.",
+        "Incorrecta: habla de la apariencia del remiendo, no del silencio del pescador.",
+        "Incorrecta: es un consejo de la tía sobre la prisa, no sobre la reacción de don Eusebio.",
+        "Correcta: explica el sentido del silencio de don Eusebio."
+      ],
+      "solution": "La tía misma interpreta el silencio de don Eusebio como señal de que no había nada que corregir.",
+      "hint": "Busca la frase donde alguien explica por qué don Eusebio calla.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En el último párrafo, la narradora dice que «lo que se repara con paciencia se vuelve de quien lo repara». ¿Qué quiere decir?",
+      "options": [
+        "Quien dedica cuidado y tiempo a arreglar algo establece con ello un vínculo que lo hace suyo.",
+        "Las redes arregladas deben pertenecer siempre a quien las compró.",
+        "Es mejor reparar que comprar porque así se ahorra dinero.",
+        "Los pescadores prefieren las redes remendadas por otras personas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la narradora conserva sus redes viejas y las repara con el mismo cuidado que aprendió.",
+        "Incorrecta: «de quien lo repara» habla de un vínculo, no de propiedad legal.",
+        "Incorrecta: el texto no menciona el ahorro como motivo.",
+        "Incorrecta: nada indica que se prefieran remiendos ajenos."
+      ],
+      "solution": "Cuando le preguntan por qué no compra redes nuevas, responde con la enseñanza de su tía: el cuidado paciente hace propio lo reparado.",
+      "hint": "Relaciona la frase con la respuesta que la narradora da a quienes preguntan por las redes nuevas."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Cuál es la idea principal del cuento?",
+      "options": [
+        "Los niños deben aprender a pescar antes de remendar redes.",
+        "Los pescadores de Playa Corta trabajan en equipo porque tienen pocas lanchas.",
+        "Una persona mayor siempre debe corregir de inmediato los errores de una niña.",
+        "La paciencia y el trabajo cuidadoso enseñan que cada parte sostiene a las demás y dan valor a lo que se hace."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: la tía dice que ese día no pescarán, pero el cuento no trata del orden de aprendizaje.",
+        "Incorrecta: el trabajo en equipo no se plantea como tema.",
+        "Incorrecta: en el cuento los adultos corrigen poco y confían en la paciencia.",
+        "Correcta: resume la enseñanza de la tía y lo que la narradora comprende."
+      ],
+      "solution": "La lección de la tía («con prisa no se arregla nada») y la reflexión final de la narradora giran en torno a la paciencia y a la interdependencia.",
+      "hint": "Piensa en qué aprende la narradora al final del día y cómo actúa de adulta."
+    }
+  ]
+}

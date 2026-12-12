@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0076",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «Su propuesta carecía de sustento; de ahí que el comité la ___».",
+  "options": [
+    "rechazó",
+    "rechazara",
+    "rechazaría",
+    "ha rechazado"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Indicativo: incorrecto tras «de ahí que».",
+    "«De ahí que» exige subjuntivo.",
+    "Condicional: no corresponde a esta locución.",
+    "Indicativo: incorrecto tras «de ahí que»."
+  ],
+  "solution": "La locución consecutiva «de ahí que» rige verbo en subjuntivo.",
+  "hint": "Esta locución obliga a un modo verbal específico."
+}

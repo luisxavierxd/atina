@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0051",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "inf-inferencia",
+      "w": 1
+    }
+  ],
+  "b": -1.17,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0051",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Por qué Tobías aparta la concha en un rincón de la mesa?",
+      "options": [
+        "Porque quiere vender la concha por separado.",
+        "Porque le avergüenza que su pan haya salido imperfecto.",
+        "Porque piensa que está demasiado caliente para tocarla.",
+        "Porque prefiere que don Ramiro no sepa que la horneó."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto no habla de venderla aparte; la quería para su madre.",
+        "Correcta: la concha quedó torcida y él, decepcionado, la esconde de las demás.",
+        "Incorrecta: la aparta «sin decir nada» por la decepción, no por la temperatura.",
+        "Incorrecta: don Ramiro sabe que la hizo Tobías; no se oculta la autoría."
+      ],
+      "solution": "Tras ver la costra abierta y la figura torcida, «el estómago se le hundía» y la aparta lejos de las demás.",
+      "hint": "Piensa en cómo imaginaba Tobías su concha y en cómo salió."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 26–28: «El muchacho sintió que el estómago se le hundía. Sin decir nada, la apartó a un rincón de la mesa, lejos de las demás.»",
+        "Líneas 17–19: «Había soñado con una concha perfecta, con su costra de azúcar partida en rayas parejas.»",
+        "Líneas 24–25: «Los panes salieron a las cinco y media, dorados y humeantes. Pero la concha de Tobías no era perfecta.»",
+        "Líneas 15–16: «Tobías suspiró. Estaba cansado y, además, preocupado: esa tarde su madre cumplía años»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: muestra su reacción emocional y el gesto de apartar el pan.",
+        "Incorrecta: revela su ilusión previa, pero no su reacción ante el resultado.",
+        "Incorrecta: señala que la concha no era perfecta, sin mostrar cómo se siente Tobías.",
+        "Incorrecta: explica su preocupación inicial, antes de hornear el pan."
+      ],
+      "solution": "La frase une la sensación de decepción con el acto de esconder el pan.",
+      "hint": "Busca el momento posterior al horneado en que Tobías reacciona.",
+      "evidenceFor": "q1"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En la oración línea 21, la palabra «adivinó» significa",
+      "options": [
+        "dijo en voz alta",
+        "recordó con dificultad",
+        "supo sin que se lo dijeran",
+        "dudó con inquietud"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: don Ramiro finge estar ocupado y no habla.",
+        "Incorrecta: no se trata de recordar algo del pasado.",
+        "Correcta: don Ramiro percibe la impaciencia sin que Tobías la exprese con palabras.",
+        "Incorrecta: no hay duda; él reconoce con seguridad el estado del muchacho."
+      ],
+      "solution": "Don Ramiro lee la actitud del aprendiz y por eso finge estar ocupado.",
+      "hint": "Observa que don Ramiro no pregunta nada, pero reacciona."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "En el cuento, el narrador conoce lo que piensa don Ramiro («Pensaba que el muchacho tenía buenas manos pero poca calma»). ¿Qué efecto produce esto en el lector?",
+      "options": [
+        "Hace creer al lector que don Ramiro está molesto con Tobías.",
+        "Impide saber qué siente Tobías ante la masa.",
+        "Sugiere que don Ramiro ha cometido errores con otros aprendices.",
+        "Permite comprender que el panadero actúa con cariño y paciencia aunque casi no lo exprese en voz alta."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: sus pensamientos muestran aprecio, no molestia.",
+        "Incorrecta: el narrador también conoce los sentimientos de Tobías.",
+        "Incorrecta: el texto no menciona errores con otros aprendices.",
+        "Correcta: los pensamientos de don Ramiro revelan su comprensión del muchacho."
+      ],
+      "solution": "El narrador omnisciente muestra que don Ramiro reconoce su propia juventud en Tobías y lo guía con paciencia.",
+      "hint": "Pregúntate qué sabría el lector si sólo viera las palabras de don Ramiro."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "Don Ramiro dice: «El pan no se come con los ojos». ¿Qué quiere decir en esta situación?",
+      "options": [
+        "Que los panes deben comerse con los ojos cerrados.",
+        "Que lo que importa de un pan es su sabor y su valor, no su apariencia.",
+        "Que Tobías debe mirar más despacio lo que hornea.",
+        "Que un pan feo siempre sabe mejor que uno bonito."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: toma la frase de modo literal; don Ramiro la usa en sentido figurado.",
+        "Correcta: responde a Tobías, quien dice que su concha «se ve fea».",
+        "Incorrecta: no habla de la atención al hornear, sino de cómo se juzga el resultado.",
+        "Incorrecta: no afirma que lo feo sea mejor, sino que la apariencia no es lo principal."
+      ],
+      "solution": "Tras probar la concha, don Ramiro la llama «muy buena» y rechaza que su aspecto sea lo decisivo.",
+      "hint": "Relaciona la frase con la objeción que Tobías acaba de hacer."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Cuál es el tema central del cuento?",
+      "options": [
+        "La paciencia y la aceptación de los propios errores forman parte de aprender un oficio.",
+        "La competencia entre dos panaderías del barrio.",
+        "La importancia de que los aprendices terminen su trabajo antes del amanecer.",
+        "El deseo de Tobías de abandonar la panadería."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: Tobías debe esperar y, después, aceptar una concha imperfecta que igual resulta valiosa.",
+        "Incorrecta: no aparece ninguna competencia entre panaderías.",
+        "Incorrecta: el horario no es el asunto central, sólo el contexto.",
+        "Incorrecta: Tobías nunca piensa en irse; al contrario, se esfuerza."
+      ],
+      "solution": "La espera, la concha torcida y la reflexión final («tardan años en aprender a perdonarse») apuntan a la paciencia y la aceptación.",
+      "hint": "Relee la reflexión de don Ramiro en el último párrafo."
+    }
+  ]
+}

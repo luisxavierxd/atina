@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0086",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige el conector adecuado: «Mi hermano prefiere el mar; ___, yo prefiero la montaña».",
+  "options": [
+    "por lo tanto",
+    "es decir",
+    "porque",
+    "en cambio"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es consecutivo; no hay consecuencia.",
+    "Reformula; aquí no hay equivalencia.",
+    "Es causal; no hay causa.",
+    "Contrapone dos preferencias distintas."
+  ],
+  "solution": "Se contraponen dos sujetos con preferencias opuestas: conector adversativo-contrastivo.",
+  "hint": "¿Las dos preferencias coinciden o se oponen?"
+}

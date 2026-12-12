@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0052",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.12,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0052",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "En la acotación línea 15, el verbo «interponerse» significa",
+      "options": [
+        "colocarse en medio para impedir que algo ocurra",
+        "acercarse para ayudar a otra persona",
+        "alejarse de una discusión",
+        "hablar con voz muy baja"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: Beatriz se pone entre la sábana (la máquina) y su hermana para impedir que la vendan.",
+        "Incorrecta: no ayuda a Irene; se opone a su decisión.",
+        "Incorrecta: Beatriz se acerca, no se aleja.",
+        "Incorrecta: el verbo describe un movimiento, no el volumen de la voz."
+      ],
+      "solution": "Irene quiere vender la máquina y Beatriz responde «Ésa no», colocándose para impedirlo.",
+      "hint": "Mira lo que Irene acaba de decir sobre la máquina."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En el texto aparece la acotación línea 30 ¿Cuál es su función dentro del fragmento?",
+      "options": [
+        "Indica que las hermanas se han quedado sin nada que decir al señor Cano.",
+        "Muestra la duda de Irene y crea tensión antes de que cambie su decisión.",
+        "Anuncia que el señor Cano abandona la cochera.",
+        "Sugiere que Beatriz está de acuerdo con vender la máquina."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: no es falta de palabras, sino un silencio cargado de vacilación.",
+        "Correcta: la pausa y las miradas muestran el conflicto interno de Irene y preparan su cambio.",
+        "Incorrecta: el señor Cano se queda y negocia después.",
+        "Incorrecta: Beatriz ya se había opuesto; su mirada es de expectativa."
+      ],
+      "solution": "Tras el comentario del señor Cano sobre su esposa, Irene duda y luego pregunta si usarán la máquina.",
+      "hint": "Piensa en qué ocurre inmediatamente después del silencio."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "Cuando Irene dice «Porque ya no hay quien la use», ¿qué se puede inferir de su actitud?",
+      "options": [
+        "Que le gusta regalar los objetos de su madre.",
+        "Que ignora el valor de la máquina de coser.",
+        "Que desea que el comprador pague menos de lo que ella pidió.",
+        "Que trata de ocultar lo mucho que le afecta deshacerse de la máquina."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: al contrario, pide cuatrocientos y quiere condiciones al vender.",
+        "Incorrecta: sabe que funciona perfecto y la describe con detalle.",
+        "Incorrecta: no quiere rebajar el precio; al principio se resiste.",
+        "Correcta: más tarde confiesa que le importa tanto que no soporta verla esperando comprador."
+      ],
+      "solution": "Su frase es una excusa seca; después, al hablar de su madre, revela que le importa mucho.",
+      "hint": "Compara esta frase con lo que Irene admite más adelante."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Línea 11: «Era de mamá. Ahora es de nadie, y la casa se entrega el lunes.»",
+        "Línea 22: «Es una Alba de pedal, funciona perfecto. Cuatrocientos.»",
+        "Líneas 40–41: «Me importa tanto que no quiero verla aquí, esperando a que alguien pregunte el precio.»",
+        "Líneas 37–38: «Mamá hacía las cortinas de toda la cuadra con ella. Cobraba lo que le dieran y a veces nada.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: muestra su tono práctico, no sus sentimientos ocultos.",
+        "Incorrecta: describe el producto y su precio, sin revelar sus emociones.",
+        "Correcta: Irene reconoce abiertamente que le importa, lo que contradice su frialdad inicial.",
+        "Incorrecta: informa sobre el trabajo de la madre, pero no confirma lo que siente Irene."
+      ],
+      "solution": "La confesión de Irene prueba que su dureza inicial encubría un vínculo afectivo con la máquina.",
+      "hint": "Busca dónde Irene habla directamente de lo que siente.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "Al final, Irene cambia el letrero «Todo a diez pesos» por «Todo, no». ¿Qué sentido tiene este gesto?",
+      "options": [
+        "Que pretende cobrar más por todos los objetos.",
+        "Que acepta que algunas cosas de su madre no pueden reducirse a un precio.",
+        "Que se arrepiente de haber vendido la máquina a un desconocido.",
+        "Que decide quedarse con todo lo que no se ha vendido."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: no se trata de cobrar más, sino de reconocer un valor que no es económico.",
+        "Correcta: el cambio resume su evolución: de venderlo todo a diez pesos a admitir que algo no tiene precio.",
+        "Incorrecta: ella misma pone condiciones y consiente el trato con el señor Cano.",
+        "Incorrecta: el texto no dice que se quedará con lo no vendido; el letrero es simbólico."
+      ],
+      "solution": "El cartel resume el cambio de Irene: reconoce que no todo puede venderse sin pensar, tras haber entregado la máquina con cariño.",
+      "hint": "Compara el letrero del principio con el del final."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es el conflicto central del fragmento?",
+      "options": [
+        "Dos hermanas discuten por el precio de una casa que ya fue vendida.",
+        "Una de las hermanas quiere cobrar más de lo que valen las cosas.",
+        "Las hermanas enfrentan de manera distinta el desprendimiento de los objetos de su madre.",
+        "El comprador intenta engañar a las hermanas con un precio injusto."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: la casa se entrega el lunes; el conflicto no es su precio.",
+        "Incorrecta: pone precios bajos; el problema es otro.",
+        "Correcta: Irene vende con prisa; Beatriz protege los recuerdos, hasta que ambas encuentran un punto medio.",
+        "Incorrecta: el señor Cano es amable y sólo regatea un poco."
+      ],
+      "solution": "Irene quiere deshacerse de todo; Beatriz defiende la máquina; el fragmento muestra cómo ambas procesan la pérdida.",
+      "hint": "Piensa en qué desean cada una de las hermanas al principio."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0067",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «A los estudiantes les ___ las matemáticas».",
+  "options": [
+    "interesa",
+    "interesaba",
+    "interesan",
+    "interesaría"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Concuerda con «estudiantes», que no es el sujeto.",
+    "Singular: incorrecto.",
+    "El sujeto es «las matemáticas» (plural); «a los estudiantes» es complemento indirecto.",
+    "Singular: incorrecto."
+  ],
+  "solution": "En verbos como «interesar» o «gustar» el sujeto es lo que interesa, no quien lo experimenta.",
+  "hint": "Pregúntate qué cosa interesa."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «El hecho de que los precios suban cada mes ___ a las familias».",
+  "options": [
+    "preocupa",
+    "preocupan",
+    "preocupen",
+    "han preocupado"
+  ],
+  "answer": 0,
+  "explanations": [
+    "El núcleo del sujeto es «el hecho» (singular).",
+    "Concuerda con «precios», que está dentro de la subordinada.",
+    "Subjuntivo: sin justificación.",
+    "Plural: incorrecto."
+  ],
+  "solution": "El verbo concuerda con el núcleo «el hecho», no con sustantivos de la subordinada.",
+  "hint": "Identifica el núcleo del sujeto."
+}

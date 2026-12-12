@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0044",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0044",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los delfines duermen muy poco porque su cerebro necesita estar siempre alerta.",
+        "Los delfines resuelven la necesidad de respirar de forma voluntaria durmiendo con un hemisferio cerebral a la vez.",
+        "Todos los animales marinos duermen con la mitad del cerebro.",
+        "Las crías de delfín duermen más horas que los adultos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Exagera: el texto dice que duermen de otra forma, no que duerman muy poco.",
+        "Resume el problema (respirar de forma voluntaria) y la solución (dormir por turnos).",
+        "Generaliza sin apoyo: solo se mencionan delfines y algunas aves.",
+        "Contradice el texto: las crías casi no duermen en las primeras semanas."
+      ],
+      "solution": "El primer párrafo plantea que el delfín respira de forma voluntaria y el segundo explica que duerme con un hemisferio a la vez.",
+      "hint": "Piensa en el problema que plantea el primer párrafo y en la solución del segundo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En el fragmento «línea 15», la palabra «arreglo» significa:",
+      "options": [
+        "una reparación de algo descompuesto",
+        "un acuerdo entre dos personas",
+        "una disposición o manera de organizarse",
+        "un adorno decorativo"
+      ],
+      "answer": 2,
+      "explanations": [
+        "No se habla de nada que esté descompuesto.",
+        "No hay ningún pacto entre personas; es un mecanismo del cerebro.",
+        "«Este arreglo» se refiere al modo en que el cerebro organiza el sueño por turnos.",
+        "Nada tiene que ver con la decoración."
+      ],
+      "solution": "La oración anterior describe cómo se organiza el sueño por hemisferios; «arreglo» alude a esa disposición.",
+      "hint": "Fíjate en qué describe el párrafo anterior a esa oración."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "Por lo que dice el texto sobre las aves, ¿qué puede inferirse de las que duermen en el centro de la bandada?",
+      "options": [
+        "Están menos expuestas al peligro que las del borde, así que pueden dormir con ambos ojos cerrados.",
+        "Duermen menos horas que las del borde.",
+        "No necesitan respirar mientras duermen.",
+        "Son más débiles que las aves del borde."
+      ],
+      "answer": 0,
+      "explanations": [
+        "El texto dice que el descanso se reparte según el riesgo; en el centro hay menos riesgo.",
+        "No se compara el número de horas de sueño.",
+        "No se menciona la respiración de las aves.",
+        "No se habla de su fortaleza física."
+      ],
+      "solution": "Las aves del borde mantienen un ojo abierto hacia fuera y las del centro duermen con ambos cerrados porque el riesgo es menor.",
+      "hint": "Compara qué hacen las aves del borde con las del centro."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 8–10: «Mientras un hemisferio cerebral entra en una fase lenta, parecida al sueño profundo humano, el otro permanece despierto y vigilante»",
+        "Líneas 19–21: «Las crías, además, casi no duermen durante las primeras semanas de vida: madre e hija permanecen activas día y noche»",
+        "Líneas 31–33: «Los estudios que registran la actividad eléctrica sugieren que cada hemisferio recibe su cuota de descanso, aunque en turnos»",
+        "Líneas 27–29: «mantienen abierto el ojo que mira hacia fuera, mientras que los del centro duermen con ambos ojos cerrados»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Describe el sueño unihemisférico en general, no a las aves del centro.",
+        "Trata de las crías de delfín.",
+        "Habla de los estudios eléctricos, no de las aves.",
+        "Contrasta directamente a las aves del borde con las del centro."
+      ],
+      "solution": "El fragmento correcto distingue lo que hacen las aves del borde y las del centro de la bandada.",
+      "hint": "Busca la frase que mencione el centro de la bandada.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué función cumple el cuarto párrafo dentro del texto?",
+      "options": [
+        "Contradecir la explicación sobre el sueño de los delfines.",
+        "Describir cómo cuidan las aves a sus crías.",
+        "Mostrar que otras especies también reparten el descanso según el riesgo, lo que sugiere que el mecanismo no es exclusivo de los delfines.",
+        "Concluir que todos los animales duermen igual."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No la contradice: la apoya con otro ejemplo.",
+        "No se habla de crías de aves.",
+        "Con el ejemplo de las aves amplía la idea más allá de los delfines.",
+        "El ejemplo muestra una variación, no que todos duerman igual."
+      ],
+      "solution": "El párrafo introduce a las aves como ejemplo de un mecanismo parecido.",
+      "hint": "Pregúntate por qué el autor pasa de los delfines a las aves."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué postura mantiene el autor sobre si el sueño por turnos es tan reparador como el sueño completo?",
+      "options": [
+        "Considera que todavía no hay información suficiente para decidirlo.",
+        "Afirma que es igual de reparador.",
+        "Afirma que es claramente menos reparador.",
+        "Considera que la pregunta carece de interés científico."
+      ],
+      "answer": 0,
+      "explanations": [
+        "El último párrafo dice que aún no se sabe con certeza.",
+        "El texto no afirma tal igualdad.",
+        "Tampoco sostiene lo contrario; deja la duda abierta.",
+        "El autor presenta la duda como razonable e interesante."
+      ],
+      "solution": "El texto afirma: «Lo que todavía no se sabe con certeza es si ese descanso alterno es tan reparador».",
+      "hint": "Relee el último párrafo."
+    }
+  ]
+}

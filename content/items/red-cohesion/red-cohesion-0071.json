@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0071",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la opción que completa la oración: «___ haber estudiado poco, Daniela aprobó el examen».",
+  "options": [
+    "Por",
+    "Debido a",
+    "A pesar de",
+    "Gracias a"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Expresaría causa; no es lógico que estudiar poco cause aprobar.",
+    "Expresa causa; el sentido es de contraste.",
+    "Locución concesiva: expresa un obstáculo que no impidió el resultado.",
+    "Atribuye un mérito; estudiar poco no es motivo de agradecimiento."
+  ],
+  "solution": "El hecho de estudiar poco debería impedir aprobar, pero no lo hizo: relación concesiva («a pesar de»).",
+  "hint": "Busca un conector que indique que algo ocurrió aunque se esperaba lo contrario."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0075",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la preposición correcta: «La prueba consiste ___ resolver diez problemas».",
+  "options": [
+    "de",
+    "a",
+    "en",
+    "con"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto.",
+    "Incorrecto.",
+    "«Consistir» rige «en».",
+    "Incorrecto."
+  ],
+  "solution": "El verbo «consistir» se construye con «en».",
+  "hint": "Piensa en «consiste en»."
+}

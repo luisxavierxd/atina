@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la palabra precisa: «Su ___ para las matemáticas sorprendió a los maestros».",
+  "options": [
+    "aptitud",
+    "actitud",
+    "apariencia",
+    "altitud"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Capacidad natural.",
+    "Disposición de ánimo.",
+    "Aspecto externo.",
+    "Altura."
+  ],
+  "solution": "«Aptitud» es capacidad; «actitud» es disposición.",
+  "hint": "Piensa en capacidad."
+}

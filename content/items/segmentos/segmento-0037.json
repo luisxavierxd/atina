@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0037",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.07,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0037",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Qué enunciado debe eliminarse porque no aporta a la justificación de la solicitud?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (3)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Los pasatiempos no sirven como argumento para la beca.",
+        "Explica el peso económico de los pasajes; sustenta la petición.",
+        "Informa sobre la situación económica familiar, relevante para la solicitud.",
+        "Expone la distancia, razón principal de la solicitud."
+      ],
+      "solution": "El enunciado (6) no justifica la beca y resta formalidad a la carta.",
+      "hint": "Descarta lo que no ayuda a convencer al lector.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4)?",
+      "options": [
+        "(3) y (4): Mi casa se encuentra a una hora y media de la escuela porque el gasto diario en pasajes representa una parte considerable del ingreso de mi familia.",
+        "(3) y (4): Mi casa se encuentra a una hora y media de la escuela, por lo que debo tomar dos camiones cada día y el gasto en pasajes representa una parte considerable del ingreso de mi familia.",
+        "(3) y (4): Mi casa se encuentra a una hora y media de la escuela, aunque el gasto diario en pasajes es considerable, tomo dos camiones.",
+        "(3) y (4): Mi casa está lejos, y el gasto en pasajes es alto."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Invierte la causalidad: el gasto no explica la distancia.",
+        "Mantiene la causa y suma el gasto sin repetir información.",
+        "«Aunque» introduce una oposición inexistente y desordena la idea.",
+        "Elimina los datos concretos de distancia y número de camiones."
+      ],
+      "solution": "La clave conserva la relación causa-efecto y agrega el gasto con una conjunción.",
+      "hint": "Verifica que el conector respete la lógica entre distancia y gasto.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (7) precisa mejor qué documentos se anexan?",
+      "options": [
+        "(7): Anexo a esta carta todos los documentos que tengo en mi casa, por si pueden ser útiles.",
+        "(7): Anexo a esta carta mi credencial del equipo de futbol y mi constancia de calificaciones.",
+        "(7): Anexo a esta carta mi constancia de calificaciones y un comprobante de domicilio, que son los documentos solicitados en la convocatoria.",
+        "(7): Anexo a esta carta los papeles más importantes."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es vaga e inapropiada: no precisa lo solicitado.",
+        "Incluye un documento irrelevante y omite el comprobante.",
+        "Nombra los documentos concretos y conserva la referencia a la convocatoria.",
+        "Sigue siendo vaga: no particulariza."
+      ],
+      "solution": "Particularizar es sustituir «los documentos» por los que se piden realmente.",
+      "hint": "Busca la opción que nombre documentos pertinentes.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué enunciado conviene agregar antes de (8) para cerrar la carta con el registro adecuado?",
+      "options": [
+        "Ojalá me contesten pronto porque ya necesito el dinero.",
+        "Les cuento que en mi comunidad casi no hay transporte público.",
+        "Mis amigos también quieren pedir la beca, pero todavía no se deciden.",
+        "Quedo a sus órdenes para cualquier entrevista o aclaración que consideren necesaria."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es informal y presiona de manera inadecuada.",
+        "Repite la situación de (3) en tono coloquial.",
+        "Habla de terceros y no aporta a la solicitud.",
+        "Mantiene el tono formal y ofrece disponibilidad."
+      ],
+      "solution": "Es un cierre formal que complementa el agradecimiento.",
+      "hint": "Cuida el registro formal de la carta.",
+      "operation": "adición"
+    }
+  ]
+}

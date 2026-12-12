@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0088",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "¿Qué opción usa correctamente los signos de interrogación?",
+  "options": [
+    "A qué hora llega el autobús?",
+    "¿A qué hora llega el autobús¿",
+    "A qué hora llega el autobús¿",
+    "¿A qué hora llega el autobús?"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Falta el signo de apertura.",
+    "El signo final está invertido.",
+    "Signos mal colocados.",
+    "Lleva signo de apertura y de cierre."
+  ],
+  "solution": "En español las preguntas llevan ¿ al inicio y ? al final.",
+  "hint": "Recuerda que el español usa dos signos distintos."
+}

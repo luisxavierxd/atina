@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0070",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la opción correcta: «Nos dimos cuenta ___ el error era grave».",
+  "options": [
+    "que",
+    "en que",
+    "de que",
+    "a que"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Queísmo.",
+    "Preposición incorrecta.",
+    "«Darse cuenta de» exige preposición.",
+    "Preposición incorrecta."
+  ],
+  "solution": "«Darse cuenta» rige «de»; omitirla es queísmo.",
+  "hint": "Verbo que exige preposición «de»."
+}

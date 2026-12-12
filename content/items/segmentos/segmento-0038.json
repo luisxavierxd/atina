@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0038",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0038",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué enunciado debe eliminarse porque repite lo dicho en otro enunciado?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Reitera sin añadir información lo explicado en (6).",
+        "Aporta el origen del drenaje, que no se dice en otro lugar.",
+        "Explica el resultado histórico del drenaje; es la versión completa de la idea.",
+        "Describe el sistema de diques, información distinta a (3)."
+      ],
+      "solution": "El enunciado (7) duplica la idea de (6) con otras palabras.",
+      "hint": "Compara (6) y (7) para ver cuál agrega menos.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Cuál reescritura de (2) sustituye la lista de nombres por un término general sin perder datos necesarios?",
+      "options": [
+        "(2): Los lagos de Texcoco y Chalco formaban un sistema de aguas dulces y saladas rodeado de montañas.",
+        "(2): Los lagos formaban un sistema rodeado de montañas.",
+        "(2): Los lagos de Texcoco, Xaltocan, Zumpango, Xochimilco, Chalco y otros formaban un sistema de aguas dulces y saladas.",
+        "(2): Esos cinco lagos formaban un sistema de aguas dulces y saladas rodeado de montañas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Reduce la lista a dos lagos: pierde información.",
+        "Omite el dato de aguas dulces y saladas, necesario para entender (4).",
+        "Añade «y otros» y contradice «cinco lagos» de (1).",
+        "Resume la lista con «esos cinco lagos», dato ya dado en (1), y conserva el sentido."
+      ],
+      "solution": "Generalizar sin perder datos clave: «esos cinco lagos» sustituye la lista y mantiene el contraste dulce/salado que usa (4).",
+      "hint": "Revisa qué información de (2) se necesita después.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4)?",
+      "options": [
+        "(3) y (4): Los mexicas fundaron Tenochtitlan en un islote del lago de Texcoco, ya que construyeron calzadas y levantaron diques para cultivar.",
+        "(3) y (4): Los mexicas fundaron Tenochtitlan en un islote del lago de Texcoco y construyeron calzadas para comunicarse con la orilla, también levantaron diques que separaban el agua dulce de la salada y permitían cultivar en las chinampas.",
+        "(3) y (4): Los mexicas fundaron Tenochtitlan en un islote del lago de Texcoco, construyeron calzadas para comunicarse con la orilla y levantaron diques que separaban el agua dulce de la salada y permitían cultivar en las chinampas.",
+        "(3) y (4): Los mexicas fundaron Tenochtitlan, aunque construyeron calzadas y diques separados del agua dulce."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Ya que» invierte la lógica y se pierde información.",
+        "Mantiene la información, pero une dos oraciones con una coma.",
+        "Encadena las tres acciones de los mexicas sin repetir el sujeto.",
+        "«Aunque» crea una oposición inexistente y omite datos."
+      ],
+      "solution": "La clave coordina las acciones con comas y «y» y conserva todos los datos.",
+      "hint": "Cuida que no queden comas entre cláusulas independientes.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué enunciado conviene agregar después de (3) para ejemplificar las calzadas?",
+      "options": [
+        "Hoy el Zócalo es una plaza muy visitada por turistas de todo el mundo.",
+        "Por ejemplo, la calzada de Iztapalapa unía la ciudad con tierra firme hacia el sur.",
+        "Los mexicas hablaban náhuatl y pagaban tributo con productos del campo.",
+        "Las calzadas se llenaban de vendedores de tamales cada mañana."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Desvía hacia la actualidad y no ejemplifica las calzadas.",
+        "Ofrece un ejemplo concreto de calzada y se vincula con (3).",
+        "Dato correcto pero ajeno a las calzadas.",
+        "Detalle anecdótico sin respaldo y sin relación con el propósito de comunicación."
+      ],
+      "solution": "El ejemplo concreto amplía la idea de las calzadas sin cambiar de tema.",
+      "hint": "La adición debe estar anclada a lo que dice (3).",
+      "operation": "adición"
+    }
+  ]
+}

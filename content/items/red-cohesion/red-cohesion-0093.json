@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Ana trajo pan, queso y jamón, Luis; refrescos y frutas, y yo los postres.",
+    "Ana trajo pan; queso y jamón, Luis, refrescos; y frutas, yo los postres.",
+    "Ana trajo pan, queso y jamón, Luis, refrescos y frutas; y yo los postres;",
+    "Ana trajo pan, queso y jamón; Luis, refrescos y frutas; y yo, los postres."
+  ],
+  "answer": 3,
+  "explanations": [
+    "Las separaciones no coinciden con las unidades de sentido.",
+    "Rompe las enumeraciones.",
+    "Mezcla comas y cierre con punto y coma.",
+    "El punto y coma separa series que ya llevan comas; la coma sustituye al verbo omitido."
+  ],
+  "solution": "Cuando los miembros de una enumeración ya llevan comas, se separan con punto y coma.",
+  "hint": "Busca la opción que separa a cada persona con su lista."
+}

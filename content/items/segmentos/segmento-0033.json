@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0033",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0033",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): Cuando el agua se calienta más de lo habitual, los corales expulsan esas algas y pierden su color, fenómeno conocido como blanqueamiento; aunque un coral blanqueado no está muerto, se debilita, es más vulnerable a las enfermedades y, si el calor persiste, puede morir.",
+        "(4) y (5): Cuando el agua se calienta más de lo habitual, los corales expulsan esas algas y pierden su color, por lo tanto no están muertos, aunque se debilitan.",
+        "(4) y (5): Cuando el agua se calienta más de lo habitual, los corales expulsan esas algas, ya que un coral blanqueado se debilita y puede morir.",
+        "(4) y (5): Cuando el agua se calienta más de lo habitual, los corales expulsan esas algas y pierden su color, un coral blanqueado no está muerto, pero se debilita y puede morir."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Respeta la gradación del daño: pérdida de color, debilitamiento y posible muerte.",
+        "«Por lo tanto» convierte un dato en consecuencia lógica y omite la posible muerte.",
+        "Invierte la relación causal entre expulsar las algas y el blanqueamiento.",
+        "Comas entre cláusulas independientes y pérdida del dato de enfermedades."
+      ],
+      "solution": "La clave coordina los hechos con punto y coma y «aunque», que conserva la matización.",
+      "hint": "Mira qué relación hay entre blanqueamiento y muerte.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.7,
+      "stem": "¿Cuál reescritura de (2) sustituye la enumeración de animales por un término general sin cambiar el sentido?",
+      "options": [
+        "(2): Esta riqueza se debe a que los corales construyen estructuras calcáreas que ofrecen refugio, alimento y zonas de reproducción solo a peces.",
+        "(2): Esta riqueza se debe a que los corales construyen estructuras calcáreas que ofrecen refugio, alimento y zonas de reproducción a una enorme variedad de organismos marinos.",
+        "(2): Esta riqueza se debe a que los corales construyen estructuras calcáreas que ofrecen refugio a todos los seres vivos del planeta.",
+        "(2): Esta riqueza se debe a que los corales construyen estructuras calcáreas que ofrecen refugio, alimento y zonas de reproducción a peces, crustáceos, moluscos, estrellas de mar y tortugas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Reduce el grupo a uno solo y contradice «riqueza».",
+        "«Organismos marinos» abarca peces, crustáceos y moluscos.",
+        "Sobregeneraliza y pierde alimento y reproducción.",
+        "Amplía la lista en lugar de generalizarla."
+      ],
+      "solution": "Generalizar implica un término abarcador sin salirse del contexto.",
+      "hint": "Busca una categoría que incluya los tres grupos.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Cuál reescritura de (6) concreta los otros factores humanos sin repetir el calentamiento?",
+      "options": [
+        "(6): Además, el cambio climático, que calienta el agua, agrava el problema.",
+        "(6): Además, la sobrepoblación de peces en el arrecife agrava el problema.",
+        "(6): Además, la contaminación por fertilizantes que arrastran los ríos y el exceso de turismo en las zonas de buceo agravan el problema.",
+        "(6): Además, otros problemas ambientales y sociales agravan la situación."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Repite el factor ya explicado en (4).",
+        "No es un factor humano y se contradice con (1).",
+        "Concreta factores humanos distintos del calor.",
+        "Sigue siendo vaga."
+      ],
+      "solution": "Particulariza con causas humanas coherentes y no redundantes.",
+      "hint": "Revisa cuál ejemplo es realmente «humano» y distinto de (4).",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para explicar por qué la pérdida de las algas afecta al coral?",
+      "options": [
+        "Los arrecifes más extensos del mundo se encuentran frente a las costas de Australia.",
+        "Los corales pueden crecer apenas unos centímetros al año.",
+        "Las algas microscópicas pertenecen a un grupo muy distinto al de las plantas terrestres.",
+        "Sin las algas, el coral deja de recibir buena parte de la energía que obtenía de ellas mediante la fotosíntesis."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Dato correcto pero desvía el argumento.",
+        "Es verdadero pero no explica el efecto de perder las algas.",
+        "Dato tangencial sin relación con el daño.",
+        "Conecta la pérdida de las algas con la energía mencionada en (3)."
+      ],
+      "solution": "La adición explica el efecto de la expulsión de las algas con información de (3).",
+      "hint": "Relaciona (3) con (4).",
+      "operation": "adición"
+    }
+  ]
+}

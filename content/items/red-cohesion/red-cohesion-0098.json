@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Juan estudió medicina; Pedro, derecho; y Luis, ingeniería.",
+    "Juan estudió medicina; Pedro derecho; y Luis ingeniería.",
+    "Juan estudió, medicina; Pedro, derecho y Luis, ingeniería.",
+    "Juan estudió medicina Pedro, derecho; y, Luis ingeniería."
+  ],
+  "answer": 0,
+  "explanations": [
+    "La coma indica el verbo omitido y el punto y coma separa cada miembro.",
+    "Falta la coma del verbo elidido.",
+    "Coma entre verbo y complemento.",
+    "Puntuación caótica."
+  ],
+  "solution": "La coma sustituye al verbo omitido (elipsis) y el punto y coma separa los miembros.",
+  "hint": "Observa en qué parejas desaparece el verbo."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0079",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Ordena los enunciados. 1. Un ejemplo es la fotosíntesis, mediante la cual las plantas producen su alimento. 2. En síntesis, sin estos procesos la vida tal como la conocemos no existiría. 3. Los procesos biológicos son secuencias de reacciones que mantienen vivo a un organismo. 4. Otro ejemplo es la respiración celular, que libera la energía de los nutrientes.",
+  "options": [
+    "3-4-1-2",
+    "3-1-4-2",
+    "1-3-4-2",
+    "3-1-2-4"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Otro ejemplo» antecede a «Un ejemplo».",
+    "Definición, ejemplos y conclusión.",
+    "El ejemplo aparece antes de la definición.",
+    "La conclusión queda antes del segundo ejemplo."
+  ],
+  "solution": "Texto expositivo: definición, ejemplos («un... otro») y conclusión («en síntesis»).",
+  "hint": "Los marcadores «un ejemplo/otro ejemplo/en síntesis» fijan el orden."
+}

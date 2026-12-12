@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0083",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "¿En qué oración están bien usados los dos puntos?",
+  "options": [
+    "Para la receta necesitas lo siguiente: huevos, harina y leche.",
+    "Necesitas: huevos, harina y leche.",
+    "Los ingredientes son: huevos, harina y leche.",
+    "Para la receta: necesitas huevos, harina y leche."
+  ],
+  "answer": 0,
+  "explanations": [
+    "Los dos puntos siguen a un enunciado completo que anuncia una enumeración.",
+    "No se escriben dos puntos entre el verbo y su complemento.",
+    "Separan el verbo «son» de su atributo.",
+    "Interrumpen la oración sin anunciar una enumeración."
+  ],
+  "solution": "Los dos puntos se escriben tras una oración completa que anuncia una enumeración.",
+  "hint": "No deben separar el verbo de lo que este requiere."
+}

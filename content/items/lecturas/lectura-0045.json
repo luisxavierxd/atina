@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0045",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0045",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la idea central del texto?",
+      "options": [
+        "Dolmen es la mejor variedad en cualquier condición y debe sembrarse en todas las parcelas.",
+        "Las variedades de amaranto toleran la sal de manera muy distinta, y estos resultados de laboratorio aún no bastan para recomendar una en el campo.",
+        "La sal en el agua no afecta la germinación del amaranto hasta llegar a 12 g/L.",
+        "Las pruebas de laboratorio son inútiles para decidir qué sembrar."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Dolmen es la peor en agua dulce; el texto no la declara mejor en todo.",
+        "Recoge las diferencias entre variedades y la cautela final.",
+        "La sal ya reduce la germinación de varias variedades desde 4 u 8 g/L.",
+        "El texto no las descarta: dice que deben complementarse con pruebas en campo."
+      ],
+      "solution": "La tabla y el segundo párrafo muestran comportamientos distintos; el último pide medir plántulas y probar en campo.",
+      "hint": "Combina lo que muestran los datos con lo que advierte el último párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "Si el porcentaje de germinación de Brisa a 8 g/L se aplica a las 200 semillas sembradas, ¿cuántas semillas de Brisa germinaron a esa concentración?",
+      "options": [
+        "156",
+        "78",
+        "122",
+        "44"
+      ],
+      "answer": 0,
+      "explanations": [
+        "El 78 % de 200 semillas es 156.",
+        "78 es el porcentaje, no el número de semillas.",
+        "122 no corresponde a ningún cálculo con los datos.",
+        "44 es el número de semillas que no germinaron."
+      ],
+      "solution": "200 × 0.78 = 156 semillas.",
+      "hint": "Multiplica el total de semillas por el porcentaje de la fila de Brisa en la columna de 8 g/L."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué puede inferirse sobre la variedad Cobre?",
+      "options": [
+        "Es la mejor opción en cualquier suelo, porque germina más en agua dulce.",
+        "Pierde su ventaja en agua dulce frente a Dolmen solo por azar.",
+        "Sería una mala opción para parcelas cuyo riego deje concentraciones altas de sal.",
+        "Su germinación aumenta cuando se añade más sal."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Su ventaja en agua dulce no compensa el desplome con sal.",
+        "Cobre sí supera a Dolmen en agua dulce más allá del margen de azar (97 % frente a 90 %).",
+        "Su germinación cae de 85 % a 40 % al pasar de 4 a 8 g/L.",
+        "Ocurre lo contrario: baja al aumentar la sal."
+      ],
+      "solution": "El texto señala que Cobre «se desploma en cuanto la concentración sube».",
+      "hint": "Mira qué le pasa a Cobre al aumentar la sal."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 17–18: «Dolmen paga ese aguante con un costo: en agua sin sal es la variedad en la que menos semillas germinan»",
+        "Líneas 13–14: «Cobre es la que mejor germina en agua dulce, pero se desploma en cuanto la concentración sube»",
+        "Líneas 22–23: «Por eso, en agua dulce, Alba, Brisa y Cobre no pueden distinguirse entre sí»",
+        "Líneas 26–27: «Una semilla que brota en una caja de laboratorio todavía debe sobrevivir al calor, a las plagas»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de Dolmen, no de Cobre.",
+        "Describe directamente cómo cae Cobre al subir la sal.",
+        "Trata del margen de azar en agua dulce.",
+        "Se refiere a los límites de la prueba de laboratorio."
+      ],
+      "solution": "Solo el primer fragmento relaciona a Cobre con la subida de la concentración de sal.",
+      "hint": "Busca la oración donde Cobre se mencione junto con la concentración de sal.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "En «línea 17», la expresión «paga ese aguante con un costo» significa que Dolmen:",
+      "options": [
+        "necesita más dinero para sembrarse en suelos salinos.",
+        "recibe un beneficio económico por resistir la sal.",
+        "tiene un precio de venta más alto que las demás variedades.",
+        "sacrifica algo, la germinación en agua dulce, a cambio de resistir mejor la sal."
+      ],
+      "answer": 3,
+      "explanations": [
+        "No se habla de dinero, el costo es biológico.",
+        "El «costo» es una desventaja, no un beneficio.",
+        "El texto no menciona precios de venta.",
+        "Es un uso figurado: resistir la sal tiene una desventaja."
+      ],
+      "solution": "La oración siguiente aclara el costo: en agua sin sal es la variedad con menos semillas germinadas.",
+      "hint": "Lee lo que viene después de los dos puntos."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Cuál de las siguientes razones respalda mejor la decisión del equipo de repetir la prueba en campo antes de recomendar una variedad?",
+      "options": [
+        "En el campo la sal se acumula de manera irregular y hay otros factores, como el calor y las plagas, que el laboratorio no reproduce.",
+        "Los resultados de laboratorio fueron demasiado parecidos entre las cuatro variedades.",
+        "En el laboratorio ninguna semilla logró germinar con sal.",
+        "El equipo ya sabe que Dolmen germina menos que las otras en agua dulce y quiere confirmarlo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "El texto da exactamente esas razones.",
+        "Las variedades difieren mucho a 8 y 12 g/L.",
+        "Sí germinaron semillas con sal, en distintos porcentajes.",
+        "Eso ya está en la tabla; no justifica la prueba en campo."
+      ],
+      "solution": "El último párrafo menciona calor, plagas y la acumulación irregular de sal en las parcelas.",
+      "hint": "Revisa el último párrafo."
+    }
+  ]
+}

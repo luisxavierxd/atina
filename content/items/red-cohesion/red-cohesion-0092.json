@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «Los alumnos y las alumnas ___ convocados a la ceremonia».",
+  "options": [
+    "fue",
+    "ha sido",
+    "había",
+    "fueron"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Singular: incorrecto.",
+    "Singular: incorrecto.",
+    "Singular: incorrecto.",
+    "Sujeto compuesto plural."
+  ],
+  "solution": "Los dos núcleos coordinados forman un sujeto plural: verbo plural.",
+  "hint": "Hay dos grupos unidos por «y»."
+}

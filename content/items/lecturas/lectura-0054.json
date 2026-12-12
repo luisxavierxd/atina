@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0054",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "inf-inferencia",
+      "w": 1
+    }
+  ],
+  "b": 0.02,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0054",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué se puede inferir de la actitud del autor hacia la costumbre de presumir cuántos libros se han leído?",
+      "options": [
+        "La considera la mejor forma de medir el hábito de la lectura.",
+        "La considera dañina para quienes leen poco.",
+        "La considera una medida limitada que deja fuera algo más valioso.",
+        "La considera una moda reciente que pronto desaparecerá."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: el autor señala que casi nunca incluye lo más valioso.",
+        "Incorrecta: no habla de daño a otros lectores.",
+        "Correcta: la compara con una «aritmética» o «contabilidad» que omite el valor de releer.",
+        "Incorrecta: no dice que sea reciente ni que vaya a desaparecer."
+      ],
+      "solution": "Dice que esa aritmética «casi nunca incluye» una operación que «vale más que cualquier suma».",
+      "hint": "Atiende al lenguaje contable que emplea en el primer párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 4–6: «Sostengo que volver a un libro conocido no es perder el tiempo, sino la manera más segura de descubrir cuánto hemos cambiado.»",
+        "Líneas 2–4: «Esa aritmética de la lectura tiene algo de contabilidad, y casi nunca incluye una operación que, a mi juicio, vale más que cualquier suma»",
+        "Líneas 7–8: «El argumento más común contra la relectura es práctico: hay demasiados libros y una sola vida.»",
+        "Líneas 36–37: «Por eso, la próxima vez que alguien presuma de cuántos libros ha leído, conviene preguntarle cuántos ha vuelto a leer.»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: formula la tesis sobre la relectura, pero no valora la costumbre de presumir cantidades.",
+        "Correcta: critica la «aritmética» de la lectura por omitir la relectura.",
+        "Incorrecta: expone el argumento contrario a la relectura, no la actitud del autor hacia la cantidad.",
+        "Incorrecta: es una recomendación final; no explica por qué la cantidad es una medida limitada."
+      ],
+      "solution": "La frase califica la cuenta de libros de «contabilidad» que ignora algo de más valor.",
+      "hint": "Busca dónde el autor califica la forma de medir las lecturas.",
+      "evidenceFor": "q1"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En el segundo párrafo, el ejemplo de quien lee a los diecisiete años y a los cuarenta una novela sobre una familia sirve para",
+      "options": [
+        "ilustrar que el significado de un texto depende también del momento y la experiencia del lector",
+        "demostrar que las novelas sobre familias son las más adecuadas para releer",
+        "probar que los jóvenes comprenden peor los libros que los adultos",
+        "sostener que la lectura debe empezar a edades tempranas"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el autor concluye que sería «como leer otro libro» sin que cambie el texto.",
+        "Incorrecta: el género o tema no es el punto; es un ejemplo de lector cambiante.",
+        "Incorrecta: no se compara la capacidad de comprensión, sino la perspectiva.",
+        "Incorrecta: no se habla de la edad ideal para empezar a leer."
+      ],
+      "solution": "El ejemplo respalda la premisa de que «lo que significa depende también de quien lo recibe».",
+      "hint": "Ubica la idea que el ejemplo viene a ilustrar."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "Según los datos del club de lectura, ¿aproximadamente qué proporción de quienes releyeron un libro consideró más reveladora la segunda lectura?",
+      "options": [
+        "Alrededor de la mitad de todos los socios",
+        "Dos de cada tres socios del club",
+        "Menos de la cuarta parte de quienes releyeron",
+        "Cerca de las tres cuartas partes de quienes releyeron"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: 61 de 120 sería cerca de la mitad, pero esa proporción se calcula sobre todos los socios, no sobre quienes releyeron.",
+        "Incorrecta: 78 de 120 (el 65 %) son quienes releyeron, no quienes la hallaron más reveladora.",
+        "Incorrecta: la proporción real es mucho mayor.",
+        "Correcta: 61 de 78 es aproximadamente 78 %, es decir, cerca de tres cuartas partes."
+      ],
+      "solution": "De los 78 socios que releyeron, 61 la consideraron más reveladora: 61/78 ≈ 78 %.",
+      "hint": "La proporción se calcula sobre quienes releyeron, no sobre los 120 socios."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En la oración línea 22, «salvedad» significa",
+      "options": [
+        "una conclusión que resume todo el texto",
+        "una aclaración que limita o matiza lo dicho",
+        "una prueba que confirma la tesis",
+        "un riesgo que debe evitarse"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto sigue después de ese punto y no concluye.",
+        "Correcta: a continuación el autor admite que no todo libro soporta la relectura.",
+        "Incorrecta: en lugar de confirmar la tesis, la limita.",
+        "Incorrecta: no se habla de un peligro, sino de una excepción."
+      ],
+      "solution": "La salvedad introduce una excepción: no todos los libros soportan la relectura.",
+      "hint": "Mira qué afirma el autor inmediatamente después."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Releer es valioso porque cada lectura cambia con el lector, aunque no todos los libros lo permiten por igual.",
+        "Los libros policiacos no merecen ser leídos más de una vez.",
+        "Los clubes de lectura deben recomendar menos títulos al año.",
+        "Medir cuántos libros se han leído es el mejor modo de evaluar a un lector."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: reúne la tesis y la salvedad del texto.",
+        "Incorrecta: es sólo un ejemplo secundario de libros poco aptos para releerse.",
+        "Incorrecta: el texto no formula ninguna recomendación a los clubes.",
+        "Incorrecta: el texto sostiene lo contrario."
+      ],
+      "solution": "El autor defiende la relectura como medida de cambio personal y admite que sólo funciona con libros «con capas».",
+      "hint": "Une la tesis del primer párrafo con la salvedad del cuarto."
+    }
+  ]
+}

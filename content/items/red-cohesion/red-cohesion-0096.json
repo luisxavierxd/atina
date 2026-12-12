@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige el conector adecuado: «El proyecto avanzará ___ se consigan los fondos».",
+  "options": [
+    "siempre y cuando",
+    "a pesar de que",
+    "puesto que",
+    "aunque"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es condicional y rige subjuntivo.",
+    "Es concesivo; ilógico: avanzar aunque haya fondos no tiene sentido.",
+    "Es causal y pide indicativo.",
+    "Concesivo: cambiaría el sentido."
+  ],
+  "solution": "El avance depende de que se cumpla una condición: «siempre y cuando».",
+  "hint": "El avance está supeditado a algo que aún no sucede."
+}

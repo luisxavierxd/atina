@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0087",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «Tanto el gerente como los empleados ___ de acuerdo con la medida».",
+  "options": [
+    "estuvo",
+    "estaba",
+    "ha estado",
+    "estuvieron"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Singular: no suma ambos sujetos.",
+    "Singular: incorrecto.",
+    "Singular: incorrecto.",
+    "«Tanto... como...» suma sujetos: plural."
+  ],
+  "solution": "La correlación «tanto... como...» tiene valor copulativo y exige verbo plural.",
+  "hint": "¿Cuántas personas aparecen sumadas en el sujeto?"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0064",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "Ordena los enunciados. 1. Después, se secó con una toalla. 2. Daniel se bañó con agua tibia. 3. Finalmente, se vistió y salió.",
+  "options": [
+    "1-2-3",
+    "2-1-3",
+    "3-2-1",
+    "2-3-1"
+  ],
+  "answer": 1,
+  "explanations": [
+    "«Después» no puede abrir.",
+    "Presenta la acción inicial, luego la siguiente y el cierre.",
+    "Invierte la secuencia.",
+    "Se viste antes de secarse."
+  ],
+  "solution": "La secuencia temporal: bañarse, secarse, vestirse; los marcadores «después» y «finalmente» ayudan.",
+  "hint": "Busca el enunciado que no depende de ninguno anterior."
+}

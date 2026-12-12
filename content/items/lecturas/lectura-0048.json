@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0048",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0048",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "Según el Texto A, ¿cuál es la principal ventaja del cobro por bolsa frente a la cuota fija?",
+      "options": [
+        "Es más fácil de cobrar que la cuota fija.",
+        "Obliga a todos los hogares a pagar exactamente lo mismo.",
+        "Crea un incentivo para generar menos basura, porque cada bolsa tiene un precio.",
+        "Elimina la necesidad de reciclar."
+      ],
+      "answer": 2,
+      "explanations": [
+        "La facilidad de cobro era virtud de la cuota fija, no del nuevo esquema.",
+        "El problema de la cuota fija era justamente que todos pagaban igual.",
+        "El texto habla de una «señal de precio» que antes no existía.",
+        "Al contrario, el reciclaje aumentó."
+      ],
+      "solution": "El Texto A explica que antes nadie ganaba nada por reducir su basura y que el cobro por bolsa envía una señal de precio.",
+      "hint": "Busca qué defecto tenía la cuota fija."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "Según los datos del Texto A, un hogar que usara 25 bolsas en un mes pagaría:",
+      "options": [
+        "100 pesos, 10 pesos más que con la cuota fija anterior.",
+        "100 pesos, 10 pesos menos que con la cuota fija anterior.",
+        "75 pesos, 15 pesos menos que con la cuota fija anterior.",
+        "90 pesos, lo mismo que antes."
+      ],
+      "answer": 0,
+      "explanations": [
+        "25 × 4 = 100 pesos, que son 10 más que 90.",
+        "100 supera a 90, no es menor.",
+        "75 no resulta de multiplicar 25 por 4.",
+        "Solo pagaría 90 si usara 22.5 bolsas, no 25."
+      ],
+      "solution": "25 bolsas × 4 pesos = 100 pesos, frente a 90 pesos de la cuota fija.",
+      "hint": "Multiplica el número de bolsas por su precio y compara con la cuota anterior."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "Según el Texto B, ¿qué puede inferirse del aumento de los reportes de tiraderos clandestinos?",
+      "options": [
+        "Que los habitantes de Villaverde reciclan menos que antes.",
+        "Que parte de la reducción de residuos recolectados no implica que se produzca menos basura.",
+        "Que el camión recolector dejó de pasar por las colonias periféricas.",
+        "Que las bolsas oficiales cuestan menos de lo que debían."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no compara el reciclaje con el de antes.",
+        "La basura que ya no se recoge se tira en otros lugares.",
+        "No se menciona que el servicio de recolección se suspendiera.",
+        "No se discute si el precio de las bolsas es correcto."
+      ],
+      "solution": "El Texto B afirma que parte de la basura «se mudó de lugar».",
+      "hint": "Piensa en adónde va la basura que no se tira en bolsa oficial."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué fragmento del Texto B ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 29–31: «Un hogar de seis personas, con niños pequeños y pañales, genera más residuos que una pareja que trabaja y come fuera»",
+        "Líneas 32–34: «El precio de la bolsa es el mismo para todos, pero pesa más sobre quien menos tiene»",
+        "Líneas 25–26: «Una parte de la basura que ya no se recoge no desapareció: se mudó de lugar»",
+        "Líneas 38–40: «Una bolsa subsidiada para familias numerosas, puntos de entrega de reciclables más cercanos a las colonias periféricas»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Trata de las diferencias entre hogares.",
+        "Habla del peso económico del precio.",
+        "Afirma directamente que la basura no recolectada se desplazó.",
+        "Es una propuesta de mejora, no una evidencia."
+      ],
+      "solution": "Solo ese fragmento relaciona la menor recolección con basura que cambió de lugar.",
+      "hint": "Busca la oración sobre la basura que ya no se recoge.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "En el Texto B, en «líneas 33–34», el verbo «pesa» significa:",
+      "options": [
+        "mide más kilogramos.",
+        "representa una carga mayor.",
+        "tiene un valor más alto en la balanza.",
+        "resulta más fácil de llevar."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se trata de peso físico.",
+        "Se usa en sentido figurado: el precio es una carga mayor para los más pobres.",
+        "Tampoco habla de una balanza.",
+        "Es lo contrario de lo que se afirma."
+      ],
+      "solution": "El texto compara el 1.2 % del ingreso con el 0.3 %, es decir, una carga proporcionalmente mayor.",
+      "hint": "Piensa en cuánto representa el gasto del ingreso de cada familia."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "Al comparar ambos textos, ¿qué afirmación del Texto A queda matizada por el Texto B?",
+      "options": [
+        "Que la cuota fija era fácil de cobrar.",
+        "Que el material para reciclaje aumentó de 9 % a 17 %.",
+        "Que las bolsas oficiales cuestan 4 pesos cada una.",
+        "Que la reducción de más de 21 % en los residuos recolectados demuestra que se produce menos basura."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El Texto B no discute la facilidad de cobro.",
+        "El Texto B no cuestiona esa cifra de reciclaje.",
+        "El precio de la bolsa es un dato que B acepta.",
+        "El Texto B señala que parte de lo que dejó de recogerse terminó en tiraderos."
+      ],
+      "solution": "El Texto B sostiene que la cifra de recolección mide lo que llega al camión, no lo que se produce.",
+      "hint": "Identifica qué cifra del Texto A usa el Texto B para plantear su duda."
+    }
+  ]
+}

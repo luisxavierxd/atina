@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0055",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0055",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la idea principal del Texto A?",
+      "options": [
+        "La semana de cuatro días debe aplicarse de inmediato en todas las empresas del país.",
+        "Las oficinas llenas los viernes son la causa de la baja productividad.",
+        "Los resultados del piloto justifican probar la semana de cuatro días, porque trabajar menos días no implica producir menos.",
+        "Los empleados prefieren la semana de cuatro días por el sueldo."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: pide probarla, no aplicarla de golpe a todas las empresas.",
+        "Incorrecta: es un ejemplo para sostener su idea, no la causa de toda la baja productividad.",
+        "Correcta: el autor presenta los resultados del piloto y concluye que no probarla tiene un costo.",
+        "Incorrecta: el texto no habla de sueldos, que se mantienen sin recorte."
+      ],
+      "solution": "El texto A reúne los datos del piloto, rebate la equivalencia entre presencia y rendimiento y concluye que lo razonable es probarla.",
+      "hint": "Fíjate en la conclusión del último párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "En la oración líneas 14–15, «escasear» significa",
+      "options": [
+        "volverse insuficiente o poco abundante",
+        "alargarse más de lo previsto",
+        "dividirse en partes iguales",
+        "aprovecharse con mayor lentitud"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: al disponer de menos días, el tiempo se vuelve limitado y se usa con más cuidado.",
+        "Incorrecta: el contexto habla de acortar la semana, no de alargarla.",
+        "Incorrecta: no se habla de dividir el tiempo en partes iguales.",
+        "Incorrecta: se administra «mejor», no más despacio."
+      ],
+      "solution": "Al acortarse la semana, hay menos tiempo disponible; por eso, dice el autor, se administra mejor.",
+      "hint": "Piensa en qué ocurre con el tiempo cuando se acorta la semana."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "En el Texto A, la frase {{Una oficina llena el viernes por la tarde no es necesariamente una oficina productiva}} se usa para",
+      "options": [
+        "apoyar la idea de que quienes se quedan más tiempo trabajan mejor",
+        "mostrar que los empleados deberían trabajar los viernes",
+        "explicar por qué las renuncias bajaron de once a cuatro",
+        "refutar la suposición de que estar presente equivale a rendir más"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: dice justo lo contrario: estar presente no garantiza productividad.",
+        "Incorrecta: no recomienda que se trabaje los viernes.",
+        "Incorrecta: no relaciona la frase con las renuncias.",
+        "Correcta: el autor contrapone presencia y rendimiento para rebatir a los críticos."
+      ],
+      "solution": "La frase llega justo después de «esa idea confunde presencia con rendimiento».",
+      "hint": "Observa la oración anterior a la frase."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué se puede inferir sobre la postura del autor del Texto B respecto de la semana de cuatro días?",
+      "options": [
+        "Que rechaza por completo la idea porque no mejora la salud de los empleados.",
+        "Que considera la idea digna de seguir estudiándose, pero con más pruebas y en más sectores.",
+        "Que cree que el piloto prueba que la semana de cuatro días funciona en todos los sectores.",
+        "Que acepta la idea con la condición de que se aumente el salario."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: afirma lo contrario: «no significa que la idea deba descartarse».",
+        "Correcta: dice que la idea no debe descartarse y pide ampliar la muestra y los sectores.",
+        "Incorrecta: sostiene que no se puede generalizar a otros sectores.",
+        "Incorrecta: el salario no es un punto de discusión en el Texto B."
+      ],
+      "solution": "El autor critica la generalización del piloto, pero afirma que la idea no debe descartarse y propone ampliar la muestra.",
+      "hint": "Lee el último párrafo del Texto B."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 26–28: «Nadie sabe qué ocurriría con una clínica, una fábrica de turnos continuos o una tienda de abarrotes»",
+        "Líneas 23–24: «Los resultados del piloto de Querétaro son alentadores, pero se ha cometido un error común al presentarlos como una prueba general.»",
+        "Líneas 37–38: «Esto no significa que la idea deba descartarse. Significa que una política pública no debe sostenerse en un solo piloto.»",
+        "Líneas 40–42: «Mientras eso no ocurra, hablar de «la semana de cuatro días» como si fuera una solución universal es vender una promesa»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: plantea una limitación del piloto, pero no revela la postura general del autor.",
+        "Incorrecta: reconoce que los resultados alientan, pero habla de un error de presentación, no de seguir estudiando la idea.",
+        "Correcta: afirma que la idea sigue siendo válida y que hace falta más evidencia.",
+        "Incorrecta: critica la promesa universal, pero no dice si la idea debe estudiarse o descartarse."
+      ],
+      "solution": "La frase aclara que la crítica va contra la generalización del piloto, no contra la idea.",
+      "hint": "Busca dónde el autor aclara qué NO significa su crítica.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "Respecto del dato de que el 83 % de los empleados se sintió menos agotado, ¿cómo se relacionan ambos textos?",
+      "options": [
+        "El Texto A lo presenta como un beneficio; el Texto B lo niega porque la encuesta fue inventada.",
+        "Ambos lo consideran una prueba definitiva de que el modelo debe aplicarse en toda la economía.",
+        "El Texto A lo atribuye a jornadas más largas; el Texto B, a menos días laborales.",
+        "El Texto A lo presenta como un beneficio del piloto; el Texto B lo reinterpreta, pues refleja la semana completa y no la fatiga de cada jornada larga."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: B no niega el dato, lo acepta pero cuestiona lo que mide.",
+        "Incorrecta: B rechaza que sea prueba definitiva; incluso A sólo pide «probar» la idea.",
+        "Incorrecta: invierte las posturas: sólo B habla de jornadas largas.",
+        "Correcta: A lo cita a favor; B lo reinterpreta con el argumento de las jornadas de diez horas."
+      ],
+      "solution": "A cita el 83 % como resultado favorable; B acepta la cifra pero dice que mide la semana, no el agotamiento diario de cada jornada de diez horas.",
+      "hint": "Compara la frase donde el Texto B menciona el 83 %."
+    }
+  ]
+}

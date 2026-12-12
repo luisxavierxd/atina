@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0042",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.07,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0042",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado puede eliminarse sin afectar la progresión argumentativa porque repite una idea ya expresada?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Presenta la objeción que (4) responde; sin ella «no obstante» carece de sentido.",
+        "Reitera que se fomenta el interés por el conocimiento, ya dicho en (5).",
+        "Introduce un beneficio distinto de la calidad de datos.",
+        "Ofrece el ejemplo que concreta la definición de (1)."
+      ],
+      "solution": "(6) es redundante respecto de (5); los demás sostienen la argumentación.",
+      "hint": "Verifica qué enunciado sobra sin romper conectores.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4)?",
+      "options": [
+        "(3) y (4): Los críticos señalan que la información reunida por aficionados puede contener errores, por lo tanto los proyectos incluyen protocolos de verificación, como pedir una fotografía.",
+        "(3) y (4): Los críticos señalan que la información reunida por aficionados puede contener errores de identificación o de medición, no obstante, los proyectos bien diseñados incluyen protocolos de verificación.",
+        "(3) y (4): Los críticos señalan que la información reunida por aficionados puede contener errores de identificación o de medición; sin embargo, los proyectos bien diseñados incluyen protocolos de verificación, como pedir una fotografía o comparar los registros con los de otros participantes.",
+        "(3) y (4): Los críticos señalan que la información reunida por aficionados puede contener errores, porque los proyectos incluyen protocolos de verificación."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Por lo tanto» presenta como consecuencia lo que es una réplica y omite datos.",
+        "Coma entre dos cláusulas independientes; además omite los ejemplos.",
+        "Conserva el contraste con un conector adversativo y puntuación correcta.",
+        "«Porque» invierte la relación lógica."
+      ],
+      "solution": "La réplica de (4) se une al reproche con «sin embargo» y punto y coma.",
+      "hint": "Identifica la relación lógica entre (3) y (4).",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (7) precisa mejor qué controles se requieren?",
+      "options": [
+        "(7): Por todo lo anterior, la ciencia ciudadana es un complemento valioso del trabajo profesional, siempre que se establezcan controles claros, como la capacitación previa de los voluntarios y la revisión de los datos por especialistas.",
+        "(7): Por todo lo anterior, la ciencia ciudadana es un complemento valioso del trabajo profesional, siempre que se establezcan controles, cualesquiera que sean.",
+        "(7): Por todo lo anterior, la ciencia ciudadana es un complemento valioso del trabajo profesional, siempre que se descarten los registros de aficionados.",
+        "(7): Por todo lo anterior, la ciencia ciudadana es un complemento valioso, siempre que se establezcan controles claros para garantizar la calidad."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Concreta los controles de forma coherente con (4).",
+        "Sigue siendo vaga y descuida la calidad.",
+        "Contradice la tesis: eliminar a los aficionados anula la ciencia ciudadana.",
+        "Elimina «del trabajo profesional», sin particularizar."
+      ],
+      "solution": "Particularizar es dar ejemplos de controles sin contradecir el argumento.",
+      "hint": "Fíjate en cuál opción añade ejemplos coherentes.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para explicar la utilidad de los protocolos?",
+      "options": [
+        "Los errores de medición también ocurren en laboratorios, pero son menos frecuentes.",
+        "Cada vez más personas tienen un teléfono con cámara en el bolsillo.",
+        "Gracias a estos filtros, los científicos pueden descartar los registros dudosos antes de utilizarlos en sus análisis.",
+        "Las aves migran en otoño hacia el sur, donde hay más alimento."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un dato no respaldado y desvía el argumento hacia los laboratorios.",
+        "Tangencial: habla de tecnología, no de verificación.",
+        "Vincula los protocolos con su efecto sobre la calidad de datos.",
+        "Retoma el ejemplo de (2) sin relación con los protocolos."
+      ],
+      "solution": "La adición explica para qué sirven los protocolos, completando la réplica.",
+      "hint": "Pregúntate qué consecuencia tienen los filtros.",
+      "operation": "adición"
+    }
+  ]
+}

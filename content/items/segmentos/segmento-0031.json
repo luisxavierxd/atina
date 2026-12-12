@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0031",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.48,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "segmentId": "segmento-0031",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.8,
+      "stem": "¿Qué enunciado debe eliminarse porque no se relaciona con el tema del párrafo?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Explica cómo se transporta el polen; es central para el tema.",
+        "Da un dato sobre el consumo de insectos, que sí se relaciona con el tema.",
+        "Es una preferencia personal sobre bebidas que no aporta nada a la función de los murciélagos.",
+        "Es la conclusión que cierra el párrafo."
+      ],
+      "solution": "El enunciado (4) habla de los gustos del autor y de su tío; eliminarlo mantiene la unidad temática.",
+      "hint": "Busca la oración que habla de otra cosa distinta a los murciélagos.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (5) y (6) en uno solo?",
+      "options": [
+        "(5) y (6): Otras especies de murciélagos se alimentan de insectos durante la noche, por lo tanto una sola colonia puede consumir miles de mosquitos en pocas horas.",
+        "(5) y (6): Otras especies de murciélagos se alimentan de insectos durante la noche, y una sola colonia puede consumir miles de mosquitos, polillas, escarabajos y chinches en pocas horas.",
+        "(5) y (6): Otras especies de murciélagos se alimentan de insectos durante la noche, una sola colonia puede consumir miles de mosquitos, polillas, escarabajos y chinches en pocas horas.",
+        "(5) y (6): Una sola colonia de murciélagos puede consumir miles de insectos durante la noche, pero otras especies no."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El conector «por lo tanto» crea una consecuencia inexistente y se pierden datos.",
+        "Une las dos ideas con «y» sin alterar el sentido ni perder información.",
+        "Une con una coma dos oraciones independientes (coma entre cláusulas).",
+        "«Pero otras especies no» contradice la información original."
+      ],
+      "solution": "La opción correcta fusiona ambos enunciados con una conjunción adecuada y conserva todos los datos.",
+      "hint": "Revisa que el conector respete la relación entre las ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál reescritura de (6) sustituye la enumeración por un término general sin perder el sentido?",
+      "options": [
+        "(6): Una sola colonia puede consumir miles de insectos, entre ellos muchas plagas, en pocas horas.",
+        "(6): Una sola colonia puede consumir miles de mosquitos, polillas, escarabajos, chinches y otros en pocas horas.",
+        "(6): Una sola colonia puede consumir muchas cosas en pocas horas.",
+        "(6): Una sola colonia puede consumir miles de mosquitos en pocas horas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Agrupa la lista en «insectos» y conserva la cantidad y el tiempo.",
+        "Sigue enumerando: no generaliza.",
+        "Es demasiado vaga: «cosas» ya no indica qué comen.",
+        "Reduce la lista a un solo caso; eso es particularizar, no generalizar."
+      ],
+      "solution": "Generalizar es reunir los casos de una lista bajo un término que los abarque; «insectos» lo hace con precisión.",
+      "hint": "Busca el término que incluya mosquitos, polillas, escarabajos y chinches.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Qué enunciado conviene agregar después de (2) para explicar por qué es importante el transporte del polen?",
+      "options": [
+        "Los murciélagos duermen de cabeza, colgados en cuevas, durante el día.",
+        "Muchas personas piensan que los murciélagos son peligrosos.",
+        "Las flores de los jardines suelen ser rojas y amarillas.",
+        "Este traslado permite que las flores se fecunden y produzcan frutos y semillas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es un dato curioso pero no explica la importancia del polen.",
+        "Cambia el tema hacia la mala fama del animal.",
+        "Dato irrelevante para la polinización.",
+        "Explica la consecuencia del transporte del polen y enlaza con (3)."
+      ],
+      "solution": "La adición debe aportar información nueva y pertinente: la fecundación es el efecto del transporte del polen.",
+      "hint": "Pregúntate qué consecuencia tiene que el polen pase de una flor a otra.",
+      "operation": "adición"
+    }
+  ]
+}

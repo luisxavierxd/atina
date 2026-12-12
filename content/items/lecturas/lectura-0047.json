@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0047",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "passageId": "lectura-0047",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Un sistema de semáforos que se adapta a la fila redujo la espera en casi todos los cruces probados, aunque sus resultados requieren cautela.",
+        "Los semáforos de programa fijo deben eliminarse de todas las ciudades.",
+        "El tiempo de espera de los peatones es más importante que el de los conductores.",
+        "El cruce de la Estación demostró que el nuevo sistema no funciona."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Resume los resultados y la advertencia final.",
+        "El texto no propone eliminarlos; la ciudad aún no decide ampliar el sistema.",
+        "El texto no jerarquiza a unos sobre otros; pide medir a ambos.",
+        "En ese cruce no hubo mejora porque el flujo es parejo, no porque el sistema falle."
+      ],
+      "solution": "Tres cruces mejoraron, uno no, y el último párrafo pide medir un año y registrar a los peatones.",
+      "hint": "Piensa en los resultados y en cómo termina el texto."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la diferencia, en segundos, entre la reducción del tiempo de espera en el cruce Hospital y la del cruce Norte?",
+      "options": [
+        "12 segundos",
+        "6 segundos",
+        "28 segundos",
+        "16 segundos"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Hospital bajó 28 s (80 − 52) y Norte 16 s (74 − 58); 28 − 16 = 12.",
+        "6 no resulta de restar las reducciones.",
+        "28 es solo la reducción del Hospital.",
+        "16 es solo la reducción del cruce Norte."
+      ],
+      "solution": "Hospital: 80 − 52 = 28 s. Norte: 74 − 58 = 16 s. Diferencia: 12 s.",
+      "hint": "Calcula primero cuánto bajó el tiempo en cada cruce."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿En qué tipo de cruce sería menos útil el sistema que mira la fila?",
+      "options": [
+        "En uno con muchos autos en horas pico y pocos a mediodía.",
+        "En uno cercano a un hospital con turnos.",
+        "En uno donde el flujo de vehículos es constante a lo largo del día.",
+        "En uno con filas muy largas por la mañana."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Ese es el caso donde el sistema más ayuda.",
+        "Hospital fue el cruce con mayor mejora.",
+        "Si el flujo es parejo, el programa fijo ya está bien ajustado.",
+        "Las filas largas son justo lo que el sistema reparte mejor."
+      ],
+      "solution": "En el cruce de la Estación el flujo es parejo y no hubo mejora.",
+      "hint": "Piensa en el único cruce que no mejoró y por qué."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 3–5: «El programa se calcula una sola vez, con conteos de tráfico hechos en un par de mañanas, y se queda así durante años»",
+        "Líneas 24–25: «el flujo es parejo durante todo el día, de modo que el programa fijo ya estaba bien ajustado y no había mucho que mejorar»",
+        "Líneas 28–29: «el tiempo de espera de los peatones subió de 38 a 49 segundos»",
+        "Líneas 26–27: «Para empezar, el promedio incluye solo a los conductores»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Describe cómo se programan los semáforos fijos.",
+        "Explica por qué no hubo mejora donde el flujo no cambia.",
+        "Se refiere a los peatones del Mercado.",
+        "Señala una limitación de la medición."
+      ],
+      "solution": "Solo el primer fragmento relaciona el flujo constante con la ausencia de mejora.",
+      "hint": "Busca la oración sobre el cruce de la Estación.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En «líneas 29–30», la palabra «descartar» significa:",
+      "options": [
+        "tirar algo a la basura.",
+        "elegir una opción entre varias.",
+        "medir de nuevo un valor.",
+        "dejar fuera una posibilidad, considerándola falsa."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es otro sentido de la palabra, no el del texto.",
+        "Es lo contrario: no elegir, sino excluir.",
+        "No se trata de volver a medir.",
+        "Se refiere a poder afirmar que otros factores no influyeron."
+      ],
+      "solution": "La frase dice que tres meses no bastan para afirmar que la lluvia u otros factores no influyeron.",
+      "hint": "Piensa en qué quiere el autor poder afirmar sobre la lluvia."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué objeción plantea el texto a los resultados favorables?",
+      "options": [
+        "Que el sistema cuesta demasiado.",
+        "Que solo se midió a los conductores y que el periodo de prueba fue breve.",
+        "Que los conductores del cruce Norte no notaron la diferencia.",
+        "Que las cámaras fallaron durante la prueba."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no menciona costos.",
+        "El último párrafo señala ambas limitaciones.",
+        "El cruce Norte tuvo una mejora de 22 %.",
+        "No se habla de fallas técnicas."
+      ],
+      "solution": "El texto dice que el promedio incluye solo a conductores y que tres meses son poco.",
+      "hint": "Relee el último párrafo."
+    }
+  ]
+}

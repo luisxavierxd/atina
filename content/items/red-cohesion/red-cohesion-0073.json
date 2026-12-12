@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0073",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-jwge-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "La doctora Elena Ruiz directora del hospital, anunció nuevas medidas.",
+    "La doctora Elena Ruiz, directora del hospital anunció nuevas medidas.",
+    "La doctora Elena Ruiz, directora del hospital, anunció nuevas medidas.",
+    "La doctora Elena Ruiz, directora, del hospital, anunció nuevas medidas."
+  ],
+  "answer": 2,
+  "explanations": [
+    "Falta la coma de apertura de la aposición.",
+    "Falta la coma de cierre.",
+    "La aposición explicativa va entre comas.",
+    "Comas internas que fragmentan la aposición."
+  ],
+  "solution": "Las aposiciones explicativas se encierran entre comas.",
+  "hint": "Fíjate en el fragmento que aclara quién es la doctora."
+}
