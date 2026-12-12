@@ -23,6 +23,7 @@ const REVIEW_RESERVE = Number(args['review-reserve'] ?? 20);
 const MAX_TASKS = Number(args['max-tasks'] ?? 60);
 const MODEL = args.model ?? 'gemini-4-neon-high';
 const REVIEWER = args.reviewer ?? 'claude-sonnet-5-5-medium';
+const GEMINI_REVIEWER = args['gemini-reviewer'] ?? 'gemini-4-hydrogen-medium';
 const CONC = Number(args.concurrency ?? 3);
 const RUNS = join(ROOT, '.runs');
 mkdirSync(RUNS, { recursive: true });
@@ -116,12 +117,20 @@ for (let round = 1, budget = MAX_TASKS; budget > 0; round++) {
 log('verificación de Matemáticas:', run('python', ['-X', 'utf8', 'pipeline/verify_math.py', '--promote']).split('\n').pop());
 log('filtros de Lectura:', run('npx', ['vite-node', 'pipeline/verify-lr.ts', '--', '--promote']).split('\n').pop());
 
-// --- 3. Revisión a ciegas con otro modelo, si queda cuota de Claude.
+// --- 3. Revisión a ciegas, cruzada por familias: lo de Gemini lo revisa Claude y viceversa.
+//     Cada mitad corre sólo si la familia revisora tiene cuota.
+const review = (family, reviewer) =>
+  log(run('npx', ['vite-node', 'pipeline/review-llm.ts', '--', '--model', reviewer, '--only-family', family, '--concurrency', String(CONC), '--limit', '400']).split('\n').pop());
 const cl = usage('Claude and GPT models');
 if (cl.five > REVIEW_RESERVE && cl.week > REVIEW_RESERVE) {
-  log(`revisión a ciegas con ${REVIEWER} (Claude ${cl.five} %)`);
-  log(run('npx', ['vite-node', 'pipeline/review-llm.ts', '--', '--model', REVIEWER, '--concurrency', String(CONC), '--limit', '400']).split('\n').pop());
-} else log(`revisión a ciegas pospuesta: Claude ${cl.five} % (5 h), ${cl.week} % (semana)`);
+  log(`revisión de lo generado por Gemini con ${REVIEWER} (Claude ${cl.five} %)`);
+  review('gemini', REVIEWER);
+} else log(`revisión de lo generado por Gemini pospuesta: Claude ${cl.five} % (5 h), ${cl.week} % (semana)`);
+const gm = usage('Gemini Models');
+if (gm.five > REVIEW_RESERVE && gm.week > REVIEW_RESERVE) {
+  log(`revisión de lo generado por Claude con ${GEMINI_REVIEWER} (Gemini ${gm.five} %)`);
+  review('claude', GEMINI_REVIEWER);
+} else log(`revisión de lo generado por Claude pospuesta: Gemini ${gm.five} % (5 h), ${gm.week} % (semana)`);
 
 // --- 4. Banco y reporte.
 log(run('npm', ['run', 'content']).split('\n').pop());
