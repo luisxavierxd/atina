@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0003",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.68,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0003",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Cuál es la mejor integración de (2) y (3)?",
+      "options": [
+        "(2) y (3): Las ciclovías separan a los ciclistas de los automóviles, las ciclovías reducen el riesgo de accidentes.",
+        "(2) y (3): Las ciclovías separan a los ciclistas de los automóviles y, así, reducen el riesgo de accidentes.",
+        "(2) y (3): Las ciclovías separan a los ciclistas de los automóviles, pero reducen el riesgo de accidentes.",
+        "(2) y (3): Los automóviles reducen el riesgo de accidentes en las ciclovías."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Repite y coma en cadena.",
+        "Une causa y consecuencia con «así».",
+        "«Pero» marca oposición falsa.",
+        "Invierte el sentido."
+      ],
+      "solution": "Relación causa-consecuencia con un solo sujeto.",
+      "hint": "Identifica la causa y la consecuencia.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Cuál reescritura de (4) la hace más precisa?",
+      "options": [
+        "(4): Pedalear es muy bueno para la salud de las personas.",
+        "(4): Pedalear fortalece el corazón, mejora la resistencia y ayuda a controlar el peso.",
+        "(4): Pedalear cura todas las enfermedades.",
+        "(4): Pedalear es cansado, pero sirve."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sigue siendo general.",
+        "Detalla beneficios concretos.",
+        "Exagera.",
+        "Cambia el sentido."
+      ],
+      "solution": "Concreta los beneficios.",
+      "hint": "Elige beneficios verosímiles.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado debe eliminarse porque repite lo ya dicho?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Aporta el beneficio ambiental; el repetido es (6).",
+        "Aporta el beneficio para la salud.",
+        "Introduce requisitos.",
+        "Repite que la bicicleta no contamina, ya dicho en (5)."
+      ],
+      "solution": "(6) repite (5).",
+      "hint": "Busca dos enunciados sobre contaminación.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Cuál reescritura de (7) sustituye la lista por un término general?",
+      "options": [
+        "(7): Para que este medio funcione, se necesitan estacionamientos seguros y talleres.",
+        "(7): Para que este medio funcione, se necesitan cosas.",
+        "(7): Para que este medio funcione, se necesita infraestructura adecuada y educación vial.",
+        "(7): Para que este medio funcione, solo se necesita voluntad."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Recorta.",
+        "Es vaga.",
+        "Reúne servicios físicos y campañas.",
+        "Cambia el sentido."
+      ],
+      "solution": "«Infraestructura y educación vial» engloba la lista.",
+      "hint": "Debe abarcar lo físico y lo cultural.",
+      "operation": "generalización"
+    }
+  ]
+}

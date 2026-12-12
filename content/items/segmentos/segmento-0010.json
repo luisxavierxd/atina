@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0010",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.07,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0010",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la mejor integración de (3) y (4)?",
+      "options": [
+        "(3) y (4): La nixtamalización suaviza el grano de maíz y facilita su molienda para obtener la masa.",
+        "(3) y (4): La nixtamalización suaviza el grano de maíz, la nixtamalización facilita también la molienda del grano.",
+        "(3) y (4): La nixtamalización suaviza el grano de maíz, pero facilita su molienda.",
+        "(3) y (4): La molienda suaviza el grano y la nixtamalización la facilita."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Un solo sujeto y dos verbos, sin repeticiones.",
+        "Comas en cadena y repetición del sujeto.",
+        "«Pero» marca una oposición falsa.",
+        "Altera el sentido."
+      ],
+      "solution": "Un sujeto con dos verbos coordinados integra las ideas.",
+      "hint": "Evita repetir el sujeto.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuál reescritura de (6) sustituye la lista por un término general?",
+      "options": [
+        "(6): Con la masa se preparan tortillas y tamales.",
+        "(6): Con la masa se preparan numerosos alimentos y bebidas tradicionales.",
+        "(6): Con la masa se prepara toda la comida del mundo.",
+        "(6): Con la masa se preparan cosas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Recorta la lista.",
+        "Abarca platillos y atole sin exagerar.",
+        "Exagera.",
+        "Demasiado vago."
+      ],
+      "solution": "Incluye comida y bebida sin exagerar.",
+      "hint": "Debe abarcar alimentos y bebidas.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura de (7) la hace más precisa?",
+      "options": [
+        "(7): Cada región tiene sus propias formas de prepararlos, muy diversas.",
+        "(7): Por ejemplo, en Oaxaca se hacen tlayudas grandes y crujientes y en Veracruz, tamales envueltos en hoja de plátano.",
+        "(7): En todas las regiones se prepara exactamente igual.",
+        "(7): En algunos lugares, la gente prepara tlayudas y tamales."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sigue siendo general.",
+        "Da ejemplos regionales concretos.",
+        "Contradice el sentido de (7).",
+        "No relaciona regiones con preparaciones."
+      ],
+      "solution": "Particularizar es dar ejemplos concretos por región.",
+      "hint": "Los ejemplos deben vincular región y preparación.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué enunciado debe eliminarse por redundante?",
+      "options": [
+        "Eliminar el enunciado (8)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Repite la idea de (1).",
+        "Aporta un beneficio nutricional.",
+        "Explica el proceso.",
+        "Cierra la idea de las regiones."
+      ],
+      "solution": "El enunciado (8) repite (1).",
+      "hint": "Compara el último enunciado con el primero.",
+      "operation": "elisión"
+    }
+  ]
+}

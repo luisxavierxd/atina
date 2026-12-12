@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0003",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Compré manzanas, peras, uvas, y plátanos en el mercado.",
+    "Compré, manzanas, peras, uvas y plátanos en el mercado.",
+    "Compré manzanas, peras, uvas y plátanos en el mercado.",
+    "Compré manzanas peras, uvas, y plátanos en el mercado."
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: no se escribe coma antes de «y» en una enumeración simple.",
+    "Incorrecta: la coma tras «compré» separa el verbo de su complemento.",
+    "Correcta: los elementos se separan con comas y el último se une con «y» sin coma previa.",
+    "Incorrecta: falta la coma entre «manzanas» y «peras» y sobra la coma antes de «y»."
+  ],
+  "solution": "En una enumeración se separan los elementos con comas, salvo los dos últimos, que se unen con «y» sin coma antes.",
+  "hint": "Revisa dónde se pone coma entre los elementos de una lista y qué pasa antes de la «y»."
+}

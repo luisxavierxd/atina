@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0020",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Ordena los enunciados.\n1. Sin embargo, los datos recientes sugieren que la tendencia podría revertirse.\n2. Durante décadas, se creyó que el consumo de energía crecería sin límite.\n3. Esta creencia sustentó la construcción de enormes plantas generadoras.\n4. En consecuencia, las ciudades se planearon pensando en un suministro ilimitado.",
+  "options": [
+    "2-4-3-1",
+    "2-3-4-1",
+    "1-2-3-4",
+    "2-3-1-4"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: «Esta creencia» necesita aparecer justo después de la creencia presentada.",
+    "Correcta: creencia, su efecto en la infraestructura, su efecto en la planeación y la oposición final.",
+    "Incorrecta: «Sin embargo» no puede abrir el texto sin algo que contrastar.",
+    "Incorrecta: «En consecuencia» tras «Sin embargo» rompe la relación causal."
+  ],
+  "solution": "«Esta creencia» remite a la idea de 2; «en consecuencia» continúa el efecto; «sin embargo» cierra con el contraste.",
+  "hint": "Rastrea los referentes («esta creencia») y la dirección de los conectores."
+}

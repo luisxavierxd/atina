@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0032",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «Mi mamá y yo ___ al mercado».",
+  "options": [
+    "fuimos",
+    "fui",
+    "fue",
+    "fueron"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: «mi mamá y yo» equivale a «nosotras».",
+    "Incorrecta: «fui» es singular.",
+    "Incorrecta: «fue» es tercera persona del singular.",
+    "Incorrecta: «fueron» omite al hablante."
+  ],
+  "solution": "Si el sujeto incluye a quien habla, el verbo va en primera persona del plural: «fuimos».",
+  "hint": "Revisa si el hablante forma parte del sujeto."
+}

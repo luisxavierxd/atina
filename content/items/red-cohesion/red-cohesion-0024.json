@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0024",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Ordena los enunciados.\n1. Luego lo cortó en cubos y lo puso a hervir.\n2. Para hacer el caldo, Elena compró un trozo de carne.\n3. Al final, añadió verduras y sal al gusto.",
+  "options": [
+    "2-1-3",
+    "1-2-3",
+    "3-1-2",
+    "2-3-1"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: compra, preparación y cierre.",
+    "Incorrecta: «luego lo» necesita antecedente.",
+    "Incorrecta: «al final» no puede iniciar.",
+    "Incorrecta: añade verduras antes de cortar y hervir la carne."
+  ],
+  "solution": "Primero se compra (2), «luego» se cocina (1) y «al final» se sazona (3).",
+  "hint": "Observa los marcadores «luego» y «al final»."
+}

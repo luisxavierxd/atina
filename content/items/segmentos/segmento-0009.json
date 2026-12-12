@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0009",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.38,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0009",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Qué enunciado debe eliminarse por repetir información?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (1)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Describe el problema.",
+        "Repite lo que (3) ya explicó sobre el funcionamiento de los paneles.",
+        "Da una aplicación concreta.",
+        "Presenta la situación inicial."
+      ],
+      "solution": "El enunciado (6) reitera la idea de (3).",
+      "hint": "Busca dos enunciados que expliquen el mismo funcionamiento.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál reescritura de (4) sustituye la enumeración por un término general?",
+      "options": [
+        "(4): Un solo panel puede alimentar muchas cosas.",
+        "(4): Un solo panel puede alimentar focos y ventiladores del salón.",
+        "(4): Un solo panel puede alimentar los aparatos eléctricos básicos del salón.",
+        "(4): Un solo panel puede alimentar cualquier aparato en cualquier lugar."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es demasiado vago.",
+        "Recorta la lista.",
+        "«Aparatos eléctricos básicos» engloba focos, ventiladores, computadoras y proyectores.",
+        "Exagera la capacidad de un panel."
+      ],
+      "solution": "El término general abarca los elementos sin exagerar.",
+      "hint": "Cuida que el término general sea preciso.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál reescritura de (5) la hace más precisa?",
+      "options": [
+        "(5): Esta tecnología trae beneficios importantes y variados.",
+        "(5): Con ella, los grupos pueden estudiar por las tardes, consultar materiales digitales y conservar los alimentos del comedor en un refrigerador.",
+        "(5): Con ella, las escuelas dejan de necesitar maestros.",
+        "(5): Con ella, todas las comunidades tienen internet gratuito."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sigue siendo vaga.",
+        "Detalla beneficios concretos y verosímiles.",
+        "Dato absurdo.",
+        "Afirmación sin respaldo."
+      ],
+      "solution": "Particularizar es sustituir «muchos beneficios» por beneficios concretos.",
+      "hint": "Elige ejemplos verosímiles y relacionados.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál es la mejor integración de (7) y (8)?",
+      "options": [
+        "(7) y (8): Además, los paneles solares funcionan sin producir humo ni ruido durante las clases.",
+        "(7) y (8): Además, los paneles solares funcionan sin producir humo, además no hacen ruido durante las clases.",
+        "(7) y (8): Además, los paneles solares funcionan, sin producir humo, ni hacer ruido, además durante las clases.",
+        "(7) y (8): Los paneles solares funcionan con humo y ruido durante las clases."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Condensa ambas características con «ni».",
+        "Repite «además» y usa coma entre cláusulas.",
+        "Puntuación y construcción incorrectas.",
+        "Contradice el sentido."
+      ],
+      "solution": "La opción correcta elimina repeticiones y mantiene el sentido.",
+      "hint": "Busca la construcción más breve que conserve todo.",
+      "operation": "integración"
+    }
+  ]
+}

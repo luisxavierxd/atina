@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0023",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Quería, ir al cine pero no tenía dinero.",
+    "Quería ir al cine pero, no tenía dinero.",
+    "Quería ir al cine, pero no tenía dinero.",
+    "Quería ir al cine pero no, tenía dinero."
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: la coma separa el verbo «quería» de su complemento.",
+    "Incorrecta: la coma va antes de «pero», no después.",
+    "Correcta: se coloca coma antes de «pero» cuando contrapone dos oraciones.",
+    "Incorrecta: la coma divide la negación de su verbo."
+  ],
+  "solution": "La conjunción adversativa «pero» va precedida de coma.",
+  "hint": "Piensa dónde ocurre la pausa antes del contraste."
+}

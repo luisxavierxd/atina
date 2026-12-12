@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0022",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «La maestra y el director ___ muy amables».",
+  "options": [
+    "es",
+    "son",
+    "soy",
+    "eres"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: «es» es singular.",
+    "Correcta: dos sujetos coordinados con «y» exigen verbo plural: «son».",
+    "Incorrecta: «soy» es primera persona.",
+    "Incorrecta: «eres» es segunda persona."
+  ],
+  "solution": "Dos sujetos unidos por «y» exigen verbo en tercera persona del plural.",
+  "hint": "Cuenta cuántas personas forman el sujeto."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0029",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Ordena los enunciados.\n1. Por ello, los biólogos recomiendan conservar los humedales.\n2. Los humedales funcionan como filtros naturales del agua.\n3. Además, albergan a miles de especies de aves migratorias.\n4. Estos ecosistemas, sin embargo, han disminuido en las últimas décadas.",
+  "options": [
+    "4-2-3-1",
+    "2-1-3-4",
+    "2-3-4-1",
+    "3-2-4-1"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: «Estos ecosistemas» no tiene antecedente.",
+    "Incorrecta: «Por ello» no puede ir tan pronto.",
+    "Correcta: presenta el tema, suma ventajas, introduce la amenaza y concluye.",
+    "Incorrecta: «Además» necesita una idea previa."
+  ],
+  "solution": "Primero se presenta el tema (2), se añade (3), se contrasta (4) y se concluye (1).",
+  "hint": "Reconoce los referentes y la conclusión."
+}

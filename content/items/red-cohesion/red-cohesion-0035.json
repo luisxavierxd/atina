@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0035",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «La caja de lápices que compré ayer ___ en la mochila».",
+  "options": [
+    "están",
+    "estás",
+    "estamos",
+    "está"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: «están» concuerda con «lápices», que no es el núcleo.",
+    "Incorrecta: «estás» es segunda persona.",
+    "Incorrecta: «estamos» es primera persona del plural.",
+    "Correcta: el núcleo es «caja», singular."
+  ],
+  "solution": "El verbo concuerda con el núcleo del sujeto, «la caja».",
+  "hint": "No concuerdes con el sustantivo más cercano al verbo."
+}

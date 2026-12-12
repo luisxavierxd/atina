@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0038",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Vive en la capital es decir, en la Ciudad de México.",
+    "Vive en la capital, es decir en la Ciudad de México.",
+    "Vive, en la capital es decir en la Ciudad de México.",
+    "Vive en la capital, es decir, en la Ciudad de México."
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: falta la coma antes de «es decir».",
+    "Incorrecta: falta la coma después de «es decir».",
+    "Incorrecta: la coma tras «vive» separa verbo y complemento.",
+    "Correcta: «es decir» se escribe entre comas."
+  ],
+  "solution": "Los conectores de reformulación como «es decir» se aíslan con comas.",
+  "hint": "Busca la expresión que aclara lo anterior."
+}

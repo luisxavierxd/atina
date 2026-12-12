@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0025",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-argumento",
+      "w": 1
+    }
+  ],
+  "b": 0.52,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "passageId": "lectura-0025",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Cuál es la postura principal del Texto A?",
+      "options": [
+        "La tarea debe aumentar para fomentar la disciplina",
+        "La tarea escolar, tal como existe, perjudica el descanso y favorece la desigualdad",
+        "La tarea sólo es útil en la preparatoria y la universidad",
+        "Los padres deben corregir todas las tareas de sus hijos"
+      ],
+      "answer": 1,
+      "explanations": [
+        "El Texto A sostiene lo contrario: duda de que fomente la disciplina.",
+        "Correcta: critica la segunda jornada y el problema de equidad.",
+        "Esa idea se acerca más al Texto B.",
+        "No se menciona la corrección por parte de los padres."
+      ],
+      "solution": "El Texto A comienza hablando del derecho a descansar y termina con la equidad.",
+      "hint": "Fíjate en los problemas que señala el autor del Texto A."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "En el Texto A, línea 17 significa en el contexto",
+      "options": [
+        "castigando con severidad",
+        "favoreciendo",
+        "olvidando",
+        "evaluando con justicia"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es lo opuesto al sentido de la frase.",
+        "Correcta: la tarea acaba beneficiando a quienes ya tienen ventaja.",
+        "No se trata de olvidar a nadie.",
+        "Si fuera justa no sería un problema de equidad."
+      ],
+      "solution": "La frase habla de quienes ya tienen ventaja.",
+      "hint": "Sustituye la palabra por un sinónimo y comprueba el sentido."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "A partir del estudio citado en el Texto A, ¿qué puede inferirse?",
+      "options": [
+        "Que los alumnos que hacen más tarea sacan peores calificaciones",
+        "Que más tiempo de tarea no garantiza mejor desempeño",
+        "Que la tarea de noventa minutos es la ideal",
+        "Que los niños de primaria no deben hacer tarea"
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no dice que empeoren, sólo que no mejoran.",
+        "Correcta: pasar de cierto tiempo no se traduce en mejores calificaciones.",
+        "No se presenta noventa minutos como ideal, sino como promedio.",
+        "El estudio no concluye eso."
+      ],
+      "solution": "El estudio compara a quienes dedican más tiempo con quienes dedican menos.",
+      "hint": "Revisa el dato del segundo párrafo del Texto A."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 4–5: «Lo que se presenta como complemento del aprendizaje se ha convertido, en muchos hogares, en una segunda jornada»",
+        "Línea 8: «Los defensores de la tarea suelen decir que fomenta la disciplina»",
+        "Líneas 13–14: «quienes dedicaban más de ese tiempo no obtenían mejores calificaciones que quienes dedicaban menos»",
+        "Líneas 17–18: «La tarea, que en teoría iguala, termina premiando a quienes ya tienen ventaja»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Habla de la carga de la tarea, no de su efecto en las calificaciones.",
+        "Presenta el argumento al que se opone el texto.",
+        "Correcta: es el resultado del estudio que sustenta la inferencia.",
+        "Se refiere a la equidad, no al tiempo dedicado."
+      ],
+      "solution": "Busca el resultado comparativo del estudio.",
+      "hint": "Se encuentra en el segundo párrafo del Texto A.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿En qué coinciden ambos textos?",
+      "options": [
+        "En que la tarea debe suprimirse por completo",
+        "En que la desigualdad de los hogares es un problema real",
+        "En que la tarea fomenta la autonomía en primaria",
+        "En que las escuelas deben dar más tarea a los alumnos rezagados"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sólo el Texto A propone reducirla; el B la defiende mejorada.",
+        "Correcta: A la plantea como problema de equidad y B admite que «la desigualdad en los hogares es real».",
+        "Esa idea es sólo del Texto B.",
+        "Ninguno de los dos plantea esa propuesta."
+      ],
+      "solution": "Busca un punto que ambos reconozcan, aunque saquen conclusiones distintas.",
+      "hint": "Piensa en el tercer párrafo de cada texto."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Cómo respondería el autor del Texto B al argumento de equidad del Texto A?",
+      "options": [
+        "Proponiendo espacios de estudio en la escuela y limitar la tarea, en vez de eliminarla",
+        "Negando que existan diferencias entre los hogares",
+        "Aumentando la tarea para compensar la desigualdad",
+        "Aceptando que la tarea debe eliminarse por ser injusta"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: reconoce el problema y propone mejorar la tarea con apoyos escolares.",
+        "El Texto B admite que la desigualdad es real.",
+        "No propone aumentar la carga; la limita.",
+        "Rechaza suprimirla por completo."
+      ],
+      "solution": "Revisa el último párrafo del Texto B y compáralo con el último del A.",
+      "hint": "La respuesta del Texto B reconoce el problema pero no acepta la conclusión."
+    }
+  ]
+}

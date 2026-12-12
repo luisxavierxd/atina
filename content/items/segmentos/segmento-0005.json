@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0005",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.43,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0005",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3)?",
+      "options": [
+        "(2) y (3): Muchos estudiantes dejan el repaso para la víspera del examen y terminan estudiando sin descanso hasta la madrugada.",
+        "(2) y (3): Muchos estudiantes dejan el repaso para la víspera del examen, aunque esos mismos estudiantes terminan estudiando hasta la madrugada.",
+        "(2) y (3): Muchos estudiantes dejan el repaso para la víspera del examen; esos mismos estudiantes, estudiando hasta la madrugada.",
+        "(2) y (3): Muchos estudiantes terminan estudiando hasta la madrugada y dejan el repaso para la víspera, porque estudian sin descanso."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Une las acciones con un mismo sujeto y respeta el orden causa-efecto.",
+        "«Aunque» marca una oposición que no existe entre ambas ideas.",
+        "La segunda parte queda sin verbo conjugado; la oración es incorrecta.",
+        "Invierte el orden lógico y agrega una causa («porque») no presente en el original."
+      ],
+      "solution": "La clave elimina el sujeto repetido y une acción y consecuencia con «y».",
+      "hint": "Verifica el orden lógico y que no sobren sujetos repetidos.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué enunciado debe eliminarse porque repite lo ya dicho?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Aporta la recomendación de estudiar con pausas; el repetido es el siguiente.",
+        "Explica un efecto distinto: la falta de sueño.",
+        "Agrega otra recomendación: evitar distracciones.",
+        "Dice con otras palabras lo mismo que (5): estudiar en periodos cortos con descansos."
+      ],
+      "solution": "Los enunciados (5) y (6) expresan la misma idea; basta conservar uno.",
+      "hint": "Busca dos enunciados que digan lo mismo con sinónimos.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Cuál reescritura de (7) sustituye la lista por un término general?",
+      "options": [
+        "(7): Los alumnos deben evitar el celular y la televisión mientras repasan.",
+        "(7): Los alumnos deben evitar divertirse mientras repasan.",
+        "(7): Los alumnos deben evitar cualquier distracción mientras repasan.",
+        "(7): Los alumnos deben evitar los aparatos electrónicos y los lugares ruidosos mientras repasan."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Solo recorta la lista; no la generaliza.",
+        "Cambia el sentido: no se trata de prohibir toda diversión, sino lo que distrae.",
+        "El término «distracción» abarca celular, televisión, videojuegos y conversaciones.",
+        "Introduce «lugares ruidosos», que no aparecía, y deja fuera las conversaciones."
+      ],
+      "solution": "«Cualquier distracción» agrupa todos los casos de la lista sin añadir ni quitar sentido.",
+      "hint": "El término general debe abarcar todos los elementos enumerados.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué enunciado conviene agregar al final para cerrar el párrafo?",
+      "options": [
+        "Por eso, con constancia y descanso se llega al examen con más confianza y mejor memoria.",
+        "Por eso, lo mejor es estudiar únicamente la noche anterior.",
+        "Los exámenes suelen aplicarse por la mañana en la mayoría de las universidades.",
+        "Además, la televisión transmite programas de concurso."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Resume las recomendaciones y es coherente con el planteamiento de (1).",
+        "Contradice la recomendación inicial de planear con semanas de anticipación.",
+        "Es un dato ajeno a los hábitos de estudio.",
+        "Es irrelevante y sin relación con el cierre."
+      ],
+      "solution": "La conclusión debe retomar la idea de organizarse y descansar.",
+      "hint": "Un cierre coherente debe retomar la tesis de (1).",
+      "operation": "adición"
+    }
+  ]
+}

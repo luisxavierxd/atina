@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0030",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿En qué oración la puntuación indica que TODOS los estudiantes llegaron tarde?",
+  "options": [
+    "Los estudiantes, que llegaron tarde, no pudieron entrar al examen.",
+    "Los estudiantes que llegaron tarde no pudieron entrar al examen.",
+    "Los estudiantes que llegaron, tarde no pudieron entrar al examen.",
+    "Los estudiantes que llegaron tarde, no pudieron entrar al examen."
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la oración explicativa entre comas se refiere a todos los estudiantes.",
+    "Incorrecta: sin comas es especificativa y solo se refiere a los que llegaron tarde.",
+    "Incorrecta: la coma mal ubicada altera el sentido.",
+    "Incorrecta: la coma separa el sujeto del verbo."
+  ],
+  "solution": "La oración de relativo entre comas es explicativa y aplica a todo el grupo; sin comas es especificativa.",
+  "hint": "Pregúntate si el relativo restringe o solo añade información."
+}

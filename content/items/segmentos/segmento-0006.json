@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0006",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.43,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0006",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Cuál es la mejor integración de (3) y (4)?",
+      "options": [
+        "(3) y (4): Aletear tantas veces por segundo exige tanta energía que los colibríes necesitan comer muchas veces al día.",
+        "(3) y (4): Aletear tantas veces por segundo exige a los colibríes mucha energía, pero necesitan comer muchas veces al día.",
+        "(3) y (4): Aletear tantas veces por segundo exige mucha energía y por eso los colibríes y por eso comen mucho.",
+        "(3) y (4): Los colibríes necesitan comer muchas veces al día aletear tantas veces por segundo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Expresa la relación causa-consecuencia con una estructura consecutiva correcta.",
+        "«Pero» introduce una oposición falsa.",
+        "Repite «por eso» y rompe la sintaxis.",
+        "Carece de nexo y de sentido gramatical."
+      ],
+      "solution": "La relación entre (3) y (4) es de causa y efecto; la estructura «tanta… que» la expresa en una sola oración.",
+      "hint": "Identifica qué enunciado es causa y cuál consecuencia.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (5) la hace más precisa?",
+      "options": [
+        "(5): Los colibríes cumplen una función muy importante, aunque pocos lo saben.",
+        "(5): Al pasar de flor en flor, los colibríes transportan polen y ayudan a que las plantas se reproduzcan.",
+        "(5): Los colibríes cumplen funciones diversas en la naturaleza.",
+        "(5): Los colibríes son importantes porque su canto alegra los bosques."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sigue sin decir cuál es la función.",
+        "Concreta la función: la polinización.",
+        "Sigue siendo vaga.",
+        "Presenta un dato sin respaldo (el canto no es su aporte ecológico principal)."
+      ],
+      "solution": "Particularizar es precisar la «función importante»; la polinización es la respuesta pertinente.",
+      "hint": "La opción correcta debe responder qué función cumplen.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál reescritura de (6) sustituye la lista por un término general?",
+      "options": [
+        "(6): Se les encuentra en bosques y selvas.",
+        "(6): Se les encuentra en ambientes naturales y urbanos muy variados.",
+        "(6): Se les encuentra en cualquier lugar del planeta.",
+        "(6): Se les encuentra en lugares donde hay flores y ciudades."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Omite matorrales y jardines; recorta en vez de generalizar.",
+        "«Ambientes naturales y urbanos muy variados» abarca todos los casos.",
+        "Exagera: no viven en cualquier lugar del planeta.",
+        "Es ambigua y poco precisa."
+      ],
+      "solution": "La generalización debe abarcar los casos sin exagerar.",
+      "hint": "Evita las generalizaciones exageradas.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué enunciado debe eliminarse por redundante?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (1)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Repite lo que (1) ya dijo sobre el néctar como alimento principal.",
+        "Presenta el tema y la alimentación.",
+        "Es la consecuencia que cierra (3).",
+        "Explica cómo obtienen el néctar."
+      ],
+      "solution": "El enunciado (7) reitera que el néctar es su alimento principal, información ya dada en (1).",
+      "hint": "Compara el contenido final con el de (1).",
+      "operation": "elisión"
+    }
+  ]
+}

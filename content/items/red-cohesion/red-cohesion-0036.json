@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0036",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige el conector adecuado: «El examen se aplazó ___ el maestro enfermó».",
+  "options": [
+    "a pesar de que",
+    "con tal de que",
+    "debido a que",
+    "para que"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: introduce concesión.",
+    "Incorrecta: introduce condición.",
+    "Correcta: expresa la causa del aplazamiento.",
+    "Incorrecta: introduce finalidad."
+  ],
+  "solution": "La enfermedad explica el aplazamiento: «debido a que».",
+  "hint": "Busca la causa."
+}

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0011",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.12,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0011",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Qué enunciado debe eliminarse por repetir información?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Introduce las reglas.",
+        "Detalla tareas.",
+        "Aporta un aprendizaje nuevo.",
+        "Repite que los alumnos administran la cooperativa, ya dicho en (1)."
+      ],
+      "solution": "(2) repite (1).",
+      "hint": "Compara con el primer enunciado.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es la mejor integración de (3) y (4)?",
+      "options": [
+        "(3) y (4): La cooperativa enseña a los alumnos a trabajar en equipo, la cooperativa enseña a los alumnos a llevar cuentas claras.",
+        "(3) y (4): La cooperativa enseña a los alumnos a trabajar en equipo y a llevar cuentas claras.",
+        "(3) y (4): La cooperativa enseña a trabajar en equipo, por eso a llevar cuentas.",
+        "(3) y (4): Los alumnos enseñan a la cooperativa a llevar cuentas claras y trabajar en equipo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Repite y usa coma en cadena.",
+        "Un verbo con dos complementos coordinados.",
+        "«Por eso» no corresponde.",
+        "Invierte los roles."
+      ],
+      "solution": "Un solo verbo con dos complementos evita repetición.",
+      "hint": "Si el verbo y el sujeto se repiten, fusiona.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Cuál reescritura de (5) la hace más precisa?",
+      "options": [
+        "(5): La escuela prohíbe vender cualquier alimento.",
+        "(5): La escuela decide los precios de los productos.",
+        "(5): La escuela establece reglas para los productos que se venden y los alumnos las cumplen.",
+        "(5): La escuela exige que los productos sean saludables, por lo que se prefieren frutas, agua simple y verduras sobre refrescos y frituras."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Contradice (1).",
+        "Cambia de tema.",
+        "Sigue siendo general.",
+        "Concreta el criterio y los productos."
+      ],
+      "solution": "Concreta las reglas con ejemplos.",
+      "hint": "Elige la opción que precise las reglas.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (6) sustituye la lista por un término general?",
+      "options": [
+        "(6): Los alumnos realizan todas las tareas de un pequeño negocio.",
+        "(6): Los alumnos hacen muchas cosas.",
+        "(6): Los alumnos dirigen una gran empresa.",
+        "(6): Los alumnos cobran y dan cambio."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Abarca cobrar, dar cambio, inventario y revisión.",
+        "Es vago.",
+        "Exagera.",
+        "Recorta."
+      ],
+      "solution": "La opción correcta abarca la lista sin exagerar.",
+      "hint": "Cuida la proporción.",
+      "operation": "generalización"
+    }
+  ]
+}

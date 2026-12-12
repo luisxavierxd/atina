@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0033",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué oración está correctamente escrita?",
+  "options": [
+    "Qué bonito día!",
+    "¡Qué bonito día!",
+    "¡Qué bonito día¡",
+    "¡Qué bonito día"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: falta el signo de apertura.",
+    "Correcta: se usan signos de admiración de apertura y cierre.",
+    "Incorrecta: el cierre usa el signo invertido.",
+    "Incorrecta: falta el signo de cierre."
+  ],
+  "solution": "En español la exclamación lleva signo de apertura y de cierre.",
+  "hint": "Recuerda que el español necesita dos signos."
+}

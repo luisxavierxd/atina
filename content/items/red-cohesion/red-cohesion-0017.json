@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0017",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Necesito: tres cosas para la maqueta, papel, tijeras y pegamento.",
+    "Necesito tres cosas: para la maqueta papel, tijeras y pegamento.",
+    "Necesito tres cosas para la maqueta: papel, tijeras y pegamento.",
+    "Necesito tres cosas para la maqueta; papel, tijeras, y pegamento."
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: los dos puntos no deben separar el verbo de su complemento.",
+    "Incorrecta: los dos puntos interrumpen la frase antes de que termine.",
+    "Correcta: los dos puntos anuncian la enumeración tras una oración completa.",
+    "Incorrecta: el punto y coma no anuncia enumeraciones, y sobra la coma antes de «y»."
+  ],
+  "solution": "Los dos puntos se usan después de una oración completa para anunciar una enumeración.",
+  "hint": "Busca dónde termina la oración que anuncia la lista."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0028",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige el conector adecuado: «___ la iniciativa es bienintencionada, sus resultados han sido contraproducentes».",
+  "options": [
+    "Puesto que",
+    "Por lo cual",
+    "De modo que",
+    "Si bien"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: «puesto que» es causal.",
+    "Incorrecta: «por lo cual» marca consecuencia.",
+    "Incorrecta: «de modo que» expresa consecuencia.",
+    "Correcta: «si bien» introduce una concesión."
+  ],
+  "solution": "Se reconoce algo positivo para señalar un resultado contrario: concesión con «si bien».",
+  "hint": "Observa si hay una contradicción entre intención y resultado."
+}

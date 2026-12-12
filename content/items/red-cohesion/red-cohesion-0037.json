@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0037",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige la opción correcta: «Me preocupa ___ no lleguen a tiempo».",
+  "options": [
+    "de que",
+    "que",
+    "en que",
+    "a que"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: dequeísmo.",
+    "Correcta: «preocupar» no lleva preposición.",
+    "Incorrecta: «en que» no corresponde.",
+    "Incorrecta: «a que» no corresponde."
+  ],
+  "solution": "«Me preocupa algo» rige complemento sujeto, sin preposición.",
+  "hint": "Reemplaza la oración por «eso»."
+}

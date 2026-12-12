@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0007",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Mi prima Laura, la mayor de tres hermanas, estudia medicina.",
+    "Mi prima, Laura la mayor, de tres hermanas estudia medicina.",
+    "Mi prima Laura la mayor de tres hermanas, estudia medicina.",
+    "Mi prima Laura, la mayor de tres hermanas estudia medicina."
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: la aposición «la mayor de tres hermanas» se escribe entre comas.",
+    "Incorrecta: las comas separan elementos que forman una sola unidad.",
+    "Incorrecta: falta la coma de apertura de la aposición y sobra una que separa sujeto y verbo.",
+    "Incorrecta: falta la coma de cierre de la aposición."
+  ],
+  "solution": "Los incisos y aposiciones explicativas se aíslan con dos comas, una al abrir y otra al cerrar.",
+  "hint": "Fíjate en la frase que aporta información adicional sobre Laura."
+}

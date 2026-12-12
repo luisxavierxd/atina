@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0016",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige la forma verbal correcta: «Es necesario que tú y yo ___ temprano».",
+  "options": [
+    "llegue",
+    "lleguen",
+    "lleguemos",
+    "llegamos"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: «llegue» es singular.",
+    "Incorrecta: «lleguen» corresponde a «ustedes» o «ellos».",
+    "Correcta: «tú y yo» equivale a «nosotros», y la oración pide subjuntivo: «lleguemos».",
+    "Incorrecta: «llegamos» es indicativo, y «es necesario que» exige subjuntivo."
+  ],
+  "solution": "«Tú y yo» se concuerda en primera persona del plural y «es necesario que» pide subjuntivo: «lleguemos».",
+  "hint": "Convierte «tú y yo» en un solo pronombre plural y revisa el modo."
+}

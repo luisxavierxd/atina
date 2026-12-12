@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0024",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.38,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "passageId": "lectura-0024",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los pueblos de Valleclaro rechazaron el ferrocarril por completo",
+        "La necesidad de coordinar viajes llevó a unificar la hora y cambió la vida cotidiana",
+        "Las campanas de las iglesias fueron más precisas que los relojes",
+        "El telégrafo fue inventado para ajustar los relojes"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Se rechazó el cambio de hora en algunos casos, pero no el ferrocarril.",
+        "Correcta: el tren obligó a unificar la hora, con efectos sociales duraderos.",
+        "El texto no compara la precisión de campanas y relojes.",
+        "El telégrafo se usó para ajustar relojes, pero no se dice que se inventara para eso."
+      ],
+      "solution": "El texto parte del ferrocarril y termina con las consecuencias de la hora única.",
+      "hint": "Piensa en qué provocó el cambio y qué resultó de él."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En el tercer párrafo, línea 18 significa en el contexto",
+      "options": [
+        "ceder y aceptar la nueva hora",
+        "esconderse para evitar el cambio",
+        "competir con las estaciones",
+        "destruirse por el uso"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: las campanas tardaron más en aceptar la hora oficial.",
+        "«Esconderse» no corresponde al verbo.",
+        "No se habla de competencia entre campanas y estaciones.",
+        "Nada indica que se destruyeran."
+      ],
+      "solution": "Las campanas tardaron en acatar la hora central.",
+      "hint": "Relaciona el verbo con lo que hizo el cabildo de Santa Inés."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué se infiere de la actitud del cabildo de Santa Inés ante el cambio de hora?",
+      "options": [
+        "Consideraba que la hora debía depender del orden natural y no de una empresa",
+        "Quería que el ferrocarril dejara de pasar por su pueblo",
+        "Estaba a favor de un horario más estricto para los obreros",
+        "No comprendía cómo funcionaba el telégrafo"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: su frase sugiere que la hora tradicional, ligada al cielo, no debía decidirse en un despacho.",
+        "El texto no menciona que quisieran impedir el tren.",
+        "El cabildo no habla de obreros ni de estrictez.",
+        "Nada indica falta de comprensión técnica."
+      ],
+      "solution": "La frase entre comillas revela su postura.",
+      "hint": "Piensa en lo que significa «la hora del cielo»."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 21–22: «Los comerciantes la recibieron con alivio»",
+        "Línea 20: «la hora del cielo no se negocia en un despacho»",
+        "Líneas 18–19: «el cabildo de Santa Inés rechazó durante cuatro años cambiar su toque»",
+        "Líneas 22–24: «Los talleres comenzaron a anotar la llegada de los obreros en libros de asistencia»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Muestra la reacción de otro grupo, no la del cabildo.",
+        "Correcta: expresa su razón para rechazar el cambio.",
+        "Informa del rechazo, pero no de la razón que se pide inferir.",
+        "Describe un cambio en los talleres."
+      ],
+      "solution": "Se necesita la frase que expone el argumento del cabildo.",
+      "hint": "Busca el argumento del cabildo entre comillas.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuántos años pasaron entre la inauguración de la primera línea férrea y la ley que estableció la hora única?",
+      "options": [
+        "Cuatro años",
+        "Siete años",
+        "Diez años",
+        "Seis años"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Cuatro años es lo que el cabildo resistió.",
+        "Correcta: de 1884 a 1891 hay siete años.",
+        "Es una cifra que el texto no respalda.",
+        "Seis es el número de poblaciones unidas por la línea."
+      ],
+      "solution": "Resta los dos años que da el texto.",
+      "hint": "Localiza las fechas de la línea férrea y de la ley."
+    }
+  ]
+}

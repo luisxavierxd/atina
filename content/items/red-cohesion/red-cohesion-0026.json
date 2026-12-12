@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0026",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige la forma correcta: «En esta colonia se ___ casas a precios accesibles».",
+  "options": [
+    "vende",
+    "vendió",
+    "ha vendido",
+    "venden"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: en la pasiva refleja el verbo concuerda con «casas», plural.",
+    "Incorrecta: «vendió» es singular.",
+    "Incorrecta: «ha vendido» es singular.",
+    "Correcta: el sujeto paciente es «casas», así que el verbo va en plural."
+  ],
+  "solution": "En la pasiva refleja el verbo concuerda con el sujeto paciente: «se venden casas».",
+  "hint": "Pregúntate qué es lo que se vende y si es singular o plural."
+}

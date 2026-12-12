@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0023",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "passageId": "lectura-0023",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Las actualizaciones de software son la causa principal de que el celular dure menos",
+        "La batería se desgasta con el uso y el calor, pero ciertos hábitos pueden retrasarlo",
+        "Es mejor comprar un teléfono nuevo cuando la batería envejece",
+        "Cargar el teléfono toda la noche es peligroso"
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto dice que culpar a las actualizaciones es común pero la causa suele ser otra.",
+        "Correcta: explica el desgaste natural, sus aceleradores y cómo retrasarlo.",
+        "El texto sugiere que reemplazar la batería suele convenir más.",
+        "Es uno de los mitos que el texto desmiente."
+      ],
+      "solution": "El texto explica por qué envejece la batería y qué hacer para frenarlo.",
+      "hint": "Piensa en lo que se repite en la mayoría de los párrafos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "De acuerdo con las pruebas del Colectivo Tecnoconsumo, ¿qué ocurrió con las baterías usadas a 35 °C?",
+      "options": [
+        "Conservaron 80 % de su capacidad tras 500 ciclos",
+        "Perdieron capacidad casi el doble de rápido que las mantenidas a 20 °C",
+        "Perdieron toda su capacidad en 500 ciclos",
+        "Mantuvieron la misma capacidad que las usadas a 20 °C"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Esa cifra corresponde a una batería típica, no a las usadas a 35 °C.",
+        "Correcta: así lo indica el tercer párrafo.",
+        "El texto no afirma una pérdida total.",
+        "Es lo contrario de lo que se reporta."
+      ],
+      "solution": "El dato aparece en el párrafo de los dos hábitos que aceleran el desgaste.",
+      "hint": "Busca la comparación entre 35 °C y 20 °C."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Por qué una función que retrasa la carga hasta poco antes de que el usuario despierte puede ser útil?",
+      "options": [
+        "Porque permite que el teléfono se cargue más rápido",
+        "Porque evita que la batería pase muchas horas al 100 %",
+        "Porque elimina por completo el envejecimiento",
+        "Porque impide que el teléfono se caliente por el uso diario"
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no menciona que acelere la carga.",
+        "Correcta: así se reduce el tiempo en un extremo que desgasta los materiales.",
+        "El texto aclara que estas medidas no detienen el envejecimiento.",
+        "El calor del uso diario no está relacionado con esa función."
+      ],
+      "solution": "Relaciona la función con lo que se dice sobre los extremos de carga.",
+      "hint": "Piensa qué sucede con la batería mientras duerme el usuario."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 10–12: «una batería típica conserva alrededor de 80 % de su capacidad original después de 500 ciclos»",
+        "Líneas 16–18: «mantener la carga al 100 % durante horas, o dejar que llegue a cero con frecuencia, somete a los materiales a una tensión mayor»",
+        "Líneas 23–24: «Cargar el teléfono toda la noche no lo hace explotar»",
+        "Líneas 30–31: «reemplazar la batería suele ser más barato y menos contaminante que comprar un teléfono nuevo»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un dato sobre el desgaste general, no sobre los extremos de carga.",
+        "Correcta: explica que permanecer al 100 % durante horas tensiona los materiales.",
+        "Desmiente un mito; no explica por qué conviene retrasar la carga.",
+        "Trata del reemplazo de la batería."
+      ],
+      "solution": "Busca la frase que explica el daño de mantener la carga completa.",
+      "hint": "Revisa el párrafo de los dos hábitos.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál es la función del quinto párrafo («Conviene desconfiar de ciertos mitos…»)?",
+      "options": [
+        "Presentar datos de las pruebas de laboratorio",
+        "Rebatir creencias comunes y destacar el factor más dañino",
+        "Proponer una solución legal a los fabricantes",
+        "Narrar la experiencia de un usuario"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Los datos de laboratorio se dan en párrafos anteriores.",
+        "Correcta: desmiente mitos y concluye que el calor es lo más dañino.",
+        "La propuesta de diseño aparece al final y no es legal.",
+        "No hay narración de experiencias personales."
+      ],
+      "solution": "El párrafo se abre con una advertencia sobre ciertas creencias.",
+      "hint": "Observa cómo inicia el párrafo."
+    }
+  ]
+}

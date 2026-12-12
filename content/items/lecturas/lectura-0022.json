@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0022",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-datos",
+      "w": 1
+    }
+  ],
+  "b": 0.38,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "passageId": "lectura-0022",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "Según el estudio de Cumbres del Alba, ¿cuánta agua adicional captaron por año los recipientes con malla en comparación con los abiertos?",
+      "options": [
+        "1,850 milímetros",
+        "1,450 milímetros",
+        "400 milímetros",
+        "40 milímetros"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es el total de los recipientes con malla, no la diferencia.",
+        "Es el total de los recipientes abiertos.",
+        "Correcta: 1,850 − 1,450 = 400 milímetros.",
+        "El 40 % corresponde a la reducción de caudal en los manantiales, no a milímetros."
+      ],
+      "solution": "El texto indica 1,850 frente a 1,450 y señala que la diferencia es de 400 milímetros.",
+      "hint": "Resta las dos cifras que da el tercer párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "En el cuarto párrafo, línea 20 el caudal significa que",
+      "options": [
+        "se calcula como menor de lo que realmente es",
+        "se mide con aparatos muy precisos",
+        "se reparte entre varios arroyos",
+        "se desperdicia por completo"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: «subestimar» es valorar algo por debajo de su valor real.",
+        "Los pluviómetros comunes son justamente poco precisos para la niebla.",
+        "El reparto entre arroyos no se discute.",
+        "El desperdicio no es lo que expresa el verbo."
+      ],
+      "solution": "Si sólo se mide la lluvia, el resultado queda por debajo de la realidad.",
+      "hint": "Piensa en el prefijo «sub-»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué puede inferirse sobre los manantiales de la montaña durante un año con muy poca lluvia?",
+      "options": [
+        "Se secarían por completo porque dependen sólo de la lluvia",
+        "Aumentarían su caudal porque la niebla llegaría con más fuerza",
+        "Podrían seguir recibiendo agua gracias a la niebla",
+        "Dejarían de ser medidos por los pluviómetros comunes"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Contradice el texto: la niebla sigue aportando agua cuando la lluvia escasea.",
+        "El texto no dice que aumente; sólo que sigue llegando.",
+        "Correcta: la niebla aportó más de la mitad del agua que escurrió en la estación seca.",
+        "Los pluviómetros no miden niebla en ningún caso; no es la inferencia pedida."
+      ],
+      "solution": "Si la niebla sigue llegando cuando falta lluvia, el bosque aún capta agua.",
+      "hint": "Revisa lo que ocurre en la estación seca."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 21–22: «cuando la lluvia casi desaparece y la niebla sigue llegando cada tarde»",
+        "Líneas 5–6: «los pluviómetros comunes, que sólo miden lo que cae del cielo, no lo registran»",
+        "Líneas 27–28: «los manantiales de la parte baja redujeron su caudal en un 40 % en una década»",
+        "Líneas 30–31: «el estudio se realizó en un solo valle»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: señala que en la época seca la niebla sigue llegando.",
+        "Habla de una limitación de los aparatos de medición.",
+        "Se refiere a los efectos de la tala, no a la sequía.",
+        "Es una limitación del estudio, no evidencia sobre la estación seca."
+      ],
+      "solution": "El fragmento debe mostrar que la niebla continúa cuando la lluvia disminuye.",
+      "hint": "Busca la mención de la estación seca.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál es la principal reserva que expresa Villaseñor sobre sus resultados?",
+      "options": [
+        "Que los recipientes con malla no se parecían al follaje real",
+        "Que los datos de un solo valle podrían no aplicarse a otros bosques",
+        "Que la tala no reduce el caudal de los manantiales",
+        "Que la niebla nunca aporta más de la mitad del agua"
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto dice que la malla imitaba el follaje; no es la reserva.",
+        "Correcta: advierte que otros bosques podrían captar menos agua.",
+        "Ella afirma lo contrario: la tala sí redujo el caudal.",
+        "La mitad de la estación seca es un hallazgo, no una reserva."
+      ],
+      "solution": "En el último párrafo, ella reconoce una limitación geográfica del estudio.",
+      "hint": "Lee dónde se muestra su cautela."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0001",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige el conector que completa el enunciado: «Estudié toda la semana; ___, obtuve una buena calificación».",
+  "options": [
+    "Sin embargo",
+    "Por lo tanto",
+    "A pesar de que",
+    "En cambio"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: «sin embargo» expresa oposición, pero aquí el estudio causa la buena calificación.",
+    "Correcta: «por lo tanto» introduce la consecuencia del esfuerzo.",
+    "Incorrecta: «a pesar de que» introduce una concesión y exige una oración subordinada, no sirve tras punto y coma.",
+    "Incorrecta: «en cambio» contrasta dos hechos, y aquí no hay contraste."
+  ],
+  "solution": "La segunda parte es consecuencia de la primera, por lo que se necesita un conector consecutivo: «por lo tanto».",
+  "hint": "Pregúntate si lo segundo es resultado de lo primero o lo contradice."
+}

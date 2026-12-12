@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0007",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0007",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué enunciado conviene agregar entre (2) y (3) para ligar la causa con la práctica del simulacro?",
+      "options": [
+        "Los sismos son más fuertes en la costa del Pacífico que en el norte.",
+        "Por esa razón, la población necesita aprender qué hacer antes, durante y después de un sismo.",
+        "Por esa razón, las placas tectónicas se mueven más rápido.",
+        "Los simulacros se realizan siempre en septiembre."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es información distinta que no enlaza con (3).",
+        "Conecta la frecuencia de temblores con la necesidad de prepararse.",
+        "Invierte la lógica: los simulacros no mueven placas.",
+        "Repite información de (1) y no sirve de puente."
+      ],
+      "solution": "El enunciado correcto es una consecuencia de (2) y prepara (3).",
+      "hint": "Busca la idea intermedia entre el problema y la práctica.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Cuál es la mejor integración de (4) y (5)?",
+      "options": [
+        "(4) y (5): Las escuelas participan en las oficinas y en los hospitales del simulacro nacional.",
+        "(4) y (5): Las escuelas de todo el país participan en el simulacro nacional, las oficinas y los hospitales también participan en ese mismo simulacro.",
+        "(4) y (5): Las escuelas, las oficinas y los hospitales de todo el país participan en el simulacro nacional.",
+        "(4) y (5): Las escuelas de todo el país participan en el simulacro nacional, pero también las oficinas y hospitales, mientras tanto."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Cambia el sentido: las escuelas no participan «en» oficinas.",
+        "Une con coma y repite la información.",
+        "Reúne a los participantes en un sujeto compuesto y elimina repeticiones.",
+        "«Pero» y «mientras tanto» sobran y complican la oración."
+      ],
+      "solution": "El sujeto compuesto condensa los dos enunciados sin perder información.",
+      "hint": "Busca un sujeto compuesto que evite repetir el verbo.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura de (6) la hace más precisa?",
+      "options": [
+        "(6): Además, cada familia debe preparar una mochila grande.",
+        "(6): Además, cada familia debe preparar una mochila de emergencia con cosas útiles.",
+        "(6): Además, cada familia debe preparar una mochila de emergencia con agua, una linterna, un silbato y un botiquín.",
+        "(6): Además, cada familia debe preparar una mochila de emergencia con juguetes y comida."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Elimina la finalidad de emergencia.",
+        "«Cosas útiles» sigue siendo vago.",
+        "Especifica el contenido pertinente de la mochila.",
+        "Los juguetes no son prioritarios y la comida queda sin precisar."
+      ],
+      "solution": "Particulariza con elementos concretos y apropiados para una emergencia.",
+      "hint": "Elige los ejemplos que sean pertinentes al tema.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué enunciado debe eliminarse porque repite lo ya dicho?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (1)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Vuelve a decir que el simulacro sirve para reaccionar mejor, lo que (3) ya describe.",
+        "Explica por qué hay temblores frecuentes.",
+        "Agrega una recomendación para las familias.",
+        "Presenta el tema."
+      ],
+      "solution": "El enunciado (7) reitera la finalidad del simulacro explicada en (3).",
+      "hint": "Busca la repetición de la finalidad del simulacro.",
+      "operation": "elisión"
+    }
+  ]
+}

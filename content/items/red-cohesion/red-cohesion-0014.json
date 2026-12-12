@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0014",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Ordena los enunciados.\n1. Al terminar, guardó sus cuadernos en la mochila.\n2. Rosa llegó a su casa después de clases.\n3. Se sentó en el escritorio y resolvió la tarea de matemáticas.",
+  "options": [
+    "2-1-3",
+    "3-2-1",
+    "1-2-3",
+    "2-3-1"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: guarda los cuadernos antes de hacer la tarea, pero «al terminar» exige la tarea previa.",
+    "Incorrecta: resuelve la tarea sin haber llegado.",
+    "Incorrecta: «al terminar» no puede iniciar.",
+    "Correcta: llega, hace la tarea y al terminar guarda los cuadernos."
+  ],
+  "solution": "La secuencia es llegar (2), hacer la tarea (3) y, al terminar, guardar los cuadernos (1).",
+  "hint": "Busca el marcador «al terminar» y sitúalo después de la actividad."
+}

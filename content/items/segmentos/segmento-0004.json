@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0004",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.47,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0004",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué enunciado debe eliminarse por repetir información ya dada?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (8)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (4)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Define la captación de lluvia; sin él falta el tema central.",
+        "Aporta una advertencia necesaria sobre el uso del agua.",
+        "Indica los usos del agua; es información nueva.",
+        "Repite que el agua se almacena, idea que ya está en (3) con el tanque de almacenamiento."
+      ],
+      "solution": "El enunciado (4) vuelve a decir que el agua se guarda, lo que (3) ya expresa con el tanque de almacenamiento.",
+      "hint": "Compara cada enunciado con el que lo precede.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuál reescritura de (5) sustituye la enumeración por un término general sin cambiar el sentido?",
+      "options": [
+        "(5): Esa agua sirve para las tareas domésticas que no requieren agua potable.",
+        "(5): Esa agua sirve para lavar la ropa y limpiar los pisos.",
+        "(5): Esa agua sirve para cualquier uso, incluso para beber.",
+        "(5): Esa agua sirve para tareas varias que la familia decida hacer."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Resume la lista en una categoría general y adecuada al contexto.",
+        "Solo conserva dos elementos; recorta la lista, no la generaliza.",
+        "Contradice (8), que dice que beber exige tratamiento.",
+        "Es tan vaga que pierde la restricción de no requerir agua potable."
+      ],
+      "solution": "Generalizar es reunir varios casos bajo una categoría; «tareas domésticas que no requieren agua potable» abarca la lista y es coherente con (8).",
+      "hint": "Busca la opción que abarque todos los ejemplos sin contradecir otros enunciados.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la mejor integración de los enunciados (6) y (7)?",
+      "options": [
+        "(6) y (7): Con este sistema, una familia puede reducir su consumo de agua potable, pero también puede pagar menos en su recibo.",
+        "(6) y (7): Con este sistema, una familia puede reducir su consumo de agua potable y, además, pagar menos en su recibo.",
+        "(6) y (7): Con este sistema, una familia puede reducir su consumo de agua potable; con este sistema, también puede pagar menos.",
+        "(6) y (7): Una familia puede reducir su consumo de agua potable y su sistema paga menos en su recibo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Pero» introduce una oposición inexistente: ambos efectos son positivos.",
+        "Elimina la repetición, suma ambos beneficios y conserva el sentido.",
+        "Sigue repitiendo «con este sistema».",
+        "Cambia el sentido: ahora el sistema es quien paga."
+      ],
+      "solution": "La clave suma dos beneficios con un solo sujeto y un conector aditivo, sin repeticiones.",
+      "hint": "Si dos oraciones empiezan igual, probablemente pueden compartir sujeto.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué enunciado conviene agregar al final del párrafo como cierre?",
+      "options": [
+        "Por eso, la captación de lluvia complementa el servicio de agua potable, pero no lo sustituye.",
+        "Por eso, ya no se necesita el servicio de agua potable en la ciudad.",
+        "Por otro lado, los tanques deben medir al menos cuatro metros de ancho.",
+        "La lluvia cae principalmente en los meses de verano."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Cierra el párrafo y respeta la advertencia de (8).",
+        "Contradice (8), pues el agua de lluvia no sirve para beber sin tratamiento.",
+        "Agrega un dato técnico arbitrario que no concluye nada.",
+        "Es un dato suelto que no cierra el párrafo."
+      ],
+      "solution": "La conclusión debe derivarse de lo dicho, incluida la limitación señalada en (8).",
+      "hint": "Un cierre debe ser coherente con las limitaciones ya mencionadas.",
+      "operation": "adición"
+    }
+  ]
+}

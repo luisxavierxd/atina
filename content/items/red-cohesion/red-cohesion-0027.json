@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0027",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Cuando llegué, a casa mi madre ya había cenado.",
+    "Cuando llegué a casa, mi madre ya había cenado.",
+    "Cuando llegué a casa mi madre, ya había cenado.",
+    "Cuando, llegué a casa mi madre ya había cenado."
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: la coma corta el complemento «a casa».",
+    "Correcta: la subordinada temporal antepuesta se separa con coma.",
+    "Incorrecta: la coma separa sujeto y verbo.",
+    "Incorrecta: la coma interrumpe la subordinada."
+  ],
+  "solution": "Las subordinadas antepuestas a la principal se separan con coma.",
+  "hint": "Localiza dónde termina la cláusula que comienza con «cuando»."
+}

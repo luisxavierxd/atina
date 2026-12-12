@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0019",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué opción está correctamente puntuada?",
+  "options": [
+    "Algunos alumnos estudian por la mañana, cuando están más despejados, otros, en cambio, prefieren la noche, cuando hay silencio.",
+    "Algunos alumnos estudian por la mañana, cuando están más despejados; otros, en cambio, prefieren la noche; cuando hay silencio.",
+    "Algunos alumnos estudian por la mañana, cuando están más despejados; otros en cambio prefieren la noche, cuando hay silencio.",
+    "Algunos alumnos estudian por la mañana, cuando están más despejados; otros, en cambio, prefieren la noche, cuando hay silencio."
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: dos oraciones con comas internas se separan con punto y coma, no con coma.",
+    "Incorrecta: el segundo punto y coma separa de manera indebida la subordinada «cuando hay silencio».",
+    "Incorrecta: «en cambio» es un conector incidental y necesita comas.",
+    "Correcta: punto y coma entre las dos oraciones largas y comas para el conector incidental."
+  ],
+  "solution": "El punto y coma separa oraciones largas ya con comas, y los conectores «en cambio» van entre comas.",
+  "hint": "Cuando una oración ya tiene comas, se usa un signo más fuerte para dividirla."
+}

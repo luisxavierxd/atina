@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0021",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige el conector adecuado: «Me duele la cabeza, ___ voy a tomar una pastilla».",
+  "options": [
+    "pero",
+    "sino",
+    "aunque",
+    "por eso"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: «pero» opone, y aquí hay consecuencia.",
+    "Incorrecta: «sino» exige una negación previa.",
+    "Incorrecta: «aunque» expresa concesión.",
+    "Correcta: «por eso» introduce la consecuencia del dolor."
+  ],
+  "solution": "Tomar la pastilla es consecuencia del dolor de cabeza; el conector es «por eso».",
+  "hint": "Busca la causa y el efecto."
+}

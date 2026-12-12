@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0013",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "¿Qué oración está correctamente puntuada?",
+  "options": [
+    "Sofía ven, a ayudarme con la tarea.",
+    "Sofía, ven a ayudarme con la tarea.",
+    "Sofía; ven a ayudarme con la tarea.",
+    "Sofía ven a ayudarme, con la tarea."
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: la coma separa el verbo de su complemento.",
+    "Correcta: el vocativo «Sofía» se separa del resto con coma.",
+    "Incorrecta: el punto y coma no se usa para separar un vocativo.",
+    "Incorrecta: la coma separa innecesariamente «con la tarea»."
+  ],
+  "solution": "El vocativo, cuando va al inicio, se separa con una coma.",
+  "hint": "Identifica la palabra con que se llama a alguien."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "red-cohesion-0011",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "red-cohesion",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "stem": "Elige el conector adecuado: «Quiero un helado ___ hace mucho calor».",
+  "options": [
+    "sino",
+    "pero",
+    "porque",
+    "ni"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: «sino» exige una negación previa.",
+    "Incorrecta: «pero» opone, y aquí hay una razón.",
+    "Correcta: «porque» da la causa del deseo.",
+    "Incorrecta: «ni» es una conjunción negativa."
+  ],
+  "solution": "El calor explica el deseo del helado, por lo tanto se usa un nexo causal: «porque».",
+  "hint": "Busca la razón que explica la primera parte."
+}

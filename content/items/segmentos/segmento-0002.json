@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0002",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.15,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0002",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué enunciado debe eliminarse porque no se relaciona con el tema del párrafo?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (1)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Describe el papel del cempasúchil, que es parte del tema.",
+        "Es la conclusión que cierra el párrafo.",
+        "Es una preferencia personal sobre una bebida que no tiene relación con la ofrenda.",
+        "Presenta el tema y su contexto; sin él el párrafo no se entiende."
+      ],
+      "solution": "El enunciado (6) habla del gusto personal del autor por el chocolate caliente, algo ajeno a la ofrenda; eliminarlo mantiene la unidad temática.",
+      "hint": "Busca la oración que no aporta nada a la descripción de la ofrenda.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5) en uno solo?",
+      "options": [
+        "(4) y (5): Algunas familias colocan en la ofrenda la comida favorita del difunto, por lo tanto otras colocan la bebida que más disfrutaba.",
+        "(4) y (5): Algunas familias colocan en la ofrenda la comida favorita del difunto, otras familias colocan en la ofrenda la bebida que más disfrutaba.",
+        "(4) y (5): Las familias colocan en la ofrenda la comida favorita del difunto y otras la bebida.",
+        "(4) y (5): Algunas familias colocan en la ofrenda la comida favorita del difunto y otras, la bebida que más disfrutaba."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El conector «por lo tanto» establece una relación de consecuencia que no existe entre ambas ideas.",
+        "Une dos oraciones con una coma (comas en cadena) y repite información innecesariamente.",
+        "Elimina el sujeto «algunas familias», por lo que «otras» queda sin referente claro y se pierde precisión sobre la bebida.",
+        "Une ambas ideas, evita repeticiones con la elipsis del verbo y conserva toda la información."
+      ],
+      "solution": "La opción correcta fusiona los dos enunciados con «y», elide el verbo repetido y mantiene el contraste entre «algunas» y «otras».",
+      "hint": "Revisa que el conector sea coherente y que no se repitan palabras sin necesidad.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Cuál reescritura de (2) la vuelve más precisa sin repetir información de (3)?",
+      "options": [
+        "(2): La ofrenda incluye cempasúchil, pan de muerto, velas y fotografías de los familiares.",
+        "(2): La ofrenda incluye pan de muerto, velas, fotografías de los familiares y papel picado, cada uno con un significado propio.",
+        "(2): La ofrenda incluye muchas cosas que las personas consideran importantes.",
+        "(2): La ofrenda lleva pan de muerto, velas y fotos, que cuestan más cada año."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Concreta los elementos, pero repite el cempasúchil, que ya se explica en (3).",
+        "Nombra elementos concretos y conserva la idea de valor simbólico sin duplicar el cempasúchil.",
+        "Sigue siendo vaga: no particulariza.",
+        "Introduce un dato sobre precios que no tiene relación con el tema ni respaldo."
+      ],
+      "solution": "Particularizar es sustituir lo vago («varios elementos») por ejemplos concretos; la clave lo hace sin repetir lo dicho en (3).",
+      "hint": "Fíjate en qué elementos ya se mencionan en otros enunciados.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué enunciado conviene agregar después de (1) para dar contexto a la tradición?",
+      "options": [
+        "El Día de Muertos se celebra en muchos países con costumbres totalmente distintas.",
+        "En México, la ofrenda de Día de Muertos se instala en las casas.",
+        "Esta costumbre mezcla antiguas creencias indígenas con elementos que trajo el catolicismo.",
+        "Las ofrendas se venden en los mercados a precios muy variados."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Se aleja del tema (otros países) y rompe la continuidad.",
+        "Repite casi literalmente (1).",
+        "Aporta el origen de la tradición y se enlaza con la descripción posterior.",
+        "Introduce un asunto comercial ajeno al sentido simbólico del párrafo."
+      ],
+      "solution": "Un enunciado de contexto histórico explica el origen de la costumbre y prepara la descripción de la ofrenda.",
+      "hint": "La adición debe aportar información nueva pero pertinente.",
+      "operation": "adición"
+    }
+  ]
+}

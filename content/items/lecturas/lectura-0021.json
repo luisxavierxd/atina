@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0021",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.46,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "passageId": "lectura-0021",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea central del texto?",
+      "options": [
+        "Las comidas familiares deberían ser más largas que las reuniones de trabajo",
+        "La sobremesa es valiosa porque, sin propósito alguno, fortalece los vínculos",
+        "Las pantallas son la principal causa de que la gente coma mal",
+        "El idioma español tiene palabras más precisas para la convivencia"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Se menciona la diferencia con las juntas, pero no es el tema central.",
+        "Correcta: el autor defiende la sobremesa por su carácter espontáneo y por el sentido de pertenencia que genera.",
+        "Las pantallas aparecen sólo como ejemplo de lo que se pierde, no como tema principal.",
+        "La palabra se comenta apenas como punto de partida."
+      ],
+      "solution": "El texto elogia ese rato sin programa que crea pertenencia y confianza.",
+      "hint": "Piensa en lo que el autor quiere que defendamos al final."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "En el contexto del quinto párrafo, línea 23 significa que la sobremesa",
+      "options": [
+        "se vuelve más breve de lo planeado",
+        "pierde su vitalidad y su naturalidad",
+        "se transforma en una comida formal",
+        "se repite con demasiada frecuencia"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se habla de duración sino de pérdida de calidad.",
+        "Correcta: «marchitarse» es perder frescura; aquí, la espontaneidad que la hace valiosa.",
+        "Lo formal se asocia con la junta, no con marchitarse.",
+        "La frecuencia no se menciona en ese contexto."
+      ],
+      "solution": "Si se la planea con reloj en mano, pierde su carácter espontáneo.",
+      "hint": "Un verbo propio de las flores se aplica aquí a una convivencia."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué actitud hacia el tiempo considera el autor propia de quien valora a los demás?",
+      "options": [
+        "Aprovechar cada minuto para realizar tareas útiles",
+        "Dividir el tiempo en partes iguales para cada persona",
+        "Estar dispuesto a prolongar el encuentro sin un fin práctico",
+        "Llegar puntual y retirarse antes de que se acabe la comida"
+      ],
+      "answer": 2,
+      "explanations": [
+        "El autor critica justamente medir los días en tareas cumplidas.",
+        "El texto no habla de repartir el tiempo de manera igual.",
+        "Correcta: «sólo se demora quien cree que el otro merece su tiempo».",
+        "Contradice la defensa de quedarse en la mesa."
+      ],
+      "solution": "El autor vincula demorarse con considerar valiosa a la otra persona.",
+      "hint": "Busca la frase en que relaciona «demorarse» con el otro."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 16–17: «Nuestra época, que mide los días en tareas cumplidas, mira con recelo cualquier rato que no produzca nada»",
+        "Línea 31: «sólo se demora quien cree que el otro merece su tiempo»",
+        "Líneas 24–25: «Su secreto es la ausencia de propósito»",
+        "Líneas 28–29: «Comen frente a pantallas, cada uno con su ración y su ventana luminosa»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Describe la mentalidad productiva de la época, no la actitud que valora al otro.",
+        "Correcta: relaciona de forma directa la demora con valorar al otro.",
+        "Explica por qué funciona la sobremesa, no la actitud ante el tiempo.",
+        "Es un ejemplo de aislamiento, no de actitud hacia el tiempo."
+      ],
+      "solution": "El autor afirma que demorarse es señal de que se considera valioso al otro.",
+      "hint": "Elige la frase que habla de demorarse y del otro.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué función cumple el último párrafo dentro del texto?",
+      "options": [
+        "Resume los datos presentados en los párrafos anteriores",
+        "Contradice la postura sostenida al inicio",
+        "Cierra con una invitación a actuar a partir de lo argumentado",
+        "Introduce un nuevo problema que se resolverá después"
+      ],
+      "answer": 2,
+      "explanations": [
+        "No presenta datos; es un texto de reflexión.",
+        "Mantiene y refuerza la postura del autor.",
+        "Correcta: propone «defender el sobrante» y no levantarse de la mesa.",
+        "No abre ningún problema nuevo, sino que cierra."
+      ],
+      "solution": "El párrafo comienza con «Por eso propongo» y plantea qué hacer.",
+      "hint": "Observa el verbo con que inicia el párrafo final."
+    }
+  ]
+}

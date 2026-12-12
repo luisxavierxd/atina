@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0008",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-12-sue0-cc"
+  },
+  "segmentId": "segmento-0008",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Cuál reescritura de (2) sustituye la lista por un término general?",
+      "options": [
+        "(2): Ahí los estudiantes encuentran novelas y revistas.",
+        "(2): Ahí los estudiantes encuentran cosas para leer.",
+        "(2): Ahí los estudiantes encuentran materiales de lectura de todo tipo.",
+        "(2): Ahí los estudiantes encuentran únicamente libros de texto."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Recorta la lista, no la generaliza.",
+        "Es demasiado vago e informal.",
+        "Reúne todos los casos en una categoría adecuada.",
+        "Reduce y cambia el sentido."
+      ],
+      "solution": "«Materiales de lectura de todo tipo» engloba todos los elementos.",
+      "hint": "Busca el término más abarcador pero preciso.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál es la mejor integración de (4) y (5)?",
+      "options": [
+        "(4) y (5): Algunas bibliotecas escolares organizan círculos de lectura en los que los alumnos comentan lo que leyeron y comparten opiniones.",
+        "(4) y (5): Algunas bibliotecas escolares organizan círculos de lectura entre los alumnos, en esos círculos los alumnos comentan lo que leyeron.",
+        "(4) y (5): Algunas bibliotecas escolares organizan círculos de lectura, por lo tanto los participantes comparten opiniones.",
+        "(4) y (5): Los alumnos comentan lo que leyeron y comparten opiniones en algunas bibliotecas escolares organizan círculos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Subordina la segunda idea con un relativo y evita repeticiones.",
+        "Comas en cadena y repetición de «círculos» y «alumnos».",
+        "«Por lo tanto» no corresponde y omite información.",
+        "Sintaxis incorrecta."
+      ],
+      "solution": "La oración relativa integra las dos ideas con claridad.",
+      "hint": "Busca una subordinada que evite repetir sujetos.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué enunciado debe eliminarse porque no pertenece al tema?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (8)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Es anécdota personal sobre una credencial extraviada, ajena al tema.",
+        "Explica un beneficio de la lectura.",
+        "Describe un servicio de la biblioteca.",
+        "Es la recomendación final."
+      ],
+      "solution": "El enunciado (7) es una anécdota que rompe la unidad temática.",
+      "hint": "Elimina lo que no contribuye a la idea central.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-cohesion",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué conector conviene agregar al inicio de (8)?",
+      "options": [
+        "Sin embargo,",
+        "Por ejemplo,",
+        "En consecuencia,",
+        "Aunque,"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Marca oposición que no existe.",
+        "Introduce un ejemplo, no una conclusión.",
+        "Indica que la recomendación se deriva de los beneficios descritos.",
+        "Deja la oración incompleta."
+      ],
+      "solution": "«En consecuencia» expresa que la recomendación se deriva de los beneficios mencionados.",
+      "hint": "Determina la relación lógica entre (8) y lo anterior.",
+      "operation": "adición"
+    }
+  ]
+}
