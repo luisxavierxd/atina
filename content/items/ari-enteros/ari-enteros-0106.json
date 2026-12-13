@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuántos múltiplos de $6$ hay entre $25$ y $100$?",
+  "options": [
+    "$11$",
+    "$12$",
+    "$13$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de restar $16 - 5 = 11$ sin sumar $1$ para incluir ambos extremos ($30$ y $96$).",
+    "Correcta: los múltiplos van desde $6 \\times 5 = 30$ hasta $6 \\times 16 = 96$, lo cual da $16 - 5 + 1 = 12$ múltiplos.",
+    "Incorrecta: se obtiene al dividir $(100 - 25) \\div 6 = 12.5$ y redondear hacia arriba, o al incluir erróneamente al $24$.",
+    "Incorrecta: $16$ es el total de múltiplos positivos de $6$ menores que $100$, sin descontar los que son menores que $25$."
+  ],
+  "solution": "Identificamos el menor y el mayor múltiplo de $6$ en el intervalo:\n\n- El menor múltiplo de $6$ mayor que $25$ es $30 = 6 \\times 5$.\n- El mayor múltiplo de $6$ menor que $100$ es $96 = 6 \\times 16$.\n\nContamos los enteros desde $5$ hasta $16$, incluyendo ambos extremos:\n\n$$16 - 5 + 1 = 12$$\n\nHay $12$ múltiplos de $6$ entre $25$ y $100$.",
+  "hint": "Halla el primer múltiplo de $6$ después de $25$ y el último antes de $100$; al contar cuántos enteros hay entre sus factores, recuerda incluir ambos extremos.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "16"
+    ]
+  }
+}

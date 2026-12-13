@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Si $3x - 6 = 21$, ¿cuál es el valor de $2x + 1$?",
+  "options": [
+    "$9$",
+    "$11$",
+    "$17$",
+    "$19$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Es el valor de $x$, pero falta sustituirlo en la expresión $2x + 1$.",
+    "Incorrecta. Se obtiene al restar $6$ en lugar de sumarlo ($3x = 15$, $x = 5$) y evaluar $2(5) + 1 = 11$.",
+    "Incorrecta. Resulta de hallar $x = 9$, pero restar $1$ en lugar de sumarlo: $2(9) - 1 = 17$.",
+    "Correcta. De $3x = 27$ se obtiene $x = 9$, y al sustituir en $2x + 1$ resulta $2(9) + 1 = 19$."
+  ],
+  "solution": "Primero resolvemos la ecuación para $x$:\n\n$$3x - 6 = 21$$\n$$3x = 21 + 6 = 27$$\n$$x = \\frac{27}{3} = 9$$\n\nAhora sustituimos $x = 9$ en la expresión solicitada:\n\n$$2x + 1 = 2(9) + 1 = 18 + 1 = 19$$",
+  "hint": "Encuentra primero el valor de $x$ y después sustitúyelo en $2x + 1$.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "9",
+      "11",
+      "17",
+      "19"
+    ]
+  }
+}

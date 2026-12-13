@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "La gráfica de la función lineal $f(x) = -4x + 7$ corta al eje $y$ en el punto $(0, b)$. ¿Cuál es el valor de $b$?",
+  "options": [
+    "$-7$",
+    "$-4$",
+    "$3$",
+    "$7$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Se cambió erróneamente el signo del término independiente $+7$.",
+    "Incorrecto. El valor $-4$ corresponde a la pendiente de la recta, no a su ordenada al origen.",
+    "Incorrecto. Este resultado se obtiene al evaluar $f(1) = -4(1) + 7 = 3$ en lugar de $f(0)$.",
+    "Correcto. La intersección con el eje $y$ ocurre cuando $x = 0$, por lo que $b = f(0) = -4(0) + 7 = 7$."
+  ],
+  "solution": "Para encontrar el punto donde la gráfica corta al eje $y$, se sustituye $x = 0$ en la función:\n\n$$f(0) = -4(0) + 7 = 0 + 7 = 7$$\n\nTambién puede identificarse directamente en la forma $f(x) = mx + b$, donde $b = 7$ es la ordenada al origen.",
+  "hint": "Cualquier punto sobre el eje $y$ tiene coordenada $x = 0$; evalúa la función en ese valor.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-7",
+      "-4",
+      "3",
+      "7"
+    ]
+  }
+}

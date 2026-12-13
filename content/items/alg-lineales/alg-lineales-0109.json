@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una empresa de paquetería en Guadalajara ofrece dos planes mensuales para comercios. El Plan Básico cobra una cuota fija de $250$ pesos más $25$ pesos por cada envío. El Plan Comercial cobra una cuota fija de $470$ pesos, que incluye los primeros $4$ envíos del mes, y $15$ pesos por cada envío adicional. ¿Cuál es la cantidad mínima de envíos mensuales que debe realizar un comercio para que el Plan Comercial resulte estrictamente más barato que el Plan Básico?",
+  "options": [
+    "$13$",
+    "$16$",
+    "$17$",
+    "$23$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Corresponde solo al número mínimo de envíos adicionales ($x - 4 = 13$), olvidando sumar los $4$ envíos incluidos en la cuota fija.",
+    "Incorrecta. Es el punto de equilibrio en el que ambos planes cuestan exactamente lo mismo ($650$ pesos), pero se pide que el Plan Comercial sea estrictamente más barato.",
+    "Correcta. Para $x \\ge 4$, se plantea $470 + 15(x - 4) < 250 + 25x$, lo que simplifica a $410 + 15x < 250 + 25x$, es decir, $160 < 10x$ y $x > 16$; el menor entero es $17$.",
+    "Incorrecta. Se obtiene al ignorar que los primeros $4$ envíos están incluidos y resolver $470 + 15x < 250 + 25x$, llegando a $x > 22$ y eligiendo $23$."
+  ],
+  "solution": "Sea $x$ el número total de envíos mensuales. Si $x \\le 4$, el Plan Básico cuesta a lo sumo $250 + 25(4) = 350$ pesos, que es menor que los $470$ pesos del Plan Comercial; por lo tanto, necesariamente $x > 4$.\n\nPara $x > 4$, el costo de cada plan es:\n- Plan Básico: $250 + 25x$\n- Plan Comercial: $470 + 15(x - 4) = 470 + 15x - 60 = 410 + 15x$\n\nBuscamos que el Plan Comercial sea estrictamente más barato:\n\n$$410 + 15x < 250 + 25x$$\n$$410 - 250 < 25x - 15x$$\n$$160 < 10x$$\n$$x > 16$$\n\nComo $x$ debe ser un entero estrictamente mayor que $16$, la cantidad mínima es $17$ envíos.\n\nVerificación: con $16$ envíos ambos cuestan $650$ pesos; con $17$ envíos el Plan Comercial cuesta $665$ pesos y el Básico $675$ pesos.",
+  "hint": "Si $x$ es el total de envíos (con $x > 4$), los envíos que se cobran aparte en el Plan Comercial son $x - 4$. Usa una desigualdad estricta ($<$).",
+  "check": {
+    "answer": "17",
+    "options": [
+      "13",
+      "16",
+      "17",
+      "23"
+    ]
+  }
+}

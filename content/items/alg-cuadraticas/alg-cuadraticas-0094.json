@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es la diferencia entre la solución mayor y la solución menor de la ecuación $x^2 - 2x = 24$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$6$",
+    "$10$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: resulta de sumar las soluciones ($6 + (-4) = 2$) o de restar sus valores absolutos ($6 - 4 = 2$) ignorando el signo negativo.",
+    "Incorrecta: corresponde únicamente al valor absoluto de la solución menor ($|-4| = 4$).",
+    "Incorrecta: corresponde únicamente a la solución mayor ($6$), sin calcular la diferencia solicitada.",
+    "Correcta: las soluciones son $6$ y $-4$, por lo que la diferencia es $6 - (-4) = 10$."
+  ],
+  "solution": "Primero igualamos la ecuación a cero:\n\n$$x^2 - 2x - 24 = 0$$\n\nBuscamos dos números que multiplicados den $-24$ y sumados den $-2$; esos números son $-6$ y $4$. Factorizamos:\n\n$$(x - 6)(x + 4) = 0$$\n\nLas soluciones son $x_1 = 6$ y $x_2 = -4$. Ahora calculamos la diferencia entre la mayor y la menor:\n\n$$6 - (-4) = 6 + 4 = 10$$",
+  "hint": "Pasa todos los términos a un solo lado para igualar a cero, factoriza y ten cuidado con los signos al restar la solución negativa.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "10"
+    ]
+  }
+}

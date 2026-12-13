@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un grupo de amigos en Puebla planeaba rentar una camioneta por $2{,}400$ pesos, repartiendo el costo en partes iguales. Antes de salir, $2$ amigos cancelaron el viaje, por lo que cada uno de los que sí asistieron tuvo que pagar $60$ pesos más de lo planeado. ¿Cuántos amigos realizaron finalmente el viaje?",
+  "options": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$20$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: si asistieron $m$ amigos, el grupo original era $m + 2$ y se cumple $\\frac{2400}{m} - \\frac{2400}{m + 2} = 60$, que lleva a $m^2 + 2m - 80 = 0$ y da $m = 8$.",
+    "Incorrecta: corresponde al número de amigos que integraban el grupo original ($8 + 2 = 10$), no a quienes finalmente viajaron.",
+    "Incorrecta: proviene de hallar el tamaño del grupo original ($10$) y sumar $2$ en lugar de restar $2$.",
+    "Incorrecta: resulta de dividir $\\frac{2400}{60} = 40$ y luego dividir entre los $2$ amigos que cancelaron ($\\frac{40}{2} = 20$) sin plantear la relación correcta."
+  ],
+  "solution": "Sea $m$ el número de amigos que finalmente realizaron el viaje ($m > 0$). Entonces originalmente planeaban viajar $m + 2$ amigos.\n\n- Costo planeado por persona: $\\frac{2400}{m + 2}$\n- Costo final por persona: $\\frac{2400}{m}$\n\nComo cada asistente pagó $60$ pesos más:\n\n$$\\frac{2400}{m} - \\frac{2400}{m + 2} = 60$$\n\nDividimos toda la ecuación entre $60$:\n\n$$\\frac{40}{m} - \\frac{40}{m + 2} = 1$$\n\nMultiplicamos por $m(m + 2)$:\n\n$$40(m + 2) - 40m = m(m + 2)$$\n$$80 = m^2 + 2m$$\n$$m^2 + 2m - 80 = 0$$\n\nFactorizamos:\n\n$$(m + 10)(m - 8) = 0$$\n\nComo $m > 0$, concluimos que finalmente viajaron $8$ amigos.",
+  "hint": "Expresa el costo por persona antes y después de la cancelación en función de una sola variable y plantea que su diferencia es $60$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "20"
+    ]
+  }
+}

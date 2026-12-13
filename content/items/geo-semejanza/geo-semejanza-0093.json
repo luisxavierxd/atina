@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una banda transportadora recta en una empacadora de Toluca sube cajas desde el piso hasta una plataforma, formando un ángulo de $30^\\circ$ con la horizontal. Si la banda mide $14\\text{ m}$ de largo, ¿a qué altura sobre el piso se encuentra la plataforma?",
+  "options": [
+    "$7\\text{ m}$",
+    "$7\\sqrt{2}\\text{ m}$",
+    "$7\\sqrt{3}\\text{ m}$",
+    "$28\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La altura $h$ es el cateto opuesto al ángulo de $30^\\circ$ y la banda es la hipotenusa; así, $h = 14\\sin 30^\\circ = 14 \\cdot \\frac{1}{2} = 7\\text{ m}$.",
+    "Incorrecta. Se utilizó el valor $\\frac{\\sqrt{2}}{2}$, que corresponde a $\\sin 45^\\circ$, en lugar de $\\sin 30^\\circ$.",
+    "Incorrecta. Se calculó $14\\cos 30^\\circ = 7\\sqrt{3}\\text{ m}$, que corresponde a la distancia horizontal y no a la altura.",
+    "Incorrecta. Se dividió la hipotenusa entre $\\frac{1}{2}$ en lugar de multiplicar, planteando equivocadamente $\\frac{14}{h} = \\frac{1}{2}$."
+  ],
+  "solution": "La banda transportadora, el piso horizontal y la altura vertical $h$ forman un triángulo rectángulo con hipotenusa de $14\\text{ m}$ y un ángulo de $30^\\circ$ opuesto a $h$.\n\nUsando la función seno:\n$$\\sin 30^\\circ = \\frac{h}{14}$$\n\nComo $\\sin 30^\\circ = \\frac{1}{2}$:\n$$h = 14 \\cdot \\frac{1}{2} = 7\\text{ m}$$",
+  "hint": "La altura es el cateto opuesto al ángulo de $30^\\circ$ y el largo de la banda es la hipotenusa; usa la razón trigonométrica que los relaciona.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "7",
+      "7*sqrt(2)",
+      "7*sqrt(3)",
+      "28"
+    ]
+  }
+}

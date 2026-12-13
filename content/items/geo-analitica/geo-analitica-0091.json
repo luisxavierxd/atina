@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el plano cartesiano, ¿cuál es el valor de $x$ en el punto donde la recta $y = 3x - 12$ interseca al eje $x$?",
+  "options": [
+    "$-12$",
+    "$-4$",
+    "$3$",
+    "$4$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Se confunde la intersección con el eje $x$ con la ordenada al origen $b = -12$, que es el corte con el eje $y$.",
+    "Al plantear $3x - 12 = 0$, se comete un error de signo al despejar y se escribe $3x = -12$, obteniendo $x = -4$.",
+    "Se confunde la intersección pedida con la pendiente de la recta, que es $m = 3$.",
+    "Correcta. Sobre el eje $x$ se cumple $y = 0$, por lo que $0 = 3x - 12$, de donde $3x = 12$ y $x = 4$."
+  ],
+  "solution": "Todo punto sobre el eje $x$ tiene coordenada $y = 0$. Sustituimos este valor en la ecuación de la recta:\n\n$$0 = 3x - 12$$\n\nDespejamos $x$:\n\n$$3x = 12$$\n$$x = \\frac{12}{3} = 4$$\n\nPor lo tanto, la recta interseca al eje $x$ en $x = 4$ (el punto $(4, 0)$).",
+  "hint": "Recuerda que en cualquier punto ubicado sobre el eje $x$, el valor de $y$ es igual a cero.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-12",
+      "-4",
+      "3",
+      "4"
+    ]
+  }
+}

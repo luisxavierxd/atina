@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "De su presupuesto mensual, Camila destina $\\frac{1}{5}$ a alimentación y $\\frac{1}{4}$ del resto a transporte. ¿Qué fracción de su presupuesto mensual le queda disponible para otros gastos?",
+  "options": [
+    "$\\frac{1}{5}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{11}{20}$",
+    "$\\frac{3}{5}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Esta fracción corresponde únicamente a lo que Camila gasta en transporte ($\\frac{1}{4} \\times \\frac{4}{5} = \\frac{1}{5}$), no a lo que le queda disponible.",
+    "Esta fracción representa el total gastado entre alimentación y transporte ($\\frac{1}{5} + \\frac{1}{5} = \\frac{2}{5}$) en lugar de la parte restante.",
+    "Este resultado surge al restar $\\frac{1}{5}$ y $\\frac{1}{4}$ directamente del presupuesto inicial ($1 - \\frac{1}{5} - \\frac{1}{4} = \\frac{11}{20}$), pasando por alto que $\\frac{1}{4}$ se aplica sobre el resto.",
+    "Correcta: tras gastar $\\frac{1}{5}$ quedan $\\frac{4}{5}$; de ese resto se utiliza $\\frac{1}{4}$ en transporte ($\\frac{1}{4} \\times \\frac{4}{5} = \\frac{1}{5}$), por lo que quedan $\\frac{4}{5} - \\frac{1}{5} = \\frac{3}{5}$."
+  ],
+  "solution": "Después de destinar $\\frac{1}{5}$ del presupuesto a alimentación, la fracción que queda es:\n\n$$1 - \\frac{1}{5} = \\frac{4}{5}$$\n\nEn transporte utiliza $\\frac{1}{4}$ de ese resto:\n\n$$\\frac{1}{4} \\times \\frac{4}{5} = \\frac{1}{5}$$\n\nRestamos esta fracción a lo que quedaba:\n\n$$\\frac{4}{5} - \\frac{1}{5} = \\frac{3}{5}$$\n\n(De forma equivalente, le queda $\\frac{3}{4}$ de $\\frac{4}{5}$, es decir, $\\frac{3}{4} \\times \\frac{4}{5} = \\frac{3}{5}$.)",
+  "hint": "Calcula primero qué fracción del presupuesto sobra después de la alimentación y aplica $\\frac{1}{4}$ sobre esa fracción restante.",
+  "check": {
+    "answer": "Rational(3,5)",
+    "options": [
+      "Rational(1,5)",
+      "Rational(2,5)",
+      "Rational(11,20)",
+      "Rational(3,5)"
+    ]
+  }
+}

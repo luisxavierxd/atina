@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el resultado simplificado de la operación $\\frac{2}{3} - \\frac{1}{6}$?",
+  "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{5}{6}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este resultado se obtiene al restar únicamente los numeradores ($2 - 1 = 1$) y conservar el denominador mayor ($6$) sin convertir $\\frac{2}{3}$ a sextos.",
+    "Este resultado surge al restar los numeradores entre sí y tomar la diferencia positiva de los denominadores: $\\frac{2 - 1}{6 - 3} = \\frac{1}{3}$.",
+    "Correcta: al expresar $\\frac{2}{3}$ como $\\frac{4}{6}$ y restar $\\frac{1}{6}$ se obtiene $\\frac{3}{6}$, que al simplificar equivale a $\\frac{1}{2}$.",
+    "Este resultado corresponde a sumar las fracciones ($\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$) en lugar de restarlas."
+  ],
+  "solution": "Para restar fracciones con distinto denominador, convertimos $\\frac{2}{3}$ a una fracción equivalente con denominador $6$:\n\n$$\\frac{2}{3} = \\frac{2 \\times 2}{3 \\times 2} = \\frac{4}{6}$$\n\nAhora restamos los numeradores y simplificamos el resultado:\n\n$$\\frac{4}{6} - \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}$$",
+  "hint": "Convierte $\\frac{2}{3}$ a sextos para tener el mismo denominador antes de restar, y recuerda simplificar el resultado.",
+  "check": {
+    "answer": "Rational(1,2)",
+    "options": [
+      "Rational(1,6)",
+      "Rational(1,3)",
+      "Rational(1,2)",
+      "Rational(5,6)"
+    ]
+  }
+}

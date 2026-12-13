@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un taller de cerámica en Dolores Hidalgo se vendieron durante el fin de semana los siguientes jarrones de barro, clasificados por precio:\n\n| Precio por jarrón (pesos) | Cantidad vendida |\n| :---: | :---: |\n| $120$ | $5$ |\n| $180$ | $3$ |\n| $240$ | $2$ |\n\n¿Cuál fue el precio promedio, en pesos, por jarrón vendido?",
+  "options": [
+    "$120$",
+    "$150$",
+    "$162$",
+    "$180$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: $120$ corresponde a la moda (el precio con mayor cantidad de jarrones vendidos, $5$), no al promedio.",
+    "Incorrecto: $150$ corresponde a la mediana de los $10$ jarrones vendidos ($\\frac{120 + 180}{2} = 150$), no a la media aritmética.",
+    "Correcto: el ingreso total fue $120(5) + 180(3) + 240(2) = 1620$ pesos por $5 + 3 + 2 = 10$ jarrones, lo que da un promedio de $\\frac{1620}{10} = 162$ pesos.",
+    "Incorrecto: $180$ resulta de promediar los tres precios sin tomar en cuenta cuántos jarrones se vendieron de cada uno ($\\frac{120 + 180 + 240}{3} = 180$)."
+  ],
+  "solution": "1. Calculamos el total de jarrones vendidos:\n$$5 + 3 + 2 = 10 \\text{ jarrones}$$\n\n2. Calculamos el ingreso total obtenido por todas las ventas:\n$$120(5) + 180(3) + 240(2) = 600 + 540 + 480 = 1620 \\text{ pesos}$$\n\n3. Dividimos el ingreso total entre la cantidad total de jarrones:\n$$\\text{Precio promedio} = \\frac{1620}{10} = 162 \\text{ pesos}$$",
+  "hint": "Calcula el dinero total que se reunió con todas las ventas y divídelo entre el total de jarrones vendidos.",
+  "check": {
+    "answer": "162",
+    "options": [
+      "120",
+      "150",
+      "162",
+      "180"
+    ]
+  }
+}

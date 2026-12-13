@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un silo agrícola tiene la forma de un cilindro circular recto rematado en su parte superior por una semiesfera del mismo radio. Si el radio es de $6\\text{ m}$ y la altura total del silo (desde el piso hasta el punto más alto de la cúpula) es de $14\\text{ m}$, ¿cuál es el volumen total del silo, en $\\text{m}^3$?",
+  "options": [
+    "$216\\pi$",
+    "$288\\pi$",
+    "$432\\pi$",
+    "$648\\pi$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error al restar el diámetro ($12\\text{ m}$) en lugar del radio ($6\\text{ m}$) a la altura total, tomando $h = 2\\text{ m}$ para el cilindro ($72\\pi + 144\\pi = 216\\pi$).",
+    "Error al calcular únicamente el volumen de la parte cilíndrica ($36 \\times 8\\pi = 288\\pi$) y omitir el volumen de la semiesfera.",
+    "Correcta. La altura del cilindro es $14 - 6 = 8\\text{ m}$, su volumen es $\\pi(6^2)(8) = 288\\pi\\text{ m}^3$ y el de la semiesfera es $\\frac{2}{3}\\pi(6^3) = 144\\pi\\text{ m}^3$, sumando $432\\pi\\text{ m}^3$.",
+    "Error al usar la altura total ($14\\text{ m}$) como la altura del cilindro ($36 \\times 14\\pi = 504\\pi$) y luego sumar la semiesfera ($504\\pi + 144\\pi = 648\\pi$)."
+  ],
+  "solution": "La altura total del silo es la suma de la altura del cilindro y la altura de la semiesfera (que es igual a su radio $r = 6\\text{ m}$).\n\n1. Determinamos la altura de la parte cilíndrica:\n$$h = 14 - 6 = 8\\text{ m}$$\n\n2. Calculamos el volumen del cilindro:\n$$V_{\\text{cil}} = \\pi r^2 h = \\pi (6^2)(8) = 36 \\times 8\\pi = 288\\pi\\text{ m}^3$$\n\n3. Calculamos el volumen de la semiesfera (la mitad de una esfera de radio $6\\text{ m}$):\n$$V_{\\text{semi}} = \\frac{1}{2} \\cdot \\frac{4}{3}\\pi r^3 = \\frac{2}{3}\\pi (6^3) = \\frac{2}{3}\\pi (216) = 144\\pi\\text{ m}^3$$\n\n4. Sumamos ambos volúmenes:\n$$V_{\\text{total}} = 288\\pi + 144\\pi = 432\\pi\\text{ m}^3$$",
+  "hint": "Resta el radio de la semiesfera a la altura total para encontrar la altura que corresponde solo al cilindro.",
+  "check": {
+    "answer": "432*pi",
+    "options": [
+      "216*pi",
+      "288*pi",
+      "432*pi",
+      "648*pi"
+    ]
+  }
+}

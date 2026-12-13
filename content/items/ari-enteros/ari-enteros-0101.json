@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una panadería de Puebla se hornearon $75$ conchas y se acomodan en charolas con capacidad exacta para $8$ piezas cada una. Si se llena la mayor cantidad posible de charolas, ¿cuántas conchas quedan sin charola?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$9$",
+    "$11$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: al dividir $75$ entre $8$ se llenan $9$ charolas ($8 \\times 9 = 72$) y sobran $75 - 72 = 3$ conchas.",
+    "Incorrecta: $5$ es la cantidad de conchas que faltan para completar una charola adicional ($8 - 3 = 5$), no las que sobran.",
+    "Incorrecta: $9$ es el cociente (el número de charolas completas), no el residuo de la división.",
+    "Incorrecta: resulta de multiplicar $8 \\times 8 = 64$ y restar $75 - 64 = 11$, sin notar que todavía cabe otra charola de $8$ conchas."
+  ],
+  "solution": "Dividimos el total de conchas entre la capacidad de cada charola:\n\n$$75 \\div 8$$\n\nEl mayor múltiplo de $8$ que no supera a $75$ es:\n\n$$8 \\times 9 = 72$$\n\nPor lo tanto, se llenan $9$ charolas y las conchas que quedan sin charola corresponden al residuo:\n\n$$75 - 72 = 3$$",
+  "hint": "Busca el múltiplo de $8$ más cercano a $75$ sin pasarse y calcula cuánto sobra.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "5",
+      "9",
+      "11"
+    ]
+  }
+}

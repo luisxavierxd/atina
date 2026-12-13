@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una jornada de reforestación se plantaron pinos, encinos y oyameles en la razón $4:3:2$, respectivamente. Si se plantaron $18$ pinos más que oyameles, ¿cuántos árboles se plantaron en total?",
+  "options": [
+    "$27$",
+    "$36$",
+    "$54$",
+    "$81$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: suma las razones de pinos y oyameles ($4 + 2 = 6$) en lugar de restarlas, obteniendo $k = 18 \\div 6 = 3$ y un total de $9 \\times 3 = 27$ (también equivale únicamente al número de encinos).",
+    "Incorrecta: calcula correctamente el valor de una parte ($k = 9$), pero responde solo la cantidad de pinos ($4 \\times 9 = 36$) y no el total.",
+    "Incorrecta: suma únicamente los pinos y los oyameles ($36 + 18 = 54$), olvidando incluir los $27$ encinos.",
+    "Correcta: la diferencia entre las partes de pinos y oyameles es $4k - 2k = 2k = 18$, de donde $k = 9$, y el total es $(4 + 3 + 2)(9) = 81$ árboles."
+  ],
+  "solution": "Representamos las cantidades de pinos, encinos y oyameles como $4k$, $3k$ y $2k$, respectivamente.\n\nComo se plantaron $18$ pinos más que oyameles:\n\n$$4k - 2k = 18 \\Rightarrow 2k = 18 \\Rightarrow k = 9$$\n\nEl total de árboles corresponde a la suma de todas las partes:\n\n$$(4 + 3 + 2)k = 9k = 9(9) = 81$$\n\nEn total se plantaron **$81$** árboles.",
+  "hint": "Expresa cada tipo de árbol como un múltiplo de una constante $k$ y plantea una ecuación con la diferencia entre pinos y oyameles.",
+  "check": {
+    "answer": "81",
+    "options": [
+      "27",
+      "36",
+      "54",
+      "81"
+    ]
+  }
+}

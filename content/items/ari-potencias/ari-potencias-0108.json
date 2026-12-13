@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una estación biológica en Chiapas se estudia una colonia de levaduras cuya población se triplica cada $4$ horas. Si al inicio hay $200$ levaduras y después de $t$ horas la población alcanza $16\\,200$ levaduras, ¿cuál es el valor de $t$?",
+  "options": [
+    "$4$",
+    "$12$",
+    "$16$",
+    "$27$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se encontró correctamente que transcurrieron $4$ periodos ($3^4 = 81$), pero se olvidó multiplicar por las $4$ horas que dura cada periodo.",
+    "Incorrecta. Se confundió la potencia de $3$ asumiendo que $3^3 = 81$, lo que llevó a $3 \\cdot 4 = 12$ horas.",
+    "Correcta. La población creció por un factor de $\\frac{16\\,200}{200} = 81 = 3^4$, lo que implica $4$ periodos de $4$ horas cada uno: $t = 4 \\cdot 4 = 16$.",
+    "Incorrecta. Se dividió el factor de crecimiento $81$ entre $3$ ($81 \\div 3 = 27$) en lugar de hallar el exponente tal que $3^n = 81$."
+  ],
+  "solution": "Como la población se triplica cada $4$ horas, después de $t$ horas habrá $\\frac{t}{4}$ periodos de triplicación, por lo que:\n$$200 \\cdot 3^{\\frac{t}{4}} = 16\\,200$$\n\nDividimos ambos lados entre $200$:\n$$3^{\\frac{t}{4}} = \\frac{16\\,200}{200} = 81$$\n\nExpresamos $81$ como potencia de $3$: $81 = 3^4$. Por lo tanto:\n$$\\frac{t}{4} = 4 \\implies t = 16$$",
+  "hint": "Primero determina cuántas veces aumentó la población inicial dividiendo $16\\,200$ entre $200$, y expresa ese resultado como una potencia de $3$.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "4",
+      "12",
+      "16",
+      "27"
+    ]
+  }
+}

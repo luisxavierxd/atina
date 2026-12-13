@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una papelería de Pachuca se registró en la siguiente tabla cuántos paquetes de hojas compraron los clientes durante una tarde, pero falta el número de clientes $k$ que compró $3$ paquetes:\n\n| Paquetes comprados | Número de clientes |\n| :---: | :---: |\n| $1$ | $4$ |\n| $2$ | $6$ |\n| $3$ | $k$ |\n| $4$ | $2$ |\n\nSi el promedio de paquetes comprados por cliente fue exactamente $2.5$, ¿cuál es el valor de $k$?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$6$",
+    "$12$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto: $2$ se obtiene al olvidar incluir $k$ en el total de clientes del denominador ($\\frac{24 + 3k}{12} = 2.5 \\Rightarrow 3k = 6 \\Rightarrow k = 2$).",
+    "Incorrecto: $3$ surge de no multiplicar $2.5$ por $k$ al quitar el denominador ($24 + 3k = 30 + k \\Rightarrow 2k = 6 \\Rightarrow k = 3$).",
+    "Incorrecto: $6$ resulta de llegar a $0.5k = 6$ y olvidar dividir entre $0.5$ para despejar $k$.",
+    "Correcto: el total de paquetes es $1(4) + 2(6) + 3k + 4(2) = 24 + 3k$ y el total de clientes es $12 + k$; al resolver $\\frac{24 + 3k}{12 + k} = 2.5$ se obtiene $0.5k = 6$, por lo que $k = 12$."
+  ],
+  "solution": "1. Expresamos el total de clientes y el total de paquetes en términos de $k$:\n- Total de clientes: $4 + 6 + k + 2 = 12 + k$.\n- Total de paquetes: $1(4) + 2(6) + 3(k) + 4(2) = 4 + 12 + 3k + 8 = 24 + 3k$.\n\n2. Planteamos la ecuación de la media:\n$$\\frac{24 + 3k}{12 + k} = 2.5$$\n\n3. Multiplicamos ambos lados por $(12 + k)$ y despejamos $k$:\n$$24 + 3k = 2.5(12 + k)$$\n$$24 + 3k = 30 + 2.5k$$\n$$3k - 2.5k = 30 - 24$$\n$$0.5k = 6 \\implies k = \\frac{6}{0.5} = 12$$\n\nVerificación: con $k = 12$, se venden $24 + 36 = 60$ paquetes entre $12 + 12 = 24$ clientes, y $\\frac{60}{24} = 2.5$.",
+  "hint": "Expresa en función de $k$ tanto la suma total de paquetes como el total de clientes, y plantea una ecuación igualada a $2.5$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ]
+  }
+}

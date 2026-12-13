@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuántos números enteros de $3$ cifras (del $100$ al $999$) cumplen que la suma de sus tres dígitos es igual a $8$?",
+  "options": [
+    "$21$",
+    "$28$",
+    "$36$",
+    "$45$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este valor se obtiene al suponer que ninguno de los dígitos puede ser $0$ ($6 + 5 + 4 + 3 + 2 + 1 = 21$), descartando números válidos como $107$ o $800$.",
+    "Este resultado surge de sumar $7 + 6 + 5 + 4 + 3 + 2 + 1 = 28$, por ejemplo al pensar que $b + c = k$ tiene $k$ soluciones en enteros no negativos en lugar de $k + 1$.",
+    "Correcta. Al fijar la cifra de las centenas $a$ desde $1$ hasta $8$, los otros dos dígitos suman $8 - a$ y admiten $9 - a$ soluciones; así, el total es $8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 = 36$.",
+    "Este valor proviene de incluir también el caso $a = 0$ ($9$ opciones adicionales, sumando $36 + 9 = 45$), lo cual genera números menores que $100$."
+  ],
+  "solution": "Representemos el número de $3$ cifras con sus dígitos $a$, $b$ y $c$ (centenas, decenas y unidades), donde $a + b + c = 8$. Como el número es de $3$ cifras, $a$ debe ser al menos $1$ (y como máximo $8$), mientras que $b$ y $c$ pueden ser $0$.\n\nContamos por casos según el valor de $a$:\n- Si $a = 1$, entonces $b + c = 7$: $b$ puede ser $0, 1, 2, 3, 4, 5, 6$ o $7$ ($8$ números).\n- Si $a = 2$, entonces $b + c = 6$: $b$ va de $0$ a $6$ ($7$ números).\n- Si $a = 3$, entonces $b + c = 5$: $6$ números.\n- Si $a = 4$, entonces $b + c = 4$: $5$ números.\n- Si $a = 5$, entonces $b + c = 3$: $4$ números.\n- Si $a = 6$, entonces $b + c = 2$: $3$ números.\n- Si $a = 7$, entonces $b + c = 1$: $2$ números.\n- Si $a = 8$, entonces $b + c = 0$: $1$ número ($800$).\n\nSumando todos los casos:\n$$8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 = \\frac{8 \\times 9}{2} = 36$$\n\nHay **$36$** números que cumplen la condición.",
+  "hint": "Separa el conteo según el valor del dígito de las centenas (del $1$ al $8$) y recuerda que las decenas y las unidades sí pueden valer $0$.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "21",
+      "28",
+      "36",
+      "45"
+    ]
+  }
+}

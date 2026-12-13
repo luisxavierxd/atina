@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Si $a$, $b$ y $c$ son números reales distintos de cero tales que $a + b + c = 7$ y $\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} = \\frac{5}{abc}$, ¿cuál es el valor de $a^2 + b^2 + c^2$?",
+  "options": [
+    "$34$",
+    "$39$",
+    "$44$",
+    "$59$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Ocurre al suponer que en el desarrollo de $(a + b + c)^2$ el coeficiente de $(ab + bc + ca)$ es $3$ por haber tres variables, obteniendo $49 - 3(5) = 34$.",
+    "Correcta. Al sumar las fracciones se obtiene $ab + bc + ca = 5$, y usando $(a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)$ resulta $49 - 2(5) = 39$.",
+    "Incorrecta. Omite el factor $2$ en los dobles productos del cuadrado de un trinomio y calcula $49 - 5 = 44$.",
+    "Incorrecta. Suma $2(5) = 10$ a $49$ en lugar de restarlo al despejar $a^2 + b^2 + c^2$."
+  ],
+  "solution": "1. Sumamos las tres fracciones usando el denominador común $abc$:\n\n$$\\frac{bc + ac + ab}{abc} = \\frac{5}{abc}$$\n\nComo $a$, $b$ y $c$ son distintos de cero, $abc \\neq 0$, de modo que:\n\n$$ab + bc + ca = 5$$\n\n2. Desarrollamos el cuadrado del trinomio $(a + b + c)^2$:\n\n$$(a + b + c)^2 = a^2 + b^2 + c^2 + 2(ab + bc + ca)$$\n\n3. Sustituimos $a + b + c = 7$ y $ab + bc + ca = 5$:\n\n$$7^2 = a^2 + b^2 + c^2 + 2(5)$$\n$$49 = a^2 + b^2 + c^2 + 10$$\n$$a^2 + b^2 + c^2 = 39$$",
+  "hint": "Suma las tres fracciones con un denominador común para hallar el valor de $ab + bc + ca$, y luego utiliza el desarrollo de $(a + b + c)^2$.",
+  "check": {
+    "answer": "39",
+    "options": [
+      "34",
+      "39",
+      "44",
+      "59"
+    ]
+  }
+}

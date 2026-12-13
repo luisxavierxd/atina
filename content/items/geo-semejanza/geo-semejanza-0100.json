@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un triángulo rectángulo $\\triangle RST$, con ángulo recto en $T$, la hipotenusa $RS$ mide $40\\text{ cm}$ y $\\tan R = \\frac{3}{4}$. Desde el punto medio $M$ de la hipotenusa $RS$ se traza un segmento perpendicular a $RS$ que interseca al cateto $RT$ en el punto $D$. ¿Cuál es el área del cuadrilátero $STDM$?",
+  "options": [
+    "$150\\text{ cm}^2$",
+    "$192\\text{ cm}^2$",
+    "$234\\text{ cm}^2$",
+    "$288\\text{ cm}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Este valor corresponde al área del triángulo $\\triangle RMD$, y se olvidó restarlo del área total del triángulo $\\triangle RST$.",
+    "Incorrecta. Se supuso que la perpendicular desde el punto medio de la hipotenusa divide el área del triángulo en dos mitades iguales ($\\frac{384}{2} = 192\\text{ cm}^2$).",
+    "Correcta. Los catetos de $\\triangle RST$ miden $24\\text{ cm}$ y $32\\text{ cm}$ (área $384\\text{ cm}^2$), mientras que $\\triangle RMD$ tiene catetos $RM = 20\\text{ cm}$ y $MD = 15\\text{ cm}$ (área $150\\text{ cm}^2$); al restar se obtiene $234\\text{ cm}^2$.",
+    "Incorrecta. Se confundió la perpendicular a la hipotenusa con un segmento paralelo al cateto $ST$ (base media), asignando a $\\triangle RMD$ un cuarto del área total ($96\\text{ cm}^2$) y al cuadrilátero $384 - 96 = 288\\text{ cm}^2$."
+  ],
+  "solution": "1. En el triángulo rectángulo $\\triangle RST$, como $\\tan R = \\frac{ST}{RT} = \\frac{3}{4}$, sus lados están en la proporción $3:4:5$. Dado que la hipotenusa mide $RS = 40\\text{ cm} = 5 \\cdot 8$, los catetos son:\n$$ST = 3 \\cdot 8 = 24\\text{ cm}, \\qquad RT = 4 \\cdot 8 = 32\\text{ cm}$$\n\nEl área de $\\triangle RST$ es:\n$$A_{\\triangle RST} = \\frac{32 \\cdot 24}{2} = 384\\text{ cm}^2$$\n\n2. Como $M$ es el punto medio de $RS$, se tiene $RM = 20\\text{ cm}$. El triángulo $\\triangle RMD$ es rectángulo en $M$ y comparte el ángulo $R$ con $\\triangle RTS$, por lo que $\\triangle RMD \\sim \\triangle RTS$.\n\n3. Usando $\\tan R = \\frac{3}{4}$ en $\\triangle RMD$:\n$$\\frac{MD}{RM} = \\frac{3}{4} \\implies MD = 20 \\cdot \\frac{3}{4} = 15\\text{ cm}$$\n(Comprobamos que $RD = \\sqrt{20^2 + 15^2} = 25\\text{ cm} < 32\\text{ cm}$, así que $D$ efectivamente está sobre el segmento $RT$.)\n\nEl área de $\\triangle RMD$ es:\n$$A_{\\triangle RMD} = \\frac{20 \\cdot 15}{2} = 150\\text{ cm}^2$$\n\n4. Finalmente, el área del cuadrilátero $STDM$ es la diferencia de ambas áreas:\n$$A_{STDM} = 384 - 150 = 234\\text{ cm}^2$$",
+  "hint": "Calcula primero los catetos y el área total de $\\triangle RST$; luego aprovecha que $\\triangle RMD$ es rectángulo en $M$ y comparte el ángulo $R$ para hallar su área y restarla.",
+  "check": {
+    "answer": "234",
+    "options": [
+      "150",
+      "192",
+      "234",
+      "288"
+    ]
+  }
+}

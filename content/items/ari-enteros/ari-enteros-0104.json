@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una terminal de autobuses en León, las unidades de la ruta A salen cada $16$ minutos y las de la ruta B cada $24$ minutos. Si ambas rutas acaban de salir al mismo tiempo, ¿dentro de cuántos minutos volverán a coincidir en su salida por primera vez?",
+  "options": [
+    "$8$",
+    "$40$",
+    "$48$",
+    "$96$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: $8$ es el máximo común divisor (mcd) de $16$ y $24$, pero aquí se necesita un múltiplo común, no un divisor.",
+    "Incorrecta: proviene de sumar directamente ambos intervalos ($16 + 24 = 40$), lo cual no garantiza que sea múltiplo de ambos.",
+    "Correcta: volverán a coincidir en el mínimo común múltiplo de $16$ y $24$, que es $48$ minutos.",
+    "Incorrecta: $96$ es un múltiplo común de $16$ y $24$, pero no es el primero (ocurre al cancelar solo un factor $4$ en lugar de $8$)."
+  ],
+  "solution": "Para saber cuándo coincidirán por primera vez, calculamos el mínimo común múltiplo de $16$ y $24$.\n\nDescomponemos ambos números en factores primos:\n$$16 = 2^4$$\n$$24 = 2^3 \\times 3$$\n\nTomamos cada factor primo con su mayor exponente:\n$$\\text{mcm}(16, 24) = 2^4 \\times 3 = 16 \\times 3 = 48$$\n\nPor lo tanto, volverán a coincidir dentro de $48$ minutos.",
+  "hint": "El tiempo que buscas debe ser el menor número positivo que sea múltiplo tanto de $16$ como de $24$.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "8",
+      "40",
+      "48",
+      "96"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál de las siguientes expresiones es la factorización de $3mx - 6m - 2x + 4$?",
+  "options": [
+    "$(3m + 2)(x - 2)$",
+    "$(3m - 2)(x + 2)$",
+    "$(m - 2)(3x - 2)$",
+    "$(3m - 2)(x - 2)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Cambia el signo de $-2$ al agrupar los factores comunes; al desarrollarla resulta $3mx - 6m + 2x - 4$.",
+    "Incorrecta. Al factorizar $-2$ de $-2x + 4$, deja el signo positivo dentro del paréntesis; su desarrollo da $3mx + 6m - 2x - 4$.",
+    "Incorrecta. Intercambia la posición del coeficiente $3$ entre las variables $m$ y $x$; al desarrollarla resulta $3mx - 2m - 6x + 4$.",
+    "Correcta. Al agrupar de dos en dos se obtiene $3m(x - 2) - 2(x - 2) = (3m - 2)(x - 2)$."
+  ],
+  "solution": "Factorizamos por agrupación de términos:\n\n1. Agrupamos los dos primeros términos y los dos últimos:\n\n$$(3mx - 6m) + (-2x + 4)$$\n\n2. Extraemos el factor común de cada grupo ($3m$ del primero y $-2$ del segundo):\n\n$$3m(x - 2) - 2(x - 2)$$\n\n3. Extraemos el factor común binomial $(x - 2)$:\n\n$$(3m - 2)(x - 2)$$",
+  "hint": "Agrupa los dos primeros términos y los dos últimos; extrae el factor común de cada pareja cuidando el signo negativo del segundo grupo.",
+  "check": {
+    "answer": "(3*m - 2)*(x - 2)",
+    "options": [
+      "(3*m + 2)*(x - 2)",
+      "(3*m - 2)*(x + 2)",
+      "(m - 2)*(3*x - 2)",
+      "(3*m - 2)*(x - 2)"
+    ]
+  }
+}

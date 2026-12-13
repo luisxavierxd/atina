@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "El costado de una rampa de acceso para sillas de ruedas tiene forma de triángulo rectángulo. Si uno de sus ángulos agudos mide $38^\\circ$, ¿cuánto mide el otro ángulo agudo?",
+  "options": [
+    "$38^\\circ$",
+    "$52^\\circ$",
+    "$62^\\circ$",
+    "$142^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Supone que los dos ángulos agudos de un triángulo rectángulo siempre miden lo mismo, lo cual solo ocurre cuando ambos miden $45^\\circ$.",
+    "Correcta. Como el triángulo es rectángulo, tiene un ángulo de $90^\\circ$ y los dos ángulos agudos suman $90^\\circ$; así, el otro ángulo mide $90^\\circ - 38^\\circ = 52^\\circ$.",
+    "Incorrecta. Proviene de un error aritmético al restar $90 - 38$ sin descontar la decena prestada, obteniendo $62$ en lugar de $52$.",
+    "Incorrecta. Resulta de restar $38^\\circ$ directamente de $180^\\circ$ ($180^\\circ - 38^\\circ = 142^\\circ$), olvidando restar el ángulo recto de $90^\\circ$."
+  ],
+  "solution": "La suma de los ángulos interiores de cualquier triángulo es $180^\\circ$. Como la rampa tiene forma de triángulo rectángulo, uno de sus ángulos mide $90^\\circ$, por lo que los dos ángulos agudos deben sumar:\n\n$$180^\\circ - 90^\\circ = 90^\\circ$$\n\nRestando el ángulo agudo conocido:\n\n$$90^\\circ - 38^\\circ = 52^\\circ$$\n\nPor lo tanto, el otro ángulo agudo mide $52^\\circ$.",
+  "hint": "Recuerda que en todo triángulo rectángulo los dos ángulos agudos son complementarios, es decir, suman $90^\\circ$.",
+  "check": {
+    "answer": "52",
+    "options": [
+      "38",
+      "52",
+      "62",
+      "142"
+    ]
+  }
+}

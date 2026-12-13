@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el plano cartesiano, una recta pasa por el punto $(2, 6)$ y es paralela a la recta $3x + 2y - 7 = 0$. ¿Cuál es el área, en unidades cuadradas, del triángulo formado por esta recta y los ejes coordenados?",
+  "options": [
+    "$3$",
+    "$12$",
+    "$27$",
+    "$54$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se toma la pendiente con signo equivocado ($m = \\frac{3}{2}$ en vez de $-\\frac{3}{2}$), lo que produce la recta $y = \\frac{3}{2}x + 3$, cuyos cortes $(-2, 0)$ y $(0, 3)$ forman un triángulo de área $3$.",
+    "Se usa directamente la ordenada del punto $(2, 6)$ como si fuera la ordenada al origen ($y = -\\frac{3}{2}x + 6$), obteniendo corte en $x = 4$ y área $\\frac{4 \\cdot 6}{2} = 12$.",
+    "Correcta. La recta paralela tiene pendiente $-\\frac{3}{2}$ y ecuación $y = -\\frac{3}{2}x + 9$, que corta a los ejes en $(6, 0)$ y $(0, 9)$, formando un triángulo rectángulo de área $\\frac{6 \\cdot 9}{2} = 27$.",
+    "Se obtienen correctamente los cortes $(6, 0)$ y $(0, 9)$, pero se multiplica $6 \\cdot 9 = 54$ olvidando dividir entre $2$ para hallar el área del triángulo."
+  ],
+  "solution": "Primero hallamos la pendiente de la recta $3x + 2y - 7 = 0$ despejando $y$:\n\n$$2y = -3x + 7 \\Rightarrow y = -\\frac{3}{2}x + \\frac{7}{2}$$\n\nComo la recta buscada es paralela, tiene la misma pendiente $m = -\\frac{3}{2}$ y pasa por $(2, 6)$:\n\n$$y - 6 = -\\frac{3}{2}(x - 2)$$\n$$y - 6 = -\\frac{3}{2}x + 3$$\n$$y = -\\frac{3}{2}x + 9$$\n\nAhora encontramos sus intersecciones con los ejes:\n- Con el eje $y$ ($x = 0$): $y = 9$, punto $(0, 9)$.\n- Con el eje $x$ ($y = 0$): $0 = -\\frac{3}{2}x + 9 \\Rightarrow \\frac{3}{2}x = 9 \\Rightarrow x = 6$, punto $(6, 0)$.\n\nEl triángulo con los ejes es rectángulo con catetos de longitud $6$ y $9$, por lo que su área es:\n\n$$A = \\frac{6 \\cdot 9}{2} = 27$$",
+  "hint": "Obtén la pendiente de la recta dada, escribe la ecuación de la recta paralela que pasa por $(2, 6)$ y halla sus cortes con ambos ejes para usarlos como base y altura.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "3",
+      "12",
+      "27",
+      "54"
+    ]
+  }
+}

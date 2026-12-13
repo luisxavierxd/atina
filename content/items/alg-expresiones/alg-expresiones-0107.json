@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Para todo $t \\neq 2$ y $t \\neq -2$, ¿a qué expresión equivale $\\frac{3}{t - 2} - \\frac{t + 10}{t^2 - 4}$?",
+  "options": [
+    "$\\frac{2}{t + 2}$",
+    "$\\frac{2}{t - 2}$",
+    "$\\frac{2t + 16}{t^2 - 4}$",
+    "$\\frac{-t - 7}{t^2 - 4}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Con denominador común $(t - 2)(t + 2)$, el numerador queda $3(t + 2) - (t + 10) = 2t - 4 = 2(t - 2)$, y al cancelar $(t - 2)$ resulta $\\frac{2}{t + 2}$.",
+    "Incorrecta. Se obtiene al calcular $6 - 10$ como $+4$, obteniendo $\\frac{2(t + 2)}{(t - 2)(t + 2)}$ y cancelando $(t + 2)$ en lugar de $(t - 2)$.",
+    "Incorrecta. Surge de no distribuir el signo menos al $+10$ en $-(t + 10)$, calculando $3t + 6 - t + 10 = 2t + 16$.",
+    "Incorrecta. Resulta de restar los numeradores directamente ($3 - (t + 10) = -t - 7$) sin multiplicar el numerador de la primera fracción por $(t + 2)$."
+  ],
+  "solution": "1. Factorizamos el segundo denominador como diferencia de cuadrados: $t^2 - 4 = (t - 2)(t + 2)$.\n\n2. Escribimos ambas fracciones con el denominador común $(t - 2)(t + 2)$:\n\n$$\\frac{3(t + 2)}{(t - 2)(t + 2)} - \\frac{t + 10}{(t - 2)(t + 2)} = \\frac{3t + 6 - (t + 10)}{(t - 2)(t + 2)}$$\n\n3. Simplificamos el numerador distribuyendo el signo negativo:\n\n$$\\frac{3t + 6 - t - 10}{(t - 2)(t + 2)} = \\frac{2t - 4}{(t - 2)(t + 2)}$$\n\n4. Factorizamos el numerador y simplificamos el factor $(t - 2)$ (válido pues $t \\neq 2$):\n\n$$\\frac{2(t - 2)}{(t - 2)(t + 2)} = \\frac{2}{t + 2}$$",
+  "hint": "Factoriza $t^2 - 4$ para encontrar el denominador común y ten mucho cuidado con el signo negativo delante de $(t + 10)$.",
+  "check": {
+    "answer": "2/(t + 2)",
+    "options": [
+      "2/(t + 2)",
+      "2/(t - 2)",
+      "(2*t + 16)/(t**2 - 4)",
+      "(-t - 7)/(t**2 - 4)"
+    ]
+  }
+}

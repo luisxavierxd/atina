@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una panadería de Saltillo se registró cuántas piezas de pan dulce compraron $6$ clientes consecutivos: $7, 2, 11, 2, 6, 2$. ¿Cuál es la moda de estos datos?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$5$",
+    "$9$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: la moda es el valor que aparece con mayor frecuencia en el conjunto de datos; el $2$ aparece $3$ veces y los demás valores solo aparecen una vez.",
+    "Incorrecto: $3$ es la cantidad de veces que se repite el dato más frecuente (la frecuencia de la moda), no el valor del dato.",
+    "Incorrecto: $5$ corresponde a la media aritmética ($\\frac{7+2+11+2+6+2}{6} = \\frac{30}{6} = 5$), no a la moda.",
+    "Incorrecto: $9$ corresponde al rango del conjunto ($11 - 2 = 9$), no a la moda."
+  ],
+  "solution": "Para encontrar la **moda**, identificamos el dato que se repite más veces:\n\n- El valor $2$ aparece $3$ veces.\n- Los valores $6$, $7$ y $11$ aparecen $1$ vez cada uno.\n\nPor lo tanto, la moda es $2$.",
+  "hint": "Cuenta cuántas veces aparece cada número y elige el valor que se repite más, no cuántas veces aparece.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "9"
+    ]
+  }
+}

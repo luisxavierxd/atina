@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una pista de atletismo en Zacatecas, la probabilidad de que Sofía mejore su marca en velocidad es $0.7$ y la probabilidad de que mejore su marca en salto de longitud es $0.2$. Si el desempeño en ambas pruebas es independiente, ¿cuál es la probabilidad de que Sofía mejore su marca en velocidad, pero no en salto de longitud?",
+  "options": [
+    "$0.14$",
+    "$0.24$",
+    "$0.50$",
+    "$0.56$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: calcula la probabilidad de que mejore en ambas pruebas ($0.7 \\times 0.2 = 0.14$) sin usar el complemento en salto de longitud.",
+    "Incorrecta: calcula la probabilidad de que no mejore en ninguna de las dos pruebas ($0.3 \\times 0.8 = 0.24$).",
+    "Incorrecta: resta las probabilidades ($0.7 - 0.2 = 0.50$) en lugar de multiplicar por el complemento.",
+    "Correcta: la probabilidad de no mejorar en salto es $1 - 0.2 = 0.8$; al ser independientes, $0.7 \\times 0.8 = 0.56$."
+  ],
+  "solution": "1. Calculamos la probabilidad de que Sofía no mejore en salto de longitud:\n$$P(\\text{no salto}) = 1 - 0.2 = 0.8$$\n2. Como las pruebas son independientes, multiplicamos la probabilidad de mejorar en velocidad por la de no mejorar en salto:\n$$P(\\text{velocidad y no salto}) = 0.7 \\times 0.8 = 0.56$$",
+  "hint": "Primero halla la probabilidad de que no mejore en salto de longitud y luego combínala con la de mejorar en velocidad usando independencia.",
+  "check": {
+    "answer": "Rational(14,25)",
+    "options": [
+      "Rational(7,50)",
+      "Rational(6,25)",
+      "Rational(1,2)",
+      "Rational(14,25)"
+    ]
+  }
+}

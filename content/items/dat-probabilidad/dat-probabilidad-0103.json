@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una caja de un taller mecánico en León hay $30$ llaves españolas y cierta cantidad de desarmadores. Si al sacar una herramienta al azar la probabilidad de obtener un desarmador es $\\frac{2}{5}$, ¿cuántos desarmadores hay en la caja?",
+  "options": [
+    "$12$",
+    "$20$",
+    "$45$",
+    "$50$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: calcula $\\frac{2}{5}$ de $30$, tratando las $30$ llaves como si fueran el total de herramientas.",
+    "Correcta: las $30$ llaves representan $\\frac{3}{5}$ del total, por lo que el total es $50$ y los desarmadores son $50 - 30 = 20$.",
+    "Incorrecta: asigna la fracción $\\frac{2}{5}$ a las $30$ llaves (obteniendo $75$ herramientas en total y $45$ desarmadores).",
+    "Incorrecta: corresponde al total de herramientas en la caja, sin restar las $30$ llaves españolas."
+  ],
+  "solution": "1. Sea $x$ el número de desarmadores. El total de herramientas en la caja es $30 + x$.\n2. Planteamos la ecuación con la probabilidad dada:\n$$\\frac{x}{30 + x} = \\frac{2}{5}$$\n3. Multiplicamos en cruz y despejamos $x$:\n$$5x = 2(30 + x)$$\n$$5x = 60 + 2x$$\n$$3x = 60 \\implies x = 20$$\nComprobación: $\\frac{20}{30 + 20} = \\frac{20}{50} = \\frac{2}{5}$.",
+  "hint": "Si los desarmadores son $\\frac{2}{5}$ del total de herramientas, ¿qué fracción del total representan las $30$ llaves españolas?",
+  "check": {
+    "answer": "20",
+    "options": [
+      "12",
+      "20",
+      "45",
+      "50"
+    ]
+  }
+}

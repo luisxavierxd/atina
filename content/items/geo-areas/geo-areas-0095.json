@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un empaque de cartón para barras de amaranto tiene forma de prisma triangular recto. Cada base es un triángulo de $6\\text{ cm}$ de base y $4\\text{ cm}$ de altura, y el empaque mide $11\\text{ cm}$ de largo. ¿Cuál es el volumen del empaque, en $\\text{cm}^3$?",
+  "options": [
+    "$44$",
+    "$110$",
+    "$132$",
+    "$264$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error al aplicar la fórmula del volumen de una pirámide en lugar de un prisma, dividiendo entre $3$ ($\\frac{12 \\times 11}{3} = 44$).",
+    "Error al sumar la base y la altura del triángulo en vez de hallar su área y multiplicar por el largo ($(6 + 4) \\times 11 = 110$).",
+    "Correcta. El área de la base triangular es $\\frac{6 \\times 4}{2} = 12\\text{ cm}^2$, y al multiplicar por el largo se obtiene $12 \\times 11 = 132\\text{ cm}^3$.",
+    "Error al multiplicar las tres dimensiones directamente ($6 \\times 4 \\times 11 = 264$) como si fuera un prisma rectangular, omitiendo dividir entre $2$ el área del triángulo."
+  ],
+  "solution": "El volumen de un prisma recto se calcula multiplicando el área de su base por su longitud (altura del prisma).\n\n1. Calculamos el área de la base triangular:\n$$A_{\\text{base}} = \\frac{6 \\times 4}{2} = 12\\text{ cm}^2$$\n\n2. Multiplicamos por el largo del prisma:\n$$V = A_{\\text{base}} \\times 11 = 12 \\times 11 = 132\\text{ cm}^3$$\n\nEl volumen del empaque es $132\\text{ cm}^3$.",
+  "hint": "Calcula primero el área de una de las bases triangulares y multiplícala por la longitud del prisma.",
+  "check": {
+    "answer": "132",
+    "options": [
+      "44",
+      "110",
+      "132",
+      "264"
+    ]
+  }
+}

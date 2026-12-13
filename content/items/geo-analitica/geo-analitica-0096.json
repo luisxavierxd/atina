@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el plano cartesiano de un parque ecológico en Chiapas, donde cada unidad equivale a $1\\text{ km}$, un sendero recto une la entrada en $E(-5, 3)$ con un mirador en $M(3, 9)$. Si se instala una caseta de descanso exactamente a la mitad del sendero, ¿a qué distancia, en kilómetros, queda la caseta del campamento ubicado en $C(4, -6)$?",
+  "options": [
+    "$5$",
+    "$12$",
+    "$13$",
+    "$17$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la distancia de la caseta a cualquiera de los extremos del sendero (la mitad de $EM = 10\\text{ km}$), y no a la distancia entre la caseta y el campamento $C$.",
+    "Se ignora el signo negativo de $-5$ al calcular el punto medio, obteniendo $(4, 6)$ en vez de $(-1, 6)$, cuya distancia a $C(4, -6)$ es $12$.",
+    "Correcta. El punto medio del sendero es $K(-1, 6)$, y su distancia a $C(4, -6)$ es $\\sqrt{(4 - (-1))^2 + (-6 - 6)^2} = \\sqrt{5^2 + (-12)^2} = \\sqrt{169} = 13\\text{ km}$.",
+    "Se halla correctamente $K(-1, 6)$, pero se suman las diferencias absolutas $|4 - (-1)| + |-6 - 6| = 5 + 12 = 17$ en lugar de aplicar la fórmula de distancia."
+  ],
+  "solution": "Primero determinamos las coordenadas de la caseta $K$, que es el punto medio entre $E(-5, 3)$ y $M(3, 9)$:\n\n$$K = \\left(\\frac{-5 + 3}{2}, \\frac{3 + 9}{2}\\right) = \\left(\\frac{-2}{2}, \\frac{12}{2}\\right) = (-1, 6)$$\n\nAhora calculamos la distancia entre $K(-1, 6)$ y el campamento $C(4, -6)$:\n\n$$d = \\sqrt{(4 - (-1))^2 + (-6 - 6)^2} = \\sqrt{5^2 + (-12)^2}$$\n$$d = \\sqrt{25 + 144} = \\sqrt{169} = 13$$\n\nLa caseta queda a $13\\text{ km}$ del campamento.",
+  "hint": "Encuentra primero las coordenadas del punto medio del segmento $EM$ y luego calcula la distancia de ese punto al campamento $C$.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "5",
+      "12",
+      "13",
+      "17"
+    ]
+  }
+}

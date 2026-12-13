@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una nevería de Morelia se ofrecen $4$ sabores distintos de nieve y $3$ coberturas diferentes. Si un cliente pide un vaso con $1$ sabor de nieve y $1$ cobertura, ¿cuántas combinaciones distintas puede formar?",
+  "options": [
+    "$7$",
+    "$12$",
+    "$16$",
+    "$24$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este valor se obtiene al sumar $4 + 3 = 7$ en lugar de multiplicar el número de opciones de cada elección.",
+    "Correcta. Por el principio multiplicativo, a cada uno de los $4$ sabores le corresponden $3$ coberturas posibles, por lo que hay $4 \\times 3 = 12$ combinaciones.",
+    "Este resultado corresponde a multiplicar $4 \\times 4 = 16$, usando dos veces el número de sabores en vez de considerar las $3$ coberturas.",
+    "Este valor resulta de calcular $4 \\times 3 \\times 2 = 24$, lo cual duplica el conteo de manera innecesaria."
+  ],
+  "solution": "Para armar el vaso se realizan dos elecciones independientes:\n\n1. Elegir $1$ sabor de nieve entre $4$ opciones.\n2. Elegir $1$ cobertura entre $3$ opciones.\n\nAplicando el principio multiplicativo:\n$$4 \\times 3 = 12$$\n\nSe pueden formar **$12$** combinaciones distintas.",
+  "hint": "Por cada sabor de nieve disponible puedes escoger cualquiera de las coberturas; piensa qué operación une dos elecciones independientes.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "7",
+      "12",
+      "16",
+      "24"
+    ]
+  }
+}

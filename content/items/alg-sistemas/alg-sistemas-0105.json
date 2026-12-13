@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Resuelve el siguiente sistema de ecuaciones:\n\n$4x + 3y = 26$\n\n$4x + y = 14$\n\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Corresponde al valor de $x$ ($4x + 6 = 14 \\Rightarrow x = 2$), no al de $y$.",
+    "Resulta de restar los lados derechos ($26 - 14 = 12$) pero sumar los términos en $y$ ($3y + y = 4y$), obteniendo $4y = 12$.",
+    "Proviene de olvidar restar $y$ de la segunda ecuación y resolver $3y = 12$.",
+    "Correcta. Al restar la segunda ecuación de la primera se elimina $4x$ y queda $2y = 12$, de donde $y = 6$."
+  ],
+  "solution": "Como ambas ecuaciones tienen el término $4x$, restamos la segunda ecuación de la primera:\n\n$(4x + 3y) - (4x + y) = 26 - 14$\n\n$2y = 12$\n\n$y = \\frac{12}{2} = 6$\n\nComprobación: de $4x + 6 = 14$ obtenemos $x = 2$, y $4(2) + 3(6) = 8 + 18 = 26$.",
+  "hint": "Nota que $4x$ aparece igual en ambas ecuaciones; resta una ecuación de la otra para eliminarlo.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ]
+  }
+}

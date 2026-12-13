@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una jarra contenía $0.8$ litros de leche. Si se utilizó $\\frac{1}{4}$ de litro para preparar una receta, ¿qué fracción de litro de leche quedó en la jarra?",
+  "options": [
+    "$\\frac{1}{5}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{11}{20}$",
+    "$\\frac{3}{5}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este valor corresponde a calcular $\\frac{1}{4}$ del contenido de la jarra ($\\frac{4}{5} \\times \\frac{1}{4} = \\frac{1}{5}$) en lugar de restar $\\frac{1}{4}$ de litro.",
+    "Este resultado se obtiene al convertir erróneamente $\\frac{1}{4}$ como $0.4$ y restar $0.8 - 0.4 = 0.4 = \\frac{2}{5}$.",
+    "Correcta: como $0.8 = \\frac{4}{5}$, al restar $\\frac{1}{4}$ de litro se obtiene $\\frac{16}{20} - \\frac{5}{20} = \\frac{11}{20}$ de litro.",
+    "Este resultado proviene de interpretar «$\\frac{1}{4}$ de litro» como «$\\frac{1}{4}$ de la leche de la jarra», lo que dejaría $\\frac{3}{4} \\times \\frac{4}{5} = \\frac{3}{5}$ de litro."
+  ],
+  "solution": "Convertimos la cantidad inicial a fracción:\n\n$$0.8 = \\frac{8}{10} = \\frac{4}{5}$$\n\nComo se utilizó $\\frac{1}{4}$ de litro (una cantidad fija, no una fracción del contenido), restamos directamente usando denominador común $20$:\n\n$$\\frac{4}{5} - \\frac{1}{4} = \\frac{16}{20} - \\frac{5}{20} = \\frac{11}{20}$$\n\nEn la jarra quedó $\\frac{11}{20}$ de litro de leche.",
+  "hint": "Expresa $0.8$ como fracción simplificada (o $\\frac{1}{4}$ como decimal) y resta directamente la cantidad utilizada.",
+  "check": {
+    "answer": "Rational(11,20)",
+    "options": [
+      "Rational(1,5)",
+      "Rational(2,5)",
+      "Rational(11,20)",
+      "Rational(3,5)"
+    ]
+  }
+}

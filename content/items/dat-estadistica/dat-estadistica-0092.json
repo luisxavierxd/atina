@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "La siguiente tabla muestra el número de cajas de limones recolectadas en una huerta de Colima durante cinco días:\n\n| Día | Cajas recolectadas |\n| :--- | :---: |\n| Lunes | $14$ |\n| Martes | $19$ |\n| Miércoles | $11$ |\n| Jueves | $23$ |\n| Viernes | $18$ |\n\n¿Cuál es el rango de la cantidad de cajas recolectadas en esos cinco días?",
+  "options": [
+    "$4$",
+    "$11$",
+    "$12$",
+    "$23$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: $4$ resulta de restar el dato del último día menos el del primero ($18 - 14 = 4$), en lugar del valor máximo menos el mínimo.",
+    "Incorrecto: $11$ es únicamente el valor mínimo de la tabla, sin restarlo al valor máximo.",
+    "Correcto: el rango es la diferencia entre el valor máximo ($23$) y el valor mínimo ($11$), es decir, $23 - 11 = 12$.",
+    "Incorrecto: $23$ es únicamente el valor máximo de la tabla, sin restarle el valor mínimo."
+  ],
+  "solution": "El **rango** de un conjunto de datos se calcula restando el valor mínimo al valor máximo:\n\n1. Valor máximo: $23$ cajas (jueves).\n2. Valor mínimo: $11$ cajas (miércoles).\n3. Diferencia:\n$$\\text{Rango} = 23 - 11 = 12$$\n\nEl rango es $12$.",
+  "hint": "Identifica la cantidad más grande y la más pequeña de la tabla, y calcula su diferencia.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "4",
+      "11",
+      "12",
+      "23"
+    ]
+  }
+}

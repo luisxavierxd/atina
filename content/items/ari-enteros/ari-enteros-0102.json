@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el valor de la expresión $4 \\times (3 - 8) + 32$?",
+  "options": [
+    "$-52$",
+    "$-12$",
+    "$12$",
+    "$36$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de sumar los valores absolutos al final con signo negativo ($-20 - 32 = -52$) en lugar de calcular $-20 + 32$.",
+    "Incorrecta: se obtiene al restar $32 - 20 = 12$, pero conservar erróneamente el signo negativo del $-20$.",
+    "Correcta: primero se resuelve el paréntesis ($3 - 8 = -5$), luego la multiplicación ($4 \\times (-5) = -20$) y por último la suma ($-20 + 32 = 12$).",
+    "Incorrecta: resulta de ignorar los paréntesis y calcular $4 \\times 3 - 8 + 32 = 12 - 8 + 32 = 36$."
+  ],
+  "solution": "Aplicamos la jerarquía de operaciones:\n\n1. Resolvemos la resta dentro del paréntesis:\n$$3 - 8 = -5$$\n\n2. Efectuamos la multiplicación:\n$$4 \\times (-5) = -20$$\n\n3. Sumamos $32$:\n$$-20 + 32 = 12$$",
+  "hint": "Resuelve primero la resta dentro del paréntesis, multiplica después y deja la suma hasta el final.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "-52",
+      "-12",
+      "12",
+      "36"
+    ]
+  }
+}

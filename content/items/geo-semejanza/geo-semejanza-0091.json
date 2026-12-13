@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un azulejo decorativo con forma de triángulo rectángulo tiene lados de $5\\text{ cm}$, $12\\text{ cm}$ y $13\\text{ cm}$. Si $\\alpha$ es el ángulo agudo opuesto al cateto de $12\\text{ cm}$, ¿cuál es el valor de $\\tan\\alpha$?",
+  "options": [
+    "$\\frac{5}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{12}{13}$",
+    "$\\frac{12}{5}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Esta razón corresponde a $\\cos\\alpha = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}}$, no a la tangente.",
+    "Incorrecta. Se invirtió la razón al dividir el cateto adyacente entre el cateto opuesto.",
+    "Incorrecta. Esta razón corresponde a $\\sin\\alpha = \\frac{\\text{cateto opuesto}}{\\text{hipotenusa}}$, no a la tangente.",
+    "Correcta. Como el lado mayor ($13\\text{ cm}$) es la hipotenusa y $\\alpha$ es opuesto al cateto de $12\\text{ cm}$, el cateto adyacente mide $5\\text{ cm}$; así, $\\tan\\alpha = \\frac{12}{5}$."
+  ],
+  "solution": "En un triángulo rectángulo, el lado más largo siempre es la hipotenusa, por lo que esta mide $13\\text{ cm}$ y los catetos miden $5\\text{ cm}$ y $12\\text{ cm}$.\n\nPara el ángulo $\\alpha$:\n- Cateto opuesto: $12\\text{ cm}$\n- Cateto adyacente: $5\\text{ cm}$\n\nAplicando la definición de tangente:\n$$\\tan\\alpha = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}} = \\frac{12}{5}$$",
+  "hint": "Identifica primero cuál lado es la hipotenusa y recuerda que la tangente de un ángulo agudo es el cociente entre su cateto opuesto y su cateto adyacente.",
+  "check": {
+    "answer": "Rational(12,5)",
+    "options": [
+      "Rational(5,13)",
+      "Rational(5,12)",
+      "Rational(12,13)",
+      "Rational(12,5)"
+    ]
+  }
+}

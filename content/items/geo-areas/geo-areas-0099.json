@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una pieza decorativa de obsidiana tiene forma de pirámide recta de base cuadrada, donde cada arista de la base mide $6\\text{ cm}$. Si el área lateral de la pirámide (la suma de las áreas de sus cuatro caras triangulares) es de $60\\text{ cm}^2$, ¿cuál es el volumen de la pieza, en $\\text{cm}^3$?",
+  "options": [
+    "$48$",
+    "$60$",
+    "$72$",
+    "$144$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Cada cara lateral tiene área $15\\text{ cm}^2$ y altura (apotema) $5\\text{ cm}$; con la mitad del lado de la base ($3\\text{ cm}$) se halla la altura de la pirámide $h = \\sqrt{5^2 - 3^2} = 4\\text{ cm}$, y así $V = \\frac{1}{3}(36)(4) = 48\\text{ cm}^3$.",
+    "Error al emplear la altura de la cara triangular ($5\\text{ cm}$) directamente como la altura vertical de la pirámide ($\\frac{1}{3} \\times 36 \\times 5 = 60$).",
+    "Error al dividir entre $2$ en lugar de entre $3$ en la fórmula del volumen de la pirámide ($\\frac{1}{2} \\times 36 \\times 4 = 72$).",
+    "Error al olvidar el factor $\\frac{1}{3}$ en la fórmula del volumen de la pirámide ($36 \\times 4 = 144$)."
+  ],
+  "solution": "1. Como las $4$ caras laterales son triángulos isósceles congruentes, el área de cada cara es:\n$$A_{\\text{cara}} = \\frac{60}{4} = 15\\text{ cm}^2$$\n\n2. La base de cada triángulo mide $6\\text{ cm}$. Si $a_p$ es la altura de la cara triangular (apotema de la pirámide), entonces:\n$$\\frac{6 \\cdot a_p}{2} = 15 \\implies 3a_p = 15 \\implies a_p = 5\\text{ cm}$$\n\n3. La altura vertical $h$ de la pirámide, la mitad del lado de la base ($\\frac{6}{2} = 3\\text{ cm}$) y la apotema $a_p = 5\\text{ cm}$ forman un triángulo rectángulo:\n$$h = \\sqrt{5^2 - 3^2} = \\sqrt{25 - 9} = \\sqrt{16} = 4\\text{ cm}$$\n\n4. Finalmente, calculamos el volumen con el área de la base cuadrada ($A_b = 6^2 = 36\\text{ cm}^2$):\n$$V = \\frac{1}{3} A_b \\cdot h = \\frac{1}{3}(36)(4) = 48\\text{ cm}^3$$",
+  "hint": "Encuentra primero la altura de cada cara triangular usando el área lateral, y después aplica el teorema de Pitágoras con la mitad del lado de la base para hallar la altura vertical de la pirámide.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "48",
+      "60",
+      "72",
+      "144"
+    ]
+  }
+}

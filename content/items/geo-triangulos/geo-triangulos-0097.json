@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una rampa doble de concreto está formada por dos triángulos rectángulos, $\\triangle ADB$ y $\\triangle CDB$, unidos por su cateto vertical común $BD$, con los puntos $A$, $D$ y $C$ alineados sobre el suelo horizontal (con $D$ entre $A$ y $C$). El tramo inclinado $BC$ mide $6\\sqrt{2}\\text{ m}$ y forma un ángulo de $45^\\circ$ con el suelo, mientras que el tramo inclinado $AB$ forma un ángulo de $30^\\circ$ con el suelo. ¿Cuál es la longitud total de la base $AC$?",
+  "options": [
+    "$(6 + 2\\sqrt{3})\\text{ m}$",
+    "$(6 + 6\\sqrt{3})\\text{ m}$",
+    "$18\\text{ m}$",
+    "$(6\\sqrt{2} + 6\\sqrt{3})\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Divide entre $\\sqrt{3}$ en lugar de multiplicar por $\\sqrt{3}$ al hallar $AD$ en el triángulo $30^\\circ$-$60^\\circ$-$90^\\circ$, obteniendo $AD = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}\\text{ m}$.",
+    "Correcta. En el triángulo $45^\\circ$-$45^\\circ$-$90^\\circ$ ($\\triangle CDB$) se obtiene $BD = DC = 6\\text{ m}$; luego, en $\\triangle ADB$ ($30^\\circ$-$60^\\circ$-$90^\\circ$), el cateto adyacente a $30^\\circ$ es $AD = 6\\sqrt{3}\\text{ m}$, así que $AC = (6 + 6\\sqrt{3})\\text{ m}$.",
+    "Incorrecta. Suma la hipotenusa $AB = 12\\text{ m}$ con el cateto $DC = 6\\text{ m}$ en lugar de sumar $AD + DC$.",
+    "Incorrecta. Suma la hipotenusa $BC = 6\\sqrt{2}\\text{ m}$ con $AD = 6\\sqrt{3}\\text{ m}$ en lugar de usar el cateto horizontal $DC = 6\\text{ m}$."
+  ],
+  "solution": "1. En el triángulo rectángulo $\\triangle CDB$, el ángulo $\\angle BCD = 45^\\circ$, por lo que es un triángulo notable $45^\\circ$-$45^\\circ$-$90^\\circ$ con hipotenusa $BC = 6\\sqrt{2}\\text{ m}$. Sus dos catetos son iguales:\n\n$$BD = DC = \\frac{6\\sqrt{2}}{\\sqrt{2}} = 6\\text{ m}$$\n\n2. En el triángulo rectángulo $\\triangle ADB$, el ángulo $\\angle BAD = 30^\\circ$, por lo que es un triángulo notable $30^\\circ$-$60^\\circ$-$90^\\circ$. El cateto opuesto a $30^\\circ$ es la altura común $BD = 6\\text{ m}$, así que el cateto opuesto a $60^\\circ$ ($AD$) mide:\n\n$$AD = 6\\sqrt{3}\\text{ m}$$\n\n3. Como $D$ está entre $A$ y $C$, la longitud total de la base $AC$ es:\n\n$$AC = DC + AD = (6 + 6\\sqrt{3})\\text{ m}$$",
+  "hint": "Empieza resolviendo el triángulo de $45^\\circ$ para encontrar la altura común $BD$ y la base $DC$; después usa esa altura en el triángulo de $30^\\circ$.",
+  "check": {
+    "answer": "6 + 6*sqrt(3)",
+    "options": [
+      "6 + 2*sqrt(3)",
+      "6 + 6*sqrt(3)",
+      "18",
+      "6*sqrt(2) + 6*sqrt(3)"
+    ]
+  }
+}

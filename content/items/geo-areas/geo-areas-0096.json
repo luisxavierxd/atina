@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un terreno rectangular destinado a un huerto comunitario tiene un perímetro de $48\\text{ m}$. Si el largo mide el doble que el ancho, ¿cuál es el área del terreno, en $\\text{m}^2$?",
+  "options": [
+    "$128$",
+    "$144$",
+    "$256$",
+    "$512$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Si $a$ es el ancho y $l = 2a$, entonces $2(2a + a) = 48 \\implies 6a = 48 \\implies a = 8\\text{ m}$, $l = 16\\text{ m}$ y $A = 16 \\times 8 = 128\\text{ m}^2$.",
+    "Error al dividir el perímetro entre $4$ ($\\frac{48}{4} = 12$) y elevar al cuadrado ($12^2 = 144$), asumiendo que el terreno es cuadrado.",
+    "Error al elevar el largo al cuadrado ($16^2 = 256$) en lugar de multiplicar largo por ancho.",
+    "Error al plantear $a + 2a = 48$ olvidando el factor $2$ en el perímetro, lo que lleva a $a = 16$, $l = 32$ y $16 \\times 32 = 512$."
+  ],
+  "solution": "Sea $a$ el ancho del terreno. Como el largo mide el doble que el ancho, tenemos $l = 2a$.\n\n1. Usamos la fórmula del perímetro del rectángulo:\n$$P = 2(l + a) = 48$$\n$$2(2a + a) = 48 \\implies 6a = 48 \\implies a = 8\\text{ m}$$\n\n2. Hallamos el largo:\n$$l = 2(8) = 16\\text{ m}$$\n\n3. Calculamos el área:\n$$A = l \\times a = 16 \\times 8 = 128\\text{ m}^2$$\n\nEl área del terreno es $128\\text{ m}^2$.",
+  "hint": "Expresa el largo en términos del ancho ($l = 2a$) y recuerda que el perímetro incluye dos largos y dos anchos.",
+  "check": {
+    "answer": "128",
+    "options": [
+      "128",
+      "144",
+      "256",
+      "512"
+    ]
+  }
+}

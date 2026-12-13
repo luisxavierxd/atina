@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un autobús foráneo tarda $6$ horas en recorrer una carretera a una velocidad constante de $90\\text{ km/h}$. Si en otro viaje realiza el mismo recorrido a una velocidad constante de $60\\text{ km/h}$, ¿cuántas horas tardará?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$9$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: plantea una regla de tres directa en lugar de inversa ($\\frac{6 \\times 60}{90} = 4$), obteniendo menos tiempo pese a viajar más lento.",
+    "Incorrecta: supone que, como la velocidad disminuyó en una tercera parte ($30$ de $90$), el tiempo debe aumentar en una tercera parte ($6 + 2 = 8$).",
+    "Correcta: se trata de proporcionalidad inversa; la distancia total es $6 \\times 90 = 540\\text{ km}$, por lo que a $60\\text{ km/h}$ tarda $540 \\div 60 = 9$ horas.",
+    "Incorrecta: duplica el tiempo original asumiendo erróneamente que reducir la velocidad a $60\\text{ km/h}$ toma el doble de horas."
+  ],
+  "solution": "Para una misma distancia, la velocidad y el tiempo son inversamente proporcionales. Primero calculamos la distancia recorrida:\n\n$$d = 6 \\times 90 = 540\\text{ km}$$\n\nAhora dividimos esa distancia entre la nueva velocidad:\n\n$$t = \\frac{540}{60} = 9\\text{ horas}$$\n\nEl autobús tardará **$9$** horas.",
+  "hint": "Al disminuir la velocidad en el mismo trayecto, el tiempo debe aumentar; calcula primero la distancia total del recorrido.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "4",
+      "8",
+      "9",
+      "12"
+    ]
+  }
+}

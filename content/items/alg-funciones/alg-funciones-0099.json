@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Sea $f(x) = ax + b$ una función lineal con $a > 0$. Si se cumple que $f(f(x)) = 9x - 8$ para todo número real $x$, ¿cuál es el valor de $f(3)$?",
+  "options": [
+    "$-5$",
+    "$5$",
+    "$7$",
+    "$11$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Resulta de ignorar la condición $a > 0$ y tomar $a = -3$, lo que da $b = 4$ y $f(3) = -3(3) + 4 = -5$.",
+    "Incorrecto. Resulta de suponer que al aplicar $f$ dos veces el término constante solo se duplica ($2b = -8 \\implies b = -4$), obteniendo $f(3) = 3(3) - 4 = 5$.",
+    "Correcto. Como $f(f(x)) = a^2x + ab + b = 9x - 8$ y $a > 0$, se obtiene $a = 3$ y $4b = -8 \\implies b = -2$; por tanto, $f(3) = 3(3) - 2 = 7$.",
+    "Incorrecto. Proviene de un error de signo al despejar $b$ (tomar $b = 2$ en lugar de $-2$), obteniendo $f(3) = 3(3) + 2 = 11$."
+  ],
+  "solution": "Calculamos la composición $f(f(x))$ sustituyendo $f(x) = ax + b$ dentro de la misma función:\n\n$$f(f(x)) = a(ax + b) + b = a^2x + ab + b$$\n\nIgualamos los coeficientes con $9x - 8$:\n\n1. $a^2 = 9$. Como $a > 0$, entonces $a = 3$.\n2. $ab + b = -8 \\implies 3b + b = -8 \\implies 4b = -8 \\implies b = -2$.\n\nAsí, la función es $f(x) = 3x - 2$. Evaluamos en $x = 3$:\n\n$$f(3) = 3(3) - 2 = 9 - 2 = 7$$",
+  "hint": "Sustituye $ax + b$ en lugar de $x$ dentro de $f(x) = ax + b$ e iguala los coeficientes de $x$ y el término independiente con $9x - 8$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-5",
+      "5",
+      "7",
+      "11"
+    ]
+  }
+}

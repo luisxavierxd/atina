@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el valor de $x$ que satisface la ecuación $\\frac{x}{4} + 3 = 8$?",
+  "options": [
+    "$5$",
+    "$20$",
+    "$29$",
+    "$44$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al restar $3$ y llegar a $\\frac{x}{4} = 5$, pero olvidar multiplicar por $4$ para despejar $x$.",
+    "Correcta. Al restar $3$ se obtiene $\\frac{x}{4} = 5$, y al multiplicar ambos lados por $4$ resulta $x = 20$.",
+    "Incorrecta. Surge al multiplicar por $4$ el término $\\frac{x}{4}$ y el $8$, pero olvidar multiplicar el $3$, quedando $x + 3 = 32$ y $x = 29$.",
+    "Incorrecta. Resulta de sumar $3$ en lugar de restarlo ($\\frac{x}{4} = 11$) y después multiplicar por $4$."
+  ],
+  "solution": "Primero restamos $3$ en ambos lados de la ecuación:\n\n$$\\frac{x}{4} = 8 - 3$$\n$$\\frac{x}{4} = 5$$\n\nDespués multiplicamos ambos lados por $4$:\n\n$$x = 5 \\cdot 4 = 20$$\n\nVerificación: $\\frac{20}{4} + 3 = 5 + 3 = 8$.",
+  "hint": "Primero aísla el término con fracción restando $3$ y luego elimina el denominador multiplicando por $4$.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "5",
+      "20",
+      "29",
+      "44"
+    ]
+  }
+}

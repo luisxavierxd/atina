@@ -1,0 +1,45 @@
+{
+  "id": "ari-enteros-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuántos divisores positivos tiene el número $24$?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $4$ corresponde a la cantidad de factores primos en el producto $2 \\times 2 \\times 2 \\times 3$, no al total de divisores de $24$.",
+    "Incorrecta: se obtiene al contar solo los divisores mayores que $1$ y menores que $24$ ($2, 3, 4, 6, 8, 12$), omitiendo el $1$ y el propio $24$.",
+    "Incorrecta: resulta de olvidar exactamente uno de los divisores extremos (ya sea el $1$ o el $24$).",
+    "Correcta: los divisores positivos de $24$ son $1, 2, 3, 4, 6, 8, 12$ y $24$, es decir, $8$ divisores en total."
+  ],
+  "solution": "Buscamos todos los pares de enteros positivos cuyo producto sea $24$:\n\n- $1 \\times 24 = 24$\n- $2 \\times 12 = 24$\n- $3 \\times 8 = 24$\n- $4 \\times 6 = 24$\n\nAl listarlos en orden tenemos $1, 2, 3, 4, 6, 8, 12$ y $24$. En total son $8$ divisores positivos.\n\nTambién puede comprobarse con la factorización prima $24 = 2^3 \\times 3^1$, cuya cantidad de divisores es $(3 + 1)(1 + 1) = 4 \\times 2 = 8$.",
+  "hint": "Encuentra todas las parejas de enteros positivos que multiplicados den $24$, sin olvidar el $1$ ni el mismo $24$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-enteros-0074"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un puesto de aguas frescas en un mercado de Guadalajara inicia el día con $45$ litros de agua de horchata y vende $6$ litros cada hora. La cantidad de litros restantes después de $t$ horas está dada por $L(t) = 45 - 6t$. ¿Cuántos litros quedan después de $5$ horas?",
+  "options": [
+    "$15$",
+    "$34$",
+    "$39$",
+    "$75$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Al sustituir $t = 5$ se obtiene $L(5) = 45 - 6(5) = 45 - 30 = 15$ litros.",
+    "Incorrecto. Resulta de restar $6$ y $5$ por separado ($45 - 6 - 5 = 34$) en lugar de multiplicar $6$ por $5$.",
+    "Incorrecto. Resulta de restar solo $6$ litros ($45 - 6 = 39$), como si hubiera pasado únicamente una hora.",
+    "Incorrecto. Resulta de sumar $6(5) = 30$ a $45$ en lugar de restarlo."
+  ],
+  "solution": "Sustituimos $t = 5$ en la expresión de la función $L(t)$:\n\n$$L(5) = 45 - 6(5) = 45 - 30 = 15$$\n\nDespués de $5$ horas quedan $15$ litros de agua de horchata.",
+  "hint": "Sustituye $t = 5$ en la fórmula y respeta la jerarquía de operaciones.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "15",
+      "34",
+      "39",
+      "75"
+    ]
+  }
+}

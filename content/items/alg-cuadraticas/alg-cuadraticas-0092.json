@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es la solución negativa de la ecuación $(x + 3)^2 = 25$?",
+  "options": [
+    "$-28$",
+    "$-8$",
+    "$-5$",
+    "$-2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al olvidar sacar la raíz cuadrada de $25$ y plantear $x + 3 = -25$, lo que da $x = -28$.",
+    "Correcta: al sacar raíz cuadrada se obtiene $x + 3 = \\pm 5$; con el signo negativo resulta $x + 3 = -5$, de donde $x = -8$.",
+    "Incorrecta: corresponde a tomar la raíz cuadrada negativa ($-5$) y olvidar restar $3$ para despejar $x$.",
+    "Incorrecta: proviene de hallar la solución positiva ($x = 5 - 3 = 2$) y simplemente cambiarle el signo, o de plantear $x - 3 = -5$."
+  ],
+  "solution": "Sacamos raíz cuadrada a ambos lados de la ecuación, considerando tanto el signo positivo como el negativo:\n\n$$x + 3 = \\pm \\sqrt{25}$$\n$$x + 3 = \\pm 5$$\n\nEsto genera dos ecuaciones:\n1. $x + 3 = 5 \\implies x = 2$\n2. $x + 3 = -5 \\implies x = -8$\n\nLa solución negativa es $-8$.",
+  "hint": "Saca raíz cuadrada en ambos lados de la ecuación sin olvidar que hay una raíz positiva y otra negativa.",
+  "check": {
+    "answer": "-8",
+    "options": [
+      "-28",
+      "-8",
+      "-5",
+      "-2"
+    ]
+  }
+}

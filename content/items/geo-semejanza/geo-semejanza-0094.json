@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un triángulo rectángulo, $\\beta$ es uno de sus ángulos agudos y cumple que $\\tan\\beta = \\frac{8}{15}$. ¿Cuál es el valor de $\\cos\\beta$?",
+  "options": [
+    "$\\frac{8}{17}$",
+    "$\\frac{15}{23}$",
+    "$\\frac{15}{17}$",
+    "$\\frac{17}{15}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Esta fracción corresponde a $\\sin\\beta = \\frac{\\text{cateto opuesto}}{\\text{hipotenusa}}$, no a $\\cos\\beta$.",
+    "Incorrecta. Se obtuvo la hipotenusa sumando los catetos ($8 + 15 = 23$) en lugar de aplicar el teorema de Pitágoras.",
+    "Correcta. Con cateto opuesto $8$ y adyacente $15$, la hipotenusa es $\\sqrt{8^2 + 15^2} = 17$, por lo que $\\cos\\beta = \\frac{15}{17}$.",
+    "Incorrecta. Se invirtió la definición de coseno dividiendo la hipotenusa entre el cateto adyacente."
+  ],
+  "solution": "Como $\\tan\\beta = \\frac{\\text{cateto opuesto}}{\\text{cateto adyacente}} = \\frac{8}{15}$, podemos representar el cateto opuesto como $8k$ y el cateto adyacente como $15k$ (con $k > 0$).\n\nHallamos la hipotenusa $c$ mediante el teorema de Pitágoras:\n$$c = \\sqrt{(8k)^2 + (15k)^2} = k\\sqrt{64 + 225} = k\\sqrt{289} = 17k$$\n\nAhora calculamos $\\cos\\beta$:\n$$\\cos\\beta = \\frac{\\text{cateto adyacente}}{\\text{hipotenusa}} = \\frac{15k}{17k} = \\frac{15}{17}$$",
+  "hint": "A partir de $\\tan\\beta = \\frac{8}{15}$, asigna las longitudes proporcionales $8$ y $15$ a los catetos y calcula la hipotenusa con el teorema de Pitágoras.",
+  "check": {
+    "answer": "Rational(15,17)",
+    "options": [
+      "Rational(8,17)",
+      "Rational(15,23)",
+      "Rational(15,17)",
+      "Rational(17,15)"
+    ]
+  }
+}

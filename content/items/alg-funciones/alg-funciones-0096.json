@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el mayor número entero que pertenece al dominio de la función real $f(x) = \\frac{7}{\\sqrt{20 - 5x}}$?",
+  "options": [
+    "$-4$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Surge de cometer un error de signo al resolver $20 - 5x = 0$ y obtener $x = -4$.",
+    "Correcto. Para que la raíz sea real y el denominador no sea cero se requiere $20 - 5x > 0$, es decir, $x < 4$; el mayor entero que cumple esto es $3$.",
+    "Incorrecto. Surge de plantear $20 - 5x \\ge 0$ sin notar que en $x = 4$ el denominador vale $\\sqrt{0} = 0$ y la función no está definida.",
+    "Incorrecto. Surge de invertir incorrectamente la desigualdad al dividir entre $-5$ (obtener $x > 4$) y tomar el entero inmediato superior."
+  ],
+  "solution": "Para que $f(x) = \\frac{7}{\\sqrt{20 - 5x}}$ esté definida en los números reales, el radicando debe ser no negativo y, además, el denominador no puede ser cero. Ambas condiciones se resumen en la desigualdad estricta:\n\n$$20 - 5x > 0$$\n\nDespejamos $x$:\n\n$$20 > 5x \\implies 4 > x \\implies x < 4$$\n\nEl mayor número entero estrictamente menor que $4$ es $3$.",
+  "hint": "El radicando está dentro de una raíz cuadrada y además aparece en el denominador; asegúrate de que no sea negativo ni cero.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-4",
+      "3",
+      "4",
+      "5"
+    ]
+  }
+}

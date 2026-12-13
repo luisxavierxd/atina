@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Dos rectas paralelas $L_1$ y $L_2$ son cortadas por una secante que interseca a $L_1$ en el punto $A$ y a $L_2$ en el punto $B$, formando un ángulo agudo de $42^\\circ$ con $L_1$. Sobre la recta $L_2$ se marca un punto $C$, del lado donde el ángulo $\\angle ABC$ es agudo, de tal manera que $AB = BC$. ¿Cuánto mide el ángulo $\\angle BAC$?",
+  "options": [
+    "$42^\\circ$",
+    "$48^\\circ$",
+    "$69^\\circ$",
+    "$96^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Iguala $\\angle BAC$ con $\\angle ABC = 42^\\circ$, confundiendo cuáles son los dos ángulos iguales en el triángulo isósceles.",
+    "Incorrecta. Calcula el complemento ($90^\\circ - 42^\\circ = 48^\\circ$), suponiendo erróneamente que el triángulo $ABC$ es rectángulo.",
+    "Correcta. Por paralelismo entre $L_1$ y $L_2$, el ángulo agudo $\\angle ABC$ mide $42^\\circ$. Como $AB = BC$, el triángulo $ABC$ es isósceles con $\\angle BAC = \\angle BCA$, por lo que $\\angle BAC = \\frac{180^\\circ - 42^\\circ}{2} = 69^\\circ$.",
+    "Incorrecta. Supone que los dos ángulos iguales del triángulo miden $42^\\circ$ cada uno y calcula $180^\\circ - 2(42^\\circ) = 96^\\circ$."
+  ],
+  "solution": "1. Como $L_1 \\parallel L_2$ y la secante $AB$ forma un ángulo agudo de $42^\\circ$ con $L_1$, todos los ángulos agudos formados con $L_2$ también miden $42^\\circ$ (por ángulos alternos internos o correspondientes). Como $C$ se ubica sobre $L_2$ del lado donde $\\angle ABC$ es agudo:\n\n$$\\angle ABC = 42^\\circ$$\n\n2. Dado que $AB = BC$, el triángulo $ABC$ es isósceles y los ángulos opuestos a esos lados son iguales: $\\angle BAC = \\angle BCA$.\n\n3. Usando la suma de ángulos interiores del triángulo $ABC$:\n\n$$2(\\angle BAC) + 42^\\circ = 180^\\circ$$\n\n$$2(\\angle BAC) = 138^\\circ \\implies \\angle BAC = \\frac{138^\\circ}{2} = 69^\\circ$$",
+  "hint": "Primero usa el paralelismo para encontrar la medida de $\\angle ABC$, y luego identifica qué dos ángulos son iguales porque $AB = BC$.",
+  "check": {
+    "answer": "69",
+    "options": [
+      "42",
+      "48",
+      "69",
+      "96"
+    ]
+  }
+}

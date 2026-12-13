@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Para preparar agua de jamaica en una fonda, se mezclan $3$ tazas de concentrado por cada $4$ litros de agua. Si se van a utilizar $12$ litros de agua manteniendo la misma proporción, ¿cuántas tazas de concentrado se necesitan?",
+  "options": [
+    "$3$",
+    "$9$",
+    "$11$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: solo se calcula el factor de aumento del agua ($12 \\div 4 = 3$), olvidando multiplicarlo por las $3$ tazas originales.",
+    "Correcta: como $12$ litros es el triple de $4$ litros, se necesita el triple de concentrado: $3 \\times 3 = 9$ tazas.",
+    "Incorrecta: aplica un razonamiento aditivo; como el agua aumentó en $8$ litros ($12 - 4 = 8$), suma $8$ a las $3$ tazas ($3 + 8 = 11$).",
+    "Incorrecta: invierte la razón al despejar la proporción y calcula $\\frac{4 \\times 12}{3} = 16$."
+  ],
+  "solution": "Establecemos una proporción directa entre las tazas de concentrado ($x$) y los litros de agua:\n\n$$\\frac{3}{4} = \\frac{x}{12}$$\n\nDespejamos $x$:\n\n$$x = \\frac{3 \\times 12}{4} = \\frac{36}{4} = 9$$\n\nSe necesitan **$9$** tazas de concentrado.",
+  "hint": "Observa cuántas veces cabe $4$ litros en $12$ litros y aplica ese mismo factor a las tazas de concentrado.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "3",
+      "9",
+      "11",
+      "16"
+    ]
+  }
+}

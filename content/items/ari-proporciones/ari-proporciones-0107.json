@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un termo de acero tenía un precio regular de $150$ pesos y se vendió en promoción a $120$ pesos. ¿Qué porcentaje de descuento se aplicó?",
+  "options": [
+    "$20\\%$",
+    "$25\\%$",
+    "$30\\%$",
+    "$80\\%$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el descuento fue de $150 - 120 = 30$ pesos, y respecto al precio regular equivale a $\\frac{30}{150} \\times 100\\% = 20\\%$.",
+    "Incorrecta: divide la rebaja entre el precio con descuento ($\\frac{30}{120} \\times 100\\% = 25\\%$) en lugar de usar el precio regular como base.",
+    "Incorrecta: toma la rebaja en pesos ($150 - 120 = 30$) directamente como si fuera el porcentaje de descuento.",
+    "Incorrecta: calcula el porcentaje del precio original que sí se pagó ($\\frac{120}{150} \\times 100\\% = 80\\%$) en lugar del porcentaje descontado."
+  ],
+  "solution": "Primero encontramos el monto del descuento:\n\n$$150 - 120 = 30\\text{ pesos}$$\n\nDespués calculamos qué porcentaje representa este descuento respecto al precio regular ($150$ pesos):\n\n$$\\frac{30}{150} \\times 100\\% = \\frac{1}{5} \\times 100\\% = 20\\%$$\n\nSe aplicó un descuento del **$20\\%$**.",
+  "hint": "El porcentaje de descuento siempre se calcula dividiendo la cantidad rebajada entre el precio original, no entre el precio rebajado.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "80"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un salón de danza de forma rectangular tiene un área de $84\\text{ m}^2$ y mide $7\\text{ m}$ de ancho. ¿Cuál es el perímetro del salón, en metros?",
+  "options": [
+    "$12$",
+    "$19$",
+    "$28$",
+    "$38$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error al detenerse después de hallar el largo del salón ($\\frac{84}{7} = 12\\text{ m}$) sin calcular el perímetro.",
+    "Error al sumar solamente un largo y un ancho ($12 + 7 = 19$), obteniendo únicamente el semiperímetro.",
+    "Error al multiplicar el ancho por $4$ ($4 \\times 7 = 28$), suponiendo que el salón es cuadrado.",
+    "Correcta. El largo es $\\frac{84}{7} = 12\\text{ m}$, por lo que el perímetro es $2(12 + 7) = 38\\text{ m}$."
+  ],
+  "solution": "Primero encontramos el largo $l$ del salón dividiendo el área entre el ancho:\n\n$$l = \\frac{84}{7} = 12\\text{ m}$$\n\nLuego calculamos el perímetro del rectángulo:\n\n$$P = 2(l + a) = 2(12 + 7) = 2(19) = 38\\text{ m}$$\n\nEl perímetro del salón es $38\\text{ m}$.",
+  "hint": "Calcula primero el largo del salón usando la fórmula del área del rectángulo y después suma los cuatro lados.",
+  "check": {
+    "answer": "38",
+    "options": [
+      "12",
+      "19",
+      "28",
+      "38"
+    ]
+  }
+}

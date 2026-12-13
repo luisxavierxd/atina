@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una alberca comunitaria de Querétaro, la inscripción cuesta $150$ pesos y cada clase de natación cuesta $75$ pesos. Si Renata pagó en total $675$ pesos por la inscripción y un paquete de clases, ¿cuántas clases de natación pagó?",
+  "options": [
+    "$3$",
+    "$7$",
+    "$9$",
+    "$11$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al sumar la inscripción y el costo por clase como si ambos se pagaran en cada clase: $(150 + 75)x = 675$, de donde $x = 3$.",
+    "Correcta. Al plantear $150 + 75x = 675$, se resta $150$ para obtener $75x = 525$ y se divide entre $75$, dando $x = 7$.",
+    "Incorrecta. Resulta de olvidar restar la inscripción y dividir el gasto total directamente entre $75$: $675 \\div 75 = 9$.",
+    "Incorrecta. Surge al sumar la inscripción al total en lugar de restarla: $(675 + 150) \\div 75 = 825 \\div 75 = 11$."
+  ],
+  "solution": "Sea $x$ el número de clases de natación que pagó Renata. El pago total se modela con la ecuación:\n\n$$150 + 75x = 675$$\n\nRestamos $150$ en ambos lados:\n\n$$75x = 675 - 150$$\n$$75x = 525$$\n\nDividimos entre $75$:\n\n$$x = \\frac{525}{75} = 7$$\n\nPor lo tanto, Renata pagó $7$ clases.\n\nVerificación: $150 + 75(7) = 150 + 525 = 675$.",
+  "hint": "Resta primero el costo único de la inscripción del total pagado y luego divide entre el precio de una clase.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "3",
+      "7",
+      "9",
+      "11"
+    ]
+  }
+}

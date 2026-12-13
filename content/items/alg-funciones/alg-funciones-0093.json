@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "La gráfica de la función cuadrática $f(x) = 2x^2 - 12x + 5$ es una parábola. ¿Cuál es la coordenada $x$ de su vértice?",
+  "options": [
+    "$-6$",
+    "$-3$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Se obtiene al dividir $b$ entre $a$ ($\\frac{-12}{2} = -6$), olvidando tanto el signo negativo como el factor $2$ de la fórmula.",
+    "Incorrecto. Se obtiene al omitir el signo negativo en la fórmula del vértice: $\\frac{-12}{2(2)} = -3$.",
+    "Correcto. Con $a = 2$ y $b = -12$, la coordenada $x$ del vértice es $x_v = -\\frac{b}{2a} = -\\frac{-12}{2(2)} = \\frac{12}{4} = 3$.",
+    "Incorrecto. Se obtiene al calcular $-\\frac{b}{a} = \\frac{12}{2} = 6$, olvidando multiplicar $a$ por $2$ en el denominador."
+  ],
+  "solution": "Para una función cuadrática de la forma $f(x) = ax^2 + bx + c$, la coordenada $x$ del vértice está dada por:\n\n$$x_v = -\\frac{b}{2a}$$\n\nEn $f(x) = 2x^2 - 12x + 5$, tenemos $a = 2$ y $b = -12$. Sustituyendo:\n\n$$x_v = -\\frac{-12}{2(2)} = \\frac{12}{4} = 3$$",
+  "hint": "Recuerda que el eje de simetría de una parábola $ax^2 + bx + c$ pasa por $x = -\\frac{b}{2a}$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-6",
+      "-3",
+      "3",
+      "6"
+    ]
+  }
+}

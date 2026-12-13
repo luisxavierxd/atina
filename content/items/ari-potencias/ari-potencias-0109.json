@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Si $4^{x+6} = 8^{x-1}$, ¿cuál es el valor de $x$?",
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$15$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se olvidó distribuir los exponentes sobre las constantes al cambiar de base, planteando $2x + 6 = 3x - 1$, de donde $x = 7$.",
+    "Incorrecta. Se asumió erróneamente que $8 = 4^2$ por ser $8 = 2 \\cdot 4$, planteando $x + 6 = 2(x - 1)$, lo que da $x = 8$.",
+    "Incorrecta. Al despejar $2x + 12 = 3x - 3$ se cometió un error de signo restando $12 - 3 = 9$ en lugar de sumar $12 + 3 = 15$.",
+    "Correcta. Al reescribir en base $2$ se obtiene $2^{2(x+6)} = 2^{3(x-1)}$, por lo que $2x + 12 = 3x - 3$, de donde $x = 15$."
+  ],
+  "solution": "Expresamos ambas bases como potencias de $2$, usando $4 = 2^2$ y $8 = 2^3$:\n$$(2^2)^{x+6} = (2^3)^{x-1}$$\n\nAplicamos la ley de potencia de una potencia:\n$$2^{2(x+6)} = 2^{3(x-1)}$$\n\nComo las bases son iguales, igualamos los exponentes y resolvemos:\n$$2x + 12 = 3x - 3$$\n$$12 + 3 = 3x - 2x$$\n$$x = 15$$",
+  "hint": "Reescribe $4$ y $8$ como potencias de una misma base común antes de igualar los exponentes.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "15"
+    ]
+  }
+}

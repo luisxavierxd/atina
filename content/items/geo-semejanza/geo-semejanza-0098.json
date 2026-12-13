@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Desde una ventana ubicada a $18\\text{ m}$ de altura en un edificio de Monterrey, una persona observa la base del edificio de enfrente con un ángulo de depresión de $60^\\circ$ y la azotea de ese mismo edificio con un ángulo de elevación de $30^\\circ$. Si ambos edificios son verticales y están sobre una misma calle horizontal, ¿cuál es la altura total del edificio de enfrente?",
+  "options": [
+    "$24\\text{ m}$",
+    "$27\\text{ m}$",
+    "$36\\text{ m}$",
+    "$72\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La distancia horizontal entre edificios es $d = \\frac{18}{\\tan 60^\\circ} = 6\\sqrt{3}\\text{ m}$; la parte sobre la ventana mide $6\\sqrt{3}\\tan 30^\\circ = 6\\text{ m}$, por lo que la altura total es $18 + 6 = 24\\text{ m}$.",
+    "Incorrecta. Se supuso proporcionalidad directa con los ángulos ($\\frac{30^\\circ}{60^\\circ} = \\frac{1}{2}$), calculando la parte superior como $\\frac{18}{2} = 9\\text{ m}$ y sumando $18 + 9 = 27\\text{ m}$.",
+    "Incorrecta. Se multiplicó por $\\sqrt{3}$ en lugar de dividir al hallar la distancia horizontal ($d = 18\\sqrt{3}\\text{ m}$), obteniendo una altura adicional de $18\\text{ m}$ y un total de $36\\text{ m}$.",
+    "Incorrecta. Se midieron ambos ángulos respecto a la vertical en vez de la horizontal, obteniendo $d = 18\\sqrt{3}\\text{ m}$ y una altura superior de $54\\text{ m}$, con total $18 + 54 = 72\\text{ m}$."
+  ],
+  "solution": "Trazamos una línea horizontal desde la ventana hasta el edificio de enfrente; esta divide su altura total en dos segmentos: una parte inferior de $18\\text{ m}$ y una parte superior $y$. Sea $d$ la distancia horizontal entre los edificios.\n\n1. En el triángulo rectángulo inferior (ángulo de depresión de $60^\\circ$):\n$$\\tan 60^\\circ = \\frac{18}{d} \\implies \\sqrt{3} = \\frac{18}{d} \\implies d = \\frac{18}{\\sqrt{3}} = 6\\sqrt{3}\\text{ m}$$\n\n2. En el triángulo rectángulo superior (ángulo de elevación de $30^\\circ$):\n$$\\tan 30^\\circ = \\frac{y}{d} \\implies \\frac{1}{\\sqrt{3}} = \\frac{y}{6\\sqrt{3}} \\implies y = 6\\text{ m}$$\n\n3. Sumamos ambos segmentos para obtener la altura total:\n$$H = 18 + 6 = 24\\text{ m}$$",
+  "hint": "Traza una horizontal desde la ventana hacia el edificio de enfrente para formar dos triángulos rectángulos que comparten el mismo cateto horizontal.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "24",
+      "27",
+      "36",
+      "72"
+    ]
+  }
+}

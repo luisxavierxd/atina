@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$3u = 18$\n\n$u - v = 2$\n\n¿Cuál es el valor de $v$?",
+  "options": [
+    "$-4$",
+    "$4$",
+    "$6$",
+    "$8$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Proviene de despejar $-v = 2 - 6 = -4$ y olvidar cambiar el signo para obtener $v$.",
+    "Correcta. De $3u = 18$ se obtiene $u = 6$; al sustituir en $u - v = 2$ resulta $6 - v = 2$, por lo que $v = 4$.",
+    "Corresponde al valor de $u$, no al de $v$.",
+    "Resulta de sumar $6 + 2$ en lugar de restar $2$ a $6$."
+  ],
+  "solution": "Primero despejamos $u$ en la primera ecuación:\n\n$u = \\frac{18}{3} = 6$\n\nSustituimos $u = 6$ en la segunda ecuación:\n\n$6 - v = 2$\n\nDespejamos $v$:\n\n$v = 6 - 2 = 4$\n\nComprobación: $3(6) = 18$ y $6 - 4 = 2$.",
+  "hint": "Encuentra primero el valor de $u$ en la primera ecuación y después úsalo en la segunda.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-4",
+      "4",
+      "6",
+      "8"
+    ]
+  }
+}

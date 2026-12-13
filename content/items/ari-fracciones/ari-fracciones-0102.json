@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una tortillería, el kilogramo de masa cuesta $18.40$ pesos. Si Raúl compra $2.5$ kilogramos, ¿cuántos pesos debe pagar?",
+  "options": [
+    "$20.90$",
+    "$36.20$",
+    "$45.00$",
+    "$46.00$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este valor resulta de sumar el precio por kilogramo y la cantidad comprada ($18.40 + 2.50 = 20.90$) en lugar de multiplicar.",
+    "Este valor surge al multiplicar por separado las partes enteras ($18 \\times 2 = 36$) y las partes decimales ($0.4 \\times 0.5 = 0.2$), omitiendo los productos cruzados.",
+    "Este valor se obtiene al multiplicar solo la parte entera del precio por la cantidad ($18 \\times 2.5 = 45$), olvidando los $0.40$ pesos por kilogramo.",
+    "Correcta: $2$ kilogramos cuestan $2 \\times 18.40 = 36.80$ pesos y medio kilogramo cuesta $9.20$ pesos; en total son $36.80 + 9.20 = 46.00$ pesos."
+  ],
+  "solution": "Multiplicamos el precio de un kilogramo por la cantidad de masa que compra Raúl:\n\n$$18.40 \\times 2.5$$\n\nPodemos separar $2.5$ como $2 + 0.5$ para calcular a mano:\n\n- $18.40 \\times 2 = 36.80$\n- $18.40 \\times 0.5 = 9.20$\n\nSumamos ambos resultados:\n\n$$36.80 + 9.20 = 46.00$$\n\nRaúl debe pagar $46.00$ pesos.",
+  "hint": "Descompón $2.5$ kilogramos en $2$ kilogramos más medio kilogramo y suma ambos costos.",
+  "check": {
+    "answer": "46",
+    "options": [
+      "Rational(209,10)",
+      "Rational(181,5)",
+      "45",
+      "46"
+    ]
+  }
+}

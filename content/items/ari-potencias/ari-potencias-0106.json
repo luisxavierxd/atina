@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un taller de talavera en Puebla se elabora una placa decorativa cuadrada cuya área es de $324\\text{ cm}^2$. Si se desea colocar un marco metálico alrededor de todo su borde, ¿cuántos centímetros de marco se necesitan?",
+  "options": [
+    "$18$",
+    "$72$",
+    "$81$",
+    "$162$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Corresponde únicamente a la medida de un lado ($\\sqrt{324} = 18\\text{ cm}$) y omite calcular el perímetro completo.",
+    "Correcta. El lado del cuadrado mide $\\sqrt{324} = 18\\text{ cm}$, por lo que el perímetro es $4 \\cdot 18 = 72\\text{ cm}$.",
+    "Incorrecta. Se obtiene al dividir el área entre $4$ ($324 \\div 4 = 81$) en lugar de calcular primero la raíz cuadrada.",
+    "Incorrecta. Se obtiene al dividir el área entre $2$ ($324 \\div 2 = 162$), confundiendo la raíz cuadrada con sacar la mitad."
+  ],
+  "solution": "Como la placa es cuadrada, su lado $L$ satisface $L^2 = 324$. Factorizando $324 = 4 \\cdot 81$:\n$$L = \\sqrt{324} = \\sqrt{4} \\cdot \\sqrt{81} = 2 \\cdot 9 = 18\\text{ cm}$$\n\nEl marco rodea los $4$ lados iguales de la placa, así que su longitud total es el perímetro:\n$$P = 4 \\cdot 18 = 72\\text{ cm}$$",
+  "hint": "Primero obtén la medida de un lado sacando la raíz cuadrada del área (puedes factorizar $324$ como $4 \\cdot 81$), y luego calcula el perímetro.",
+  "check": {
+    "answer": "72",
+    "options": [
+      "18",
+      "72",
+      "81",
+      "162"
+    ]
+  }
+}

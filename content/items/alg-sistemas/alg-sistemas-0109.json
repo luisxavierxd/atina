@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una lancha recorre un tramo recto de $60$ kilómetros en un río. Al avanzar a favor de la corriente tarda $3$ horas, mientras que al regresar en contra de la corriente tarda $5$ horas. ¿Cuál es la velocidad de la corriente del río, en kilómetros por hora?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$12$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Las velocidades efectivas son $v + c = 20$ y $v - c = 12$; al restar ambas ecuaciones resulta $2c = 8$, por lo que $c = 4$.",
+    "Resulta de restar las dos velocidades efectivas ($20 - 12 = 8$) y olvidar dividir entre $2$, pues esa diferencia equivale a $2c$.",
+    "Corresponde a la velocidad efectiva de la lancha en contra de la corriente ($60 \\div 5 = 12$), no a la velocidad de la corriente.",
+    "Corresponde a la velocidad de la lancha en agua tranquila ($v = 16$), no a la velocidad de la corriente."
+  ],
+  "solution": "Sea $v$ la velocidad de la lancha en agua tranquila y $c$ la velocidad de la corriente (ambas en km/h).\n\nUsamos $\\text{velocidad} = \\frac{\\text{distancia}}{\\text{tiempo}}$ para cada trayecto:\n\nA favor de la corriente: $v + c = \\frac{60}{3} = 20$\n\nEn contra de la corriente: $v - c = \\frac{60}{5} = 12$\n\nRestamos la segunda ecuación de la primera:\n\n$(v + c) - (v - c) = 20 - 12$\n\n$2c = 8 \\Rightarrow c = 4$\n\nComprobación: $v = 16$ km/h; a favor avanza a $16 + 4 = 20$ km/h ($60 \\div 20 = 3$ h) y en contra a $16 - 4 = 12$ km/h ($60 \\div 12 = 5$ h).",
+  "hint": "Calcula primero la velocidad efectiva de ida y la de regreso con distancia entre tiempo; luego exprésalas como $v + c$ y $v - c$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "16"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un puesto de esquites en Cuernavaca hay $5$ complementos opcionales distintos: queso, limón, chile en polvo, crema y salsa macha. Si un cliente desea agregar al menos $1$ complemento a su vaso, ¿de cuántas maneras diferentes puede elegir los complementos?",
+  "options": [
+    "$15$",
+    "$25$",
+    "$31$",
+    "$32$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este valor se obtiene al sumar $5 + 4 + 3 + 2 + 1 = 15$, en lugar de contar todos los subconjuntos posibles de complementos.",
+    "Este resultado proviene de calcular $5^2 = 25$, invirtiendo la base y el exponente respecto a las $2$ decisiones para cada uno de los $5$ complementos.",
+    "Correcta. Cada uno de los $5$ complementos tiene $2$ opciones (incluirlo o no), lo que genera $2^5 = 32$ posibilidades; al restar el caso de no agregar ninguno, quedan $32 - 1 = 31$.",
+    "Este valor corresponde a $2^5 = 32$, pero incluye la opción de no elegir ningún complemento, lo cual incumple la condición de agregar al menos $1$."
+  ],
+  "solution": "Para cada uno de los $5$ complementos el cliente toma una decisión independiente con $2$ posibilidades: agregarlo o no agregarlo.\n\n1. El número total de selecciones posibles (incluyendo no poner nada) es:\n$$2 \\times 2 \\times 2 \\times 2 \\times 2 = 2^5 = 32$$\n2. Como el cliente debe elegir al menos $1$ complemento, se descarta la única opción en la que no se incluye ninguno:\n$$32 - 1 = 31$$\n\nTambién se puede verificar sumando por cantidad de complementos: $\\binom{5}{1} + \\binom{5}{2} + \\binom{5}{3} + \\binom{5}{4} + \\binom{5}{5} = 5 + 10 + 10 + 5 + 1 = 31$.\n\nExisten **$31$** maneras diferentes de elegir los complementos.",
+  "hint": "Piensa en cada complemento por separado como una decisión de «sí» o «no», y al final revisa si algún caso incumple la condición del enunciado.",
+  "check": {
+    "answer": "31",
+    "options": [
+      "15",
+      "25",
+      "31",
+      "32"
+    ]
+  }
+}

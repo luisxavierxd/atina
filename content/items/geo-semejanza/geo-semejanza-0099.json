@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una hoja rectangular de cartulina $ABCD$ mide $10\\text{ cm}$ de ancho ($AB = 10\\text{ cm}$) y $24\\text{ cm}$ de largo ($BC = 24\\text{ cm}$). Se dobla la hoja en línea recta de manera que el vértice $A$ coincida exactamente con el vértice opuesto $C$. ¿Cuál es la longitud del segmento de doblez que queda sobre la hoja?",
+  "options": [
+    "$\\frac{65}{12}\\text{ cm}$",
+    "$\\frac{120}{13}\\text{ cm}$",
+    "$10\\text{ cm}$",
+    "$\\frac{65}{6}\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se halló correctamente la mitad del doblez ($EM = \\frac{65}{12}\\text{ cm}$), pero se olvidó multiplicar por $2$ para obtener la longitud completa.",
+    "Incorrecta. Este valor es la altura desde $B$ hacia la diagonal $AC$ ($\\frac{10 \\cdot 24}{26} = \\frac{120}{13}\\text{ cm}$), no la longitud del doblez.",
+    "Incorrecta. Se confundió la hipotenusa $AC$ con el cateto $BC$ al plantear $\\frac{EM}{10} = \\frac{13}{26}$, o se supuso que el doblez mide igual que el ancho de la hoja.",
+    "Correcta. El doblez es la mediatriz de la diagonal $AC = 26\\text{ cm}$; por semejanza $\\triangle EMC \\sim \\triangle ABC$, la mitad del doblez mide $10 \\cdot \\frac{13}{24} = \\frac{65}{12}\\text{ cm}$ y el doblez completo mide $\\frac{65}{6}\\text{ cm}$."
+  ],
+  "solution": "Al doblar la cartulina para que $A$ coincida con $C$, la línea de doblez $EF$ es la mediatriz de la diagonal $AC$: es perpendicular a $AC$ y pasa por su punto medio $M$.\n\n1. Calculamos la longitud de la diagonal $AC$ en el triángulo rectángulo $\\triangle ABC$:\n$$AC = \\sqrt{10^2 + 24^2} = \\sqrt{100 + 576} = \\sqrt{676} = 26\\text{ cm}$$\nPor tanto, $MC = \\frac{26}{2} = 13\\text{ cm}$.\n\n2. Sea $E$ el punto donde el doblez corta al lado mayor $BC$. Los triángulos rectángulos $\\triangle EMC$ (recto en $M$) y $\\triangle ABC$ (recto en $B$) comparten el ángulo en $C$, por lo que $\\triangle EMC \\sim \\triangle ABC$ (criterio AA).\n\n3. Igualamos las razones de los catetos correspondientes:\n$$\\frac{EM}{AB} = \\frac{MC}{BC} \\implies \\frac{EM}{10} = \\frac{13}{24} \\implies EM = \\frac{130}{24} = \\frac{65}{12}\\text{ cm}$$\n\n4. Por simetría del rectángulo respecto a su centro $M$, el otro extremo $F$ sobre $AD$ cumple $MF = EM$, así que la longitud total del doblez es:\n$$EF = 2 \\cdot \\frac{65}{12} = \\frac{65}{6}\\text{ cm}$$",
+  "hint": "Cuando un vértice se dobla exactamente sobre otro, el doblez es la mediatriz del segmento que los une; usa semejanza entre el triángulo formado por media diagonal y el triángulo rectángulo de la hoja.",
+  "check": {
+    "answer": "Rational(65,6)",
+    "options": [
+      "Rational(65,12)",
+      "Rational(120,13)",
+      "10",
+      "Rational(65,6)"
+    ]
+  }
+}

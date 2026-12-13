@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$a + b = 13$\n\n$a = 5$\n\n¿Cuál es el valor de $b$?",
+  "options": [
+    "$5$",
+    "$7$",
+    "$8$",
+    "$18$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde al valor de $a$, no al de $b$.",
+    "Proviene de un error aritmético al calcular $13 - 5$.",
+    "Correcta. Al sustituir $a = 5$ en $a + b = 13$, se obtiene $5 + b = 13$, de donde $b = 13 - 5 = 8$.",
+    "Resulta de sumar $13 + 5$ en lugar de restar $5$ al despejar $b$."
+  ],
+  "solution": "Sustituimos $a = 5$ en la primera ecuación:\n\n$5 + b = 13$\n\nRestamos $5$ en ambos lados:\n\n$b = 13 - 5 = 8$\n\nComprobación: $5 + 8 = 13$.",
+  "hint": "Sustituye el valor conocido de $a$ directamente en la primera ecuación y despeja $b$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "18"
+    ]
+  }
+}

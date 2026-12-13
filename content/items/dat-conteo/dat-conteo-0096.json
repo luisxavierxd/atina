@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En la fase final de un torneo de ajedrez en Mérida participan $4$ jugadores y se entregarán medallas de oro, plata y bronce para el primero, segundo y tercer lugar, respectivamente. ¿De cuántas maneras distintas se pueden asignar las tres medallas?",
+  "options": [
+    "$4$",
+    "$9$",
+    "$12$",
+    "$24$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este valor corresponde a $\\binom{4}{3} = 4$, que solo cuenta qué $3$ jugadores suben al podio sin distinguir quién recibe oro, plata o bronce.",
+    "Este resultado proviene de sumar $4 + 3 + 2 = 9$ en lugar de multiplicar las opciones disponibles para cada lugar.",
+    "Este valor se obtiene al calcular $4 \\times 3 = 12$, contando únicamente la asignación del primero y segundo lugar y omitiendo el tercero.",
+    "Correcta. Hay $4$ candidatos para el oro, $3$ restantes para la plata y $2$ para el bronce, lo que da $4 \\times 3 \\times 2 = 24$ maneras distintas."
+  ],
+  "solution": "Como cada medalla corresponde a un lugar distinto, el orden sí importa y un jugador no puede ganar dos medallas:\n\n1. Para la medalla de oro hay $4$ jugadores posibles.\n2. Una vez asignado el oro, quedan $3$ jugadores para la plata.\n3. Por último, quedan $2$ jugadores para el bronce.\n\nPor el principio multiplicativo:\n$$4 \\times 3 \\times 2 = 24$$\n\nLas tres medallas se pueden asignar de **$24$** maneras distintas.",
+  "hint": "Asigna una medalla a la vez y recuerda que el jugador que ya ganó una no puede recibir otra.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "4",
+      "9",
+      "12",
+      "24"
+    ]
+  }
+}

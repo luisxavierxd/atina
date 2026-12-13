@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el plano cartesiano, una recta pasa por el punto $P(3, 4)$ y corta al semieje positivo $x$ en $A(a, 0)$ y al semieje positivo $y$ en $B(0, b)$. Si el área del triángulo $OAB$ (con $O$ en el origen) es $25$ unidades cuadradas y $a > b$, ¿cuál es la pendiente de la recta?",
+  "options": [
+    "$-2$",
+    "$-\\frac{4}{3}$",
+    "$-\\frac{9}{8}$",
+    "$-\\frac{8}{9}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es la pendiente de la otra recta que cumple el área de $25$ (con cortes $a = 5$ y $b = 10$), pero no satisface la condición $a > b$.",
+    "Se toma directamente $-\\frac{y_P}{x_P} = -\\frac{4}{3}$, lo que equivaldría a suponer que $P(3, 4)$ es el punto medio de $AB$ ($a = 6, b = 8$, cuya área es $24$ y no $25$).",
+    "Se encuentran correctamente los cortes $a = \\frac{15}{2}$ y $b = \\frac{20}{3}$, pero al calcular la pendiente se invierte la razón como $-\\frac{a}{b} = -\\frac{9}{8}$ en lugar de $-\\frac{b}{a}$.",
+    "Correcta. De $ab = 50$ y $\\frac{3}{a} + \\frac{4}{b} = 1$ se obtienen dos soluciones: $(a, b) = (5, 10)$ y $(a, b) = \\left(\\frac{15}{2}, \\frac{20}{3}\\right)$. La condición $a > b$ selecciona la segunda, cuya pendiente es $m = -\\frac{20/3}{15/2} = -\\frac{8}{9}$."
+  ],
+  "solution": "Sea $m$ la pendiente de la recta que pasa por $P(3, 4)$. Como corta a ambos semiejes positivos, $m < 0$. Su ecuación es:\n\n$$y - 4 = m(x - 3) \\Rightarrow y = mx + (4 - 3m)$$\n\nSus intersecciones con los ejes son:\n- En el eje $y$ ($x = 0$): $b = 4 - 3m$.\n- En el eje $x$ ($y = 0$): $a = \\frac{3m - 4}{m} = -\\frac{4 - 3m}{m}$.\n\nComo el área del triángulo rectángulo $OAB$ es $25$, se cumple $\\frac{ab}{2} = 25$, es decir $ab = 50$:\n\n$$\\left(-\\frac{4 - 3m}{m}\\right)(4 - 3m) = 50$$\n$$-(16 - 24m + 9m^2) = 50m$$\n$$9m^2 + 26m + 16 = 0$$\n\nFactorizamos la ecuación cuadrática:\n\n$$(9m + 8)(m + 2) = 0$$\n\nLas dos pendientes posibles son $m = -2$ y $m = -\\frac{8}{9}$. Como $m = -\\frac{b}{a}$ con $a, b > 0$, la condición $a > b$ equivale a $\\frac{b}{a} < 1$, es decir, $|m| < 1$:\n- Si $m = -2$, entonces $b = 10$ y $a = 5$ (no cumple $a > b$).\n- Si $m = -\\frac{8}{9}$, entonces $b = \\frac{20}{3}$ y $a = \\frac{15}{2}$ (cumple $\\frac{15}{2} > \\frac{20}{3}$).\n\nPor lo tanto, la pendiente de la recta es $-\\frac{8}{9}$.",
+  "hint": "Expresa las intersecciones $a$ y $b$ en función de la pendiente $m$ usando $y - 4 = m(x - 3)$, plantea $ab = 50$ y recuerda que $a > b > 0$ implica que $|m| = \\frac{b}{a} < 1$.",
+  "check": {
+    "answer": "Rational(-8,9)",
+    "options": [
+      "-2",
+      "Rational(-4,3)",
+      "Rational(-9,8)",
+      "Rational(-8,9)"
+    ]
+  }
+}

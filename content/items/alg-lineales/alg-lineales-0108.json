@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el menor número entero $x$ que satisface la inecuación $\\frac{5 - 2x}{3} \\le 7$?",
+  "options": [
+    "$-13$",
+    "$-8$",
+    "$-1$",
+    "$8$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de sumar $5$ al $21$ en lugar de restarlo ($-2x \\le 26$), obteniendo $x \\ge -13$.",
+    "Correcta. Al multiplicar por $3$ resulta $5 - 2x \\le 21$, luego $-2x \\le 16$ y al dividir entre $-2$ se invierte el sentido de la desigualdad: $x \\ge -8$, por lo que el menor entero es $-8$.",
+    "Incorrecta. Se obtiene al omitir multiplicar el lado derecho por $3$, resolviendo $5 - 2x \\le 7$, lo que lleva a $-2x \\le 2$ y $x \\ge -1$.",
+    "Incorrecta. Surge al equivocar el signo al dividir $16$ entre $-2$, obteniendo $8$ en lugar de $-8$."
+  ],
+  "solution": "Multiplicamos ambos lados por $3$ (como $3 > 0$, el sentido de la desigualdad no cambia):\n\n$$5 - 2x \\le 21$$\n\nRestamos $5$ en ambos lados:\n\n$$-2x \\le 16$$\n\nDividimos ambos lados entre $-2$ e invertimos el sentido de la desigualdad:\n\n$$x \\ge \\frac{16}{-2}$$\n$$x \\ge -8$$\n\nComo la desigualdad incluye la igualdad ($\\ge$), el menor número entero que la satisface es $-8$.\n\nVerificación: $\\frac{5 - 2(-8)}{3} = \\frac{21}{3} = 7 \\le 7$.",
+  "hint": "Multiplica primero ambos lados por $3$ y recuerda qué sucede con el signo de la desigualdad al dividir entre un número negativo.",
+  "check": {
+    "answer": "-8",
+    "options": [
+      "-13",
+      "-8",
+      "-1",
+      "8"
+    ]
+  }
+}

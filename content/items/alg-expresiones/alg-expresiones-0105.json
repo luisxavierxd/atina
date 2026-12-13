@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un auditorio escolar en Puebla tiene $(2k + 3)$ filas con $(k + 4)$ asientos en cada fila. Si se retiran $2k$ asientos para instalar una cabina de sonido, ¿qué expresión representa el número de asientos que quedan disponibles?",
+  "options": [
+    "$2k^2 - 2k + 12$",
+    "$2k^2 + 9k + 12$",
+    "$2k^2 + 11k + 12$",
+    "$2k^2 + 13k + 12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al desarrollar $(2k + 3)(k + 4)$ solo como $2k^2 + 12$, omitiendo los términos cruzados $8k + 3k$, y después restar $2k$.",
+    "Correcta. El total inicial es $(2k + 3)(k + 4) = 2k^2 + 11k + 12$, y al restar los $2k$ asientos retirados quedan $2k^2 + 9k + 12$.",
+    "Incorrecta. Calcula correctamente el total inicial de asientos, pero olvida restar los $2k$ asientos que se retiran.",
+    "Incorrecta. Suma los $2k$ asientos en lugar de restarlos al total inicial $2k^2 + 11k + 12$."
+  ],
+  "solution": "1. Calculamos el total de asientos multiplicando el número de filas por los asientos en cada fila:\n\n$$(2k + 3)(k + 4) = 2k^2 + 8k + 3k + 12 = 2k^2 + 11k + 12$$\n\n2. Restamos los $2k$ asientos retirados para la cabina:\n\n$$(2k^2 + 11k + 12) - 2k = 2k^2 + 9k + 12$$",
+  "hint": "Primero encuentra el total de asientos multiplicando las dos expresiones y al final resta los $2k$ asientos que se retiran.",
+  "check": {
+    "answer": "2*k**2 + 9*k + 12",
+    "options": [
+      "2*k**2 - 2*k + 12",
+      "2*k**2 + 9*k + 12",
+      "2*k**2 + 11*k + 12",
+      "2*k**2 + 13*k + 12"
+    ]
+  }
+}

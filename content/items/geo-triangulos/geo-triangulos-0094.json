@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un triángulo $ABC$, se traza un segmento $DE$ paralelo al lado $BC$, con el punto $D$ sobre el lado $AB$ y el punto $E$ sobre el lado $AC$. Si $\\angle ADE = 52^\\circ$ y $\\angle ACB = 37^\\circ$, ¿cuánto mide el ángulo $\\angle BAC$?",
+  "options": [
+    "$15^\\circ$",
+    "$52^\\circ$",
+    "$89^\\circ$",
+    "$91^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Resulta de restar las dos medidas dadas ($52^\\circ - 37^\\circ = 15^\\circ$) sin aplicar la suma de ángulos interiores del triángulo.",
+    "Incorrecta. Confunde $\\angle BAC$ con el ángulo correspondiente a $\\angle ADE$; en realidad, el ángulo que mide $52^\\circ$ es $\\angle ABC$.",
+    "Incorrecta. Proviene de sumar los dos ángulos conocidos ($52^\\circ + 37^\\circ = 89^\\circ$) y olvidar restar esa suma de $180^\\circ$.",
+    "Correcta. Al ser $DE \\parallel BC$, los ángulos correspondientes $\\angle ABC$ y $\\angle ADE$ son iguales ($52^\\circ$), por lo que $\\angle BAC = 180^\\circ - 52^\\circ - 37^\\circ = 91^\\circ$."
+  ],
+  "solution": "Como el segmento $DE$ es paralelo al lado $BC$ y el lado $AB$ actúa como secante, los ángulos $\\angle ADE$ y $\\angle ABC$ son ángulos correspondientes entre paralelas, por lo que miden lo mismo:\n\n$$\\angle ABC = \\angle ADE = 52^\\circ$$\n\nAhora, en el triángulo $ABC$, la suma de los ángulos interiores es $180^\\circ$:\n\n$$\\angle BAC + \\angle ABC + \\angle ACB = 180^\\circ$$\n\n$$\\angle BAC + 52^\\circ + 37^\\circ = 180^\\circ$$\n\n$$\\angle BAC = 180^\\circ - 89^\\circ = 91^\\circ$$",
+  "hint": "Usa el paralelismo entre $DE$ y $BC$ para encontrar la medida de $\\angle ABC$ (o de $\\angle AED$) antes de sumar los ángulos del triángulo.",
+  "check": {
+    "answer": "91",
+    "options": [
+      "15",
+      "52",
+      "89",
+      "91"
+    ]
+  }
+}

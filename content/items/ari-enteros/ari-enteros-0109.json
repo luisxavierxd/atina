@@ -1,0 +1,45 @@
+{
+  "id": "ari-enteros-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "draft",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "La suma de tres números primos distintos es $40$. ¿Cuál es el producto de esos tres números?",
+  "options": [
+    "$217$",
+    "$434$",
+    "$594$",
+    "$722$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: identifica correctamente los primos impares $7$ y $31$, pero olvida multiplicar también por el primo $2$ ($7 \\times 31 = 217$).",
+    "Correcta: como la suma $40$ es par, uno de los tres primos debe ser $2$; los otros dos deben sumar $38$ y ser distintos, lo cual solo se cumple con $7$ y $31$, y $2 \\times 7 \\times 31 = 434$.",
+    "Incorrecta: considera erróneamente a $27$ como primo al formar la terna $2, 11$ y $27$ ($2 \\times 11 \\times 27 = 594$).",
+    "Incorrecta: ignora que los tres primos deben ser distintos y utiliza $2, 19$ y $19$ ($2 \\times 19 \\times 19 = 722$)."
+  ],
+  "solution": "Analizamos la paridad de la suma:\n\n1. Si los tres números primos fueran impares, su suma sería impar. Como la suma es $40$ (par), uno de ellos debe ser par.\n2. El único número primo par es $2$, así que los otros dos primos distintos deben sumar:\n$$40 - 2 = 38$$\n\n3. Probamos cada primo impar menor que $19$ para encontrar su complemento a $38$:\n- $38 - 3 = 35 = 5 \\times 7$ (compuesto)\n- $38 - 5 = 33 = 3 \\times 11$ (compuesto)\n- $38 - 7 = 31$ (primo)\n- $38 - 11 = 27 = 3^3$ (compuesto)\n- $38 - 13 = 25 = 5^2$ (compuesto)\n- $38 - 17 = 21 = 3 \\times 7$ (compuesto)\n\nEl caso $19 + 19 = 38$ se descarta porque los tres primos deben ser distintos.\n\n4. La única terna posible es $2, 7$ y $31$. Su producto es:\n$$2 \\times 7 \\times 31 = 14 \\times 31 = 434$$",
+  "hint": "Piensa en la paridad: la suma de tres números impares siempre es impar, así que uno de los tres primos queda determinado de inmediato.",
+  "check": {
+    "answer": "434",
+    "options": [
+      "217",
+      "434",
+      "594",
+      "722"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-enteros-0070"
+  ]
+}

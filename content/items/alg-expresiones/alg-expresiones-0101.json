@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el resultado de simplificar la expresión $8a + 5b - 3a - 2b$?",
+  "options": [
+    "$11a + 7b$",
+    "$5a + 3b$",
+    "$5a + 7b$",
+    "$8ab$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se obtiene al sumar los coeficientes de cada variable ($8 + 3 = 11$ y $5 + 2 = 7$) en lugar de respetar los signos negativos.",
+    "Correcta. Al agrupar y reducir los términos semejantes se obtiene $(8 - 3)a + (5 - 2)b = 5a + 3b$.",
+    "Incorrecta. Se reduce bien el término en $a$, pero se suman los coeficientes de $b$ ($5 + 2 = 7$) ignorando el signo menos de $-2b$.",
+    "Incorrecta. Surge de sumar los coeficientes de términos que no son semejantes ($5 + 3 = 8$) y juntar ambas variables en un producto."
+  ],
+  "solution": "Agrupamos los términos semejantes (los que tienen la misma variable):\n\n$$(8a - 3a) + (5b - 2b)$$\n\nRestamos los coeficientes correspondientes:\n\n$$5a + 3b$$",
+  "hint": "Agrupa los términos que tienen la variable $a$ por un lado y los que tienen la variable $b$ por otro, cuidando sus signos.",
+  "check": {
+    "answer": "5*a + 3*b",
+    "options": [
+      "11*a + 7*b",
+      "5*a + 3*b",
+      "5*a + 7*b",
+      "8*a*b"
+    ]
+  }
+}

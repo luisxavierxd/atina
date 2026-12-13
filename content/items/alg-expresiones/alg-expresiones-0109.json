@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Si $p$ y $q$ son números reales distintos tales que $p^2 - 6p = q^2 - 6q$ y $pq = -2$, ¿cuál es el valor de $(p - q)^2$?",
+  "options": [
+    "$28$",
+    "$38$",
+    "$40$",
+    "$44$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Surge de ignorar el signo negativo de $pq = -2$ al calcular $(p + q)^2 - 4pq$, haciendo $36 - 8 = 28$.",
+    "Incorrecta. Resulta de restar $pq$ una sola vez en lugar de $4pq$, calculando $6^2 - (-2) = 38$.",
+    "Incorrecta. Calcula $p^2 + q^2 = (p + q)^2 - 2pq = 36 - 2(-2) = 40$ en lugar de $(p - q)^2 = (p + q)^2 - 4pq$.",
+    "Correcta. Al factorizar $p^2 - q^2 = 6(p - q)$ y usar $p \\neq q$ se deduce $p + q = 6$; luego $(p - q)^2 = (p + q)^2 - 4pq = 36 - 4(-2) = 44$."
+  ],
+  "solution": "1. Reordenamos la primera igualdad y factorizamos:\n\n$$p^2 - q^2 = 6p - 6q$$\n$$(p - q)(p + q) = 6(p - q)$$\n\n2. Como $p$ y $q$ son distintos, $p - q \\neq 0$, así que podemos dividir ambos lados entre $(p - q)$:\n\n$$p + q = 6$$\n\n3. Relacionamos $(p - q)^2$ con $(p + q)^2$ y $pq$:\n\n$$(p - q)^2 = p^2 - 2pq + q^2 = (p^2 + 2pq + q^2) - 4pq = (p + q)^2 - 4pq$$\n\n4. Sustituimos $p + q = 6$ y $pq = -2$:\n\n$$(p - q)^2 = 6^2 - 4(-2) = 36 + 8 = 44$$",
+  "hint": "Agrupa los términos cuadráticos en un lado de la igualdad para factorizar una diferencia de cuadrados y aprovecha que $p \\neq q$ para obtener $p + q$.",
+  "check": {
+    "answer": "44",
+    "options": [
+      "28",
+      "38",
+      "40",
+      "44"
+    ]
+  }
+}

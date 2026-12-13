@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0071",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "passageId": "lectura-0071",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "En el primer párrafo del Texto A, la palabra «arrasó» (línea 7) significa",
+      "options": [
+        "rodeó con rapidez.",
+        "destruyó por completo.",
+        "iluminó de golpe.",
+        "dejó sin agua."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto no señala que el fuego solo cercara las manzanas, sino que produjo una pérdida severa.",
+        "Correcta: en el contexto del siniestro de 1887 y la «pérdida» mencionada enseguida, «arrasó» equivale a «destruyó por completo».",
+        "Incorrecta: aunque el fuego produce luz, la oración describe el daño material que sufrió el pueblo.",
+        "Incorrecta: las cubetas de agua se mencionan después como respuesta al incendio, no como sentido de esa palabra."
+      ],
+      "solution": "El primer párrafo del Texto A señala que el siniestro de 1887 causó una «pérdida» en tres manzanas cercanas a la plaza principal, por lo que «arrasó» significa «destruyó por completo».",
+      "hint": "Revisa la oración donde aparece la palabra y la frase inmediata siguiente del Texto A para notar el daño que causó el incendio de 1887."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "De acuerdo con el Texto A, ¿qué ocurrió con los incendios registrados en Mineral del Encino entre 1890 y 1900?",
+      "options": [
+        "Fueron catorce, pero ninguno se extendió a más de una construcción.",
+        "Desaparecieron por completo gracias a las campanas de bronce.",
+        "Afectaron tres manzanas cercanas a la plaza principal del pueblo.",
+        "Obligaron al ayuntamiento a organizar una rifa pública cada domingo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el tercer párrafo afirma que hubo catorce conatos en ese periodo y que ninguno se propagó más allá de un solo inmueble.",
+        "Incorrecta: el texto señala que sí ocurrieron catorce conatos de incendio, por lo que no desaparecieron del todo.",
+        "Incorrecta: la destrucción de tres manzanas ocurrió en octubre de 1887, antes de fundarse el cuerpo de bomberos.",
+        "Incorrecta: los domingos se hacían los entrenamientos, mientras que la rifa pública sirvió para comprar el equipo inicial."
+      ],
+      "solution": "En el tercer párrafo del Texto A se indica que entre 1890 y 1900 «se registraron catorce conatos de incendio en talleres y cocinas, pero ninguno se propagó más allá de un solo inmueble».",
+      "hint": "Busca los años 1890 y 1900 en el último párrafo del Texto A y verifica cuál fue el alcance de esos incendios."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "A partir del tercer párrafo del Texto B, se puede inferir que las características de las calles de Mineral del Encino",
+      "options": [
+        "impedían que los vecinos sacaran agua de los pozos cercanos.",
+        "hacían que el equipo de los bomberos demorara en llegar a algunos incendios.",
+        "obligaron a las autoridades a cerrar el Cuerpo de Bomberos Voluntarios.",
+        "evitaron que el ayuntamiento aprobara la ordenanza de construcción de 1887."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el texto afirma lo contrario, pues mujeres y aprendices formaban filas de cubetas desde los pozos cercanos.",
+        "Correcta: al mencionar que las pesadas bombas de ruedas tardaban en subir por callejones estrechos y empinados, se infiere que el trazado de las calles retrasaba la llegada del equipo.",
+        "Incorrecta: el Texto B no indica que la brigada fuera cerrada; únicamente matiza su papel frente a otros factores.",
+        "Incorrecta: el segundo párrafo confirma que la ordenanza sí se aprobó y se aplicó en gran parte del centro."
+      ],
+      "solution": "El tercer párrafo del Texto B señala que las pesadas bombas de ruedas tardaban en subir por los callejones estrechos y empinados, de donde se infiere que esas calles retrasaban la llegada del equipo de los bomberos.",
+      "hint": "Fíjate en cómo describe el último párrafo del Texto B el desplazamiento de las bombas de ruedas cuando surgía un incendio."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 28–30: «apagar el fuego a tiempo importó menos que impedir que las llamas saltaran de una casa a otra»",
+        "Línea 33: «Las nuevas techumbres debían llevar teja de barro en lugar de tejamanil»",
+        "Líneas 35–36: «Para 1895, más de la mitad del centro ya cumplía con estas medidas»",
+        "Líneas 40–41: «mientras las pesadas bombas de ruedas tardaban en subir por los callejones estrechos y empinados»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Incorrecta: este fragmento plantea la importancia de evitar que el fuego se propagara, pero no trata sobre las calles ni el traslado de las bombas.",
+        "Incorrecta: esta cita explica el cambio en los materiales de los techos, no los obstáculos que enfrentaba la brigada.",
+        "Incorrecta: este fragmento indica el grado de cumplimiento de la ordenanza en 1895, sin referirse a las calles.",
+        "Correcta: relaciona de forma directa el peso de las bombas y los callejones estrechos y empinados con la tardanza del equipo."
+      ],
+      "solution": "El fragmento «mientras las pesadas bombas de ruedas tardaban en subir por los callejones estrechos y empinados» respalda directamente que la forma y la pendiente de las calles retrasaban la llegada del equipo de los bomberos.",
+      "hint": "Busca en el tercer párrafo del Texto B la frase que relaciona las bombas de ruedas con los callejones del pueblo.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿En qué postura discrepan principalmente el Texto A y el Texto B?",
+      "options": [
+        "Sobre si el incendio de octubre de 1887 ocurrió realmente en Mineral del Encino.",
+        "Sobre si las viviendas antiguas del pueblo utilizaban techos de tejamanil.",
+        "Sobre cuál fue el factor principal que permitió controlar los grandes incendios.",
+        "Sobre si los bomberos voluntarios entrenaban los domingos o entre semana."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: ambos textos coinciden en señalar el incendio de 1887 como el hecho que impulsó los cambios en el pueblo.",
+        "Incorrecta: tanto el Texto A como el Texto B mencionan el uso del tejamanil en los techos antes de las reformas.",
+        "Correcta: el Texto A atribuye el control de los incendios sobre todo a la disciplina y al equipo de los bomberos, mientras que el Texto B subraya también las reformas urbanas y la ayuda vecinal.",
+        "Incorrecta: el Texto B no discute los horarios de entrenamiento, sino la explicación histórica de cómo se redujeron los incendios."
+      ],
+      "solution": "El Texto A atribuye el cambio principalmente a la creación y disciplina del Cuerpo de Bomberos Voluntarios, mientras que el Texto B sostiene que las ordenanzas de construcción y la solidaridad cotidiana fueron igual de decisivas.",
+      "hint": "Compara el último párrafo de ambos textos para notar a qué atribuye cada autor la seguridad que alcanzó el pueblo."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué idea general comparten ambos textos sobre la historia de Mineral del Encino?",
+      "options": [
+        "Tras el incendio de 1887, el pueblo logró frenar los siniestros que antes devastaban sus calles.",
+        "Las reformas a los techos fueron el único factor que protegió a las viviendas del fuego.",
+        "Los habitantes desconfiaban de los bomberos y se negaron a colaborar con ellos.",
+        "Los incendios continuaron destruyendo varias manzanas cada año durante la década de 1890."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: tanto el Texto A como el Texto B coinciden en que, después de 1887, Mineral del Encino consiguió evitar que los incendios volvieran a destruir manzanas enteras.",
+        "Incorrecta: el Texto A destaca el papel de los bomberos y el Texto B afirma que influyeron varios factores, no solo los techos.",
+        "Incorrecta: ninguno de los dos textos señala que los vecinos desconfiaran de los bomberos ni que rechazaran su labor.",
+        "Incorrecta: ambos textos indican precisamente lo contrario: que a partir de esa etapa los grandes incendios dejaron de extenderse."
+      ],
+      "solution": "Aunque ofrecen explicaciones distintas sobre las causas, ambos textos coinciden en que, después del desastre de 1887, Mineral del Encino alcanzó mayor seguridad y evitó nuevos incendios de gran escala.",
+      "hint": "Piensa en el cambio histórico que ambos autores dan por hecho antes de explicar por qué ocurrió."
+    }
+  ]
+}

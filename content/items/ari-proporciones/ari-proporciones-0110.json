@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una embotelladora, $6$ máquinas idénticas llenan un pedido en $10$ horas trabajando juntas al mismo ritmo. Después de trabajar las $6$ máquinas durante $4$ horas, se detienen $2$ máquinas por mantenimiento y las restantes terminan el pedido. ¿Cuántas horas en total se tardó en llenar el pedido?",
+  "options": [
+    "$8$",
+    "$9$",
+    "$13$",
+    "$15$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: plantea una regla de tres directa para las $6$ horas restantes ($\\frac{6 \\times 4}{6} = 4$ horas) y las suma a las $4$ horas iniciales.",
+    "Incorrecta: calcula correctamente las $9$ horas que tardan las $4$ máquinas en terminar lo que faltaba, pero olvida sumar las $4$ horas iniciales.",
+    "Correcta: tras $4$ horas faltaban $6$ horas de trabajo para $6$ máquinas ($36$ horas-máquina); con $4$ máquinas eso toma $36 \\div 4 = 9$ horas, por lo que el tiempo total es $4 + 9 = 13$ horas.",
+    "Incorrecta: aplica la proporcionalidad inversa al pedido completo ($\\frac{6 \\times 10}{4} = 15$ horas), ignorando lo avanzado durante las primeras $4$ horas."
+  ],
+  "solution": "El trabajo total del pedido equivale a:\n\n$$6 \\text{ máquinas} \\times 10 \\text{ horas} = 60 \\text{ horas-máquina}$$\n\nDurante las primeras $4$ horas, las $6$ máquinas completan:\n\n$$6 \\times 4 = 24 \\text{ horas-máquina}$$\n\nPor lo tanto, el trabajo restante es:\n\n$$60 - 24 = 36 \\text{ horas-máquina}$$\n\nAl detenerse $2$ máquinas quedan $6 - 2 = 4$ máquinas trabajando, las cuales necesitan:\n\n$$\\frac{36}{4} = 9 \\text{ horas}$$\n\nSumando las horas iniciales y las restantes:\n\n$$4 + 9 = 13 \\text{ horas}$$\n\nEn total se tardó **$13$** horas en llenar el pedido.",
+  "hint": "Calcula cuánto trabajo (en horas-máquina) falta después de las primeras $4$ horas, y al final no olvides sumar el tiempo que ya había transcurrido.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "8",
+      "9",
+      "13",
+      "15"
+    ]
+  }
+}

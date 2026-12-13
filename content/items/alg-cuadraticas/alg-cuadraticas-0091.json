@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $(x + 5)(x - 2) = 0$?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$5$",
+    "$10$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: por la propiedad del producto cero, $x - 2 = 0$ da $x = 2$, que es la única solución positiva.",
+    "Incorrecta: resulta de restar los números visibles ($5 - 2 = 3$) en lugar de igualar cada factor a cero.",
+    "Incorrecta: proviene de cambiar mal el signo al despejar $x + 5 = 0$, cuya solución real es $x = -5$.",
+    "Incorrecta: surge de multiplicar los valores constantes ($5 \\cdot 2 = 10$) en vez de resolver cada factor por separado."
+  ],
+  "solution": "Como el producto de dos factores es cero, al menos uno de ellos debe ser cero:\n\n$$x + 5 = 0 \\quad \\text{o} \\quad x - 2 = 0$$\n\nDespejando en cada ecuación:\n- $x = -5$\n- $x = 2$\n\nComo se pide la solución positiva, la respuesta es $2$.",
+  "hint": "Cuando un producto es igual a cero, puedes igualar cada factor entre paréntesis a cero y despejar $x$.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "10"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un patio rectangular de $3\\text{ m}$ de ancho por $4\\text{ m}$ de largo, se coloca un tendedero completamente tenso desde una esquina hasta la esquina opuesta a lo largo de la diagonal. ¿Cuál es la longitud del tendedero?",
+  "options": [
+    "$5\\text{ m}$",
+    "$7\\text{ m}$",
+    "$12\\text{ m}$",
+    "$25\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La diagonal forma la hipotenusa de un triángulo rectángulo con catetos de $3\\text{ m}$ y $4\\text{ m}$, por lo que $d = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5\\text{ m}$.",
+    "Incorrecta. Resulta de sumar directamente el ancho y el largo ($3 + 4 = 7$) en lugar de aplicar el teorema de Pitágoras.",
+    "Incorrecta. Proviene de multiplicar $3 \\times 4 = 12$, lo cual calcula el área del patio y no la longitud de su diagonal.",
+    "Incorrecta. Corresponde a sumar los cuadrados ($3^2 + 4^2 = 25$) y olvidar extraer la raíz cuadrada al final."
+  ],
+  "solution": "La diagonal del rectángulo divide al patio en dos triángulos rectángulos cuyos catetos miden $3\\text{ m}$ y $4\\text{ m}$. Aplicando el teorema de Pitágoras para hallar la hipotenusa $d$:\n\n$$d^2 = 3^2 + 4^2 = 9 + 16 = 25$$\n\n$$d = \\sqrt{25} = 5\\text{ m}$$\n\nEl tendedero mide $5\\text{ m}$.",
+  "hint": "La diagonal de un rectángulo es la hipotenusa de un triángulo rectángulo formado por el ancho y el largo.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "7",
+      "12",
+      "25"
+    ]
+  }
+}

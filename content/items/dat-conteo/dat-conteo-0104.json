@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un taller de fotografía en Puebla participan $8$ estudiantes y la instructora desea dividirlos en $4$ parejas de trabajo. Si no importa el orden de las personas dentro de cada pareja ni el orden en que se formen las $4$ parejas, ¿de cuántas maneras distintas se puede dividir al grupo?",
+  "options": [
+    "$28$",
+    "$105$",
+    "$630$",
+    "$2520$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este valor es $\\binom{8}{2} = 28$, que solo cuenta cuántas parejas individuales distintas existen, no de cuántas maneras se divide al grupo completo en $4$ parejas.",
+    "Correcta. Al elegir las $4$ parejas sucesivamente se obtienen $\\binom{8}{2}\\binom{6}{2}\\binom{4}{2}\\binom{2}{2} = 2520$ arreglos, y al dividir entre $4! = 24$ porque las parejas no tienen orden entre sí, resultan $\\frac{2520}{24} = 105$ divisiones.",
+    "Este resultado proviene de dividir $2520$ entre $4$ en lugar de dividirlo entre $4! = 24$, corrigiendo solo parcialmente el conteo repetido de las $4$ parejas.",
+    "Este valor corresponde a $\\binom{8}{2}\\binom{6}{2}\\binom{4}{2}\\binom{2}{2} = 2520$, que cuenta como distintas las divisiones que contienen exactamente las mismas $4$ parejas elegidas en diferente orden."
+  ],
+  "solution": "**Método 1 (combinaciones y división por simetría):**\n1. Si formamos $4$ parejas en orden (primera, segunda, tercera y cuarta pareja), el número de maneras es:\n$$\\binom{8}{2} \\times \\binom{6}{2} \\times \\binom{4}{2} \\times \\binom{2}{2} = 28 \\times 15 \\times 6 \\times 1 = 2520$$\n2. Como las $4$ parejas no están numeradas ni tienen orden entre sí, cada división del grupo apareció $4! = 24$ veces.\n3. Dividimos entre $24$:\n$$\\frac{28 \\times 15 \\times 6}{24} = \\frac{28}{4} \\times 15 = 7 \\times 15 = 105$$\n\n**Método 2 (emparejamiento secuencial):**\n- Tomamos a un estudiante cualquiera del grupo: tiene $7$ opciones para su pareja.\n- De los $6$ restantes, tomamos a uno: tiene $5$ opciones para su pareja.\n- De los $4$ restantes, tomamos a uno: tiene $3$ opciones para su pareja.\n- Los últimos $2$ forman la cuarta pareja ($1$ opción).\n$$7 \\times 5 \\times 3 \\times 1 = 105$$\n\nEl grupo se puede dividir de **$105$** maneras distintas.",
+  "hint": "Si eliges las $4$ parejas una tras otra con combinaciones, ten en cuenta cuántas veces se repite exactamente la misma división al cambiar el orden en que las elegiste.",
+  "check": {
+    "answer": "105",
+    "options": [
+      "28",
+      "105",
+      "630",
+      "2520"
+    ]
+  }
+}

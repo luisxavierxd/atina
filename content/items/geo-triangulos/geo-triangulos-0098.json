@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una escalera de bomberos de $25\\text{ m}$ está apoyada contra la fachada vertical de un edificio sobre un piso horizontal, con su extremo superior a $24\\text{ m}$ de altura. Después se aleja la base de la escalera $8\\text{ m}$ más de la pared, manteniendo su longitud de $25\\text{ m}$ y su extremo superior apoyado en la fachada. ¿Cuántos metros descendió el extremo superior de la escalera?",
+  "options": [
+    "$4\\text{ m}$",
+    "$8\\text{ m}$",
+    "$16\\text{ m}$",
+    "$20\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La distancia inicial de la base a la pared es $\\sqrt{25^2 - 24^2} = 7\\text{ m}$. Al alejarla $8\\text{ m}$ queda a $15\\text{ m}$, lo que da una nueva altura de $\\sqrt{25^2 - 15^2} = 20\\text{ m}$; por lo tanto, descendió $24 - 20 = 4\\text{ m}$.",
+    "Incorrecta. Supone erróneamente que el extremo superior baja la misma distancia ($8\\text{ m}$) que se desplazó la base.",
+    "Incorrecta. Resta directamente los $8\\text{ m}$ desplazados a la altura inicial ($24 - 8 = 16\\text{ m}$).",
+    "Incorrecta. Obtiene correctamente la nueva altura ($20\\text{ m}$), pero olvida restarla de la altura inicial de $24\\text{ m}$ para hallar cuánto descendió."
+  ],
+  "solution": "1. Calculamos la distancia horizontal inicial $x_1$ entre la base de la escalera y la pared usando el teorema de Pitágoras:\n\n$$x_1^2 + 24^2 = 25^2 \\implies x_1^2 = 625 - 576 = 49 \\implies x_1 = 7\\text{ m}$$\n\n2. Al alejar la base $8\\text{ m}$ más de la pared, la nueva distancia horizontal es:\n\n$$x_2 = 7 + 8 = 15\\text{ m}$$\n\n3. Calculamos la nueva altura $h_2$ con el teorema de Pitágoras:\n\n$$h_2^2 + 15^2 = 25^2 \\implies h_2^2 = 625 - 225 = 400 \\implies h_2 = 20\\text{ m}$$\n\n4. El descenso del extremo superior es la diferencia entre ambas alturas:\n\n$$24 - 20 = 4\\text{ m}$$",
+  "hint": "Aplica el teorema de Pitágoras dos veces: primero para saber qué tan lejos estaba la base inicialmente y luego para calcular la nueva altura.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "20"
+    ]
+  }
+}

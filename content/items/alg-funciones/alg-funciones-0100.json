@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Considera la función cuadrática $f(x) = x^2 - 4x + 1$ definida en el intervalo cerrado $[-1, 3]$. ¿Cuál es la suma del valor máximo y el valor mínimo que toma $f(x)$ en dicho intervalo?",
+  "options": [
+    "$-5$",
+    "$3$",
+    "$4$",
+    "$9$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto. Surge de asumir que el máximo ocurre en el extremo derecho $x = 3$ ($f(3) = -2$) y sumarlo con el mínimo del vértice ($f(2) = -3$).",
+    "Correcto. El mínimo está en el vértice $x = 2 \\in [-1, 3]$ con $f(2) = -3$, y el máximo está en el extremo $x = -1$ con $f(-1) = 6$; su suma es $6 + (-3) = 3$.",
+    "Incorrecto. Surge de evaluar únicamente los extremos del intervalo ($f(-1) = 6$ y $f(3) = -2$) y sumarlos ($6 - 2 = 4$), olvidando verificar el vértice.",
+    "Incorrecto. Corresponde a la diferencia $6 - (-3) = 9$ entre el valor máximo y el mínimo, en lugar de su suma."
+  ],
+  "solution": "Como el coeficiente de $x^2$ es positivo ($a = 1$), la parábola abre hacia arriba y su mínimo global está en el vértice:\n\n$$x_v = -\\frac{-4}{2(1)} = 2$$\n\nDado que $2$ pertenece al intervalo $[-1, 3]$, el valor mínimo de $f(x)$ en el intervalo es:\n\n$$f(2) = 2^2 - 4(2) + 1 = 4 - 8 + 1 = -3$$\n\nEl valor máximo en un intervalo cerrado se alcanza en alguno de los extremos, por lo que evaluamos ambos:\n\n$$f(-1) = (-1)^2 - 4(-1) + 1 = 1 + 4 + 1 = 6$$\n\n$$f(3) = 3^2 - 4(3) + 1 = 9 - 12 + 1 = -2$$\n\nEl valor máximo es $6$ y el mínimo es $-3$. Por lo tanto, su suma es:\n\n$$6 + (-3) = 3$$",
+  "hint": "Para hallar el máximo y el mínimo de una función cuadrática en un intervalo cerrado, compara los valores en los extremos del intervalo y en el vértice (si este queda dentro).",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-5",
+      "3",
+      "4",
+      "9"
+    ]
+  }
+}

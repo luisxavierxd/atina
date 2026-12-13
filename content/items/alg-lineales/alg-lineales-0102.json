@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el mayor número entero $x$ que satisface la inecuación $x + 6 < 14$?",
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$19$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al restar $6$ en ambos lados se obtiene $x < 8$, y el mayor entero estrictamente menor que $8$ es $7$.",
+    "Incorrecta. Incluye el extremo $8$ como si la desigualdad fuera $\\le$ en lugar de $<$; con $x = 8$ resulta $14 < 14$, lo cual es falso.",
+    "Incorrecta. Se obtiene al buscar un entero mayor que $8$ en lugar de menor, invirtiendo el sentido de la desigualdad.",
+    "Incorrecta. Resulta de sumar $6$ en lugar de restarlo ($x < 20$) y elegir el mayor entero menor que $20$."
+  ],
+  "solution": "Restamos $6$ en ambos lados de la inecuación:\n\n$$x + 6 - 6 < 14 - 6$$\n$$x < 8$$\n\nComo la desigualdad es estricta ($<$), el valor $8$ no está incluido. Por lo tanto, el mayor número entero que satisface la inecuación es $7$.\n\nVerificación: $7 + 6 = 13 < 14$.",
+  "hint": "Despeja $x$ restando $6$ y recuerda que el símbolo $<$ no incluye el valor del extremo.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "19"
+    ]
+  }
+}

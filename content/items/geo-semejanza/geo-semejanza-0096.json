@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un taller de herrería en San Luis Potosí fabrica dos placas triangulares semejantes. La base de la placa pequeña mide $8\\text{ cm}$ y su área es de $20\\text{ cm}^2$. Si la base correspondiente de la placa grande mide $12\\text{ cm}$, ¿cuál es el área de la placa grande?",
+  "options": [
+    "$24\\text{ cm}^2$",
+    "$30\\text{ cm}^2$",
+    "$45\\text{ cm}^2$",
+    "$60\\text{ cm}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se sumó la diferencia entre las bases ($12 - 8 = 4$) al área original ($20 + 4 = 24\\text{ cm}^2$) en vez de usar la razón de semejanza.",
+    "Incorrecta. Se multiplicó el área por la razón lineal $k = \\frac{3}{2}$ ($20 \\cdot \\frac{3}{2} = 30\\text{ cm}^2$), olvidando que las áreas cambian según $k^2$.",
+    "Correcta. La razón de semejanza es $k = \\frac{12}{8} = \\frac{3}{2}$, por lo que el área se multiplica por $k^2 = \\frac{9}{4}$: $20 \\cdot \\frac{9}{4} = 45\\text{ cm}^2$.",
+    "Incorrecta. Se confundió elevar al cuadrado con multiplicar por $2$, usando $2k = 3$ y calculando $20 \\cdot 3 = 60\\text{ cm}^2$."
+  ],
+  "solution": "Primero determinamos la razón de semejanza $k$ entre la placa grande y la placa pequeña usando sus bases correspondientes:\n$$k = \\frac{12}{8} = \\frac{3}{2}$$\n\nEn figuras semejantes, la razón de sus áreas es igual al cuadrado de la razón de semejanza ($k^2$):\n$$k^2 = \\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}$$\n\nPor lo tanto, el área de la placa grande es:\n$$A = 20 \\cdot \\frac{9}{4} = 5 \\cdot 9 = 45\\text{ cm}^2$$",
+  "hint": "Recuerda que cuando las longitudes de una figura se multiplican por un factor $k$, su área se multiplica por $k^2$.",
+  "check": {
+    "answer": "45",
+    "options": [
+      "24",
+      "30",
+      "45",
+      "60"
+    ]
+  }
+}

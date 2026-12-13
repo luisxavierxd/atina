@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "La gráfica de la función lineal $f(x) = -\\frac{3}{4}x + b$, con $b > 0$, forma con los ejes coordenados un triángulo cuya área es de $24$ unidades cuadradas. ¿Cuál es el valor de $b$?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$18$",
+    "$36$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto. Los cortes con los ejes son $(0, b)$ y $\\left(\\frac{4}{3}b, 0\\right)$, por lo que el área es $\\frac{1}{2}\\left(\\frac{4}{3}b\\right)b = \\frac{2}{3}b^2 = 24$, de donde $b^2 = 36$ y $b = 6$.",
+    "Incorrecto. Corresponde a la intersección con el eje $x$ ($\\frac{4}{3}(6) = 8$), o bien al error de invertir la fracción al despejar el corte con el eje $x$ ($x = \\frac{3}{4}b$, que lleva a $\\frac{3}{8}b^2 = 24 \\implies b = 8$).",
+    "Incorrecto. Surge de llegar correctamente a $b^2 = 36$, pero dividir entre $2$ en lugar de extraer la raíz cuadrada.",
+    "Incorrecto. Surge de olvidar extraer la raíz cuadrada al despejar $b^2 = 36$, o de plantear erróneamente $\\frac{2}{3}b = 24$."
+  ],
+  "solution": "Hallamos las intersecciones de la recta con los ejes coordenados en términos de $b$:\n\n- Con el eje $y$ ($x = 0$): $y = b$, punto $(0, b)$.\n- Con el eje $x$ ($y = 0$): $-\\frac{3}{4}x + b = 0 \\implies \\frac{3}{4}x = b \\implies x = \\frac{4}{3}b$, punto $\\left(\\frac{4}{3}b, 0\\right)$.\n\nComo $b > 0$, los catetos del triángulo rectángulo miden $b$ y $\\frac{4}{3}b$. Su área es $24$:\n\n$$\\frac{1}{2} \\cdot b \\cdot \\frac{4}{3}b = 24$$\n\n$$\\frac{2}{3}b^2 = 24 \\implies b^2 = 24 \\cdot \\frac{3}{2} = 36$$\n\nDado que $b > 0$, concluimos que $b = 6$.",
+  "hint": "Expresa en función de $b$ los cortes de la recta con ambos ejes; esas longitudes son la base y la altura del triángulo rectángulo.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "8",
+      "18",
+      "36"
+    ]
+  }
+}

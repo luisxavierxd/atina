@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un ventanal rectangular en una hacienda de Guanajuato está dividido por marcos rectos en una cuadrícula de $3$ filas por $4$ columnas de vidrios rectangulares iguales. ¿Cuántos rectángulos de cualquier tamaño (formados por uno o más vidrios completos) se pueden identificar usando los marcos del ventanal?",
+  "options": [
+    "$12$",
+    "$16$",
+    "$18$",
+    "$60$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Este valor es $3 \\times 4 = 12$, que cuenta únicamente los vidrios individuales e ignora los rectángulos formados al unir dos o más vidrios.",
+    "Este resultado proviene de sumar $\\binom{4}{2} + \\binom{5}{2} = 6 + 10 = 16$ en lugar de multiplicar las elecciones de líneas horizontales y verticales.",
+    "Este valor corresponde a $\\binom{3}{2} \\times \\binom{4}{2} = 3 \\times 6 = 18$, error que ocurre al usar el número de filas y columnas en vez de las $4$ líneas horizontales y $5$ verticales que los delimitan.",
+    "Correcta. La cuadrícula está formada por $4$ líneas horizontales y $5$ líneas verticales; como cada rectángulo queda definido de manera única al elegir $2$ líneas de cada tipo, hay $\\binom{4}{2} \\times \\binom{5}{2} = 6 \\times 10 = 60$ rectángulos."
+  ],
+  "solution": "Una cuadrícula de $3$ filas por $4$ columnas está delimitada por:\n- $3 + 1 = 4$ líneas horizontales.\n- $4 + 1 = 5$ líneas verticales.\n\nCualquier rectángulo formado por los marcos queda determinado de manera única al elegir sus dos bordes horizontales y sus dos bordes verticales:\n\n1. Maneras de elegir $2$ líneas horizontales de $4$:\n$$\\binom{4}{2} = \\frac{4 \\times 3}{2} = 6$$\n2. Maneras de elegir $2$ líneas verticales de $5$:\n$$\\binom{5}{2} = \\frac{5 \\times 4}{2} = 10$$\n\nPor el principio multiplicativo:\n$$6 \\times 10 = 60$$\n\nSe pueden identificar **$60$** rectángulos en total.",
+  "hint": "Todo rectángulo queda completamente definido por $2$ líneas horizontales y $2$ líneas verticales de la cuadrícula; cuenta primero cuántas líneas de cada tipo hay.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "12",
+      "16",
+      "18",
+      "60"
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0072",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "passageId": "lectura-0072",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "En el primer párrafo, la palabra «mansos» (línea 4) se refiere a cielos que resultan",
+      "options": [
+        "oscuros y cargados de tormenta.",
+        "discretos y sin estridencia visual.",
+        "trazados con pinceladas descuidadas.",
+        "idénticos en todos los retratos del taller."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: un cielo tormentoso llamaría demasiado la atención y contradiría la regla de no competir con el cliente.",
+        "Correcta: en el contexto, los cielos deben ser apacibles y sobrios para no restar protagonismo al retratado ni desviar la mirada.",
+        "Incorrecta: el adjetivo no alude a falta de esmero; el mismo párrafo indica que Mateo dominaba técnicas precisas como la imprimación y la veladura.",
+        "Incorrecta: aunque Mateo sigue convenciones del taller, la palabra describe la suavidad visual del cielo, no su repetición exacta."
+      ],
+      "solution": "El texto señala que esos cielos no debían competir con la dignidad del cliente y que el fondo debía evitar destellos inoportunos; por ello, «mansos» equivale a discretos y visualmente suaves.",
+      "hint": "Lee la cláusula que sigue inmediatamente a la palabra en el primer párrafo para ver qué requisito debían cumplir esos cielos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "En el segundo párrafo, ¿qué efecto busca el narrador al decir que una ventana entreabierta «le prestaba aire» (línea 15) a un magistrado rígido?",
+      "options": [
+        "Sugerir que el taller carecía de buena ventilación durante las sesiones.",
+        "Criticar la falta de naturalidad con que don Ignacio pintaba los rostros.",
+        "Mostrar que el entorno pintado suaviza y transforma la impresión que produce el personaje.",
+        "Indicar que los magistrados preferían retratos al aire libre y no en interiores."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: toma la expresión en sentido literal y fuera del lienzo, cuando en realidad se refiere al paisaje pintado dentro del cuadro.",
+        "Incorrecta: el párrafo no descalifica la destreza del maestro en los rostros, sino que subraya la influencia estética del fondo.",
+        "Correcta: mediante esa metáfora, el narrador ilustra cómo el fondo abierto aligera la rigidez del magistrado y modifica la percepción del retratado.",
+        "Incorrecta: el ejemplo describe una decisión silenciosa de Mateo al componer el fondo, no una exigencia de los magistrados."
+      ],
+      "solution": "Al contraponer el muro en penumbra y la ventana hacia la sierra, el narrador usa la expresión metafórica para demostrar que el fondo cambia el carácter que percibimos en la persona retratada.",
+      "hint": "Observa el ejemplo que precede a esa frase en el segundo párrafo y relaciónalo con la reflexión final del mismo párrafo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "A partir del pedido que doña Remedios le hace a Mateo, se puede inferir que ella",
+      "options": [
+        "desaprueba que su hijo haya gastado dinero en un retrato formal.",
+        "desea que la pintura conserve un vínculo genuino con su vida cotidiana.",
+        "confía más en la habilidad técnica de Mateo que en la de don Ignacio.",
+        "pretende ocultar a los clientes del abogado su origen en Santa Clara."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Incorrecta: el relato no menciona ningún reproche por el costo del cuadro ni un rechazo al gesto de su hijo en sí, solo a un fondo ajeno a su experiencia.",
+        "Correcta: rechaza las cortinas y el librero porque nunca llevó una vida encerrada y pide el patio y el camino donde transcurrían sus tardes.",
+        "Incorrecta: doña Remedios se dirige a Mateo porque él pinta los fondos, no porque dude de la capacidad de don Ignacio para el rostro.",
+        "Incorrecta: contradice el texto, ya que precisamente pide incorporar elementos rurales de su patio y del cerro."
+      ],
+      "solution": "Doña Remedios descarta el repertorio de sala elegante y pide que se pinten la cerca de su patio y el camino hacia el cerro, lo que muestra su deseo de verse representada en un entorno fiel a su vida diaria.",
+      "hint": "Revisa en el cuarto párrafo por qué rechaza el terciopelo y el librero, y qué lugares elige en su reemplazo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 22–24: «Doña Remedios se sentó en el banquillo con las manos quietas sobre el regazo y soportó sin queja las largas mediciones de don Ignacio.»",
+        "Líneas 24–26: «Solo cuando el maestro salió a recibir a un proveedor, la anciana giró hacia la mesa donde Mateo molía tierras verdes»",
+        "Líneas 28–30: ««Mi hijo quiere verme como señora de sala», murmuró, «pero yo casi nunca estuve quieta entre cuatro paredes».»",
+        "Líneas 33–34: «Cuando don Ignacio volvió, Mateo guardó silencio sobre el acuerdo; esa noche trabajó hasta tarde con pinceles finos»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Incorrecta: este fragmento solo muestra la paciencia de doña Remedios durante la sesión, sin explicar el motivo de su petición.",
+        "Incorrecta: únicamente describe el momento oportuno en que ella se dirigió a Mateo, no sus razones personales.",
+        "Correcta: en estas palabras contrasta la imagen convencional deseada por su hijo con su verdadera forma de vivir, justificando el pedido de un paisaje ligado a su cotidianidad.",
+        "Incorrecta: se centra en la discreción y el empeño de Mateo al cumplir el encargo, no en la motivación de doña Remedios."
+      ],
+      "solution": "La cita expresa directamente el contraste entre la figura de salón que busca el abogado y la vida activa fuera de interiores que caracteriza a doña Remedios.",
+      "hint": "Busca las palabras exactas con las que doña Remedios explica por qué rechaza el fondo habitual del taller.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "En el desenlace, ¿qué comprende Mateo al concluir que su oficio nunca había sido «servir en la sombra» (línea 41)?",
+      "options": [
+        "Que lo considerado accesorio en una obra puede resguardar la dimensión más profunda de quien es retratado.",
+        "Que debe abandonar el taller de don Ignacio para dedicarse en exclusiva a pintar paisajes rurales.",
+        "Que los clientes aprecian más el parecido del semblante cuando el fondo se pinta con tonos oscuros.",
+        "Que el verdadero mérito del pintor consiste en obedecer los deseos de los familiares que pagan el cuadro."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el cierre invierte la jerarquía del taller y afirma que el fondo alberga la memoria viva de quien posa, más allá del mero rostro.",
+        "Incorrecta: el relato no plantea que Mateo decida dejar el taller ni renunciar al retrato; su descubrimiento resignifica el papel del fondo dentro de este género.",
+        "Incorrecta: el abogado celebra el semblante sin atender al fondo, y en ese lienzo el horizonte es de polvo tibio y ocre, no de tonos oscuros.",
+        "Incorrecta: contradice la acción de Mateo, quien escucha en secreto a la retratada en vez de apegarse a la expectativa formal de su hijo."
+      ],
+      "solution": "Al ver la emoción de doña Remedios frente a la cerca pintada, Mateo descubre que el fondo no es un adorno subordinado, sino el espacio donde se preserva la memoria y la identidad de la persona.",
+      "hint": "Fíjate en la oración que cierra el relato y contrástala con la idea que don Ignacio defendía en el primer párrafo."
+    }
+  ]
+}

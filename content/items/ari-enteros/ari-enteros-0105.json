@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un montacargas en una mina de Zacatecas se encuentra a $140\\text{ m}$ bajo el nivel del suelo (posición $-140$). Primero sube a razón de $12\\text{ m}$ por minuto durante $5$ minutos y después desciende $25\\text{ m}$. ¿Cuál es la posición final del montacargas respecto al nivel del suelo, expresada en metros?",
+  "options": [
+    "$-153$",
+    "$-105$",
+    "$-55$",
+    "$105$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resulta de olvidar multiplicar los $12\\text{ m}$ por los $5$ minutos y calcular $-140 + 12 - 25 = -153$.",
+    "Correcta: el ascenso es de $12 \\times 5 = 60\\text{ m}$, por lo que la posición final es $-140 + 60 - 25 = -105$.",
+    "Incorrecta: proviene de sumar el descenso final en lugar de restarlo ($-140 + 60 + 25 = -55$).",
+    "Incorrecta: tiene la distancia correcta respecto al suelo, pero omite el signo negativo que indica que sigue debajo de la superficie."
+  ],
+  "solution": "Representamos los ascensos con signo positivo y los descensos con signo negativo:\n\n1. Posición inicial: $-140$\n2. Distancia que sube en $5$ minutos:\n$$12 \\times 5 = 60$$\n3. Posición tras subir:\n$$-140 + 60 = -80$$\n4. Posición tras descender $25\\text{ m}$:\n$$-80 - 25 = -105$$\n\nLa posición final del montacargas es $-105$.",
+  "hint": "Calcula primero cuántos metros sube en total durante los $5$ minutos; recuerda que subir suma y descender resta.",
+  "check": {
+    "answer": "-105",
+    "options": [
+      "-153",
+      "-105",
+      "-55",
+      "105"
+    ]
+  }
+}

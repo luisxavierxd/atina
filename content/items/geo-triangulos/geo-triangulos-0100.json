@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un parque se diseña un jardín triangular $ABC$ cuyos lados $AB$ y $BC$ miden $10\\text{ m}$ y $6\\text{ m}$, respectivamente, y forman un ángulo interior $\\angle ABC = 120^\\circ$. ¿Cuánto mide el lado $AC$?",
+  "options": [
+    "$2\\sqrt{19}\\text{ m}$",
+    "$2\\sqrt{34}\\text{ m}$",
+    "$14\\text{ m}$",
+    "$5\\sqrt{10}\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resta $10 - 3 = 7\\text{ m}$ en lugar de sumar $10 + 3 = 13\\text{ m}$ (como si $\\angle ABC$ midiera $60^\\circ$ en vez de $120^\\circ$), obteniendo $\\sqrt{7^2 + (3\\sqrt{3})^2} = \\sqrt{76} = 2\\sqrt{19}\\text{ m}$.",
+    "Incorrecta. Aplica directamente el teorema de Pitágoras a $10$ y $6$ como si el ángulo $\\angle ABC$ fuera recto: $\\sqrt{10^2 + 6^2} = \\sqrt{136} = 2\\sqrt{34}\\text{ m}$.",
+    "Correcta. Al prolongar $AB$ más allá de $B$ y trazar la altura $CH$, se forma un triángulo $30^\\circ$-$60^\\circ$-$90^\\circ$ con $BH = 3\\text{ m}$ y $CH = 3\\sqrt{3}\\text{ m}$. Luego, en $\\triangle AHC$, $AH = 13\\text{ m}$ y $AC = \\sqrt{13^2 + (3\\sqrt{3})^2} = \\sqrt{196} = 14\\text{ m}$.",
+    "Incorrecta. Eleva erróneamente $(3\\sqrt{3})^2$ como $9 \\times 9 = 81$ en lugar de $27$, obteniendo $\\sqrt{169 + 81} = \\sqrt{250} = 5\\sqrt{10}\\text{ m}$."
+  ],
+  "solution": "1. Prolongamos el lado $AB$ más allá del vértice $B$ y trazamos desde $C$ la altura $CH$ perpendicular a esa prolongación.\n\n2. El ángulo suplementario exterior en $B$ mide:\n\n$$\\angle CBH = 180^\\circ - 120^\\circ = 60^\\circ$$\n\n3. El triángulo rectángulo $\\triangle CHB$ es un triángulo notable $30^\\circ$-$60^\\circ$-$90^\\circ$ con hipotenusa $BC = 6\\text{ m}$, por lo que:\n\n$$BH = \\frac{6}{2} = 3\\text{ m}, \\qquad CH = 3\\sqrt{3}\\text{ m}$$\n\n4. Ahora consideramos el triángulo rectángulo $\\triangle AHC$, cuyo cateto horizontal mide:\n\n$$AH = AB + BH = 10 + 3 = 13\\text{ m}$$\n\n5. Aplicando el teorema de Pitágoras en $\\triangle AHC$:\n\n$$AC^2 = AH^2 + CH^2 = 13^2 + (3\\sqrt{3})^2 = 169 + 27 = 196$$\n\n$$AC = \\sqrt{196} = 14\\text{ m}$$",
+  "hint": "Prolonga el lado $AB$ más allá de $B$ y traza la altura desde $C$ para formar un triángulo notable $30^\\circ$-$60^\\circ$-$90^\\circ$ exterior.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "2*sqrt(19)",
+      "2*sqrt(34)",
+      "14",
+      "5*sqrt(10)"
+    ]
+  }
+}

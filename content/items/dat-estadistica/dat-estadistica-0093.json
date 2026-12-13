@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un entrenador de basquetbol en Chihuahua anotó los puntos que encestó una jugadora en $7$ partidos: $8, 19, 6, 15, 11, 9, 16$. ¿Cuál es la mediana de los puntos encestados?",
+  "options": [
+    "$11$",
+    "$12$",
+    "$13$",
+    "$15$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: al ordenar los $7$ datos de menor a mayor ($6, 8, 9, 11, 15, 16, 19$), el dato ubicado exactamente en la posición central (cuarta posición) es $11$.",
+    "Incorrecto: $12$ corresponde a la media aritmética ($\\frac{84}{7} = 12$), no a la mediana.",
+    "Incorrecto: $13$ corresponde al rango de los datos ($19 - 6 = 13$), no a la mediana.",
+    "Incorrecto: $15$ es el cuarto dato de la lista original sin ordenar; para hallar la mediana primero se deben ordenar los datos."
+  ],
+  "solution": "Para calcular la **mediana**, primero ordenamos los $7$ datos de menor a mayor:\n\n$$6, \\; 8, \\; 9, \\; \\mathbf{11}, \\; 15, \\; 16, \\; 19$$\n\nComo hay $7$ datos (un número impar), la mediana es el valor que ocupa la posición $\\frac{7+1}{2} = 4$.\n\nEl cuarto dato ordenado es $11$.",
+  "hint": "Antes de buscar el número del centro, ordena las siete cantidades de menor a mayor.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "15"
+    ]
+  }
+}

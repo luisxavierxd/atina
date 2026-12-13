@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0096",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un carpintero en Oaxaca fabrica una escuadra de madera con forma de triángulo rectángulo. Uno de los catetos mide $7\\text{ cm}$ más que el otro y la hipotenusa mide $13\\text{ cm}$. ¿Cuánto mide el cateto más largo, en centímetros?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$10$",
+    "$12$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a la medida del cateto más corto ($12 - 7 = 5\\text{ cm}$) en lugar del cateto más largo.",
+    "Incorrecta: proviene de restar directamente $13 - 7 = 6$ sin aplicar el teorema de Pitágoras.",
+    "Incorrecta: surge de plantear erróneamente que la suma de los catetos es igual a la hipotenusa: $x + (x - 7) = 13$, lo que da $x = 10$.",
+    "Correcta: si el cateto mayor mide $x$, entonces $x^2 + (x - 7)^2 = 13^2$, que se simplifica a $x^2 - 7x - 60 = 0$ y da $x = 12$."
+  ],
+  "solution": "Sea $x$ la medida, en centímetros, del cateto más largo ($x > 7$). Entonces el cateto más corto mide $x - 7$. Aplicando el teorema de Pitágoras:\n\n$$x^2 + (x - 7)^2 = 13^2$$\n$$x^2 + x^2 - 14x + 49 = 169$$\n$$2x^2 - 14x - 120 = 0$$\n\nDividimos toda la ecuación entre $2$:\n\n$$x^2 - 7x - 60 = 0$$\n\nFactorizamos:\n\n$$(x - 12)(x + 5) = 0$$\n\nLas soluciones son $x = 12$ y $x = -5$. Como la longitud debe ser positiva, el cateto más largo mide $12\\text{ cm}$.",
+  "hint": "Representa los dos catetos con una misma variable y relaciónalos con la hipotenusa mediante el teorema de Pitágoras.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "5",
+      "6",
+      "10",
+      "12"
+    ]
+  }
+}

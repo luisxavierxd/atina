@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un festival de cine en Guadalajara se exhibirán $8$ cortometrajes distintos. Si Valeria solo tiene tiempo para ver exactamente $3$ de ellos y no le importa el orden en que los vea, ¿cuántas selecciones diferentes puede hacer?",
+  "options": [
+    "$24$",
+    "$56$",
+    "$168$",
+    "$336$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este valor se obtiene al multiplicar directamente $8 \\times 3 = 24$, confundiendo el conteo de grupos con un producto simple.",
+    "Correcta. Como el orden no importa, se calcula la combinación $\\binom{8}{3} = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$.",
+    "Este resultado aparece al calcular $\\frac{8 \\times 7 \\times 6}{2} = 168$, dividiendo entre $2$ en lugar de dividir entre $3! = 6$.",
+    "Este valor es $8 \\times 7 \\times 6 = 336$, que cuenta permutaciones considerando distinto el orden en que se ven los mismos $3$ cortometrajes."
+  ],
+  "solution": "Como solo interesa qué $3$ cortometrajes elige Valeria y no el orden en que los ve, se trata de combinaciones de $8$ elementos tomados de $3$ en $3$:\n\n$$\\binom{8}{3} = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = \\frac{8 \\times 7 \\times 6}{6} = 8 \\times 7 = 56$$\n\nValeria puede hacer **$56$** selecciones diferentes.",
+  "hint": "Si cuentas $8 \\times 7 \\times 6$, cada trío de cortometrajes aparece repetido en todos sus posibles órdenes; divide entre el número de maneras de ordenar $3$ elementos.",
+  "check": {
+    "answer": "56",
+    "options": [
+      "24",
+      "56",
+      "168",
+      "336"
+    ]
+  }
+}

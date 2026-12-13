@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Cinco productores de una feria agrícola en Irapuato vendieron cada uno una cantidad entera y positiva de cajas de fresas. La media de las cinco cantidades fue de $14$ cajas, la mediana fue de $12$ cajas y la moda única fue de $12$ cajas. ¿Cuál es la mayor cantidad de cajas que pudo haber vendido uno de los productores?",
+  "options": [
+    "$33$",
+    "$43$",
+    "$44$",
+    "$45$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecto: $33$ se obtiene al repetir el $12$ tres veces ($1, 12, 12, 12, 33$), pero basta con que el $12$ aparezca dos veces en las posiciones tercera y cuarta para liberar más suma hacia el dato mayor.",
+    "Correcto: la suma total es $5 \\times 14 = 70$; para maximizar el quinto dato debemos minimizar los primeros cuatro cumpliendo mediana $12$, moda única $12$ y enteros positivos, lo cual se logra con $1, 2, 12, 12$, dejando $70 - 27 = 43$.",
+    "Incorrecto: $44$ proviene de usar $1, 1, 12, 12, 44$, pero en ese conjunto el $1$ y el $12$ se repiten dos veces cada uno, violando que $12$ sea la moda única.",
+    "Incorrecto: $45$ proviene de usar $0, 1, 12, 12, 45$, lo cual incumple la condición de que todas las cantidades sean enteras positivas."
+  ],
+  "solution": "Sean $x_1 \\le x_2 \\le x_3 \\le x_4 \\le x_5$ las cinco cantidades ordenadas de cajas vendidas (enteros positivos, es decir, $x_1 \\ge 1$).\n\n1. Como la media es $14$, la suma total es:\n$$x_1 + x_2 + x_3 + x_4 + x_5 = 5 \\times 14 = 70$$\n\n2. Como la mediana es $12$, el dato central es $x_3 = 12$.\n\n3. Para maximizar $x_5$, debemos hacer que $x_1 + x_2 + x_3 + x_4$ sea lo más pequeño posible:\n- Como $x_4 \\ge x_3 = 12$, el valor mínimo posible para $x_4$ es $12$. Al elegir $x_4 = 12$, el valor $12$ ya aparece dos veces.\n- Ahora debemos minimizar $x_1 + x_2$ con enteros positivos tales que $12$ siga siendo la **moda única**. No podemos elegir $x_1 = 1$ y $x_2 = 1$, porque entonces el $1$ también aparecería dos veces y habría dos modas.\n- La suma mínima válida es $x_1 = 1$ y $x_2 = 2$.\n\n4. Así, los primeros cuatro datos son $1, 2, 12, 12$ (suma $27$), y el mayor valor posible para $x_5$ es:\n$$x_5 = 70 - (1 + 2 + 12 + 12) = 70 - 27 = 43$$\n\nComprobación: el conjunto $\\{1, 2, 12, 12, 43\\}$ tiene enteros positivos, media $\\frac{70}{5} = 14$, mediana $12$ y moda única $12$.",
+  "hint": "Halla primero la suma total de las cinco cantidades; luego busca los cuatro valores más pequeños posibles que mantengan mediana $12$, enteros positivos y a $12$ como única moda.",
+  "check": {
+    "answer": "43",
+    "options": [
+      "33",
+      "43",
+      "44",
+      "45"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una rifa comunitaria en Morelia se colocan en una urna boletos numerados consecutivamente del $11$ al $30$. Si se extrae un boleto al azar, ¿cuál es la probabilidad de que su número sea múltiplo de $3$?",
+  "options": [
+    "$\\frac{3}{10}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{7}{20}$",
+    "$\\frac{7}{19}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: omite uno de los extremos (como el $30$ o el $12$) y cuenta solo $6$ múltiplos de $3$, obteniendo $\\frac{6}{20} = \\frac{3}{10}$.",
+    "Incorrecta: supone que exactamente una tercera parte de los boletos es múltiplo de $3$, sin contarlos en el intervalo dado.",
+    "Correcta: del $11$ al $30$ hay $20$ boletos y $7$ múltiplos de $3$ ($12, 15, 18, 21, 24, 27, 30$), por lo que la probabilidad es $\\frac{7}{20}$.",
+    "Incorrecta: calcula el total de boletos como $30 - 11 = 19$ en lugar de incluir ambos extremos ($30 - 11 + 1 = 20$)."
+  ],
+  "solution": "1. Contamos el total de boletos del $11$ al $30$ (incluyendo ambos extremos):\n$$30 - 11 + 1 = 20$$\n2. Listamos los múltiplos de $3$ en ese rango:\n$$12,\\ 15,\\ 18,\\ 21,\\ 24,\\ 27,\\ 30$$\nHay $7$ múltiplos de $3$.\n3. Dividimos los casos favorables entre el total:\n$$P(\\text{múltiplo de } 3) = \\frac{7}{20}$$",
+  "hint": "Asegúrate de incluir tanto el $11$ como el $30$ al contar el total de boletos, y enumera con cuidado los múltiplos de $3$ en ese rango.",
+  "check": {
+    "answer": "Rational(7,20)",
+    "options": [
+      "Rational(3,10)",
+      "Rational(1,3)",
+      "Rational(7,20)",
+      "Rational(7,19)"
+    ]
+  }
+}

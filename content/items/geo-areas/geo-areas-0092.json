@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una pieza de vitral tiene forma de triángulo rectángulo cuyos catetos miden $7\\text{ cm}$ y $8\\text{ cm}$. ¿Cuál es el área de la pieza, en $\\text{cm}^2$?",
+  "options": [
+    "$15$",
+    "$28$",
+    "$30$",
+    "$56$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error al sumar las medidas de los catetos ($7 + 8 = 15$) en lugar de calcular el área.",
+    "Correcta. En un triángulo rectángulo los catetos funcionan como base y altura, así que $A = \\frac{7 \\times 8}{2} = 28\\text{ cm}^2$.",
+    "Error al calcular $2(7 + 8) = 30$, aplicando la fórmula del perímetro de un rectángulo.",
+    "Error al multiplicar los catetos ($7 \\times 8 = 56$) y olvidar dividir entre $2$ en la fórmula del área del triángulo."
+  ],
+  "solution": "En un triángulo rectángulo, los dos catetos son perpendiculares entre sí, por lo que uno sirve como base y el otro como altura. Aplicamos la fórmula del área del triángulo:\n\n$$A = \\frac{b \\cdot h}{2} = \\frac{7 \\times 8}{2} = \\frac{56}{2} = 28\\text{ cm}^2$$\n\nEl área de la pieza de vitral es $28\\text{ cm}^2$.",
+  "hint": "En un triángulo rectángulo, los catetos son la base y la altura; no olvides dividir el producto entre $2$.",
+  "check": {
+    "answer": "28",
+    "options": [
+      "15",
+      "28",
+      "30",
+      "56"
+    ]
+  }
+}

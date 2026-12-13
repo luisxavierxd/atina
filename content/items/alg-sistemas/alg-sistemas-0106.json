@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Considera el siguiente sistema de ecuaciones:\n\n$3x + y = 7$\n\n$x - 2y = 7$\n\n¿Cuál es el valor de $y$?",
+  "options": [
+    "$-2$",
+    "$0$",
+    "$2$",
+    "$3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al multiplicar la segunda ecuación por $3$ ($3x - 6y = 21$) y restarla de la primera se obtiene $7y = -14$, por lo que $y = -2$.",
+    "Proviene de multiplicar $x - 2y = 7$ por $3$ olvidando multiplicar el lado derecho ($3x - 6y = 7$), lo que al restar produce $7y = 0$.",
+    "Resulta de un error de signo al despejar $y$ en $9 + y = 7$, calculando $9 - 7$ en lugar de $7 - 9$.",
+    "Corresponde al valor de $x$, no al de $y$."
+  ],
+  "solution": "Multiplicamos la segunda ecuación por $3$ para igualar el coeficiente de $x$:\n\n$3x - 6y = 21$\n\nRestamos esta nueva ecuación de la primera ($3x + y = 7$):\n\n$(3x + y) - (3x - 6y) = 7 - 21$\n\n$y + 6y = -14$\n\n$7y = -14$\n\n$y = \\frac{-14}{7} = -2$\n\nComprobación: con $y = -2$, $3x - 2 = 7 \\Rightarrow x = 3$, y $3 - 2(-2) = 3 + 4 = 7$.",
+  "hint": "Multiplica toda la segunda ecuación por $3$ para igualar los coeficientes de $x$ y luego resta las ecuaciones, cuidando el signo de $-(-6y)$.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-2",
+      "0",
+      "2",
+      "3"
+    ]
+  }
+}

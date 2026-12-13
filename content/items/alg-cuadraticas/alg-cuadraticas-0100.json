@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Las dos soluciones reales y positivas de la ecuación $2x^2 - 20x + k = 0$ corresponden a las longitudes, en centímetros, de los catetos de un triángulo rectángulo cuya hipotenusa mide $8\\text{ cm}$. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$18$",
+    "$36$",
+    "$50$",
+    "$72$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al usar $rs = k$ en lugar de $rs = \\frac{k}{2}$ para el producto de las raíces, obteniendo $2k = 36$ y $k = 18$.",
+    "Correcta: si las soluciones son $r$ y $s$, entonces $r + s = 10$, $rs = \\frac{k}{2}$ y $r^2 + s^2 = 8^2 = 64$; usando $(r + s)^2 = r^2 + s^2 + 2rs$ resulta $100 = 64 + k$, de donde $k = 36$.",
+    "Incorrecta: surge al igualar el discriminante a cero ($(-20)^2 - 4(2)k = 0$), lo cual supone que ambos catetos miden $5\\text{ cm}$ e ignora el valor de la hipotenusa.",
+    "Incorrecta: resulta de omitir el factor $2$ en el doble producto del binomio al cuadrado y plantear $100 = 64 + \\frac{k}{2}$, lo que da $k = 72$."
+  ],
+  "solution": "Sean $r$ y $s$ las dos soluciones de $2x^2 - 20x + k = 0$. Dividiendo entre $2$, la ecuación equivalente es $x^2 - 10x + \\frac{k}{2} = 0$.\n\nPor las relaciones entre coeficientes y raíces (fórmulas de Vieta):\n- Suma de raíces: $r + s = 10$\n- Producto de raíces: $rs = \\frac{k}{2}$\n\nComo $r$ y $s$ son los catetos de un triángulo rectángulo con hipotenusa $8\\text{ cm}$, el teorema de Pitágoras indica que:\n\n$$r^2 + s^2 = 8^2 = 64$$\n\nElevamos al cuadrado la suma de las raíces:\n\n$$(r + s)^2 = r^2 + 2rs + s^2$$\n$$10^2 = 64 + 2\\left(\\frac{k}{2}\\right)$$\n$$100 = 64 + k$$\n$$k = 36$$\n\nVerificamos que con $k = 36$ la ecuación $x^2 - 10x + 18 = 0$ tiene discriminante $\\Delta = 100 - 72 = 28 > 0$, suma positiva y producto positivo, por lo que sus dos soluciones son reales y positivas. Así, $k = 36$.",
+  "hint": "Relaciona la suma y el producto de las soluciones con los coeficientes de la ecuación, y usa la identidad $(r + s)^2 = r^2 + 2rs + s^2$ junto con el teorema de Pitágoras.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "18",
+      "36",
+      "50",
+      "72"
+    ]
+  }
+}

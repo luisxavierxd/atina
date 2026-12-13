@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Para estimar la altura de una estatua vertical en una plaza de Guanajuato, Sofía coloca un pequeño espejo plano sobre el piso horizontal a $6\\text{ m}$ de la base de la estatua. Luego camina $2\\text{ m}$ más allá del espejo, manteniéndose alineada con la estatua y el espejo, hasta ver reflejada en él la parte más alta de la estatua. Si los ojos de Sofía están a $1.5\\text{ m}$ del piso y las líneas de visión forman ángulos iguales con el espejo, ¿cuál es la altura de la estatua?",
+  "options": [
+    "$3\\text{ m}$",
+    "$4.5\\text{ m}$",
+    "$6\\text{ m}$",
+    "$8\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se calculó únicamente la razón de semejanza $\\frac{6}{2} = 3$ y se omitió multiplicarla por la altura de los ojos ($1.5\\text{ m}$).",
+    "Correcta. Los dos triángulos rectángulos son semejantes por el criterio AA, de modo que $\\frac{h}{1.5} = \\frac{6}{2} = 3$ y $h = 4.5\\text{ m}$.",
+    "Incorrecta. Se sumaron las distancias horizontales ($6 + 2 = 8\\text{ m}$) como si fueran triángulos encajados, obteniendo $1.5 \\cdot \\frac{8}{2} = 6\\text{ m}$.",
+    "Incorrecta. Se intercambiaron los catetos del triángulo de Sofía al plantear $\\frac{h}{2} = \\frac{6}{1.5}$, obteniendo $h = 8\\text{ m}$."
+  ],
+  "solution": "La estatua y la posición vertical de Sofía forman ángulos rectos con el piso horizontal. Además, las líneas de visión forman ángulos iguales con el espejo, por lo que los dos triángulos rectángulos que se forman son semejantes por el criterio AA.\n\nSea $h$ la altura de la estatua. Estableciendo la proporción entre lados correspondientes:\n$$\\frac{h}{1.5} = \\frac{6}{2}$$\n\nSimplificando:\n$$\\frac{h}{1.5} = 3 \\implies h = 3 \\cdot 1.5 = 4.5\\text{ m}$$",
+  "hint": "Observa que se forman dos triángulos rectángulos a ambos lados del espejo con un ángulo agudo igual; plantea la proporción entre sus alturas y sus distancias al espejo.",
+  "check": {
+    "answer": "Rational(9,2)",
+    "options": [
+      "3",
+      "Rational(9,2)",
+      "6",
+      "8"
+    ]
+  }
+}

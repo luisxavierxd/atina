@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una biblioteca escolar hay libros de cuentos repartidos en dos estantes, $A$ y $B$. Si se pasan $6$ libros del estante $A$ al estante $B$, ambos estantes quedan con la misma cantidad de libros. En cambio, si a partir de la distribución original se pasan $4$ libros del estante $B$ al estante $A$, el estante $A$ queda con el triple de libros que el estante $B$. ¿Cuántos libros de cuentos hay en total entre los dos estantes?",
+  "options": [
+    "$16$",
+    "$26$",
+    "$28$",
+    "$40$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Proviene de omitir el cambio en el otro estante en ambas transferencias ($a - 6 = b$ y $a + 4 = 3b$), lo cual da $b = 5$, $a = 11$ y un total de $16$.",
+    "Corresponde a la cantidad inicial de libros en el estante $A$, olvidando sumar los $14$ libros del estante $B$.",
+    "Resulta de omitir el ajuste en uno de los estantes en una de las dos condiciones (por ejemplo, plantear $a - 6 = b + 6$ junto con $a + 4 = 3b$, lo que da $b = 8$, $a = 20$ y suma $28$).",
+    "Correcta. De $a - 6 = b + 6$ y $a + 4 = 3(b - 4)$ se obtiene $b = 14$ y $a = 26$, por lo que en total hay $26 + 14 = 40$ libros."
+  ],
+  "solution": "Sean $a$ y $b$ las cantidades iniciales de libros en los estantes $A$ y $B$, respectivamente.\n\n1. Al pasar $6$ libros de $A$ a $B$, el estante $A$ pierde $6$ y el estante $B$ gana $6$:\n\n$a - 6 = b + 6 \\Rightarrow a = b + 12$\n\n2. Al pasar $4$ libros de $B$ a $A$ desde la distribución original, $A$ gana $4$ y $B$ pierde $4$:\n\n$a + 4 = 3(b - 4)$\n\n$a + 4 = 3b - 12$\n\nSustituimos $a = b + 12$ en la segunda ecuación:\n\n$(b + 12) + 4 = 3b - 12$\n\n$b + 16 = 3b - 12$\n\n$16 + 12 = 3b - b$\n\n$28 = 2b \\Rightarrow b = 14$\n\nEntonces $a = 14 + 12 = 26$, y el total de libros es:\n\n$a + b = 26 + 14 = 40$\n\nComprobación: $26 - 6 = 20 = 14 + 6$; además $26 + 4 = 30 = 3(14 - 4)$.",
+  "hint": "Recuerda que cada vez que se pasan libros de un estante a otro, uno disminuye y el otro aumenta en esa misma cantidad.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "16",
+      "26",
+      "28",
+      "40"
+    ]
+  }
+}

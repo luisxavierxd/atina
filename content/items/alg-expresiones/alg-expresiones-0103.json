@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál de las siguientes expresiones es la factorización de $16m^2 - 25n^2$?",
+  "options": [
+    "$(4m - 5n)(4m + 5n)$",
+    "$(4m - 5n)^2$",
+    "$(16m - 25n)(m + n)$",
+    "$(8m - 5n)(2m + 5n)$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La expresión es una diferencia de cuadrados de la forma $(4m)^2 - (5n)^2$, que se factoriza como $(4m - 5n)(4m + 5n)$.",
+    "Incorrecta. Confunde una diferencia de cuadrados con el cuadrado de una diferencia; al desarrollarla se obtiene $16m^2 - 40mn + 25n^2$.",
+    "Incorrecta. No extrae la raíz cuadrada de los coeficientes $16$ y $25$; su desarrollo produce $16m^2 - 9mn - 25n^2$.",
+    "Incorrecta. Descompone $16$ como $8 \\cdot 2$ en lugar de $4 \\cdot 4$, lo que impide que los términos cruzados se cancelen y genera $16m^2 + 30mn - 25n^2$."
+  ],
+  "solution": "Identificamos que ambos términos son cuadrados perfectos separados por una resta:\n\n$$16m^2 = (4m)^2 \\quad \\text{y} \\quad 25n^2 = (5n)^2$$\n\nAplicamos la fórmula de diferencia de cuadrados $A^2 - B^2 = (A - B)(A + B)$:\n\n$$16m^2 - 25n^2 = (4m - 5n)(4m + 5n)$$",
+  "hint": "Reconoce que ambos términos son cuadrados perfectos y recuerda la regla para factorizar una diferencia de cuadrados $A^2 - B^2$.",
+  "check": {
+    "answer": "(4*m - 5*n)*(4*m + 5*n)",
+    "options": [
+      "(4*m - 5*n)*(4*m + 5*n)",
+      "(4*m - 5*n)**2",
+      "(16*m - 25*n)*(m + n)",
+      "(8*m - 5*n)*(2*m + 5*n)"
+    ]
+  }
+}

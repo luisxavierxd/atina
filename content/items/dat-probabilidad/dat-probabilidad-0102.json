@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una clínica dental en San Luis Potosí se envían dos recordatorios independientes a cada paciente: un mensaje de texto y una llamada telefónica. La probabilidad de que un paciente lea el mensaje es $\\frac{2}{5}$ y la probabilidad de que conteste la llamada es $\\frac{1}{2}$. ¿Cuál es la probabilidad de que un paciente reciba al menos uno de los dos recordatorios?",
+  "options": [
+    "$\\frac{1}{5}$",
+    "$\\frac{3}{10}$",
+    "$\\frac{7}{10}$",
+    "$\\frac{9}{10}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: corresponde a la probabilidad de que reciba ambos recordatorios ($\\frac{2}{5} \\times \\frac{1}{2} = \\frac{1}{5}$).",
+    "Incorrecta: es la probabilidad de que no reciba ninguno ($\\frac{3}{5} \\times \\frac{1}{2} = \\frac{3}{10}$), faltando restarla de $1$.",
+    "Correcta: la probabilidad de no recibir ninguno es $\\frac{3}{5} \\times \\frac{1}{2} = \\frac{3}{10}$, así que la de recibir al menos uno es $1 - \\frac{3}{10} = \\frac{7}{10}$.",
+    "Incorrecta: suma las probabilidades ($\\frac{2}{5} + \\frac{1}{2} = \\frac{9}{10}$) sin restar la probabilidad de que reciba ambos."
+  ],
+  "solution": "1. Calculamos la probabilidad del evento complementario (no recibir ninguno de los dos recordatorios):\n$$P(\\text{no mensaje}) = 1 - \\frac{2}{5} = \\frac{3}{5}, \\qquad P(\\text{no llamada}) = 1 - \\frac{1}{2} = \\frac{1}{2}$$\n2. Como los eventos son independientes:\n$$P(\\text{ninguno}) = \\frac{3}{5} \\times \\frac{1}{2} = \\frac{3}{10}$$\n3. Restamos de $1$ para obtener la probabilidad de recibir al menos uno:\n$$P(\\text{al menos uno}) = 1 - \\frac{3}{10} = \\frac{7}{10}$$",
+  "hint": "Es más sencillo calcular primero la probabilidad de que no reciba ninguno de los dos recordatorios y luego tomar su complemento.",
+  "check": {
+    "answer": "Rational(7,10)",
+    "options": [
+      "Rational(1,5)",
+      "Rational(3,10)",
+      "Rational(7,10)",
+      "Rational(9,10)"
+    ]
+  }
+}

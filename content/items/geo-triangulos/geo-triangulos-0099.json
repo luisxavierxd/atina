@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una cartulina rectangular $ABCD$ mide $12\\text{ cm}$ de ancho ($AB = CD = 12\\text{ cm}$) y $16\\text{ cm}$ de largo ($BC = AD = 16\\text{ cm}$). Se dobla la cartulina en línea recta de modo que el vértice $C$ coincida exactamente con el vértice opuesto $A$, formando un doblez que corta al lado $AD$ en el punto $E$ y al lado $BC$ en el punto $F$. ¿Cuánto mide el segmento $AE$?",
+  "options": [
+    "$3.5\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$10\\text{ cm}$",
+    "$12.5\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Calcula correctamente el segmento restante $ED = 16 - 12.5 = 3.5\\text{ cm}$, pero lo confunde con $AE$.",
+    "Incorrecta. Supone erróneamente que el doblez pasa por el punto medio del lado $AD$ ($16 \\div 2 = 8\\text{ cm}$).",
+    "Incorrecta. Calcula la mitad de la diagonal $AC = \\sqrt{12^2 + 16^2} = 20\\text{ cm}$ y supone que $AE$ mide lo mismo ($10\\text{ cm}$).",
+    "Correcta. Al doblar $C$ sobre $A$, por simetría $EC = AE = x$ y $ED = 16 - x$. En el triángulo rectángulo $\\triangle EDC$, $(16 - x)^2 + 12^2 = x^2$, de donde $400 = 32x$ y $x = 12.5\\text{ cm}$."
+  ],
+  "solution": "Al doblar la cartulina de manera que $C$ coincida con $A$, el punto $E$ permanece fijo sobre el doblez, por lo que el segmento $EC$ se superpone exactamente sobre $EA$. Así:\n\n$$EC = AE$$\n\nSea $AE = x$. Como $AD = 16\\text{ cm}$, el segmento restante mide $ED = 16 - x$ y además $EC = x$.\n\nEn el triángulo rectángulo $\\triangle EDC$ (con ángulo recto en $D$), aplicamos el teorema de Pitágoras:\n\n$$ED^2 + CD^2 = EC^2$$\n\n$$(16 - x)^2 + 12^2 = x^2$$\n\n$$256 - 32x + x^2 + 144 = x^2$$\n\nCancelando $x^2$ en ambos lados:\n\n$$400 - 32x = 0 \\implies 32x = 400 \\implies x = \\frac{400}{32} = \\frac{25}{2} = 12.5\\text{ cm}$$\n\nPor lo tanto, el segmento $AE$ mide $12.5\\text{ cm}$.",
+  "hint": "Observa que al doblar el vértice $C$ hasta coincidir con $A$, los segmentos $AE$ y $EC$ tienen la misma longitud; usa eso en el triángulo rectángulo $\\triangle EDC$.",
+  "check": {
+    "answer": "Rational(25,2)",
+    "options": [
+      "Rational(7,2)",
+      "8",
+      "10",
+      "Rational(25,2)"
+    ]
+  }
+}

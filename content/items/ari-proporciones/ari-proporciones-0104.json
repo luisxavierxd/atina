@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un escritorio de madera cuesta $2\\,500$ pesos antes de impuestos. Si al precio se le agrega el $16\\%$ de IVA, ¿cuál es el precio final del escritorio?",
+  "options": [
+    "$400$ pesos",
+    "$2\\,100$ pesos",
+    "$2\\,516$ pesos",
+    "$2\\,900$ pesos"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde únicamente al monto del IVA ($2\\,500 \\times 0.16 = 400$), olvidando sumarlo al precio base.",
+    "Incorrecta: resta el monto del IVA como si fuera un descuento ($2\\,500 - 400 = 2\\,100$).",
+    "Incorrecta: suma $16$ pesos directamente al precio base en lugar de calcular el $16\\%$ de $2\\,500$.",
+    "Correcta: el $16\\%$ de $2\\,500$ es $400$ pesos, y al sumarlo al precio original se obtiene $2\\,500 + 400 = 2\\,900$ pesos."
+  ],
+  "solution": "Primero calculamos el monto correspondiente al $16\\%$ de IVA:\n\n$$2\\,500 \\times \\frac{16}{100} = 25 \\times 16 = 400$$\n\nLuego sumamos el IVA al precio base:\n\n$$2\\,500 + 400 = 2\\,900$$\n\nEl precio final del escritorio es **$2\\,900$ pesos**.",
+  "hint": "Calcula primero cuánto dinero representa el $16\\%$ de $2\\,500$ y después súmalo al precio original.",
+  "check": {
+    "answer": "2900",
+    "options": [
+      "400",
+      "2100",
+      "2516",
+      "2900"
+    ]
+  }
+}

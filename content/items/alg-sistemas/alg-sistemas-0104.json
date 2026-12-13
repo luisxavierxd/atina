@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el siguiente sistema de ecuaciones:\n\n$y = x + 4$\n\n$x + y = 20$\n\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al sustituir $y = x + 4$ en $x + y = 20$ se obtiene $2x + 4 = 20$, luego $2x = 16$ y $x = 8$.",
+    "Resulta de dividir $20$ entre $2$ ignorando el término $+4$.",
+    "Corresponde al valor de $y$, o bien a despejar mal $2x + 4 = 20$ sumando $20 + 4 = 24$ antes de dividir entre $2$.",
+    "Proviene de hallar $2x = 16$ y olvidar dividir entre $2$."
+  ],
+  "solution": "Sustituimos $y = x + 4$ en la segunda ecuación:\n\n$x + (x + 4) = 20$\n\n$2x + 4 = 20$\n\n$2x = 20 - 4 = 16$\n\n$x = \\frac{16}{2} = 8$\n\nComprobación: $y = 8 + 4 = 12$ y $8 + 12 = 20$.",
+  "hint": "Reemplaza $y$ por $x + 4$ dentro de la segunda ecuación para quedar con una sola incógnita.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "16"
+    ]
+  }
+}

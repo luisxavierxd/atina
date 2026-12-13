@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Sea $k$ un número entero. Si el valor de $x$ que satisface la ecuación $\\frac{5x + 2k}{3} - 1 = x + 2$ cumple la condición $x < -1$, ¿cuál es el menor valor entero que puede tomar $k$?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se obtiene al restar $3$ en lugar de sumarlo al despejar $5x + 2k - 3 = 3x + 6$, obteniendo $2x = 3 - 2k$ y, al imponer $x < -1$, llegar a $k > 2.5$ y elegir $3$.",
+    "Incorrecta. Resulta de olvidar multiplicar el $2$ del lado derecho por $3$ al quitar el denominador ($5x + 2k - 3 = 3x + 2$), lo que da $2x = 5 - 2k$ y luego $k > 3.5$, eligiendo $4$.",
+    "Incorrecta. Surge al llegar a $k > 5.5$ pero truncar al entero inferior $5$ (o al olvidar multiplicar el $-1$ por $3$, obteniendo $k > 4.5$ y eligiendo $5$).",
+    "Correcta. Al despejar $x$ en términos de $k$ se obtiene $x = \\frac{9 - 2k}{2}$; imponiendo $\\frac{9 - 2k}{2} < -1$ resulta $9 - 2k < -2$, es decir, $k > 5.5$, cuyo menor valor entero es $6$."
+  ],
+  "solution": "Primero despejamos $x$ en términos de $k$. Multiplicamos toda la ecuación por $3$ para eliminar el denominador:\n\n$$5x + 2k - 3 = 3x + 6$$\n\nAgrupamos los términos con $x$ en el lado izquierdo y el resto en el lado derecho:\n\n$$5x - 3x = 6 + 3 - 2k$$\n$$2x = 9 - 2k$$\n$$x = \\frac{9 - 2k}{2}$$\n\nAhora aplicamos la condición $x < -1$:\n\n$$\\frac{9 - 2k}{2} < -1$$\n$$9 - 2k < -2$$\n$$-2k < -11$$\n\nDividimos entre $-2$ e invertimos el sentido de la desigualdad:\n\n$$k > \\frac{11}{2} = 5.5$$\n\nComo $k$ debe ser un número entero mayor que $5.5$, el menor valor posible es $6$.\n\nVerificación: para $k = 6$, $x = \\frac{9 - 12}{2} = -1.5 < -1$; para $k = 5$, $x = \\frac{9 - 10}{2} = -0.5$, que no es menor que $-1$.",
+  "hint": "Multiplica todos los términos de la ecuación por $3$, despeja $x$ en función de $k$ y sustituye esa expresión en la inecuación $x < -1$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  }
+}

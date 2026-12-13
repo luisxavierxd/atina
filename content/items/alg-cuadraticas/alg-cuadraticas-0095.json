@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el valor positivo de $k$ para el cual la ecuación $4x^2 + kx + 9 = 0$ tiene exactamente una solución real?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$36$",
+    "$144$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: se obtiene al omitir el factor $4$ en el discriminante y plantear $k^2 - 4(9) = 0$, de donde $k = 6$.",
+    "Correcta: para tener una única solución real, el discriminante debe ser cero: $k^2 - 4(4)(9) = 0$, así que $k^2 = 144$ y el valor positivo es $k = 12$.",
+    "Incorrecta: proviene de multiplicar $a \\cdot c = 4 \\cdot 9 = 36$ sin aplicar correctamente la fórmula del discriminante.",
+    "Incorrecta: corresponde a calcular $k^2 = 144$ y olvidar extraer la raíz cuadrada para hallar $k$."
+  ],
+  "solution": "Una ecuación cuadrática $ax^2 + bx + c = 0$ tiene exactamente una solución real cuando su discriminante es igual a cero:\n\n$$\\Delta = b^2 - 4ac = 0$$\n\nCon $a = 4$, $b = k$ y $c = 9$:\n\n$$k^2 - 4(4)(9) = 0$$\n$$k^2 - 144 = 0$$\n$$k^2 = 144$$\n\nComo se pide el valor positivo de $k$, se tiene $k = 12$.",
+  "hint": "Recuerda qué condición debe cumplir el discriminante $b^2 - 4ac$ para que una ecuación cuadrática tenga exactamente una solución real.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "12",
+      "36",
+      "144"
+    ]
+  }
+}

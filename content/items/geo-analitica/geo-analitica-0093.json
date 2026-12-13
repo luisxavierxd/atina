@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el plano cartesiano, los extremos de un segmento son $R(-9, 2)$ y $S(1, -8)$. ¿Cuál es la suma de las coordenadas del punto medio del segmento $RS$?",
+  "options": [
+    "$-7$",
+    "$-1$",
+    "$0$",
+    "$2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. El punto medio es $M\\left(\\frac{-9 + 1}{2}, \\frac{2 + (-8)}{2}\\right) = (-4, -3)$, y la suma de sus coordenadas es $-4 + (-3) = -7$.",
+    "Se obtiene correctamente el punto medio $M(-4, -3)$, pero al final se restan las coordenadas ($-4 - (-3) = -1$) en lugar de sumarlas.",
+    "Se restan las coordenadas en vez de sumarlas dentro de la fórmula del punto medio: $\\frac{1 - (-9)}{2} = 5$ y $\\frac{-8 - 2}{2} = -5$, cuya suma es $0$.",
+    "Se omite el signo negativo de $-9$ al calcular la abscisa del punto medio ($\\frac{9 + 1}{2} = 5$), obteniendo $5 + (-3) = 2$."
+  ],
+  "solution": "Calculamos cada coordenada del punto medio $M(x_M, y_M)$ promediando las coordenadas correspondientes de $R(-9, 2)$ y $S(1, -8)$:\n\n$$x_M = \\frac{-9 + 1}{2} = \\frac{-8}{2} = -4$$\n$$y_M = \\frac{2 + (-8)}{2} = \\frac{-6}{2} = -3$$\n\nEl punto medio es $M(-4, -3)$. Sumamos sus coordenadas:\n\n$$x_M + y_M = -4 + (-3) = -7$$",
+  "hint": "Primero calcula el promedio de las coordenadas $x$ y el promedio de las coordenadas $y$ respetando los signos negativos; después suma ambos resultados.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "-1",
+      "0",
+      "2"
+    ]
+  }
+}

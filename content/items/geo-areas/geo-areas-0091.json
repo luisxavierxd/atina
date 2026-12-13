@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0091",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un portavasos de corcho tiene forma de hexágono regular y cada uno de sus lados mide $5\\text{ cm}$. ¿Cuál es el perímetro del portavasos, en centímetros?",
+  "options": [
+    "$11$",
+    "$20$",
+    "$25$",
+    "$30$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Error al sumar el número de lados y la medida de un lado ($6 + 5 = 11$) en lugar de multiplicar.",
+    "Error al multiplicar la medida del lado por $4$ ($4 \\times 5 = 20$), como si la figura fuera un cuadrado.",
+    "Error al multiplicar la medida del lado por $5$ ($5 \\times 5 = 25$), confundiendo el hexágono con un pentágono.",
+    "Correcta. Un hexágono regular tiene $6$ lados iguales, por lo que su perímetro es $6 \\times 5 = 30\\text{ cm}$."
+  ],
+  "solution": "Un hexágono regular tiene $6$ lados de igual longitud. Para encontrar su perímetro, se multiplica el número de lados por la longitud de cada lado:\n\n$$P = 6 \\times 5\\text{ cm} = 30\\text{ cm}$$\n\nPor lo tanto, el perímetro del portavasos es $30\\text{ cm}$.",
+  "hint": "Recuerda cuántos lados tiene un hexágono regular y suma la longitud de todos ellos.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "11",
+      "20",
+      "25",
+      "30"
+    ]
+  }
+}

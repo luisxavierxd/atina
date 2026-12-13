@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una imprenta en Monterrey cobra un costo fijo por preparación de placas más una tarifa constante por cada cartel impreso, de modo que el costo total $C(n)$, en pesos, es una función lineal del número de carteles $n$. Si imprimir $50$ carteles cuesta $470$ pesos e imprimir $120$ carteles cuesta $890$ pesos, ¿cuánto cuesta, en pesos, imprimir $90$ carteles?",
+  "options": [
+    "$540$",
+    "$680$",
+    "$710$",
+    "$846$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto. Corresponde únicamente al costo variable de $90$ carteles ($6 \\times 90 = 540$), omitiendo el costo fijo de $170$ pesos.",
+    "Incorrecto. Es el promedio de los dos costos dados ($\\frac{470 + 890}{2} = 680$), lo cual solo aplicaría para el punto medio $n = 85$, no para $n = 90$.",
+    "Correcto. La tarifa por cartel es $m = \\frac{890 - 470}{120 - 50} = 6$ pesos y el costo fijo es $470 - 6(50) = 170$ pesos; así, $C(90) = 6(90) + 170 = 710$ pesos.",
+    "Incorrecto. Se obtiene al aplicar una regla de tres directa con el primer dato ($\\frac{470 \\times 90}{50} = 846$), ignorando la existencia del costo fijo."
+  ],
+  "solution": "Como $C(n) = mn + b$ es lineal, primero hallamos la pendiente $m$ (el costo por cada cartel adicional) con los puntos $(50, 470)$ y $(120, 890)$:\n\n$$m = \\frac{890 - 470}{120 - 50} = \\frac{420}{70} = 6$$\n\nAhora calculamos el costo fijo $b$ sustituyendo $n = 50$ y $C(50) = 470$:\n\n$$470 = 6(50) + b \\implies 470 = 300 + b \\implies b = 170$$\n\nPor lo tanto, $C(n) = 6n + 170$. Al evaluar en $n = 90$:\n\n$$C(90) = 6(90) + 170 = 540 + 170 = 710$$",
+  "hint": "Primero determina cuánto cuesta cada cartel adicional usando la razón de cambio entre los dos pedidos, y luego considera el costo fijo.",
+  "check": {
+    "answer": "710",
+    "options": [
+      "540",
+      "680",
+      "710",
+      "846"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Sofía vuela un papalote en un parque y mantiene el hilo completamente tenso en línea recta. El tramo de hilo desplegado mide $17\\text{ m}$ y el papalote se encuentra justo encima de un árbol ubicado a $8\\text{ m}$ de distancia horizontal respecto a las manos de Sofía. ¿A qué altura sobre las manos de Sofía se encuentra el papalote?",
+  "options": [
+    "$9\\text{ m}$",
+    "$15\\text{ m}$",
+    "$\\sqrt{353}\\text{ m}$",
+    "$25\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resulta de restar directamente las longitudes ($17 - 8 = 9$) en lugar de usar sus cuadrados en el teorema de Pitágoras.",
+    "Correcta. El hilo tenso es la hipotenusa ($17\\text{ m}$) y la distancia horizontal es un cateto ($8\\text{ m}$), por lo que la altura es $h = \\sqrt{17^2 - 8^2} = \\sqrt{289 - 64} = \\sqrt{225} = 15\\text{ m}$.",
+    "Incorrecta. Proviene de sumar los cuadrados ($17^2 + 8^2 = 353$) en lugar de restarlos, tratando la altura desconocida como si fuera la hipotenusa.",
+    "Incorrecta. Resulta de sumar directamente las dos medidas proporcionadas ($17 + 8 = 25$)."
+  ],
+  "solution": "La distancia horizontal ($8\\text{ m}$), la altura sobre las manos de Sofía ($h$) y el hilo tenso ($17\\text{ m}$) forman un triángulo rectángulo cuya hipotenusa mide $17\\text{ m}$.\n\nAplicando el teorema de Pitágoras:\n\n$$h^2 + 8^2 = 17^2$$\n\n$$h^2 + 64 = 289$$\n\n$$h^2 = 289 - 64 = 225$$\n\n$$h = \\sqrt{225} = 15\\text{ m}$$\n\nEl papalote se encuentra a $15\\text{ m}$ sobre las manos de Sofía.",
+  "hint": "Identifica cuál de los datos corresponde a la hipotenusa del triángulo rectángulo antes de despejar la altura.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "9",
+      "15",
+      "sqrt(353)",
+      "25"
+    ]
+  }
+}

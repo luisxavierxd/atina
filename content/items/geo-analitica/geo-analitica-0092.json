@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el plano cartesiano de una zona de pruebas para drones en Jalisco, donde cada unidad equivale a $1\\text{ m}$, la base de control se ubica en el origen $(0, 0)$ y un dron aterriza en el punto $(-6, 8)$. ¿A qué distancia en línea recta, en metros, quedó el dron de la base de control?",
+  "options": [
+    "$2$",
+    "$10$",
+    "$14$",
+    "$100$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Se suman directamente las coordenadas del punto de aterrizaje ($-6 + 8 = 2$) en lugar de aplicar la fórmula de distancia.",
+    "Correcta. La distancia al origen es $d = \\sqrt{(-6)^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10\\text{ m}$.",
+    "Se suman los valores absolutos de las coordenadas ($|-6| + |8| = 14$), como si $\\sqrt{a^2 + b^2}$ fuera igual a $|a| + |b|$.",
+    "Se calcula correctamente $(-6)^2 + 8^2 = 100$, pero se omite extraer la raíz cuadrada al final."
+  ],
+  "solution": "Usamos la fórmula de la distancia entre dos puntos con $(x_1, y_1) = (0, 0)$ y $(x_2, y_2) = (-6, 8)$:\n\n$$d = \\sqrt{(-6 - 0)^2 + (8 - 0)^2}$$\n$$d = \\sqrt{(-6)^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$$\n\nEl dron quedó a $10\\text{ m}$ de la base de control.",
+  "hint": "Aplica la fórmula de distancia entre dos puntos (o el teorema de Pitágoras) considerando que $(-6)^2$ es positivo.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "2",
+      "10",
+      "14",
+      "100"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Si $x$ es un número real distinto de cero tal que $x - \\frac{1}{x} = 3$, ¿cuál es el valor de $x^4 + \\frac{1}{x^4}$?",
+  "options": [
+    "$47$",
+    "$81$",
+    "$119$",
+    "$123$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al restar $2$ en lugar de sumar $2$ en el primer paso ($x^2 + \\frac{1}{x^2} = 9 - 2 = 7$) y luego calcular $7^2 - 2 = 47$.",
+    "Incorrecta. Resulta de elevar ambos miembros a la cuarta potencia ignorando los términos intermedios ($3^4 = 81$).",
+    "Correcta. Al elevar al cuadrado dos veces se obtiene primero $x^2 + \\frac{1}{x^2} = 3^2 + 2 = 11$ y luego $x^4 + \\frac{1}{x^4} = 11^2 - 2 = 119$.",
+    "Incorrecta. Ocurre al sumar $2$ también en el segundo paso en lugar de restarlo ($11^2 + 2 = 123$)."
+  ],
+  "solution": "1. Elevamos al cuadrado ambos lados de la igualdad $x - \\frac{1}{x} = 3$:\n\n$$\\left(x - \\frac{1}{x}\\right)^2 = 3^2$$\n$$x^2 - 2(x)\\left(\\frac{1}{x}\\right) + \\frac{1}{x^2} = 9$$\n$$x^2 - 2 + \\frac{1}{x^2} = 9 \\implies x^2 + \\frac{1}{x^2} = 11$$\n\n2. Elevamos al cuadrado nuevamente esta nueva igualdad:\n\n$$\\left(x^2 + \\frac{1}{x^2}\\right)^2 = 11^2$$\n$$x^4 + 2(x^2)\\left(\\frac{1}{x^2}\\right) + \\frac{1}{x^4} = 121$$\n$$x^4 + 2 + \\frac{1}{x^4} = 121 \\implies x^4 + \\frac{1}{x^4} = 119$$",
+  "hint": "No intentes despejar $x$; eleva al cuadrado la igualdad dada para hallar primero $x^2 + \\frac{1}{x^2}$ y repite el procedimiento una vez más.",
+  "check": {
+    "answer": "119",
+    "options": [
+      "47",
+      "81",
+      "119",
+      "123"
+    ]
+  }
+}

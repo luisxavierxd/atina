@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una biblioteca pública se prestaron $50$ libros el sábado, de los cuales $18$ fueron novelas. ¿Qué porcentaje de los libros prestados fueron novelas?",
+  "options": [
+    "$18\\%$",
+    "$32\\%$",
+    "$36\\%$",
+    "$64\\%$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: toma el número de novelas directamente como si fuera un porcentaje, asumiendo que el total es $100$.",
+    "Incorrecta: resta $50 - 18 = 32$ y expresa esa diferencia directamente como porcentaje.",
+    "Correcta: la fracción de novelas es $\\frac{18}{50} = \\frac{36}{100}$, lo que equivale al $36\\%$.",
+    "Incorrecta: calcula el porcentaje de libros prestados que no fueron novelas ($\\frac{50 - 18}{50} \\times 100\\% = 64\\%$)."
+  ],
+  "solution": "Dividimos la cantidad de novelas entre el total de libros prestados y multiplicamos por $100\\%$:\n\n$$\\frac{18}{50} \\times 100\\% = 18 \\times 2\\% = 36\\%$$\n\nPor lo tanto, el **$36\\%$** de los libros prestados fueron novelas.",
+  "hint": "Expresa la razón de novelas respecto al total como una fracción con denominador $100$.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "18",
+      "32",
+      "36",
+      "64"
+    ]
+  }
+}

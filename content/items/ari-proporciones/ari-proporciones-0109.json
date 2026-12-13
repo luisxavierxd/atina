@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una preparatoria pública hay $120$ estudiantes en el turno matutino y $80$ estudiantes en el turno vespertino. Si el $40\\%$ de los estudiantes del turno matutino y el $70\\%$ de los del turno vespertino utilizan transporte público, ¿qué porcentaje del total de estudiantes de la preparatoria utiliza transporte público?",
+  "options": [
+    "$48\\%$",
+    "$52\\%$",
+    "$55\\%$",
+    "$58\\%$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: corresponde al porcentaje de estudiantes que no utilizan transporte público ($100\\% - 52\\% = 48\\%$).",
+    "Correcta: utilizan transporte público $48$ estudiantes del matutino y $56$ del vespertino, sumando $104$ de $200$ estudiantes en total, es decir, $\\frac{104}{200} = 52\\%$.",
+    "Incorrecta: promedia directamente los porcentajes ($\\frac{40\\% + 70\\%}{2} = 55\\%$) sin considerar que ambos turnos tienen distinto número de estudiantes.",
+    "Incorrecta: intercambia los porcentajes entre los turnos ($70\\%$ de $120$ más $40\\%$ de $80$ da $116$ de $200$, equivalente al $58\\%$)."
+  ],
+  "solution": "Calculamos cuántos estudiantes utilizan transporte público en cada turno:\n\n- Turno matutino: $120 \\times 0.40 = 48$ estudiantes.\n- Turno vespertino: $80 \\times 0.70 = 56$ estudiantes.\n\nSumamos para obtener el total de usuarios y el total de estudiantes:\n\n- Usuarios de transporte público: $48 + 56 = 104$.\n- Total de estudiantes: $120 + 80 = 200$.\n\nFinalmente, calculamos el porcentaje global:\n\n$$\\frac{104}{200} \\times 100\\% = 52\\%$$\n\nEl **$52\\%$** del total de estudiantes utiliza transporte público.",
+  "hint": "No promedies los porcentajes directamente porque los grupos tienen distinto tamaño; calcula primero la cantidad de estudiantes en cada turno.",
+  "check": {
+    "answer": "52",
+    "options": [
+      "48",
+      "52",
+      "55",
+      "58"
+    ]
+  }
+}

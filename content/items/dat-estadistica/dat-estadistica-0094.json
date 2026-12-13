@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0094",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una clínica dental en Aguascalientes se registró el tiempo de espera, en minutos, de $8$ pacientes durante la mañana: $22, 18, 4, 12, 20, 24, 21, 15$. ¿Cuál es la mediana del tiempo de espera, en minutos?",
+  "options": [
+    "$16$",
+    "$17$",
+    "$18$",
+    "$19$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto: $16$ resulta de promediar los dos datos centrales de la lista sin ordenar ($\\frac{12 + 20}{2} = 16$).",
+    "Incorrecto: $17$ corresponde a la media aritmética de los $8$ tiempos ($\\frac{136}{8} = 17$), no a la mediana.",
+    "Incorrecto: $18$ es solo el cuarto dato ordenado; al haber un número par de datos, se debe promediar el cuarto con el quinto.",
+    "Correcto: al ordenar los datos ($4, 12, 15, 18, 20, 21, 22, 24$), los dos valores centrales son $18$ y $20$, cuyo promedio es $\\frac{18 + 20}{2} = 19$."
+  ],
+  "solution": "1. Ordenamos los $8$ tiempos de menor a mayor:\n$$4, \\; 12, \\; 15, \\; \\mathbf{18}, \\; \\mathbf{20}, \\; 21, \\; 22, \\; 24$$\n\n2. Como la cantidad de datos es par ($8$), la mediana es el promedio de los dos valores centrales (posiciones $4$ y $5$):\n$$\\text{Mediana} = \\frac{18 + 20}{2} = \\frac{38}{2} = 19$$\n\nLa mediana del tiempo de espera es $19$ minutos.",
+  "hint": "Ordena los $8$ datos y recuerda qué se hace cuando quedan dos números en el centro.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ]
+  }
+}

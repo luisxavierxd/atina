@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "La gráfica de una función cuadrática $f$ tiene su vértice en el punto $(2, 1)$ y pasa por el punto $(5, 19)$. ¿Cuál es el valor de la ordenada al origen de $f$?",
+  "options": [
+    "$1$",
+    "$5$",
+    "$7$",
+    "$9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecto. Confunde la coordenada $y$ del vértice con la ordenada al origen de la función.",
+    "Incorrecto. Resulta de omitir el coeficiente principal $a$ en la forma canónica y usar $f(x) = (x - 2)^2 + 1$, lo que da $f(0) = 4 + 1 = 5$.",
+    "Incorrecto. Resulta de hallar correctamente $a = 2$, pero restar $1$ en lugar de sumarlo al evaluar $f(0)$: $2(-2)^2 - 1 = 7$.",
+    "Correcto. Con $f(x) = a(x - 2)^2 + 1$ y $f(5) = 19$ se obtiene $9a + 1 = 19 \\implies a = 2$; luego $f(0) = 2(0 - 2)^2 + 1 = 9$."
+  ],
+  "solution": "Expresamos la función cuadrática en su forma vértice con $(h, k) = (2, 1)$:\n\n$$f(x) = a(x - 2)^2 + 1$$\n\nComo la gráfica pasa por $(5, 19)$, sustituimos $x = 5$ y $f(5) = 19$:\n\n$$19 = a(5 - 2)^2 + 1 \\implies 18 = 9a \\implies a = 2$$\n\nAsí, $f(x) = 2(x - 2)^2 + 1$. La ordenada al origen es $f(0)$:\n\n$$f(0) = 2(0 - 2)^2 + 1 = 2(4) + 1 = 9$$",
+  "hint": "Escribe la función en su forma canónica $f(x) = a(x - h)^2 + k$, halla $a$ con el punto dado y después evalúa en $x = 0$.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "1",
+      "5",
+      "7",
+      "9"
+    ]
+  }
+}

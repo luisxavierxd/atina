@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0099",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el plano cartesiano, un triángulo tiene vértices en $A(-2, 1)$, $B(6, 5)$ y $C(1, 10)$. ¿Cuál es la longitud de la altura trazada desde el vértice $C$ hacia el lado $AB$?",
+  "options": [
+    "$3\\sqrt{5}$",
+    "$5\\sqrt{2}$",
+    "$4\\sqrt{5}$",
+    "$5\\sqrt{5}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La recta $AB$ es $y = \\frac{1}{2}x + 2$ y la altura desde $C(1, 10)$ tiene pendiente $-2$ ($y = -2x + 12$); se cruzan en $H(4, 4)$, por lo que $CH = \\sqrt{(4 - 1)^2 + (4 - 10)^2} = \\sqrt{45} = 3\\sqrt{5}$.",
+    "Se calcula la longitud de la mediana desde $C$ al punto medio $M(2, 3)$ de $AB$ (o bien la longitud del lado $BC$), obteniendo $\\sqrt{50} = 5\\sqrt{2}$ en lugar de la altura perpendicular.",
+    "Se calcula la longitud de la base $AB = \\sqrt{8^2 + 4^2} = \\sqrt{80} = 4\\sqrt{5}$ en lugar de la altura desde $C$.",
+    "Se toma la pendiente de la recta perpendicular sin cambiar el signo ($m = 2$ en vez de $-2$), obteniendo el corte $(-4, 0)$ y una distancia de $\\sqrt{5^2 + 10^2} = 5\\sqrt{5}$."
+  ],
+  "solution": "La altura desde $C$ hacia el lado $AB$ es el segmento perpendicular a $AB$ que va de $C$ hasta su punto de intersección $H$ con la recta $AB$.\n\n1. Ecuación de la recta $AB$:\n$$m_{AB} = \\frac{5 - 1}{6 - (-2)} = \\frac{4}{8} = \\frac{1}{2}$$\n$$y - 1 = \\frac{1}{2}(x + 2) \\Rightarrow y = \\frac{1}{2}x + 2$$\n\n2. Ecuación de la altura desde $C(1, 10)$: como es perpendicular a $AB$, su pendiente es $m_\\perp = -2$:\n$$y - 10 = -2(x - 1) \\Rightarrow y = -2x + 12$$\n\n3. Punto de intersección $H$:\n$$\\frac{1}{2}x + 2 = -2x + 12$$\n$$\\frac{5}{2}x = 10 \\Rightarrow x = 4$$\n$$y = -2(4) + 12 = 4$$\nAsí, $H = (4, 4)$.\n\n4. Longitud de la altura $CH$:\n$$CH = \\sqrt{(4 - 1)^2 + (4 - 10)^2} = \\sqrt{3^2 + (-6)^2} = \\sqrt{9 + 36} = \\sqrt{45} = 3\\sqrt{5}$$",
+  "hint": "Encuentra la ecuación de la recta $AB$, traza la recta perpendicular a ella que pasa por $C$ y calcula la distancia entre $C$ y el punto donde ambas rectas se intersecan.",
+  "check": {
+    "answer": "3*sqrt(5)",
+    "options": [
+      "3*sqrt(5)",
+      "5*sqrt(2)",
+      "4*sqrt(5)",
+      "5*sqrt(5)"
+    ]
+  }
+}

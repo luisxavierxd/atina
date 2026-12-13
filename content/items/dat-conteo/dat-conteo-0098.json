@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una liga municipal de futbol rápido en Aguascalientes participan $10$ equipos. Durante la fase regular, cada equipo juega exactamente un partido contra cada uno de los demás equipos. ¿Cuántos partidos se disputan en total en esa fase?",
+  "options": [
+    "$45$",
+    "$55$",
+    "$90$",
+    "$100$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Cada partido corresponde a una pareja distinta de equipos sin importar el orden, por lo que se juegan $\\binom{10}{2} = \\frac{10 \\times 9}{2} = 45$ partidos.",
+    "Este valor proviene de calcular $\\frac{10 \\times 11}{2} = 55$, usando $n + 1$ en lugar de $n - 1$ al contar las parejas.",
+    "Este resultado corresponde a $10 \\times 9 = 90$, al olvidar dividir entre $2$ y contar cada encuentro dos veces (como si el equipo $A$ contra $B$ fuera distinto de $B$ contra $A$).",
+    "Este valor se obtiene al calcular $10 \\times 10 = 100$, lo que permite que un equipo juegue contra sí mismo y además cuenta cada partido por duplicado."
+  ],
+  "solution": "Un partido queda determinado al elegir una pareja de $2$ equipos distintos de entre los $10$ participantes, sin importar el orden en que se nombren:\n\n1. Cada uno de los $10$ equipos juega contra los otros $9$, lo que da $10 \\times 9 = 90$ enfrentamientos ordenados.\n2. Como el partido entre el equipo $A$ y el equipo $B$ es el mismo que entre $B$ y $A$, cada encuentro se contó $2$ veces.\n3. Dividiendo entre $2$:\n$$\\binom{10}{2} = \\frac{10 \\times 9}{2} = 45$$\n\nSe disputan **$45$** partidos en total.",
+  "hint": "Cada equipo juega contra $9$ rivales, pero ten cuidado de no contar el mismo partido una vez por cada equipo que participa en él.",
+  "check": {
+    "answer": "45",
+    "options": [
+      "45",
+      "55",
+      "90",
+      "100"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $x - 9 = -3$?",
+  "options": [
+    "$-12$",
+    "$-6$",
+    "$6$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al restar $9$ en lugar de sumarlo en ambos lados: $-3 - 9 = -12$.",
+    "Incorrecta. Resulta de calcular la diferencia $9 - 3 = 6$ pero conservar erróneamente el signo negativo.",
+    "Correcta. Al sumar $9$ en ambos lados de la ecuación se obtiene $x = -3 + 9 = 6$.",
+    "Incorrecta. Surge al ignorar el signo negativo de $-3$ y sumar $3 + 9 = 12$."
+  ],
+  "solution": "Para despejar $x$, sumamos $9$ en ambos lados de la ecuación:\n\n$$x - 9 + 9 = -3 + 9$$\n$$x = 6$$\n\nVerificación: $6 - 9 = -3$.",
+  "hint": "Suma $9$ en ambos lados de la igualdad y presta atención al signo de $-3$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-12",
+      "-6",
+      "6",
+      "12"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el valor de $2^4 - 3^2$?",
+  "options": [
+    "$-1$",
+    "$2$",
+    "$7$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se obtiene al calcular $2^4$ como $2 \\times 4 = 8$ y luego restar $9$, dando $8 - 9 = -1$.",
+    "Incorrecta. Se obtiene al multiplicar cada base por su exponente: $2 \\times 4 - 3 \\times 2 = 8 - 6 = 2$.",
+    "Correcta. Se evalúa cada potencia por separado: $2^4 = 16$ y $3^2 = 9$; luego se resta: $16 - 9 = 7$.",
+    "Incorrecta. Se obtiene al calcular $3^2$ como $3 \\times 2 = 6$, lo que da $16 - 6 = 10$."
+  ],
+  "solution": "Calculamos primero cada potencia:\n- $2^4 = 2 \\cdot 2 \\cdot 2 \\cdot 2 = 16$\n- $3^2 = 3 \\cdot 3 = 9$\n\nLuego realizamos la resta:\n$$16 - 9 = 7$$",
+  "hint": "Recuerda que una potencia indica multiplicar la base por sí misma tantas veces como señala el exponente, no multiplicar la base por el exponente.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-1",
+      "2",
+      "7",
+      "10"
+    ]
+  }
+}

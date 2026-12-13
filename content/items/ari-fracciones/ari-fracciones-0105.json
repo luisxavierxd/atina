@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál de los siguientes números es mayor que $\\frac{5}{8}$ pero menor que $\\frac{3}{4}$?",
+  "options": [
+    "$0.62$",
+    "$\\frac{2}{3}$",
+    "$\\frac{7}{9}$",
+    "$\\frac{4}{5}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Como $\\frac{5}{8} = 0.625$, el número $0.62$ es menor que $\\frac{5}{8}$; suele elegirse al truncar o aproximar mal $\\frac{5}{8}$ como $0.6$ o $0.58$.",
+    "Correcta: $\\frac{5}{8} = 0.625$, $\\frac{2}{3} = 0.\\overline{6}$ y $\\frac{3}{4} = 0.75$, por lo que $\\frac{5}{8} < \\frac{2}{3} < \\frac{3}{4}$.",
+    "Este número es mayor que $\\frac{3}{4}$, pues $\\frac{7}{9} = 0.\\overline{7} > 0.75$ (o bien $7 \\times 4 = 28 > 27 = 3 \\times 9$); suele elegirse por creer que un denominador mayor hace menor a la fracción.",
+    "Como $\\frac{4}{5} = 0.8$, supera a $\\frac{3}{4} = 0.75$; es un error común pensar que al sumar $1$ al numerador y al denominador de $\\frac{3}{4}$ la fracción disminuye."
+  ],
+  "solution": "Expresamos los límites en forma decimal:\n\n$$\\frac{5}{8} = 0.625 \\quad \\text{y} \\quad \\frac{3}{4} = 0.75$$\n\nAhora comparamos cada opción con el intervalo entre $0.625$ y $0.75$:\n\n- $0.62 < 0.625$ (queda por debajo).\n- $\\frac{2}{3} = 0.666\\ldots$, que cumple $0.625 < 0.666\\ldots < 0.75$.\n- $\\frac{7}{9} = 0.777\\ldots > 0.75$ (queda por arriba).\n- $\\frac{4}{5} = 0.8 > 0.75$ (queda por arriba).\n\nTambién puede comprobarse con denominador común $24$: $\\frac{15}{24} < \\frac{16}{24} < \\frac{18}{24}$, por lo que la respuesta correcta es $\\frac{2}{3}$.",
+  "hint": "Convierte $\\frac{5}{8}$ y $\\frac{3}{4}$ a decimales y verifica cuál de las opciones queda estrictamente entre ambos valores.",
+  "check": {
+    "answer": "Rational(2,3)",
+    "options": [
+      "Rational(31,50)",
+      "Rational(2,3)",
+      "Rational(7,9)",
+      "Rational(4,5)"
+    ]
+  }
+}

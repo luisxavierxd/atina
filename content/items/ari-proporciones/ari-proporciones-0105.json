@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En el plano de una casa dibujado a escala $1:150$, el frente del patio mide $6\\text{ cm}$. ¿Cuántos metros mide en la realidad el frente del patio?",
+  "options": [
+    "$9$",
+    "$25$",
+    "$90$",
+    "$900$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $6\\text{ cm} \\times 150 = 900\\text{ cm}$, y al dividir entre $100$ se obtienen $9\\text{ m}$.",
+    "Incorrecta: divide el valor de la escala entre la medida en el plano ($150 \\div 6 = 25$) en lugar de multiplicar.",
+    "Incorrecta: divide los $900\\text{ cm}$ entre $10$ en lugar de $100$ al realizar la conversión a metros.",
+    "Incorrecta: obtiene la medida real en centímetros ($900\\text{ cm}$) y olvida convertirla a metros."
+  ],
+  "solution": "La escala $1:150$ indica que cada centímetro en el plano equivale a $150\\text{ cm}$ en la realidad. Multiplicamos:\n\n$$6\\text{ cm} \\times 150 = 900\\text{ cm}$$\n\nComo $1\\text{ m} = 100\\text{ cm}$, convertimos a metros dividiendo entre $100$:\n\n$$\\frac{900}{100} = 9\\text{ m}$$\n\nEl frente del patio mide **$9$** metros en la realidad.",
+  "hint": "Multiplica la longitud en el plano por el factor de escala y después convierte el resultado de centímetros a metros.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "9",
+      "25",
+      "90",
+      "900"
+    ]
+  }
+}

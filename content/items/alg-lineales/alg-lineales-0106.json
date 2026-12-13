@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el valor de $x$ que satisface la ecuación $5(x - 3) - 2(x + 3) = 6$?",
+  "options": [
+    "$-5$",
+    "$4$",
+    "$5$",
+    "$9$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Surge al simplificar correctamente a $3x - 21 = 6$, pero restar $21$ en vez de sumarlo: $3x = 6 - 21 = -15$, dando $x = -5$.",
+    "Incorrecta. Resulta de olvidar multiplicar los coeficientes por las constantes dentro de los paréntesis: $5x - 3 - 2x - 3 = 6$, lo que da $3x = 12$ y $x = 4$.",
+    "Incorrecta. Se obtiene al no distribuir el signo negativo al $+3$ en $-2(x + 3)$, escribiendo $5x - 15 - 2x + 6 = 6$, de donde $3x - 9 = 6$ y $x = 5$.",
+    "Correcta. Al desarrollar ambos paréntesis se obtiene $5x - 15 - 2x - 6 = 6$, es decir, $3x - 21 = 6$, de donde $3x = 27$ y $x = 9$."
+  ],
+  "solution": "Aplicamos la propiedad distributiva en ambos paréntesis cuidando el signo negativo:\n\n$$5(x - 3) - 2(x + 3) = 6$$\n$$5x - 15 - 2x - 6 = 6$$\n\nAgrupamos términos semejantes:\n\n$$3x - 21 = 6$$\n\nSumamos $21$ en ambos lados y dividimos entre $3$:\n\n$$3x = 27$$\n$$x = 9$$\n\nVerificación: $5(9 - 3) - 2(9 + 3) = 5(6) - 2(12) = 30 - 24 = 6$.",
+  "hint": "Desarrolla primero los paréntesis asegurándote de multiplicar $-2$ por ambos términos dentro de $(x + 3)$.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "-5",
+      "4",
+      "5",
+      "9"
+    ]
+  }
+}

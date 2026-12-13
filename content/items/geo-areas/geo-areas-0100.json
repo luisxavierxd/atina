@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un diseñador recorta en cartulina un triángulo rectángulo cuyos catetos miden $10\\text{ cm}$ y $24\\text{ cm}$. Después, recorta de su interior el círculo de mayor tamaño posible, de manera que es tangente a los tres lados del triángulo. ¿Cuál es el área de la cartulina que queda, en $\\text{cm}^2$?",
+  "options": [
+    "$120 - 25\\pi$",
+    "$120 - 16\\pi$",
+    "$120 - 8\\pi$",
+    "$120 - 4\\pi$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Error al suponer que el radio del círculo inscrito es la mitad del cateto menor ($r = 5\\text{ cm}$), obteniendo $120 - 25\\pi$.",
+    "Correcta. La hipotenusa mide $\\sqrt{10^2 + 24^2} = 26\\text{ cm}$, el área del triángulo es $120\\text{ cm}^2$ y su perímetro es $60\\text{ cm}$; de $A = \\frac{P \\cdot r}{2}$ se obtiene $r = 4\\text{ cm}$, por lo que el área restante es $120 - \\pi(4^2) = 120 - 16\\pi\\text{ cm}^2$.",
+    "Error al hallar correctamente $r = 4\\text{ cm}$, pero restar la circunferencia ($2\\pi r = 8\\pi$) en lugar del área del círculo ($\\pi r^2 = 16\\pi$).",
+    "Error al omitir el factor $\\frac{1}{2}$ en la relación $A = \\frac{P \\cdot r}{2}$ y resolver $120 = 60r$, obteniendo $r = 2\\text{ cm}$ y $120 - 4\\pi$."
+  ],
+  "solution": "1. Hallamos la hipotenusa $c$ del triángulo rectángulo con el teorema de Pitágoras:\n$$c = \\sqrt{10^2 + 24^2} = \\sqrt{100 + 576} = \\sqrt{676} = 26\\text{ cm}$$\n\n2. Calculamos el área y el perímetro del triángulo:\n$$A_{\\triangle} = \\frac{10 \\times 24}{2} = 120\\text{ cm}^2$$\n$$P = 10 + 24 + 26 = 60\\text{ cm}$$\n\n3. El radio $r$ del círculo inscrito (tangente a los tres lados) se obtiene al dividir el triángulo en tres triángulos con vértice en el incentro y altura $r$, de modo que $A_{\\triangle} = \\frac{P \\cdot r}{2}$:\n$$120 = \\frac{60r}{2} \\implies 120 = 30r \\implies r = 4\\text{ cm}$$\n(También puede hallarse en todo triángulo rectángulo como $r = \\frac{a + b - c}{2} = \\frac{10 + 24 - 26}{2} = 4\\text{ cm}$.)\n\n4. Calculamos el área del círculo y la restamos del área del triángulo:\n$$A_{\\text{círculo}} = \\pi (4^2) = 16\\pi\\text{ cm}^2$$\n$$A_{\\text{restante}} = 120 - 16\\pi\\text{ cm}^2$$",
+  "hint": "Calcula primero la hipotenusa y el perímetro del triángulo; el radio del círculo inscrito se relaciona con el área y el perímetro mediante $A = \\frac{P \\cdot r}{2}$.",
+  "check": {
+    "answer": "120 - 16*pi",
+    "options": [
+      "120 - 25*pi",
+      "120 - 16*pi",
+      "120 - 8*pi",
+      "120 - 4*pi"
+    ]
+  }
+}

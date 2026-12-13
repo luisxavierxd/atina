@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0092",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una diseñadora gráfica en Mérida reduce proporcionalmente un logotipo triangular cuyos lados miden $12\\text{ cm}$, $15\\text{ cm}$ y $18\\text{ cm}$ para imprimirlo en una tarjeta de presentación. Si el lado más largo del logotipo reducido mide $12\\text{ cm}$, ¿cuánto mide su lado más corto?",
+  "options": [
+    "$6\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$10\\text{ cm}$",
+    "$18\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se restó la diferencia $18 - 12 = 6\\text{ cm}$ al lado menor ($12 - 6 = 6\\text{ cm}$) en lugar de aplicar una proporción.",
+    "Correcta. La razón de semejanza es $k = \\frac{12}{18} = \\frac{2}{3}$, por lo que el lado más corto mide $12 \\cdot \\frac{2}{3} = 8\\text{ cm}$.",
+    "Incorrecta. Se aplicó la razón de semejanza $\\frac{2}{3}$ al lado mediano ($15 \\cdot \\frac{2}{3} = 10\\text{ cm}$) en vez del lado más corto.",
+    "Incorrecta. Se invirtió la razón de semejanza multiplicando $12 \\cdot \\frac{18}{12} = 18\\text{ cm}$, lo que agranda la figura en lugar de reducirla."
+  ],
+  "solution": "Al reducir proporcionalmente el logotipo, se obtiene un triángulo semejante al original. Comparamos los lados más largos para hallar la razón de semejanza $k$:\n$$k = \\frac{12}{18} = \\frac{2}{3}$$\n\nMultiplicamos el lado más corto del triángulo original ($12\\text{ cm}$) por $k$:\n$$12 \\cdot \\frac{2}{3} = 8\\text{ cm}$$",
+  "hint": "Calcula la razón de semejanza dividiendo el lado más largo del triángulo reducido entre el lado más largo del triángulo original.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "18"
+    ]
+  }
+}

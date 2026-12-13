@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una caja de una tienda de artesanías en Puebla hay $5$ llaveros de madera, $4$ de barro, $6$ de metal y $5$ de tela. Si se elige un llavero al azar, ¿cuál es la probabilidad de que no sea de barro?",
+  "options": [
+    "$\\frac{1}{5}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{5}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a la probabilidad de que el llavero sí sea de barro ($\\frac{4}{20} = \\frac{1}{5}$).",
+    "Incorrecta: resulta de suponer que los $4$ materiales son igualmente probables ($\\frac{1}{4}$) o de dividir $4$ entre los $16$ llaveros restantes.",
+    "Incorrecta: considera que $3$ de los $4$ materiales no son de barro, sin tomar en cuenta la cantidad de llaveros de cada material.",
+    "Correcta: hay $20$ llaveros en total y $16$ no son de barro, así que la probabilidad es $\\frac{16}{20} = \\frac{4}{5}$."
+  ],
+  "solution": "1. Sumamos todos los llaveros:\n$$5 + 4 + 6 + 5 = 20$$\n2. Contamos los llaveros que no son de barro:\n$$20 - 4 = 16$$\n3. Calculamos y simplificamos la probabilidad:\n$$P(\\text{no barro}) = \\frac{16}{20} = \\frac{4}{5}$$",
+  "hint": "Calcula el total de llaveros y resta los de barro para hallar los casos favorables; luego simplifica la fracción.",
+  "check": {
+    "answer": "Rational(4,5)",
+    "options": [
+      "Rational(1,5)",
+      "Rational(1,4)",
+      "Rational(3,4)",
+      "Rational(4,5)"
+    ]
+  }
+}

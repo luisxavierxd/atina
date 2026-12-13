@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un parque solar en Sonora, un conjunto de paneles genera $3.6 \\times 10^4$ kilovatios-hora en un mes. ¿Cuántos kilovatios-hora generará en $5$ meses al mismo ritmo, expresado en notación científica?",
+  "options": [
+    "$1.8 \\times 10^3$",
+    "$1.8 \\times 10^4$",
+    "$8.6 \\times 10^4$",
+    "$1.8 \\times 10^5$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Al pasar $18 \\times 10^4$ a notación científica se restó $1$ al exponente en lugar de sumar $1$.",
+    "Incorrecta. Se recorrió el punto decimal de $18$ a $1.8$, pero se olvidó aumentar en $1$ el exponente de $10$.",
+    "Incorrecta. Se sumaron $3.6 + 5 = 8.6$ en lugar de multiplicar.",
+    "Correcta. Al multiplicar $(3.6 \\times 10^4) \\cdot 5$ se obtiene $18 \\times 10^4$, que al ajustarse a notación científica equivale a $1.8 \\times 10^5$."
+  ],
+  "solution": "Multiplicamos la energía mensual por $5$:\n$$(3.6 \\times 10^4) \\cdot 5 = (3.6 \\cdot 5) \\times 10^4 = 18 \\times 10^4$$\n\nComo $18 = 1.8 \\times 10^1$, reescribimos el resultado en notación científica:\n$$18 \\times 10^4 = (1.8 \\times 10^1) \\times 10^4 = 1.8 \\times 10^5$$",
+  "hint": "Multiplica $3.6$ por $5$ y después ajusta el punto decimal para que el coeficiente quede entre $1$ y $10$, compensando con el exponente de $10$.",
+  "check": {
+    "answer": "180000",
+    "options": [
+      "1800",
+      "18000",
+      "86000",
+      "180000"
+    ]
+  }
+}

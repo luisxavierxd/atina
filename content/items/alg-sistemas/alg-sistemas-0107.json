@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una oficina de paquetería se pesan cajas de dos tamaños: medianas y grandes. Tres cajas medianas y una grande pesan $17$ kilogramos en total, mientras que una caja mediana y una grande pesan $9$ kilogramos en total. ¿Cuántos kilogramos pesa cada caja grande?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$8$",
+    "$13$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Corresponde al peso de una caja mediana ($m = 4$), no al de la caja grande.",
+    "Correcta. Al restar $m + g = 9$ de $3m + g = 17$ se obtiene $2m = 8$, así que $m = 4$ y luego $g = 9 - 4 = 5$.",
+    "Proviene de restar $17 - 9 = 8$ y tomar esa diferencia directamente como el peso de la caja grande en lugar del peso de dos cajas medianas.",
+    "Resulta de sumar $9 + 4$ en lugar de restar $9 - 4$ al sustituir $m = 4$ en $m + g = 9$."
+  ],
+  "solution": "Sea $m$ el peso de una caja mediana y $g$ el peso de una caja grande. Planteamos el sistema:\n\n$3m + g = 17$\n\n$m + g = 9$\n\nRestamos la segunda ecuación de la primera para eliminar $g$:\n\n$2m = 8 \\Rightarrow m = 4$\n\nSustituimos $m = 4$ en $m + g = 9$:\n\n$4 + g = 9 \\Rightarrow g = 5$\n\nCada caja grande pesa $5$ kilogramos. Comprobación: $3(4) + 5 = 17$ y $4 + 5 = 9$.",
+  "hint": "Plantea una ecuación para cada pesaje y compara la diferencia de peso entre ambos: corresponde a dos cajas medianas.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "13"
+    ]
+  }
+}

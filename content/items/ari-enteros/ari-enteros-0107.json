@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una papelería en Saltillo vende plumas en paquetes de $8$ piezas y cuadernos en paquetes de $6$ piezas. Un maestro quiere comprar la menor cantidad posible de paquetes para obtener exactamente el mismo número de plumas que de cuadernos y armar al menos $40$ juegos de una pluma con un cuaderno. ¿Cuántos paquetes de cuadernos debe comprar?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: corresponde a comprar $24$ juegos ($24 \\div 6 = 4$), usando el mcm pero olvidando la condición de armar al menos $40$ juegos.",
+    "Incorrecta: $6$ es la cantidad de paquetes de plumas ($48 \\div 8 = 6$), no la de paquetes de cuadernos.",
+    "Incorrecta: surge al tomar $42$ cuadernos ($6 \\times 7 = 42 \\ge 40$), sin notar que $42$ no es múltiplo de $8$ y no puede igualarse con paquetes de plumas.",
+    "Correcta: el menor múltiplo común de $8$ y $6$ que es al menos $40$ es $48$, y para obtener $48$ cuadernos se requieren $48 \\div 6 = 8$ paquetes."
+  ],
+  "solution": "Para tener la misma cantidad de plumas y cuadernos sin sobrantes, el número de juegos debe ser múltiplo común de $8$ y $6$.\n\n1. Calculamos el mínimo común múltiplo:\n$$\\text{mcm}(8, 6) = 24$$\n\n2. Los posibles totales de juegos son los múltiplos de $24$: $24, 48, 72, \\dots$\n\n3. Como se necesitan al menos $40$ juegos y la compra debe ser mínima, elegimos $48$ juegos.\n\n4. Dividimos entre las $6$ piezas que trae cada paquete de cuadernos:\n$$48 \\div 6 = 8$$\n\nEl maestro debe comprar $8$ paquetes de cuadernos.",
+  "hint": "Primero determina el menor múltiplo común de $8$ y $6$ que sea mayor o igual que $40$, y después convierte ese total en paquetes de cuadernos.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "8"
+    ]
+  }
+}

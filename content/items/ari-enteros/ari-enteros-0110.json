@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Para cuántos números enteros positivos $n$ el cociente $\\frac{n + 65}{n + 5}$ es un número entero?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de probar solo múltiplos de $5$ para $n$ ($5, 10, 15, 25, 55$), omitiendo las soluciones $n = 1$ y $n = 7$.",
+    "Incorrecta: se obtiene al contar solo los divisores propios de $60$ mayores o iguales que $6$ ($6, 10, 12, 15, 20, 30$), olvidando incluir $n + 5 = 60$ ($n = 55$).",
+    "Correcta: al reescribir la fracción como $1 + \\frac{60}{n + 5}$, se requiere que $n + 5$ sea un divisor de $60$ mayor o igual que $6$; hay $7$ divisores que cumplen esto ($6, 10, 12, 15, 20, 30, 60$).",
+    "Incorrecta: cuenta los $12$ divisores positivos de $60$ sin descartar los cinco menores o iguales que $5$ ($1, 2, 3, 4, 5$), los cuales producen valores de $n \\le 0$."
+  ],
+  "solution": "Separamos el numerador para despejar la parte divisible entre $n + 5$:\n\n$$\\frac{n + 65}{n + 5} = \\frac{(n + 5) + 60}{n + 5} = 1 + \\frac{60}{n + 5}$$\n\nPara que esta expresión sea un número entero, $n + 5$ debe ser un divisor positivo de $60$.\n\nFactorizamos $60 = 2^2 \\times 3 \\times 5$, por lo que tiene $(2 + 1)(1 + 1)(1 + 1) = 12$ divisores positivos:\n\n$$1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60$$\n\nComo $n$ debe ser un entero positivo ($n \\ge 1$), necesariamente se cumple $n + 5 \\ge 6$. Descartamos los cinco divisores menores o iguales que $5$ ($1, 2, 3, 4, 5$) y quedan $12 - 5 = 7$ divisores válidos:\n\n$$n + 5 \\in \\{6, 10, 12, 15, 20, 30, 60\\}$$\n\nEstos corresponden a los $7$ valores positivos $n \\in \\{1, 5, 7, 10, 15, 25, 55\\}$.",
+  "hint": "Reescribe $n + 65$ como $(n + 5) + 60$ para ver qué número debe ser dividido exactamente por $n + 5$, y no olvides la condición $n \\ge 1$.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "12"
+    ]
+  }
+}

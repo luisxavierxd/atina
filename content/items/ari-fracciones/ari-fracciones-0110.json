@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Dos garrafones, $A$ y $B$, contienen agua. Al inicio, el garrafón $A$ tiene $\\frac{3}{5}$ de la cantidad de agua que tiene el garrafón $B$. Primero se traspasa $\\frac{1}{4}$ del agua del garrafón $B$ al garrafón $A$. Después, se toma $0.2$ del agua que ahora tiene el garrafón $A$ y se vierte en el garrafón $B$. Al final de ambos movimientos, ¿qué fracción de la cantidad total de agua entre los dos garrafones queda en el garrafón $B$?",
+  "options": [
+    "$\\frac{17}{40}$",
+    "$\\frac{11}{25}$",
+    "$\\frac{23}{40}$",
+    "$\\frac{19}{32}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Esta fracción corresponde al agua final que queda en el garrafón $A$ ($\\frac{17}{40}$ del total), en lugar de la que queda en el garrafón $B$.",
+    "Este resultado se obtiene al interpretar erróneamente que $A$ tiene $\\frac{3}{5}$ del total y $B$ tiene $\\frac{2}{5}$ del total, lo que da $B = \\frac{3}{10} + 0.2\\left(\\frac{7}{10}\\right) = \\frac{11}{25}$.",
+    "Correcta: tomando $B = 20$ unidades y $A = 12$ (total $32$), tras el primer movimiento quedan $A = 17$ y $B = 15$; luego se pasan $0.2 \\times 17 = 3.4$ unidades a $B$, quedando $18.4$ de $32$, es decir, $\\frac{23}{40}$.",
+    "Este resultado proviene de sumar $0.2 = \\frac{1}{5}$ directamente a los $\\frac{3}{4}$ que quedaron en $B$ (sin aplicar $0.2$ al nuevo contenido de $A$) y dividir entre el total $\\frac{8}{5}$: $\\frac{19}{20} \\div \\frac{8}{5} = \\frac{19}{32}$."
+  ],
+  "solution": "Como solo se traspasa agua entre los dos garrafones, la cantidad total no cambia. Para trabajar con números cómodos, supongamos que al inicio el garrafón $B$ tiene $20$ unidades de agua:\n\n- Contenido inicial en $B$: $20$\n- Contenido inicial en $A$: $\\frac{3}{5} \\times 20 = 12$\n- Total de agua entre ambos garrafones: $20 + 12 = 32$\n\n**Primer movimiento:** se pasa $\\frac{1}{4}$ del agua de $B$ ($\\frac{1}{4} \\times 20 = 5$) hacia $A$:\n\n- Nuevo contenido en $B$: $20 - 5 = 15$\n- Nuevo contenido en $A$: $12 + 5 = 17$\n\n**Segundo movimiento:** se toma $0.2 = \\frac{1}{5}$ del nuevo contenido de $A$ ($0.2 \\times 17 = 3.4 = \\frac{17}{5}$) y se vierte en $B$:\n\n- Contenido final en $B$: $15 + 3.4 = 18.4 = \\frac{92}{5}$\n\nFinalmente, dividimos el agua final en $B$ entre el total ($32$):\n\n$$\\frac{\\frac{92}{5}}{32} = \\frac{92}{160} = \\frac{23}{40}$$\n\nEn el garrafón $B$ queda $\\frac{23}{40}$ del total de agua.",
+  "hint": "Asigna una cantidad inicial conveniente al garrafón $B$ (como $20$ unidades), sigue paso a paso el agua en cada garrafón y divide al final entre el total.",
+  "check": {
+    "answer": "Rational(23,40)",
+    "options": [
+      "Rational(17,40)",
+      "Rational(11,25)",
+      "Rational(23,40)",
+      "Rational(19,32)"
+    ]
+  }
+}

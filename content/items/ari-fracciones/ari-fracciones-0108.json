@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Al expresar la fracción $\\frac{11}{14}$ en forma decimal, ¿qué dígito ocupa la posición $55$ después del punto decimal?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $\\frac{11}{14} = 0.7\\overline{857142}$, con un dígito no periódico seguido de un periodo de $6$ dígitos; descontando la primera posición, $55 - 1 = 54 = 6 \\times 9$, así que la posición $55$ corresponde al último dígito del periodo, que es $2$.",
+    "Este dígito resulta de incluir erróneamente el primer $7$ dentro del bloque periódico (`7857142`, de longitud $7$); al dividir $55 = 7 \\times 7 + 6$, se toma el sexto dígito, que es $4$.",
+    "Este dígito se obtiene al suponer que el periodo de $6$ cifras empieza desde el primer decimal (`785714`); como $55 = 6 \\times 9 + 1$, se elige el primero ($7$).",
+    "Este dígito proviene de dividir $55$ entre $6$ sin descontar la primera cifra no periódica; con residuo $1$, se selecciona erróneamente la primera cifra del periodo ($8$)."
+  ],
+  "solution": "Realizamos la división $11 \\div 14$ paso a paso para identificar el periodo y sus residuos:\n\n- $110 \\div 14 = 7$, residuo $12$\n- $120 \\div 14 = 8$, residuo $8$\n- $80 \\div 14 = 5$, residuo $10$\n- $100 \\div 14 = 7$, residuo $2$\n- $20 \\div 14 = 1$, residuo $6$\n- $60 \\div 14 = 4$, residuo $4$\n- $40 \\div 14 = 2$, residuo $12$\n\nComo el residuo $12$ se repite, a partir del segundo decimal se repite el bloque de $6$ dígitos `857142`:\n\n$$\\frac{11}{14} = 0.7\\overline{857142}$$\n\nLa posición $1$ es el dígito no periódico $7$. Las siguientes $54$ posiciones (de la $2$ a la $55$) pertenecen al bloque periódico:\n\n$$55 - 1 = 54 = 6 \\times 9$$\n\nAl ser un múltiplo exacto de $6$, la posición $55$ coincide con el sexto y último dígito del periodo `857142`, que es $2$.",
+  "hint": "Divide $11$ entre $14$ hasta que se repita un residuo; presta atención a si el primer dígito decimal forma parte o no del periodo.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "4",
+      "7",
+      "8"
+    ]
+  }
+}

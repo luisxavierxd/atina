@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una universidad de Toluca, un estudiante debe agendar $3$ asesorías individuales en días distintos de lunes a viernes: una de Cálculo, una de Física y una de Química. Si la asesoría de Cálculo debe realizarse en algún día anterior al de la asesoría de Física (sin necesidad de que sean consecutivos), ¿de cuántas maneras diferentes puede programar sus $3$ asesorías?",
+  "options": [
+    "$10$",
+    "$12$",
+    "$30$",
+    "$60$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Este valor es $\\binom{5}{3} = 10$, que solo cuenta las maneras de elegir los $3$ días sin distinguir qué materia se asigna a cada día.",
+    "Este resultado se obtiene al suponer erróneamente que Cálculo y Física deben ir en días consecutivos: $4$ pares de días seguidos por $3$ días restantes para Química ($4 \\times 3 = 12$).",
+    "Correcta. Sin restricciones hay $5 \\times 4 \\times 3 = 60$ horarios posibles; por simetría, en exactamente la mitad de ellos Cálculo ocurre antes que Física, lo que da $\\frac{60}{2} = 30$.",
+    "Este valor corresponde a $5 \\times 4 \\times 3 = 60$, que cuenta todos los horarios posibles sin aplicar la condición de que Cálculo sea antes que Física."
+  ],
+  "solution": "**Método 1 (por simetría):**\n1. Sin restricciones, hay $5$ días posibles para Cálculo, $4$ días restantes para Física y $3$ para Química:\n$$5 \\times 4 \\times 3 = 60$$\n2. En cada horario posible, o bien Cálculo está antes que Física o bien Física está antes que Cálculo, y ambos casos ocurren la misma cantidad de veces. Por lo tanto:\n$$\\frac{60}{2} = 30$$\n\n**Método 2 (eligiendo días):**\n1. Elegir $3$ días de los $5$ hábiles: $\\binom{5}{3} = 10$.\n2. Asignar Química a cualquiera de esos $3$ días ($3$ opciones).\n3. Los $2$ días restantes quedan determinados de una sola forma: el más temprano para Cálculo y el otro para Física.\n$$10 \\times 3 = 30$$\n\nEl estudiante puede programar sus asesorías de **$30$** maneras diferentes.",
+  "hint": "Calcula primero todos los horarios posibles sin la restricción y observa qué fracción de ellos tiene a Cálculo antes que a Física.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "10",
+      "12",
+      "30",
+      "60"
+    ]
+  }
+}

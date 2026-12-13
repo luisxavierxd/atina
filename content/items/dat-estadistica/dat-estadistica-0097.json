@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0097",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un torneo escolar de ajedrez en Zacatecas participaron $30$ estudiantes. La siguiente tabla muestra cuántos partidos ganó cada participante:\n\n| Partidos ganados | Número de estudiantes |\n| :---: | :---: |\n| $0$ | $2$ |\n| $1$ | $8$ |\n| $2$ | $4$ |\n| $3$ | $6$ |\n| $4$ | $5$ |\n| $5$ | $5$ |\n\n¿Cuál es la mediana del número de partidos ganados por los $30$ estudiantes?",
+  "options": [
+    "$1$",
+    "$2.5$",
+    "$3$",
+    "$5$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecto: $1$ corresponde a la moda (el valor con mayor frecuencia, $8$ estudiantes), no a la mediana.",
+    "Incorrecto: $2.5$ es la mediana de los valores $0, 1, 2, 3, 4, 5$ sin tomar en cuenta cuántos estudiantes obtuvieron cada resultado.",
+    "Correcto: al haber $30$ estudiantes, la mediana es el promedio de los datos en las posiciones $15$ y $16$; las frecuencias acumuladas hasta $2$ partidos suman $2 + 8 + 4 = 14$, por lo que las posiciones $15$ a $20$ corresponden a $3$ partidos ganados.",
+    "Incorrecto: $5$ corresponde a la mediana de la columna de frecuencias ($2, 4, 5, 5, 6, 8$) o al rango ($5 - 0 = 5$), no a la mediana de los partidos ganados."
+  ],
+  "solution": "1. Como hay $30$ datos en total (un número par), la mediana es el promedio de los valores que ocupan las posiciones $15$ y $16$ una vez ordenados.\n\n2. Calculamos las frecuencias acumuladas:\n- Hasta $0$ partidos: $2$ estudiantes (posiciones $1$ a $2$).\n- Hasta $1$ partido: $2 + 8 = 10$ estudiantes (posiciones $3$ a $10$).\n- Hasta $2$ partidos: $10 + 4 = 14$ estudiantes (posiciones $11$ a $14$).\n- Hasta $3$ partidos: $14 + 6 = 20$ estudiantes (posiciones $15$ a $20$).\n\n3. Tanto el dato $15$ como el dato $16$ son iguales a $3$, por lo que:\n$$\\text{Mediana} = \\frac{3 + 3}{2} = 3$$",
+  "hint": "Con $30$ estudiantes, busca qué valor ocupan las posiciones $15$ y $16$ usando sumas acumuladas de la segunda columna.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "1",
+      "Rational(5,2)",
+      "3",
+      "5"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Un taller de serigrafía en Puebla cobra $180$ pesos de costo fijo por preparar la malla y $50$ pesos por cada playera estampada. Si un equipo escolar cuenta con un presupuesto máximo de $770$ pesos, ¿cuál es la mayor cantidad de playeras que puede mandar estampar?",
+  "options": [
+    "$11$",
+    "$12$",
+    "$15$",
+    "$19$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. De $180 + 50x \\le 770$ se obtiene $50x \\le 590$ y $x \\le 11.8$; como el número de playeras debe ser entero y no exceder el presupuesto, el máximo es $11$.",
+    "Incorrecta. Resulta de redondear $11.8$ al entero más cercano ($12$), pero $12$ playeras cuestan $180 + 50(12) = 780$ pesos y rebasan el presupuesto.",
+    "Incorrecta. Se obtiene al omitir el costo fijo de $180$ pesos y dividir directamente $770 \\div 50 = 15.4$, tomando $15$.",
+    "Incorrecta. Surge al sumar el costo fijo al presupuesto en lugar de restarlo: $(770 + 180) \\div 50 = 950 \\div 50 = 19$."
+  ],
+  "solution": "Sea $x$ la cantidad de playeras estampadas. El costo total no debe superar los $770$ pesos:\n\n$$180 + 50x \\le 770$$\n\nRestamos $180$ en ambos lados:\n\n$$50x \\le 590$$\n\nDividimos entre $50$:\n\n$$x \\le \\frac{590}{50} = 11.8$$\n\nComo $x$ debe ser un número entero y no se puede exceder el presupuesto, la mayor cantidad posible es $11$ playeras.\n\nVerificación: $180 + 50(11) = 730 \\le 770$, mientras que $180 + 50(12) = 780 > 770$.",
+  "hint": "Plantea una inecuación con $\\le 770$ y ten cuidado al elegir el entero cuando el cociente no sea exacto.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "11",
+      "12",
+      "15",
+      "19"
+    ]
+  }
+}

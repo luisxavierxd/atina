@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Dado el siguiente sistema de ecuaciones:\n\n$2x + y = 15$\n\n$x - y = 6$\n\n¿Cuál es el valor de $x$?",
+  "options": [
+    "$1$",
+    "$3$",
+    "$7$",
+    "$9$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde al valor de $y$ ($7 - y = 6 \\Rightarrow y = 1$), no al de $x$.",
+    "Resulta de sumar los términos en $x$ ($3x$), pero restar los lados derechos ($15 - 6 = 9$), obteniendo $3x = 9$.",
+    "Correcta. Al sumar ambas ecuaciones se elimina $y$ y se obtiene $3x = 21$, por lo que $x = 7$.",
+    "Proviene de restar la segunda ecuación a la primera suponiendo erróneamente que $+y$ y $-y$ se cancelan al restarse ($2x - x = 15 - 6$)."
+  ],
+  "solution": "Como los coeficientes de $y$ son opuestos ($+1$ y $-1$), sumamos ambas ecuaciones término a término:\n\n$(2x + y) + (x - y) = 15 + 6$\n\n$3x = 21$\n\n$x = \\frac{21}{3} = 7$\n\nSi verificamos con $y = 7 - 6 = 1$, se cumple $2(7) + 1 = 15$ y $7 - 1 = 6$.",
+  "hint": "Observa los signos de $y$ en las dos ecuaciones: si las sumas término a término, esa incógnita se elimina de inmediato.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "1",
+      "3",
+      "7",
+      "9"
+    ]
+  }
+}

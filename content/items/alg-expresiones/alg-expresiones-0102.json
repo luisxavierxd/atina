@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "¿Cuál es el resultado de simplificar la expresión $3(2y + 5) + 2(y - 1)$?",
+  "options": [
+    "$8y + 4$",
+    "$8y + 17$",
+    "$5y + 13$",
+    "$8y + 13$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Ocurre al olvidar multiplicar los términos constantes dentro de los paréntesis por $3$ y $2$, escribiendo $6y + 5 + 2y - 1 = 8y + 4$.",
+    "Incorrecta. Resulta de un error de signo al multiplicar $2(-1)$, sumando $15 + 2 = 17$ en lugar de restar $15 - 2$.",
+    "Incorrecta. Se obtiene al sumar $3 + 2 = 5$ como coeficiente de $y$ en lugar de multiplicar $3(2y) = 6y$ y luego sumar $2y$.",
+    "Correcta. Al aplicar la propiedad distributiva resulta $6y + 15 + 2y - 2$, y al reducir términos semejantes se obtiene $8y + 13$."
+  ],
+  "solution": "1. Aplicamos la propiedad distributiva en cada paréntesis:\n\n$$3(2y + 5) + 2(y - 1) = 6y + 15 + 2y - 2$$\n\n2. Agrupamos y reducimos términos semejantes:\n\n$$(6y + 2y) + (15 - 2) = 8y + 13$$",
+  "hint": "Primero multiplica cada número exterior por todos los términos dentro de su paréntesis y después suma los términos semejantes.",
+  "check": {
+    "answer": "8*y + 13",
+    "options": [
+      "8*y + 4",
+      "8*y + 17",
+      "5*y + 13",
+      "8*y + 13"
+    ]
+  }
+}

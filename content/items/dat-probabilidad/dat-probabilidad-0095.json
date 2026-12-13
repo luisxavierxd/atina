@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0095",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una caja de una papelería en Oaxaca hay $3$ lápices azules y $7$ lápices rojos. Si se toma un lápiz al azar, ¿cuál es la probabilidad de que sea azul?",
+  "options": [
+    "$\\frac{3}{10}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{3}{7}$",
+    "$\\frac{7}{10}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: hay $3$ lápices azules de un total de $3 + 7 = 10$ lápices, por lo que la probabilidad es $\\frac{3}{10}$.",
+    "Incorrecta: surge de pensar que al haber $3$ lápices azules la probabilidad es $\\frac{1}{3}$, sin considerar el total de lápices.",
+    "Incorrecta: divide los lápices azules entre los rojos ($3$ entre $7$) en lugar de dividir entre el total de lápices.",
+    "Incorrecta: corresponde a la probabilidad de sacar un lápiz rojo, no uno azul."
+  ],
+  "solution": "1. Calculamos el total de lápices en la caja:\n$$3 + 7 = 10$$\n2. Los casos favorables (lápices azules) son $3$.\n3. Aplicamos la definición de probabilidad clásica:\n$$P(\\text{azul}) = \\frac{3}{10}$$",
+  "hint": "Suma primero todos los lápices para conocer el total de resultados posibles y luego coloca los lápices azules en el numerador.",
+  "check": {
+    "answer": "Rational(3,10)",
+    "options": [
+      "Rational(3,10)",
+      "Rational(1,3)",
+      "Rational(3,7)",
+      "Rational(7,10)"
+    ]
+  }
+}

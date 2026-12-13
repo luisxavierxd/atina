@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Si $x = 4$ es una solución de la ecuación $x^2 + bx - 28 = 0$, ¿cuál es el valor de $b$?",
+  "options": [
+    "$-11$",
+    "$-3$",
+    "$3$",
+    "$11$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resulta de sumar $16 + 28 = 44$ en lugar de restarlos y cambiar el signo al despejar ($4b = -44$, de donde $b = -11$).",
+    "Incorrecta: se obtiene por un error de signo al despejar $4b - 12 = 0$, escribiendo $4b = -12$ y obteniendo $b = -3$.",
+    "Correcta: al sustituir $x = 4$ se obtiene $16 + 4b - 28 = 0$, es decir, $4b = 12$, de donde $b = 3$.",
+    "Incorrecta: surge al sumar $16$ y $28$ en lugar de respetar el signo menos ($4b = 44$, lo que da $b = 11$)."
+  ],
+  "solution": "Como $x = 4$ es solución, debe satisfacer la ecuación al sustituirla:\n\n$$(4)^2 + b(4) - 28 = 0$$\n$$16 + 4b - 28 = 0$$\n$$4b - 12 = 0$$\n$$4b = 12$$\n$$b = 3$$\n\nPor lo tanto, el valor de $b$ es $3$.",
+  "hint": "Sustituye $x = 4$ directamente en la ecuación y despeja la incógnita $b$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-11",
+      "-3",
+      "3",
+      "11"
+    ]
+  }
+}

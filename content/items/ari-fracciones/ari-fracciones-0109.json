@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una fracción irreducible $\\frac{p}{q}$, con $p$ y $q$ enteros positivos, cumple dos condiciones: al sumar $1$ al numerador se obtiene una fracción equivalente a $0.8\\overline{3}$, y al sumar $3$ al denominador se obtiene una fracción equivalente a $0.\\overline{7}$. ¿Cuál es el valor de $p + q$?",
+  "options": [
+    "$43$",
+    "$109$",
+    "$113$",
+    "$269$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Este valor surge al olvidar multiplicar el $3$ por $7$ en la ecuación $9p = 7(q + 3)$ y escribir $9p = 7q + 3$, lo cual conduce a $p = 19$, $q = 24$ y $p + q = 43$.",
+    "Correcta: al convertir $0.8\\overline{3} = \\frac{5}{6}$ y $0.\\overline{7} = \\frac{7}{9}$ se plantea el sistema $6(p+1)=5q$ y $9p=7(q+3)$, cuya solución es $p = 49$ y $q = 60$, por lo que $p + q = 109$.",
+    "Este valor se obtiene tras encontrar correctamente $p = 49$ y $q = 60$, pero sumar el numerador aumentado ($p + 1 = 50$) con el denominador aumentado ($q + 3 = 63$).",
+    "Este resultado aparece al truncar $0.8\\overline{3}$ como $0.8 = \\frac{4}{5}$ en lugar de $\\frac{5}{6}$, lo que da $p = 119$, $q = 150$ y $p + q = 269$."
+  ],
+  "solution": "Primero convertimos ambos decimales periódicos a fracciones simplificadas:\n\n$$0.8\\overline{3} = \\frac{83 - 8}{90} = \\frac{75}{90} = \\frac{5}{6}$$\n\n$$0.\\overline{7} = \\frac{7}{9}$$\n\nCon las dos condiciones del enunciado planteamos las proporciones:\n\n1. $\\frac{p + 1}{q} = \\frac{5}{6} \\implies 6p + 6 = 5q$\n2. $\\frac{p}{q + 3} = \\frac{7}{9} \\implies 9p = 7q + 21 \\implies 7q = 9p - 21$\n\nMultiplicamos la primera ecuación por $7$ y la segunda por $5$ para igualar $35q$:\n\n$$7(6p + 6) = 5(9p - 21)$$\n$$42p + 42 = 45p - 105$$\n$$147 = 3p \\implies p = 49$$\n\nSustituimos $p = 49$ en $5q = 6p + 6$:\n\n$$5q = 6(49) + 6 = 300 \\implies q = 60$$\n\nVerificamos que $\\frac{49}{60}$ es irreducible ($\\frac{50}{60} = \\frac{5}{6}$ y $\\frac{49}{63} = \\frac{7}{9}$). Por lo tanto:\n\n$$p + q = 49 + 60 = 109$$",
+  "hint": "Convierte primero $0.8\\overline{3}$ y $0.\\overline{7}$ a fracciones simplificadas y luego plantea dos ecuaciones en términos de $p$ y $q$.",
+  "check": {
+    "answer": "109",
+    "options": [
+      "43",
+      "109",
+      "113",
+      "269"
+    ]
+  }
+}

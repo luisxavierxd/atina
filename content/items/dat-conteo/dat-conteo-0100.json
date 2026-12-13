@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0100",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Para decorar un patio en Oaxaca, se colgarán en línea recta $7$ banderines de papel picado del mismo tamaño: $3$ verdes, $2$ blancos y $2$ rojos. Si los banderines del mismo color son indistinguibles entre sí, ¿cuántas secuencias visualmente distintas se pueden formar?",
+  "options": [
+    "$210$",
+    "$420$",
+    "$840$",
+    "$5040$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Se eligen $3$ de los $7$ lugares para los banderines verdes de $\\binom{7}{3} = 35$ maneras y $2$ de los $4$ lugares restantes para los blancos de $\\binom{4}{2} = 6$ maneras (los rojos ocupan los $2$ lugares sobrantes), obteniendo $35 \\times 6 = 210$.",
+    "Este resultado corresponde a calcular $\\frac{7!}{3!\\,2!} = 420$, olvidando dividir también entre $2!$ por los dos banderines rojos indistinguibles.",
+    "Este valor resulta de calcular $\\frac{7!}{3!} = 840$, tomando en cuenta solo la repetición de los banderines verdes y omitiendo la de los blancos y los rojos.",
+    "Este número es $7! = 5040$, que cuenta todas las permutaciones como si los $7$ banderines fueran distintos entre sí."
+  ],
+  "solution": "Podemos construir la secuencia eligiendo las posiciones para cada color:\n\n1. Elegir los $3$ lugares (de $7$) donde irán los banderines verdes:\n$$\\binom{7}{3} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35$$\n2. De los $4$ lugares restantes, elegir los $2$ donde irán los banderines blancos:\n$$\\binom{4}{2} = \\frac{4 \\times 3}{2 \\times 1} = 6$$\n3. Los $2$ lugares que sobran quedan automáticamente para los banderines rojos ($1$ opción).\n\nMultiplicando las opciones:\n$$35 \\times 6 \\times 1 = 210$$\n\n(Equivalentemente, $\\frac{7!}{3!\\,2!\\,2!} = \\frac{5040}{6 \\times 2 \\times 2} = 210$.)\n\nSe pueden formar **$210$** secuencias visualmente distintas.",
+  "hint": "En lugar de ordenar los $7$ banderines como si fueran diferentes, elige primero en qué posiciones van los verdes y luego en qué posiciones restantes van los blancos.",
+  "check": {
+    "answer": "210",
+    "options": [
+      "210",
+      "420",
+      "840",
+      "5040"
+    ]
+  }
+}

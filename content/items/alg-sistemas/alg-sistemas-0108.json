@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En un museo de historia, el boleto de entrada general cuesta $90$ pesos y el boleto con credencial de estudiante cuesta $50$ pesos. Un grupo de $16$ visitantes pagó en total $1\\,080$ pesos por sus entradas. ¿Cuántos boletos con credencial de estudiante compró el grupo?",
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Corresponde a la cantidad de boletos de entrada general ($g = 7$), no a los de estudiante.",
+    "Resulta de repartir los $16$ visitantes en dos mitades iguales sin usar el costo total.",
+    "Correcta. Del sistema $g + e = 16$ y $90g + 50e = 1\\,080$ se obtiene $4e = 36$, por lo que $e = 9$.",
+    "Proviene de dividir el gasto total entre el precio de un boleto general ($1\\,080 \\div 90 = 12$), ignorando que hubo boletos de estudiante."
+  ],
+  "solution": "Sea $g$ la cantidad de boletos de entrada general y $e$ la cantidad de boletos de estudiante:\n\n$g + e = 16$\n\n$90g + 50e = 1\\,080$\n\nDividimos la segunda ecuación entre $10$ para simplificar:\n\n$9g + 5e = 108$\n\nDespejamos $g = 16 - e$ de la primera ecuación y sustituimos en la segunda:\n\n$9(16 - e) + 5e = 108$\n\n$144 - 9e + 5e = 108$\n\n$-4e = 108 - 144 = -36$\n\n$e = \\frac{-36}{-4} = 9$\n\nComprobación: $g = 16 - 9 = 7$, y $90(7) + 50(9) = 630 + 450 = 1\\,080$.",
+  "hint": "Escribe una ecuación para el total de boletos y otra para el pago total; puedes dividir la segunda entre $10$ antes de resolver.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "12"
+    ]
+  }
+}

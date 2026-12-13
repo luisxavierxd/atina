@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0093",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "Una ménsula metálica para sostener una repisa tiene forma de triángulo rectángulo cuyos ángulos agudos miden $30^\\circ$ y $60^\\circ$. Si el cateto opuesto al ángulo de $30^\\circ$ mide $6\\text{ cm}$, ¿cuánto mide la hipotenusa de la ménsula?",
+  "options": [
+    "$6\\sqrt{2}\\text{ cm}$",
+    "$6\\sqrt{3}\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$18\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Aplica el factor $\\sqrt{2}$ del triángulo notable $45^\\circ$-$45^\\circ$-$90^\\circ$ en lugar de la relación del triángulo $30^\\circ$-$60^\\circ$-$90^\\circ$.",
+    "Incorrecta. Calcula la longitud del otro cateto (el opuesto al ángulo de $60^\\circ$, que mide $6\\sqrt{3}\\text{ cm}$) en lugar de la hipotenusa.",
+    "Correcta. En un triángulo rectángulo de $30^\\circ$-$60^\\circ$-$90^\\circ$, la hipotenusa mide el doble del cateto opuesto al ángulo de $30^\\circ$, es decir, $2 \\times 6 = 12\\text{ cm}$.",
+    "Incorrecta. Multiplica la longitud del cateto por $3$ ($6 \\times 3 = 18$) al confundir las proporciones del triángulo notable."
+  ],
+  "solution": "En todo triángulo rectángulo notable con ángulos de $30^\\circ$, $60^\\circ$ y $90^\\circ$, las longitudes de sus lados guardan la razón $1 : \\sqrt{3} : 2$, donde:\n- El cateto opuesto a $30^\\circ$ mide $a$.\n- El cateto opuesto a $60^\\circ$ mide $a\\sqrt{3}$.\n- La hipotenusa mide $2a$.\n\nComo $a = 6\\text{ cm}$, la hipotenusa mide:\n\n$$2a = 2(6) = 12\\text{ cm}$$",
+  "hint": "Recuerda la relación entre el cateto menor y la hipotenusa en un triángulo notable de $30^\\circ$-$60^\\circ$-$90^\\circ$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6*sqrt(2)",
+      "6*sqrt(3)",
+      "12",
+      "18"
+    ]
+  }
+}

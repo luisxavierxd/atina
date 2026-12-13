@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0098",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "gemini-4-neon-high",
+    "batch": "2026-12-13-q8yq"
+  },
+  "stem": "En una clase de música en Querétaro hay dos bolsas con fichas: la primera contiene $3$ fichas blancas y $2$ negras, y la segunda contiene $1$ ficha azul y $3$ verdes. Si un alumno saca al azar una ficha de cada bolsa, ¿cuál es la probabilidad de obtener una ficha blanca y una azul?",
+  "options": [
+    "$\\frac{1}{10}$",
+    "$\\frac{3}{20}$",
+    "$\\frac{4}{9}$",
+    "$\\frac{17}{20}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: utiliza las $2$ fichas negras en lugar de las $3$ blancas ($\\frac{2}{5} \\times \\frac{1}{4} = \\frac{1}{10}$).",
+    "Correcta: los eventos son independientes, así que se multiplican sus probabilidades: $\\frac{3}{5} \\times \\frac{1}{4} = \\frac{3}{20}$.",
+    "Incorrecta: suma los numeradores y los denominadores por separado ($\\frac{3+1}{5+4} = \\frac{4}{9}$).",
+    "Incorrecta: suma las probabilidades de ambos eventos ($\\frac{3}{5} + \\frac{1}{4} = \\frac{17}{20}$) en vez de multiplicarlas."
+  ],
+  "solution": "1. Probabilidad de sacar ficha blanca de la primera bolsa ($3 + 2 = 5$ fichas):\n$$P(\\text{blanca}) = \\frac{3}{5}$$\n2. Probabilidad de sacar ficha azul de la segunda bolsa ($1 + 3 = 4$ fichas):\n$$P(\\text{azul}) = \\frac{1}{4}$$\n3. Como las extracciones son independientes, multiplicamos:\n$$P(\\text{blanca y azul}) = \\frac{3}{5} \\times \\frac{1}{4} = \\frac{3}{20}$$",
+  "hint": "Obtén por separado la probabilidad en cada bolsa y recuerda qué operación se usa para que ocurran dos eventos independientes a la vez.",
+  "check": {
+    "answer": "Rational(3,20)",
+    "options": [
+      "Rational(1,10)",
+      "Rational(3,20)",
+      "Rational(4,9)",
+      "Rational(17,20)"
+    ]
+  }
+}
