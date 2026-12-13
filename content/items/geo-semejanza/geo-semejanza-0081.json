@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un diseñador gráfico amplía el logotipo triangular de una cafetería manteniendo exactamente la misma forma. En el diseño original, el lado más corto mide $4\\text{ cm}$ y el lado más largo mide $9\\text{ cm}$. Si en la ampliación el lado más corto mide $12\\text{ cm}$, ¿cuántos centímetros mide el lado más largo?",
   "answer": "27",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un vitral tiene forma de trapecio $ABCD$, con los vértices nombrados en orden consecutivo y las bases $AB$ y $CD$ paralelas. Sus diagonales $AC$ y $BD$ se cruzan en el punto $P$, dividiendo el vitral en cuatro regiones triangulares. Si el área del triángulo $APB$ es de $8\\text{ dm}^2$ y el área del triángulo $CPD$ es de $18\\text{ dm}^2$, ¿cuántos decímetros cuadrados mide el área total del vitral?",
   "answer": "50",

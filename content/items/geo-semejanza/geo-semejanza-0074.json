@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En Hermosillo, un técnico instala un panel solar inclinado a $30^\\circ$ respecto a una azotea horizontal. La proyección horizontal del panel sobre la azotea mide $120\\text{ cm}$ y desde el extremo superior del panel baja un soporte vertical perpendicular a la azotea. ¿Cuál es la altura del soporte vertical?",
   "options": [

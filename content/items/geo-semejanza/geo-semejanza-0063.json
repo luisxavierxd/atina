@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un taller de velas náuticas en Mazatlán confecciona dos velas triangulares semejantes. Los lados de la vela pequeña miden $4\\text{ m}$, $6\\text{ m}$ y $8\\text{ m}$. Si el lado más largo de la vela grande mide $20\\text{ m}$, ¿cuál es el perímetro de la vela grande?",
   "options": [

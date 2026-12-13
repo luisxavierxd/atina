@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Dos calles rectas y paralelas, Norte y Sur, son cruzadas en diagonal por una calzada recta. Si el ángulo agudo formado entre la calzada y la calle Norte mide $3x$ grados y el ángulo obtuso formado entre la calzada y la calle Sur mide $7x$ grados, ¿cuánto mide el ángulo obtuso?",
   "options": [

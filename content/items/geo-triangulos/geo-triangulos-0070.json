@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un terreno triangular $ABC$, el lado $AB$ mide $8\\text{ m}$, el ángulo en $A$ mide $45^\\circ$ y el ángulo en $C$ mide $75^\\circ$. ¿Cuánto mide la altura del triángulo trazada desde el vértice $C$ hacia el lado $AB$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una estructura metálica triangular $ABC$ se coloca entre dos rieles horizontales paralelos $L_1$ y $L_2$: el lado $AB$ descansa sobre el riel inferior $L_1$ y el vértice $C$ toca el riel superior $L_2$, de modo que los ángulos interiores $\\angle CAB$ y $\\angle CBA$ son agudos. Si $\\angle CAB$ mide $54^\\circ$ y el ángulo agudo que forma el lado $BC$ con el riel superior $L_2$ mide $68^\\circ$, ¿cuánto mide el ángulo interior $\\angle ACB$?",
   "options": [

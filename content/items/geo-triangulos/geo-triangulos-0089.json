@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una reserva natural de Chiapas, dos senderos rectos parten de un mismo mirador formando un ángulo de $120^\\circ$ entre sí. Un sendero mide $8\\text{ km}$ hasta una cascada y el otro mide $7\\text{ km}$ hasta un embarcadero. ¿Cuántos kilómetros mide la distancia en línea recta entre la cascada y el embarcadero?",
   "answer": "13",

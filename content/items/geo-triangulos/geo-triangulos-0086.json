@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un triángulo $ABC$, el ángulo exterior en el vértice $C$ mide $128^\\circ$. Si la medida del ángulo interior en $A$ excede en $15^\\circ$ a la medida del ángulo interior en $B$, ¿cuántos grados mide el ángulo interior en $A$?",
   "answer": "71.5",

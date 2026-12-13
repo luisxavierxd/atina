@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un terreno plano en Guanajuato se diseña un jardín con forma de triángulo rectángulo cuyos catetos miden $9\\text{ m}$ y $12\\text{ m}$. Se construye un andador recto desde el vértice del ángulo recto de manera perpendicular a la hipotenusa. ¿Cuántos metros mide este andador?",
   "answer": "7.2",

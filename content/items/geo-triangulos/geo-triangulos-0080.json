@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una tarjeta rectangular $ABCD$ mide $4\\text{ cm}$ de ancho ($AB = 4\\text{ cm}$) y $6\\text{ cm}$ de largo ($BC = 6\\text{ cm}$). La tarjeta se dobla en línea recta de manera que el vértice $C$ coincida exactamente con el vértice opuesto $A$, formando un pliegue que corta al lado $BC$ en el punto $P$. ¿Cuál es la longitud del segmento $PC$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Para reforzar una ventana rectangular de madera en un taller, se coloca un listón diagonal que une dos esquinas opuestas. Si la ventana mide $60\\text{ cm}$ de ancho y $80\\text{ cm}$ de alto, ¿cuánto mide el listón diagonal?",
   "options": [

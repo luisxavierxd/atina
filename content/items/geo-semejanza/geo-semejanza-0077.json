@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un terreno plano en San Luis Potosí, un dron asciende verticalmente y permanece suspendido a $45\\text{ m}$ de altura sobre su punto de despegue. Desde el dron, el ángulo de depresión hacia una señal colocada en el suelo es de $60^\\circ$. ¿A qué distancia en línea recta se encuentra el dron de la señal?",
   "options": [

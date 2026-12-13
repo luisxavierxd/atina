@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un triángulo rectángulo $ABC$, el ángulo recto está en el vértice $C$ y el ángulo interior en $A$ mide $60^\\circ$. Si el cateto $BC$ mide $9\\sqrt{3}\\text{ cm}$, ¿cuántos centímetros mide la hipotenusa $AB$?",
   "answer": "18",

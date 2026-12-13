@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-12-ixbb"
+    "batch": "2026-12-12-ixbb",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un triángulo rectángulo $\\triangle ABC$, con ángulo recto en $B$, se ubica un punto $D$ sobre el cateto $BC$ de tal manera que $\\angle BAD = 30^\\circ$ y $\\angle BAC = 60^\\circ$. Si el segmento $CD$ mide $12\\text{ cm}$, ¿cuál es el área del triángulo $\\triangle ABC$?",
   "options": [
