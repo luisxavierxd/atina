@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0065",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0065",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué enunciado conviene agregar después de (3) para dar un detalle de la tormenta?",
+      "options": [
+        "Ya habíamos llegado al rancho cuando empezó a llover.",
+        "Los truenos retumbaban en los cerros y las ramas golpeaban el techo de la camioneta.",
+        "Mi abuela prepara el mejor café del mundo.",
+        "La lluvia es agua que cae de las nubes."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice (5), donde aún no han llegado.",
+        "Describe la tormenta y se integra al relato.",
+        "Anticipa algo que corresponde a la escena final.",
+        "Define una obviedad que rompe el tono narrativo."
+      ],
+      "solution": "Una adición narrativa debe aportar un detalle que enriquezca la escena sin contradecir el resto.",
+      "hint": "Comprueba que no contradiga los otros enunciados.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál reescritura de (2) concreta el cambio del clima?",
+      "options": [
+        "(2): El cielo se cubrió de nubes grises y el viento empezó a mover las ramas de los pinos antes de que llegáramos.",
+        "(2): El clima empezó a cambiar de una manera u otra antes de que llegáramos.",
+        "(2): El cielo estaba despejado y no se veía ninguna nube.",
+        "(2): El clima de la sierra es cambiante en todas las estaciones del año."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Describe cómo cambió el clima con imágenes concretas.",
+        "Sigue siendo vaga.",
+        "Contradice la idea de un cambio hacia la tormenta.",
+        "Generaliza sobre el clima y pierde la escena."
+      ],
+      "solution": "Particularizar es sustituir «el clima cambió» por imágenes concretas.",
+      "hint": "Busca la opción que muestre el cambio con detalles.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): Mi papá detuvo la camioneta porque la lluvia se calmó y seguimos despacio hasta ver la luz del rancho.",
+        "(4) y (5): Mi papá detuvo la camioneta, esperamos con las luces, la lluvia se calmó, seguimos despacio.",
+        "(4) y (5): Mi papá detuvo la camioneta y esperamos con las luces encendidas hasta que la lluvia se calmó; entonces seguimos despacio hasta ver la luz del rancho.",
+        "(4) y (5): Cuando la lluvia se calmó, mi papá detuvo la camioneta y nos quedamos esperando."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Invierte la causa: detuvo la camioneta antes de que se calmara la lluvia.",
+        "Comas en cadena, sin nexos y con datos incompletos.",
+        "Ordena la secuencia temporal y conserva todos los datos.",
+        "Invierte el orden de los hechos y omite que siguieron el camino."
+      ],
+      "solution": "La clave respeta el orden cronológico y conserva todos los hechos.",
+      "hint": "Verifica el orden de los acontecimientos.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (6) sustituye «café y pan caliente» por una expresión general?",
+      "options": [
+        "(6): Mi abuela nos esperaba en la puerta con café.",
+        "(6): Mi abuela nos esperaba en la puerta con café, pan caliente y chocolate.",
+        "(6): Mi abuela nos esperaba en la puerta con las manos vacías.",
+        "(6): Mi abuela nos esperaba en la puerta con algo caliente para recibirnos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Deja un solo elemento.",
+        "Amplía la lista en lugar de generalizar.",
+        "Contradice la calidez de la escena.",
+        "«Algo caliente para recibirnos» agrupa café y pan caliente."
+      ],
+      "solution": "La clave sustituye la lista por una expresión que la abarca.",
+      "hint": "Elige la expresión que englobe café y pan.",
+      "operation": "generalización"
+    }
+  ]
+}

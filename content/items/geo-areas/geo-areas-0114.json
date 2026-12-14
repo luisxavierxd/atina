@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En una pieza cuadrada de tela de lado $12\\text{ cm}$ se recorta, en cada esquina, un cuarto de círculo de radio $6\\text{ cm}$. ¿Cuál es el área de la tela que queda?",
+  "options": [
+    "$(144-36\\pi)\\text{ cm}^2$",
+    "$(144-18\\pi)\\text{ cm}^2$",
+    "$(144-12\\pi)\\text{ cm}^2$",
+    "$(144-9\\pi)\\text{ cm}^2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Cuatro cuartos suman un círculo de radio $6$.",
+    "Resta sólo medio círculo.",
+    "Usa $2\\pi r$ en lugar de $\\pi r^2$.",
+    "Resta sólo un cuarto de círculo."
+  ],
+  "solution": "Los cuatro cuartos forman un círculo de radio $6$: área $36\\pi$.\n\nQueda $144-36\\pi\\text{ cm}^2$.",
+  "hint": "Los cuatro cuartos de círculo forman un círculo completo.",
+  "check": {
+    "answer": "144-36*pi",
+    "options": [
+      "144-36*pi",
+      "144-18*pi",
+      "144-12*pi",
+      "144-9*pi"
+    ]
+  }
+}

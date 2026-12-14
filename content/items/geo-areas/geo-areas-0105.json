@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una lata cilíndrica tiene radio de $3\\text{ cm}$ y altura de $10\\text{ cm}$. ¿Cuál es su volumen?",
+  "options": [
+    "$30\\pi\\text{ cm}^3$",
+    "$60\\pi\\text{ cm}^3$",
+    "$90\\pi\\text{ cm}^3$",
+    "$180\\pi\\text{ cm}^3$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calcula $\\pi r h$, olvidando elevar $r$ al cuadrado.",
+    "Calcula el área lateral $2\\pi rh$.",
+    "Correcta. $\\pi r^2h=\\pi\\cdot9\\cdot10$.",
+    "Duplica el resultado correcto."
+  ],
+  "solution": "$V=\\pi r^2h=\\pi\\cdot3^2\\cdot10=90\\pi\\text{ cm}^3$.",
+  "hint": "Área de la base por la altura.",
+  "check": {
+    "answer": "90*pi",
+    "options": [
+      "30*pi",
+      "60*pi",
+      "90*pi",
+      "180*pi"
+    ]
+  }
+}

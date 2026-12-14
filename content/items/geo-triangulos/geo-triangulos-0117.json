@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En un triángulo $ABC$, la altura desde $A$ llega al lado $BC$ en $H$ y mide $6\\text{ cm}$. Si $\\angle B=45^\\circ$ y $\\angle C=30^\\circ$, ¿cuánto mide $BC$?",
+  "options": [
+    "$6\\sqrt{3}\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$(6+6\\sqrt{2})\\text{ cm}$",
+    "$(6+6\\sqrt{3})\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Sólo considera $HC$.",
+    "Toma $HC=6$ como si el ángulo en $C$ fuera de $45^\\circ$.",
+    "Aplica la razón de $45^\\circ$ al triángulo de $30^\\circ$.",
+    "Correcta. $BH=6$ y $HC=6\\sqrt{3}$."
+  ],
+  "solution": "En $ABH$ (ángulo $45^\\circ$): $BH=AH=6$.\n\nEn $AHC$ (ángulos $30^\\circ$-$60^\\circ$): $AH$ es el cateto corto, así que $HC=6\\sqrt{3}$.\n\n$BC=6+6\\sqrt{3}$ cm.",
+  "hint": "Divide el triángulo con la altura en dos triángulos notables.",
+  "check": {
+    "answer": "6+6*sqrt(3)",
+    "options": [
+      "6*sqrt(3)",
+      "12",
+      "6+6*sqrt(2)",
+      "6+6*sqrt(3)"
+    ]
+  }
+}

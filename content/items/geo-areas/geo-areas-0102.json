@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una plaza circular tiene radio de $5\\text{ m}$. ¿Cuál es su área?",
+  "options": [
+    "$10\\pi\\text{ m}^2$",
+    "$25\\pi\\text{ m}^2$",
+    "$50\\pi\\text{ m}^2$",
+    "$100\\pi\\text{ m}^2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calcula la circunferencia $2\\pi r$.",
+    "Correcta. $\\pi r^2=25\\pi$.",
+    "Multiplica $r^2$ por 2.",
+    "Usa el diámetro, $\\pi d^2=100\\pi$."
+  ],
+  "solution": "$A=\\pi r^2=\\pi\\cdot5^2=25\\pi\\text{ m}^2$.",
+  "hint": "La fórmula es $\\pi r^2$.",
+  "check": {
+    "answer": "25*pi",
+    "options": [
+      "10*pi",
+      "25*pi",
+      "50*pi",
+      "100*pi"
+    ]
+  }
+}

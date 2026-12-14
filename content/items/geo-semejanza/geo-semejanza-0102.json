@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Dos triángulos son semejantes. Un lado de $4\\text{ cm}$ del triángulo pequeño corresponde a un lado de $12\\text{ cm}$ del grande. Otro lado del pequeño mide $5\\text{ cm}$. ¿Cuánto mide su correspondiente en el grande?",
+  "options": [
+    "$13\\text{ cm}$",
+    "$15\\text{ cm}$",
+    "$17\\text{ cm}$",
+    "$20\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Suma la diferencia ($8$) en vez de multiplicar por la razón.",
+    "Correcta. Razón $3$; $5\\cdot3=15$.",
+    "Suma $5+12$.",
+    "Multiplica $5\\cdot4$."
+  ],
+  "solution": "La razón de semejanza es $12/4=3$.\n\n$5\\cdot3=15$ cm.",
+  "hint": "Calcula la razón entre lados correspondientes.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "13",
+      "15",
+      "17",
+      "20"
+    ]
+  }
+}

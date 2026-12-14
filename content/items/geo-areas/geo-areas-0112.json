@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un mosaico tiene forma de hexágono regular de lado $4\\text{ cm}$. ¿Cuál es su área?",
+  "options": [
+    "$12\\sqrt{3}\\text{ cm}^2$",
+    "$24\\text{ cm}^2$",
+    "$24\\sqrt{3}\\text{ cm}^2$",
+    "$48\\sqrt{3}\\text{ cm}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Cuenta sólo 3 triángulos equiláteros.",
+    "Olvida el factor $\\sqrt{3}$.",
+    "Correcta. Seis triángulos equiláteros de $4\\sqrt{3}$ cada uno.",
+    "Calcula cada triángulo como $\\frac{\\sqrt3}{2}l^2$, el doble de lo correcto."
+  ],
+  "solution": "Un hexágono regular se forma con 6 triángulos equiláteros.\n\nCada uno: $\\frac{\\sqrt{3}}{4}\\cdot4^2=4\\sqrt{3}$. Total: $24\\sqrt{3}\\text{ cm}^2$.",
+  "hint": "Divide el hexágono en triángulos equiláteros.",
+  "check": {
+    "answer": "24*sqrt(3)",
+    "options": [
+      "12*sqrt(3)",
+      "24",
+      "24*sqrt(3)",
+      "48*sqrt(3)"
+    ]
+  }
+}

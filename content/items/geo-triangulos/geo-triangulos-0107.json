@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Los ángulos de un triángulo están en proporción $2:3:4$. ¿Cuánto mide el ángulo mayor?",
+  "options": [
+    "$40^\\circ$",
+    "$45^\\circ$",
+    "$60^\\circ$",
+    "$80^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es el ángulo menor ($2\\cdot20$).",
+    "Divide 180 entre 4, la mayor de las partes.",
+    "Es el ángulo intermedio ($3\\cdot20$).",
+    "Correcta. Cada parte vale $180/9=20$; el mayor es $4\\cdot20=80$."
+  ],
+  "solution": "Las partes suman $2+3+4=9$, así que cada parte vale $180^\\circ/9=20^\\circ$.\n\nEl ángulo mayor es $4\\cdot 20^\\circ=80^\\circ$.",
+  "hint": "Suma las partes de la proporción y reparte $180^\\circ$.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "40",
+      "45",
+      "60",
+      "80"
+    ]
+  }
+}

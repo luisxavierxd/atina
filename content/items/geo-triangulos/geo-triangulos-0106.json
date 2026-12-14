@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un adorno tiene forma de triángulo rectángulo con ángulos de $30^\\circ$, $60^\\circ$ y $90^\\circ$ y su hipotenusa mide $14\\text{ cm}$. ¿Cuánto mide su cateto más largo?",
+  "options": [
+    "$7\\text{ cm}$",
+    "$7\\sqrt{2}\\text{ cm}$",
+    "$7\\sqrt{3}\\text{ cm}$",
+    "$14\\sqrt{3}\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el cateto corto (opuesto a $30^\\circ$).",
+    "Aplica la razón del triángulo de $45^\\circ$.",
+    "Correcta. El cateto corto es $7$ y el largo es $7\\sqrt{3}$.",
+    "Multiplica la hipotenusa, en lugar del cateto corto, por $\\sqrt{3}$."
+  ],
+  "solution": "En un triángulo $30^\\circ$-$60^\\circ$-$90^\\circ$ el cateto corto es la mitad de la hipotenusa: $7$.\n\nEl cateto largo es $7\\sqrt{3}$.",
+  "hint": "El cateto opuesto a $30^\\circ$ mide la mitad de la hipotenusa.",
+  "check": {
+    "answer": "7*sqrt(3)",
+    "options": [
+      "7",
+      "7*sqrt(2)",
+      "7*sqrt(3)",
+      "14*sqrt(3)"
+    ]
+  }
+}

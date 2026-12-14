@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0071",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.38,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0071",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.7,
+      "stem": "¿Qué enunciado se puede eliminar porque no aporta a las instrucciones?",
+      "options": [
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un paso necesario: retirar la espuma.",
+        "Es una anécdota personal que no forma parte de los pasos.",
+        "Es el primer paso del procedimiento.",
+        "Explica cuándo conviene lavarse las manos y por qué."
+      ],
+      "solution": "El enunciado (6) cuenta una costumbre de la hermana del autor, lo que rompe el tono instructivo.",
+      "hint": "Busca la oración que no es un paso ni una razón.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál reescritura de (3) reemplaza la enumeración de partes de la mano por una expresión general?",
+      "options": [
+        "(3): Después, frota las palmas durante al menos veinte segundos.",
+        "(3): Después, frota las palmas, el dorso, los dedos, las uñas y las muñecas durante al menos veinte segundos.",
+        "(3): Después, frota las manos con jabón un poco.",
+        "(3): Después, frota todas las superficies de las manos durante al menos veinte segundos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Conserva solo uno de los casos; omite información en lugar de generalizar.",
+        "Alarga la lista agregando otra parte; no generaliza.",
+        "Pierde la precisión del tiempo y del procedimiento.",
+        "Usa «todas las superficies de las manos», que agrupa los casos enumerados."
+      ],
+      "solution": "La expresión «todas las superficies de las manos» abarca palmas, dorso, dedos y uñas sin enumerarlos.",
+      "hint": "Busca un término que englobe los elementos de la lista.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Qué enunciado conviene agregar entre (1) y (2) para anunciar los pasos?",
+      "options": [
+        "A continuación se explica el procedimiento paso por paso.",
+        "El jabón se fabrica con grasas y otras sustancias.",
+        "Por eso nadie debería lavarse las manos.",
+        "Las manos son una parte del cuerpo humano."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Introduce lo que sigue y organiza la lectura.",
+        "Es una digresión sobre la fabricación del jabón.",
+        "Contradice la idea central del texto.",
+        "Es obvio y no tiene función en el texto."
+      ],
+      "solution": "Un enunciado que anuncia los pasos da orden al texto instructivo.",
+      "hint": "La adición debe cumplir una función dentro del texto.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5) en uno solo?",
+      "options": [
+        "(4) y (5): Enjuaga con abundante agua para retirar toda la espuma porque seca tus manos con una toalla limpia o con papel desechable.",
+        "(4) y (5): Enjuaga y seca tus manos.",
+        "(4) y (5): Enjuaga con abundante agua para retirar toda la espuma y seca tus manos con una toalla limpia o con papel desechable.",
+        "(4) y (5): Enjuaga con abundante agua para retirar toda la espuma y seca para retirar toda la espuma."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Porque» establece una causa que no existe entre los pasos.",
+        "Elimina datos necesarios, como la toalla limpia o el papel desechable.",
+        "Une los dos pasos con «y» y conserva todos los detalles.",
+        "Repite información y deja sin sentido el segundo paso."
+      ],
+      "solution": "La clave suma los dos pasos con un nexo copulativo sin perder detalles.",
+      "hint": "Revisa que el nexo exprese la relación real entre los pasos.",
+      "operation": "integración"
+    }
+  ]
+}

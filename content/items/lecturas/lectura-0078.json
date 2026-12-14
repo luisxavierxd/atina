@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0078",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1.16,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "passageId": "lectura-0078",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "El agua caliente daña los espejos con el tiempo",
+        "El espejo se empaña porque el vapor de agua se condensa al tocar una superficie fría",
+        "Las gotas del espejo vienen del jabón y del aire frío",
+        "El aire frío puede sostener más vapor que el caliente"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se habla de daños.",
+        "Correcto: el texto explica la condensación en el espejo frío.",
+        "El jabón sólo es una solución casera.",
+        "Es lo contrario: el aire caliente admite más vapor."
+      ],
+      "solution": "El texto explica que el vapor del aire se vuelve líquido al contacto con el espejo frío.",
+      "hint": "Busca qué ocurre cuando el vapor toca una superficie fría."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En el tercer párrafo, ¿qué significa «dispersan» (línea 13) en la frase «dispersan la luz»?",
+      "options": [
+        "Esparcen la luz en muchas direcciones",
+        "Absorben toda la luz",
+        "Producen luz propia",
+        "Hacen que la luz se detenga"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: por eso el espejo se ve opaco y no reflejante.",
+        "Si la absorbieran, se vería oscuro.",
+        "Las gotas no producen luz.",
+        "No detienen la luz."
+      ],
+      "solution": "Las gotitas desvían la luz en muchas direcciones, y el espejo se ve opaco.",
+      "hint": "Piensa por qué el espejo ya no refleja con claridad."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "Según el texto, si el espejo estuviera tan caliente como el aire del baño, ¿qué ocurriría con más probabilidad?",
+      "options": [
+        "Se empañaría más rápido",
+        "Se llenaría de gotas grandes",
+        "No se empañaría, porque el vapor no se condensaría sobre él",
+        "Se rompería por el cambio de temperatura"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Sin superficie fría no hay condensación rápida.",
+        "No se formarían gotas.",
+        "Correcto: la condensación necesita una superficie más fría que el aire.",
+        "El texto no habla de roturas."
+      ],
+      "solution": "Si el vidrio no está más frío que el aire, el vapor no se condensa.",
+      "hint": "Recuerda qué condición necesita el vapor para volverse gota."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 26–27: «si el vidrio no está más frío que el aire, el vapor no encuentra dónde condensarse»",
+        "Línea 5: «El aire siempre contiene agua en forma de vapor, un gas invisible.»",
+        "Líneas 23–24: «Abrir la ventana o encender el extractor permite que el vapor salga antes de llegar al espejo.»",
+        "Líneas 27–29: «Una solución casera consiste en aplicar una capa delgada de jabón sobre el vidrio limpio»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: lo dice de forma directa.",
+        "Describe el aire, no el espejo caliente.",
+        "Habla de otra solución.",
+        "Habla de otra solución."
+      ],
+      "solution": "El texto afirma que, sin un vidrio más frío, el vapor no tiene dónde condensarse.",
+      "hint": "Busca la solución que usa una resistencia eléctrica.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Por qué el autor menciona la botella de refresco y la ventana en invierno?",
+      "options": [
+        "Para demostrar que el vapor es peligroso",
+        "Para explicar cómo funcionan los refrigeradores",
+        "Para criticar el uso de calefactores",
+        "Para mostrar que la condensación ocurre en otras situaciones cotidianas"
+      ],
+      "answer": 3,
+      "explanations": [
+        "No se habla de peligro.",
+        "No se habla del funcionamiento del refrigerador.",
+        "No hay crítica a los calefactores.",
+        "Correcto: son ejemplos del mismo fenómeno."
+      ],
+      "solution": "Ambos ejemplos tienen una superficie fría que toca aire cálido y húmedo, igual que el espejo.",
+      "hint": "Piensa qué tienen en común los tres casos."
+    }
+  ]
+}

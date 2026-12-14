@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un recipiente en forma de cono recto tiene radio de base $6\\text{ cm}$ y altura $8\\text{ cm}$. ¿Cuál es su volumen?",
+  "options": [
+    "$48\\pi\\text{ cm}^3$",
+    "$96\\pi\\text{ cm}^3$",
+    "$120\\pi\\text{ cm}^3$",
+    "$288\\pi\\text{ cm}^3$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calcula $\\pi r h$.",
+    "Correcta. $\\frac{1}{3}\\pi\\cdot36\\cdot8$.",
+    "Usa la generatriz $10$ en lugar de la altura.",
+    "Olvida el factor $\\frac13$ (volumen de un cilindro)."
+  ],
+  "solution": "$V=\\frac13\\pi r^2h=\\frac13\\pi\\cdot36\\cdot8=96\\pi\\text{ cm}^3$.",
+  "hint": "Un cono es un tercio del cilindro de misma base y altura.",
+  "check": {
+    "answer": "96*pi",
+    "options": [
+      "48*pi",
+      "96*pi",
+      "120*pi",
+      "288*pi"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0066",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.02,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0066",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado repite lo ya dicho y puede eliminarse sin pérdida de información?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Informa el horario de recepción, dato que no aparece en otro enunciado.",
+        "Indica el destino de los materiales, información nueva.",
+        "Introduce el daño ambiental; si se elimina, se pierde la razón de la campaña.",
+        "Reitera el daño ambiental de las sustancias tóxicas, ya expresado en (4)."
+      ],
+      "solution": "El enunciado (5) repite casi palabra por palabra la idea de (4).",
+      "hint": "Busca el enunciado cuyo contenido ya está en el anterior.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3)?",
+      "options": [
+        "(2) y (3): La campaña es gratuita y durará dos semanas, durante las cuales los vecinos pueden llevar sus aparatos de nueve de la mañana a cinco de la tarde.",
+        "(2) y (3): La campaña es gratuita y durará dos semanas, por lo que los vecinos pueden llevar sus aparatos de nueve de la mañana a cinco de la tarde.",
+        "(2) y (3): La campaña es gratuita y durará dos semanas de nueve de la mañana a cinco de la tarde, y los vecinos pueden llevar sus aparatos.",
+        "(2) y (3): La campaña gratuita y los vecinos pueden llevar sus aparatos de nueve de la mañana a cinco de la tarde durante dos semanas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Relaciona la duración con el horario mediante un relativo y conserva todos los datos.",
+        "«Por lo que» presenta el horario como consecuencia de la duración, relación que no existe.",
+        "El complemento de horario queda mal ubicado: parece que la campaña dura de nueve a cinco.",
+        "Carece de verbo en la primera parte, por lo que la construcción es incorrecta."
+      ],
+      "solution": "La clave enlaza la duración con el horario y evita ambigüedades de modificación.",
+      "hint": "Fíjate en qué palabra modifica cada complemento.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (4) concreta «sustancias tóxicas» sin alterar el resto del enunciado?",
+      "options": [
+        "(4): Los aparatos desechados contienen diversos materiales que dañan el ambiente si se tiran en la basura común.",
+        "(4): Los aparatos desechados contienen plástico, cables y vidrio, que dañan el ambiente si se tiran en la basura común.",
+        "(4): Los aparatos desechados contienen metales como el plomo y el mercurio, que dañan el ambiente si se tiran en la basura común.",
+        "(4): Los aparatos desechados contienen metales como el plomo y el mercurio, que dañan el ambiente en cualquier circunstancia."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Generaliza en vez de concretar y pierde el carácter tóxico.",
+        "Particulariza con elementos que no son tóxicos y alteran el argumento.",
+        "Nombra los metales concretos y mantiene la condición de la última cláusula.",
+        "Elimina la condición «si se tiran en la basura común», con lo cual cambia el sentido."
+      ],
+      "solution": "La clave sustituye el término general por ejemplos precisos sin alterar las condiciones del enunciado.",
+      "hint": "Revisa que el cambio no modifique la condición de la oración.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál reescritura de (6) sustituye la enumeración de materiales por un término general?",
+      "options": [
+        "(6): El cobre de los aparatos será enviado a empresas que lo reutilizan.",
+        "(6): Los materiales recuperables de los aparatos serán enviados a empresas que los reutilizan.",
+        "(6): Los materiales de los aparatos serán enviados a empresas que los reutilizan como basura.",
+        "(6): Los materiales recuperables serán enviados a empresas que los reutilizan, aunque no se sabe cuáles."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Deja solo uno de los materiales.",
+        "«Materiales recuperables» abarca cobre, aluminio y vidrio y conserva la idea de reutilización.",
+        "Cambia el sentido al hablar de reutilizar como basura, lo que es contradictorio.",
+        "Introduce una incertidumbre que el texto no contiene."
+      ],
+      "solution": "La clave agrupa los tres materiales bajo una categoría sin cambiar el destino.",
+      "hint": "Comprueba que se conserve la idea de reutilización.",
+      "operation": "generalización"
+    }
+  ]
+}

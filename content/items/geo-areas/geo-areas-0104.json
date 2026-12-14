@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una caja de regalo con forma de cubo tiene arista de $5\\text{ cm}$. ¿Cuál es su volumen?",
+  "options": [
+    "$15\\text{ cm}^3$",
+    "$25\\text{ cm}^3$",
+    "$125\\text{ cm}^3$",
+    "$150\\text{ cm}^3$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Multiplica $3\\cdot5$.",
+    "Calcula sólo $5^2$, el área de una cara.",
+    "Correcta. $5^3=125$.",
+    "Calcula el área total ($6\\cdot25$)."
+  ],
+  "solution": "$V=a^3=5^3=125\\text{ cm}^3$.",
+  "hint": "El volumen del cubo es arista por arista por arista.",
+  "check": {
+    "answer": "125",
+    "options": [
+      "15",
+      "25",
+      "125",
+      "150"
+    ]
+  }
+}

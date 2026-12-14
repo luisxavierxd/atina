@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Desde un punto a $20\\text{ m}$ de la base de una torre, el ángulo de elevación es de $45^\\circ$. Si los ojos del observador están a $1.6\\text{ m}$ del suelo, ¿qué altura tiene la torre?",
+  "options": [
+    "$18.4\\text{ m}$",
+    "$20\\text{ m}$",
+    "$21.6\\text{ m}$",
+    "$32\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resta la altura de los ojos.",
+    "Olvida la altura de los ojos.",
+    "Correcta. $20+1.6$.",
+    "Multiplica $20\\cdot1.6$."
+  ],
+  "solution": "Con $45^\\circ$, la altura sobre los ojos es $20$ m. La torre mide $20+1.6=21.6$ m.",
+  "hint": "Con $45^\\circ$ el cateto opuesto es igual al adyacente.",
+  "check": {
+    "answer": "Rational(108,5)",
+    "options": [
+      "Rational(92,5)",
+      "20",
+      "Rational(108,5)",
+      "32"
+    ]
+  }
+}

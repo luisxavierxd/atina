@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Desde un punto en el suelo a $8\\text{ m}$ de la base de un poste, el ángulo de elevación a su punta es de $60^\\circ$. ¿Cuál es la altura del poste?",
+  "options": [
+    "$\\frac{8\\sqrt{3}}{3}\\text{ m}$",
+    "$8\\text{ m}$",
+    "$8\\sqrt{3}\\text{ m}$",
+    "$16\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Divide por $\\tan60^\\circ$.",
+    "Toma la distancia como altura.",
+    "Correcta. $8\\tan60^\\circ$.",
+    "Usa $\\tan60^\\circ=2$."
+  ],
+  "solution": "$\\tan60^\\circ=\\frac{h}{8}$, así que $h=8\\sqrt{3}$ m.",
+  "hint": "La tangente relaciona el cateto opuesto con el adyacente.",
+  "check": {
+    "answer": "8*sqrt(3)",
+    "options": [
+      "8*sqrt(3)/3",
+      "8",
+      "8*sqrt(3)",
+      "16"
+    ]
+  }
+}

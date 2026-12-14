@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0076",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0076",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué enunciado debe eliminarse por repetir una idea ya expresada?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Añade un problema distinto: la sobrecarga.",
+        "Explica a quiénes afecta el problema.",
+        "Repite que los retrasos molestan, idea ya contenida en (2) y (4).",
+        "Formula la petición central de la carta."
+      ],
+      "solution": "El enunciado (5) repite el problema de los retrasos sin aportar información nueva.",
+      "hint": "Busca el enunciado que repite lo ya dicho en otros.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (4) concreta «muchas personas»?",
+      "options": [
+        "(4): Esta situación afecta a trabajadores de las fábricas cercanas y a estudiantes de secundaria y preparatoria que dependen de ese servicio todos los días.",
+        "(4): Esta situación afecta a algunas personas en ciertos horarios.",
+        "(4): Esta situación afecta a todos los habitantes del país.",
+        "(4): Esta situación afecta al director del periódico."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Nombra los grupos afectados y conserva el sentido.",
+        "Reduce el alcance y sigue siendo vaga.",
+        "Exagera el alcance: no se puede sostener que afecte a todo el país.",
+        "Cambia al destinatario como afectado, sin fundamento."
+      ],
+      "solution": "La clave sustituye «muchas personas» por grupos concretos.",
+      "hint": "Busca los ejemplos coherentes con la ruta mencionada.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3)?",
+      "options": [
+        "(2) y (3): Desde hace seis meses, las unidades de la ruta 24 llegan con retrasos de hasta cuarenta minutos, pero circulan sobrecargadas en las horas de mayor afluencia.",
+        "(2) y (3): Desde hace seis meses, las unidades de la ruta 24 llegan con retrasos de hasta cuarenta minutos porque circulan sobrecargadas.",
+        "(2) y (3): Las unidades de la ruta 24 llegan con retrasos y circulan sobrecargadas.",
+        "(2) y (3): Desde hace seis meses, las unidades de la ruta 24 llegan con retrasos de hasta cuarenta minutos y, además, circulan sobrecargadas en las horas de mayor afluencia."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«Pero» sugiere oposición entre dos problemas que se suman.",
+        "Establece una causa que el texto no afirma y omite la hora de mayor afluencia.",
+        "Pierde datos importantes: el tiempo del problema y el retraso de cuarenta minutos.",
+        "Suma ambos problemas, conserva los datos y evita repetir el sujeto."
+      ],
+      "solution": "La clave suma los dos problemas con «y, además» y conserva todos los datos.",
+      "hint": "Verifica que el nexo sea aditivo y no se pierda información.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué enunciado conviene agregar entre (4) y (6) para respaldar la queja con un dato?",
+      "options": [
+        "El transporte público existe desde hace muchos años en todas las ciudades.",
+        "En una encuesta entre vecinos, nueve de cada diez usuarios dijeron haber llegado tarde al trabajo o a la escuela por esta causa.",
+        "Yo prefiero caminar a todos lados.",
+        "Los camiones de la ruta son de color verde."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es información general que no respalda la queja.",
+        "Aporta evidencia que respalda la queja.",
+        "Es una preferencia personal que debilita el tono formal.",
+        "Es un detalle irrelevante."
+      ],
+      "solution": "La adición ofrece un dato concreto que apoya la petición formulada en (6).",
+      "hint": "Busca la opción que funcione como evidencia.",
+      "operation": "adición"
+    }
+  ]
+}

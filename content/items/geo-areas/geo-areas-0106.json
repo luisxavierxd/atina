@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un terreno con forma de trapecio tiene bases de $10\\text{ m}$ y $16\\text{ m}$ y altura de $7\\text{ m}$. ¿Cuál es su área?",
+  "options": [
+    "$70\\text{ m}^2$",
+    "$91\\text{ m}^2$",
+    "$112\\text{ m}^2$",
+    "$182\\text{ m}^2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Usa sólo la base menor.",
+    "Correcta. $\\frac{(10+16)\\cdot7}{2}=91$.",
+    "Usa sólo la base mayor.",
+    "Olvida dividir entre 2."
+  ],
+  "solution": "$A=\\frac{(B+b)h}{2}=\\frac{(16+10)\\cdot 7}{2}=91\\text{ m}^2$.",
+  "hint": "Promedia las bases y multiplica por la altura.",
+  "check": {
+    "answer": "91",
+    "options": [
+      "70",
+      "91",
+      "112",
+      "182"
+    ]
+  }
+}

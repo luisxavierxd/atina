@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En un triángulo rectángulo los catetos miden $6\\text{ cm}$ y $8\\text{ cm}$ y la hipotenusa $10\\text{ cm}$. ¿Cuánto vale el seno del ángulo opuesto al cateto de $6\\text{ cm}$?",
+  "options": [
+    "$\\frac{3}{5}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{5}$",
+    "$\\frac{5}{3}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $\\frac{6}{10}=\\frac35$.",
+    "Es la tangente ($6/8$).",
+    "Es el coseno ($8/10$).",
+    "Invierte el cociente ($10/6$)."
+  ],
+  "solution": "$\\operatorname{sen}\\theta=\\frac{\\text{cateto opuesto}}{\\text{hipotenusa}}=\\frac{6}{10}=\\frac35$.",
+  "hint": "Seno es opuesto entre hipotenusa.",
+  "check": {
+    "answer": "Rational(3,5)",
+    "options": [
+      "Rational(3,5)",
+      "Rational(3,4)",
+      "Rational(4,5)",
+      "Rational(5,3)"
+    ]
+  }
+}

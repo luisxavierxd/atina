@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un depósito tiene forma de prisma cuya base es un triángulo rectángulo de catetos $3\\text{ m}$ y $4\\text{ m}$, y su altura es de $10\\text{ m}$. ¿Cuál es su volumen?",
+  "options": [
+    "$30\\text{ m}^3$",
+    "$60\\text{ m}^3$",
+    "$70\\text{ m}^3$",
+    "$120\\text{ m}^3$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Divide entre 2 una segunda vez, además del área de la base.",
+    "Correcta. Base $=6$; $6\\cdot10=60$.",
+    "Suma los catetos ($7$) y multiplica por la altura.",
+    "Usa $3\\cdot4=12$ como área de la base, sin dividir entre 2."
+  ],
+  "solution": "Área de la base $=\\frac{3\\cdot4}{2}=6$.\n\n$V=6\\cdot10=60\\text{ m}^3$.",
+  "hint": "Primero el área de la base triangular.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "30",
+      "60",
+      "70",
+      "120"
+    ]
+  }
+}

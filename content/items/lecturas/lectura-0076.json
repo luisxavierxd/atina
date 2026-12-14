@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0076",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.17,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "passageId": "lectura-0076",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Cuál es la idea principal de la crónica?",
+      "options": [
+        "El desierto es un lugar peligroso para viajar de noche",
+        "El autobús de segunda clase es más lento que cualquier otro",
+        "Un viaje largo se vuelve valioso por los pequeños gestos entre desconocidos",
+        "Es mejor viajar solo para poder pensar con calma"
+      ],
+      "answer": 2,
+      "explanations": [
+        "El narrador no describe peligros.",
+        "La lentitud no es el tema.",
+        "Correcto: el narrador concluye que el viaje se medía en gestos pequeños.",
+        "Lo contrario: pensar en nada resultó imposible y la compañía lo marcó."
+      ],
+      "solution": "El narrador afirma que el viaje no se medía en kilómetros sino en gestos pequeños compartidos.",
+      "hint": "Relee lo que el narrador comprende hacia el final."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "En el segundo párrafo se dice que el hombre dormido asentía «como si aprobara el paisaje». ¿Qué recurso se usa y con qué efecto?",
+      "options": [
+        "Una comparación que da un toque de humor a la escena",
+        "Una hipérbole que exagera el sueño del hombre",
+        "Una metáfora que equipara el paisaje con una persona",
+        "Una ironía que critica al pasajero"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: «como si» introduce una comparación humorística.",
+        "No hay una exageración extrema.",
+        "No es metáfora: usa «como si».",
+        "Es cariñoso, no crítico."
+      ],
+      "solution": "«Como si» introduce una comparación: los cabeceos se parecen a una aprobación y dan humor.",
+      "hint": "Fíjate en el nexo «como si»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué se puede inferir del paisaje que describe el narrador en el tercer párrafo?",
+      "options": [
+        "Es una zona densamente poblada",
+        "Es un paisaje solitario donde las señales humanas se agradecen",
+        "Es una región con muchos comercios formales",
+        "Es un lugar donde nunca llueve"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Se vació el campo.",
+        "Correcto: sólo hay postes, tinacos y letreros; el narrador ve compañía en ellos.",
+        "Los letreros son pintados a mano.",
+        "El texto no habla del clima."
+      ],
+      "solution": "El campo vacío y los letreros vistos como compañía muestran soledad.",
+      "hint": "Piensa por qué un letrero puede parecer compañía."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Línea 12: «Pasado el primer retén, el campo se vació.»",
+        "Línea 18: «A las nueve paramos en una fonda llamada La Estrella Fugaz.»",
+        "Línea 1: «Salimos de la terminal a las cinco de la tarde»",
+        "Línea 31: «Llegamos a las dos de la madrugada.»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: indica que la zona deja de estar habitada.",
+        "Habla de una parada.",
+        "Habla de la salida.",
+        "Habla de la llegada."
+      ],
+      "solution": "El campo vacío fundamenta la idea de soledad.",
+      "hint": "Busca la frase que marca el cambio al entrar al desierto.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En el quinto párrafo, ¿qué significa «devanarlo» (línea 26) en la frase «para que la ayudara a devanarlo»?",
+      "options": [
+        "Cortar el estambre en partes",
+        "Enrollar el hilo hasta formar una madeja",
+        "Teñir el estambre de rojo",
+        "Desenredar un nudo imposible"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se corta.",
+        "Correcto: el narrador sostiene las manos mientras ella enrolla una madeja.",
+        "El color ya es rojo.",
+        "No se menciona ningún nudo."
+      ],
+      "solution": "El contexto es la madeja roja que ella enrolla.",
+      "hint": "Observa qué hace ella mientras el narrador sostiene las manos."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué sugiere la última oración, «como si hubiera sostenido el desierto entero durante la noche»?",
+      "options": [
+        "Que el narrador tuvo que cargar su equipaje durante todo el viaje",
+        "Que el narrador llegó deshidratado",
+        "Que lo vivido pesó emocionalmente, aunque haya sido un viaje sencillo",
+        "Que el narrador prefiere no repetir el viaje"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es una figura, no una carga literal.",
+        "No hay deshidratación.",
+        "Correcto: las manos cansadas son la huella de la experiencia.",
+        "Nada indica rechazo."
+      ],
+      "solution": "La imagen convierte el cansancio de las manos en el peso de la noche compartida.",
+      "hint": "Recuerda por qué tiene las manos cansadas."
+    }
+  ]
+}

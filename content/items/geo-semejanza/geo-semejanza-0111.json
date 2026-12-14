@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Tres rectas paralelas cortan a dos transversales. En la primera transversal los segmentos miden $4\\text{ cm}$ y $6\\text{ cm}$. En la segunda, el primer segmento mide $10\\text{ cm}$. ¿Cuánto mide el segundo?",
+  "options": [
+    "$\\frac{20}{3}\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$15\\text{ cm}$",
+    "$24\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Invierte la proporción.",
+    "Suma la diferencia $6-4=2$.",
+    "Correcta. $\\frac{4}{6}=\\frac{10}{x}$.",
+    "Multiplica $4\\cdot6$."
+  ],
+  "solution": "Teorema de Thales: $\\frac{4}{6}=\\frac{10}{x}$, entonces $x=15$ cm.",
+  "hint": "Los segmentos son proporcionales.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "Rational(20,3)",
+      "12",
+      "15",
+      "24"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En un trapecio, las bases miden $6\\text{ cm}$ y $15\\text{ cm}$, y las diagonales se cortan en $O$. Si una diagonal mide $21\\text{ cm}$, ¿cuánto mide el segmento de esa diagonal desde $O$ hasta el extremo de la base mayor?",
+  "options": [
+    "$6\\text{ cm}$",
+    "$8.4\\text{ cm}$",
+    "$10.5\\text{ cm}$",
+    "$15\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es el segmento hacia la base menor.",
+    "Usa $\\frac25$ de $21$.",
+    "Toma la mitad.",
+    "Correcta. $21\\cdot\\frac{5}{7}$."
+  ],
+  "solution": "Los triángulos de las bases son semejantes con razón $6:15=2:5$, así que la diagonal se divide en $2:5$.\n\n$21\\cdot\\frac{5}{7}=15$ cm.",
+  "hint": "La diagonal se divide en la misma razón que las bases.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "6",
+      "Rational(42,5)",
+      "Rational(21,2)",
+      "15"
+    ]
+  }
+}

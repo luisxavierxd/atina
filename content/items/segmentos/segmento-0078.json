@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0078",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0078",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué enunciado repite la tesis y la conclusión, por lo que puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Repite la tesis de (1) y anticipa la conclusión de (7).",
+        "Responde a la objeción planteada en (4).",
+        "Es el primer argumento a favor de la tesis.",
+        "Cierra el texto y concreta la propuesta."
+      ],
+      "solution": "El enunciado (6) reitera lo dicho en (1) y (7) sin aportar un argumento nuevo.",
+      "hint": "Compara la tesis con el cierre.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): Algunas personas piensan que el inglés es muy difícil, por eso la práctica constante facilita el aprendizaje.",
+        "(4) y (5): Algunas personas piensan que el inglés es muy difícil y la práctica constante y el contacto diario con el idioma facilitan el aprendizaje.",
+        "(4) y (5): Aunque algunas personas piensan que el inglés es muy difícil, la práctica constante y el contacto diario con el idioma facilitan el aprendizaje.",
+        "(4) y (5): Algunas personas piensan que el inglés es muy difícil, sin embargo la práctica constante la contacto diario."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Presenta como consecuencia lo que es una oposición.",
+        "Une con «y» dos ideas opuestas, lo que desdibuja el contraste.",
+        "Concede la objeción y la refuta con una sola oración.",
+        "Incluye errores gramaticales y omite palabras."
+      ],
+      "solution": "La clave expresa la concesión con «aunque» y conserva la contraargumentación.",
+      "hint": "Busca el nexo que exprese oposición.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Cuál reescritura de (2) concreta «muchas empresas»?",
+      "options": [
+        "(2): En primer lugar, amplía las oportunidades laborales, pues algunas empresas piden dominio de otra lengua.",
+        "(2): En primer lugar, amplía las oportunidades laborales, pues empresas de turismo, tecnología y manufactura piden dominio de otra lengua.",
+        "(2): En primer lugar, amplía las oportunidades laborales, pues todas las empresas del mundo exigen cuatro idiomas.",
+        "(2): En primer lugar, amplía las oportunidades laborales, pues se trabaja mejor así."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Nombra sectores específicos y mantiene el sentido.",
+        "No concreta, solo reduce la cantidad.",
+        "Exagera de manera absurda.",
+        "Elimina la razón del enunciado."
+      ],
+      "solution": "La clave sustituye «muchas empresas» por sectores concretos.",
+      "hint": "Busca la opción que da ejemplos reales.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (3) generaliza la enumeración «libros, estudios y cursos»?",
+      "options": [
+        "(3): En segundo lugar, permite acceder solo a libros que no se han traducido.",
+        "(3): En segundo lugar, permite acceder a libros, estudios, cursos y revistas que no se han traducido.",
+        "(3): En segundo lugar, permite acceder a todo lo que existe en el mundo.",
+        "(3): En segundo lugar, permite acceder a materiales que no se han traducido."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Deja un solo caso.",
+        "Alarga la enumeración.",
+        "Exagera y pierde la referencia a lo no traducido.",
+        "«Materiales» engloba libros, estudios y cursos."
+      ],
+      "solution": "La clave sustituye la enumeración por un término general.",
+      "hint": "Busca el sustantivo que agrupe los tres elementos.",
+      "operation": "generalización"
+    }
+  ]
+}

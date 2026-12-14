@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Dos recipientes semejantes tienen alturas de $10\\text{ cm}$ y $15\\text{ cm}$. El menor contiene $400\\text{ mL}$. ¿Qué capacidad tiene el mayor?",
+  "options": [
+    "$600\\text{ mL}$",
+    "$900\\text{ mL}$",
+    "$1200\\text{ mL}$",
+    "$1350\\text{ mL}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Usa la razón lineal.",
+    "Usa la razón al cuadrado.",
+    "Multiplica por 3.",
+    "Correcta. $400\\cdot\\frac{27}{8}$."
+  ],
+  "solution": "La razón de volúmenes es la razón de alturas al cubo: $\\left(\\frac32\\right)^3=\\frac{27}{8}$.\n\n$400\\cdot\\frac{27}{8}=1350$.",
+  "hint": "Los volúmenes se relacionan con el cubo de la razón.",
+  "check": {
+    "answer": "1350",
+    "options": [
+      "600",
+      "900",
+      "1200",
+      "1350"
+    ]
+  }
+}

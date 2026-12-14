@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un jardín rectangular de $10\\text{ m}\\times 6\\text{ m}$ tiene al centro una fuente circular de radio $2\\text{ m}$. ¿Cuál es el área del jardín sin contar la fuente?",
+  "options": [
+    "$(60-16\\pi)\\text{ m}^2$",
+    "$(60-4\\pi)\\text{ m}^2$",
+    "$(60-2\\pi)\\text{ m}^2$",
+    "$(60+4\\pi)\\text{ m}^2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Usa el diámetro al cuadrado ($4^2$).",
+    "Correcta. $60-\\pi\\cdot2^2$.",
+    "Calcula $\\pi r$ en vez de $\\pi r^2$.",
+    "Suma el área de la fuente en lugar de restarla."
+  ],
+  "solution": "Área rectángulo $=60$. Área fuente $=\\pi\\cdot 2^2=4\\pi$.\n\nResultado: $60-4\\pi\\text{ m}^2$.",
+  "hint": "Resta al área total el área de la fuente.",
+  "check": {
+    "answer": "60-4*pi",
+    "options": [
+      "60-16*pi",
+      "60-4*pi",
+      "60-2*pi",
+      "60+4*pi"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En un triángulo, dos ángulos interiores miden $40^\\circ$ y $65^\\circ$. ¿Cuánto mide el ángulo exterior en el tercer vértice?",
+  "options": [
+    "$25^\\circ$",
+    "$75^\\circ$",
+    "$105^\\circ$",
+    "$140^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resta los dos ángulos en lugar de sumarlos.",
+    "Es el tercer ángulo interior, no el exterior.",
+    "Correcta. El exterior es la suma de los dos interiores no adyacentes: $40+65=105$.",
+    "Calcula $180-40$ y usa un solo ángulo."
+  ],
+  "solution": "El ángulo exterior es igual a la suma de los dos interiores no adyacentes: $40^\\circ+65^\\circ=105^\\circ$.\n\n(Comprobación: el tercer interior es $75^\\circ$ y $180^\\circ-75^\\circ=105^\\circ$.)",
+  "hint": "El ángulo exterior y el interior del mismo vértice suman $180^\\circ$.",
+  "check": {
+    "answer": "105",
+    "options": [
+      "25",
+      "75",
+      "105",
+      "140"
+    ]
+  }
+}

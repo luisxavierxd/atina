@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una cisterna con forma de prisma rectangular mide $4\\text{ m}$ de largo, $3\\text{ m}$ de ancho y $2\\text{ m}$ de profundidad. Si está llena hasta $\\frac34$ de su capacidad, ¿cuántos litros de agua contiene? (1 m$^3=1000$ L)",
+  "options": [
+    "$1800\\text{ L}$",
+    "$6000\\text{ L}$",
+    "$18000\\text{ L}$",
+    "$24000\\text{ L}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se equivoca de un factor de 10 al convertir.",
+    "Calcula $\\frac14$ del volumen.",
+    "Correcta. $24\\cdot\\frac34=18\\text{ m}^3$.",
+    "Calcula la capacidad total."
+  ],
+  "solution": "Volumen total $=4\\cdot3\\cdot2=24\\text{ m}^3$. Con $\\frac34$: $18\\text{ m}^3$.\n\n$18\\cdot1000=18000$ L.",
+  "hint": "Calcula el volumen en m³ y luego convierte.",
+  "check": {
+    "answer": "18000",
+    "options": [
+      "1800",
+      "6000",
+      "18000",
+      "24000"
+    ]
+  }
+}

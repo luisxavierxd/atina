@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0074",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "passageId": "lectura-0074",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la idea central del Texto A?",
+      "options": [
+        "Los perros deberían poder viajar en el transporte colectivo, pero con reglas claras",
+        "Los perros deben viajar libremente, sin ninguna regla",
+        "El transporte colectivo debe prohibir a todos los animales",
+        "Los taxis son la mejor opción para quienes tienen mascotas"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: defiende la regulación, no la prohibición.",
+        "El texto propone bozal, correa y otros límites.",
+        "Es la postura que el texto critica.",
+        "Los taxis se mencionan como costo de la prohibición."
+      ],
+      "solution": "El Texto A propone un reglamento con condiciones.",
+      "hint": "Mira la propuesta del segundo párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "En el Texto A, ¿qué significa «sancionado» (línea 13) en «puede ser sancionado como cualquier otro usuario»?",
+      "options": [
+        "Aprobado oficialmente",
+        "Castigado con una medida por incumplir las reglas",
+        "Felicitado por su conducta",
+        "Ignorado por el personal"
+      ],
+      "answer": 1,
+      "explanations": [
+        "En este contexto no equivale a «aprobar».",
+        "Correcto: se refiere a una multa u otra medida.",
+        "Se habla de quien incumple.",
+        "Se opone a «sanción»."
+      ],
+      "solution": "El texto habla de quien incumple las reglas y recibe una medida.",
+      "hint": "Fíjate en el sujeto: «quien incumple»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "En el Texto A, ¿qué función cumple el ejemplo de la persona mayor que vive sola y de quien usa un perro de asistencia?",
+      "options": [
+        "Dar un dato estadístico sobre mascotas",
+        "Proponer una alternativa al transporte colectivo",
+        "Mostrar que los perros nunca causan problemas",
+        "Reforzar la postura con un argumento de dignidad y movilidad"
+      ],
+      "answer": 3,
+      "explanations": [
+        "No hay estadísticas.",
+        "No propone una alternativa.",
+        "No se afirma que nunca causen problemas.",
+        "Correcto: el texto lo presenta como un «argumento de dignidad»."
+      ],
+      "solution": "El autor sostiene que negar el transporte limita la movilidad de estas personas.",
+      "hint": "Lee cómo introduce el párrafo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿En qué coinciden ambos textos?",
+      "options": [
+        "En que algunas personas necesitan trasladar a sus animales y esa necesidad merece atención",
+        "En que los perros de asistencia nunca deben viajar",
+        "En que el reglamento sería fácil de vigilar",
+        "En que hay que prohibir a los animales en todo momento"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: A propone reglas y B propone alternativas.",
+        "A defiende su presencia y B acepta su protección legal.",
+        "B lo niega.",
+        "Ninguno propone una prohibición total sin alternativas."
+      ],
+      "solution": "A defiende las reglas y B ofrece alternativas, pero ambos reconocen la necesidad.",
+      "hint": "Compara lo que cada texto dice de quienes necesitan llevar a su mascota."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "El Texto A dice que «regular exige trabajo». ¿Cómo respondería el Texto B?",
+      "options": [
+        "Que el problema es que el trabajo de regular es muy caro",
+        "Que el problema es que, aun regulando, los operadores no podrían hacer cumplir las reglas dentro del vagón",
+        "Que regular es innecesario porque los perros nunca muerden",
+        "Que el trabajo de regular le corresponde a los pasajeros"
+      ],
+      "answer": 1,
+      "explanations": [
+        "B no habla de costo.",
+        "Correcto: su objeción es la dificultad de vigilar.",
+        "B reconoce que puede haber reacciones impredecibles.",
+        "B duda de la buena voluntad como garantía."
+      ],
+      "solution": "El Texto B objeta que el reglamento es difícil de vigilar, no que sea trabajoso.",
+      "hint": "Busca la objeción de B a un reglamento."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 24–25: «En una hora pico, los vagones llevan a cientos de personas de pie, sin espacio para moverse.»",
+        "Líneas 40–41: «Existen alternativas: servicios de traslado veterinario a domicilio»",
+        "Líneas 28–30: «Los operadores no pueden verificar vacunas, comprobar que cada bozal esté bien puesto ni vigilar un vagón preferente mientras conducen.»",
+        "Líneas 36–37: «A ellos no se les puede pedir que se adapten cuando no tienen otra alternativa»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Describe el entorno, no la vigilancia.",
+        "Es una propuesta alternativa.",
+        "Correcto: explica por qué no se podría hacer cumplir el reglamento.",
+        "Se refiere a los derechos de otros pasajeros."
+      ],
+      "solution": "Ese fragmento muestra que el obstáculo es la capacidad de vigilar.",
+      "hint": "Busca la frase que habla de los operadores.",
+      "evidenceFor": "q5"
+    }
+  ]
+}

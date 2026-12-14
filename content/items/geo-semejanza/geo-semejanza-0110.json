@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una rampa de $16\\text{ m}$ forma un ángulo de $30^\\circ$ con el suelo. ¿Qué distancia horizontal cubre?",
+  "options": [
+    "$8\\text{ m}$",
+    "$\\frac{16\\sqrt{3}}{3}\\text{ m}$",
+    "$8\\sqrt{3}\\text{ m}$",
+    "$16\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Usa el seno en vez del coseno.",
+    "Divide entre $\\sqrt3$ en vez de multiplicar por $\\frac{\\sqrt3}{2}$.",
+    "Correcta. $16\\cos30^\\circ$.",
+    "No divide entre $2$."
+  ],
+  "solution": "La distancia horizontal es el cateto adyacente: $16\\cos30^\\circ=16\\cdot\\frac{\\sqrt3}{2}=8\\sqrt{3}$ m.",
+  "hint": "Usa $\\cos30^\\circ=\\frac{\\sqrt3}{2}$.",
+  "check": {
+    "answer": "8*sqrt(3)",
+    "options": [
+      "8",
+      "16*sqrt(3)/3",
+      "8*sqrt(3)",
+      "16*sqrt(3)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Dos calles paralelas son cruzadas por una avenida. Dos ángulos alternos internos miden $(3x+15)^\\circ$ y $75^\\circ$. ¿Cuál es el valor de $x$?",
+  "options": [
+    "$20$",
+    "$25$",
+    "$30$",
+    "$60$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Los alternos internos son iguales: $3x+15=75$, $x=20$.",
+    "Divide 75 entre 3 e ignora el $+15$.",
+    "Suma 15 en lugar de restarlo: $(75+15)/3$.",
+    "Calcula $3x=60$ pero no divide entre 3."
+  ],
+  "solution": "Los ángulos alternos internos entre paralelas son iguales.\n\n$3x+15=75\\Rightarrow 3x=60\\Rightarrow x=20$.",
+  "hint": "Iguala las dos expresiones.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "60"
+    ]
+  }
+}

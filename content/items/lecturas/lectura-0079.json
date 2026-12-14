@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0079",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.27,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "passageId": "lectura-0079",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Las abejas son más abundantes en los cafetales sin bosque",
+        "Un estudio sugiere que los bosques cercanos favorecen la producción de café porque albergan abejas polinizadoras",
+        "El café no necesita insectos para producir fruto",
+        "Las mallas finas aumentan la producción de las ramas"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es lo contrario.",
+        "Correcto: lo muestran las cifras y el experimento con mallas.",
+        "Puede dar fruto sin visitantes, pero produce más con ellos.",
+        "Las ramas cubiertas produjeron menos."
+      ],
+      "solution": "El estudio relaciona cercanía al bosque, más abejas y más fruto, y lo comprueba con mallas.",
+      "hint": "Relaciona distancia, abejas y fruto."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "Según el texto, ¿cuántos puntos porcentuales más de flores dieron fruto en las parcelas a 50 metros que en las de 800 metros?",
+      "options": [
+        "11",
+        "14",
+        "27",
+        "37"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es la diferencia entre 82 % y 71 %.",
+        "Es la baja en las ramas con malla.",
+        "Correcto: 82 − 55 = 27.",
+        "Resulta de sumar mal las cifras de 82 y 55."
+      ],
+      "solution": "82 % − 55 % = 27 puntos porcentuales.",
+      "hint": "Resta los porcentajes de las parcelas extremas."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Para qué se cubrieron algunas ramas con mallas finas?",
+      "options": [
+        "Para proteger las flores de la lluvia",
+        "Para impedir que las abejas llegaran y comprobar si la sombra y la humedad explicaban la diferencia",
+        "Para comparar el café con otras plantas",
+        "Para medir cuántas abejas había en el bosque"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se habla de lluvia.",
+        "Correcto: aislaron el efecto de las abejas.",
+        "No se comparan otras plantas.",
+        "No se midió eso."
+      ],
+      "solution": "Las mallas permiten separar el efecto de las abejas del de otros factores.",
+      "hint": "Relee la duda que plantean los autores sobre la sombra."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "Con base en los resultados, ¿qué consecuencia sería más probable si un productor eliminara el bosque vecino de su cafetal?",
+      "options": [
+        "Habría menos especies de abejas y se reduciría la fructificación",
+        "Aumentaría el peso de los granos",
+        "La planta dejaría de dar fruto por completo",
+        "Llegarían más especies de abejas"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: se parecería a las parcelas lejanas.",
+        "Los granos pesan menos lejos del bosque.",
+        "El café puede dar fruto sin visitantes.",
+        "Es lo contrario."
+      ],
+      "solution": "Menos cercanía al bosque se asocia con menos especies y menor fructificación.",
+      "hint": "Piensa en las parcelas lejanas."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 20–21: «Podría ocurrir que las parcelas cercanas al bosque tengan también más sombra y suelo más húmedo»",
+        "Líneas 14–15: «las lejanas, 6. La proporción de flores que dieron fruto siguió el mismo orden: 82 % a 50 metros»",
+        "Líneas 6–7: «Los investigadores clasificaron las parcelas según su distancia al bosque más cercano»",
+        "Líneas 17–18: «en promedio, 0.19 gramos por grano seco, frente a 0.17 y 0.15 gramos»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es una posible explicación alternativa.",
+        "Correcto: muestra que menos especies y menor fructificación van con la lejanía.",
+        "Describe el diseño, no los resultados.",
+        "Se refiere al peso, no a las abejas ni a la fructificación."
+      ],
+      "solution": "La disminución de especies y de fruto con la distancia sustenta la predicción.",
+      "hint": "Busca los datos que muestran el efecto de la lejanía.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "En el penúltimo párrafo, ¿qué significa «aproximación» (línea 32) en «una primera aproximación»?",
+      "options": [
+        "Una estimación inicial y preliminar",
+        "Una conclusión definitiva",
+        "Una medida exacta",
+        "Una distancia corta"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: son cifras que deben confirmarse.",
+        "Los autores advierten lo contrario.",
+        "No son exactas.",
+        "No se trata de distancia."
+      ],
+      "solution": "Los autores aclaran que son sólo seis cafetales y dos temporadas.",
+      "hint": "Lee la advertencia sobre el alcance del estudio."
+    }
+  ]
+}

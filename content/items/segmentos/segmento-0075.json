@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0075",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.07,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0075",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): Muchos estudiantes omiten el desayuno por falta de tiempo, por lo tanto se levantan tarde.",
+        "(4) y (5): Muchos estudiantes omiten el desayuno porque se levantan tarde y no les alcanza el tiempo.",
+        "(4) y (5): Muchos estudiantes omiten el desayuno, muchos jóvenes se saltan esa comida, se levantan tarde.",
+        "(4) y (5): Muchos estudiantes se levantan tarde y muchos jóvenes también."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Invierte la causalidad: levantarse tarde es la causa, no la consecuencia.",
+        "Fusiona ambas ideas y establece la relación causal correcta.",
+        "Repite la misma idea con comas en cadena y sin nexos.",
+        "Pierde la información esencial: omitir el desayuno."
+      ],
+      "solution": "La clave elimina la repetición y establece que levantarse tarde es la causa de no desayunar.",
+      "hint": "Revisa el sentido de la causa y el efecto.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Cuál reescritura de (3) sustituye la enumeración por una expresión general?",
+      "options": [
+        "(3): Un desayuno equilibrado incluye únicamente fruta.",
+        "(3): Un desayuno equilibrado incluye cereales integrales, fruta, proteína y también dulces.",
+        "(3): Un desayuno equilibrado incluye cualquier cosa que se tenga a la mano.",
+        "(3): Un desayuno equilibrado combina alimentos de distintos grupos nutricionales."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Deja un solo alimento; omite los demás en vez de generalizar.",
+        "Agrega otro elemento a la enumeración, incluso contradictorio con lo equilibrado.",
+        "Cambia el sentido: ya no habla de equilibrio.",
+        "«Alimentos de distintos grupos nutricionales» abarca cereales, fruta y proteína."
+      ],
+      "solution": "La clave sustituye los tres alimentos por la categoría que los incluye sin alterar la idea de equilibrio.",
+      "hint": "Busca el término que abarque cereales, fruta y proteína.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál reescritura de (6) concreta mejor «resentirlo durante la mañana»?",
+      "options": [
+        "(6): Quienes no desayunan suelen sentirse cansados y les cuesta concentrarse en clase.",
+        "(6): Quienes no desayunan suelen sentirse mal de alguna manera.",
+        "(6): Quienes no desayunan suelen tener buenas calificaciones.",
+        "(6): Quienes no desayunan suelen comer más al mediodía y ya."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Concreta los efectos con dos ejemplos coherentes con el texto.",
+        "Sigue siendo vaga.",
+        "Contradice la idea de que omitir el desayuno trae consecuencias negativas.",
+        "Cambia el tema hacia la comida del mediodía."
+      ],
+      "solution": "Particularizar es reemplazar la expresión vaga por efectos específicos.",
+      "hint": "Busca la opción que da ejemplos sin cambiar el sentido.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué enunciado conviene agregar después de (3) para ejemplificar el desayuno equilibrado?",
+      "options": [
+        "El plátano es originario del sureste de Asia.",
+        "Los cereales se cosechan en distintas épocas.",
+        "Por ejemplo, un plato de avena con plátano y un vaso de leche cubre esos grupos de alimentos.",
+        "Todos los desayunos son iguales."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un dato sobre el origen de una fruta, ajeno al argumento.",
+        "Se desvía hacia la agricultura.",
+        "Da un ejemplo concreto que ilustra lo dicho en (3).",
+        "Contradice la idea de un desayuno equilibrado."
+      ],
+      "solution": "La adición ejemplifica el desayuno equilibrado y se relaciona con (3).",
+      "hint": "Busca la oración que ilustre el concepto.",
+      "operation": "adición"
+    }
+  ]
+}

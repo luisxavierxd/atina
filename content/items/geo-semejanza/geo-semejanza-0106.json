@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En un triángulo $ABC$, el segmento $DE$ es paralelo a $BC$ ($D$ en $AB$, $E$ en $AC$). Si $AD=4\\text{ cm}$, $AB=10\\text{ cm}$ y $DE=6\\text{ cm}$, ¿cuánto mide $BC$?",
+  "options": [
+    "$2.4\\text{ cm}$",
+    "$12\\text{ cm}$",
+    "$15\\text{ cm}$",
+    "$24\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Invierte la razón.",
+    "Suma $DE+DB=6+6$.",
+    "Correcta. $\\frac{BC}{6}=\\frac{10}{4}$.",
+    "Multiplica $4\\cdot6$."
+  ],
+  "solution": "$\\triangle ADE\\sim\\triangle ABC$: $\\frac{BC}{DE}=\\frac{AB}{AD}$, así que $BC=6\\cdot\\frac{10}{4}=15$ cm.",
+  "hint": "Busca triángulos semejantes.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "Rational(12,5)",
+      "12",
+      "15",
+      "24"
+    ]
+  }
+}

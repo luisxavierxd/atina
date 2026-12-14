@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0073",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.38,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0073",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.8,
+      "stem": "¿Qué enunciado se debe eliminar porque no corresponde al tema de la noticia?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Habla del tráfico por una obra, ajeno a la feria.",
+        "Explica por qué ganó el proyecto.",
+        "Informa del premio que recibirá el equipo ganador.",
+        "Relata la reacción de la directora ante los participantes."
+      ],
+      "solution": "El enunciado (5) trata de un asunto de tránsito sin relación con la feria de ciencias.",
+      "hint": "Busca el dato que no es sobre la feria.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4)?",
+      "options": [
+        "(3) y (4): El proyecto ganador fue un filtro casero que limpia el agua de lluvia, pero los jueces lo eligieron por ser económico y fácil de construir.",
+        "(3) y (4): El proyecto ganador fue un filtro casero, los jueces eligieron ese proyecto por ser económico, el filtro limpia el agua de lluvia.",
+        "(3) y (4): El proyecto ganador fue un filtro casero que limpia el agua de lluvia, elegido por los jueces por ser económico y fácil de construir.",
+        "(3) y (4): Los jueces eligieron un filtro casero económico."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Pero» introduce una oposición inexistente.",
+        "Comas en cadena y repetición innecesaria.",
+        "Une ambos datos con un participio, evita repeticiones y conserva la información.",
+        "Omite que limpia el agua de lluvia y que es fácil de construir."
+      ],
+      "solution": "La clave combina en una oración el proyecto y la razón de su elección sin repetir palabras.",
+      "hint": "Evita conectores que cambien la relación entre las ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál reescritura de (2) generaliza la enumeración de temas?",
+      "options": [
+        "(2): Los alumnos presentaron proyectos solo sobre energía solar.",
+        "(2): Los alumnos presentaron proyectos sobre ciencia y cuidado del ambiente.",
+        "(2): Los alumnos presentaron proyectos de ciencia y cuidado del ambiente, pero también de matemáticas y deportes.",
+        "(2): Los alumnos presentaron proyectos de todos los temas posibles."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Elimina dos temas y deja uno solo.",
+        "Agrupa los tres temas bajo ideas más amplias.",
+        "Agrega temas que el texto no menciona.",
+        "Exagera: ningún texto puede cubrir todos los temas."
+      ],
+      "solution": "Generalizar es reemplazar la lista por categorías más amplias que la abarquen.",
+      "hint": "Elige la opción que englobe energía, reciclaje y plantas.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué enunciado conviene agregar después de (1) para completar los datos de la noticia?",
+      "options": [
+        "Creo que fue la mejor feria de la historia.",
+        "La ciencia es muy importante para todos.",
+        "Ese día hubo mucho tráfico en la avenida principal.",
+        "La feria se realizó en el patio central de la escuela y estuvo abierta a las familias de los alumnos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es una opinión, impropia de una noticia.",
+        "Es una afirmación vaga que no aporta datos.",
+        "Repite una información ajena al tema.",
+        "Aporta dónde y para quién se realizó, datos propios de una noticia."
+      ],
+      "solution": "Una noticia debe completarse con datos (dónde, quiénes), no con opiniones.",
+      "hint": "Piensa qué dato falta en el primer enunciado.",
+      "operation": "adición"
+    }
+  ]
+}

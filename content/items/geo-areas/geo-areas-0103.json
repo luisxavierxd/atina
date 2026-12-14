@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una vela triangular de un velero tiene base de $14\\text{ m}$ y altura de $6\\text{ m}$. ¿Cuál es su área?",
+  "options": [
+    "$20\\text{ m}^2$",
+    "$40\\text{ m}^2$",
+    "$42\\text{ m}^2$",
+    "$84\\text{ m}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Suma base y altura.",
+    "Calcula el perímetro de un rectángulo $14\\times6$.",
+    "Correcta. $\\frac{14\\cdot6}{2}=42$.",
+    "Olvida dividir entre 2."
+  ],
+  "solution": "$A=\\frac{b\\cdot h}{2}=\\frac{14\\cdot 6}{2}=42\\text{ m}^2$.",
+  "hint": "El área de un triángulo es la mitad de base por altura.",
+  "check": {
+    "answer": "42",
+    "options": [
+      "20",
+      "40",
+      "42",
+      "84"
+    ]
+  }
+}

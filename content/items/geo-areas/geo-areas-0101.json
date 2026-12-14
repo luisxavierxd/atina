@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un terreno rectangular mide $9\\text{ m}$ de largo y $4\\text{ m}$ de ancho. ¿Cuál es su área?",
+  "options": [
+    "$13\\text{ m}^2$",
+    "$18\\text{ m}^2$",
+    "$26\\text{ m}^2$",
+    "$36\\text{ m}^2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Suma las dimensiones.",
+    "Divide entre 2, como si fuera un triángulo.",
+    "Calcula el perímetro en lugar del área.",
+    "Correcta. $9\\cdot4=36$."
+  ],
+  "solution": "Área $=$ largo $\\times$ ancho $=9\\cdot 4=36\\text{ m}^2$.",
+  "hint": "Multiplica largo por ancho.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "13",
+      "18",
+      "26",
+      "36"
+    ]
+  }
+}

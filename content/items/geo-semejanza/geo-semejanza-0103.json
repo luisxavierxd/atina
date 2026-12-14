@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "A cierta hora, una persona de $1.5\\text{ m}$ proyecta una sombra de $1\\text{ m}$. En ese momento, un árbol proyecta una sombra de $6\\text{ m}$. ¿Qué altura tiene el árbol?",
+  "options": [
+    "$4\\text{ m}$",
+    "$7.5\\text{ m}$",
+    "$9\\text{ m}$",
+    "$12\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Divide $6$ entre $1.5$ (razón invertida).",
+    "Suma $1.5+6$.",
+    "Correcta. $\\frac{1.5}{1}=\\frac{h}{6}$.",
+    "Duplica la sombra."
+  ],
+  "solution": "Los triángulos de sombra son semejantes: $\\frac{h}{6}=\\frac{1.5}{1}$, entonces $h=9$ m.",
+  "hint": "Cada altura es proporcional a su sombra.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "4",
+      "Rational(15,2)",
+      "9",
+      "12"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0074",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0074",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál reescritura de (2) precisa mejor la valoración de la animación?",
+      "options": [
+        "(2): La película tiene muy buena animación y también muy buena música.",
+        "(2): La película es buena en casi todo.",
+        "(2): La película sobresale por su animación, cuidada en la luz, las texturas y el movimiento del mar.",
+        "(2): La animación es lo de menos en esta película."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Agrega un juicio sobre la música que el texto no sustenta.",
+        "Generaliza en vez de precisar: «casi todo» es aún más vago.",
+        "Concreta en qué consiste la calidad de la animación sin salirse del tema.",
+        "Contradice la valoración positiva que sostiene el resto de la reseña."
+      ],
+      "solution": "Particularizar es sustituir un juicio vago por rasgos concretos; la clave nombra luz, texturas y movimiento.",
+      "hint": "Busca la opción que da rasgos específicos de la animación.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál reescritura de (3) sustituye la enumeración del paisaje por una expresión general?",
+      "options": [
+        "(3): Todos los elementos del paisaje marino se pintaron a mano, y los colores cambian con las horas del día.",
+        "(3): Las olas se pintaron a mano, y los colores cambian con las horas del día.",
+        "(3): Las olas, los acantilados, las nubes y las gaviotas se pintaron a mano, y los colores cambian con las horas del día.",
+        "(3): El paisaje se hizo con computadora, y los colores cambian con las horas del día."
+      ],
+      "answer": 0,
+      "explanations": [
+        "«Todos los elementos del paisaje marino» abarca olas, acantilados y nubes.",
+        "Deja un solo elemento; omite en vez de generalizar.",
+        "Agrega otro elemento a la enumeración.",
+        "Cambia el dato: ya no se pintó a mano."
+      ],
+      "solution": "La clave reúne los elementos enumerados bajo una expresión general y conserva el resto del enunciado.",
+      "hint": "Conserva intacta la segunda parte del enunciado.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (6) y (7)?",
+      "options": [
+        "(6) y (7): El ritmo se vuelve lento a la mitad de la película, pero en la segunda mitad algunas escenas se alargan sin aportar nada a la historia.",
+        "(6) y (7): El ritmo se vuelve lento a la mitad de la película, en la segunda mitad algunas escenas se alargan y no aportan a la historia.",
+        "(6) y (7): En la segunda mitad algunas escenas se alargan, aunque el ritmo se vuelve lento por eso.",
+        "(6) y (7): El ritmo se vuelve lento a partir de la mitad, porque algunas escenas se alargan sin aportar nada a la historia."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«Pero» introduce una oposición que no existe y repite «mitad».",
+        "Une con coma dos oraciones independientes y repite la referencia a la mitad.",
+        "«Aunque» contradice la lógica: la lentitud sí es consecuencia de las escenas largas.",
+        "Expresa la relación causal entre las escenas largas y la lentitud, sin repetir."
+      ],
+      "solution": "La clave presenta la causa de la lentitud y evita la repetición de «mitad».",
+      "hint": "Identifica la relación lógica entre ambos enunciados.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué enunciado conviene agregar entre (7) y (8) para equilibrar la valoración?",
+      "options": [
+        "La niña muere al final y el faro se apaga para siempre.",
+        "Aun así, el desenlace recupera la emoción con una escena final muy cuidada.",
+        "Por eso la película no merece verse.",
+        "La película dura aproximadamente lo mismo que otras."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Revela el final de la película, algo impropio en una reseña, y contradice la recomendación.",
+        "Matiza lo anterior y prepara la recomendación de (8) sin revelar la trama.",
+        "Contradice la recomendación del enunciado (8).",
+        "Es un dato irrelevante y no equilibra la valoración."
+      ],
+      "solution": "La adición matiza la crítica a la lentitud y se enlaza con la recomendación final.",
+      "hint": "Piensa en qué sentido debe orientar la adición la conclusión.",
+      "operation": "adición"
+    }
+  ]
+}

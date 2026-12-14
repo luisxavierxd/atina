@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0075",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.18,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "passageId": "lectura-0075",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea central de las cartas en conjunto?",
+      "options": [
+        "Las hermanas, a distancia, aprenden a aceptar lo roto y a reconciliarse con la familia",
+        "Amparo se arrepiente de haber dejado el pueblo y piensa volver",
+        "Rosario descubre que el trabajo de su hermana es un lujo innecesario",
+        "Felipe decide enseñarle el oficio a Rosario"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: hablan de goteras, cristales rotos y un vidrio que mamá envía.",
+        "Amparo nunca dice que quiera regresar.",
+        "Rosario dice lo contrario: es un oficio.",
+        "Felipe sólo aparece en la tercera carta."
+      ],
+      "solution": "Los temas del techo, el cristal roto y el vidrio verde muestran aceptación de lo imperfecto y un acercamiento familiar.",
+      "hint": "Piensa qué une los objetos rotos y la respuesta de la madre."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En la segunda carta, ¿qué sentido tiene «resistir» (línea 17) en la frase «acostumbrarse es otra manera de resistir»?",
+      "options": [
+        "Negarse a recibir ayuda de otros",
+        "Sostenerse y no rendirse ante las dificultades",
+        "Pelear abiertamente contra los vecinos",
+        "Esperar sin hacer nada a que algo cambie"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se trata de rechazar ayuda.",
+        "Correcto: acostumbrarse a las goteras es una manera de aguantar sin ceder.",
+        "No hay pleito con vecinos.",
+        "Resistir aquí es una actitud activa."
+      ],
+      "solution": "Rosario responde a su madre que aceptar las goteras no es rendirse, sino aguantar.",
+      "hint": "Lee de nuevo qué dice mamá y cómo responde Rosario."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Por qué Amparo relaciona su dificultad para dormir con querer que todo salga «entero a la primera»?",
+      "options": [
+        "Porque el taller tiene mucho ruido por las noches",
+        "Porque teme que el maestro la despida",
+        "Porque se exige perfección y le cuesta tolerar el error",
+        "Porque extraña la casa donde se descompone todo"
+      ],
+      "answer": 2,
+      "explanations": [
+        "No se menciona ruido.",
+        "Felipe la consuela, no la amenaza.",
+        "Correcto: ella misma conecta su exigencia con el insomnio.",
+        "Extraña a su familia, pero no lo relaciona con el sueño."
+      ],
+      "solution": "Amparo reconoce que busca la perfección y que eso la inquieta; Felipe le muestra que lo roto también sirve.",
+      "hint": "Relaciona el cristal roto con su frase sobre dormir."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Línea 25: «Hoy rompí un cristal azul que había tardado dos días en cortar.»",
+        "Líneas 29–30: «Me quedé pensando que llevo semanas queriendo que todo salga entero a la primera»",
+        "Líneas 3–4: «El taller de vitrales queda en una calle empinada»",
+        "Línea 33: «Dile a mamá que no estoy enojada»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Cuenta el hecho, pero no la explicación.",
+        "Correcto: ahí Amparo da su propia explicación.",
+        "Describe el lugar.",
+        "Habla de la madre, no del sueño."
+      ],
+      "solution": "Amparo misma enlaza su deseo de que todo salga entero con su dificultad para dormir.",
+      "hint": "Busca la frase donde Amparo reflexiona sobre sí misma.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "En la cuarta carta, ¿qué simboliza el vidrio verde que la madre envía?",
+      "options": [
+        "Un pago por el trabajo de Amparo",
+        "Un reproche por haberse ido",
+        "Un gesto de reconciliación y de herencia familiar",
+        "Una pieza que arruinará el vitral"
+      ],
+      "answer": 2,
+      "explanations": [
+        "No es dinero ni compensación.",
+        "La madre admite haber hablado de más.",
+        "Correcto: pertenecía a la abuela y la madre lo ofrece sin palabras.",
+        "Nadie dice que lo dañará."
+      ],
+      "solution": "El vidrio guardado por años, de la ventana de la abuela, equivale a una disculpa y a un legado.",
+      "hint": "Piensa por qué la madre lo guardó tanto tiempo."
+    }
+  ]
+}

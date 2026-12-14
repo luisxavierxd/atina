@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una rampa de carga tiene forma de triángulo rectángulo con catetos de $9\\text{ m}$ y $12\\text{ m}$. ¿Cuánto mide la hipotenusa?",
+  "options": [
+    "$3\\sqrt{7}\\text{ m}$",
+    "$15\\text{ m}$",
+    "$21\\text{ m}$",
+    "$225\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resta los cuadrados ($144-81=63$) como si buscara un cateto.",
+    "Correcta. $\\sqrt{81+144}=\\sqrt{225}=15$.",
+    "Suma los catetos en lugar de usar el teorema de Pitágoras.",
+    "Calcula $9^2+12^2$ pero olvida sacar la raíz cuadrada."
+  ],
+  "solution": "Por Pitágoras: $c^2=9^2+12^2=81+144=225$, así que $c=15$.",
+  "hint": "Usa $c^2=a^2+b^2$.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "3*sqrt(7)",
+      "15",
+      "21",
+      "225"
+    ]
+  }
+}

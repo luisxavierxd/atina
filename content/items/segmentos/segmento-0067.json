@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0067",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0067",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué enunciado repite una idea ya incluida en otro y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Repite lo que ya dice (6) sobre los cambios en los hábitos de consumo.",
+        "Ofrece ejemplos concretos del modelo; no se repite en otro enunciado.",
+        "Expone un beneficio del enfoque que no aparece en otro lugar.",
+        "Presenta la propuesta central en contraste con (1)."
+      ],
+      "solution": "El enunciado (7) reformula «hábitos de consumo» ya mencionado en (6).",
+      "hint": "Busca una idea que aparezca dos veces.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Cuál reescritura de (4) generaliza la enumeración de servicios?",
+      "options": [
+        "(4): Una empresa puede, por ejemplo, ofrecer solo el mantenimiento de sus aparatos en lugar de vender productos desechables.",
+        "(4): Una empresa puede, por ejemplo, ofrecer productos de cualquier tipo en lugar de vender productos desechables.",
+        "(4): Una empresa puede, por ejemplo, ofrecer servicios que prolonguen la vida de sus productos en lugar de vender productos desechables.",
+        "(4): Una empresa puede, por ejemplo, ofrecer servicios que acorten la vida de sus productos en lugar de vender productos desechables."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Conserva solo un servicio.",
+        "Pierde la idea de servicio y de prolongar la vida útil.",
+        "«Servicios que prolonguen la vida de sus productos» agrupa mantenimiento, renta y recolección.",
+        "Invierte el sentido: acortar la vida contradice la economía circular."
+      ],
+      "solution": "La clave sustituye los tres servicios por una categoría que respeta la lógica del modelo.",
+      "hint": "Pregúntate qué tienen en común los tres servicios.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3)?",
+      "options": [
+        "(2) y (3): La economía circular propone, en cambio, mantener los materiales en uso el mayor tiempo posible, aunque los productos se diseñan de modo que puedan repararse, reutilizarse o reciclarse.",
+        "(2) y (3): La economía circular propone, en cambio, mantener los materiales en uso el mayor tiempo posible, los productos se diseñan de modo que puedan repararse.",
+        "(2) y (3): Para mantener los materiales en uso, los productos se reparan, se reutilizan o se reciclan, en cambio.",
+        "(2) y (3): La economía circular propone, en cambio, mantener los materiales en uso el mayor tiempo posible, para lo cual los productos se diseñan de modo que puedan repararse, reutilizarse o reciclarse."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«Aunque» introduce una oposición donde existe una relación de medio a fin.",
+        "Une con coma dos oraciones independientes y omite información.",
+        "Desplaza «en cambio» y pierde el contraste con (1).",
+        "«Para lo cual» expresa el medio para lograr el fin y conserva todos los datos."
+      ],
+      "solution": "La clave relaciona el objetivo con el medio mediante «para lo cual» y mantiene el contraste.",
+      "hint": "Identifica la relación objetivo-medio entre los enunciados.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (5) concreta «impacto ambiental»?",
+      "options": [
+        "(5): Este enfoque reduce algunos efectos negativos en distintos aspectos.",
+        "(5): Este enfoque reduce la extracción de materias primas y la cantidad de residuos que llegan a los rellenos sanitarios.",
+        "(5): Este enfoque reduce la extracción de materias primas, aunque aumenta la cantidad de residuos.",
+        "(5): Este enfoque reduce la contaminación de todo el planeta de forma inmediata."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sigue siendo vaga.",
+        "Nombra dos efectos concretos y coherentes con el modelo circular.",
+        "Contradice el propósito del modelo al aumentar los residuos.",
+        "Exagera con una afirmación que el texto no respalda."
+      ],
+      "solution": "La clave sustituye la expresión abstracta por dos beneficios específicos.",
+      "hint": "Evita opciones que contradigan la lógica del enfoque.",
+      "operation": "particularización"
+    }
+  ]
+}

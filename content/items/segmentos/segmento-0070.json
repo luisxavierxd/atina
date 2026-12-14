@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0070",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0070",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4)?",
+      "options": [
+        "(3) y (4): Cada voz ofrece una versión distinta de los mismos hechos, pero la alternancia de narradores mantiene el interés del lector.",
+        "(3) y (4): Cada voz ofrece una versión distinta de los mismos hechos, la alternancia de narradores mantiene el interés.",
+        "(3) y (4): Cada voz ofrece una versión distinta de los mismos hechos, y esa alternancia de narradores mantiene el interés del lector.",
+        "(3) y (4): La alternancia de narradores mantiene el interés del lector porque cada voz ofrece versiones."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Pero» presenta como oposición una relación que es de apoyo.",
+        "Une dos oraciones con una coma y omite parte de la información.",
+        "Une las ideas con «y» y retoma «voz» con «esa alternancia», sin repetir.",
+        "Invierte la dirección causal y pierde «de los mismos hechos»."
+      ],
+      "solution": "La clave enlaza las dos ideas con «y» y un demostrativo anafórico que evita la repetición.",
+      "hint": "Revisa la relación lógica entre ambos enunciados.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (5) concreta «el clima y el paisaje»?",
+      "options": [
+        "(5): El lenguaje, por momentos poético, describe con precisión muchos aspectos de la sierra.",
+        "(5): El lenguaje, por momentos poético, describe con precisión las lluvias de junio, la niebla en los barrancos y los caminos de lodo de la sierra.",
+        "(5): El lenguaje, por momentos poético, describe con precisión las lluvias de junio, la niebla en los barrancos y los caminos de lodo, sin atender a la sierra.",
+        "(5): El lenguaje, por momentos poético, describe con precisión el desierto del norte."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Generaliza en vez de concretar.",
+        "Sustituye el clima y el paisaje por imágenes específicas coherentes con la sierra.",
+        "Introduce una contradicción interna al desvincular los ejemplos de la sierra.",
+        "Cambia el escenario de la novela."
+      ],
+      "solution": "La clave sustituye las expresiones generales por imágenes concretas del lugar.",
+      "hint": "Verifica que el ejemplo siga siendo coherente con el escenario.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Cuál reescritura de (2) sustituye la enumeración de narradores por una expresión general?",
+      "options": [
+        "(2): La historia está contada por una sola voz, la de un maestro rural.",
+        "(2): La historia está contada por tres voces: un maestro rural, su hija, una geógrafa extranjera y un viajero.",
+        "(2): La historia está contada por muchas voces, sin que se sepa quiénes son.",
+        "(2): La historia está contada por tres voces de distinto origen y oficio."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Reduce los narradores a uno solo, lo que contradice (3).",
+        "Amplía la lista y cambia el número.",
+        "Cambia el número de voces y vuelve el dato confuso.",
+        "«Voces de distinto origen y oficio» agrupa a los tres narradores sin enumerarlos."
+      ],
+      "solution": "La clave resume la enumeración sin alterar el número de voces.",
+      "hint": "Conserva «tres voces».",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué enunciado conviene agregar entre (6) y (7) para equilibrar la crítica?",
+      "options": [
+        "Los últimos capítulos, en cambio, aceleran el ritmo y resuelven con acierto el misterio del mapa.",
+        "El mapa aparece al final en la mano de la geógrafa, quien lo quema.",
+        "La novela es una lectura que no vale la pena.",
+        "La autora es joven y vive en una ciudad grande."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Matiza la crítica y prepara la recomendación sin revelar el desenlace.",
+        "Revela el final, impropio de una reseña.",
+        "Contradice la recomendación de (7).",
+        "Aporta un dato biográfico irrelevante."
+      ],
+      "solution": "La adición ofrece un contrapeso a (6) y se enlaza con la recomendación de (7).",
+      "hint": "Una reseña no debe revelar el desenlace.",
+      "operation": "adición"
+    }
+  ]
+}

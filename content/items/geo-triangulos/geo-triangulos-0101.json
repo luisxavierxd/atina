@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En una feria escolar se recorta un banderín triangular cuyos ángulos interiores miden $50^\\circ$ y $70^\\circ$. ¿Cuánto mide el tercer ángulo?",
+  "options": [
+    "$60^\\circ$",
+    "$110^\\circ$",
+    "$120^\\circ$",
+    "$130^\\circ$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Los tres ángulos suman $180^\\circ$: $180-50-70=60$.",
+    "Resta sólo el ángulo de $70^\\circ$ y olvida el de $50^\\circ$.",
+    "Suma los dos ángulos dados en lugar de restarlos a $180^\\circ$.",
+    "Resta sólo el ángulo de $50^\\circ$ y olvida el de $70^\\circ$."
+  ],
+  "solution": "Los ángulos interiores de un triángulo suman $180^\\circ$.\n\n$180^\\circ-50^\\circ-70^\\circ=60^\\circ$.",
+  "hint": "Recuerda cuánto suman los ángulos interiores de cualquier triángulo.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "60",
+      "110",
+      "120",
+      "130"
+    ]
+  }
+}

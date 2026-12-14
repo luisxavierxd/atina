@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una rampa para silla de ruedas es la hipotenusa de un triángulo rectángulo y mide $17\\text{ m}$. Si la base horizontal mide $8\\text{ m}$, ¿cuál es la altura que alcanza la rampa?",
+  "options": [
+    "$9\\text{ m}$",
+    "$15\\text{ m}$",
+    "$\\sqrt{353}\\text{ m}$",
+    "$25\\text{ m}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resta las longitudes ($17-8$) sin usar Pitágoras.",
+    "Correcta. $\\sqrt{289-64}=\\sqrt{225}=15$.",
+    "Suma los cuadrados como si $17$ fuera un cateto.",
+    "Suma las dos longitudes dadas."
+  ],
+  "solution": "La rampa es la hipotenusa: $h^2=17^2-8^2=289-64=225$, de modo que $h=15$.",
+  "hint": "La longitud mayor es la hipotenusa; el cateto desconocido satisface $a^2=c^2-b^2$.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "9",
+      "15",
+      "sqrt(353)",
+      "25"
+    ]
+  }
+}

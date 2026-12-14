@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0077",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0077",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál reescritura de (2) concreta «materiales que había en el lago»?",
+      "options": [
+        "(2): Para formarlas, se usaban materiales de todo tipo traídos de otras regiones.",
+        "(2): Para formarlas, se entretejían varas y se llenaban de lodo, restos vegetales y tierra.",
+        "(2): Para formarlas, se utilizaban cosas del lago.",
+        "(2): Para formarlas, bastaba con arrojar piedras al agua."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Cambia el sentido: los materiales venían de otras regiones.",
+        "Nombra los materiales y el procedimiento.",
+        "Sigue siendo vaga.",
+        "Cambia el procedimiento por uno sin respaldo en el texto."
+      ],
+      "solution": "La clave sustituye «materiales» por elementos concretos coherentes con el entorno lacustre.",
+      "hint": "Busca la opción que da ejemplos del propio lago.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál reescritura de (3) generaliza la enumeración de cultivos?",
+      "options": [
+        "(3): En ese suelo fértil se cultivaba únicamente maíz.",
+        "(3): En ese suelo fértil se cultivaban maíz, frijol, calabaza, flores, hortalizas y chile.",
+        "(3): En ese suelo fértil no se cultivaba casi nada.",
+        "(3): En ese suelo fértil se cultivaban diversos productos agrícolas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Deja un solo cultivo; no generaliza.",
+        "Alarga la enumeración con otro cultivo.",
+        "Contradice la fertilidad del suelo.",
+        "«Diversos productos agrícolas» agrupa la lista de cultivos."
+      ],
+      "solution": "La clave sustituye la lista por una categoría que la abarca.",
+      "hint": "Busca la expresión que agrupe todos los cultivos.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): Hoy las chinampas de Xochimilco siguen produciendo alimentos y flores, y además son hábitat de aves y de ajolotes.",
+        "(4) y (5): Hoy las chinampas de Xochimilco siguen produciendo alimentos y flores, pero también son hábitat de aves y de ajolotes.",
+        "(4) y (5): Hoy las chinampas de Xochimilco siguen produciendo alimentos y flores son hábitat de aves y de ajolotes.",
+        "(4) y (5): Hoy las chinampas son hábitat."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Suma ambas funciones con un nexo aditivo.",
+        "«Pero» introduce una oposición que no existe.",
+        "Falta el nexo entre los dos verbos; la construcción es incorrecta.",
+        "Pierde información esencial."
+      ],
+      "solution": "La clave suma las dos funciones de las chinampas con un nexo aditivo.",
+      "hint": "Identifica la relación lógica entre ambas ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué enunciado conviene agregar entre (6) y (7) para vincular el problema con la conclusión?",
+      "options": [
+        "La Ciudad de México tiene muchos habitantes.",
+        "Los canales son largos y de color verde.",
+        "Por ello, varios productores han comenzado a limpiar canales y a restaurar chinampas abandonadas.",
+        "Ya nadie vive en Xochimilco."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un dato demográfico que no se relaciona con la protección.",
+        "Es una descripción irrelevante.",
+        "Enlaza el problema con una acción de protección y prepara la conclusión.",
+        "Es una afirmación falsa que contradice (4)."
+      ],
+      "solution": "La adición muestra una respuesta al problema y justifica la conclusión.",
+      "hint": "Piensa qué enunciado conecta problema y conclusión.",
+      "operation": "adición"
+    }
+  ]
+}

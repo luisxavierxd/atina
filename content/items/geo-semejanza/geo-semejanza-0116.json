@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Desde un punto $A$ del suelo se ve la punta de un edificio con ángulo de elevación de $30^\\circ$. Al acercarse $20\\text{ m}$ hasta $B$, el ángulo es de $45^\\circ$. ¿Qué altura tiene el edificio?",
+  "options": [
+    "$10\\sqrt{3}\\text{ m}$",
+    "$20\\text{ m}$",
+    "$(10+10\\sqrt{3})\\text{ m}$",
+    "$20\\sqrt{3}\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Olvida el $10$ de la racionalización.",
+    "Supone que mide lo que se acercó.",
+    "Correcta. $h(\\sqrt3-1)=20$.",
+    "Aplica $\\tan 60^\\circ$."
+  ],
+  "solution": "Sea $h$ la altura. Desde $B$: distancia $h$. Desde $A$: distancia $h\\sqrt{3}$.\n\n$h\\sqrt3-h=20\\Rightarrow h=\\frac{20}{\\sqrt3-1}=10(\\sqrt3+1)$.",
+  "hint": "Expresa la distancia al edificio en cada punto.",
+  "check": {
+    "answer": "10+10*sqrt(3)",
+    "options": [
+      "10*sqrt(3)",
+      "20",
+      "10+10*sqrt(3)",
+      "20*sqrt(3)"
+    ]
+  }
+}

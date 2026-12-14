@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En un triángulo rectángulo de catetos $12\\text{ cm}$ y $24\\text{ cm}$ se inscribe un cuadrado con un vértice en el ángulo recto y el vértice opuesto sobre la hipotenusa. ¿Cuánto mide su lado?",
+  "options": [
+    "$6\\text{ cm}$",
+    "$8\\text{ cm}$",
+    "$9\\text{ cm}$",
+    "$16\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Toma la mitad del cateto menor.",
+    "Correcta. $\\frac{s}{12}+\\frac{s}{24}=1$.",
+    "Promedia los catetos ($18$) y divide entre $2$.",
+    "Toma $\\frac23$ del cateto mayor."
+  ],
+  "solution": "El vértice sobre la hipotenusa $(s,s)$ cumple $\\frac{s}{12}+\\frac{s}{24}=1\\Rightarrow s=8$ cm.",
+  "hint": "Usa la ecuación de la hipotenusa o semejanza.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "16"
+    ]
+  }
+}

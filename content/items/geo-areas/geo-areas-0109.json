@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un campo rectangular tiene perímetro de $30\\text{ m}$ y largo de $9\\text{ m}$. ¿Cuál es su área?",
+  "options": [
+    "$54\\text{ m}^2$",
+    "$81\\text{ m}^2$",
+    "$135\\text{ m}^2$",
+    "$189\\text{ m}^2$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Ancho $=15-9=6$; área $=54$.",
+    "Supone que es un cuadrado de lado $9$.",
+    "Toma el semiperímetro $15$ como ancho.",
+    "Resta $9$ al perímetro ($21$) y lo toma como ancho."
+  ],
+  "solution": "Semiperímetro $=15$, así que el ancho es $15-9=6$.\n\nÁrea $=9\\cdot6=54\\text{ m}^2$.",
+  "hint": "El largo más el ancho es la mitad del perímetro.",
+  "check": {
+    "answer": "54",
+    "options": [
+      "54",
+      "81",
+      "135",
+      "189"
+    ]
+  }
+}

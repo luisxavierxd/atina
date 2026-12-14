@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0072",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0072",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál reescritura de (1) generaliza el origen del viaje sin cambiar su sentido?",
+      "options": [
+        "(1): Cada otoño, millones de mariposas monarca viajan desde Canadá hasta los bosques de oyamel de Michoacán.",
+        "(1): Cada otoño, millones de mariposas monarca viajan desde Canadá, Estados Unidos y Argentina hasta los bosques de oyamel de Michoacán.",
+        "(1): Cada otoño, millones de mariposas monarca viajan desde el norte del continente hasta los bosques de oyamel de Michoacán y el Estado de México.",
+        "(1): Cada otoño, millones de mariposas monarca viajan sin rumbo fijo hasta algún bosque."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Deja solo uno de los países y omite el destino del Estado de México.",
+        "Agrega un país que cambia el dato original.",
+        "«El norte del continente» agrupa a Canadá y Estados Unidos.",
+        "Cambia el sentido: el viaje deja de tener origen y destino definidos."
+      ],
+      "solution": "Generalizar es sustituir los casos (Canadá y Estados Unidos) por una expresión que los incluya.",
+      "hint": "Busca el término que abarque ambos países.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.7,
+      "stem": "¿Qué enunciado debe eliminarse porque repite información ya dada?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (5)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Aporta la distancia del viaje.",
+        "Introduce la amenaza que justifica la conclusión.",
+        "Indica cuándo llegan las mariposas.",
+        "Repite que las mariposas se agrupan en los árboles, ya dicho en (4)."
+      ],
+      "solution": "El enunciado (5) repite que las mariposas se agrupan en los árboles, idea ya expresada en (4).",
+      "hint": "Compara cada enunciado con el anterior.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (6) y (7)?",
+      "options": [
+        "(6) y (7): La deforestación y el cambio climático ponen en riesgo su refugio, aunque es importante proteger los bosques donde pasan el invierno.",
+        "(6) y (7): Como la deforestación y el cambio climático ponen en riesgo su refugio, es importante proteger los bosques donde pasan el invierno.",
+        "(6) y (7): Por eso la deforestación y el cambio climático ponen en riesgo su refugio, y es importante proteger los bosques.",
+        "(6) y (7): La deforestación y el cambio climático ponen en riesgo su refugio es importante proteger los bosques donde pasan el invierno."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Aunque» introduce una oposición que no existe.",
+        "Expresa la causa («como») y la consecuencia con un solo enunciado.",
+        "Invierte la relación: presenta el riesgo como consecuencia de la protección.",
+        "Junta dos oraciones sin nexo ni puntuación."
+      ],
+      "solution": "La clave mantiene la relación causa-consecuencia entre el riesgo y la necesidad de proteger.",
+      "hint": "Identifica cuál es la causa y cuál la consecuencia.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Qué enunciado conviene agregar después de (6) para ejemplificar la amenaza?",
+      "options": [
+        "La tala ilegal ha reducido en algunas zonas la superficie de los oyameles que les dan abrigo.",
+        "Los oyameles son árboles de color verde oscuro.",
+        "Las mariposas son muy bonitas y a todos nos gustan.",
+        "Algunos viajeros aprovechan el invierno para visitar otras ciudades."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Ejemplifica la deforestación y se vincula con el refugio de la mariposa.",
+        "Describe los árboles pero no ejemplifica el riesgo.",
+        "Es una opinión que no aporta al argumento.",
+        "Cambia de tema hacia el turismo."
+      ],
+      "solution": "La adición debe aportar un dato pertinente que apoye la idea del riesgo.",
+      "hint": "Busca un ejemplo concreto de la amenaza.",
+      "operation": "adición"
+    }
+  ]
+}

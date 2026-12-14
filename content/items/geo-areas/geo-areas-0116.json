@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un cilindro de radio $3\\text{ cm}$ y altura $6\\text{ cm}$ contiene exactamente una esfera de radio $3\\text{ cm}$ (la esfera toca la base, la tapa y la pared). ¿Cuál es el volumen del espacio vacío? (Volumen de la esfera: $\\frac43\\pi r^3$)",
+  "options": [
+    "$18\\pi\\text{ cm}^3$",
+    "$36\\pi\\text{ cm}^3$",
+    "$54\\pi\\text{ cm}^3$",
+    "$90\\pi\\text{ cm}^3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $54\\pi-36\\pi$.",
+    "Es el volumen de la esfera.",
+    "Es el volumen del cilindro.",
+    "Suma ambos volúmenes en lugar de restarlos."
+  ],
+  "solution": "Cilindro: $\\pi\\cdot9\\cdot6=54\\pi$. Esfera: $\\frac43\\pi\\cdot27=36\\pi$.\n\nVacío: $54\\pi-36\\pi=18\\pi\\text{ cm}^3$.",
+  "hint": "Resta el volumen de la esfera al del cilindro.",
+  "check": {
+    "answer": "18*pi",
+    "options": [
+      "18*pi",
+      "36*pi",
+      "54*pi",
+      "90*pi"
+    ]
+  }
+}

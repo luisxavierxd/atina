@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0069",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.05,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "segmentId": "segmento-0069",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): La prevención incluye construir edificios con normas de seguridad, sin embargo identificar rutas de evacuación y zonas seguras.",
+        "(4) y (5): La prevención incluye construir edificios con normas de seguridad y también identificar rutas de evacuación y zonas seguras.",
+        "(4) y (5): La prevención incluye construir edificios con normas de seguridad e incluye identificar rutas y zonas.",
+        "(4) y (5): La prevención incluye edificios, rutas y zonas seguras de evacuación."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Sin embargo» marca una oposición inexistente y deja la oración incompleta.",
+        "Evita repetir el sujeto y suma ambas acciones.",
+        "Repite el verbo y pierde precisión en los objetos.",
+        "Reduce los elementos y mezcla categorías distintas, con pérdida de información."
+      ],
+      "solution": "La clave fusiona las dos acciones con un nexo aditivo sin repetir y sin perder precisión.",
+      "hint": "Busca la opción sin repeticiones ni omisiones.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura de (6) generaliza el contenido de la mochila?",
+      "options": [
+        "(6): Además, es útil preparar una mochila de emergencia con lo indispensable para las primeras horas.",
+        "(6): Además, es útil preparar una mochila de emergencia con agua.",
+        "(6): Además, es útil preparar una mochila con agua, linterna, botiquín, documentos, ropa y herramientas.",
+        "(6): Además, es útil preparar una mochila de emergencia con lo que se tenga a la mano, aunque sea inútil."
+      ],
+      "answer": 0,
+      "explanations": [
+        "«Lo indispensable para las primeras horas» agrupa los artículos mencionados.",
+        "Reduce la lista a un solo elemento.",
+        "Amplía la enumeración en vez de generalizar.",
+        "Pierde el sentido de utilidad y pone en duda la precaución."
+      ],
+      "solution": "La clave sustituye la lista por una expresión que la incluye sin cambiar la finalidad.",
+      "hint": "Elige la expresión que abarque todos los elementos sin cambiar el propósito.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué enunciado conviene agregar entre (2) y (3) para matizar la imposibilidad de predecir?",
+      "options": [
+        "Nadie puede saber con certeza cuándo temblará.",
+        "Los sismos pueden predecirse con exactitud mediante instrumentos modernos.",
+        "Las placas tectónicas se mueven algunos centímetros por año.",
+        "Hoy, los sistemas de alerta sísmica avisan segundos antes de que lleguen las ondas fuertes, tiempo suficiente para ponerse a salvo."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Repite lo dicho en (2).",
+        "Contradice (2).",
+        "Introduce un dato geológico que no enlaza con la prevención.",
+        "Aporta un recurso de prevención que se enlaza con (3) sin contradecir (2)."
+      ],
+      "solution": "La adición aporta un dato nuevo que conecta la imposibilidad de predecir con la prevención.",
+      "hint": "Busca la opción que no repita ni contradiga.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál reescritura de (1) concreta «varias placas tectónicas»?",
+      "options": [
+        "(1): México se ubica en una región donde se encuentran algunas placas, por lo que los sismos son frecuentes.",
+        "(1): México se ubica en una región donde se encuentran las placas de Eurasia y África, por lo que los sismos son frecuentes.",
+        "(1): México se ubica en una región donde se encuentran las placas de Norteamérica, Cocos, Rivera y del Pacífico, por lo que los sismos son frecuentes.",
+        "(1): México se ubica en una región donde se encuentran las placas de Norteamérica, Cocos, Rivera y del Pacífico, aunque los sismos son poco frecuentes."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No concreta; reduce la cantidad.",
+        "Nombra placas incorrectas para la región.",
+        "Nombra las placas y conserva la consecuencia original.",
+        "Cambia el sentido de la relación causal («aunque») y el dato de frecuencia."
+      ],
+      "solution": "La clave nombra las placas reales de la región sin alterar la relación causal.",
+      "hint": "Verifica los datos y la relación causal.",
+      "operation": "particularización"
+    }
+  ]
+}

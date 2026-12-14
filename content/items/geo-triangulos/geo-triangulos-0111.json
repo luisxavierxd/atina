@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Los ángulos interiores de un triángulo miden $x^\\circ$, $(2x+10)^\\circ$ y $(3x-10)^\\circ$. ¿Cuánto mide el mayor?",
+  "options": [
+    "$60^\\circ$",
+    "$70^\\circ$",
+    "$80^\\circ$",
+    "$90^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Toma $2x$ en lugar de $2x+10$.",
+    "Es $2x+10$, el ángulo intermedio.",
+    "Correcta. $6x=180$, $x=30$; los ángulos son $30,70,80$.",
+    "Toma $3x$ sin restar $10$."
+  ],
+  "solution": "$x+(2x+10)+(3x-10)=180\\Rightarrow 6x=180\\Rightarrow x=30$.\n\nLos ángulos son $30^\\circ$, $70^\\circ$ y $80^\\circ$; el mayor es $80^\\circ$.",
+  "hint": "Plantea que la suma de los tres ángulos es $180^\\circ$.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "60",
+      "70",
+      "80",
+      "90"
+    ]
+  }
+}

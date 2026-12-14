@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un techo tiene la forma de un triángulo isósceles con lados de $13\\text{ m}$, $13\\text{ m}$ y $10\\text{ m}$. ¿Cuánto mide la altura sobre el lado de $10\\text{ m}$?",
+  "options": [
+    "$5\\text{ m}$",
+    "$\\sqrt{69}\\text{ m}$",
+    "$12\\text{ m}$",
+    "$13\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la mitad de la base, no la altura.",
+    "Usa la base completa ($169-100$) en lugar de la mitad.",
+    "Correcta. $\\sqrt{169-25}=12$.",
+    "Es la longitud de un lado inclinado."
+  ],
+  "solution": "La altura cae en el punto medio de la base: forma un triángulo rectángulo con hipotenusa $13$ y cateto $5$.\n\n$h=\\sqrt{13^2-5^2}=12$.",
+  "hint": "La altura sobre la base desigual divide la base en dos partes iguales.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "5",
+      "sqrt(69)",
+      "12",
+      "13"
+    ]
+  }
+}

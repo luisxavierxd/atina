@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "En un triángulo $ABC$ los ángulos en $A$ y $B$ miden $50^\\circ$ y $60^\\circ$. Las bisectrices de $A$ y $B$ se cortan en $I$. ¿Cuánto mide el ángulo $\\angle AIB$?",
+  "options": [
+    "$55^\\circ$",
+    "$70^\\circ$",
+    "$110^\\circ$",
+    "$125^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Suma las mitades ($25+30$) sin restar a $180^\\circ$.",
+    "Es el ángulo en $C$.",
+    "Calcula $180-70$, usando el ángulo en $C$ completo.",
+    "Correcta. En el triángulo $AIB$: $180-25-30=125$."
+  ],
+  "solution": "Las bisectrices dividen $A$ y $B$ en $25^\\circ$ y $30^\\circ$.\n\nEn el triángulo $AIB$: $\\angle AIB=180^\\circ-25^\\circ-30^\\circ=125^\\circ$.",
+  "hint": "Mira el triángulo $AIB$: sus dos ángulos conocidos son las mitades.",
+  "check": {
+    "answer": "125",
+    "options": [
+      "55",
+      "70",
+      "110",
+      "125"
+    ]
+  }
+}

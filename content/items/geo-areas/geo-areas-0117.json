@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un cono recto tiene radio de base $5\\text{ cm}$ y altura $12\\text{ cm}$. ¿Cuál es su área total (base más superficie lateral)? (Área lateral: $\\pi r g$, con $g$ la generatriz)",
+  "options": [
+    "$25\\pi\\text{ cm}^2$",
+    "$65\\pi\\text{ cm}^2$",
+    "$85\\pi\\text{ cm}^2$",
+    "$90\\pi\\text{ cm}^2$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Sólo el área de la base.",
+    "Sólo el área lateral; olvida la base.",
+    "Usa la altura $12$ en lugar de la generatriz $13$ ($25\\pi+60\\pi$).",
+    "Correcta. $g=13$; $25\\pi+65\\pi$."
+  ],
+  "solution": "Generatriz: $g=\\sqrt{5^2+12^2}=13$.\n\nLateral $=\\pi\\cdot5\\cdot13=65\\pi$; base $=25\\pi$. Total $=90\\pi\\text{ cm}^2$.",
+  "hint": "Primero calcula la generatriz con Pitágoras.",
+  "check": {
+    "answer": "90*pi",
+    "options": [
+      "25*pi",
+      "65*pi",
+      "85*pi",
+      "90*pi"
+    ]
+  }
+}

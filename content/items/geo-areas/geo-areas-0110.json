@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un cuadrado está inscrito en un círculo de radio $5\\text{ cm}$ (sus vértices tocan el círculo). ¿Cuál es el área del cuadrado?",
+  "options": [
+    "$25\\text{ cm}^2$",
+    "$25\\sqrt{2}\\text{ cm}^2$",
+    "$50\\text{ cm}^2$",
+    "$100\\text{ cm}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Toma $5$ como lado.",
+    "Calcula $5\\sqrt{2}\\cdot 5$ en lugar de elevar el lado al cuadrado.",
+    "Correcta. Diagonal $=10$; área $=d^2/2=50$.",
+    "Toma el diámetro $10$ como lado."
+  ],
+  "solution": "La diagonal del cuadrado es el diámetro: $10$.\n\nLado $=10/\\sqrt{2}=5\\sqrt{2}$, área $=(5\\sqrt{2})^2=50\\text{ cm}^2$.",
+  "hint": "La diagonal del cuadrado coincide con el diámetro.",
+  "check": {
+    "answer": "50",
+    "options": [
+      "25",
+      "25*sqrt(2)",
+      "50",
+      "100"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0077",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "passageId": "lectura-0077",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la idea central del monólogo?",
+      "options": [
+        "La narradora decide no volver a ver a su familia",
+        "La narradora está lista para pedir perdón y ya ensayó cómo hacerlo",
+        "La narradora duda ante la puerta, dividida entre la culpa, el miedo y la esperanza de reconciliarse",
+        "La narradora descubre que su sobrino se parece a ella"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Aunque duda, sigue ante la puerta y levanta el dedo.",
+        "No ensayó nada; improvisa pensamientos inconexos.",
+        "Correcto: su monólogo combina culpa, temor y anhelo de reconciliación.",
+        "El sobrino sólo se menciona al pasar."
+      ],
+      "solution": "Todo el monólogo gira en torno a la duda de tocar el timbre y a lo que siente al hacerlo.",
+      "hint": "Piensa qué emociones se repiten a lo largo de los párrafos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "En el primer párrafo, la comparación del último escalón con «una muela cansada» sugiere sobre todo",
+      "options": [
+        "que la casa está en ruinas",
+        "que el paso del tiempo ha dejado una molestia persistente y gastada",
+        "que la narradora tiene dolor físico",
+        "que los escalones son peligrosos"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se habla de ruina total.",
+        "Correcto: la imagen evoca desgaste y dolor sordo, como la herida familiar.",
+        "El dolor es una comparación, no un síntoma.",
+        "No hay peligro."
+      ],
+      "solution": "La muela cansada une desgaste material y dolor viejo, como el vínculo con su hermana.",
+      "hint": "Piensa qué imagen asocia la muela con los años."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "En el primer párrafo, ¿qué significa «tardanza» (línea 5) en la expresión «su tardanza»?",
+      "options": [
+        "Lentitud para caminar",
+        "La demora de la hermana para abrir",
+        "La torpeza del rostro",
+        "El retraso de veinte años en regresar"
+      ],
+      "answer": 3,
+      "explanations": [
+        "No habla de caminar.",
+        "Aún no ha tocado el timbre.",
+        "No habla de torpeza.",
+        "Correcto: el rostro lleva marcado el retraso de su regreso."
+      ],
+      "solution": "«Su tardanza» se refiere a lo tarde que llega, después de veinte años.",
+      "hint": "Recuerda cuánto tiempo pasó desde que se fue."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "En el tercer párrafo, ¿qué quiere decir la narradora con «el tamaño de la verdad depende de quién la cuenta»?",
+      "options": [
+        "Que una persona siempre exagera lo que cuenta",
+        "Que los hechos son distintos según la persona que los recuerda y los narra",
+        "Que la verdad es más grande cuando se cuenta a muchos",
+        "Que su hermana mintió sobre lo ocurrido"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No habla de exageración deliberada.",
+        "Correcto: cada versión (mamá, ella, Lucía) cambia el peso de lo ocurrido.",
+        "La frase no habla de la cantidad de oyentes.",
+        "No acusa de mentira."
+      ],
+      "solution": "Menciona tres versiones distintas del mismo hecho.",
+      "hint": "Mira las versiones que enumera después de la frase."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 15–17: «En la versión de mamá yo fui la ingrata. En la mía, apenas una joven con una maleta y un autobús de las seis.»",
+        "Línea 13: «No debí irme sin avisar. Eso lo sé.»",
+        "Líneas 17–18: «Nunca me la contó. Tal vez hoy.»",
+        "Líneas 7–8: «Era el de Lucía. ¿Lo seguirá siendo?»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: contrasta cómo ve el hecho cada persona.",
+        "Expresa culpa, no la diferencia entre versiones.",
+        "Habla de Lucía, no de varias versiones.",
+        "Habla del pastel."
+      ],
+      "solution": "El contraste entre «la ingrata» y «apenas una joven con una maleta» ilustra la idea.",
+      "hint": "Busca el fragmento que compara versiones.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué sugiere el final, «unos pasos que se detienen también»?",
+      "options": [
+        "Que Lucía no quiere abrir la puerta",
+        "Que la narradora se equivocó de casa",
+        "Que alguien del otro lado también duda, y quizá el reencuentro sea mutuo",
+        "Que el sobrino huyó al oír el timbre"
+      ],
+      "answer": 2,
+      "explanations": [
+        "No hay prueba de rechazo.",
+        "Reconoce la casa.",
+        "Correcto: el «también» muestra que ambas dudan.",
+        "No se menciona."
+      ],
+      "solution": "El adverbio «también» iguala la duda de ambos lados de la puerta.",
+      "hint": "Fíjate en la palabra «también»."
+    }
+  ]
+}

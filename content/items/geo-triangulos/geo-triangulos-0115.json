@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Un triángulo rectángulo tiene catetos en razón $5:12$ y su hipotenusa mide $26\\text{ cm}$. ¿Cuál es su perímetro?",
+  "options": [
+    "$30\\text{ cm}$",
+    "$34\\text{ cm}$",
+    "$52\\text{ cm}$",
+    "$60\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Usa $5+12+13$ sin escalar.",
+    "Suma sólo los catetos $10+24$.",
+    "Duplica la hipotenusa.",
+    "Correcta. Catetos $10$ y $24$; perímetro $10+24+26=60$."
+  ],
+  "solution": "La terna $5,12,13$ escalada por $k=2$ da $10,24,26$.\n\nPerímetro $=10+24+26=60$ cm.",
+  "hint": "Identifica la terna pitagórica y el factor de escala.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "30",
+      "34",
+      "52",
+      "60"
+    ]
+  }
+}

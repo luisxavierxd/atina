@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "stem": "Una escalera de $25\\text{ m}$ para bomberos se apoya en un muro con su pie a $7\\text{ m}$ de la pared. Si el pie se aleja $8\\text{ m}$ más de la pared (la escalera sigue apoyada), ¿a qué altura queda ahora su extremo superior?",
+  "options": [
+    "$15\\text{ m}$",
+    "$16\\text{ m}$",
+    "$20\\text{ m}$",
+    "$24\\text{ m}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la nueva distancia del pie a la pared, no la altura.",
+    "Resta $8$ a la altura inicial ($24-8$).",
+    "Correcta. Ahora el pie está a $15$ m: $\\sqrt{625-225}=20$.",
+    "Es la altura inicial, antes de mover el pie."
+  ],
+  "solution": "Inicialmente la altura es $\\sqrt{25^2-7^2}=24$.\n\nAl alejar el pie, queda a $7+8=15$ m, así que la altura es $\\sqrt{25^2-15^2}=\\sqrt{400}=20$ m.",
+  "hint": "Aplica Pitágoras con la nueva distancia al pie.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "15",
+      "16",
+      "20",
+      "24"
+    ]
+  }
+}

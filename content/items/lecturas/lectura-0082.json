@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0082",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-xqe5-cc"
+  },
+  "passageId": "lectura-0082",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Cerro Verde tiene demasiadas bibliotecas",
+        "Los libros de cocina son los más pedidos",
+        "Los regidores quieren cerrar la biblioteca central",
+        "Un programa de bibliotecas en bicicleta ha crecido en préstamos y usuarios, aunque enfrenta límites y críticas"
+      ],
+      "answer": 3,
+      "explanations": [
+        "No se menciona exceso de bibliotecas.",
+        "Es un ejemplo secundario.",
+        "El regidor sólo cuestiona la inversión.",
+        "Correcto: presenta cifras de crecimiento, un estancamiento reciente y una discusión."
+      ],
+      "solution": "El texto describe el programa, sus cifras, su desaceleración y el debate sobre su futuro.",
+      "hint": "Busca lo que se repite en todos los párrafos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "De acuerdo con los datos del texto, entre 2020 y 2025:",
+      "options": [
+        "los préstamos se multiplicaron por algo más de cuatro",
+        "los usuarios se multiplicaron por más de cuatro",
+        "las comunidades visitadas se triplicaron",
+        "los préstamos por usuario disminuyeron"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: de 1 200 a 5 000, aproximadamente 4.2 veces.",
+        "Los usuarios pasaron de 310 a 880, menos de tres veces.",
+        "Pasaron de 6 a 14, es decir, un poco más del doble.",
+        "Subieron de casi 4 a casi 6."
+      ],
+      "solution": "5 000 / 1 200 ≈ 4.2.",
+      "hint": "Divide las cifras finales entre las iniciales."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "Con los datos de 2022, ¿cuántos préstamos hubo aproximadamente por usuario?",
+      "options": [
+        "Cerca de 3",
+        "Cerca de 5",
+        "Cerca de 7",
+        "Cerca de 9"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Resultaría de dividir entre una cifra mayor.",
+        "Correcto: 3 400 / 640 ≈ 5.3.",
+        "Resultaría de dividir entre una cifra menor.",
+        "Es una cifra muy superior."
+      ],
+      "solution": "3 400 entre 640 es alrededor de 5.3.",
+      "hint": "Divide los préstamos entre los usuarios de 2022."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "En el cuarto párrafo, ¿qué significa «desaceleró» (línea 21) en «el crecimiento se desaceleró»?",
+      "options": [
+        "Se detuvo para siempre",
+        "Se volvió negativo",
+        "Siguió creciendo, pero más lentamente",
+        "Creció más rápido que antes"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Aún aumentó de 4 900 a 5 000.",
+        "No hubo caída.",
+        "Correcto: el aumento fue de apenas 100 préstamos.",
+        "Es lo contrario."
+      ],
+      "solution": "De 2024 a 2025 los préstamos subieron muy poco.",
+      "hint": "Compara el aumento de los primeros años con el último."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué supone quien critica que el éxito del programa se mida sólo por préstamos?",
+      "options": [
+        "Que llevarse un libro no garantiza que se lea",
+        "Que los bibliotecarios no recorren las rutas",
+        "Que los usuarios no devuelven los libros",
+        "Que los círculos de lectura son inútiles"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: la crítica separa el préstamo de la lectura real.",
+        "No se pone en duda el recorrido.",
+        "No habla de devoluciones.",
+        "No cuestiona los círculos."
+      ],
+      "solution": "La crítica dice que los préstamos no demuestran que los libros se lean.",
+      "hint": "Relee la crítica frecuente."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 17–18: «Los coordinadores atribuyen el aumento a que los bibliotecarios aprendieron a recomendar títulos»",
+        "Líneas 26–28: «el éxito del programa se mide sólo por préstamos, que no demuestran que los libros se lean»",
+        "Líneas 22–23: «pero entre 2024 y 2025 sólo pasaron de 4 900 a 5 000»",
+        "Líneas 34–35: «Los defensores replican que la distancia es el obstáculo principal»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de la causa del aumento.",
+        "Correcto: es la crítica misma.",
+        "Habla del crecimiento.",
+        "Habla del argumento de los defensores."
+      ],
+      "solution": "La crítica señala que los préstamos no prueban lectura.",
+      "hint": "Busca la frase que contiene la crítica.",
+      "evidenceFor": "q5"
+    }
+  ]
+}
