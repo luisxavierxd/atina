@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "De una lámina cuadrada de $6\\text{ dm}$ de lado se cortan, en cada esquina, triángulos rectángulos isósceles cuyos catetos miden $1.5\\text{ dm}$. ¿Cuántos $\\text{dm}^2$ de área quedan en la lámina?",
   "answer": "31.5",

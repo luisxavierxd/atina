@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Los números positivos $a$ y $b$ cumplen $a^2 + b^2 = 34$ y $ab = 15$. ¿Cuál es el valor de $a + b$?",
   "options": [

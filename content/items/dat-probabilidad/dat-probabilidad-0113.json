@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Dos amigas, de manera independiente, llaman a un número de atención y cada una tiene probabilidad $\\frac{1}{5}$ de ser atendida a la primera. ¿Cuál es la probabilidad de que al menos una sea atendida a la primera?",
   "options": [

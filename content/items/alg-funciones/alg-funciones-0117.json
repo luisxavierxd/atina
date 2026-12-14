@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La parábola $f(x)=-(x+2)(x-8)$ corta al eje $x$ en dos puntos. ¿Cuál es su valor máximo?",
   "options": [

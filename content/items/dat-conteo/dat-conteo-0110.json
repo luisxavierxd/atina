@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una carrera de $5$ corredores se premia al primero, segundo y tercer lugar, sin empates. ¿De cuántas maneras distintas pueden repartirse esos tres lugares?",
   "options": [

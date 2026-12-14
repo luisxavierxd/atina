@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto",
+    "notes": "revisor copilot marcó; verificado por Claude Code: la clave es correcta"
   },
   "stem": "Sean $f(x)=2x+1$ y $g(x)=x^2$. ¿Cuál es la suma de los valores de $x$ para los que $f(g(x))=g(f(x))$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un taxi cobra una cuota fija (banderazo) más una cantidad por cada kilómetro. Un viaje de $6$ km cuesta $62$ pesos y uno de $10$ km cuesta $90$ pesos. ¿Cuánto es el banderazo?",
   "options": [

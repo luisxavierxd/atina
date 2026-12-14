@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una zapatería de Puebla se registraron las tallas de zapato escolar vendidas en una mañana: $25, 26, 26, 27, 26, 28, 25, 27$. ¿Cuál es la moda?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un camión sale de Querétaro a $45$ km/h. Una hora y media después sale otro camión por la misma carretera a $60$ km/h. ¿Cuántas horas viaja el segundo camión hasta alcanzar al primero? Responde como fracción o decimal.",
   "answer": "9/2",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿Cuál es el menor entero $k$ para que $f(x)=\\dfrac{1}{x^2-6x+k}$ esté definida para todo número real?",
   "options": [

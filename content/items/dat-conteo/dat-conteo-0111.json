@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Cinco amigos se mandan un mensaje de felicitación: cada uno escribe uno a cada uno de los otros cuatro. ¿Cuántos mensajes se envían en total?",
   "options": [

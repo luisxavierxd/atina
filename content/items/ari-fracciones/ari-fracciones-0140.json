@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un grupo de $32$ jóvenes va a una excursión. $\\frac{3}{8}$ se va en la primera camioneta y $\\frac{1}{4}$ de los restantes en la segunda. ¿Cuántos jóvenes quedan por transportar?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un andamio forma un triángulo rectángulo de catetos $3\\text{ m}$ y $4\\text{ m}$. ¿Cuánto mide, en metros, la altura trazada desde el ángulo recto hasta la hipotenusa?",
   "answer": "2.4",

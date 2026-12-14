@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un terreno cuadrado de Durango tiene un área de $6.4\\times10^{5}$ m². ¿Cuántos metros de cerca se necesitan para rodearlo?",
   "options": [

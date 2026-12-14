@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un autobús de Oaxaca a Puebla llevó $48$ pasajeros. Cada adulto pagó $180$ pesos y cada niño pagó $90$ pesos, y en total se recaudaron $7020$ pesos. ¿Cuánto dinero se recaudó solamente por los boletos de niño?",
   "options": [

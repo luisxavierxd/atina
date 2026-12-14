@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un autobús recorre los primeros $120$ km de Mazatlán a Tepic a $60$ km/h y los siguientes $120$ km a $40$ km/h. ¿Cuál fue su velocidad media en todo el trayecto, en km/h?",
   "options": [

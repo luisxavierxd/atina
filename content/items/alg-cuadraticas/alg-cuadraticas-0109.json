@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "El largo de un rectángulo mide $3$ m más que su ancho, y su área es $40\\text{ m}^2$. ¿Cuánto mide el ancho?",
   "options": [

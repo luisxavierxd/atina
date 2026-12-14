@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una ciclovía de Mérida, el costo de rentar una bicicleta es $C(h)=20h+35$ pesos por $h$ horas. Si una persona pagó 195 pesos, ¿cuántas horas la rentó?",
   "options": [

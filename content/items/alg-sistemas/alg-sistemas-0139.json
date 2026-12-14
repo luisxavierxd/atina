@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una lancha recorre $24$ km río abajo en $2$ horas y los mismos $24$ km río arriba en $3$ horas. ¿Cuál es la velocidad de la corriente, en km/h?",
   "options": [

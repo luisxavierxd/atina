@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un dron sale del origen de un plano cartesiano (en metros) y aterriza en el punto $(9, 12)$. ¿Qué distancia recta, en metros, separa el punto de despegue del de aterrizaje?",
   "options": [

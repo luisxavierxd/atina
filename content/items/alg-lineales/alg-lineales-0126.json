@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Marta tiene el doble de la edad de Luis. Dentro de $5$ años, la suma de sus edades será $40$. ¿Cuántos años tiene Marta ahora?",
   "options": [

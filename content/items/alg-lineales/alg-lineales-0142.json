@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una llave llena un tanque en $10$ horas y un desagüe lo vacía en $15$ horas. Si ambos están abiertos con el tanque vacío, ¿en cuántas horas se llena?",
   "options": [

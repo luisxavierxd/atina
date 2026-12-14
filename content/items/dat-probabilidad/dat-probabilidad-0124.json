@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un terreno rectangular de $12$ m por $8$ m tiene en una esquina una zona cuadrada de $4$ m de lado reservada para un huerto. Un aspersor lanza una gota a un punto al azar del terreno. ¿Cuál es la probabilidad de que caiga en el huerto?",
   "options": [

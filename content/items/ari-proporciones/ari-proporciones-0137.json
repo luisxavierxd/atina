@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Con 10 bombas iguales se vacía una alberca en 24 horas. ¿Cuántas horas tardarían 2 bombas del mismo tipo?",
   "options": [

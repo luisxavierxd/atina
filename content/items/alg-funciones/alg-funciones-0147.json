@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿En qué valor de $x$ está el vértice de la parábola $f(x)=2x^2-10x+3$? Escribe el valor como fracción o decimal.",
   "answer": "5/2",

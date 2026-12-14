@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Las rutas $2x+y=11$ y $x-y=1$ se cruzan en un punto. ¿A qué distancia del origen está?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Los números $a$ y $b$ cumplen $a + b = 10$ y $a^2 + b^2 = 58$. ¿Cuál es el valor de $ab$?",
   "answer": "21",

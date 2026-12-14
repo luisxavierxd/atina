@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En el triángulo $ABC$, recto en $B$, se tiene $AB=9\\text{ cm}$ y $BC=12\\text{ cm}$. Desde $B$ se traza la perpendicular $BD$ al lado $AC$, con $D$ sobre $AC$. ¿Cuánto mide $DC$?",
   "options": [

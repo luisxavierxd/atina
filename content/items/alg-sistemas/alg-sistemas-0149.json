@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La edad de Carla es el triple de la edad de Diego. Hace $6$ años, la suma de las edades de ambos era $28$. ¿Cuántos años tiene Diego hoy?",
   "answer": "10",

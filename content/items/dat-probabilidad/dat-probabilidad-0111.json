@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Se lanza una moneda y un dado común a la vez. ¿Cuál es la probabilidad de que la moneda caiga sol y el dado muestre un número mayor que $4$?",
   "options": [

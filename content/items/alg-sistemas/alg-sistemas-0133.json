@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Hace $4$ años, Ana tenía el doble de la edad de su hermano Beto. Dentro de $6$ años la suma de sus edades será $50$. ¿Cuántos años tiene Ana hoy?",
   "options": [

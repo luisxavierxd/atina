@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto",
+    "notes": "revisor copilot marcó; verificado por Claude Code: la clave es correcta"
   },
   "stem": "La edad actual de Mateo, multiplicada por la edad que tendrá dentro de $3$ años, da $108$. ¿Cuántos años tiene Mateo hoy?",
   "options": [

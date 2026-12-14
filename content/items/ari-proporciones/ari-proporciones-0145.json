@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una persona deposita $5000$ pesos en una cuenta que paga $9\\%$ de interés simple anual. ¿Cuántos pesos tendrá en total después de $6$ meses?",
   "answer": "5225",

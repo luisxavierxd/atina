@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una entrenadora de voleibol en Chihuahua estima que la razón entre las veces que su equipo gana y las que pierde es de $3$ a $5$. ¿Cuál es la probabilidad de que gane el siguiente partido?",
   "options": [

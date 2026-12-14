@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una función de títeres en Tlaxcala se vendieron $40$ boletos. Cada boleto de adulto costó $30$ pesos y cada boleto de niño $20$ pesos. Se recaudaron $1050$ pesos. ¿Cuántos boletos de niño se vendieron?",
   "options": [

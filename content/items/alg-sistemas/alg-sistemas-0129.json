@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una tienda de Torreón, $2$ kg de frijol y $3$ kg de arroz cuestan $126$ pesos, y $3$ kg de frijol con $1$ kg de arroz cuestan $112$ pesos. ¿Cuánto cuesta $1$ kg de arroz?",
   "options": [

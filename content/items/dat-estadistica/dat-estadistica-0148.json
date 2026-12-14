@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un conjunto de datos de pesos de mochilas en una secundaria de Ciudad Juárez, el peso mayor es el triple del menor y el rango es de $18$ kg. ¿Cuántos kilogramos pesa la mochila más ligera?",
   "answer": "9",

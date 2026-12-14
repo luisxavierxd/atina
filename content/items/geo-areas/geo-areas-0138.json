@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un tanque cilíndrico de radio $3\\text{ dm}$ y altura $6\\text{ dm}$ se coloca dentro de una caja cúbica de arista $6\\text{ dm}$. ¿Cuál es el volumen, en $\\text{dm}^3$, del espacio libre entre la caja y el tanque?",
   "options": [

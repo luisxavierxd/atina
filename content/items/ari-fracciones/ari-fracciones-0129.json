@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una familia destina $\\frac{1}{4}$ de su sueldo a renta y después gasta $\\frac{1}{3}$ de lo que le sobró en comida. ¿Qué fracción del sueldo le queda?",
   "options": [

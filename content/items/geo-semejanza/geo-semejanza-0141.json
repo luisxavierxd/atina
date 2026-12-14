@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Dos triángulos semejantes: el menor tiene lados $5$, $12$ y $13$ cm; el mayor tiene un área de $270\\text{ cm}^2$. ¿Cuál es el perímetro del mayor, en cm?",
   "options": [

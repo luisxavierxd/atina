@@ -1,6 +1,6 @@
 {
   "id": "lectura-0090",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto",
+    "notes": "revisor copilot: q5: opción A contradecía el texto (escalones mojados); corregida (Claude Code)"
   },
   "passageId": "lectura-0090",
   "questions": [
@@ -132,7 +134,7 @@
       "b": 0.7,
       "stem": "¿Qué indicio principal demuestra que nadie entró desde la escalera de incendios?",
       "options": [
-        "La escalera, el alféizar y el piso no tenían huellas, lodo ni agua ni hojas movidas pese a la lluvia.",
+        "Las hojas de la escalera seguían en su sitio y el alféizar y el piso estaban secos y sin lodo, pese a la lluvia.",
         "El panadero había regresado a las seis y media.",
         "La ventana estaba abierta.",
         "El administrador tenía las manos temblorosas."

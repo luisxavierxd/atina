@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una piedra lanzada hacia arriba desde el suelo, en un rancho de Durango, tiene una altura $h=20t-5t^2$ metros después de $t$ segundos. ¿En qué instante $t>0$ vuelve a tocar el suelo?",
   "options": [

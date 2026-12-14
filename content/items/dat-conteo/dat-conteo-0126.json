@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un examen tiene $5$ ejercicios y en cada uno se marca verdadero o falso. ¿Cuántas formas distintas hay de llenar el examen completo?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Las rectas $y=2x-1$ y $y=-x+8$ se cortan en un punto. ¿Cuál es la coordenada $x$ de ese punto?",
   "options": [

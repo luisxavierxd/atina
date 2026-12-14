@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una rampa para sillas de ruedas forma un ángulo de $45^\\circ$ con el suelo y alcanza una altura de $6\\text{ m}$. Sabiendo que $\\tan45^\\circ=1$, ¿cuántos metros avanza horizontalmente?",
   "options": [

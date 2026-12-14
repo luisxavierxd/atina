@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Si $r$ y $s$ son las soluciones de $x^2-7x+10=0$, ¿cuánto vale $r^2+s^2$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿Cuántos enteros entre $-3$ y $7$, incluyendo ambos, pertenecen al dominio de $f(x)=\\sqrt{x^2-4x-5}$?",
   "options": [

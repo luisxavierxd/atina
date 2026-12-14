@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una puerta rectangular tiene una diagonal de $17\\text{ dm}$ y un lado de $8\\text{ dm}$. ¿Cuál es su área, en $\\text{dm}^2$?",
   "options": [

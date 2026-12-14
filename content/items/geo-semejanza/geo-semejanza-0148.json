@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Tres rectas paralelas cortan a dos transversales. En la primera transversal los segmentos miden $3\\text{ cm}$ y $5\\text{ cm}$. En la segunda, la longitud total entre la primera y la tercera paralela es de $24\\text{ cm}$. ¿Cuántos cm mide el segmento mayor de la segunda transversal?",
   "answer": "15",

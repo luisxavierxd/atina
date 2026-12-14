@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿Cuál es el resultado de $(5x^2 - 3x + 1) - (2x^2 - 7x - 4)$?",
   "options": [

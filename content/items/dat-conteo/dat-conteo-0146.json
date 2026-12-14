@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Tres niños y tres niñas se forman en fila alternando sexos (niño, niña, niño, ... o niña, niño, niña, ...). ¿De cuántas maneras pueden formarse? Escribe el número.",
   "answer": "72",

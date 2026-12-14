@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En el triángulo isósceles $ABC$ con $AB=AC$, el punto $D$ está sobre $AC$ y cumple $BD=BC=AD$. ¿Cuántos grados mide el ángulo $A$?",
   "answer": "36",

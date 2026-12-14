@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un triángulo rectángulo tiene catetos de $5$ y $12$ y por lo tanto hipotenusa $13$. ¿Cuánto vale la tangente del ángulo agudo opuesto al cateto de $5$?",
   "options": [

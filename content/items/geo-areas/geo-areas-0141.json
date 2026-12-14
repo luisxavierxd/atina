@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una pirámide de base cuadrada de $6\\text{ cm}$ de lado tiene caras triangulares cuya altura (apotema) mide $5\\text{ cm}$. ¿Cuál es su volumen, en $\\text{cm}^3$?",
   "options": [

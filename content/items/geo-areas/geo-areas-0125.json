@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un tinaco cilíndrico tiene radio de base de $3\\text{ m}$ y altura de $10\\text{ m}$. ¿Cuál es su volumen, en $\\text{m}^3$?",
   "options": [

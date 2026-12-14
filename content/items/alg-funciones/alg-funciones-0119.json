@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un herrero en Oaxaca quiere un marco rectangular con perímetro de 40 dm. Si un lado mide $x$ dm, el área es $A(x)=x(20-x)$. ¿Cuál es el menor valor de $x$ para que el área sea de $96$ dm$^2$?",
   "options": [

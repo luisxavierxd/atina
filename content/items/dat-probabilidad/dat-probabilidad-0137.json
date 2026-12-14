@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La urna A tiene $3$ canicas rojas y $2$ azules; la urna B tiene $1$ roja y $4$ azules. Se lanza una moneda: si cae águila se elige la urna A y si cae sol, la B. Luego se saca una canica al azar de la urna elegida. ¿Cuál es la probabilidad de que sea roja?",
   "options": [

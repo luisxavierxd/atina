@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Si $x=3$ es solución de la ecuación $x^2+kx-15=0$, ¿cuál es el valor de $k$?",
   "options": [

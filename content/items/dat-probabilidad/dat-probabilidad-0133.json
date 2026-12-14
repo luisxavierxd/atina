@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un examen de práctica tiene $4$ preguntas, cada una con $4$ opciones y una sola correcta. Si una persona contesta todas al azar, ¿cuál es la probabilidad de que acierte exactamente una?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un hexágono regular de baldosa tiene perímetro de $24\\text{ cm}$ y apotema de $2\\sqrt{3}\\text{ cm}$. ¿Cuál es su área, en $\\text{cm}^2$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un taller, dos tablas se unen formando un ángulo de $112^\\circ$. ¿Cuánto mide el ángulo suplementario de ese ángulo?",
   "options": [

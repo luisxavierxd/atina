@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un listón de $30$ metros se corta en tiras iguales de $1.5$ metros. ¿Cuántas tiras se obtienen?",
   "options": [

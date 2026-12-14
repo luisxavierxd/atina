@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Carlos tiene ahorrados $\\$400$ y ahorra $\\$150$ cada semana. Ana tiene $\\$1000$ y ahorra $\\$90$ cada semana. ¿Después de cuántas semanas tendrán la misma cantidad?",
   "options": [

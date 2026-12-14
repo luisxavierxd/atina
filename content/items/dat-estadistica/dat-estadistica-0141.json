@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una carrera atlética de Mérida, $100$ corredores se agruparon por edad con la siguiente frecuencia acumulada:\n\n| Edad | Menos de $20$ | Menos de $30$ | Menos de $40$ | Menos de $50$ |\n|---|---|---|---|---|\n| Corredores | $12$ | $40$ | $76$ | $100$ |\n\n¿Qué porcentaje de los corredores tiene $30$ años o más?",
   "options": [

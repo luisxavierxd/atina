@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una papelería de Puebla se registró cuánto cuesta imprimir cierto número de hojas, con una cuota fija más un precio constante por hoja:\n\n| Hojas $x$ | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Costo $f(x)$ en pesos | 7 | 10 | 13 | 16 |\n\n¿Cuánto costarían 10 hojas con la misma regla?",
   "options": [

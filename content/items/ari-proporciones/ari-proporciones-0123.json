@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "El precio de un celular era $200$ pesos; primero subió $20\\%$ y luego se rebajó $25\\%$ sobre el nuevo precio. ¿Cuál es el precio final, en pesos?",
   "options": [

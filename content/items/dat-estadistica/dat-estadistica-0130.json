@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Siete grupos de una preparatoria de Veracruz tienen en promedio $18$ alumnos. Al cerrarse un grupo, los seis restantes quedan con un promedio de $17$ alumnos. ¿Cuántos alumnos tenía el grupo que cerró?",
   "options": [

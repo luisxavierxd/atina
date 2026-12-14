@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un rollo de manta mide $2\\frac{2}{3}$ metros. Con él se cortan 3 manteles de $\\frac{3}{8}$ de metro cada uno. ¿Cuántos metros de manta sobran?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Cuatro mujeres y tres hombres se forman en fila, de modo que no haya dos hombres juntos. ¿De cuántas maneras pueden formarse?",
   "options": [

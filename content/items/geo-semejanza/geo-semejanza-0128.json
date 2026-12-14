@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Dos triángulos son semejantes con razón de lados $\\frac23$ (del menor al mayor). Si el menor tiene un área de $36\\text{ cm}^2$, ¿cuál es el área del mayor, en $\\text{cm}^2$?",
   "options": [

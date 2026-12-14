@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Con un cartón cuadrado de $20$ cm de lado se arma una caja sin tapa: se recorta un cuadrado de lado $x$ en cada esquina y se dobla. La base queda cuadrada con área de $196\\text{ cm}^2$. ¿Cuánto mide $x$?",
   "options": [

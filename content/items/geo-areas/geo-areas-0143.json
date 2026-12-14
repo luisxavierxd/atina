@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un recipiente cilíndrico de radio $5\\text{ cm}$ está lleno de agua hasta $12\\text{ cm}$ de altura. Toda el agua se vierte en otro recipiente de base cuadrada de $10\\text{ cm}$ de lado. ¿Hasta qué altura, en cm, llega el agua? (Deja el resultado en términos de $\\pi$.)",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Resuelve $6x - 5 = 4x + 2$. ¿Cuál es el valor de $x$? Responde como fracción o decimal.",
   "answer": "7/2",

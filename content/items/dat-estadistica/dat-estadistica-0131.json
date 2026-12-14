@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un juego de feria en Zapopan, las puntuaciones obtenidas fueron: $6$ puntos ($4$ jugadores), $8$ puntos ($x$ jugadores) y $10$ puntos ($2$ jugadores). La puntuación media fue de $7.5$. ¿Cuántos jugadores obtuvieron $8$ puntos?",
   "options": [

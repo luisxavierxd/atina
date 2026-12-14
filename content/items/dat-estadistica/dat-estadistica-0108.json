@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Seis empleados de una papelería en Cuernavaca midieron cuántos minutos tardaron en atender a un cliente, y obtuvieron $12, 18, 15, 20, 22, 16$. ¿Cuál es la mediana?",
   "options": [

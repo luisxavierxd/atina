@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un pictograma, cada $\\bullet$ representa $25$ kg de jitomate recogido por día en un invernadero de Culiacán: lunes $3\\,\\bullet$, martes $5\\,\\bullet$, miércoles $2\\,\\bullet$, jueves $4\\,\\bullet$, viernes $6\\,\\bullet$. ¿Cuántos kilogramos se recogieron en promedio por día?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un embudo de laboratorio tiene forma de cono con radio de $6\\text{ cm}$ y altura de $5\\text{ cm}$. ¿Cuál es su volumen, en $\\text{cm}^3$?",
   "options": [

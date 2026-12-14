@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una rueda de la fortuna de feria tiene una circunferencia exterior formada por un círculo de radio $7\\text{ m}$. ¿Cuál es la longitud de esa circunferencia, en metros? (Deja el resultado en términos de $\\pi$.)",
   "options": [

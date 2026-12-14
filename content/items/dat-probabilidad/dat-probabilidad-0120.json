@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un patio cuadrado de $8$ m de lado hay una fuente circular inscrita (toca los cuatro lados). Cae una gota de lluvia en un punto al azar del patio. ¿Cuál es la probabilidad de que caiga dentro de la fuente?",
   "options": [

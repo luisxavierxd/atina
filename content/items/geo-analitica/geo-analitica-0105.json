@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una pista recta en un plano tiene ecuación $y=2x+1$. ¿Cuál es la ordenada del punto de la pista cuyo valor de $x$ es $4$?",
   "options": [

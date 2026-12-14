@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Se lanzan dos dados comunes y alguien avisa que al menos uno de ellos mostró un $6$. ¿Cuál es la probabilidad de que la suma de ambos sea $10$ o más?",
   "options": [

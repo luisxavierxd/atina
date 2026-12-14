@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿Cuántos enteros $k$ con $k<10$ hacen que la gráfica de $y=x^2-4x+k$ NO corte al eje $x$?",
   "options": [

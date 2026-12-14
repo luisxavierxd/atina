@@ -1,6 +1,6 @@
 {
   "id": "lectura-0123",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto",
+    "notes": "revisor copilot: q5: distractor B también servía de evidencia; reemplazado (Claude Code)"
   },
   "passageId": "lectura-0123",
   "questions": [
@@ -132,7 +134,7 @@
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
         "Líneas 25–26: «el 40 % no cumple esas condiciones: viven en departamentos, rentan, o tienen árboles o edificios que les dan sombra»",
-        "Línea 27: «Para ellos, la energía solar individual simplemente no existe.»",
+        "Líneas 38–39: «La producción es alrededor de 15 % mayor por hogar y el costo, 44 % menor»",
         "Líneas 30–32: «Comprar en volumen abarata el equipo, y el terreno despejado hace que cada participación produzca más.»",
         "Líneas 41–42: «Quien rentaba y antes no podía generar un solo watt ahora puede hacerlo.»"
       ],

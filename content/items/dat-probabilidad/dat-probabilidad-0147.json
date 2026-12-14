@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una charola hay $4$ paletas de fresa y $2$ de limón. Se toman dos al azar, una tras otra y sin devolverlas. Escribe la probabilidad de que sean de sabores distintos.",
   "answer": "8/15",

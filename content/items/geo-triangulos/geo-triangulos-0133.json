@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En el triángulo $ABC$, $\\angle A=40^\\circ$ y $\\angle B=80^\\circ$. La bisectriz del ángulo $C$ corta al lado $AB$ en $D$. ¿Cuánto mide $\\angle ADC$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un mapa a escala $1:25{,}000$, la distancia entre dos pueblos es de $12$ cm. ¿Cuál es la distancia real entre ellos, en kilómetros?",
   "answer": "3",

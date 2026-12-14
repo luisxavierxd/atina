@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Cinco amigos se sientan en una banca de $5$ lugares. Si Ana siempre ocupa el primer lugar, ¿de cuántas maneras pueden sentarse los demás?",
   "options": [

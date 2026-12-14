@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un grupo de $60$ visitantes a un museo, $12$ son niños. ¿Qué porcentaje de los visitantes son niños?",
   "options": [

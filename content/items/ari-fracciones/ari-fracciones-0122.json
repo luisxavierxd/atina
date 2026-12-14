@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un negocio se compraron $\\frac{8}{5}$ m de listón para adornos el lunes y $\\frac{1}{3}$ m el martes. ¿Cuántos metros se compraron en total?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una papelería de Morelia vende cuadernos en $3$ tamaños y cada tamaño existe en $5$ colores. Si Rocío compra un solo cuaderno, ¿cuántos modelos distintos (tamaño y color) puede elegir?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un tinaco con forma de cubo mide $1.2\\text{ m}$ de arista interior. ¿Cuántos litros de agua caben si $1\\text{ m}^3=1000$ litros?",
   "answer": "1728",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Al desarrollar $(3x - 5)(2x + 7)$ se obtiene $6x^2 + bx + c$. ¿Cuál es el valor de $b$?",
   "answer": "11",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un camino recto sube $30$ m al avanzar $200$ m horizontales, desde $(0,0)$ hasta $(200,30)$. ¿Cuál es su pendiente?",
   "options": [

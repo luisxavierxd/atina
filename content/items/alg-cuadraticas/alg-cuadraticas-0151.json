@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto",
+    "notes": "revisor copilot marcó; verificado por Claude Code: la clave es correcta"
   },
   "stem": "Un triángulo rectángulo tiene hipotenusa de $25$ cm, y un cateto mide $17$ cm más que el otro. ¿Cuántos centímetros mide el cateto mayor?",
   "answer": "24",

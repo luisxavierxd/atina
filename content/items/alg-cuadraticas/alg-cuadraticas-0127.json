@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Al completar el cuadrado en $x^2+6x=7$ se obtiene $(x+3)^2=k$. ¿Cuál es el valor de $k$?",
   "options": [

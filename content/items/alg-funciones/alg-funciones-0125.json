@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Sea $f(x)=\\dfrac{\\sqrt{x-2}}{x-5}$. ¿Cuál es la suma de los enteros $x$ con $x\\le 7$ que pertenecen a su dominio?",
   "options": [

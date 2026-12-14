@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La función $f(x)=x^2-ax+12$ tiene dos raíces positivas y una es el triple de la otra. ¿Cuánto vale $a$?",
   "options": [

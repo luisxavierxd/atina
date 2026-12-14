@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una cisterna cilíndrica de radio interior $1\\text{ m}$ y altura $2\\text{ m}$ se llena por completo. Sabiendo que $1\\text{ m}^3=1000$ litros, ¿cuántos litros contiene? (Deja el resultado en términos de $\\pi$.)",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una función cumple $f(x)=ax^2$ y se sabe que $f(2)=12$. ¿Cuánto vale $f(-3)$?",
   "options": [

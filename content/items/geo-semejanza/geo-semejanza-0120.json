@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un triángulo rectángulo la hipotenusa mide $14\\text{ cm}$ y uno de sus ángulos agudos es de $30^\\circ$. Sabiendo que $\\sin30^\\circ=\\tfrac12$, ¿cuánto mide el cateto opuesto a ese ángulo?",
   "options": [

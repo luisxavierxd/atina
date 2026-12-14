@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un cartel publicitario tiene forma de triángulo equilátero de lado $8\\text{ m}$. ¿Cuál es su área, en $\\text{m}^2$?",
   "options": [

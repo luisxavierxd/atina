@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La ecuación $x^2-kx+25=0$, con $k>0$, tiene una única solución real. ¿Cuánto vale esa solución?",
   "options": [

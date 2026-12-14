@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto",
+    "notes": "revisor copilot marcó; verificado por Claude Code: la clave es correcta"
   },
   "stem": "Dos llaves llenan juntas un tinaco en $6$ horas. La primera, sola, tardaría $5$ horas menos que la segunda. ¿Cuántas horas tarda la segunda llave sola?",
   "options": [

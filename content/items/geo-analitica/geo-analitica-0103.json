@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una recta numérica de un mapa, un pozo está en $x=-4$ y una bodega en $x=10$. ¿En qué valor de $x$ está el punto medio entre ambos?",
   "options": [

@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto",
+    "notes": "llm: nota: En la opción A, \"1 semanas\" debería ser \"1 semana\"."
   },
   "stem": "Rafael tiene ahorrados $150$ pesos y guarda $25$ pesos cada semana. Lupita tiene $90$ pesos y guarda $35$ pesos cada semana. ¿Dentro de cuántas semanas tendrán la misma cantidad?",
   "options": [

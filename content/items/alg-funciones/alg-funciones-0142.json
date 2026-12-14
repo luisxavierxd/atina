@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Las gráficas de $f(x)=x^2-6x+5$ y $g(x)=-x^2+4x-3$ se cortan en dos puntos. ¿Cuál es la distancia entre ellos?",
   "options": [

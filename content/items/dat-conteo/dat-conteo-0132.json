@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un concurso de ciencias participan $7$ alumnos y se premia al primero, segundo y tercer lugar. ¿De cuántas formas puede quedar el podio si Luis debe estar en él?",
   "options": [

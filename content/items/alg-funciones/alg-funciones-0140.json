@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Sea $f(x)=mx+4$ con $m>0$ y $f(f(1))=25$. ¿Cuánto vale $f(5)$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un taller se pesan piezas: $3$ tornillos y $2$ tuercas pesan $19$ gramos, y $1$ tornillo con $2$ tuercas pesa $11$ gramos. ¿Cuántos gramos pesa una tuerca?",
   "answer": "7/2",

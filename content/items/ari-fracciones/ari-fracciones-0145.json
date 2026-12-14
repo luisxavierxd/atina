@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una repisa, $\\frac{6}{9}$ de los libros son de cuentos y $\\frac{1}{9}$ son de poesía. ¿Qué fracción de los libros son de cuentos o de poesía?",
   "answer": "7/9",

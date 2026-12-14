@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "El punto $(2,7)$ se refleja sobre la recta $y=x+1$. ¿Cuál es la abscisa de la imagen?",
   "options": [

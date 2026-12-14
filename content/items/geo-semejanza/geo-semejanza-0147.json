@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un triángulo rectángulo el ángulo agudo $A$ cumple $\\sin A=\\frac45$ y la hipotenusa mide $35\\text{ cm}$. ¿Cuántos cm mide el cateto adyacente a $A$?",
   "answer": "21",

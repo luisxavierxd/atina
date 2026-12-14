@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿Cuál es la pendiente de la recta que pasa por $(2,3)$ y $(8,11)$? Escribe el valor como fracción o decimal.",
   "answer": "4/3",

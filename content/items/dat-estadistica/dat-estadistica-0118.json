@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "El sueldo mensual promedio de los empleados de una fábrica en Querétaro es de $\\$7\\,500$. Si a todos se les aumenta $10\\%$, ¿cuál es el nuevo sueldo promedio, en pesos?",
   "options": [

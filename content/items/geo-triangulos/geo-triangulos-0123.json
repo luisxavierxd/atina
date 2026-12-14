@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En el terreno triangular $ABC$, el ángulo exterior en $C$ mide $130^\\circ$ y el ángulo interior en $A$ mide $70^\\circ$. ¿Cuánto mide el ángulo interior en $B$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un plano de una casa en Querétaro está a escala $1:250$. Una pared mide $3.2\\text{ cm}$ en el plano. ¿Cuántos metros mide en la realidad?",
   "answer": "8",

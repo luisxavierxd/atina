@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una caja con forma de prisma rectangular tiene base de $6\\text{ cm}$ por $5\\text{ cm}$ y un volumen de $105\\text{ cm}^3$. ¿Cuántos cm mide su altura?",
   "answer": "3.5",

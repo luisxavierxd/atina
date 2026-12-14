@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un jugador de beisbol conecta hit con probabilidad $0.3$ en cada turno. En $40$ turnos, ¿cuántos hits se espera que conecte?",
   "answer": "12",

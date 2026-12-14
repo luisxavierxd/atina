@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un triángulo rectángulo el ángulo agudo $\\theta$ cumple $\\tan\\theta=\\frac34$ y el cateto adyacente mide $20\\text{ cm}$. ¿Cuál es su perímetro, en cm?",
   "options": [

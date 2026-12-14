@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una piedra se lanza hacia arriba desde un puente sobre un río y su altura respecto del río es $h=-5t^2+10t+15$ metros a los $t$ segundos. ¿En qué instante $t>0$ llega al río ($h=0$)?",
   "options": [

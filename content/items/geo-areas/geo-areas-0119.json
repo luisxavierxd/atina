@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una parcela rectangular para sembrar frijol en Zacatecas mide $14\\text{ m}$ de largo y $9\\text{ m}$ de ancho. ¿Cuál es su área, en $\\text{m}^2$?",
   "options": [

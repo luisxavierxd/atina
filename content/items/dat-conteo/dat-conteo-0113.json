@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Para formar un comité escolar se elige a una presidenta y a un secretario entre $6$ candidatos distintos (nadie ocupa ambos cargos). ¿Cuántas formas hay de ocupar los dos cargos?",
   "options": [

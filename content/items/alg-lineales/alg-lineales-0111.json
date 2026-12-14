@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Doña Lupe compró $2$ cajas de refresco del mismo precio y pagó además $\\$5$ de flete; en total pagó $\\$17$. Si $x$ es el precio de una caja, se cumple $2x + 5 = 17$. ¿Cuál es el valor de $x$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "El volumen de agua de un tinaco, en litros, es $V(t)=40+15t$, con $t$ en minutos. ¿En cuántos minutos llega a 205 litros?",
   "answer": "11",

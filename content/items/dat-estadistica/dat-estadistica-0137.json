@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La media de siete números enteros consecutivos es $20$. Si se elimina el mayor de ellos, ¿cuál es la media de los seis números restantes?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un poste de luz de $6\\text{ m}$ de altura ilumina a una persona de $1.5\\text{ m}$ que está de pie a $9\\text{ m}$ del poste. ¿Cuánto mide su sombra, en metros?",
   "options": [

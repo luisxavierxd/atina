@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un grano de maíz pesa $3\\times10^{-4}$ kg. ¿Cuántos kilogramos pesan $2\\times10^{3}$ granos?",
   "options": [

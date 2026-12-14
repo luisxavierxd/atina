@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "De Puebla a Tlaxcala hay $3$ caminos distintos y de Tlaxcala a Apizaco hay $4$. Julia va de Puebla a Apizaco pasando por Tlaxcala y regresa por Tlaxcala, pudiendo repetir caminos. ¿Cuántos recorridos de ida y vuelta distintos hay?",
   "options": [

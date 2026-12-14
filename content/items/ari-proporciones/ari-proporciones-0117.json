@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una solución de $50$ litros contiene $30\\%$ de sal. ¿Cuántos litros de agua hay que añadirle para que la concentración de sal baje a $12\\%$?",
   "options": [

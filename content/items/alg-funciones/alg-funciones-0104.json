@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La recta $3x+2y=12$ corta al eje $y$ en el punto $(0,k)$. ¿Cuánto vale $k$?",
   "options": [

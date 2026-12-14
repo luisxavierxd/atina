@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Se tienen $8$ puntos en un plano, de los cuales exactamente $4$ están en una misma recta y no hay otros tres puntos colineales. ¿Cuántos triángulos con vértices en esos puntos pueden formarse?",
   "options": [

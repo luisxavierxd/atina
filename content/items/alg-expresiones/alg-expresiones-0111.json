@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Al revisar las cuentas de su puesto de tamales, Rosa llega a la expresión $9x + 4 - 5x + 2$. ¿Cuál es su forma simplificada?",
   "options": [

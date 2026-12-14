@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Hoy el papá de Rodrigo tiene el triple de la edad de Rodrigo. Dentro de $5$ años, la suma de las edades de ambos será $62$. ¿Cuántos años tiene Rodrigo hoy?",
   "options": [

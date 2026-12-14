@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Para que $4x^2 + kx + 25$ sea un trinomio cuadrado perfecto con $k > 0$, ¿cuál debe ser el valor de $k$?",
   "answer": "20",

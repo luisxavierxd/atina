@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una tirolesa une las puntas de dos postes verticales de $3\\text{ m}$ y $9\\text{ m}$ de altura, separados $8\\text{ m}$ en el suelo plano. ¿Cuánto mide el cable que une ambas puntas?",
   "options": [

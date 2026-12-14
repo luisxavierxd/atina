@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un vendedor recibe un sueldo base de $8000$ pesos al mes más una comisión del $4\\%$ de sus ventas. Si un mes vendió $20{,}000$ pesos, ¿cuánto ganó en total, en pesos?",
   "options": [

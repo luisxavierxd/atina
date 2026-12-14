@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto",
+    "notes": "llm: q3: nota: La referencia a «refacciones» está en la línea 15, no en la 16."
   },
   "passageId": "lectura-0149",
   "questions": [

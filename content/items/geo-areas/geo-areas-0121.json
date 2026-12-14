@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un dado de madera para un juego de mesa es un cubo de arista $4\\text{ dm}$. ¿Cuál es su volumen, en $\\text{dm}^3$?",
   "options": [

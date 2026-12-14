@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Los puntos $A(1,2)$, $B(3,6)$ y $C(5,k)$ están alineados. ¿Cuál es el valor de $k$?",
   "options": [

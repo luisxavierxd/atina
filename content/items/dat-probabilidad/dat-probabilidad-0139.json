@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Ana y Beto lanzan por turnos un dado común, empezando Ana; gana quien obtenga primero un $6$. ¿Cuál es la probabilidad de que gane Ana?",
   "options": [

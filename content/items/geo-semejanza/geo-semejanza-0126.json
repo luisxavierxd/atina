@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En el triángulo $ABC$ se traza $DE\\parallel BC$, con $D$ en $AB$ y $E$ en $AC$. Si $AD=4$, $DB=6$ y $DE=6$, ¿cuánto mide $BC$?",
   "options": [

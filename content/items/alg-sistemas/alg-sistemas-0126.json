@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una cafetería de Chiapas mezcla café de $80$ pesos el kilo con café de $120$ pesos el kilo para obtener $20$ kg de mezcla que vende a $110$ pesos el kilo. ¿Cuántos kilos del café de $120$ pesos usa?",
   "options": [

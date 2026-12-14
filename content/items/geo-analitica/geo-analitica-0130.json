@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un paralelogramo $ABCD$ tiene $A(0,0)$, $B(5,1)$, $C(7,4)$. ¿Cuál es la abscisa de $D$?",
   "options": [

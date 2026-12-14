@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una vela de velero tiene forma de triángulo rectángulo con hipotenusa de $10\\text{ m}$ y un cateto de $6\\text{ m}$. ¿Cuál es su área en $\\text{m}^2$?",
   "answer": "24",

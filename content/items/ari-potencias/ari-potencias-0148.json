@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Calcula $\\dfrac{12^2\\cdot5^3}{6^2\\cdot10}$. Escribe el valor.",
   "answer": "50",

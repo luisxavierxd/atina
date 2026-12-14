@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una frutería de Ensenada vendió $12$ kg de papaya a $\\$18$ el kilo y $8$ kg de piña a $\\$25$ el kilo. ¿Cuál fue el precio promedio por kilo vendido, en pesos? Escribe el resultado como decimal.",
   "answer": "20.8",

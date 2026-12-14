@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Rosa compra 5 paquetes de galletas de $19.4$ pesos cada uno y paga con un billete de $200$ pesos. ¿Cuánto recibe de cambio, en pesos?",
   "options": [

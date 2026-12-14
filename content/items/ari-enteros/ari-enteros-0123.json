@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un comerciante de Mérida tiene un saldo de $-350$ pesos (debe esa cantidad). Deposita $800$ pesos y después paga $270$ pesos de luz con ese saldo. ¿Cuál es su saldo final, en pesos?",
   "options": [

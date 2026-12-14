@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Cinco cuadernos iguales cuestan $\\$85$ en total. Si $c$ es el precio de un cuaderno en pesos, ¿cuál es el valor de $c$ que cumple $5c = 85$?",
   "options": [

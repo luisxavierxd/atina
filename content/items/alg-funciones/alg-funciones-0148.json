@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿Cuál es el valor mínimo de $f(x)=x^2-5x+9$? Escribe el valor como fracción o decimal.",
   "answer": "11/4",

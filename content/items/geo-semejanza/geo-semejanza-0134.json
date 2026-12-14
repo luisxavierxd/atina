@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un cable de $50\\text{ m}$ sube con un ángulo $\\theta$ tal que $\\sin\\theta=0.6$ y $\\cos\\theta=0.8$. ¿Cuántos metros avanza horizontalmente?",
   "options": [

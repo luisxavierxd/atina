@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Calcula $\\left(\\dfrac{3}{2}\\right)^{-2}$. Escribe el resultado como fracción.",
   "answer": "4/9",

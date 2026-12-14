@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Dos mesas de dominó en Campeche anotaron sus puntos: la mesa A, $3, 7, 9, 11, 15$; la mesa B, $2, 5, 8, 12, 13, 14$. Si se juntan los $11$ puntajes, ¿cuál es la mediana del conjunto?",
   "options": [

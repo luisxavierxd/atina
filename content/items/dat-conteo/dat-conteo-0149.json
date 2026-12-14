@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿Cuántas ternas $(x,y,z)$ de enteros no negativos cumplen $x+y+z=10$? Escribe el número.",
   "answer": "66",

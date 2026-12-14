@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una rifa de feria cada boleto consiste en elegir $3$ números distintos del $1$ al $6$ (sin importar el orden) y gana el boleto que coincide con el sorteo. ¿Cuál es la probabilidad de ganar con un solo boleto? Escribe la fracción.",
   "answer": "1/20",

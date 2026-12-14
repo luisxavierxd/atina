@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un sendero pasa por $(0,-3)$ y tiene pendiente $\\frac23$. ¿Cuál es la abscisa del punto del sendero cuya ordenada es $1$?",
   "options": [

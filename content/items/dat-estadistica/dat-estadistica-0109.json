@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una tienda de abarrotes de Tlaxcala se vendieron $10$ bolsas de frijol: $3$ a $\\$10$ cada una, $2$ a $\\$15$ y $5$ a $\\$20$. ¿Cuál es el precio promedio por bolsa vendida?",
   "options": [

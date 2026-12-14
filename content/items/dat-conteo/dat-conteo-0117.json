@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una pizzería se pueden elegir exactamente $3$ ingredientes distintos de una lista de $6$ (sin importar el orden). ¿Cuántas pizzas distintas se pueden pedir?",
   "options": [

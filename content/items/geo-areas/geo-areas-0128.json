@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una pieza de joyería de plata tiene forma de rombo con diagonales de $16\\text{ mm}$ y $12\\text{ mm}$. ¿Cuál es su perímetro, en mm?",
   "options": [

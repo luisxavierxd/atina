@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un gimnasio de Mexicali se pesó a $30$ socios y se obtuvo esta distribución:\n\n| Peso (kg) | $40$–$50$ | $50$–$60$ | $60$–$70$ | $70$–$80$ |\n|---|---|---|---|---|\n| Socios | $6$ | $11$ | $9$ | $4$ |\n\n¿Cuántos socios pesan menos de $60$ kg?",
   "options": [

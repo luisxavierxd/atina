@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Se tienen $\\frac{5}{4}$ litros de aceite y se llenan botellas de $\\frac{1}{2}$ litros. ¿Cuántas botellas se llenan?",
   "options": [

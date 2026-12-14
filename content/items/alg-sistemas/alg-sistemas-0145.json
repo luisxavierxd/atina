@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una dulcería de Guanajuato, $2$ mazapanes y $1$ paleta cuestan $25$ pesos, y $1$ mazapán con $1$ paleta cuesta $16$ pesos. ¿Cuántos pesos cuesta una paleta?",
   "answer": "7",

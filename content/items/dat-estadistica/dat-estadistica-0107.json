@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una estación de Saltillo, la lluvia promedio de los últimos $6$ meses fue de $35$ mm por mes. ¿Cuántos milímetros llovieron en total en esos meses?",
   "options": [

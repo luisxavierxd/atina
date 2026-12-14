@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un triángulo isósceles, cada ángulo de la base mide la tercera parte del ángulo del vértice. ¿Cuántos grados mide el ángulo del vértice?",
   "answer": "108",

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En un grupo hay $6$ mujeres y $4$ hombres. Se forma una comisión de $3$ personas con al menos un hombre. ¿Cuántas comisiones distintas hay?",
   "options": [

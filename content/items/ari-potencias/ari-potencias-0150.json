@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Calcula $\\left(\\sqrt{12}+\\sqrt{27}\\right)^2$. Escribe el valor.",
   "answer": "75",

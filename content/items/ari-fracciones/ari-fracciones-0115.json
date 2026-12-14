@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "¿Qué número se encuentra exactamente a la mitad entre $\\frac{2}{5}$ y $\\frac{7}{8}$ en la recta numérica?",
   "options": [

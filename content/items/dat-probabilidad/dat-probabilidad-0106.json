@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La probabilidad de que una tortillería de un barrio de Puebla abra un domingo es $\\frac{9}{11}$. ¿Cuál es la probabilidad de que ese domingo permanezca cerrada?",
   "options": [

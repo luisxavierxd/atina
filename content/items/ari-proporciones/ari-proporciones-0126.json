@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una tienda aumenta $10\\%$ el precio de un sillón de $200$ pesos y después ofrece $20\\%$ de descuento sobre el precio ya aumentado. ¿Cuánto cuesta al final, en pesos?",
   "options": [

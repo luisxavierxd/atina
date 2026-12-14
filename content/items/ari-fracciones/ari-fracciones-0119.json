@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un depósito de agua de lluvia se llena y se usan $\\frac{2}{5}$ de su contenido para regar; después se usan $\\frac{1}{3}$ de lo que quedó. ¿Qué fracción de la capacidad total queda?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "La suma de tres enteros consecutivos es $5$ unidades menor que el cuádruple del menor. ¿Cuál es el menor de los tres?",
   "options": [

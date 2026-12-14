@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un triángulo tiene vértices $A(0,0)$, $B(6,0)$ y $C(0,8)$. ¿Cuánto mide la mediana desde $A$?",
   "options": [

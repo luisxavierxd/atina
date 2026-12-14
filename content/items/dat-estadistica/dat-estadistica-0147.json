@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Seis alumnos de una secundaria de Pachuca lanzaron una pelota de beisbol y el promedio de sus lanzamientos fue de $7.5$ m. Cinco de ellos lanzaron $4, 9, 6, 11$ y $8$ m. ¿Cuántos metros lanzó el sexto?",
   "answer": "7",

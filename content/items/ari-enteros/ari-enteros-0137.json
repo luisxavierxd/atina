@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un pasillo rectangular mide $252$ cm por $180$ cm y se cubre con losetas cuadradas lo más grandes posibles, sin cortar ninguna. ¿Cuántas losetas se necesitan?",
   "options": [

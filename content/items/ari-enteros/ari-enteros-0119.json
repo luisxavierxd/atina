@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una tienda de abarrotes recibe cajas con $12$ refrescos y paquetes con $15$ jugos. ¿Cuál es el menor número de refrescos que puede haber para tener la misma cantidad de refrescos que de jugos usando cajas y paquetes completos?",
   "options": [

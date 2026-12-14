@@ -1,6 +1,6 @@
 {
   "id": "lectura-0128",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto",
+    "notes": "revisor copilot: q3: distractor B competía con la clave; reemplazado (Claude Code)"
   },
   "passageId": "lectura-0128",
   "questions": [
@@ -80,7 +82,7 @@
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
         "Líneas 21–23: «Si quien cobra el primer turno se retrasa o desaparece, el resto pierde su dinero»",
-        "Líneas 18–19: «Quien recibe el último turno, en cambio, presta durante once semanas sin cobrar nada»",
+        "Línea 15: «La tanda también ofrece un adelanto sin intereses»",
         "Líneas 13–14: «Esa presión, que podría parecer una molestia, funciona como un candado»",
         "Líneas 25–26: «reservan los últimos turnos para quienes tienen menos arraigo en la cuadra»"
       ],

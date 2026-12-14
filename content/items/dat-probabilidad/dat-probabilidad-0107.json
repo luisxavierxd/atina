@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Un dado de ocho caras, numeradas del $1$ al $8$, se lanza una vez. ¿Cuál es la probabilidad de que salga un número mayor que $5$?",
   "options": [

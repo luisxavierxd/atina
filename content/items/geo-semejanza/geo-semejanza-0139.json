@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Una torre se observa desde dos puntos alineados con su base: desde el más cercano el ángulo de elevación es de $60^\\circ$ y desde el más lejano de $30^\\circ$. Los puntos están a $40\\text{ m}$ entre sí. Con $\\tan30^\\circ=\\frac{\\sqrt3}{3}$ y $\\tan60^\\circ=\\sqrt3$, ¿cuál es la altura de la torre, en metros?",
   "options": [

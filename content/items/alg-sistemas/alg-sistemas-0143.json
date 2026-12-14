@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Dos números están en la razón $3:5$. Si a cada uno se le suman $4$, la razón de los nuevos números es $2:3$. ¿Cuál es el número mayor original?",
   "options": [

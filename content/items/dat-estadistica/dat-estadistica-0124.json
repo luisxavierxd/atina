@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-2sn8-cc"
+    "batch": "2026-12-14-2sn8-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "El precio de un kilo de limón en un mercado de Colima durante seis semanas fue: $12, 15, 14, 19, 22, 20$ pesos. ¿Cuál fue el mayor aumento entre dos semanas consecutivas?",
   "options": [

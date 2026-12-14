@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "En una fábrica, 10 máquinas iguales producen $600$ piezas en 4 días. ¿Cuántas máquinas se necesitan para producir $900$ piezas en 2 días?",
   "options": [

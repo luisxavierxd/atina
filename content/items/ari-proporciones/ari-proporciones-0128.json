@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-vyre-cc"
+    "batch": "2026-12-14-vyre-cc",
+    "reviewer": "copilot:auto"
   },
   "stem": "Después de un descuento del $40\\%$, unos zapatos se venden en $900$ pesos. ¿Cuál era su precio original, en pesos?",
   "options": [
