@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0101",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-estructura",
+      "w": 1
+    }
+  ],
+  "b": 0.18,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0101",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la función del segundo párrafo, sobre quien aguarda una carta?",
+      "options": [
+        "Resume las conclusiones finales.",
+        "Narra la historia personal del autor.",
+        "Refuta la tesis del ensayo.",
+        "Presenta un ejemplo concreto que ilustra la idea inicial."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Las conclusiones están en el último párrafo.",
+        "El texto no está en primera persona autobiográfica.",
+        "No contradice la tesis; la apoya.",
+        "Correcto: usa un caso cotidiano para mostrar la atención que genera la espera."
+      ],
+      "solution": "El párrafo parte de «Pensemos en…», que anuncia un ejemplo.",
+      "hint": "Fíjate en cómo inicia."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En el tercer párrafo, la frase {{hizo el trabajo de una lupa}} significa que la espera",
+      "options": [
+        "volvió más pequeño el deseo.",
+        "causó daño en la vista.",
+        "hizo ver cosas falsas.",
+        "permitió ver con más claridad lo que realmente se quería."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Una lupa agranda y aclara; no empequeñece.",
+        "Es figurada, no literal.",
+        "La imagen es de claridad, no de engaño.",
+        "Correcto: la espera aclara y amplía lo que se desea."
+      ],
+      "solution": "El texto explica el efecto: se descubre si se necesita o no la respuesta.",
+      "hint": "Piensa qué hace una lupa con lo que se mira."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué se puede inferir de la afirmación «nadie espera por lo que le da igual»?",
+      "options": [
+        "Que quien espera algo es porque lo valora.",
+        "Que a todos les gusta esperar.",
+        "Que la espera nunca resulta desagradable.",
+        "Que esperar es siempre una pérdida de tiempo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: esperar implica interés por lo esperado.",
+        "No se afirma esto.",
+        "El mismo párrafo reconoce esperas crueles.",
+        "Contradice el planteamiento."
+      ],
+      "solution": "La idea se sigue de «nos revela lo que de verdad nos importa».",
+      "hint": "Relaciona esperar con importar."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 24–25: «Hay esperas crueles, como la de quien aguarda un diagnóstico»",
+        "Líneas 21–22: «Lo que de inmediato se concede apenas se contempla»",
+        "Líneas 27–29: «nos revela lo que de verdad nos importa, porque nadie espera por lo que le da igual»",
+        "Líneas 2–3: «Todos la conocemos: en la fila del banco, en el consultorio»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Habla de esperas dolorosas, no del valor de lo esperado.",
+        "Habla de lo que se concede de inmediato.",
+        "Correcto: vincula directamente la espera con el valor de lo esperado.",
+        "Enumera lugares de espera."
+      ],
+      "solution": "El fragmento correcto contiene la razón de la inferencia.",
+      "hint": "Busca la oración que explica por qué la espera es reveladora.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuál es la tesis del ensayo?",
+      "options": [
+        "La espera es un tiempo desperdiciado que debe eliminarse.",
+        "Los trenes siempre se retrasan.",
+        "La espera, aun cuando incomoda, tiene un valor porque aclara el deseo y nos prepara para recibir lo esperado.",
+        "La tecnología ha acabado con las esperas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El ensayo defiende lo contrario.",
+        "Es solo un ejemplo del primer párrafo.",
+        "Correcto: resume el valor de la espera.",
+        "El texto no afirma que la espera desaparezca."
+      ],
+      "solution": "El último párrafo la retoma: «no es un tiempo muerto».",
+      "hint": "Relee la conclusión."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Las rectas $y=2x-1$ y $y=-x+8$ se cortan en un punto. ¿Cuál es la coordenada $x$ de ese punto?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $2x-1=-x+8$ da $3x=9$ y $x=3$.",
+    "Es la coordenada $y$ del punto de corte.",
+    "Al igualar, pasa $-x$ con el signo equivocado y obtiene $x=7$.",
+    "Es el término independiente de la segunda recta."
+  ],
+  "solution": "Al igualar: $2x-1=-x+8$, entonces $3x=9$ y $x=3$. Luego $y=2(3)-1=5$.",
+  "hint": "En el punto de corte ambas expresiones valen lo mismo; iguálalas.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "8"
+    ]
+  }
+}

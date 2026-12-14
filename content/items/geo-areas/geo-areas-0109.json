@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Un campo rectangular tiene perímetro de $30\\text{ m}$ y largo de $9\\text{ m}$. ¿Cuál es su área?",
   "options": [

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Hace $4$ años, Ana tenía el doble de la edad de su hermano Beto. Dentro de $6$ años la suma de sus edades será $50$. ¿Cuántos años tiene Ana hoy?",
+  "options": [
+    "$14$ años",
+    "$20$ años",
+    "$24$ años",
+    "$30$ años"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la edad actual de Beto.",
+    "Es la edad que tenía Ana hace $4$ años.",
+    "Es correcta: $A=2B-4$ y $A+B=38$ dan $B=14$ y $A=24$.",
+    "Es la edad que tendrá Ana dentro de $6$ años."
+  ],
+  "solution": "Sean $A$ y $B$ las edades actuales. Hace $4$ años: $A-4=2(B-4)$, es decir, $A=2B-4$. Dentro de $6$ años: $(A+6)+(B+6)=50$, o sea $A+B=38$. Entonces $3B-4=38$, $B=14$ y $A=24$.",
+  "hint": "Plantea una ecuación con el pasado y otra con el futuro.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "14",
+      "20",
+      "24",
+      "30"
+    ]
+  }
+}

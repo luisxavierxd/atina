@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el mayor número entero $x$ que cumple $7 - 2x > -9$?",
+  "options": [
+    "$-8$",
+    "$7$",
+    "$8$",
+    "$9$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Cometió un error de signo al despejar.",
+    "Correcta: $x < 8$, el mayor entero es $7$.",
+    "Incluyó el $8$, pero la desigualdad es estricta.",
+    "No invirtió el sentido de la desigualdad."
+  ],
+  "solution": "$-2x > -16 \\Rightarrow x < 8$ (se invierte el sentido). El mayor entero es $7$.",
+  "hint": "Al dividir entre un número negativo, la desigualdad cambia de sentido.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-8",
+      "7",
+      "8",
+      "9"
+    ]
+  }
+}

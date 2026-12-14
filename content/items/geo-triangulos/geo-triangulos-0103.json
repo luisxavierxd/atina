@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Dos calles paralelas son cruzadas por una avenida. Dos ángulos alternos internos miden $(3x+15)^\\circ$ y $75^\\circ$. ¿Cuál es el valor de $x$?",
   "options": [

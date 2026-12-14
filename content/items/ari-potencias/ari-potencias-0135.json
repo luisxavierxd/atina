@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Sean $a=\\sqrt{18}$ y $b=\\sqrt{8}$. ¿Cuál es el valor de $\\dfrac{a}{b}$?",
+  "options": [
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{9}{4}$",
+    "$5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: invierte el cociente.",
+    "Correcta: $\\frac{3\\sqrt2}{2\\sqrt2}=\\frac32$.",
+    "Incorrecta: calcula $\\frac{18}{8}$ sin sacar la raíz.",
+    "Incorrecta: suma los coeficientes $3+2$."
+  ],
+  "solution": "1. $\\sqrt{18}=3\\sqrt2$ y $\\sqrt8=2\\sqrt2$.\n2. $\\frac{3\\sqrt2}{2\\sqrt2}=\\frac32$.",
+  "hint": "Simplifica ambas raíces antes de dividir.",
+  "check": {
+    "answer": "Rational(3,2)",
+    "options": [
+      "Rational(2,3)",
+      "Rational(3,2)",
+      "Rational(9,4)",
+      "5"
+    ]
+  }
+}

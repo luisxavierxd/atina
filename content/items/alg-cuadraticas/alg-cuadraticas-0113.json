@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $(x-3)^2=25$?",
+  "options": [
+    "$2$",
+    "$5$",
+    "$8$",
+    "$28$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Pasa el $3$ con el signo equivocado: $5-3$.",
+    "Solo extrae la raíz de $25$ sin sumar el $3$.",
+    "Es correcta: $x-3=\\pm5$ da $x=8$ o $x=-2$.",
+    "Suma $25+3$ sin sacar raíz cuadrada."
+  ],
+  "solution": "Extrae la raíz: $x-3=5$ o $x-3=-5$. Entonces $x=8$ o $x=-2$. La solución positiva es $8$.",
+  "hint": "Saca raíz cuadrada en ambos lados, con $\\pm$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "2",
+      "5",
+      "8",
+      "28"
+    ]
+  }
+}

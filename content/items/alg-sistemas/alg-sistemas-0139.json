@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una lancha recorre $24$ km río abajo en $2$ horas y los mismos $24$ km río arriba en $3$ horas. ¿Cuál es la velocidad de la corriente, en km/h?",
+  "options": [
+    "$2$ km/h",
+    "$4$ km/h",
+    "$10$ km/h",
+    "$12$ km/h"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $v+c=12$ y $v-c=8$ dan $c=2$.",
+    "Es la diferencia de las dos velocidades; la corriente es la mitad.",
+    "Es la velocidad de la lancha en agua tranquila.",
+    "Es la velocidad río abajo."
+  ],
+  "solution": "Sean $v$ la velocidad de la lancha y $c$ la de la corriente. Río abajo: $v+c=24/2=12$. Río arriba: $v-c=24/3=8$. Al restar, $2c=4$ y $c=2$ km/h.",
+  "hint": "Río abajo la corriente suma a la velocidad; río arriba resta.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "4",
+      "10",
+      "12"
+    ]
+  }
+}

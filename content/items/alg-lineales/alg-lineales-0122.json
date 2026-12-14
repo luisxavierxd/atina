@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El doble de la suma de un número y $4$ es igual a $30$. ¿Cuál es el número?",
+  "options": [
+    "$11$",
+    "$13$",
+    "$15$",
+    "$26$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $2(n + 4) = 30$, $n + 4 = 15$.",
+    "Multiplicó sólo el número por $2$: $2n + 4 = 30$.",
+    "Se quedó en $n + 4 = 15$ y olvidó restar el $4$.",
+    "Restó $4$ de $30$ sin considerar el doble."
+  ],
+  "solution": "$2(n + 4) = 30 \\Rightarrow n + 4 = 15 \\Rightarrow n = 11$.",
+  "hint": "La suma completa queda dentro de un paréntesis.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "11",
+      "13",
+      "15",
+      "26"
+    ]
+  }
+}

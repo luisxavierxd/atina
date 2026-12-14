@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Desde un punto $A$ del suelo se ve la punta de un edificio con ángulo de elevación de $30^\\circ$. Al acercarse $20\\text{ m}$ hasta $B$, el ángulo es de $45^\\circ$. ¿Qué altura tiene el edificio?",
   "options": [

@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una dulcería de Guanajuato, $2$ mazapanes y $1$ paleta cuestan $25$ pesos, y $1$ mazapán con $1$ paleta cuesta $16$ pesos. ¿Cuántos pesos cuesta una paleta?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Sean $m$ el mazapán y $p$ la paleta: $2m+p=25$ y $m+p=16$. Al restar, $m=9$. Entonces $p=16-9=7$.",
+  "hint": "Resta la segunda ecuación de la primera.",
+  "check": {
+    "answer": "7"
+  }
+}

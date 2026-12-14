@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $\\dfrac{2}{3}(x - 6) = \\dfrac{1}{2}(x + 2)$?",
+  "options": [
+    "$-18$",
+    "$12$",
+    "$26$",
+    "$30$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Multiplicó por $3$ y $2$ en lugar de por $6$ en cada lado.",
+    "Distribuyó mal: $4x - 6 = 3x + 6$.",
+    "Distribuyó mal el lado derecho: $3x + 2$.",
+    "Correcta: $4(x-6) = 3(x+2)$."
+  ],
+  "solution": "Multiplica por $6$: $4(x - 6) = 3(x + 2) \\Rightarrow 4x - 24 = 3x + 6 \\Rightarrow x = 30$.",
+  "hint": "Multiplica ambos lados por $6$.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "-18",
+      "12",
+      "26",
+      "30"
+    ]
+  }
+}

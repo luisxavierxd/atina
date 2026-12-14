@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un terreno triangular rectángulo tiene un cateto de $15\\text{ m}$ y una hipotenusa de $25\\text{ m}$. ¿Cuál es su perímetro?",
+  "options": [
+    "$35\\text{ m}$",
+    "$40\\text{ m}$",
+    "$55\\text{ m}$",
+    "$60\\text{ m}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Sumó solo los dos catetos ($15+20$).",
+    "Sumó solo el cateto y la hipotenusa ($15+25$); faltó el tercer lado.",
+    "Contó el cateto de $15$ dos veces ($15+15+25$) en lugar de calcular el otro cateto.",
+    "El otro cateto mide $20$; perímetro $=15+20+25=60$."
+  ],
+  "solution": "Otro cateto: $\\sqrt{25^2-15^2}=\\sqrt{400}=20$.\n\nPerímetro: $15+20+25=60\\text{ m}$.",
+  "hint": "Primero halla el cateto que falta con Pitágoras.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "35",
+      "40",
+      "55",
+      "60"
+    ]
+  }
+}

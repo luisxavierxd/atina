@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0126",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.05,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0126",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Cuál es la idea principal del Texto A?",
+      "options": [
+        "Los propietarios no deben recibir ninguna ganancia por rentar.",
+        "Las rentas suben porque los salarios han aumentado demasiado.",
+        "Las ciudades deben dejar de construir edificios nuevos.",
+        "Un límite a los aumentos, con excepciones bien diseñadas, protege a los inquilinos sin impedir nueva construcción."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no propone eso.",
+        "Dice que las rentas subieron más que los salarios.",
+        "A propone exceptuar los edificios nuevos, no frenar la construcción.",
+        "Correcta: resume tesis y respuesta a la objeción."
+      ],
+      "solution": "A defiende un límite con excepciones y lo justifica por previsibilidad y estabilidad.",
+      "hint": "Considera la propuesta y su respuesta a la objeción."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "En el primer párrafo del Texto A, ¿qué significa «previsibilidad» (línea 6)?",
+      "options": [
+        "Capacidad de ahorrar dinero",
+        "Posibilidad de anticipar lo que ocurrirá",
+        "Rapidez para mudarse",
+        "Permiso para construir"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No es ahorro.",
+        "Correcta: saber de antemano cuánto aumentará la renta.",
+        "No es mudanza.",
+        "No se relaciona con permisos."
+      ],
+      "solution": "Limitar los aumentos permite saber de antemano qué ocurrirá con la renta.",
+      "hint": "Piensa en qué ofrece limitar los aumentos."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "Según el Texto B, ¿qué ocurre con la propuesta de exceptuar los edificios nuevos?",
+      "options": [
+        "Resuelve por completo el problema de la oferta.",
+        "Hace que las rentas bajen en toda la ciudad.",
+        "No resuelve el fondo, porque crea un mercado paralelo más caro.",
+        "Elimina el interés de los propietarios por construir."
+      ],
+      "answer": 2,
+      "explanations": [
+        "B dice que sólo atenúa el problema.",
+        "B sostiene lo contrario.",
+        "Correcta: lo traslada a un mercado libre y más caro.",
+        "No es lo que B afirma."
+      ],
+      "solution": "B dice que las excepciones «atenúan el problema, pero lo trasladan».",
+      "hint": "Busca la respuesta de B a las excepciones."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 38–39: «Esa inmovilidad, a gran escala, dificulta que la ciudad ocupe sus espacios con eficiencia»",
+        "Líneas 25–27: «Cuando el precio de un bien se fija por debajo de lo que el mercado pagaría, la demanda aumenta y la oferta se reduce»",
+        "Líneas 34–35: «crean dos mercados, uno regulado y estancado, y otro libre y más caro de lo que sería»",
+        "Líneas 43–44: «Un límite a la renta puede aliviar a una familia este año»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Habla de inquilinos protegidos que no se mudan.",
+        "Se refiere al control en general.",
+        "Correcta: describe el efecto de las excepciones.",
+        "Habla del alivio individual, no de las excepciones."
+      ],
+      "solution": "El efecto de las excepciones está en la oración que habla de dos mercados.",
+      "hint": "Ubica dónde B menciona la obra nueva.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "En el Texto B, ¿qué función cumple la comparación entre un analgésico y un tratamiento?",
+      "options": [
+        "Explicar cómo funciona un medicamento.",
+        "Probar que las rentas bajan con más construcción.",
+        "Admitir que el control de rentas cura la escasez.",
+        "Mostrar que el control de rentas alivia síntomas, pero no ataca la causa del problema."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es una analogía, no una explicación médica.",
+        "La comparación no prueba, ilustra.",
+        "B sostiene lo contrario.",
+        "Correcta: el límite alivia hoy; la oferta resuelve de fondo."
+      ],
+      "solution": "El analgésico alivia el dolor; el tratamiento ataca la causa.",
+      "hint": "Relaciona cada término con lo que B dice antes."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿En qué consiste el desacuerdo central entre ambos textos?",
+      "options": [
+        "En si un límite a la renta puede diseñarse para proteger sin dañar la oferta.",
+        "En si las rentas han subido en los últimos años.",
+        "En si los inquilinos merecen una vivienda estable.",
+        "En si deben construirse más edificios."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: A cree que sí; B cree que persisten efectos dañinos.",
+        "Ambos aceptan que han subido.",
+        "Ambos reconocen su valor, aunque difieren en el medio.",
+        "B también quiere más construcción; A no se opone."
+      ],
+      "solution": "A confía en excepciones; B sostiene que no bastan.",
+      "hint": "Compara cómo cada texto trata las excepciones."
+    }
+  ]
+}

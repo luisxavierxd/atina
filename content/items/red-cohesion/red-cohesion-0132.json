@@ -1,6 +1,6 @@
 {
   "id": "red-cohesion-0132",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -12,9 +12,11 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-6bgk-cc"
+    "batch": "2026-12-12-6bgk-cc",
+    "reviewer": "gemini-4-hydrogen-medium + claude-code",
+    "notes": "claude-code: se quita el «no» final que volvía agramatical la clave."
   },
-  "stem": "Elige la opción correcta: «Ella no fue a la fiesta y yo ___ no».",
+  "stem": "Elige la opción correcta: «Ella no fue a la fiesta y yo ___».",
   "options": [
     "tampoco",
     "también",

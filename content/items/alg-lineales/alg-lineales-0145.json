@@ -1,0 +1,27 @@
+{
+  "id": "alg-lineales-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve $4x - 1 = 9$. ¿Cuál es el valor de $x$?",
+  "answer": "5/2",
+  "accept": [
+    "2.5"
+  ],
+  "solution": "$4x = 10 \\Rightarrow x = \\frac{5}{2}$.",
+  "hint": "Suma $1$ y divide entre $4$.",
+  "check": {
+    "answer": "Rational(5,2)"
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Un cilindro de radio $3\\text{ cm}$ y altura $6\\text{ cm}$ contiene exactamente una esfera de radio $3\\text{ cm}$ (la esfera toca la base, la tapa y la pared). ¿Cuál es el volumen del espacio vacío? (Volumen de la esfera: $\\frac43\\pi r^3$)",
   "options": [

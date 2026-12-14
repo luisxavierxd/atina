@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0086",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": -0.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0086",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "En el primer párrafo, la comparación «lee novelas policiacas como quien come dulces» indica que Pilar",
+      "options": [
+        "lee esas novelas con mucho gusto y con frecuencia.",
+        "come dulces mientras estudia.",
+        "solo lee novelas muy cortas.",
+        "prefiere los dulces a los libros."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: se compara con algo que se disfruta y se repite.",
+        "El dulce es solo la imagen, no un dato real.",
+        "No habla de la extensión.",
+        "Se afirma lo contrario: le encantan las novelas."
+      ],
+      "solution": "La comparación resalta gusto y constancia.",
+      "hint": "Piensa en cómo se come un dulce."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué actitud muestra Pilar ante la sospecha de su tío sobre la hoja arrancada?",
+      "options": [
+        "Se deja llevar y supone que hay un delito.",
+        "Es prudente y busca primero una explicación sencilla.",
+        "Se burla de su tío y se va.",
+        "Ignora la hoja por completo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Hace lo contrario: ofrece una explicación inocente.",
+        "Correcta: propone que pudo ser una acción de niño.",
+        "No se va; sigue investigando.",
+        "Sí la comenta."
+      ],
+      "solution": "Pilar responde con una explicación cotidiana y no con una sospecha.",
+      "hint": "Observa lo que contesta a su tío."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 17–18: «O alguien arrancó esa hoja para hacer una bolita de papel o un avión, tío»",
+        "Línea 16: «Alguien no quiere que lo encuentren»",
+        "Línea 10: «Pilar sacó los objetos uno por uno y los puso en fila»",
+        "Línea 8: «Tú siempre exageras»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: propone una explicación inocente.",
+        "Es la sospecha de don Nacho, no la respuesta de Pilar.",
+        "Describe un procedimiento ordenado, no la actitud ante la sospecha.",
+        "Es una frase del tío."
+      ],
+      "solution": "Pilar ofrece una explicación simple y común.",
+      "hint": "Busca lo que Pilar le contesta al tío.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué dato le permitió a Pilar saber dónde y cuándo buscar al dueño?",
+      "options": [
+        "El llavero de dinosaurio",
+        "El boleto de cine de la semana pasada",
+        "La anotación en la partitura con día, hora y lugar",
+        "El cuaderno sin la primera hoja"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Solo indica que es joven.",
+        "No indica lugar ni hora actual.",
+        "Correcta: «Viernes, 4:00, auditorio de la secundaria 14».",
+        "No ofrece información útil por faltar el nombre."
+      ],
+      "solution": "La partitura traía escrito el día, la hora y el sitio del ensayo.",
+      "hint": "Revisa lo que estaba escrito con letra grande."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "En el último párrafo, ¿qué significa «privilegio» (línea 36)?",
+      "options": [
+        "Obligación molesta",
+        "Ventaja o derecho especial",
+        "Error común",
+        "Castigo merecido"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice el tono.",
+        "Correcta: guardar el secreto es algo propio de los buenos detectives.",
+        "No se habla de errores.",
+        "No hay castigo."
+      ],
+      "solution": "Se presenta como algo que solo un buen detective puede hacer.",
+      "hint": "Piensa en si es algo bueno o malo en la frase."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Cuál es la idea central del cuento?",
+      "options": [
+        "Pilar descubre, por medio de pistas, quién era el dueño de una mochila olvidada y se la devuelve.",
+        "Don Nacho quiere vender la mochila.",
+        "Los choferes pierden cosas con frecuencia.",
+        "Un muchacho toca la trompeta mal."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: resume el argumento.",
+        "Quería entregarla en la terminal.",
+        "Es un detalle no relevante.",
+        "No hay referencia a que toque mal."
+      ],
+      "solution": "El centro del cuento es la deducción a partir de los objetos.",
+      "hint": "Resume qué hace Pilar con los objetos."
+    }
+  ]
+}

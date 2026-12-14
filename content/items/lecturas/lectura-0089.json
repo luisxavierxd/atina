@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0089",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": 0.48,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0089",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "En el primer párrafo, «el silencio apuntaba hacia él como un dedo» expresa que",
+      "options": [
+        "Tomás había levantado la mano para hablar.",
+        "los presentes sospechaban de Tomás aunque nadie lo dijera.",
+        "Tomás sabía dónde estaba el dinero.",
+        "don Fidencio señalaba a Tomás con el gis."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se dice que levantara la mano.",
+        "Correcta: el silencio funciona como una acusación.",
+        "Nada indica que sepa algo.",
+        "La imagen no es literal."
+      ],
+      "solution": "El silencio actúa como una acusación sin palabras.",
+      "hint": "Piensa qué significa señalar a alguien con el dedo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Por qué don Plácido reponía el dinero antes de cada asamblea?",
+      "options": [
+        "Porque quería evitar que se notaran las salidas y que se supiera quién recibía la ayuda.",
+        "Porque los vecinos le exigían el dinero.",
+        "Porque temía que Tomás lo descubriera.",
+        "Porque olvidaba cuánto había sacado."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: así nadie notaría las salidas ni a la beneficiaria.",
+        "Los vecinos no sabían de las salidas.",
+        "Tomás llegó después, en mayo.",
+        "Hacía el ajuste con regularidad, no por olvido."
+      ],
+      "solution": "Cuadrar las cuentas antes de que alguien contara mantenía el secreto.",
+      "hint": "Fíjate en lo que ocurría «antes de que alguien contara»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 21–22: «lo reponía de su propio bolsillo antes de que alguien contara»",
+        "Líneas 4–5: «Todos miraban de reojo a Tomás, el secretario nuevo, que había llegado de la ciudad en mayo»",
+        "Líneas 22–23: «La última salida, de dos mil cuatrocientos pesos, era de enero»",
+        "Línea 25: «Doña Eufemia cerró el libro y se quedó mirando la lumbre»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: muestra que el reintegro buscaba evitar que se notara.",
+        "Se refiere a la sospecha sobre Tomás.",
+        "Informa la fecha de la última salida.",
+        "Describe una acción de doña Eufemia."
+      ],
+      "solution": "El texto dice que repuso el dinero antes de que alguien contara.",
+      "hint": "Busca cuándo y cómo reponía el dinero.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "En el cuarto párrafo, ¿qué significa que el nombre de don Plácido quedaría «a merced de» (línea 28) otros?",
+      "options": [
+        "Protegido por ellos",
+        "Sujeto a su juicio y a su capricho",
+        "Olvidado por todos",
+        "Honrado con un premio"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es lo opuesto.",
+        "Correcta: otros podrían juzgarlo sin compasión.",
+        "No se habla de olvido.",
+        "No hay premio en el texto."
+      ],
+      "solution": "La expresión indica depender de lo que otros decidan.",
+      "hint": "Piensa en lo que podrían hacer quienes aprobaban las reglas."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué valores guían la decisión de doña Eufemia al final?",
+      "options": [
+        "La obediencia estricta a las reglas y el castigo al culpable",
+        "La discreción y el cuidado de la dignidad de las personas implicadas",
+        "El deseo de ahorrar para una estufa",
+        "El temor a que la despidan de la cooperativa"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Rechaza esa vía porque dejaría mal a otros.",
+        "Correcta: protege a Antonia, a don Plácido y a Tomás.",
+        "Gasta ahorros que tenía para una estufa.",
+        "No hay indicio de temor."
+      ],
+      "solution": "No dice la verdad ni deja culpar a Tomás: cubre el dinero y explica un «error de suma».",
+      "hint": "Piensa en a quién protege con cada decisión."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "El último párrafo, en el que doña Eufemia anota las dos letras de siempre, sugiere que",
+      "options": [
+        "continuará en secreto la ayuda que daba don Plácido.",
+        "borrará las anotaciones antiguas.",
+        "se arrepiente de su decisión.",
+        "dejará la cooperativa."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: retoma el gesto discreto de apoyar a Antonia.",
+        "No hay mención de borrar nada.",
+        "Su acción es deliberada y serena.",
+        "Nada sugiere que se vaya."
+      ],
+      "solution": "Anotar «p. a.» anuncia que la ayuda a Antonia seguirá.",
+      "hint": "Recuerda qué significaban las dos letras."
+    }
+  ]
+}

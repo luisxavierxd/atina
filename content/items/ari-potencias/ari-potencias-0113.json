@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $5^0 + 2^{-1}$?",
+  "options": [
+    "$-1$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{2}$",
+    "$3$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: toma $2^{-1}=-2$ y suma $1-2$.",
+    "Incorrecta: toma $5^0=0$.",
+    "Correcta: $5^0=1$ y $2^{-1}=\\frac{1}{2}$, así que la suma es $\\frac{3}{2}$.",
+    "Incorrecta: toma $2^{-1}=2$ y suma $1+2$."
+  ],
+  "solution": "1. Todo número distinto de cero elevado a $0$ vale $1$.\n2. $2^{-1}=\\frac12$.\n3. $1+\\frac12=\\frac32$.",
+  "hint": "¿Cuánto vale un exponente cero? ¿Y uno negativo?",
+  "check": {
+    "answer": "Rational(3,2)",
+    "options": [
+      "-1",
+      "Rational(1,2)",
+      "Rational(3,2)",
+      "3"
+    ]
+  }
+}

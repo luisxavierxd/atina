@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{2}\\cdot\\sqrt{18}$?",
+  "options": [
+    "$2\\sqrt{5}$",
+    "$4\\sqrt{2}$",
+    "$6$",
+    "$36$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: suma los radicandos: $\\sqrt{2+18}=\\sqrt{20}$.",
+    "Incorrecta: suma $\\sqrt2+3\\sqrt2$ en lugar de multiplicar.",
+    "Correcta: $\\sqrt{36}=6$.",
+    "Incorrecta: multiplica $2\\cdot18$ y no extrae la raíz."
+  ],
+  "solution": "1. $\\sqrt2\\cdot\\sqrt{18}=\\sqrt{36}$.\n2. $=6$.",
+  "hint": "Multiplica los radicandos bajo una sola raíz.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "2*sqrt(5)",
+      "4*sqrt(2)",
+      "6",
+      "36"
+    ]
+  }
+}

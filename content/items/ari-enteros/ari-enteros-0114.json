@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál de los siguientes números es primo?",
+  "options": [
+    "$51$",
+    "$57$",
+    "$59$",
+    "$63$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: es divisible entre $3$ porque $5+1=6$: $51=3\\cdot17$.",
+    "Incorrecta: es divisible entre $3$ porque $5+7=12$: $57=3\\cdot19$.",
+    "Correcta: no es divisible entre $2,3,5$ ni $7$; como $7^2=49<59<121$, basta probar hasta $7$, y es primo.",
+    "Incorrecta: es divisible entre $3$ y entre $7$: $63=7\\cdot 9$."
+  ],
+  "solution": "1. Por el criterio del $3$: $51$, $57$ y $63$ tienen suma de cifras múltiplo de $3$, así que no son primos.\n2. $59$ no es divisible entre $2,3,5$ ni $7$.\n3. Por tanto $59$ es primo.",
+  "hint": "Usa el criterio de divisibilidad entre 3 para descartar opciones.",
+  "check": {
+    "answer": "59",
+    "options": [
+      "51",
+      "57",
+      "59",
+      "63"
+    ]
+  }
+}

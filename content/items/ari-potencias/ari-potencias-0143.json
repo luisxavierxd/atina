@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos dígitos tiene el número $2^{10}\\cdot5^{12}$?",
+  "options": [
+    "$10$",
+    "$11$",
+    "$12$",
+    "$22$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: cuenta sólo los ceros.",
+    "Incorrecta: olvida que $25$ tiene dos dígitos.",
+    "Correcta: $2^{10}5^{12}=10^{10}\\cdot25$, que es $25$ seguido de $10$ ceros: $12$ dígitos.",
+    "Incorrecta: suma los exponentes $10+12$."
+  ],
+  "solution": "1. $2^{10}\\cdot5^{12}=2^{10}\\cdot5^{10}\\cdot5^2=10^{10}\\cdot25$.\n2. Es $25$ seguido de $10$ ceros.\n3. Tiene $2+10=12$ dígitos.",
+  "hint": "Forma potencias de 10 con parejas 2·5.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "22"
+    ]
+  }
+}

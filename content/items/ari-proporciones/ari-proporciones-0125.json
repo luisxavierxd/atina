@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.19,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un autobús viaja a velocidad constante de $50$ km/h. ¿Cuántos minutos tarda en recorrer $75$ km?",
+  "options": [
+    "$40$",
+    "$90$",
+    "$150$",
+    "$4500$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se invirtió la división (velocidad sobre distancia).",
+    "Correcta. $75\\div 50=\\frac{3}{2}$ h $=90$ min.",
+    "Incorrecta. Se convirtió horas a minutos multiplicando por 100.",
+    "Incorrecta. Se multiplicó la distancia por 60 sin dividir entre la velocidad."
+  ],
+  "solution": "Tiempo en horas: $75\\div 50=\\frac{3}{2}$ h.\n\nEn minutos: $\\frac{3}{2}\\times 60=90$ min.",
+  "hint": "Tiempo = distancia ÷ velocidad; después convierte horas a minutos.",
+  "check": {
+    "answer": "90",
+    "options": [
+      "40",
+      "90",
+      "150",
+      "4500"
+    ]
+  }
+}

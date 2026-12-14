@@ -1,0 +1,25 @@
+{
+  "id": "ari-fracciones-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.99,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una repisa, $\\frac{6}{9}$ de los libros son de cuentos y $\\frac{1}{9}$ son de poesía. ¿Qué fracción de los libros son de cuentos o de poesía?",
+  "answer": "7/9",
+  "accept": [],
+  "solution": "Con el mismo denominador se suman los numeradores: $\\frac{6}{9}+\\frac{1}{9}=\\frac{7}{9}$.",
+  "hint": "Con denominadores iguales, solo se suman los numeradores.",
+  "check": {
+    "answer": "Rational(7,9)"
+  }
+}

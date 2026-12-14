@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $2x+y=17$ y $x-y=1$, ¿cuál es el valor de $x$?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$11$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el valor de $y$.",
+    "Es correcta: al sumar las ecuaciones, $3x=18$ y $x=6$.",
+    "Es el valor de $x+y$.",
+    "Resulta de $17-1$, sin resolver el sistema."
+  ],
+  "solution": "Al sumar $2x+y=17$ y $x-y=1$ se elimina $y$: $3x=18$, así que $x=6$. Luego $y=6-1=5$ y $2(6)+5=17$.",
+  "hint": "Suma las dos ecuaciones: los términos con $y$ se cancelan.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "5",
+      "6",
+      "11",
+      "16"
+    ]
+  }
+}

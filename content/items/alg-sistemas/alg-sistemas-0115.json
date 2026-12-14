@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El doble de un número, más otro número, es $19$. Los dos números suman $11$. ¿Cuál es el segundo número (el que no se duplica)?",
+  "options": [
+    "$3$",
+    "$8$",
+    "$11$",
+    "$30$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $x=8$ y $y=11-8=3$.",
+    "Es el primer número, el que se duplica.",
+    "Es la suma de ambos números.",
+    "Resulta de sumar $19+11$."
+  ],
+  "solution": "Sean $x$ el número que se duplica y $y$ el otro: $2x+y=19$ y $x+y=11$. Al restar, $x=8$. Entonces $y=11-8=3$.",
+  "hint": "Resta la segunda ecuación de la primera para hallar el primer número.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "8",
+      "11",
+      "30"
+    ]
+  }
+}

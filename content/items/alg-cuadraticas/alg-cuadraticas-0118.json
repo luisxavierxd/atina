@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $x=3$ es solución de la ecuación $x^2+kx-15=0$, ¿cuál es el valor de $k$?",
+  "options": [
+    "$-8$",
+    "$-2$",
+    "$2$",
+    "$5$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Sustituye mal el término constante como $+15$.",
+    "Se equivoca en el signo del término $3k$.",
+    "Es correcta: $9+3k-15=0$ da $k=2$.",
+    "Olvida el término $9$ al sustituir."
+  ],
+  "solution": "Sustituye $x=3$: $9+3k-15=0$, así $3k=6$ y $k=2$.",
+  "hint": "Sustituye $x=3$ y despeja $k$.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "-8",
+      "-2",
+      "2",
+      "5"
+    ]
+  }
+}

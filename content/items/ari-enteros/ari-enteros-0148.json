@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números primos hay entre $50$ y $80$? Escribe la cantidad.",
+  "answer": "7",
+  "accept": [],
+  "solution": "1. Primos: $53,59,61,67,71,73,79$.\n2. Son $7$.",
+  "hint": "Descarta los pares y los múltiplos de 3, 5 y 7.",
+  "check": {
+    "answer": "7"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números capicúa (se leen igual al derecho y al revés) de $5$ cifras existen? Escribe el número.",
+  "answer": "900",
+  "accept": [],
+  "solution": "Las cifras primera, segunda y tercera determinan el número: $9\\cdot10\\cdot10=900$.",
+  "hint": "Basta decidir las primeras tres cifras.",
+  "check": {
+    "answer": "900"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números de $3$ cifras distintas son mayores que $500$?",
+  "options": [
+    "360",
+    "405",
+    "450",
+    "648"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $5\\cdot9\\cdot8=360$.",
+    "Cuenta $9$ opciones para las unidades en vez de $8$.",
+    "Permite repetir una cifra en las unidades ($5\\cdot9\\cdot10$).",
+    "Cuenta todos los de $3$ cifras distintas."
+  ],
+  "solution": "Centenas: $5,6,7,8,9$ ($5$). Decenas: $9$. Unidades: $8$. Total $360$.",
+  "hint": "El primer dígito debe ser al menos $5$.",
+  "check": {
+    "answer": "360",
+    "options": [
+      "360",
+      "405",
+      "450",
+      "648"
+    ]
+  }
+}

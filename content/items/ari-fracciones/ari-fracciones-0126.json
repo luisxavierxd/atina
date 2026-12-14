@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.21,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un listón de $30$ metros se corta en tiras iguales de $1.5$ metros. ¿Cuántas tiras se obtienen?",
+  "options": [
+    "$2$",
+    "$20$",
+    "$45$",
+    "$200$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se corrió el punto decimal de menos al dividir.",
+    "Correcta. $30\\div 1.5=20$.",
+    "Incorrecta. Se multiplicó en lugar de dividir.",
+    "Incorrecta. Se corrió el punto decimal de más al dividir."
+  ],
+  "solution": "Se multiplican ambos números por 10: $300\\div 15=20$.",
+  "hint": "Multiplica dividendo y divisor por 10 para trabajar sin decimales en el divisor.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "2",
+      "20",
+      "45",
+      "200"
+    ]
+  }
+}

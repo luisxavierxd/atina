@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Evalúa la expresión $2a^2 - 3a + 1$ cuando $a = 4$. ¿Cuál es su valor?",
+  "answer": "21",
+  "accept": [],
+  "solution": "$2(16) - 3(4) + 1 = 32 - 12 + 1 = 21$.",
+  "hint": "Sustituye $a = 4$ y respeta el orden de las operaciones.",
+  "check": {
+    "answer": "21"
+  }
+}

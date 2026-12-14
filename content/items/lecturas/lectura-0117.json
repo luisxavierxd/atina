@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0117",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -0.88,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0117",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿De qué trata principalmente el texto?",
+      "options": [
+        "De por qué los naranjos necesitan más agua que otros cultivos.",
+        "De la historia del riego en las parcelas pequeñas.",
+        "De cómo los sensores de humedad permiten regar sólo cuando el suelo lo necesita.",
+        "De los problemas de los productores que no usan computadoras."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Los naranjos son sólo un ejemplo, no el tema del texto.",
+        "No hay una historia del riego en el texto.",
+        "Todo el texto explica el funcionamiento, un ejemplo y las limitaciones del riego con sensores.",
+        "El texto trata de una solución, no de quienes no la usan."
+      ],
+      "solution": "El texto describe el sistema, un caso y sus dificultades.",
+      "hint": "Pregúntate qué se explica en la mayor parte del texto."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué problema de la costumbre de regar a una hora fija señala el primer párrafo?",
+      "options": [
+        "Gasta agua de más y puede ahogar las raíces si el suelo ya está húmedo.",
+        "Requiere que el productor viva junto al cultivo.",
+        "Provoca que las plantas crezcan más lento por falta de sol.",
+        "Necesita una computadora que el productor casi nunca tiene."
+      ],
+      "answer": 0,
+      "explanations": [
+        "El texto dice que se desperdicia agua y que el suelo encharcado ahoga las raíces.",
+        "Eso no se menciona.",
+        "El problema señalado es el exceso de agua, no la falta de sol.",
+        "La computadora pertenece a la solución, no al problema."
+      ],
+      "solution": "El primer párrafo menciona dos daños: desperdicio y raíces ahogadas.",
+      "hint": "Relee el primer párrafo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "En el último párrafo, ¿qué significa que el agua «escasea» (línea 35)?",
+      "options": [
+        "se vuelve más cara de transportar",
+        "se vuelve cada vez más difícil de conseguir",
+        "se contamina con facilidad",
+        "se reparte mejor entre los vecinos"
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no habla del transporte del agua.",
+        "«Escasear» es haber menos de algo; por eso se habla de cuidar un recurso que cada año se tiene en menor cantidad.",
+        "No se menciona contaminación.",
+        "El texto no habla de un mejor reparto."
+      ],
+      "solution": "El contexto habla de cuidar un recurso que cada año falta más.",
+      "hint": "Piensa por qué sería necesario cuidar el agua."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué se puede inferir de que algunos vecinos compren el equipo entre todos?",
+      "options": [
+        "Que los sensores sólo funcionan si hay más de un productor.",
+        "Que el equipo es muy fácil de usar sin ayuda.",
+        "Que los productores grandes no necesitan sensores.",
+        "Que el precio es una barrera para los productores pequeños y compartirlo ayuda a superarla."
+      ],
+      "answer": 3,
+      "explanations": [
+        "No hay ninguna condición técnica de ese tipo.",
+        "Se dice que aprenden a leer los datos con ayuda de otros.",
+        "No se afirma nada sobre los productores grandes.",
+        "El texto dice que el equipo cuesta varios miles de pesos y que repartir el gasto lo hace alcanzable."
+      ],
+      "solution": "La compra compartida responde al costo del equipo.",
+      "hint": "Relaciona la compra compartida con el párrafo sobre el precio."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 21–23: «si una varilla queda junto a un charco o sobre una zona de arena, sus lecturas engañarán a la computadora.»",
+        "Líneas 26–27: «Un equipo completo cuesta varios miles de pesos, una cantidad que a un pequeño productor le cuesta reunir.»",
+        "Líneas 14–16: «Con el nuevo sistema, el riego se activaba sólo cuando era necesario y en ocasiones pasaban nueve días sin abrir la válvula.»",
+        "Líneas 31–33: «Antes, el agricultor regaba según su calendario; ahora riega según lo que necesita la planta.»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de errores de colocación, no del costo.",
+        "Indica el costo del equipo, que explica por qué se compra en grupo.",
+        "Muestra el ahorro de agua, no la razón de compartir.",
+        "Habla del cambio de criterio de riego, no del precio."
+      ],
+      "solution": "La inferencia se apoya en el costo del equipo.",
+      "hint": "Busca la oración sobre dinero.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

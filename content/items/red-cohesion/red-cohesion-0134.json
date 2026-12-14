@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-6bgk-cc"
+    "batch": "2026-12-12-6bgk-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Elige el conector adecuado: «La fotosíntesis es un proceso autótrofo; ___, la planta produce su propio alimento».",
   "options": [

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el menor entero positivo por el que hay que multiplicar $18$ para obtener un múltiplo de $12$?",
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $18$ no es múltiplo de $12$.",
+    "Correcta: $18\\cdot2=36=12\\cdot3$.",
+    "Incorrecta: $18\\cdot3=54$ no es múltiplo de $12$.",
+    "Incorrecta: $18\\cdot6=108$ sí es múltiplo de $12$, pero no es el menor."
+  ],
+  "solution": "1. $18=2\\cdot3^2$ y $12=2^2\\cdot3$.\n2. Falta un factor $2$.\n3. El menor multiplicador es $2$.",
+  "hint": "Compara las factorizaciones primas y mira qué falta.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ]
+  }
+}

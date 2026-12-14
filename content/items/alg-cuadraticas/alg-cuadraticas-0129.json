@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $r$ y $s$ son las soluciones de $x^2-7x+10=0$, ¿cuánto vale $r^2+s^2$?",
+  "options": [
+    "$20$",
+    "$29$",
+    "$39$",
+    "$49$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es $2rs$.",
+    "Es correcta: $r^2+s^2=(r+s)^2-2rs=49-20$.",
+    "Calcula $(r+s)^2-rs$, olvidando el factor $2$.",
+    "Es $(r+s)^2$, sin restar $2rs$."
+  ],
+  "solution": "Las soluciones son $2$ y $5$ (suma $7$, producto $10$). Entonces $r^2+s^2=4+25=29$. También $(r+s)^2-2rs=49-20=29$.",
+  "hint": "Usa $r^2+s^2=(r+s)^2-2rs$.",
+  "check": {
+    "answer": "29",
+    "options": [
+      "20",
+      "29",
+      "39",
+      "49"
+    ]
+  }
+}

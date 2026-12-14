@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos números están en la razón $3:5$. Si a cada uno se le suman $4$, la razón de los nuevos números es $2:3$. ¿Cuál es el número mayor original?",
+  "options": [
+    "$4$",
+    "$12$",
+    "$20$",
+    "$24$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la constante de proporcionalidad $k$, no el número.",
+    "Es el número menor original.",
+    "Es correcta: $k=4$ y el mayor es $5k=20$.",
+    "Es el número mayor después de sumar $4$."
+  ],
+  "solution": "Los números son $3k$ y $5k$. Entonces $\\dfrac{3k+4}{5k+4}=\\dfrac{2}{3}$, es decir, $9k+12=10k+8$ y $k=4$. Los números son $12$ y $20$; el mayor es $20$.",
+  "hint": "Escribe los números como $3k$ y $5k$ y plantea la proporción.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "4",
+      "12",
+      "20",
+      "24"
+    ]
+  }
+}

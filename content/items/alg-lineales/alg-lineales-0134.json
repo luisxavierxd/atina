@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un plan de renta de bicicleta cobra $\\$300$ fijos más $\\$12$ por hora. Otro plan cobra $\\$20$ por hora sin cargo fijo. ¿Cuál es el mayor número entero de horas en el que el segundo plan sale más barato?",
+  "options": [
+    "$15$",
+    "$25$",
+    "$37$",
+    "$38$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Dividió $300 \\div 20$.",
+    "Dividió $300 \\div 12$.",
+    "Correcta: $20h < 300 + 12h \\Rightarrow h < 37.5$.",
+    "Redondeó $37.5$ hacia arriba."
+  ],
+  "solution": "$20h < 300 + 12h \\Rightarrow 8h < 300 \\Rightarrow h < 37.5$. El mayor entero es $37$.",
+  "hint": "Compara los dos costos y resuelve la desigualdad.",
+  "check": {
+    "answer": "37",
+    "options": [
+      "15",
+      "25",
+      "37",
+      "38"
+    ]
+  }
+}

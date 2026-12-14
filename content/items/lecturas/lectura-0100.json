@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0100",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 0.18,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0100",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "En el primer párrafo, ¿qué significa que los alumnos entraban {{en tropel}}?",
+      "options": [
+        "De manera ordenada y silenciosa.",
+        "Uno por uno y despacio.",
+        "Todos juntos y de manera desordenada.",
+        "Con mucho dinero."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es lo contrario de «en tropel».",
+        "Es la manera opuesta.",
+        "Correcto: se trata de una multitud que llega de golpe.",
+        "El dinero se menciona aparte: billetes arrugados."
+      ],
+      "solution": "El contexto habla de la hora de la salida y de muchos jóvenes con billetes arrugados.",
+      "hint": "Piensa en cómo entra un grupo grande de adolescentes."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Por qué el padre devolvió los dos pesos a la señora sin discutir?",
+      "options": [
+        "Porque tenía miedo de que la señora lo denunciara.",
+        "Porque no tenía cambio para devolverle otra cantidad.",
+        "Porque sabía que su hijo se había equivocado.",
+        "Porque prefería proteger la confianza de sus clientes antes que ganar una discusión."
+      ],
+      "answer": 3,
+      "explanations": [
+        "No hay indicio de miedo.",
+        "No se habla de falta de cambio.",
+        "El narrador cree haber contado bien; el padre no lo corrige.",
+        "Correcto: la lección es que la reputación vale más que dos pesos."
+      ],
+      "solution": "La explicación aparece en su frase: «Dos pesos son poco; la reputación es mucho».",
+      "hint": "Relee lo que le dice a su hijo cuando la señora sale."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 21–22: «Me quedé callado, humillado y agradecido a la vez»",
+        "Líneas 17–18: «Yo estaba seguro de haber contado bien»",
+        "Líneas 20–21: «Dos pesos son poco; la reputación es mucho»",
+        "Línea 15: «Mi primer día me dio una caja de cambio y una lección»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Muestra la reacción del niño.",
+        "Muestra la convicción del niño, no la razón del padre.",
+        "Correcto: expresa directamente su razón.",
+        "Presenta la situación, no el motivo."
+      ],
+      "solution": "La respuesta anterior se sostiene en la explicación del propio padre.",
+      "hint": "Busca las palabras del padre.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "En el cuarto párrafo, las cuentas tachadas «con un garabato apresurado, como el de quien perdona sin decirlo» sugieren que el padre",
+      "options": [
+        "olvidaba cobrar por distracción.",
+        "perdía el control de las cuentas.",
+        "se enojaba con los deudores.",
+        "cancelaba deudas por generosidad, sin pedir reconocimiento."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto habla de perdón, no de distracción.",
+        "Anotaba con cuidado en su libreta.",
+        "No hay enojo en el texto.",
+        "Correcto: el garabato apresurado sugiere un perdón discreto."
+      ],
+      "solution": "La comparación explica el gesto del padre: perdonar sin decirlo.",
+      "hint": "Atiende a la comparación con «como»."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué idea central expresa la memoria?",
+      "options": [
+        "Es importante estudiar matemáticas desde niño.",
+        "Un oficio sencillo puede enseñar valores de honradez y generosidad que perduran.",
+        "Los clientes siempre tienen la razón.",
+        "Las papelerías están desapareciendo por la tecnología."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Se menciona, pero no es el eje.",
+        "Correcto: el mostrador y el padre transmiten trato, reputación y perdón.",
+        "Es parte de una lección, pero se matiza con otras ideas.",
+        "Es un dato del final, no la idea principal."
+      ],
+      "solution": "El texto avanza de las matemáticas al trato y al legado del padre.",
+      "hint": "Piensa en lo que el narrador valora al recordar."
+    }
+  ]
+}

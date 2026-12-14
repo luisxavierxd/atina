@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de multiplicar $4x^3 \\cdot 2x^2$?",
+  "options": [
+    "$8x^6$",
+    "$8x^5$",
+    "$6x^5$",
+    "$6x^6$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Multiplicó los exponentes en lugar de sumarlos.",
+    "Correcta: se multiplican los coeficientes ($8$) y se suman los exponentes ($3 + 2 = 5$).",
+    "Sumó los coeficientes en lugar de multiplicarlos.",
+    "Sumó los coeficientes y multiplicó los exponentes."
+  ],
+  "solution": "$4 \\cdot 2 = 8$ y $x^3 \\cdot x^2 = x^{3+2} = x^5$; resulta $8x^5$.",
+  "hint": "Con la misma base, los exponentes se suman al multiplicar.",
+  "check": {
+    "answer": "8*x^5",
+    "options": [
+      "8*x^6",
+      "8*x^5",
+      "6*x^5",
+      "6*x^6"
+    ]
+  }
+}

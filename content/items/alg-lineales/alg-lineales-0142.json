@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una llave llena un tanque en $10$ horas y un desagüe lo vacía en $15$ horas. Si ambos están abiertos con el tanque vacío, ¿en cuántas horas se llena?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$25$",
+    "$30$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Restó los tiempos: $15 - 10$.",
+    "Calculó el tiempo como si ambos llenaran.",
+    "Sumó los tiempos: $10 + 15$.",
+    "Correcta: $\\frac{1}{10} - \\frac{1}{15} = \\frac{1}{30}$ del tanque por hora."
+  ],
+  "solution": "Cada hora se llena $\\frac{1}{10} - \\frac{1}{15} = \\frac{1}{30}$ del tanque; se llena en $30$ horas.",
+  "hint": "Piensa en qué fracción del tanque cambia cada hora.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "5",
+      "6",
+      "25",
+      "30"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El largo de un rectángulo es $6$ cm mayor que su ancho y su perímetro es $52$ cm. ¿Cuánto mide el ancho?",
+  "options": [
+    "$10$",
+    "$13$",
+    "$\\frac{46}{3}$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $2w + 2(w+6) = 52$.",
+    "Dividió $52 \\div 4$ como si fuera un cuadrado.",
+    "Planteó $2w + (w+6) = 52$, tomando sólo un largo.",
+    "Es la medida del largo."
+  ],
+  "solution": "$2w + 2(w + 6) = 52 \\Rightarrow 4w + 12 = 52 \\Rightarrow w = 10$.",
+  "hint": "El perímetro cuenta dos largos y dos anchos.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "10",
+      "13",
+      "Rational(46,3)",
+      "16"
+    ]
+  }
+}

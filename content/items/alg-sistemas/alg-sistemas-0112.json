@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos cuadrillas de Zacatecas plantaron en total $25$ árboles. La primera plantó $7$ más que la segunda. ¿Cuántos árboles plantó la primera cuadrilla?",
+  "options": [
+    "$9$",
+    "$16$",
+    "$18$",
+    "$32$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es lo que plantó la segunda cuadrilla.",
+    "Es correcta: $x+y=25$ y $x-y=7$ dan $2x=32$, así que $x=16$.",
+    "Resulta de restar $25-7$, sin repartir la diferencia entre las dos cuadrillas.",
+    "Resulta de sumar $25+7$."
+  ],
+  "solution": "Sea $x$ lo de la primera y $y$ lo de la segunda: $x+y=25$ y $x-y=7$. Al sumar las ecuaciones, $2x=32$ y $x=16$. Comprobación: $y=9$ y $16-9=7$.",
+  "hint": "Suma las dos ecuaciones para eliminar $y$.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "9",
+      "16",
+      "18",
+      "32"
+    ]
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jwge-cc"
+    "batch": "2026-12-12-jwge-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados. 1. Un ejemplo es la fotosíntesis, mediante la cual las plantas producen su alimento. 2. En síntesis, sin estos procesos la vida tal como la conocemos no existiría. 3. Los procesos biológicos son secuencias de reacciones que mantienen vivo a un organismo. 4. Otro ejemplo es la respiración celular, que libera la energía de los nutrientes.",
   "options": [

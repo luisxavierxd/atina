@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿A qué expresión equivale $\\dfrac{2^{x+3}\\cdot4^{x-1}}{8^{x}}$?",
+  "options": [
+    "$2$",
+    "$2^{2-x}$",
+    "$8$",
+    "$2^{x}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $2^{x+3}\\cdot2^{2x-2}=2^{3x+1}$ y $8^x=2^{3x}$, así que queda $2^1=2$.",
+    "Incorrecta: escribe $4^{x-1}$ como $2^{x-1}$.",
+    "Incorrecta: ignora el $-1$ de $4^{x-1}$: $2^{3x+3}\\div2^{3x}$.",
+    "Incorrecta: pierde exponentes al cancelar."
+  ],
+  "solution": "1. $4^{x-1}=2^{2x-2}$ y $8^x=2^{3x}$.\n2. Numerador: $2^{x+3+2x-2}=2^{3x+1}$.\n3. Cociente: $2^{3x+1-3x}=2$.",
+  "hint": "Escribe todo con base 2.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "2^(2-x)",
+      "8",
+      "2^x"
+    ]
+  }
+}

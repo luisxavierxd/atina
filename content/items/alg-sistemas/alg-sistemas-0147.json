@@ -1,0 +1,27 @@
+{
+  "id": "alg-sistemas-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve el sistema $2x+y=11$ y $x+3y=12$. ¿Cuál es el valor de $y$?",
+  "answer": "13/5",
+  "accept": [
+    "2.6"
+  ],
+  "solution": "De la primera, $y=11-2x$. En la segunda: $x+33-6x=12$, así $-5x=-21$ y $x=\\frac{21}{5}$. Entonces $y=11-\\frac{42}{5}=\\frac{13}{5}=2.6$.",
+  "hint": "Despeja $y$ en la primera ecuación y sustituye.",
+  "check": {
+    "answer": "Rational(13,5)"
+  }
+}

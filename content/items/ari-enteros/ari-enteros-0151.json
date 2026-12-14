@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos enteros del $1$ al $50$ no son divisibles entre $2$ ni entre $3$? Escribe la cantidad.",
+  "answer": "17",
+  "accept": [],
+  "solution": "1. Múltiplos de $2$: $25$; de $3$: $16$; de $6$: $8$.\n2. Divisibles entre $2$ o $3$: $25+16-8=33$.\n3. Los demás: $50-33=17$.",
+  "hint": "Cuenta los que sí son divisibles y réstalos del total.",
+  "check": {
+    "answer": "17"
+  }
+}

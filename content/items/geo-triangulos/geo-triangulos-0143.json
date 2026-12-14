@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el triángulo $ABC$, $\\angle A=50^\\circ$ y $\\angle B=60^\\circ$. Desde $C$ se trazan la altura $CH$ y la bisectriz $CD$, con $H$ y $D$ sobre el lado $AB$. ¿Cuánto mide $\\angle HCD$?",
+  "options": [
+    "$5^\\circ$",
+    "$10^\\circ$",
+    "$30^\\circ$",
+    "$35^\\circ$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "$\\angle ACH=40^\\circ$, $\\angle ACD=35^\\circ$, y $\\angle HCD=40^\\circ-35^\\circ=5^\\circ$.",
+    "Usó la diferencia $60^\\circ-50^\\circ$ sin dividirla entre $2$.",
+    "Restó $\\angle ACH$ de $\\angle C$ ($70^\\circ-40^\\circ$) sin usar la bisectriz.",
+    "Es $\\angle ACD$ (la mitad de $C$), no $\\angle HCD$."
+  ],
+  "solution": "$\\angle C=70^\\circ$, así que la bisectriz da $\\angle ACD=35^\\circ$.\n\nEn el triángulo rectángulo $AHC$: $\\angle ACH=90^\\circ-50^\\circ=40^\\circ$.\n\n$\\angle HCD=40^\\circ-35^\\circ=5^\\circ$.",
+  "hint": "Halla $\\angle ACH$ y $\\angle ACD$ por separado y réstalos.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "10",
+      "30",
+      "35"
+    ]
+  }
+}

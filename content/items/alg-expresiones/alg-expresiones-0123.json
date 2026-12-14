@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar $(3x - 4)^2$?",
+  "options": [
+    "$9x^2 - 16$",
+    "$9x^2 - 12x + 16$",
+    "$9x^2 - 24x + 16$",
+    "$9x^2 + 24x + 16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Olvidó el término del doble producto.",
+    "Calculó el doble producto como $3x \\cdot 4$, sin duplicarlo.",
+    "Correcta: $(3x)^2 - 2(3x)(4) + 4^2$.",
+    "Cambió el signo del término central."
+  ],
+  "solution": "$(3x-4)^2 = 9x^2 - 2\\cdot 3x \\cdot 4 + 16 = 9x^2 - 24x + 16$.",
+  "hint": "El término central es el doble producto de $3x$ y $4$, con el signo de la resta.",
+  "check": {
+    "answer": "9*x^2-24*x+16",
+    "options": [
+      "9*x^2-16",
+      "9*x^2-12*x+16",
+      "9*x^2-24*x+16",
+      "9*x^2+24*x+16"
+    ]
+  }
+}

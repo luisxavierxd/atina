@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.68,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El precio sin IVA de un ventilador es de $600$ pesos. Si el IVA es del $16\\%$, ¿cuánto se paga en total, en pesos?",
+  "options": [
+    "$96$",
+    "$616$",
+    "$696$",
+    "$6960$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Solo se calculó el IVA, no el total.",
+    "Incorrecta. Se sumó $16$ pesos en lugar del $16\\%$.",
+    "Correcta. IVA: $96$; total: $696$.",
+    "Incorrecta. Se desplazó mal el punto decimal."
+  ],
+  "solution": "IVA: $600\\times 0.16=96$.\n\nTotal: $600+96=696$ pesos.",
+  "hint": "Calcula el 16 % del precio y súmalo al precio.",
+  "check": {
+    "answer": "696",
+    "options": [
+      "96",
+      "616",
+      "696",
+      "6960"
+    ]
+  }
+}

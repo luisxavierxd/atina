@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $a$ y $b$ son las soluciones de $x^2-4x+1=0$, ¿cuánto vale $a^3+b^3$?",
+  "options": [
+    "$40$",
+    "$52$",
+    "$61$",
+    "$64$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de $64-24$, usando $6ab(a+b)$ en lugar de $3ab(a+b)$ en el desarrollo.",
+    "Es correcta: $a^3+b^3=(a+b)^3-3ab(a+b)=64-12$.",
+    "Resta solo $3$ a $(a+b)^3=64$.",
+    "Es $(a+b)^3$."
+  ],
+  "solution": "Se tiene $a+b=4$ y $ab=1$. Entonces $a^3+b^3=(a+b)^3-3ab(a+b)=64-3(1)(4)=52$.",
+  "hint": "Usa $a^3+b^3=(a+b)^3-3ab(a+b)$.",
+  "check": {
+    "answer": "52",
+    "options": [
+      "40",
+      "52",
+      "61",
+      "64"
+    ]
+  }
+}

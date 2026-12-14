@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la factorización por factor común de $12x + 20$?",
+  "options": [
+    "$4(3x + 20)$",
+    "$4(3x - 5)$",
+    "$4(3x + 4)$",
+    "$4(3x + 5)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Dividió $12x$ entre $4$ pero dejó el $20$ sin dividir.",
+    "Cambió el signo del segundo término.",
+    "Dividió $20$ entre $5$ en lugar de entre $4$.",
+    "Correcta: $4$ es el mayor factor común de $12$ y $20$, y $12x \\div 4 = 3x$, $20 \\div 4 = 5$."
+  ],
+  "solution": "El mayor divisor común de $12$ y $20$ es $4$: $12x + 20 = 4(3x + 5)$.",
+  "hint": "Busca el mayor número que divide a $12$ y a $20$.",
+  "check": {
+    "answer": "4*(3*x+5)",
+    "options": [
+      "4*(3*x+20)",
+      "4*(3*x-5)",
+      "4*(3*x+4)",
+      "4*(3*x+5)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una rampa de $10\\text{ m}$ de longitud llega a una plataforma que está a $6\\text{ m}$ de altura. ¿A qué distancia horizontal de la plataforma comienza la rampa?",
+  "options": [
+    "$8\\text{ m}$",
+    "$16\\text{ m}$",
+    "$64\\text{ m}$",
+    "$100\\text{ m}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "$\\sqrt{10^2-6^2}=\\sqrt{64}=8$.",
+    "Sumó $10+6$ en lugar de aplicar Pitágoras.",
+    "Calculó $10^2-6^2$ pero no sacó la raíz cuadrada.",
+    "Elevó la longitud de la rampa al cuadrado y no restó nada."
+  ],
+  "solution": "La rampa es la hipotenusa; la altura es un cateto.\n\n$x=\\sqrt{10^2-6^2}=\\sqrt{100-36}=\\sqrt{64}=8\\text{ m}$.",
+  "hint": "La rampa es la hipotenusa: despeja el cateto que falta.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "16",
+      "64",
+      "100"
+    ]
+  }
+}

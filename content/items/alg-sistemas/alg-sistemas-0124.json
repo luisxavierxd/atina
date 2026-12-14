@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dado el sistema $5x-2y=5$ y $3x+y=14$, ¿cuál es el valor de $y$?",
+  "options": [
+    "$-5$",
+    "$3$",
+    "$5$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Cambia el signo del resultado al eliminar $x$.",
+    "Es el valor de $x$.",
+    "Es correcta: $x=3$ y $y=14-9=5$.",
+    "Es la suma $x+y$."
+  ],
+  "solution": "Multiplica la segunda ecuación por $2$: $6x+2y=28$. Al sumarla con $5x-2y=5$ queda $11x=33$, así que $x=3$. Entonces $y=14-3(3)=5$.",
+  "hint": "Multiplica la segunda ecuación por $2$ para eliminar $y$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-5",
+      "3",
+      "5",
+      "8"
+    ]
+  }
+}

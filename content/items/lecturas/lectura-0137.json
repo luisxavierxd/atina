@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0137",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 1.18,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0137",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "En el primer párrafo, ¿qué sentido tiene «cómoda» (línea 3) en «Es una idea cómoda»?",
+      "options": [
+        "Fácil de aceptar sin examinarla con cuidado.",
+        "Agradable al tacto.",
+        "Muy espaciosa.",
+        "Imposible de discutir."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Convierte la historia en una escalera que siempre sube y por eso se acepta sin reflexionar.",
+        "Es un sentido físico que no aplica a una idea.",
+        "No se refiere al tamaño.",
+        "Al contrario, el autor la discute."
+      ],
+      "solution": "La siguiente frase dice que la idea resulta dudosa al examinarla.",
+      "hint": "Piensa en por qué una idea simple resulta atractiva."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué se infiere de que la figura sagrada aparezca más grande que sus devotos aunque esté a su lado?",
+      "options": [
+        "Que el pintor no sabía medir.",
+        "Que en esas pinturas el tamaño comunicaba importancia, no distancia.",
+        "Que los devotos estaban más lejos de lo que parece.",
+        "Que la figura sagrada estaba más cerca del espectador."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto atribuye un propósito distinto, no ignorancia.",
+        "El texto dice que los tamaños obedecían a la importancia.",
+        "Si estuviera a su lado, no habría diferencia de distancia.",
+        "La razón es simbólica, no de cercanía."
+      ],
+      "solution": "Relaciona el tamaño con el propósito de la pintura.",
+      "hint": "Relee el segundo párrafo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 20–21: «El procedimiento exige medir y calcular, y por eso atrajo tanto a arquitectos y matemáticos como a pintores.»",
+        "Líneas 24–26: «Quien mira un cuadro desde un lugar distinto del previsto ve las figuras deformadas»",
+        "Líneas 8–9: «Los tamaños obedecían a la importancia: la figura sagrada aparecía más grande que sus devotos»",
+        "Línea 18: «Las líneas paralelas que se alejan convergen en un punto de fuga»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Habla del procedimiento de la perspectiva.",
+        "Describe la distorsión de la perspectiva.",
+        "Señala que el tamaño dependía de la importancia.",
+        "Describe una regla de la perspectiva lineal."
+      ],
+      "solution": "Busca la oración que vincula tamaño e importancia.",
+      "hint": "Ubica el pasaje sobre las pinturas medievales.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué sugiere la comparación con el plano del metro?",
+      "options": [
+        "Que las pinturas medievales son tan precisas como un plano.",
+        "Que los planos de metro deben respetar la perspectiva.",
+        "Que los mapas son más importantes que las pinturas.",
+        "Que cada representación debe juzgarse según su propósito, no según un criterio que nunca se propuso."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no sostiene que sean precisas.",
+        "No se habla de perspectiva en planos.",
+        "No se jerarquiza entre mapas y pinturas.",
+        "El plano no respeta distancias porque no es su propósito, igual que la pintura medieval con la perspectiva."
+      ],
+      "solution": "La frase final dice que se reprocha lo que la obra nunca se propuso.",
+      "hint": "Piensa en la función del plano del metro."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál es la idea central del texto?",
+      "options": [
+        "La perspectiva es la única forma correcta de representar el mundo.",
+        "Los pintores medievales desconocían la geometría.",
+        "La perspectiva lineal no corrige un defecto del arte anterior, sino que es una convención útil para ciertos fines.",
+        "La perspectiva fue rechazada por todos los artistas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto sostiene lo contrario.",
+        "Dice que su sistema era coherente, no que ignoraran la geometría.",
+        "Resume el argumento: antes no era un fallo, y la perspectiva es una convención.",
+        "Dice que algunos artistas la rompieron, no todos."
+      ],
+      "solution": "La conclusión se enuncia en el último párrafo.",
+      "hint": "Piensa en lo que el texto rechaza al principio."
+    }
+  ]
+}

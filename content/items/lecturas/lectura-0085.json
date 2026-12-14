@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0085",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1.05,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0085",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "En el segundo párrafo, ¿qué significa «contundente» (línea 10)?",
+      "options": [
+        "Silencioso y suave",
+        "Fuerte y difícil de ignorar",
+        "Lento y repetitivo",
+        "Lleno de alegría"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice el ruido descrito.",
+        "Correcta: el ruido era tan fuerte que el señor se detuvo a mirar.",
+        "El ritmo no define la palabra.",
+        "No se trata de un ruido alegre."
+      ],
+      "solution": "El señor deja de barrer porque el ruido resulta imposible de no notar.",
+      "hint": "Pregúntate qué provocó el ruido en el señor."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En el primer párrafo, ¿qué expresa la frase «parecía que remaba»?",
+      "options": [
+        "Que el niño caminaba por un lago.",
+        "Que movía los pies grandes como si fueran remos, con torpeza.",
+        "Que el niño quería practicar un deporte acuático.",
+        "Que los zapatos eran de goma."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay lago; es una comparación.",
+        "Correcta: la metáfora subraya el tamaño de los zapatos y su torpeza.",
+        "El niño no menciona deportes acuáticos.",
+        "El material no se menciona."
+      ],
+      "solution": "La comparación con remar muestra lo grandes que le quedaban.",
+      "hint": "Imagina el movimiento de unos pies enormes."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "Cuando el narrador dice «Yo soy delantero, no porque sea bueno, sino porque nadie quiere que juegue de portero y menos de defensa», da a entender que",
+      "options": [
+        "es el mejor jugador del grupo.",
+        "no tiene mucha habilidad y por eso lo ponen donde estorba menos.",
+        "prefiere ser portero, pero lo rechazan por ser muy alto.",
+        "juega solo cuando el maestro Beltrán lo permite."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Dice expresamente que no es bueno.",
+        "Correcta: lo ubican en delantero por descarte.",
+        "No habla de su estatura ni de preferir portería.",
+        "El maestro actúa como árbitro, no decide su posición."
+      ],
+      "solution": "Reconoce con humor que no es bueno y que los demás no lo quieren atrás.",
+      "hint": "Lee la razón que da para jugar de delantero."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 15–16: «no porque sea bueno, sino porque nadie quiere que juegue de portero y menos de defensa»",
+        "Línea 19: «La pelota se quedó donde estaba»",
+        "Líneas 4–5: «Mi hermana Karla me dijo que si me tropezaba con ellos iba a llegar a la dirección»",
+        "Líneas 31–32: «Se rió tanto que se le cayó la cuchara»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: es la explicación del propio narrador.",
+        "Muestra el fallo del tiro, no su posición.",
+        "Es una burla de la hermana sobre los zapatos.",
+        "Habla de la reacción de la madre."
+      ],
+      "solution": "El narrador mismo confiesa que no es bueno.",
+      "hint": "Busca su declaración sobre la posición.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "Al final, la madre ata las agujetas y repite «Para que duren». ¿Qué sugiere esa repetición?",
+      "options": [
+        "Que se arrepintió de haber comprado zapatos tan grandes.",
+        "Que sigue pensando con practicidad y no cambia su criterio, con humor.",
+        "Que quiere castigar al niño por su accidente.",
+        "Que le pidió al maestro un nuevo árbitro."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Se ríe y no se arrepiente.",
+        "Correcta: soluciona el problema sin abandonar su idea inicial.",
+        "No hay castigo.",
+        "Dato ajeno al texto."
+      ],
+      "solution": "Repite su razón del inicio y arregla el problema con agujetas más largas.",
+      "hint": "Compara la frase con el primer párrafo."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Cuál es la idea principal del cuento?",
+      "options": [
+        "Los zapatos nuevos siempre son incómodos.",
+        "Un percance cómico por unos zapatos grandes termina en un apodo que el niño disfruta.",
+        "El maestro Beltrán prohíbe jugar fútbol.",
+        "Karla es una hermana poco amable."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Generalización exagerada.",
+        "Correcta: resume el hecho y su desenlace.",
+        "El maestro solo arbitra.",
+        "Es un detalle menor."
+      ],
+      "solution": "El zapato vuela, se discute, el niño recibe un apodo y le agrada.",
+      "hint": "Resume el inicio, el problema y el final."
+    }
+  ]
+}

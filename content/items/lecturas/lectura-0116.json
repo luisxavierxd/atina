@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0116",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.27,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0116",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los archivos digitales son frágiles y exigen un cuidado constante para conservarse a largo plazo.",
+        "El papel es siempre un mejor soporte que cualquier medio digital.",
+        "Las fotografías digitales son de peor calidad que las impresas.",
+        "Los discos duros ya no se fabrican porque se descomponen."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Todo el texto explica los riesgos de lo digital y qué hacer para conservarlo.",
+        "El texto aclara que el papel no es superior, sino independiente de las máquinas.",
+        "No se habla de calidad de imagen.",
+        "No se afirma que dejaron de fabricarse."
+      ],
+      "solution": "El texto plantea una paradoja y desarrolla riesgos y medidas.",
+      "hint": "Piensa en la paradoja del primer párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "En el primer párrafo, ¿qué significa «inédita» (línea 5)?",
+      "options": [
+        "muy antigua",
+        "poco confiable",
+        "costosa de mantener",
+        "nunca antes vista"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es lo contrario: se trata de algo nuevo.",
+        "No se habla de falta de confianza.",
+        "No se trata de costos.",
+        "Se refiere a una fragilidad que ninguna otra época había tenido."
+      ],
+      "solution": "El contexto contrasta la era digital con épocas anteriores.",
+      "hint": "Observa la comparación con «cualquier época anterior»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué se infiere de que las instituciones conviertan los formatos antiguos a «otros abiertos»?",
+      "options": [
+        "Que los formatos antiguos eran de mala calidad.",
+        "Que los archivos abiertos no se pueden copiar.",
+        "Que buscan que siempre exista alguien capaz de crear programas que lean esos archivos.",
+        "Que el formato sólo importa para las fotografías."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No se juzga la calidad, sino la posibilidad de lectura.",
+        "El texto propone justamente copiarlos.",
+        "Si las reglas del formato están publicadas, cualquier programador futuro puede construir un programa que lo interprete.",
+        "El formato importa para cualquier archivo."
+      ],
+      "solution": "Los formatos abiertos tienen reglas públicas.",
+      "hint": "Relaciona «reglas publicadas» con el riesgo del formato."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 9–10: «los discos, las memorias y las cintas se degradan, y a los diez o quince años pueden fallar sin aviso»",
+        "Líneas 19–20: «convierten los formatos antiguos a otros abiertos, cuyas reglas están publicadas»",
+        "Líneas 11–13: «Un archivo es una secuencia de ceros y unos que sólo significa algo si existe un programa capaz de interpretarla»",
+        "Líneas 30–31: «Confiar en una sola copia, o en un solo proveedor, es apostar a que nada fallará durante décadas.»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla del riesgo del soporte, no de la conversión.",
+        "Reúne la medida (convertir a formatos abiertos) con el rasgo que la hace útil: las reglas publicadas.",
+        "Explica el riesgo del formato, pero no la medida de las instituciones.",
+        "Se refiere a los usuarios comunes."
+      ],
+      "solution": "La evidencia debe incluir la medida y su razón.",
+      "hint": "Busca la oración con «formatos abiertos».",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Con cuál de estas afirmaciones estaría de acuerdo el autor?",
+      "options": [
+        "Lo digital es efímero por su propia naturaleza.",
+        "Basta con guardar una copia en la nube para conservar para siempre.",
+        "Un archivo digital puede durar mucho si alguien lo cuida de manera continua.",
+        "Los archivistas desaconsejan por completo el uso del papel."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El autor dice justamente que no lo es por naturaleza.",
+        "Advierte que confiar en un solo proveedor es riesgoso.",
+        "La última oración afirma que lo digital es efímero sólo cuando se le abandona.",
+        "Algunos archivistas recomiendan un respaldo en papel."
+      ],
+      "solution": "Se apoya en la frase final.",
+      "hint": "Relee la última oración."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué función tiene el segundo párrafo en el texto?",
+      "options": [
+        "Contar una anécdota personal sobre un disco dañado.",
+        "Proponer una regla para guardar copias.",
+        "Comparar el costo de guardar archivos en distintos soportes.",
+        "Distinguir tres tipos de riesgo que suelen confundirse."
+      ],
+      "answer": 3,
+      "explanations": [
+        "No hay anécdota personal.",
+        "La regla aparece en el cuarto párrafo.",
+        "No se habla de costos.",
+        "Comienza anunciando tres riesgos distintos y los desarrolla uno por uno."
+      ],
+      "solution": "Se organiza como una enumeración de tres riesgos.",
+      "hint": "Fíjate en la primera oración del párrafo."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.35,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una función de títeres en Tlaxcala se vendieron $40$ boletos. Cada boleto de adulto costó $30$ pesos y cada boleto de niño $20$ pesos. Se recaudaron $1050$ pesos. ¿Cuántos boletos de niño se vendieron?",
+  "options": [
+    "$15$",
+    "$20$",
+    "$21$",
+    "$25$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $a+n=40$ y $30a+20n=1050$ dan $n=15$.",
+    "Supone que se vendió la misma cantidad de ambos tipos ($40\\div 2$).",
+    "Resulta de $1050\\div 50$, usando la suma de los precios.",
+    "Es la cantidad de boletos de adulto."
+  ],
+  "solution": "Sean $a$ adultos y $n$ niños: $a+n=40$ y $30a+20n=1050$. Con $a=40-n$: $1200-30n+20n=1050$, así que $-10n=-150$ y $n=15$. Hubo $25$ adultos: $30(25)+20(15)=1050$.",
+  "hint": "Expresa los boletos de adulto como $40-n$.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "15",
+      "20",
+      "21",
+      "25"
+    ]
+  }
+}

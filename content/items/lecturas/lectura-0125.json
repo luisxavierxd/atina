@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0125",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0125",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los adolescentes deberían dormir al menos ocho horas todas las noches.",
+        "Los talleres vespertinos son más importantes que las clases de la mañana.",
+        "Retrasar la entrada mejoró el sueño y la puntualidad, pero trajo costos que exigen ajustes.",
+        "El horario tardío demostró mejorar las calificaciones en todas las secundarias."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un dato del texto, no su idea principal.",
+        "Nada en el texto compara la importancia de talleres y clases.",
+        "Correcta: resume beneficios, costos y la propuesta de ajustes.",
+        "El texto advierte que se trata de una sola escuela y no generaliza."
+      ],
+      "solution": "El texto presenta mejoras (sueño, retardos), costos (talleres, familias) y ajustes propuestos.",
+      "hint": "Piensa qué resume beneficios y costos a la vez."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "Según el resumen de resultados, ¿qué indicador disminuyó más en términos relativos?",
+      "options": [
+        "La reprobación en matemáticas",
+        "Los retardos por grupo",
+        "Los alumnos en talleres vespertinos",
+        "Los alumnos que duermen ocho horas o más"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Bajó de 22 % a 17 %, cerca de una cuarta parte.",
+        "Correcta: pasó de 24 a 9, una baja de más de la mitad.",
+        "Bajó de 64 % a 49 %, cerca de una cuarta parte.",
+        "Ese indicador aumentó, no disminuyó."
+      ],
+      "solution": "Los retardos cayeron de 24 a 9, aproximadamente 62 %, mayor que las demás bajas.",
+      "hint": "Compara cada cifra con su valor anterior, no sólo la resta."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Cuántos puntos porcentuales disminuyó la inscripción en los talleres vespertinos?",
+      "options": [
+        "5",
+        "41",
+        "15",
+        "49"
+      ],
+      "answer": 2,
+      "explanations": [
+        "No corresponde a la diferencia entre 64 y 49.",
+        "41 % es el porcentaje de familias con jornadas complicadas.",
+        "Correcta: 64 − 49 = 15.",
+        "49 % es el valor después del cambio."
+      ],
+      "solution": "La inscripción pasó de 64 % a 49 %: 15 puntos.",
+      "hint": "Resta los dos porcentajes de los talleres."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Por qué probablemente disminuyó la inscripción en los talleres vespertinos?",
+      "options": [
+        "Los alumnos perdieron interés en las actividades extra.",
+        "Los maestros dejaron de ofrecer talleres.",
+        "Las familias prohibieron las actividades de la tarde.",
+        "Terminar cerca de las siete chocaba con el transporte de regreso de varios alumnos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no menciona pérdida de interés.",
+        "No se dice que se hayan cancelado.",
+        "El texto no habla de prohibiciones.",
+        "Correcta: el último camión salía hacia las comunidades cuando terminaban los talleres."
+      ],
+      "solution": "El texto vincula el fin de los talleres con el último camión a las comunidades.",
+      "hint": "Busca qué pasaba cuando terminaban los talleres."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 17–19: «Los talleres de la tarde terminaban ahora casi a las siete, cuando varios alumnos debían tomar el último camión que sale hacia las comunidades vecinas»",
+        "Líneas 20–22: «41 % de las familias encuestadas dijo que el nuevo horario complicaba sus jornadas de trabajo»",
+        "Línea 14: «los alumnos preguntaban más y se distraían menos»",
+        "Líneas 3–5: «La dirección quería averiguar si una hora de entrada más tardía ayudaba a los alumnos de primer y segundo grado»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: conecta el nuevo horario con el transporte.",
+        "Habla de las familias, no de los talleres.",
+        "Describe la primera hora de clase.",
+        "Explica el propósito del experimento."
+      ],
+      "solution": "La frase sobre el último camión explica la baja de inscripciones.",
+      "hint": "Ubica la oración que habla de los talleres y del camión.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué limitación reconoce el texto sobre sus propias cifras?",
+      "options": [
+        "Que las encuestas a las familias no fueron contestadas.",
+        "Que los datos de retardos no se registraron bien.",
+        "Que provienen de una escuela y un año, y la mejora en calificaciones podría deberse a la experiencia.",
+        "Que los maestros no apoyaron el cambio de horario."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto no dice eso.",
+        "No se cuestiona el registro de retardos.",
+        "Correcta: así lo señala el párrafo que aclara qué no demuestran las cifras.",
+        "Una maestra incluso aprobó el cambio."
+      ],
+      "solution": "El párrafo de aclaración habla de una sola escuela, un solo año y el efecto de la experiencia.",
+      "hint": "Busca el párrafo que empieza con «Conviene aclarar»."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0106",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1.08,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0106",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "El arcoíris es un puente de luz que se forma siempre en el mismo lugar del cielo.",
+        "El arcoíris es un efecto de la luz que depende de la posición del observador, no un objeto fijo.",
+        "Solo en un avión se puede ver el arcoíris completo y cerca.",
+        "El arcoíris aparece únicamente cuando el Sol está frente al observador."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice el texto: no está en un lugar fijo.",
+        "Resume la explicación: depende de la luz, las gotas y el observador.",
+        "Es un detalle secundario, no la idea central.",
+        "Falso: el observador debe estar de espaldas al Sol."
+      ],
+      "solution": "El primer párrafo dice que no es un objeto ni está en un lugar fijo, y el resto lo explica.",
+      "hint": "Lee la frase que corrige la creencia común."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En el segundo párrafo, ¿qué significa «suspendidas» (línea 6)?",
+      "options": [
+        "cayendo",
+        "hirviendo",
+        "flotando",
+        "congeladas"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Si cayeran, serían lluvia, no gotas en el aire.",
+        "El texto no habla de temperatura alta.",
+        "Las gotas permanecen sostenidas en el aire.",
+        "El texto no habla de hielo."
+      ],
+      "solution": "Las gotas están «en el aire», es decir, sostenidas ahí.",
+      "hint": "Piensa en dónde están las gotas para formar el arco."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "Si una persona se desplaza varios pasos hacia un lado mientras mira un arcoíris, ¿qué es más probable que ocurra?",
+      "options": [
+        "Que el arco que ve esté formado, en parte, por otras gotas.",
+        "Que el arcoíris desaparezca para siempre.",
+        "Que el arcoíris se vuelva de un solo color.",
+        "Que el rojo pase a la parte interior del arco."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Cada posición del observador recibe luz de gotas distintas.",
+        "Nada indica que desaparezca por moverse.",
+        "Los colores siguen separándose en cada gota.",
+        "El orden de colores no depende del movimiento."
+      ],
+      "solution": "Al moverse, las gotas que envían luz a sus ojos cambian.",
+      "hint": "Recuerda por qué nunca se llega al final del arcoíris."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 14–15: «Cada gota manda hacia tu ojo solo un color, el que sale con el ángulo adecuado.»",
+        "Líneas 33–35: «Desde un avión, en cambio, es posible ver un arcoíris completo en forma de círculo, ya que no hay suelo que lo corte»",
+        "Líneas 6–7: «Para que aparezca se necesitan tres cosas: gotas de agua suspendidas en el aire, luz del Sol y un observador»",
+        "Líneas 32–33: «Si avanzas hacia él, el arco se mueve contigo, porque las gotas que lo forman para tus ojos cambian.»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Explica el color de cada gota, no el efecto del movimiento.",
+        "Habla del arcoíris circular, no del desplazamiento.",
+        "Enumera condiciones, no el efecto de moverse.",
+        "Relaciona el movimiento del observador con el cambio de gotas."
+      ],
+      "solution": "El fragmento correcto vincula el avance del observador con el cambio de las gotas.",
+      "hint": "Busca dónde se habla de moverse hacia el arcoíris.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué función cumple el ejemplo del avión en el cuarto párrafo?",
+      "options": [
+        "Mostrar que la forma del arcoíris depende de dónde se mira.",
+        "Demostrar que los aviones pueden producir arcoíris.",
+        "Explicar por qué el violeta queda en la parte interior.",
+        "Indicar que el arcoíris solo se ve desde arriba."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Desde un avión se ve el círculo completo: la forma depende del observador.",
+        "El avión no produce el arcoíris; solo permite verlo completo.",
+        "Esa explicación aparece en el segundo párrafo.",
+        "Es falso: se ve también desde el suelo."
+      ],
+      "solution": "El ejemplo refuerza la idea de que el arcoíris depende de la posición del observador.",
+      "hint": "Pregúntate qué idea del texto apoya el ejemplo."
+    }
+  ]
+}

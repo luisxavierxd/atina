@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 2.14,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Después de un descuento del $40\\%$, unos zapatos se venden en $900$ pesos. ¿Cuál era su precio original, en pesos?",
+  "options": [
+    "$540$",
+    "$940$",
+    "$1260$",
+    "$1500$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se aplicó otro descuento al precio actual.",
+    "Incorrecta. Se sumó el porcentaje como si fueran pesos.",
+    "Incorrecta. Se aumentó el precio actual en el porcentaje, pero el descuento se aplicó sobre el precio original.",
+    "Correcta. $900\\div \\frac{3}{5}=1500$."
+  ],
+  "solution": "Si hay un descuento del $40\\%$, se paga el $60\\%$ del precio original.\n\n$60\\%$ del original es $900$, por lo tanto el original es $900\\div \\frac{3}{5}=1500$ pesos.",
+  "hint": "El precio con descuento es un porcentaje del original, no el original más algo.",
+  "check": {
+    "answer": "1500",
+    "options": [
+      "540",
+      "940",
+      "1260",
+      "1500"
+    ]
+  }
+}

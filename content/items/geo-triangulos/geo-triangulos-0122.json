@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una pantalla de proyección rectangular mide $9\\text{ dm}$ de ancho y $12\\text{ dm}$ de alto. ¿Cuánto mide su diagonal?",
+  "options": [
+    "$15\\text{ dm}$",
+    "$21\\text{ dm}$",
+    "$108\\text{ dm}$",
+    "$225\\text{ dm}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "$\\sqrt{9^2+12^2}=\\sqrt{225}=15$.",
+    "Sumó los lados ($9+12$) en lugar de aplicar Pitágoras.",
+    "Multiplicó los lados ($9\\times12$), que es el área.",
+    "Calculó $9^2+12^2$ pero olvidó sacar la raíz cuadrada."
+  ],
+  "solution": "La diagonal es la hipotenusa de un triángulo rectángulo con catetos $9$ y $12$.\n\n$d=\\sqrt{9^2+12^2}=\\sqrt{81+144}=\\sqrt{225}=15\\text{ dm}$.",
+  "hint": "Usa el teorema de Pitágoras con los dos lados como catetos.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "15",
+      "21",
+      "108",
+      "225"
+    ]
+  }
+}

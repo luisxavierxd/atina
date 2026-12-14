@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un rectángulo tiene perímetro de $34$ cm y su diagonal mide $13$ cm. ¿Cuál es su área?",
+  "options": [
+    "$30$",
+    "$60$",
+    "$120$",
+    "$289$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la mitad del área.",
+    "Es correcta: $(l+w)^2=l^2+w^2+2lw$ da $2lw=120$ y $lw=60$.",
+    "Es $2lw$, que aún falta dividir entre $2$.",
+    "Es $(l+w)^2$."
+  ],
+  "solution": "Se tiene $l+w=17$ y $l^2+w^2=169$. Entonces $289=169+2lw$, así que $2lw=120$ y $lw=60$. (Los lados son $12$ y $5$.)",
+  "hint": "Eleva al cuadrado $l+w$.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "30",
+      "60",
+      "120",
+      "289"
+    ]
+  }
+}

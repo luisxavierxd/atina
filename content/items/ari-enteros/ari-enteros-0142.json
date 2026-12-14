@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un número entero $n$ deja residuo $4$ al dividirse entre $9$. ¿Qué residuo deja $5n+2$ al dividirse entre $9$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$6$",
+    "$22$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: calcula $5\\cdot4=20$ (residuo $2$) y olvida sumar $2$.",
+    "Correcta: $n=9k+4$, entonces $5n+2=45k+22$ y $22$ deja residuo $4$.",
+    "Incorrecta: suma $2$ al residuo $4$ sin multiplicar por $5$.",
+    "Incorrecta: no reduce el valor $22$ módulo $9$."
+  ],
+  "solution": "1. Escribimos $n=9k+4$.\n2. $5n+2=45k+22$.\n3. $22=2\\cdot9+4$, el residuo es $4$.",
+  "hint": "Escribe n como 9k+4 y sustituye.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "22"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la factorización de $x^2 - 49$?",
+  "options": [
+    "$(x - 7)(x + 7)$",
+    "$(x - 7)^2$",
+    "$(x + 7)^2$",
+    "$(x - 49)(x + 1)$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: diferencia de cuadrados, $x^2 - 7^2$.",
+    "Es un trinomio cuadrado perfecto, lo cual daría $x^2 - 14x + 49$.",
+    "Daría $x^2 + 14x + 49$.",
+    "Dio $x^2 - 48x - 49$; no usó la raíz de $49$."
+  ],
+  "solution": "$x^2 - 49 = x^2 - 7^2 = (x - 7)(x + 7)$.",
+  "hint": "Reconoce una resta de dos cuadrados perfectos.",
+  "check": {
+    "answer": "(x-7)*(x+7)",
+    "options": [
+      "(x-7)*(x+7)",
+      "(x-7)^2",
+      "(x+7)^2",
+      "(x-49)*(x+1)"
+    ]
+  }
+}

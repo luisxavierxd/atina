@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0138",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-argumento",
+      "w": 1
+    }
+  ],
+  "b": 1.26,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0138",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Por qué el texto sostiene que la teoría de los miasmas «no era» un disparate?",
+      "options": [
+        "Porque ordenaba bien las observaciones de la época y permitía predicciones que se cumplían.",
+        "Porque explicaba correctamente la causa de las fiebres.",
+        "Porque los médicos antiguos conocían los microorganismos.",
+        "Porque nunca fue refutada por ningún caso."
+      ],
+      "answer": 0,
+      "explanations": [
+        "El segundo y el tercer párrafo muestran que relacionaba hechos reales y hacía predicciones útiles.",
+        "El texto aclara que la causa real eran microorganismos.",
+        "El texto dice que los médicos sostenían los miasmas, no los microbios.",
+        "El texto habla de casos que la teoría no explicaba."
+      ],
+      "solution": "Fíjate en las razones del segundo párrafo.",
+      "hint": "Busca qué hacía bien la teoría."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué se infiere de que los defensores de los miasmas tomaran como prueba la caída de las fiebres en Puerto Liso?",
+      "options": [
+        "Que habían comprobado cuál era la verdadera causa de las fiebres.",
+        "Que interpretaron el resultado según su teoría sin considerar otras explicaciones posibles.",
+        "Que se negaron a drenar el pantano.",
+        "Que sabían que el agua potable estaba contaminada."
+      ],
+      "answer": 1,
+      "explanations": [
+        "La causa real era distinta.",
+        "El texto explica que la causa real fue otra, lo cual revela que no examinaron alternativas.",
+        "Fueron ellos quienes defendieron la medida.",
+        "No se dice que lo supieran."
+      ],
+      "solution": "Contrasta lo que pensaron con lo que ocurrió realmente.",
+      "hint": "Relaciona la «prueba» con la frase «En realidad»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 7–8: «Las fiebres abundaban junto a los pantanos y en los barrios hacinados»",
+        "Líneas 4–5: «Hoy sabemos que la causa son microorganismos, y la teoría parece un disparate.»",
+        "Líneas 22–24: «En realidad, el drenaje había eliminado el agua estancada donde se criaban los mosquitos portadores del mal»",
+        "Líneas 32–33: «El progreso no consistió en acumular más ejemplos favorables, sino en prestar atención a las excepciones.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Describe lo que se observaba antes de la medida.",
+        "Es una afirmación general, no sobre su interpretación en Puerto Liso.",
+        "Señala que la causa real fue otra distinta de la que pensaron.",
+        "Es una conclusión general sobre el progreso."
+      ],
+      "solution": "Busca el pasaje que revela la causa real de la mejora.",
+      "hint": "Ubica el contraste con lo que creían.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "En el cuarto párrafo, ¿qué significa «necedad» (línea 28) en «no por necedad»?",
+      "options": [
+        "Necesidad urgente de algo.",
+        "Falta de dinero.",
+        "Descuido en la limpieza.",
+        "Terquedad o torpeza para razonar."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Se confunde con necesidad.",
+        "No se habla de dinero.",
+        "No se habla de limpieza como causa de la persistencia.",
+        "El texto dice que la teoría persistió no por esa razón, sino porque parecía confirmada por sus éxitos."
+      ],
+      "solution": "La frase se opone a «sus éxitos prácticos».",
+      "hint": "Piensa en una razón negativa para sostener una idea."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Cuál es la idea central del texto?",
+      "options": [
+        "Una teoría falsa puede ser razonable y persistir por sus aciertos prácticos; se corrige al atender los casos que no explica.",
+        "La medicina antigua estaba equivocada por completo y no merecía atención.",
+        "Los mosquitos fueron descubiertos gracias a la teoría de los miasmas.",
+        "Las teorías científicas deben aceptarse mientras no tengan ninguna excepción."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Condensa el argumento del texto sobre por qué se sostuvo y por qué se corrigió.",
+        "El texto sostiene que no era un disparate.",
+        "El texto no menciona un descubrimiento de ese tipo.",
+        "El texto propone buscar excepciones, no ignorarlas."
+      ],
+      "solution": "La idea se completa en los últimos dos párrafos.",
+      "hint": "Piensa en lo que une el caso de Puerto Liso con la lección final."
+    }
+  ]
+}

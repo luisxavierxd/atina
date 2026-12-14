@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si el mcm de $18$ y $24$ es $m$ y su mcd es $d$, ¿cuánto vale $m-d$?",
+  "options": [
+    "$12$",
+    "$66$",
+    "$78$",
+    "$432$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: calcula el cociente $m\\div d$ en lugar de la resta.",
+    "Correcta: $m=72$, $d=6$ y $72-6=66$.",
+    "Incorrecta: suma $m+d$ en lugar de restar.",
+    "Incorrecta: multiplica $m\\cdot d$ en lugar de restar."
+  ],
+  "solution": "1. $18=2\\cdot3^2$, $24=2^3\\cdot3$.\n2. $d=2\\cdot3=6$ y $m=2^3\\cdot3^2=72$.\n3. $m-d=66$.",
+  "hint": "Calcula por separado el mcm y el mcd.",
+  "check": {
+    "answer": "66",
+    "options": [
+      "12",
+      "66",
+      "78",
+      "432"
+    ]
+  }
+}

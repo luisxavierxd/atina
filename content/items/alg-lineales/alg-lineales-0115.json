@@ -1,0 +1,45 @@
+{
+  "id": "alg-lineales-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.55,
+  "status": "draft",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $-3x = 21$?",
+  "options": [
+    "$-63$",
+    "$-18$",
+    "$-7$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Multiplicó por $-3$ en lugar de dividir.",
+    "Restó $21 - 3$ en lugar de dividir.",
+    "Correcta: se divide entre $-3$.",
+    "Olvidó el signo negativo."
+  ],
+  "solution": "$x = \\frac{21}{-3} = -7$.",
+  "hint": "Divide ambos lados entre $-3$.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-63",
+      "-18",
+      "-7",
+      "7"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-lineales-0011"
+  ]
+}

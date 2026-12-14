@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "De $8$ personas se forma un equipo de $4$. Dos de ellas, Marta y Omar, no pueden estar juntas en el mismo equipo. ¿Cuántos equipos distintos hay? Escribe el número.",
+  "answer": "55",
+  "accept": [],
+  "solution": "Total: $\\binom{8}{4}=70$. Equipos con ambos: $\\binom{6}{2}=15$. $70-15=55$.",
+  "hint": "Resta los equipos prohibidos del total.",
+  "check": {
+    "answer": "55"
+  }
+}

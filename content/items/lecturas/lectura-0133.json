@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0133",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0133",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Cuál es la idea principal del Texto A?",
+      "options": [
+        "Los proyectos deben desaparecer de las escuelas.",
+        "Estudiar con apuntes es la mejor forma de aprender.",
+        "Los exámenes sólo miden la memoria de los alumnos.",
+        "El examen bien diseñado ofrece condiciones iguales y muestra qué sabe cada estudiante por sí mismo."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El autor reconoce que son valiosos.",
+        "Dice lo contrario: recordar sin apuntes fija mejor.",
+        "Es la objeción que el autor rechaza.",
+        "Correcta: resume su defensa del examen."
+      ],
+      "solution": "El texto defiende el examen por su igualdad de condiciones y su verificación individual.",
+      "hint": "Piensa en qué defiende el autor en todo el texto."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué opinaría probablemente el autor del Texto A de un proyecto calificado con una sola nota para todo el equipo?",
+      "options": [
+        "Que es la mejor forma de evaluar a cada integrante.",
+        "Que no distingue lo que sabe cada estudiante, pues depende del equipo.",
+        "Que es preferible a un examen en todos los casos.",
+        "Que debe sustituir toda actividad individual."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice su preocupación por lo individual.",
+        "Correcta: A critica que el equipo influya en la evaluación.",
+        "Defiende lo contrario.",
+        "No lo propone."
+      ],
+      "solution": "A señala que el resultado de un proyecto depende del equipo con el que se trabaja.",
+      "hint": "Busca lo que A dice sobre el equipo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 5–6: «Esa igualdad de condiciones permite comparar con justicia a un grupo de treinta alumnos, o a mil»",
+        "Líneas 16–18: «su evaluación depende mucho de factores externos: el equipo con el que a uno le tocó trabajar»",
+        "Líneas 14–15: «cuando se intenta recordar sin ayuda de los apuntes, la información se fija mejor»",
+        "Líneas 10–11: «Eso ocurre con los malos exámenes, no con el formato»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de la igualdad de condiciones en el examen.",
+        "Correcta: señala que el equipo influye en la evaluación del proyecto.",
+        "Trata sobre el efecto de estudiar.",
+        "Responde a la objeción de que el examen mide memoria."
+      ],
+      "solution": "A menciona el equipo entre los factores externos que afectan a los proyectos.",
+      "hint": "Ubica dónde A habla de los proyectos.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál es la idea principal del Texto B?",
+      "options": [
+        "Las maquetas son el único proyecto útil para aprender.",
+        "El examen es injusto porque algunos alumnos estudian más.",
+        "Los proyectos, evaluados por proceso, desarrollan y verifican habilidades que el examen no alcanza.",
+        "La evaluación debe ocurrir sólo al final del curso."
+      ],
+      "answer": 2,
+      "explanations": [
+        "La maqueta es un ejemplo.",
+        "No es el argumento de B.",
+        "Correcta: resume su defensa del proyecto.",
+        "B critica que la evaluación sea un trámite final."
+      ],
+      "solution": "B defiende el proyecto y responde la objeción de la ayuda desigual.",
+      "hint": "Piensa en qué defiende el autor en todo el texto."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "En el último párrafo del Texto B, ¿qué significa «trámite» (línea 43) en «no un trámite que ocurre al final»?",
+      "options": [
+        "Una formalidad que se cumple sin gran sentido",
+        "Un juego entre compañeros",
+        "Una conversación con los padres",
+        "Un premio para los mejores alumnos"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: se contrasta con enseñar, por lo que es un requisito vacío.",
+        "No se asocia con juego.",
+        "No se menciona a los padres.",
+        "No se habla de premios."
+      ],
+      "solution": "Se opone evaluar como forma de enseñar a evaluar como mero requisito.",
+      "hint": "Piensa en lo opuesto a «una forma de enseñar»."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿En qué coinciden ambos textos?",
+      "options": [
+        "En que es importante comprobar que cada estudiante comprende por sí mismo.",
+        "En que el examen debe eliminarse por completo.",
+        "En que los proyectos nunca dependen de factores externos.",
+        "En que la memoria es la habilidad más importante."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: A lo busca en el examen y B en la exposición oral individual.",
+        "Sólo B critica al examen; A lo defiende.",
+        "B admite que algunos reciben más ayuda.",
+        "Ninguno lo afirma."
+      ],
+      "solution": "A quiere ver lo que sabe cada estudiante «por sí mismo»; B dice que la exposición cumple la verificación.",
+      "hint": "Compara lo que cada autor quiere comprobar."
+    }
+  ]
+}

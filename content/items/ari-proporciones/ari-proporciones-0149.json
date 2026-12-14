@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.21,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El precio sin IVA de un teléfono es de $4000$ pesos. Si el IVA es del $16\\%$, ¿cuánto se paga en total, en pesos?",
+  "answer": "4640",
+  "accept": [],
+  "solution": "IVA: $4000\\times 0.16=640$.\n\nTotal: $4000+640=4640$ pesos.",
+  "hint": "Calcula el 16 % del precio y súmalo al precio.",
+  "check": {
+    "answer": "4640"
+  }
+}

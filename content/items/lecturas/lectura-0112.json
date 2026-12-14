@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0112",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.37,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0112",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Cuál es la idea central del Texto A?",
+      "options": [
+        "Las presas de concreto son más baratas que las de los castores.",
+        "Los castores reintroducidos mejoraron el agua y la fauna del arroyo, y se propone ampliar el proyecto.",
+        "Los castores deben sustituir a los ganaderos en el arroyo.",
+        "El tramo sin castores conservó más agua que el tramo con castores."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es lo contrario: los castores costarían menos que el concreto.",
+        "Resume los resultados y la propuesta.",
+        "El texto no propone sustituir a nadie.",
+        "Los datos muestran lo contrario."
+      ],
+      "solution": "A presenta mejoras en el agua y en los peces y propone extender el proyecto.",
+      "hint": "Piensa en los resultados y en lo que piden los autores."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "Según la lista del Texto A, ¿cuántos meses más al año tuvo agua el tramo con castores?",
+      "options": [
+        "4 meses",
+        "2 meses",
+        "11 meses",
+        "18 meses"
+      ],
+      "answer": 0,
+      "explanations": [
+        "11 − 7 = 4 meses.",
+        "2 meses no corresponde a ninguna resta de los datos.",
+        "11 meses es el total del tramo con castores.",
+        "18 meses es la suma de ambos valores."
+      ],
+      "solution": "El tramo con castores tuvo agua 11 meses y el otro 7; la diferencia es 4.",
+      "hint": "Resta los meses del tramo sin castores a los del tramo con castores."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "En el último párrafo del Texto B, ¿qué significa «acotada» (línea 46)?",
+      "options": [
+        "muy costosa",
+        "ya terminada",
+        "limitada a un tamaño y alcance definidos",
+        "sin ninguna vigilancia"
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto la plantea como cautela, no como gasto elevado.",
+        "Se propone que sea el comienzo, no que ya esté hecha.",
+        "Una prueba de solo dos presas y tres años es pequeña y delimitada.",
+        "Se propone que esté vigilada."
+      ],
+      "solution": "B propone una prueba de dos presas y tres años antes de ampliar.",
+      "hint": "Fíjate en qué se describe a continuación de la palabra."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué se puede inferir sobre la postura del Texto B respecto a los castores?",
+      "options": [
+        "No los rechaza, pero exige probarlos a menor escala antes de ampliar el proyecto.",
+        "Los rechaza porque no producen ningún beneficio al arroyo.",
+        "Está de acuerdo con A en ampliar de inmediato el proyecto.",
+        "Prefiere que se pierda el tramo piloto."
+      ],
+      "answer": 0,
+      "explanations": [
+        "B reconoce que los resultados son prometedores y propone una prueba acotada.",
+        "B admite que los resultados son prometedores.",
+        "Pide una prueba pequeña, no una ampliación inmediata.",
+        "No se propone eso."
+      ],
+      "solution": "B dice «no lo negamos» y a la vez pide cautela.",
+      "hint": "Revisa lo que B acepta y lo que pide."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 28–29: «Pero ampliar el proyecto a todo el cauce sin revisar los riesgos sería precipitado»",
+        "Líneas 35–36: «Además, los castores derriban árboles, entre ellos los sauces jóvenes que sostienen las orillas»",
+        "Líneas 37–38: «El estudio, por último, abarcó solo tres años y un solo arroyo»",
+        "Líneas 45–47: «Proponemos empezar con una prueba acotada de dos presas, vigilada durante tres años, con un fondo que cubra los daños a los vecinos»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Expresa cautela, pero no muestra que acepte a los castores.",
+        "Es un riesgo señalado, no la postura general.",
+        "Es una limitación del estudio, no la postura sobre los castores.",
+        "Muestra que acepta a los castores, pero a pequeña escala."
+      ],
+      "solution": "El fragmento correcto contiene la propuesta de una prueba pequeña.",
+      "hint": "Busca la propuesta concreta de B.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué dato del Texto B limita la conclusión del Texto A de que los beneficios bastan para ampliar el proyecto?",
+      "options": [
+        "Que dos de las cinco presas se rompieron y causaron inundaciones.",
+        "Que el tramo sin castores se seca durante cuatro meses.",
+        "Que los peces nativos casi duplicaron su número.",
+        "Que las presas de concreto son más costosas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "El dato muestra un riesgo que A no considera.",
+        "Ese dato favorece a A, no lo limita.",
+        "Ese resultado es de A y apoya su postura.",
+        "Esa comparación es de A y no limita su conclusión."
+      ],
+      "solution": "El riesgo de rotura e inundación no aparece en A y pone en duda que los beneficios «bastan».",
+      "hint": "Busca el dato de B que muestra un problema real."
+    }
+  ]
+}

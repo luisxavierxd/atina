@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución negativa de la ecuación $x^2-2x-8=0$?",
+  "options": [
+    "$-4$",
+    "$-2$",
+    "$2$",
+    "$4$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el negativo de la solución positiva.",
+    "Es correcta: $(x-4)(x+2)=0$ da $x=4$ o $x=-2$.",
+    "Cambia el signo de la solución negativa.",
+    "Es la solución positiva."
+  ],
+  "solution": "Se buscan dos números con producto $-8$ y suma $-2$: $-4$ y $2$. Entonces $(x-4)(x+2)=0$ y las soluciones son $4$ y $-2$.",
+  "hint": "Busca dos números con producto $-8$ y suma $-2$.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-4",
+      "-2",
+      "2",
+      "4"
+    ]
+  }
+}

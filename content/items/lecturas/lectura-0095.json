@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0095",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-estructura",
+      "w": 1
+    }
+  ],
+  "b": -0.78,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0095",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cómo se organiza la crónica?",
+      "options": [
+        "Enumera las ventajas técnicas de las lámparas modernas.",
+        "Presenta dos opiniones opuestas y pide al lector escoger una.",
+        "Inicia con el hecho (el apagado del farol), recuerda lo que significó para los vecinos y termina con sus efectos al día siguiente.",
+        "Empieza con la infancia del narrador y termina con la compra del pan."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El tema técnico es secundario; el centro es la pérdida.",
+        "No se presentan posturas enfrentadas para elegir.",
+        "Correcto: hecho, memoria y consecuencias.",
+        "La infancia del narrador no se cuenta."
+      ],
+      "solution": "El primer párrafo narra el apagado, el segundo la memoria de doña Remedios y los últimos el día siguiente.",
+      "hint": "Revisa qué cuenta cada párrafo en orden."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En el segundo párrafo, ¿qué significa que la luz del farol «temblaba» (línea 13)?",
+      "options": [
+        "Que hacía mucho ruido.",
+        "Que se apagaba a menudo.",
+        "Que producía miedo en los vecinos.",
+        "Que era inestable y movía las sombras de las personas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "No se menciona ruido.",
+        "Nunca se dice que se apagara antes del retiro final.",
+        "No se asocia a miedo, sino a compañía.",
+        "Correcto: la oración siguiente explica que las sombras se alargaban y se encogían."
+      ],
+      "solution": "El texto aclara el efecto del temblor en las sombras.",
+      "hint": "Lee la oración que sigue."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "Por la respuesta del empleado al narrador, ¿qué se puede inferir?",
+      "options": [
+        "Que el empleado simpatizaba con el narrador, pero no tenía autoridad para cambiar la decisión.",
+        "Que el municipio planea conservar el farol.",
+        "Que el narrador ofreció dinero por el farol.",
+        "Que el empleado se alegraba de retirar el farol."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: se disculpa y declara que la decisión no es suya.",
+        "Nada indica que se conservará.",
+        "No hay ofrecimiento de dinero.",
+        "El texto dice que lo lamentaba un poco."
+      ],
+      "solution": "«Eso no lo decido yo» y su disculpa muestran su postura y su límite.",
+      "hint": "Atiende a cómo habla el empleado: ¿orgullo, disculpa?"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 1–2: «No hubo discurso ni banda de música»",
+        "Línea 31: «Doña Remedios barría su banqueta cuando pasé»",
+        "Líneas 16–17: «Lo dijo con una mezcla de orgullo técnico y disculpa, y entonces entendí que él también lo lamentaba un poco»",
+        "Líneas 27–28: «los vecinos caminaban un poco más rápido»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Describe el ambiente del apagado, no la actitud del empleado.",
+        "Se refiere a doña Remedios.",
+        "Correcto: muestra la actitud ambivalente del empleado.",
+        "Se refiere a los vecinos al día siguiente."
+      ],
+      "solution": "El fragmento correcto revela directamente lo que sentía el empleado.",
+      "hint": "Busca la frase donde el narrador interpreta al empleado.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "Cuando doña Remedios dice «Ya no se ven las estrellas desde aquí», ¿a qué se refiere en realidad?",
+      "options": [
+        "A que el cielo se nubló durante la noche.",
+        "A que ella perdió la vista.",
+        "A que el brillo de la nueva luz cambió el ambiente íntimo de la calle.",
+        "A que el alumbrado ahora se enciende de día."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto dice que era de día y que no se verían estrellas de todos modos.",
+        "Nada sugiere pérdida de vista.",
+        "Correcto: usa las estrellas como símbolo de la penumbra amable perdida.",
+        "No hay mención de que se encienda de día."
+      ],
+      "solution": "El narrador aclara que ella habla de «otra cosa», esa penumbra amable perdida.",
+      "hint": "Recuerda la frase siguiente que reinterpreta el comentario."
+    }
+  ]
+}

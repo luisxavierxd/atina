@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0091",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1.04,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0091",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "En el primer párrafo, ¿qué significa la expresión «reclaman su cuota» (línea 3)?",
+      "options": [
+        "Piden que se les pague más dinero.",
+        "Se niegan a ser usados por nadie.",
+        "Se rompen después de tres días.",
+        "Exigen su tiempo de uso a cambio de incomodidades."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Se habla de molestias físicas, no de dinero.",
+        "El texto dice que el pie y el zapato «negocian», no que el zapato se niegue.",
+        "El texto menciona molestias al tercer día, no que el zapato se rompa.",
+        "Correcto: la «cuota» es el precio en molestias (ampolla, roce) que el zapato nuevo cobra mientras se ajusta al pie."
+      ],
+      "solution": "Después de los dos puntos se enumeran la ampolla y el roce: son el costo de estrenar.",
+      "hint": "Lee lo que aparece justo después de los dos puntos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Por qué el abuelo guardaba en su caja los botines nuevos que le regalaban?",
+      "options": [
+        "Porque su tía le había pedido que los cuidara.",
+        "Porque consideraba que sus botines viejos ya se ajustaban a su camino diario.",
+        "Porque le parecían demasiado caros para usarlos.",
+        "Porque no quería ofender a nadie y los quería destruir."
+      ],
+      "answer": 1,
+      "explanations": [
+        "La tía solo le preguntó por sus botines; no le pidió cuidar nada.",
+        "Correcto: su frase sobre el camino a la parcela muestra que valoraba el ajuste logrado con el uso.",
+        "El texto nunca habla del precio.",
+        "Los recibía con cortesía; no hay indicio de que quisiera destruirlos."
+      ],
+      "solution": "El abuelo dice que sus botines «ya conocen el camino a la parcela»: prefiere lo que ya se adaptó a su vida.",
+      "hint": "Fíjate en la única frase que dice el abuelo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 19–21: «La familia, entre apenada y orgullosa, intentó regalarle otros en dos Navidades seguidas»",
+        "Línea 21: «Él los recibía con cortesía, los guardaba en su caja»",
+        "Línea 25: «nadie volvió a insistir»",
+        "Línea 24: «Estos ya conocen el camino a la parcela»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Cuenta que le regalaron botines, pero no explica por qué no los usaba.",
+        "Describe lo que hacía, no su motivo.",
+        "Habla de la reacción familiar, no de la razón del abuelo.",
+        "Correcto: expresa directamente la razón del abuelo."
+      ],
+      "solution": "Solo la frase del abuelo da su motivo: sus botines saben el camino.",
+      "hint": "Busca lo que él mismo explica.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "En el último párrafo, al llamar al zapato viejo «una biografía sin palabras» (línea 33), el autor emplea",
+      "options": [
+        "una comparación que usa la palabra «como» para unir dos ideas.",
+        "una metáfora que presenta las huellas del uso como una historia de vida.",
+        "una pregunta retórica sobre la vejez.",
+        "una exageración sobre el precio de los zapatos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "La expresión no usa «como»; identifica directamente un objeto con otro.",
+        "Correcto: identifica el zapato con una biografía; los pliegues y raspones cuentan una vida.",
+        "No hay ninguna pregunta en la frase.",
+        "No habla de precios en ese pasaje."
+      ],
+      "solution": "Se afirma que el zapato «es» una biografía: eso es una metáfora.",
+      "hint": "Observa si hay un nexo comparativo o una identificación directa."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los zapatos nuevos son siempre de mala calidad.",
+        "Remendar zapatos es más barato que comprarlos.",
+        "Lo usado, al haber tomado la forma de quien lo porta, tiene un valor que lo nuevo aún no alcanza.",
+        "El abuelo era una persona terca y descuidada."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto critica su rigidez inicial, no su calidad.",
+        "El costo no es tema del texto.",
+        "Correcto: resume el contraste entre lo nuevo rígido y lo viejo ajustado y cargado de historia.",
+        "El texto presenta su fidelidad como cuidado, no como descuido."
+      ],
+      "solution": "El texto contrapone zapatos nuevos y viejos y concluye que los viejos guardan el tiempo compartido.",
+      "hint": "Piensa en lo que une los cinco párrafos."
+    }
+  ]
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "A cierta hora, una persona de $1.5\\text{ m}$ proyecta una sombra de $1\\text{ m}$. En ese momento, un árbol proyecta una sombra de $6\\text{ m}$. ¿Qué altura tiene el árbol?",
   "options": [

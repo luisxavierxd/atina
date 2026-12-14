@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El triple de un número, disminuido en $5$, es igual a $22$. ¿Cuál es ese número?",
+  "options": [
+    "$\\frac{17}{3}$",
+    "$\\frac{22}{3}$",
+    "$9$",
+    "$27$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Restó $5$ de $22$ en lugar de sumarlo.",
+    "Ignoró el $5$.",
+    "Correcta: $3n - 5 = 22$, $n = 9$.",
+    "Llegó a $3n = 27$ y no dividió entre $3$."
+  ],
+  "solution": "$3n - 5 = 22 \\Rightarrow 3n = 27 \\Rightarrow n = 9$.",
+  "hint": "Traduce: «el triple» es $3n$ y «disminuido en $5$» es $-5$.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "Rational(17,3)",
+      "Rational(22,3)",
+      "9",
+      "27"
+    ]
+  }
+}

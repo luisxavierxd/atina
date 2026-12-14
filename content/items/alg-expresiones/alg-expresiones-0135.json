@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.95,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la factorización de $6x^2 - 7x - 20$?",
+  "options": [
+    "$(2x + 5)(3x - 4)$",
+    "$(6x - 5)(x + 4)$",
+    "$(3x - 5)(2x + 4)$",
+    "$(2x - 5)(3x + 4)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Intercambió signos: el término central resulta $+7x$.",
+    "Da $6x^2 + 19x - 20$.",
+    "Da $6x^2 + 2x - 20$.",
+    "Correcta: $6x^2 + 8x - 15x - 20$."
+  ],
+  "solution": "Se buscan dos números de producto $6\\cdot(-20) = -120$ y suma $-7$: $8$ y $-15$. Así $6x^2 + 8x - 15x - 20 = (2x-5)(3x+4)$.",
+  "hint": "Descompón el término central en dos sumandos y factoriza por grupos.",
+  "check": {
+    "answer": "(2*x-5)*(3*x+4)",
+    "options": [
+      "(2*x+5)*(3*x-4)",
+      "(6*x-5)*(x+4)",
+      "(3*x-5)*(2*x+4)",
+      "(2*x-5)*(3*x+4)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el triángulo $ABC$ se tiene $AB=AC$ y $\\angle A=40^\\circ$. La bisectriz del ángulo $B$ corta al lado $AC$ en $D$. ¿Cuánto mide $\\angle BDC$?",
+  "options": [
+    "$35^\\circ$",
+    "$70^\\circ$",
+    "$75^\\circ$",
+    "$105^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la mitad de $\\angle B$ ($\\angle DBC$).",
+    "Es $\\angle C$, no $\\angle BDC$.",
+    "$\\angle B=\\angle C=70^\\circ$; en $\\triangle BDC$: $\\angle BDC=180^\\circ-35^\\circ-70^\\circ=75^\\circ$.",
+    "Es $\\angle ADB$ ($180^\\circ-40^\\circ-35^\\circ$), el suplemento de $\\angle BDC$."
+  ],
+  "solution": "Como $AB=AC$, $\\angle B=\\angle C=\\dfrac{180^\\circ-40^\\circ}{2}=70^\\circ$.\n\nLa bisectriz da $\\angle DBC=35^\\circ$.\n\nEn $\\triangle BDC$: $180^\\circ-35^\\circ-70^\\circ=75^\\circ$.",
+  "hint": "Halla $\\angle B$ y $\\angle C$ por ser isósceles; luego trabaja en el triángulo $BDC$.",
+  "check": {
+    "answer": "75",
+    "options": [
+      "35",
+      "70",
+      "75",
+      "105"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar $(2x + 5)(3x - 2)$?",
+  "options": [
+    "$6x^2 + 11x + 10$",
+    "$6x^2 - 10$",
+    "$5x^2 + 3x - 10$",
+    "$6x^2 + 11x - 10$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Calculó $5 \\cdot (-2) = +10$.",
+    "Multiplicó sólo los términos extremos.",
+    "Sumó los coeficientes en lugar de multiplicarlos.",
+    "Correcta: $6x^2 - 4x + 15x - 10$."
+  ],
+  "solution": "$(2x+5)(3x-2) = 6x^2 - 4x + 15x - 10 = 6x^2 + 11x - 10$.",
+  "hint": "Multiplica los cuatro pares de términos y suma los de $x$.",
+  "check": {
+    "answer": "6*x^2+11*x-10",
+    "options": [
+      "6*x^2+11*x+10",
+      "6*x^2-10",
+      "5*x^2+3*x-10",
+      "6*x^2+11*x-10"
+    ]
+  }
+}

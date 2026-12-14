@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Entre Fátima y Gael compraron $12$ boletos para un concierto en Monterrey. Fátima compró $4$ boletos más que Gael. ¿Cuántos boletos compró Gael?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $g+(g+4)=12$ da $g=4$.",
+    "Supone que ambos compraron lo mismo.",
+    "Es la cantidad que compró Fátima.",
+    "Resulta de sumar $12+4$."
+  ],
+  "solution": "Sea $g$ lo de Gael; Fátima compró $g+4$. Entonces $2g+4=12$, así que $g=4$. Fátima compró $8$ y $4+8=12$.",
+  "hint": "Escribe lo de Fátima en términos de lo de Gael.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ]
+  }
+}

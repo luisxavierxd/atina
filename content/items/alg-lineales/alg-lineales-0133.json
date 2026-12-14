@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una función de teatro en Guadalajara vendió $32$ boletos: los de adulto a $\\$45$ y los de niño a $\\$25$. Se recaudaron $\\$1200$ en total. ¿Cuántos boletos de adulto se vendieron?",
+  "options": [
+    "$12$",
+    "$\\frac{120}{7}$",
+    "$20$",
+    "$60$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el número de boletos de niño.",
+    "Usó $45a + 25a = 1200$ sin restar los niños.",
+    "Correcta: $45a + 25(32 - a) = 1200$.",
+    "Dividió el total entre la diferencia de precios."
+  ],
+  "solution": "$45a + 25(32 - a) = 1200 \\Rightarrow 20a + 800 = 1200 \\Rightarrow a = 20$.",
+  "hint": "Si hay $a$ adultos, los niños son $32 - a$.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "12",
+      "Rational(120,7)",
+      "20",
+      "60"
+    ]
+  }
+}

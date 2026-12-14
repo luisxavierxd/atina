@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Se lanzan dos dados equilibrados. ¿Cuál es la probabilidad de que la suma sea $8$? Escribe la fracción.",
+  "answer": "5/36",
+  "accept": [],
+  "solution": "Las sumas $8$ son $(2,6),(3,5),(4,4),(5,3),(6,2)$: $5$ de $36$.",
+  "hint": "Enumera los pares que suman $8$.",
+  "check": {
+    "answer": "Rational(5,36)"
+  }
+}

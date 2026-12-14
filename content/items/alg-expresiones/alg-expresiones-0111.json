@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Al revisar las cuentas de su puesto de tamales, Rosa llega a la expresión $9x + 4 - 5x + 2$. ¿Cuál es su forma simplificada?",
+  "options": [
+    "$14x + 6$",
+    "$4x + 2$",
+    "$4x + 6$",
+    "$10x$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Suma $9x + 5x$ en lugar de restar $5x$.",
+    "Restó los números ($4 - 2$) aunque el $2$ se suma.",
+    "Correcta: se agrupan los términos con $x$ ($9x - 5x = 4x$) y los números ($4 + 2 = 6$).",
+    "Sumó todos los coeficientes y números como si fueran términos semejantes."
+  ],
+  "solution": "Agrupa términos semejantes: $(9x - 5x) + (4 + 2) = 4x + 6$.",
+  "hint": "Junta por separado los términos con $x$ y los que sólo son números.",
+  "check": {
+    "answer": "4*x+6",
+    "options": [
+      "14*x+6",
+      "4*x+2",
+      "4*x+6",
+      "10*x"
+    ]
+  }
+}

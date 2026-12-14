@@ -1,0 +1,27 @@
+{
+  "id": "alg-expresiones-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Simplifica $\\dfrac{x^2 - 4}{x^2 - 5x + 6}$ y evalúa el resultado para $x = 7$. ¿Cuál es su valor?",
+  "answer": "9/4",
+  "accept": [
+    "2.25"
+  ],
+  "solution": "$\\frac{(x-2)(x+2)}{(x-2)(x-3)} = \\frac{x+2}{x-3}$. Para $x=7$: $\\frac{9}{4}$.",
+  "hint": "Factoriza numerador y denominador y cancela antes de sustituir.",
+  "check": {
+    "answer": "Rational(9,4)"
+  }
+}

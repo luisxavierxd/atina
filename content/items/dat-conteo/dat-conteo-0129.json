@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántas ordenaciones distintas se pueden formar con todas las letras de la palabra PAPAYA?",
+  "options": [
+    "60",
+    "120",
+    "360",
+    "720"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $\\frac{6!}{3!\\,2!}=60$.",
+    "Divide sólo entre $3!$.",
+    "Divide sólo entre $2!$.",
+    "Calcula $6!$ sin considerar letras repetidas."
+  ],
+  "solution": "Hay $6$ letras con A repetida $3$ veces y P repetida $2$: $\\frac{720}{6\\cdot2}=60$.",
+  "hint": "Divide entre el factorial de cada letra repetida.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "60",
+      "120",
+      "360",
+      "720"
+    ]
+  }
+}

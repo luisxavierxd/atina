@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.35,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Al completar el cuadrado en $x^2+6x=7$ se obtiene $(x+3)^2=k$. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$7$",
+    "$9$",
+    "$13$",
+    "$16$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "No suma el $9$ del lado derecho.",
+    "Es solo el término que se completa al cuadrado.",
+    "Resulta de $7+6$.",
+    "Es correcta: $x^2+6x+9=7+9=16$."
+  ],
+  "solution": "Se suma $\\left(\\frac{6}{2}\\right)^2=9$ a ambos lados: $x^2+6x+9=16$, es decir, $(x+3)^2=16$. Entonces $k=16$.",
+  "hint": "Suma a ambos lados el cuadrado de la mitad del coeficiente de $x$.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "7",
+      "9",
+      "13",
+      "16"
+    ]
+  }
+}

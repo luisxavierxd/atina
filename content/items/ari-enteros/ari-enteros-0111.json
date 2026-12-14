@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de $6 \\times (-7)$?",
+  "options": [
+    "$-42$",
+    "$-1$",
+    "$13$",
+    "$42$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: el producto de números con signos distintos es negativo y $6\\cdot 7=42$.",
+    "Incorrecta: suma $6+(-7)$ en lugar de multiplicar.",
+    "Incorrecta: suma los valores absolutos $6+7$ en lugar de multiplicar.",
+    "Incorrecta: ignora la regla de signos: positivo por negativo no da positivo."
+  ],
+  "solution": "1. Multiplicamos los valores absolutos: $6\\cdot 7=42$.\n2. Los signos son distintos, así que el resultado es negativo: $-42$.",
+  "hint": "Recuerda qué signo resulta al multiplicar un positivo por un negativo.",
+  "check": {
+    "answer": "-42",
+    "options": [
+      "-42",
+      "-1",
+      "13",
+      "42"
+    ]
+  }
+}

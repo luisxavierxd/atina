@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve $\\dfrac{x}{2} + \\dfrac{x}{5} = 14$. ¿Cuál es el valor de $x$?",
+  "answer": "20",
+  "accept": [],
+  "solution": "$\\frac{7x}{10} = 14 \\Rightarrow x = 20$.",
+  "hint": "Multiplica por $10$ toda la ecuación.",
+  "check": {
+    "answer": "20"
+  }
+}

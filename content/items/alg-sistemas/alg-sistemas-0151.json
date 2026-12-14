@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos números están en la razón $2:3$. Si a cada uno se le restan $5$, la razón de los nuevos números es $3:5$. ¿Cuál es el número mayor original?",
+  "answer": "30",
+  "accept": [],
+  "solution": "Los números son $2k$ y $3k$. Entonces $\\frac{2k-5}{3k-5}=\\frac{3}{5}$, es decir, $10k-25=9k-15$ y $k=10$. Los números son $20$ y $30$; el mayor es $30$.",
+  "hint": "Escribe los números como $2k$ y $3k$.",
+  "check": {
+    "answer": "30"
+  }
+}

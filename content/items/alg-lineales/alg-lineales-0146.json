@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Raúl pagó $\\$236$ por $4$ boletos para un concierto, incluyendo un cargo único de $\\$20$ por el servicio. ¿Cuánto cuesta cada boleto, en pesos?",
+  "answer": "54",
+  "accept": [],
+  "solution": "$4b + 20 = 236 \\Rightarrow 4b = 216 \\Rightarrow b = 54$.",
+  "hint": "El cargo de servicio se paga una sola vez.",
+  "check": {
+    "answer": "54"
+  }
+}

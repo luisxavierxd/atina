@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántas ternas $(x,y,z)$ de enteros no negativos cumplen $x+y+z=10$? Escribe el número.",
+  "answer": "66",
+  "accept": [],
+  "solution": "$\\binom{10+2}{2}=\\binom{12}{2}=66$.",
+  "hint": "Piensa en repartir $10$ objetos idénticos entre $3$ casillas.",
+  "check": {
+    "answer": "66"
+  }
+}

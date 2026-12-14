@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.15,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El largo de un rectángulo mide $3$ m más que su ancho, y su área es $40\\text{ m}^2$. ¿Cuánto mide el ancho?",
+  "options": [
+    "$3$ m",
+    "$5$ m",
+    "$8$ m",
+    "$20$ m"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la diferencia entre largo y ancho.",
+    "Es correcta: $w(w+3)=40$ da $w=5$.",
+    "Es la medida del largo.",
+    "Resulta de $40\\div 2$."
+  ],
+  "solution": "Sea $w$ el ancho: $w(w+3)=40$, es decir, $w^2+3w-40=0$ y $(w+8)(w-5)=0$. Como $w>0$, $w=5$ m. El largo es $8$ m.",
+  "hint": "El área es ancho por largo.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "20"
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0109",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-datos",
+      "w": 1
+    }
+  ],
+  "b": 0.06,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0109",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "Según los datos, ¿cuántas veces mayor fue la ola en la orilla del tramo 3 que la del tramo 1?",
+      "options": [
+        "1.4 veces",
+        "4.5 veces",
+        "3 veces",
+        "9 veces"
+      ],
+      "answer": 1,
+      "explanations": [
+        "1.4 es la diferencia en metros, no la proporción.",
+        "1.8 ÷ 0.4 = 4.5.",
+        "3 no resulta de dividir las alturas dadas.",
+        "9 duplica el resultado correcto."
+      ],
+      "solution": "La ola del tramo 3 midió 1.8 m y la del tramo 1, 0.4 m; el cociente es 4.5.",
+      "hint": "Divide la altura de ola del tramo 3 entre la del tramo 1."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "En el primer párrafo, ¿qué significa «respaldan» (línea 3)?",
+      "options": [
+        "apoyan",
+        "contradicen",
+        "ignoran",
+        "repiten"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Los datos apoyan lo que decían los pescadores.",
+        "Si contradijeran, no se hablaría de «la razón».",
+        "El texto afirma que los datos sí dicen algo.",
+        "Repetir la frase no es lo que hacen los datos."
+      ],
+      "solution": "Los datos coinciden en lo esencial con la frase de los pescadores.",
+      "hint": "Sustituye la palabra en la oración y revisa el sentido."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué argumento de los desarrolladores cuestiona el texto con ayuda de los datos?",
+      "options": [
+        "Que el manglar es el pulmón de la bahía.",
+        "Que los sensores de oleaje funcionan mal en las bahías.",
+        "Que el tramo 1 debería construirse como el tramo 3.",
+        "Que 50 metros de manglar con una barda baja protegen lo suficiente."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Esa es la frase de los pescadores, no de los desarrolladores.",
+        "El texto no cuestiona los sensores.",
+        "Los desarrolladores no proponen eso.",
+        "Los datos muestran que el tramo 2 tuvo muchos más daños que el 1."
+      ],
+      "solution": "Los datos del tramo 2 muestran muchos más daños que los del tramo 1.",
+      "hint": "Busca qué afirman los desarrolladores y compáralo con la tabla."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 15–16: «Las raíces aéreas de los mangles, enredadas como una reja, frenan el agua y le quitan fuerza a cada ola»",
+        "Líneas 18–20: «Un muro de concreto, en cambio, solo resiste mientras no se agriete, y su mantenimiento cuesta dinero cada año»",
+        "Líneas 24–25: «aunque el tramo 2 sufrió menos que el 3, sus casas dañadas fueron más de cinco veces las del tramo 1»",
+        "Líneas 26–28: «el tramo 3 está más expuesto a los vientos del norte, de modo que parte de la diferencia podría deberse a la ubicación»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Explica cómo frenan las raíces, no cuestiona a los desarrolladores.",
+        "Compara el manglar con el concreto, sin tocar el argumento.",
+        "Compara los daños del tramo 2 con los del tramo 1.",
+        "Es una limitación del estudio, no una refutación."
+      ],
+      "solution": "La cifra de casas dañadas del tramo 2 contradice la idea de que 50 m bastan.",
+      "hint": "Busca la comparación entre el tramo 2 y el tramo 1.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "El manglar produce el oxígeno que respira la bahía.",
+        "Conservar el manglar reduce los daños del oleaje, aunque las cifras tienen limitaciones.",
+        "Los muros de concreto son mejores que el manglar si se les da mantenimiento.",
+        "Los desarrolladores demostraron que 50 metros de manglar son suficientes."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Los pescadores lo dicen, pero el texto corrige la razón.",
+        "Resume los resultados y la prudencia del equipo.",
+        "El texto dice que el muro cuesta mantenimiento y puede agrietarse.",
+        "Los datos no lo demuestran; lo contradicen en parte."
+      ],
+      "solution": "El texto presenta datos que apoyan la protección del manglar y reconoce límites.",
+      "hint": "Piensa en lo que muestran los datos y en la conclusión final."
+    }
+  ]
+}

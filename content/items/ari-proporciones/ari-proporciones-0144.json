@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.72,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una tienda de abarrotes, 5 kilogramos de arroz cuestan $60$ pesos. ¿Cuánto cuestan $2.5$ kilogramos del mismo arroz, en pesos?",
+  "answer": "30",
+  "accept": [],
+  "solution": "Precio por kg: $60\\div 5=12$.\n\nPara $2.5$ kg: $12\\times 2.5=30$ pesos.",
+  "hint": "Calcula el precio de un kilogramo y multiplica por la cantidad nueva.",
+  "check": {
+    "answer": "30"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0111",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0111",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "La herrumbre solo aparece en las piezas de hierro cercanas al mar.",
+        "El aluminio y el hierro se oxidan exactamente de la misma manera.",
+        "Las bolsitas calentadoras funcionan porque contienen zinc.",
+        "La herrumbre es una reacción química que puede combatirse o aprovecharse si se controlan sus condiciones."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Se oxida más rápido junto al mar, pero aparece en otros lugares.",
+        "El óxido del aluminio protege; el del hierro se desprende.",
+        "Las bolsitas contienen polvo de hierro, no zinc.",
+        "Resume el recorrido del texto: causas, protección y aprovechamiento."
+      ],
+      "solution": "El texto explica cómo se forma la herrumbre y cómo se evita o se usa.",
+      "hint": "Piensa en lo que une el principio y el final del texto."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En el tercer párrafo, ¿qué significa «porosa» (línea 13)?",
+      "options": [
+        "dura e impenetrable",
+        "con pequeños huecos que no sellan la superficie",
+        "brillante y lisa",
+        "líquida y espesa"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es lo contrario: una capa dura protegería.",
+        "Una capa porosa deja pasar el aire y la humedad.",
+        "El texto la describe como quebradiza y que se desprende.",
+        "No se habla de un líquido."
+      ],
+      "solution": "El texto dice que la herrumbre se desprende y deja el metal expuesto.",
+      "hint": "Deduce qué tipo de capa deja al descubierto el hierro nuevo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Por qué puede concluirse que la herrumbre es más dañina para el hierro que el óxido para el aluminio?",
+      "options": [
+        "Porque el hierro no necesita agua para oxidarse.",
+        "Porque el aluminio no reacciona con el oxígeno.",
+        "Porque al desprenderse deja expuesto hierro nuevo que sigue oxidándose.",
+        "Porque la herrumbre solo se forma en piezas grandes."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto dice que sin humedad el hierro casi no se oxida.",
+        "El aluminio sí forma óxido, pero este lo protege.",
+        "La capa que se cae permite que el proceso continúe.",
+        "El texto no menciona el tamaño de las piezas."
+      ],
+      "solution": "El óxido del aluminio protege; el del hierro se cae y deja el metal desnudo.",
+      "hint": "Compara qué le ocurre a la capa de óxido en cada metal."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 6–8: «el hierro se combina con el oxígeno del aire y, de forma indispensable, con agua»",
+        "Líneas 13–15: «cada capa que se cae deja al descubierto hierro nuevo, que vuelve a oxidarse, hasta que la pieza se debilita por completo»",
+        "Líneas 23–25: «si la capa se raya, el zinc se oxida primero, pues reacciona con más facilidad que el hierro, y protege a este mientras dure»",
+        "Líneas 30–32: «Al abrir el empaque y dejar entrar el aire, el hierro empieza a oxidarse rápidamente y la reacción libera calor»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de las condiciones de la reacción, no de la comparación.",
+        "Explica por qué el proceso continúa con la herrumbre del hierro.",
+        "Explica el galvanizado, no la diferencia entre óxidos.",
+        "Habla del uso en las bolsitas, no del daño."
+      ],
+      "solution": "El fragmento correcto describe cómo cae la capa y se expone hierro nuevo.",
+      "hint": "Busca el pasaje que explica por qué el hierro se debilita por completo.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué función cumple el quinto párrafo dentro del texto?",
+      "options": [
+        "Muestra un caso en que la misma reacción se usa para obtener calor.",
+        "Explica por qué el zinc protege al hierro.",
+        "Define qué es la herrumbre.",
+        "Advierte contra el uso de bolsitas calentadoras."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Presenta el aprovechamiento de la oxidación en las bolsitas.",
+        "El zinc se explica en el cuarto párrafo.",
+        "La definición aparece al inicio.",
+        "El texto no advierte contra su uso."
+      ],
+      "solution": "El párrafo comienza con «Lo curioso es que...» y presenta una aplicación útil.",
+      "hint": "Fíjate en la palabra «curioso» con que arranca el párrafo."
+    }
+  ]
+}

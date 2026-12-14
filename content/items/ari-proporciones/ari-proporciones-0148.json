@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.98,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una fábrica, 8 máquinas iguales producen $300$ piezas en 5 días. ¿Cuántas máquinas se necesitan para producir $1800$ piezas en 3 días?",
+  "answer": "80",
+  "accept": [],
+  "solution": "Rendimiento por máquina por día: $300\\div(8\\times 5)=\\frac{15}{2}$ piezas.\n\nSe necesitan $1800\\div(\\frac{15}{2}\\times 3)=80$ máquinas.",
+  "hint": "Más piezas requieren más máquinas, pero menos días también requieren más máquinas.",
+  "check": {
+    "answer": "80"
+  }
+}

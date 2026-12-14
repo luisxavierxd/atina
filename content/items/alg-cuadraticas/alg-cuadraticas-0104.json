@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.95,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la suma de las soluciones de la ecuación $(x-2)(x-9)=0$?",
+  "options": [
+    "$-11$",
+    "$7$",
+    "$11$",
+    "$18$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Toma los números de los factores con signo negativo.",
+    "Resulta de restar $9-2$.",
+    "Es correcta: las soluciones son $2$ y $9$, y suman $11$.",
+    "Es el producto de las soluciones."
+  ],
+  "solution": "Igualando cada factor a cero: $x=2$ y $x=9$. Su suma es $2+9=11$.",
+  "hint": "Halla primero las dos soluciones.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "-11",
+      "7",
+      "11",
+      "18"
+    ]
+  }
+}

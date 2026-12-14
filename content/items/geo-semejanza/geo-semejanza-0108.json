@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Dos triángulos semejantes tienen razón de lados $2:5$. El área del menor es $12\\text{ cm}^2$. ¿Cuál es el área del mayor?",
   "options": [

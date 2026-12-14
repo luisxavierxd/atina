@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una de las soluciones de $(x-4)(x+7)=0$ es negativa. ¿Cuál es?",
+  "options": [
+    "$-7$",
+    "$-4$",
+    "$4$",
+    "$7$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $x+7=0$ da $x=-7$.",
+    "Cambia el signo de $4$, pero el factor $x-4$ da $x=4$.",
+    "Es la solución positiva.",
+    "Toma el número del factor $x+7$ sin cambiarle el signo."
+  ],
+  "solution": "Cada factor se iguala a cero: $x-4=0$ da $x=4$ y $x+7=0$ da $x=-7$. La solución negativa es $-7$.",
+  "hint": "Iguala a cero cada factor.",
+  "check": {
+    "answer": "-7",
+    "options": [
+      "-7",
+      "-4",
+      "4",
+      "7"
+    ]
+  }
+}

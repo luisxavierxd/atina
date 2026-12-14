@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.01,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una tienda aumenta $10\\%$ el precio de un sillón de $200$ pesos y después ofrece $20\\%$ de descuento sobre el precio ya aumentado. ¿Cuánto cuesta al final, en pesos?",
+  "options": [
+    "$160$",
+    "$176$",
+    "$180$",
+    "$220$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se omitió el aumento.",
+    "Correcta. $200\\times \\frac{11}{10}\\times \\frac{4}{5}=176$.",
+    "Incorrecta. Se restaron los porcentajes como si ambos fueran del precio original.",
+    "Incorrecta. Se omitió el descuento."
+  ],
+  "solution": "Tras el aumento: $200\\times \\frac{11}{10}=220$.\n\nTras el descuento: $220\\times \\frac{4}{5}=176$ pesos.",
+  "hint": "El segundo porcentaje se aplica sobre el precio que ya cambió, no sobre el original.",
+  "check": {
+    "answer": "176",
+    "options": [
+      "160",
+      "176",
+      "180",
+      "220"
+    ]
+  }
+}

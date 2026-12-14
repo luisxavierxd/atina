@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar $(x + 7)^2$?",
+  "options": [
+    "$x^2 + 49$",
+    "$x^2 + 7x + 49$",
+    "$x^2 + 14x + 14$",
+    "$x^2 + 14x + 49$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Olvidó el doble producto $2 \\cdot 7x$.",
+    "Usó $7x$ en lugar del doble producto $14x$.",
+    "Multiplicó $7 \\cdot 2$ en vez de elevar $7$ al cuadrado.",
+    "Correcta: $x^2 + 2(7)x + 7^2$."
+  ],
+  "solution": "$(x+7)^2 = x^2 + 2\\cdot 7 \\cdot x + 7^2 = x^2 + 14x + 49$.",
+  "hint": "Un binomio al cuadrado tiene tres términos.",
+  "check": {
+    "answer": "x^2+14*x+49",
+    "options": [
+      "x^2+49",
+      "x^2+7*x+49",
+      "x^2+14*x+14",
+      "x^2+14*x+49"
+    ]
+  }
+}

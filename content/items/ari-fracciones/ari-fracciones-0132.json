@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Rosa compra 5 paquetes de galletas de $19.4$ pesos cada uno y paga con un billete de $200$ pesos. ¿Cuánto recibe de cambio, en pesos?",
+  "options": [
+    "$97$",
+    "$103$",
+    "$104$",
+    "$297$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se calculó el total de la compra, no el cambio.",
+    "Correcta. $5\\times 19.4=97$ y $200-97=103$.",
+    "Incorrecta. Hubo un error de cálculo en la multiplicación.",
+    "Incorrecta. Se sumó el total en lugar de restarlo."
+  ],
+  "solution": "Total: $5\\times 19.4=97$ pesos.\n\nCambio: $200-97=103$ pesos.",
+  "hint": "Calcula primero cuánto cuesta toda la compra.",
+  "check": {
+    "answer": "103",
+    "options": [
+      "97",
+      "103",
+      "104",
+      "297"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0115",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.28,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0115",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la idea central del Texto A?",
+      "options": [
+        "Los choferes deben ser sustituidos de inmediato por supervisores.",
+        "Los camiones autónomos son más seguros y rápidos, por lo que no debe retrasarse su adopción.",
+        "Los camiones con conductor son más rápidos que los autónomos.",
+        "Los accidentes de carga se deben sobre todo a fallas mecánicas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de nuevos empleos, pero no propone sustituir de inmediato a nadie.",
+        "El texto A argumenta con cifras que los autónomos tienen menos accidentes y llegan antes.",
+        "Los datos muestran lo contrario: 8.0 horas contra 9.5.",
+        "Afirma que la mayoría no se debe a fallas mecánicas."
+      ],
+      "solution": "Se desarrolla con datos de las pruebas y se cierra con un llamado a no retrasar la tecnología.",
+      "hint": "Piensa en la postura del autor del Texto A."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "De acuerdo con la tabla del Texto A, ¿en qué porcentaje fueron menores los accidentes de los camiones autónomos que los de los camiones con conductor?",
+      "options": [
+        "En 50 %",
+        "En 18 %",
+        "En 25 %",
+        "En 36 %"
+      ],
+      "answer": 0,
+      "explanations": [
+        "18 es la mitad de 36.",
+        "18 es el número de accidentes autónomos, no el porcentaje.",
+        "Sería un descenso a 27 accidentes.",
+        "36 es el número de accidentes con conductor."
+      ],
+      "solution": "Se compara 18 con 36.",
+      "hint": "Compara la fila de accidentes."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "Según la tabla del Texto B, ¿cuál es la mejor conclusión sobre los camiones autónomos con lluvia u obras?",
+      "options": [
+        "Tuvieron menos accidentes que los camiones con conductor porque recorrieron menos kilómetros.",
+        "Tuvieron la misma tasa de accidentes que con buen tiempo.",
+        "Tuvieron una tasa de accidentes por kilómetro mucho mayor que la de los camiones con conductor.",
+        "No tuvieron accidentes graves, sólo leves."
+      ],
+      "answer": 2,
+      "explanations": [
+        "La tasa es por millón de kilómetros, así que ya considera la distancia.",
+        "Con buen tiempo la tasa fue de 3.2.",
+        "80 accidentes por millón de km es más de cuatro veces los 18 de los camiones con conductor.",
+        "La tabla no distingue la gravedad."
+      ],
+      "solution": "Se compara la columna «Por millón de km».",
+      "hint": "Compara 80.0 con 18.0."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Por qué el Texto B considera que la conclusión del Texto A es «apresurada»?",
+      "options": [
+        "Porque los datos del Texto A son falsos.",
+        "Porque el promedio total oculta que la mayoría de los accidentes ocurrió en condiciones adversas.",
+        "Porque los camiones con conductor tuvieron menos accidentes.",
+        "Porque las pruebas no duraron suficientes meses."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto B dice que los datos son ciertos.",
+        "El texto B acepta las cifras, pero muestra que 12 de los 18 accidentes ocurrieron con lluvia u obras.",
+        "Los camiones con conductor tuvieron más accidentes en total.",
+        "No cuestiona la duración."
+      ],
+      "solution": "La crítica se basa en el desglose de los mismos datos.",
+      "hint": "Observa la frase sobre kilómetros con lluvia u obras."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 27–29: «Es verdad que los camiones autónomos tuvieron 18 accidentes en dos millones de kilómetros y los de conductor, 36.»",
+        "Líneas 40–41: «Con buen tiempo, los camiones autónomos fueron muy seguros: 3.2 accidentes por millón de kilómetros»",
+        "Línea 46: «No hay que rechazar la tecnología, sino aplicarla donde funciona»",
+        "Líneas 32–34: «sólo 150 000 de esos kilómetros autónomos se recorrieron con lluvia u obras en el camino, pero allí ocurrieron 12 de los 18 accidentes»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Repite los datos globales que el texto cuestiona.",
+        "Muestra el buen desempeño con buen tiempo, no la crítica al promedio.",
+        "Es una recomendación, no la causa de la crítica.",
+        "Muestra que una parte pequeña de los kilómetros concentró la mayoría de los accidentes, lo que invalida el promedio total."
+      ],
+      "solution": "La evidencia debe mostrar dónde se concentran los accidentes.",
+      "hint": "Busca la frase con 150 000 kilómetros.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué relación hay entre los datos que presenta cada texto?",
+      "options": [
+        "El Texto B presenta un estudio distinto que contradice los datos de A.",
+        "El Texto A desglosa los datos que el B presenta en total.",
+        "El Texto B retoma los mismos 18 accidentes autónomos y los desglosa por condiciones para matizar la conclusión de A.",
+        "Ambos textos usan datos distintos, pero llegan a la misma conclusión."
+      ],
+      "answer": 2,
+      "explanations": [
+        "B acepta los datos de A como ciertos.",
+        "Es el B el que desglosa, no el A.",
+        "B reconoce que los 18 y 36 accidentes son ciertos y los separa según el tiempo.",
+        "Los autores concluyen cosas distintas."
+      ],
+      "solution": "Compara los 18 y los 36 accidentes de ambos textos.",
+      "hint": "Compara las tablas de ambos textos."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una tienda de abarrotes recibe cajas con $12$ refrescos y paquetes con $15$ jugos. ¿Cuál es el menor número de refrescos que puede haber para tener la misma cantidad de refrescos que de jugos usando cajas y paquetes completos?",
+  "options": [
+    "$3$",
+    "$30$",
+    "$60$",
+    "$180$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: es el máximo común divisor, no el mínimo común múltiplo.",
+    "Incorrecta: es múltiplo de $15$ pero no de $12$.",
+    "Correcta: es el mínimo común múltiplo de $12$ y $15$: $2^2\\cdot3\\cdot5=60$.",
+    "Incorrecta: multiplica $12\\cdot15$ y obtiene un múltiplo común, pero no el menor."
+  ],
+  "solution": "1. $12=2^2\\cdot3$ y $15=3\\cdot5$.\n2. mcm: $2^2\\cdot3\\cdot5=60$.\n3. Con $5$ cajas de refresco y $4$ paquetes de jugo se tienen $60$ de cada uno.",
+  "hint": "Busca el menor número que sea múltiplo de ambos.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "3",
+      "30",
+      "60",
+      "180"
+    ]
+  }
+}

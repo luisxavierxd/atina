@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.18,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál de los siguientes números es el menor?",
+  "options": [
+    "$0.63$",
+    "$0.71$",
+    "$\\frac{8}{11}$",
+    "$\\frac{6}{8}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Al convertir todos a decimales, $0.63\\approx 0.630$ resulta el menor.",
+    "Incorrecta. Vale aproximadamente $0.710$, que es mayor que $0.630$.",
+    "Incorrecta. Vale aproximadamente $0.727$, que es mayor que $0.630$.",
+    "Incorrecta. Vale aproximadamente $0.750$, que es mayor que $0.630$."
+  ],
+  "solution": "Se convierten todos a decimales:\n\n- $0.63\\approx 0.630$\n- $0.71\\approx 0.710$\n- $\\frac{8}{11}\\approx 0.727$\n- $\\frac{6}{8}\\approx 0.750$\n\nEl menor es $0.63$.",
+  "hint": "Convierte todos los números a decimales (o a un denominador común) para poder compararlos.",
+  "check": {
+    "answer": "Rational(63,100)",
+    "options": [
+      "Rational(63,100)",
+      "Rational(71,100)",
+      "Rational(8,11)",
+      "Rational(3,4)"
+    ]
+  }
+}

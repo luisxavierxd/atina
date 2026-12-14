@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0108",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-estructura",
+      "w": 1
+    }
+  ],
+  "b": -1.14,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0108",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Para qué sirve la comparación con la guitarra al inicio del texto?",
+      "options": [
+        "Para afirmar que tocar la guitarra fortalece el sistema de defensa.",
+        "Para explicar con un ejemplo cotidiano por qué la memoria necesita repasarse.",
+        "Para demostrar que las vacunas se parecen a un instrumento musical.",
+        "Para criticar a quienes no practican."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no relaciona la guitarra con las defensas del cuerpo.",
+        "La analogía ilustra que lo aprendido se debilita si no se repasa.",
+        "Es una comparación de funcionamiento, no de objetos.",
+        "El texto no critica a nadie."
+      ],
+      "solution": "La comparación se retoma al final para cerrar la idea de repasar a tiempo.",
+      "hint": "Piensa en qué idea se hace más fácil de entender con el ejemplo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En el segundo párrafo, ¿qué significa «registro» (línea 8) en «guarda un registro de cómo es el invasor»?",
+      "options": [
+        "lista de pacientes",
+        "lugar donde se vacuna",
+        "información guardada",
+        "medida de temperatura"
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto no habla de pacientes.",
+        "No se refiere a un lugar.",
+        "El cuerpo conserva datos sobre el microbio.",
+        "No tiene que ver con la fiebre."
+      ],
+      "solution": "Las células de memoria conservan cómo es el microbio.",
+      "hint": "Piensa en qué conservan las células de memoria."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué se puede inferir sobre la protección que da una vacuna?",
+      "options": [
+        "Que su duración varía según la enfermedad, por lo que no es igual en todas las vacunas.",
+        "Que siempre dura toda la vida si se recibe en la infancia.",
+        "Que desaparece por completo a los pocos meses en todos los casos.",
+        "Que depende solo del número de dosis recibidas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Algunas duran décadas y otras requieren repetirse.",
+        "Contradice el caso del tétanos, que se repite cada diez años.",
+        "Contradice las vacunas que protegen durante décadas.",
+        "El texto indica que depende también del microbio y de la memoria celular."
+      ],
+      "solution": "El texto contrasta vacunas de larga duración con otras que se repiten.",
+      "hint": "Compara los dos tipos de vacunas del cuarto párrafo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 6–7: «Una vacuna enseña al cuerpo a reconocer un microbio sin necesidad de enfermarse»",
+        "Líneas 12–13: «El problema es que el nivel de anticuerpos en la sangre baja con los meses»",
+        "Líneas 32–33: «Por eso conviene conservar el carnet de vacunación y consultarlo con el médico»",
+        "Líneas 26–28: «Algunas protegen durante décadas con una sola serie de dosis; otras, como la del tétanos, conviene repetirlas cada diez años»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Explica qué hace una vacuna, no cuánto dura.",
+        "Habla de anticuerpos en general, no de diferencias entre vacunas.",
+        "Es una recomendación práctica, no una evidencia sobre la duración.",
+        "Contrasta vacunas de larga y de corta duración."
+      ],
+      "solution": "El fragmento correcto compara vacunas que duran décadas con otras que se repiten.",
+      "hint": "Busca la frase que diferencia unas vacunas de otras.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Todas las vacunas deben repetirse cada diez años.",
+        "Los anticuerpos se producen solo después de enfermar.",
+        "Algunas vacunas necesitan refuerzo porque la protección que dan puede debilitarse con el tiempo.",
+        "El carnet de vacunación sustituye la consulta médica."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Contradice el texto: no todas necesitan refuerzo.",
+        "Falso: se producen tras la vacuna, sin enfermar.",
+        "Resume la explicación sobre memoria, anticuerpos y refuerzo.",
+        "El texto recomienda consultarlo con el médico, no sustituirlo."
+      ],
+      "solution": "El texto explica para qué sirve el refuerzo y por qué no es universal.",
+      "hint": "Piensa en el título y en la pregunta que responde."
+    }
+  ]
+}

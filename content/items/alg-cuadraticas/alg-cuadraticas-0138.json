@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos llaves llenan juntas un tinaco en $6$ horas. La primera, sola, tardaría $5$ horas menos que la segunda. ¿Cuántas horas tarda la segunda llave sola?",
+  "options": [
+    "$2$ horas",
+    "$10$ horas",
+    "$12$ horas",
+    "$15$ horas"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es una solución de la ecuación pero la primera llave tardaría $-3$ horas; no es válida.",
+    "Es lo que tardaría la primera llave sola.",
+    "Resulta de $6\\times 2$, suponiendo llaves iguales.",
+    "Es correcta: $\\frac{1}{x}+\\frac{1}{x-5}=\\frac{1}{6}$ da $x=15$."
+  ],
+  "solution": "Sea $x$ las horas de la segunda; la primera tarda $x-5$. En una hora llenan $\\frac{1}{x}+\\frac{1}{x-5}=\\frac{1}{6}$. Multiplica por $6x(x-5)$: $6(2x-5)=x(x-5)$, es decir, $x^2-17x+30=0$ y $(x-15)(x-2)=0$. Como $x>5$, $x=15$.",
+  "hint": "Cada llave llena $1/\\text{(horas)}$ del tinaco por hora.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "2",
+      "10",
+      "12",
+      "15"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "La suma de dos números es $10$ y su diferencia es $4$. ¿Cuál es el número mayor?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Sean $x$ y $y$ los números: $x+y=10$ y $x-y=4$. Al sumar, $2x=14$ y $x=7$. Comprobación: $y=3$ y $7-3=4$.",
+  "hint": "Suma las dos ecuaciones.",
+  "check": {
+    "answer": "7"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0134",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.12,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0134",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Un titular que promete demasiado atrae clics, pero puede dañar la confianza de los lectores.",
+        "Los titulares emocionales son siempre mejores para un diario digital.",
+        "Los lectores de noticias locales sólo leen deportes y espectáculos.",
+        "Las encuestas son el único método para evaluar un diario."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: resume el experimento y sus conclusiones.",
+        "Los resultados muestran un costo en confianza.",
+        "Es un límite del experimento, no su idea principal.",
+        "El texto no afirma eso."
+      ],
+      "solution": "El texto contrasta más clics con menor permanencia y menor confianza.",
+      "hint": "Piensa en el balance entre clics y confianza."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "En el segundo párrafo, ¿qué significa «nítidos» (línea 8) en «Los resultados fueron nítidos en un punto»?",
+      "options": [
+        "Confusos",
+        "Sorprendentes",
+        "Claros",
+        "Dudosos"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es lo contrario.",
+        "No se habla de sorpresa.",
+        "Correcta: en un punto los resultados no dejaban dudas.",
+        "Es lo contrario."
+      ],
+      "solution": "Se habla de un punto en que los resultados fueron evidentes.",
+      "hint": "Piensa en qué se dice a continuación sobre los clics."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué quiere decir Alcocer con «El clic es una moneda barata»?",
+      "options": [
+        "Que los clics cuestan mucho dinero.",
+        "Que los clics no existen en las noticias locales.",
+        "Que los lectores pagan por cada clic.",
+        "Que conseguir un clic es fácil, pero no garantiza que el lector regrese."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Dice lo contrario.",
+        "No se afirma eso.",
+        "No se habla de pago de lectores.",
+        "Correcta: lo difícil es conseguir que alguien regrese."
+      ],
+      "solution": "Alcocer contrasta lo fácil (el clic) con lo que cuesta (que alguien regrese).",
+      "hint": "Lee la frase siguiente de Alcocer."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál de los siguientes es un límite del experimento reconocido en el texto?",
+      "options": [
+        "Se hizo con noticias locales y en un solo mes.",
+        "Se publicó sin permiso del diario.",
+        "Sólo participaron lectores que no hacen clic.",
+        "Se mostró el mismo titular a todos los lectores."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: así lo señala el cuarto párrafo.",
+        "El texto no lo menciona.",
+        "Participaron lectores que hicieron clic.",
+        "Los titulares se mostraron al azar."
+      ],
+      "solution": "El cuarto párrafo enumera los límites.",
+      "hint": "Busca el párrafo que empieza con «El experimento tiene límites»."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Por qué una redacción podría sentir la tentación de preferir los titulares emocionales pese a sus costos?",
+      "options": [
+        "Porque los lectores permanecen más tiempo en la página.",
+        "Porque aumentan la confianza de los lectores.",
+        "Porque generan ingresos inmediatos por visitas.",
+        "Porque la guía de estilo lo exige."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Permanecen menos tiempo.",
+        "Ocurre lo contrario.",
+        "Correcta: los anunciantes pagan por visitas.",
+        "El diario cambió su guía de estilo en sentido contrario."
+      ],
+      "solution": "El párrafo de conclusiones relaciona visitas con ingresos.",
+      "hint": "Revisa quién paga por las visitas."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Línea 10: «quienes entraban por él permanecían menos tiempo en la página»",
+        "Líneas 26–28: «Los anunciantes pagan por visitas, de modo que el titular emocional genera ingresos inmediatos»",
+        "Líneas 16–17: «Los que llegaron por títulos descriptivos dijeron con más frecuencia que volverían al sitio»",
+        "Líneas 33–34: «Se puede ser atractivo sin ser tramposo»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Describe un costo.",
+        "Correcta: explica el atractivo económico del titular emocional.",
+        "Habla de los titulares descriptivos.",
+        "Es una postura de Alcocer, no una razón económica."
+      ],
+      "solution": "Busca la oración que relaciona visitas con ingresos.",
+      "hint": "Ubica el párrafo sobre los anunciantes.",
+      "evidenceFor": "q5"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números primos $p$ cumplen que $20<p<60$ y que $p+2$ también es primo?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: olvida el $59$ porque $61$ ya sale del rango.",
+    "Correcta: $p=29,41,59$ (con $31,43,61$).",
+    "Incorrecta: incluye al $17$, que está fuera del rango ($17+2=19$).",
+    "Incorrecta: cuenta números como $37$ o $53$ cuyo $p+2$ no es primo."
+  ],
+  "solution": "1. Primos entre $20$ y $60$: $23,29,31,37,41,43,47,53,59$.\n2. $p+2$ primo: $29\\to31$, $41\\to43$, $59\\to61$.\n3. Son $3$.",
+  "hint": "Lista primero los primos del intervalo.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  }
+}

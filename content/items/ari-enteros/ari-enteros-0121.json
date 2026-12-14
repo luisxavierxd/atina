@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el menor número mayor que $200$ que es múltiplo de $7$?",
+  "options": [
+    "$196$",
+    "$203$",
+    "$205$",
+    "$210$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: es el múltiplo anterior, menor que $200$.",
+    "Correcta: $200\\div7\\approx28.6$, así que el siguiente múltiplo es $7\\cdot29=203$.",
+    "Incorrecta: suma $5$ al $200$ sin comprobar que sea múltiplo de $7$.",
+    "Incorrecta: es múltiplo de $7$, pero hay otro menor."
+  ],
+  "solution": "1. $7\\cdot28=196<200$.\n2. $7\\cdot29=203>200$.\n3. El menor es $203$.",
+  "hint": "Divide 200 entre 7 y sube al siguiente entero.",
+  "check": {
+    "answer": "203",
+    "options": [
+      "196",
+      "203",
+      "205",
+      "210"
+    ]
+  }
+}

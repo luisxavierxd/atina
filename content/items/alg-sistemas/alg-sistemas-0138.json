@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un taxi cobra una cuota fija (banderazo) más una cantidad por cada kilómetro. Un viaje de $6$ km cuesta $62$ pesos y uno de $10$ km cuesta $90$ pesos. ¿Cuánto es el banderazo?",
+  "options": [
+    "$7$ pesos",
+    "$20$ pesos",
+    "$28$ pesos",
+    "$42$ pesos"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el costo por kilómetro.",
+    "Es correcta: $4k=28$, $k=7$ y $B=62-42=20$.",
+    "Es la diferencia entre los costos de los viajes ($90-62$).",
+    "Es lo que se cobra solamente por los $6$ km ($6\\times 7$)."
+  ],
+  "solution": "Sean $B$ el banderazo y $k$ el costo por kilómetro: $B+6k=62$ y $B+10k=90$. Al restar, $4k=28$ y $k=7$. Entonces $B=62-42=20$.",
+  "hint": "Resta las dos ecuaciones para quitar el banderazo.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "7",
+      "20",
+      "28",
+      "42"
+    ]
+  }
+}

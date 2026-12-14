@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.11,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un grupo de $60$ visitantes a un museo, $12$ son niños. ¿Qué porcentaje de los visitantes son niños?",
+  "options": [
+    "$2\\%$",
+    "$20\\%$",
+    "$80\\%$",
+    "$500\\%$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se dividió entre 1000 en lugar de 100.",
+    "Correcta. $12\\div 60\\times 100=20$.",
+    "Incorrecta. Se calculó el porcentaje de los que NO son niños.",
+    "Incorrecta. Se invirtió la razón (total sobre parte)."
+  ],
+  "solution": "$\\frac{12}{60}\\times 100=20$, así que son el $20\\%$ de los visitantes.",
+  "hint": "Divide la parte entre el total y multiplica por 100.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "2",
+      "20",
+      "80",
+      "500"
+    ]
+  }
+}

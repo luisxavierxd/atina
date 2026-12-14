@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Los números positivos $a$ y $b$ cumplen $a^2 + b^2 = 34$ y $ab = 15$. ¿Cuál es el valor de $a + b$?",
+  "options": [
+    "$2$",
+    "$8$",
+    "$19$",
+    "$64$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Ése es $a - b$.",
+    "Correcta: $(a+b)^2 = 34 + 30 = 64$.",
+    "Restó $34 - 15$.",
+    "Olvidó sacar la raíz cuadrada de $(a+b)^2$."
+  ],
+  "solution": "$(a+b)^2 = a^2 + b^2 + 2ab = 34 + 30 = 64$; como $a+b>0$, $a+b = 8$.",
+  "hint": "Desarrolla $(a+b)^2$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "2",
+      "8",
+      "19",
+      "64"
+    ]
+  }
+}

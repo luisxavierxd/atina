@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos calles rectas se cruzan en una glorieta. Uno de los cuatro ángulos que forman al cruzarse mide $65^\\circ$. ¿Cuánto mide el ángulo opuesto por el vértice a ese ángulo?",
+  "options": [
+    "$25^\\circ$",
+    "$65^\\circ$",
+    "$115^\\circ$",
+    "$295^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calculó el complemento ($90^\\circ-65^\\circ$); no aplica aquí.",
+    "Los ángulos opuestos por el vértice son iguales, así que mide $65^\\circ$.",
+    "Calculó el ángulo adyacente (suplemento), no el opuesto por el vértice.",
+    "Restó $65^\\circ$ de $360^\\circ$; el opuesto por el vértice es igual, no el resto de la vuelta."
+  ],
+  "solution": "Al cruzarse dos rectas, los ángulos opuestos por el vértice son iguales.\n\nEl opuesto mide $65^\\circ$.",
+  "hint": "Dos rectas que se cortan forman parejas de ángulos opuestos por el vértice.",
+  "check": {
+    "answer": "65",
+    "options": [
+      "25",
+      "65",
+      "115",
+      "295"
+    ]
+  }
+}

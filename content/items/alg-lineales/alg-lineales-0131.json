@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Carlos tiene ahorrados $\\$400$ y ahorra $\\$150$ cada semana. Ana tiene $\\$1000$ y ahorra $\\$90$ cada semana. ¿Después de cuántas semanas tendrán la misma cantidad?",
+  "options": [
+    "$\\frac{5}{2}$",
+    "$\\frac{35}{6}$",
+    "$10$",
+    "$\\frac{70}{3}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Dividió la diferencia entre la suma de los ahorros semanales.",
+    "Sumó los ahorros iniciales y dividió entre la suma de los semanales.",
+    "Correcta: $400 + 150w = 1000 + 90w$.",
+    "Sumó los ahorros iniciales y dividió entre la diferencia."
+  ],
+  "solution": "$400 + 150w = 1000 + 90w \\Rightarrow 60w = 600 \\Rightarrow w = 10$.",
+  "hint": "Iguala lo que tiene cada uno después de $w$ semanas.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "Rational(5,2)",
+      "Rational(35,6)",
+      "10",
+      "Rational(70,3)"
+    ]
+  }
+}

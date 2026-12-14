@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Tres múltiplos consecutivos de $5$ suman $105$. ¿Cuál es el mayor de ellos?",
+  "options": [
+    "$30$",
+    "$35$",
+    "$40$",
+    "$45$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: es el menor de los tres, no el mayor.",
+    "Incorrecta: es el central.",
+    "Correcta: el central es $105\\div3=35$, así que son $30,35,40$.",
+    "Incorrecta: suma $10$ al central; no son consecutivos con esa suma."
+  ],
+  "solution": "1. El central es el promedio: $105\\div3=35$.\n2. Los múltiplos consecutivos son $30,35,40$.\n3. El mayor es $40$.",
+  "hint": "El número central es el promedio de los tres.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "30",
+      "35",
+      "40",
+      "45"
+    ]
+  }
+}

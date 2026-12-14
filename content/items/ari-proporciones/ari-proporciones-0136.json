@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2.43,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una tienda de la ciudad de Puebla vende una bicicleta en $1500$ pesos y ofrece un descuento del $20\\%$. ¿Cuántos pesos se pagan con el descuento?",
+  "options": [
+    "$1200$",
+    "$1230$",
+    "$1480$",
+    "$1800$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Descuento: $300$; precio final: $1500-300=1200$.",
+    "Incorrecta. Se aplicó un porcentaje equivocado.",
+    "Incorrecta. Se restó el porcentaje directamente al precio, como si fueran pesos.",
+    "Incorrecta. Se sumó el descuento al precio."
+  ],
+  "solution": "El descuento es $20\\%$ de $1500$: $1500\\times \\frac{20}{100}=300$.\n\nPrecio final: $1500-300=1200$ pesos.",
+  "hint": "Calcula el monto del descuento y réstalo del precio original.",
+  "check": {
+    "answer": "1200",
+    "options": [
+      "1200",
+      "1230",
+      "1480",
+      "1800"
+    ]
+  }
+}

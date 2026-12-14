@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0093",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": 1.17,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0093",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "En la acotación inicial, el detalle de que Tomás {{lava una taza con exceso de cuidado}} sirve para sugerir que",
+      "options": [
+        "la taza es muy valiosa.",
+        "Tomás quiere quedarse con la taza.",
+        "Tomás es muy ordenado por naturaleza.",
+        "Tomás evita enfrentar la conversación y se refugia en una tarea."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El valor de la taza no se menciona.",
+        "No pide la taza.",
+        "No hay indicios de que sea una cualidad general.",
+        "Correcto: el cuidado excesivo es una forma de no mirar a su hermana y de contener su tensión."
+      ],
+      "solution": "El exceso de cuidado sugiere algo más que limpieza.",
+      "hint": "Observa cuándo deja de lavar y cuándo se vuelve."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "Cuando la acotación indica que Inés responde {{(Seca.)}}, se entiende que lo hace",
+      "options": [
+        "con la voz cansada.",
+        "de manera cortante y sin calidez.",
+        "con timidez.",
+        "entre risas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Nada sugiere cansancio.",
+        "Correcto: «seca» describe un tono frío y cortante, defensivo.",
+        "La timidez no corresponde a una réplica defensiva.",
+        "No hay risa."
+      ],
+      "solution": "Tomás acaba de reprocharle su ausencia.",
+      "hint": "Piensa en cómo responde una persona herida en su orgullo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué se puede inferir sobre el vínculo de Inés con su madre?",
+      "options": [
+        "Que Inés mantuvo una relación breve y distante, y le pesa no haber estado más tiempo.",
+        "Que Inés sabía de la cafetera reparada.",
+        "Que nunca se llevaron bien.",
+        "Que fue cercano y constante."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: sus visitas «entre dos vuelos» y su silencio posterior lo sugieren.",
+        "Ella dice que no sabía.",
+        "No hay indicios de mala relación; hay lejanía.",
+        "La respuesta de Tomás contradice esto."
+      ],
+      "solution": "Revisa su réplica sobre las Navidades y su reacción a la historia de la cafetera.",
+      "hint": "Atiende a cómo cambia su tono tras la historia de la cafetera."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Línea 8: «INÉS: Para ser justos, propongo alternar»",
+        "Línea 21: «INÉS: (Después de un silencio. Baja la voz.) No sabía eso»",
+        "Línea 15: «INÉS: Entonces la cafetera. Es fea, pero era de la abuela»",
+        "Línea 12: «INÉS: (Seca.) Estuve en varias»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es una propuesta práctica, sin emoción.",
+        "Correcto: su silencio y su voz baja muestran que descubre cuánto se había perdido.",
+        "Muestra su intento de elegir un objeto, no su vínculo con la madre.",
+        "Es una réplica defensiva, no una revelación de su sentir."
+      ],
+      "solution": "La evidencia debe mostrar un cambio de actitud ante lo que Tomás cuenta.",
+      "hint": "Busca la reacción de Inés a la historia de la cafetera.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "Cuando Inés dice que el reloj {{siempre fue más grande de lo que parecía}}, la frase puede entenderse además como una referencia a",
+      "options": [
+        "la falta de espacio en la cocina.",
+        "la importancia emocional del padre en la familia.",
+        "el precio elevado del reloj.",
+        "el tamaño de la muñeca de Tomás."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se habla de espacio.",
+        "Correcto: tiene doble sentido: el reloj le queda grande y el padre ocupaba un lugar grande.",
+        "No se habla de precio.",
+        "El reloj es de hombre, pero no se habla de Tomás."
+      ],
+      "solution": "Piensa en el sentido literal y en el figurado del tamaño.",
+      "hint": "El reloj es una herencia del padre."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "El último gesto de Tomás, doblar el mantel y dejarlo en la caja de Inés, indica que",
+      "options": [
+        "Tomás desprecia el mantel.",
+        "Tomás decidió quedarse con todo.",
+        "Tomás quiere terminar pronto con el reparto.",
+        "hay un acercamiento sin palabras entre los hermanos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Lo dobla con cuidado.",
+        "Hace lo contrario: cede el mantel que ella pidió al inicio.",
+        "El gesto es cuidadoso, no apresurado.",
+        "Correcto: le entrega lo que ella quería y suaviza el conflicto."
+      ],
+      "solution": "Inés eligió el mantel al comienzo y Tomás se lo concede.",
+      "hint": "Relaciona el final con el comienzo de la escena."
+    }
+  ]
+}

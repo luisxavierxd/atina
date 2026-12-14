@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.31,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Con 10 bombas iguales se vacía una alberca en 24 horas. ¿Cuántas horas tardarían 2 bombas del mismo tipo?",
+  "options": [
+    "$16$",
+    "$20$",
+    "$48$",
+    "$120$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se resolvió con sumas y restas.",
+    "Incorrecta. Se multiplicaron las cantidades de trabajadores.",
+    "Incorrecta. Se multiplicó por la nueva cantidad en lugar de dividir.",
+    "Correcta. $10\\times 24=240$ y $240\\div 2=120$."
+  ],
+  "solution": "Es una relación inversa: el trabajo total es constante, $10\\times 24=240$.\n\nCon 2: $240\\div 2=120$.",
+  "hint": "Al aumentar quienes trabajan, el tiempo disminuye: el producto se mantiene constante.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "16",
+      "20",
+      "48",
+      "120"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Usando productos notables, ¿cuánto vale $98 \\cdot 102$?",
+  "answer": "9996",
+  "accept": [],
+  "solution": "$98 \\cdot 102 = (100-2)(100+2) = 10000 - 4 = 9996$.",
+  "hint": "Escribe $98$ y $102$ como $100 \\mp 2$.",
+  "check": {
+    "answer": "9996"
+  }
+}

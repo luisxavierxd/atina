@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el triángulo $ABC$, el segmento $DE$ es paralelo a $BC$, con $D$ sobre $AB$ y $E$ sobre $AC$. Si $\\angle A=50^\\circ$ y $\\angle ADE=70^\\circ$, ¿cuánto mide $\\angle C$?",
+  "options": [
+    "$50^\\circ$",
+    "$60^\\circ$",
+    "$70^\\circ$",
+    "$110^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Tomó $\\angle A$ como si fuera $\\angle C$.",
+    "$\\angle B=\\angle ADE=70^\\circ$ y $\\angle C=180^\\circ-50^\\circ-70^\\circ=60^\\circ$.",
+    "Es $\\angle B$ (correspondiente a $\\angle ADE$), no $\\angle C$.",
+    "Calculó $180^\\circ-70^\\circ$ sin usar $\\angle A$."
+  ],
+  "solution": "Como $DE\\parallel BC$, $\\angle ADE=\\angle B=70^\\circ$ (correspondientes).\n\n$\\angle C=180^\\circ-50^\\circ-70^\\circ=60^\\circ$.",
+  "hint": "Ángulos correspondientes entre paralelas: $\\angle ADE$ y $\\angle B$.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "50",
+      "60",
+      "70",
+      "110"
+    ]
+  }
+}

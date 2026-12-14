@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de simplificar $\\dfrac{12x^5}{4x^2}$?",
+  "options": [
+    "$8x^3$",
+    "$3x^3$",
+    "$3x^7$",
+    "$3x^{10}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restó los coeficientes ($12 - 4$) en lugar de dividirlos.",
+    "Correcta: $12 \\div 4 = 3$ y $x^{5-2} = x^3$.",
+    "Sumó los exponentes en una división.",
+    "Multiplicó los exponentes."
+  ],
+  "solution": "$\\frac{12}{4} = 3$ y $\\frac{x^5}{x^2} = x^3$, así que el resultado es $3x^3$.",
+  "hint": "Al dividir potencias de la misma base, los exponentes se restan.",
+  "check": {
+    "answer": "3*x^3",
+    "options": [
+      "8*x^3",
+      "3*x^3",
+      "3*x^7",
+      "3*x^10"
+    ]
+  }
+}

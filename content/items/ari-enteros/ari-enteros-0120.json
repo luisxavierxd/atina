@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el producto de los factores primos distintos de $90$?",
+  "options": [
+    "$10$",
+    "$15$",
+    "$30$",
+    "$90$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: suma $2+3+5$ en lugar de multiplicar.",
+    "Incorrecta: omite el factor $2$ y multiplica sólo $3\\cdot5$.",
+    "Correcta: $90=2\\cdot3^2\\cdot5$; los primos distintos son $2,3,5$ y $2\\cdot3\\cdot5=30$.",
+    "Incorrecta: multiplica los factores repetidos, obteniendo el número original."
+  ],
+  "solution": "1. Factorizamos: $90=2\\cdot3^2\\cdot5$.\n2. Primos distintos: $2,3,5$.\n3. Producto: $30$.",
+  "hint": "Factoriza 90 y no repitas los primos.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "10",
+      "15",
+      "30",
+      "90"
+    ]
+  }
+}

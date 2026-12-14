@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un terreno cuadrado de Durango tiene un área de $6.4\\times10^{5}$ m². ¿Cuántos metros de cerca se necesitan para rodearlo?",
+  "options": [
+    "$800$",
+    "$1600$",
+    "$3200$",
+    "$160000$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: da el lado, no el perímetro.",
+    "Incorrecta: calcula el semiperímetro $2\\cdot800$.",
+    "Correcta: el lado es $\\sqrt{640\\,000}=800$ m y el perímetro $4\\cdot800=3200$ m.",
+    "Incorrecta: divide el área entre $4$ en lugar de calcular el perímetro."
+  ],
+  "solution": "1. Lado: $\\sqrt{640\\,000}=800$ m.\n2. Perímetro: $4\\cdot800=3200$ m.",
+  "hint": "Encuentra el lado con la raíz cuadrada del área.",
+  "check": {
+    "answer": "3200",
+    "options": [
+      "800",
+      "1600",
+      "3200",
+      "160000"
+    ]
+  }
+}

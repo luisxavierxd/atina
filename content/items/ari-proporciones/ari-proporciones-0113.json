@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.73,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una fábrica, 8 máquinas iguales producen $240$ piezas en 5 días. ¿Cuántas máquinas se necesitan para producir $1200$ piezas en 2 días?",
+  "options": [
+    "$4$",
+    "$16$",
+    "$40$",
+    "$100$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se invirtió la proporción de las piezas.",
+    "Incorrecta. Se trató el tiempo como directamente proporcional (debería ser inversa).",
+    "Incorrecta. Se ignoró el cambio en el número de días.",
+    "Correcta. Ritmo por máquina por día: $240\\div (8\\times 5)=6$; máquinas necesarias: $100$."
+  ],
+  "solution": "Rendimiento por máquina por día: $240\\div(8\\times 5)=6$ piezas.\n\nSe necesitan $1200\\div(6\\times 2)=100$ máquinas.",
+  "hint": "Más piezas requieren más máquinas, pero menos días también requieren más máquinas.",
+  "check": {
+    "answer": "100",
+    "options": [
+      "4",
+      "16",
+      "40",
+      "100"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una caja de cartón mide $6\\text{ cm}$ de ancho, $8\\text{ cm}$ de profundidad y $24\\text{ cm}$ de alto. ¿Cuál es la longitud de la varilla más larga que cabe dentro de ella, de una esquina a la esquina opuesta?",
+  "options": [
+    "$10\\text{ cm}$",
+    "$26\\text{ cm}$",
+    "$38\\text{ cm}$",
+    "$676\\text{ cm}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la diagonal de la base ($\\sqrt{6^2+8^2}$); falta incluir la altura.",
+    "$\\sqrt{6^2+8^2+24^2}=\\sqrt{676}=26$.",
+    "Sumó las tres dimensiones en lugar de aplicar Pitágoras.",
+    "Calculó la suma de cuadrados pero no sacó la raíz."
+  ],
+  "solution": "Diagonal de la base: $\\sqrt{6^2+8^2}=10$.\n\nDiagonal de la caja: $\\sqrt{10^2+24^2}=\\sqrt{676}=26\\text{ cm}$.",
+  "hint": "Aplica Pitágoras dos veces: primero en la base y luego con la altura.",
+  "check": {
+    "answer": "26",
+    "options": [
+      "10",
+      "26",
+      "38",
+      "676"
+    ]
+  }
+}

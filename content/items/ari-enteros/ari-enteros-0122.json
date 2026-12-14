@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $-9 + 14 - (-6)$?",
+  "options": [
+    "$-17$",
+    "$-1$",
+    "$11$",
+    "$29$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resta $14$ y suma $6$: $-9-14+6$.",
+    "Incorrecta: trata $-(-6)$ como $-6$: $5-6=-1$.",
+    "Correcta: $-9+14=5$ y $5-(-6)=5+6=11$.",
+    "Incorrecta: suma los valores absolutos $9+14+6$."
+  ],
+  "solution": "1. $-9+14=5$.\n2. Restar $-6$ equivale a sumar $6$: $5+6=11$.",
+  "hint": "Restar un número negativo equivale a sumar su opuesto.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "-17",
+      "-1",
+      "11",
+      "29"
+    ]
+  }
+}

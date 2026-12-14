@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $3(2x - 1) - 4(x + 2) = 5$?",
+  "options": [
+    "$0$",
+    "$5$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calculó $-4 \\cdot 2 = +8$ y obtuvo $2x = 0$.",
+    "Calculó $-4 \\cdot 2$ como $-2$ en lugar de $-8$.",
+    "Correcta: $2x - 11 = 5$.",
+    "Llegó a $2x = 16$ y no dividió."
+  ],
+  "solution": "$6x - 3 - 4x - 8 = 5 \\Rightarrow 2x - 11 = 5 \\Rightarrow x = 8$.",
+  "hint": "Distribuye cada número con su signo.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "0",
+      "5",
+      "8",
+      "16"
+    ]
+  }
+}

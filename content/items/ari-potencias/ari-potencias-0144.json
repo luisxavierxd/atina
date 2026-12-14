@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $3^2\\cdot2^3$. Escribe el valor.",
+  "answer": "72",
+  "accept": [],
+  "solution": "1. $3^2=9$ y $2^3=8$.\n2. $9\\cdot8=72$.",
+  "hint": "Calcula cada potencia y multiplica.",
+  "check": {
+    "answer": "72"
+  }
+}

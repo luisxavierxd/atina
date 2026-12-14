@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un triángulo rectángulo tiene hipotenusa de $13$ cm. Un cateto mide $7$ cm más que el otro. ¿Cuánto mide el cateto menor?",
+  "options": [
+    "$5$ cm",
+    "$6$ cm",
+    "$7$ cm",
+    "$12$ cm"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $x^2+(x+7)^2=169$ da $x=5$.",
+    "Resulta de $13-7$.",
+    "Es la diferencia entre los catetos.",
+    "Es el cateto mayor."
+  ],
+  "solution": "Sean $x$ y $x+7$ los catetos: $x^2+(x+7)^2=169$, es decir, $2x^2+14x-120=0$ y $x^2+7x-60=0$. Entonces $(x+12)(x-5)=0$ y $x=5$ cm. El otro cateto mide $12$ cm.",
+  "hint": "Usa el teorema de Pitágoras.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "12"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.39,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un tianguis, Mario paga $20.06$ pesos por frutas y $10$ pesos por verduras. ¿Cuánto pagó en total, en pesos?",
+  "options": [
+    "$3.006$",
+    "$10.06$",
+    "$29.96$",
+    "$30.06$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se sumaron como enteros sin ubicar el punto decimal.",
+    "Incorrecta. Se restó en lugar de sumar.",
+    "Incorrecta. Se cometió un error de acarreo.",
+    "Correcta. $20.06+10=30.06$."
+  ],
+  "solution": "Se alinean los puntos decimales y se suma: $20.06+10=30.06$ pesos.",
+  "hint": "Alinea los puntos decimales antes de operar.",
+  "check": {
+    "answer": "Rational(1503,50)",
+    "options": [
+      "Rational(1503,500)",
+      "Rational(503,50)",
+      "Rational(749,25)",
+      "Rational(1503,50)"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "alg-lineales-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve $6x - 5 = 4x + 2$. ¿Cuál es el valor de $x$? Responde como fracción o decimal.",
+  "answer": "7/2",
+  "accept": [
+    "3.5"
+  ],
+  "solution": "$2x = 7 \\Rightarrow x = \\frac{7}{2}$.",
+  "hint": "Pasa las $x$ a un lado y los números al otro.",
+  "check": {
+    "answer": "Rational(7,2)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.95,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la factorización de $x^2 + 9x + 20$?",
+  "options": [
+    "$(x + 2)(x + 10)$",
+    "$(x + 4)(x + 5)$",
+    "$(x - 4)(x - 5)$",
+    "$(x + 1)(x + 20)$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Los números multiplican $20$ pero suman $12$, no $9$.",
+    "Correcta: $4 \\cdot 5 = 20$ y $4 + 5 = 9$.",
+    "Los signos dan $-9x$ en lugar de $+9x$.",
+    "Los números multiplican $20$ pero suman $21$."
+  ],
+  "solution": "Se buscan dos números que multipliquen $20$ y sumen $9$: $4$ y $5$. Entonces $(x+4)(x+5)$.",
+  "hint": "Busca dos números cuyo producto sea $20$ y cuya suma sea $9$.",
+  "check": {
+    "answer": "(x+4)*(x+5)",
+    "options": [
+      "(x+2)*(x+10)",
+      "(x+4)*(x+5)",
+      "(x-4)*(x-5)",
+      "(x+1)*(x+20)"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "geo-triangulos-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un andamio forma un triángulo rectángulo de catetos $3\\text{ m}$ y $4\\text{ m}$. ¿Cuánto mide, en metros, la altura trazada desde el ángulo recto hasta la hipotenusa?",
+  "answer": "2.4",
+  "accept": [
+    "12/5"
+  ],
+  "solution": "Hipotenusa $=5$. Área $=\\tfrac12(3)(4)=6=\\tfrac12(5)h$.\n\n$h=\\dfrac{12}{5}=2.4$ m.",
+  "hint": "Calcula el área de dos maneras distintas.",
+  "check": {
+    "answer": "Rational(12,5)"
+  }
+}

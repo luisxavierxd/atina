@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos divisores comunes positivos tienen $48$ y $72$?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$10$",
+    "$24$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: cuenta los divisores de $12$ en vez de los de $24$.",
+    "Correcta: mcd$=24$, y los divisores comunes son los de $24$: $1,2,3,4,6,8,12,24$.",
+    "Incorrecta: suma divisores que no son de $24$ (por ejemplo, $9$ o $16$).",
+    "Incorrecta: da el mcd en lugar de la cantidad de divisores comunes."
+  ],
+  "solution": "1. $48=2^4\\cdot3$ y $72=2^3\\cdot3^2$; mcd$=2^3\\cdot3=24$.\n2. Los divisores comunes son los divisores de $24$: $1,2,3,4,6,8,12,24$.\n3. Son $8$.",
+  "hint": "Los divisores comunes son exactamente los divisores del mcd.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "24"
+    ]
+  }
+}

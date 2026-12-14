@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Un techo tiene la forma de un triángulo isósceles con lados de $13\\text{ m}$, $13\\text{ m}$ y $10\\text{ m}$. ¿Cuánto mide la altura sobre el lado de $10\\text{ m}$?",
   "options": [

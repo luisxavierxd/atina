@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0084",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": -0.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0084",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "En el primer párrafo, la expresión «caminaba como si cada paso fuera una pregunta» sugiere que Canela",
+      "options": [
+        "avanzaba despacio y con cautela, como tanteando el terreno.",
+        "corría con alegría por los caminos del rancho.",
+        "se negaba a caminar si no la cargaban.",
+        "hacía ruidos extraños con cada pisada."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la comparación transmite lentitud y duda al pisar.",
+        "Contradice la descripción de yegua lenta.",
+        "No se dice que se niegue a caminar.",
+        "No se menciona ruido alguno."
+      ],
+      "solution": "Una pregunta implica duda; así el narrador describe un paso cuidadoso y lento.",
+      "hint": "Piensa en qué implica «preguntar» al pisar."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué función cumple en el cuento la escena en que el comprador ofrece dinero por la yegua?",
+      "options": [
+        "Presenta una decisión de don Cipriano cuya razón queda pendiente hasta el final.",
+        "Demuestra que don Cipriano es un hombre avaro.",
+        "Explica por qué los muchachos se burlaban de Canela.",
+        "Prepara una pelea entre don Cipriano y la comadre."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: genera la duda de por qué rechaza una oferta tan buena.",
+        "Rechaza el dinero; no es avaro.",
+        "Las burlas ya se habían presentado antes.",
+        "La comadre solo reclama; no hay pelea."
+      ],
+      "solution": "El rechazo intriga al lector y la respuesta llega con el episodio de la niebla.",
+      "hint": "Relaciona la oferta con lo que ocurre en diciembre."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Por qué don Cipriano soltó las riendas durante la niebla?",
+      "options": [
+        "Porque se había quedado dormido sobre la montura.",
+        "Porque confiaba en que la yegua conocía el camino mejor que él en ese momento.",
+        "Porque quería que Canela corriera para llegar antes.",
+        "Porque la comadre se lo había recomendado."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay señal de sueño.",
+        "Correcta: le dice «tú sabes» y la deja guiar.",
+        "Canela no corre: avanza con paso lento.",
+        "La comadre no estaba presente."
+      ],
+      "solution": "Don Cipriano deja que Canela guíe porque ya no ve nada y ella evita zanjas y barrancos.",
+      "hint": "Fíjate en lo que le dice a la yegua."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 26–27: «soltó las riendas, se acomodó en la montura y le dijo con voz tranquila»",
+        "Líneas 24–25: «Cualquier otro jinete habría apretado las riendas y se habría perdido entre los barrancos»",
+        "Líneas 3–5: «Los muchachos del pueblo se burlaban de ella cuando la veían pasar cargando leña»",
+        "Líneas 31–32: «Llegaron al rancho dos horas después de lo normal, pero llegaron»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: muestra su calma y su confianza al soltar el control.",
+        "Habla de otros jinetes, no de la razón de don Cipriano.",
+        "Se refiere a las burlas de los muchachos.",
+        "Habla del retraso, no de la confianza."
+      ],
+      "solution": "El gesto de soltar las riendas con voz tranquila revela confianza.",
+      "hint": "Busca la acción exacta del jinete.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué quiere decir don Cipriano con «Hay animales que corren muy rápido, pero casi todos corren sin saber a dónde van»?",
+      "options": [
+        "Que la rapidez sirve de poco si no se tiene conocimiento del camino.",
+        "Que los animales rápidos son siempre peligrosos.",
+        "Que Canela era rápida de joven.",
+        "Que las yeguas son mejores que los caballos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: valora la experiencia sobre la velocidad.",
+        "No habla de peligro.",
+        "El texto la describe como lenta siempre.",
+        "No compara yeguas y caballos."
+      ],
+      "solution": "Contrapone la velocidad con saber el rumbo, y Canela tiene lo segundo.",
+      "hint": "Piensa en lo que Canela sí hizo en la niebla."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Cuál es la idea central del cuento?",
+      "options": [
+        "Los animales viejos deben jubilarse.",
+        "El verdadero valor de algo puede no estar en lo que parece ni en su precio.",
+        "Es mejor aceptar el dinero antes de que sea tarde.",
+        "La niebla de la sierra es peligrosa en diciembre."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se plantea la jubilación de animales.",
+        "Correcta: la yegua vale por su conocimiento del camino.",
+        "El cuento defiende lo contrario.",
+        "La niebla es el escenario, no el tema."
+      ],
+      "solution": "Canela parecía poco valiosa, pero su conocimiento salvó a su dueño.",
+      "hint": "Considera qué le da valor a Canela."
+    }
+  ]
+}

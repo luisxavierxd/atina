@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de $(5x^2 - 3x + 1) - (2x^2 - 7x - 4)$?",
+  "options": [
+    "$3x^2 + 4x + 5$",
+    "$3x^2 - 10x - 3$",
+    "$3x^2 + 4x - 3$",
+    "$7x^2 - 10x - 3$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: se cambia el signo de todos los términos del segundo paréntesis.",
+    "No cambió los signos al quitar el paréntesis.",
+    "Cambió el signo de los dos primeros términos pero no el del último.",
+    "Sumó los polinomios en lugar de restarlos."
+  ],
+  "solution": "$5x^2-3x+1-2x^2+7x+4 = 3x^2 + 4x + 5$.",
+  "hint": "El signo menos afecta a los tres términos del segundo paréntesis.",
+  "check": {
+    "answer": "3*x^2+4*x+5",
+    "options": [
+      "3*x^2+4*x+5",
+      "3*x^2-10*x-3",
+      "3*x^2+4*x-3",
+      "7*x^2-10*x-3"
+    ]
+  }
+}

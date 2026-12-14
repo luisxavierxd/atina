@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un taxi en Mérida cobra $\\$20$ de banderazo más $\\$8$ por kilómetro. Si un pasajero pagó $\\$76$, ¿cuántos kilómetros recorrió?",
+  "options": [
+    "$7$",
+    "$\\frac{19}{2}$",
+    "$12$",
+    "$56$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $20 + 8k = 76$, $k = 7$.",
+    "No restó el banderazo: $76 \\div 8$.",
+    "Sumó el banderazo en lugar de restarlo: $96 \\div 8$.",
+    "Restó el banderazo pero no dividió entre $8$."
+  ],
+  "solution": "$20 + 8k = 76 \\Rightarrow 8k = 56 \\Rightarrow k = 7$.",
+  "hint": "El banderazo se paga una sola vez; réstalo antes de dividir.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "7",
+      "Rational(19,2)",
+      "12",
+      "56"
+    ]
+  }
+}

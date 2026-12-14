@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la forma simplificada de $\\sqrt{45}$?",
+  "options": [
+    "$3\\sqrt{5}$",
+    "$5\\sqrt{3}$",
+    "$3\\sqrt{15}$",
+    "$9\\sqrt{5}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $\\sqrt{45}=\\sqrt{9\\cdot5}=3\\sqrt5$.",
+    "Incorrecta: intercambia el coeficiente y el radicando.",
+    "Incorrecta: saca $\\sqrt9$ pero multiplica el $3$ restante por el radicando.",
+    "Incorrecta: saca el $9$ de la raíz sin extraerle la raíz cuadrada."
+  ],
+  "solution": "1. Buscamos el mayor cuadrado que divide a $45$: $9$.\n2. $\\sqrt{45}=\\sqrt9\\cdot\\sqrt5=3\\sqrt5$.",
+  "hint": "Descompón 45 como un cuadrado perfecto por otro número.",
+  "check": {
+    "answer": "3*sqrt(5)",
+    "options": [
+      "3*sqrt(5)",
+      "5*sqrt(3)",
+      "3*sqrt(15)",
+      "9*sqrt(5)"
+    ]
+  }
+}

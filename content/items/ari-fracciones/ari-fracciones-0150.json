@@ -1,0 +1,25 @@
+{
+  "id": "ari-fracciones-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.27,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un negocio se compraron $\\frac{1}{3}$ kg de maíz para pozole el lunes y $\\frac{1}{4}$ kg el martes. ¿Cuántos kilogramos se compraron en total?",
+  "answer": "7/12",
+  "accept": [],
+  "solution": "Se busca un denominador común: $\\text{mcm}(3,4)=12$.\n\n$\\frac{1}{3} + \\frac{1}{4} = \\frac{4}{12} + \\frac{3}{12} = \\frac{7}{12}$.",
+  "hint": "Convierte ambas fracciones a un denominador común antes de operar.",
+  "check": {
+    "answer": "Rational(7,12)"
+  }
+}

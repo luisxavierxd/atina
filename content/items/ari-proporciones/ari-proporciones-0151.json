@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.43,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una tienda de la ciudad de Puebla vende una bicicleta en $2400$ pesos y ofrece un descuento del $10\\%$. ¿Cuántos pesos se pagan con el descuento?",
+  "answer": "2160",
+  "accept": [],
+  "solution": "El descuento es $10\\%$ de $2400$: $2400\\times \\frac{10}{100}=240$.\n\nPrecio final: $2400-240=2160$ pesos.",
+  "hint": "Calcula el monto del descuento y réstalo del precio original.",
+  "check": {
+    "answer": "2160"
+  }
+}

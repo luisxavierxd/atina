@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Al escribir $45\\,000$ en notación científica se obtiene:",
+  "options": [
+    "$4.5 \\times 10^{-4}$",
+    "$4.5 \\times 10^{3}$",
+    "$4.5 \\times 10^{4}$",
+    "$4.5 \\times 10^{5}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: usa un exponente negativo, que corresponde a números menores que $1$.",
+    "Incorrecta: mueve la coma sólo $3$ lugares.",
+    "Correcta: hay que mover la coma $4$ lugares: $4.5\\times10^4=45\\,000$.",
+    "Incorrecta: mueve la coma $5$ lugares."
+  ],
+  "solution": "1. Colocamos la coma tras el primer dígito: $4.5$.\n2. La movimos $4$ lugares a la izquierda, así que el exponente es $4$.\n3. $45\\,000=4.5\\times10^4$.",
+  "hint": "Cuenta cuántos lugares se mueve la coma decimal.",
+  "check": {
+    "answer": "45000",
+    "options": [
+      "Rational(45,100000)",
+      "4500",
+      "45000",
+      "450000"
+    ]
+  }
+}

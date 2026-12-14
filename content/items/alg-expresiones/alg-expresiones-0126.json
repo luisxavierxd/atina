@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la forma simplificada de $\\dfrac{x^2 - 9}{x^2 + 6x + 9}$, con $x \\neq -3$?",
+  "options": [
+    "$\\dfrac{x + 3}{x - 3}$",
+    "$\\dfrac{x - 3}{x + 3}$",
+    "$\\dfrac{x - 3}{(x + 3)^2}$",
+    "$-\\dfrac{1}{6x}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Invirtió el cociente.",
+    "Correcta: $\\frac{(x-3)(x+3)}{(x+3)^2}$ y se cancela un $(x+3)$.",
+    "Factorizó, pero no canceló el factor común $(x+3)$ en el denominador.",
+    "Tachó $x^2$ y $9$ como si fueran términos comunes."
+  ],
+  "solution": "$x^2-9 = (x-3)(x+3)$ y $x^2+6x+9 = (x+3)^2$. Se cancela $(x+3)$ y queda $\\frac{x-3}{x+3}$.",
+  "hint": "Factoriza numerador y denominador antes de cancelar.",
+  "check": {
+    "answer": "(x-3)/(x+3)",
+    "options": [
+      "(x+3)/(x-3)",
+      "(x-3)/(x+3)",
+      "(x-3)/(x+3)^2",
+      "-1/(6*x)"
+    ]
+  }
+}

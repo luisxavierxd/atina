@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0088",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": 0.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0088",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "En el primer párrafo, la comparación «como reconocen los marineros las tormentas» sugiere que doña Refugio",
+      "options": [
+        "se asustaba con facilidad ante los inspectores.",
+        "identificaba el problema desde lejos gracias a su experiencia.",
+        "había trabajado en un barco.",
+        "esperaba una tormenta esa tarde."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No muestra miedo, sino familiaridad.",
+        "Correcta: los marineros reconocen las tormentas por experiencia.",
+        "La comparación no es literal.",
+        "No se habla del clima."
+      ],
+      "solution": "La comparación alude a un conocimiento que da la práctica.",
+      "hint": "Piensa por qué un marinero reconocería una tormenta."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "En el tercer párrafo, ¿qué significa «sentenció» (línea 20)?",
+      "options": [
+        "Dijo con tono firme, como una regla indiscutible",
+        "Preguntó con timidez",
+        "Gritó con enojo",
+        "Susurró para que nadie escuchara"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: expresa su principio como una máxima.",
+        "No hay duda en la frase.",
+        "No hay enojo.",
+        "No hay indicio de susurro."
+      ],
+      "solution": "Presenta una norma, como si fuera una sentencia.",
+      "hint": "Mira el tipo de frase que sigue al verbo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué sugiere la imagen de la libreta «como un animal que se ha dormido»?",
+      "options": [
+        "Que la libreta pesaba demasiado.",
+        "Que la intención de multar quedó inactiva mientras comía y conversaba.",
+        "Que Ricardo se quedó dormido.",
+        "Que doña Refugio guardó la libreta en su delantal."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se refiere al peso.",
+        "Correcta: la libreta, símbolo de la inspección, permanece quieta.",
+        "Quien duerme es el animal figurado, no Ricardo.",
+        "La libreta sigue en el mostrador."
+      ],
+      "solution": "La libreta cerrada representa la multa que no llega.",
+      "hint": "Piensa para qué sirve la libreta."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Por qué doña Refugio no le mostró de inmediato la credencial al inspector?",
+      "options": [
+        "Porque la había perdido.",
+        "Porque creía, como su marido, que primero se debe atender a quien tiene hambre.",
+        "Porque quería esconderla para no pagar.",
+        "Porque no sabía leer la fecha."
+      ],
+      "answer": 1,
+      "explanations": [
+        "La sacó de su delantal.",
+        "Correcta: su respuesta final y su lema lo apoyan.",
+        "Estaba vigente: no tenía por qué esconderla.",
+        "No hay mención de ese problema."
+      ],
+      "solution": "Aplica el principio de «primero se come» y alimenta a Ricardo antes del trámite.",
+      "hint": "Recuerda el dicho de su marido."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 19–20: «Primero se come, luego se multa —sentenció—. Así lo decía mi difunto marido, que en paz descanse»",
+        "Líneas 14–15: «Ricardo iba a decir que estaba trabajando, pero su estómago se adelantó con un ruido largo y desagradable»",
+        "Líneas 26–27: «Para el tercero, doña Refugio ya le había prometido que le guardaría una docena para llevar a su mamá»",
+        "Líneas 34–35: «Ricardo la miró, la leyó dos veces y se puso colorado»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: expresa el principio que guía su conducta.",
+        "Muestra que el joven tenía hambre, pero no el principio de ella.",
+        "Muestra su generosidad, no la razón de demorar la credencial.",
+        "Muestra la reacción del joven."
+      ],
+      "solution": "Su lema explica su actuación.",
+      "hint": "Busca la frase atribuida a su marido.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la idea central del cuento?",
+      "options": [
+        "Los inspectores siempre cometen abusos.",
+        "Con amabilidad y generosidad, doña Refugio desarma la severidad de un inspector sin necesidad de discutir.",
+        "Doña Refugio vende tamales ilegalmente.",
+        "Ricardo extraña su pueblo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El cuento no generaliza.",
+        "Correcta: resume el desarrollo y el desenlace con humor.",
+        "Tenía permiso vigente.",
+        "Es un detalle, no la idea central."
+      ],
+      "solution": "Los tamales y las preguntas sustituyen la discusión y la multa nunca llega.",
+      "hint": "Resume qué ocurre entre ambos personajes."
+    }
+  ]
+}

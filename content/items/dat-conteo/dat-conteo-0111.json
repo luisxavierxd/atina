@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Cinco amigos se mandan un mensaje de felicitación: cada uno escribe uno a cada uno de los otros cuatro. ¿Cuántos mensajes se envían en total?",
+  "options": [
+    "10",
+    "15",
+    "20",
+    "25"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Divide entre $2$, como si cada par intercambiara un solo mensaje.",
+    "Suma $5+4+3+2+1$.",
+    "Correcto: $5\\cdot4=20$.",
+    "Incluye mensajes de cada uno a sí mismo ($5\\cdot5$)."
+  ],
+  "solution": "Cada uno escribe $4$ mensajes: $5\\cdot4=20$.",
+  "hint": "Cada persona manda a todas las demás menos a ella misma.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{100} - \\sqrt{36}$?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$16$",
+    "$64$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $10-6=4$.",
+    "Incorrecta: resta dentro de la raíz: $\\sqrt{100-36}=\\sqrt{64}$.",
+    "Incorrecta: suma $10+6$ en lugar de restar.",
+    "Incorrecta: calcula $100-36$ y no saca la raíz."
+  ],
+  "solution": "1. $\\sqrt{100}=10$ y $\\sqrt{36}=6$.\n2. $10-6=4$.",
+  "hint": "Calcula cada raíz por separado antes de restar.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "64"
+    ]
+  }
+}

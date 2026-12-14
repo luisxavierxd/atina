@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una papelería, $3$ lápices y $2$ gomas cuestan $31$ pesos, y $2$ lápices con $1$ goma cuestan $18$ pesos. ¿Cuánto cuesta una goma?",
+  "options": [
+    "$5$ pesos",
+    "$8$ pesos",
+    "$13$ pesos",
+    "$16$ pesos"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el precio del lápiz.",
+    "Es correcta: $l=5$ y $g=18-10=8$.",
+    "Es la suma de los precios de un lápiz y una goma.",
+    "Es el costo de dos gomas."
+  ],
+  "solution": "Sean $l$ el lápiz y $g$ la goma: $3l+2g=31$ y $2l+g=18$. Multiplica la segunda por $2$: $4l+2g=36$. Al restar $3l+2g=31$ queda $l=5$. Entonces $g=18-10=8$.",
+  "hint": "Multiplica la segunda ecuación por $2$ y réstale la primera.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "5",
+      "8",
+      "13",
+      "16"
+    ]
+  }
+}

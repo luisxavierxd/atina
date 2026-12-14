@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un grupo hay $6$ mujeres y $4$ hombres. Se forma una comisión de $3$ personas con al menos un hombre. ¿Cuántas comisiones distintas hay?",
+  "options": [
+    "20",
+    "100",
+    "120",
+    "144"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Cuenta únicamente las comisiones sin hombres.",
+    "Correcto: $\\binom{10}{3}-\\binom{6}{3}=120-20=100$.",
+    "Cuenta todas las comisiones, sin restringir.",
+    "Elige un hombre y luego $2$ más ($4\\cdot\\binom{9}{2}$), contando de más."
+  ],
+  "solution": "Total: $120$. Sin hombres: $\\binom{6}{3}=20$. Con al menos uno: $100$.",
+  "hint": "Es más fácil contar el complemento.",
+  "check": {
+    "answer": "100",
+    "options": [
+      "20",
+      "100",
+      "120",
+      "144"
+    ]
+  }
+}

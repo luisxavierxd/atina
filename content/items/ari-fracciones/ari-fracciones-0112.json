@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.31,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Los $\\frac{2}{3}$ del dinero de una colecta equivalen a $12$ pesos. ¿Cuánto dinero se juntó en total?",
+  "options": [
+    "$8$",
+    "$18$",
+    "$21$",
+    "$36$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se multiplicó la parte por la fracción en lugar de dividir.",
+    "Correcta. $12\\div \\frac{2}{3}=18$.",
+    "Incorrecta. Se invirtió bien pero se sumó una cantidad extra.",
+    "Incorrecta. Se multiplicó solo por el denominador."
+  ],
+  "solution": "Si $\\frac{2}{3}$ del total es $12$, cada $\\frac{1}{3}$ vale $12\\div 2=6$ y el total es $6\\times 3=18$.",
+  "hint": "Si conoces la parte, divide entre la fracción (o multiplica por su inverso) para hallar el total.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "8",
+      "18",
+      "21",
+      "36"
+    ]
+  }
+}

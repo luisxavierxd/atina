@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $\\dfrac{5}{x - 1} = \\dfrac{3}{x + 1}$?",
+  "options": [
+    "$-4$",
+    "$-1$",
+    "$4$",
+    "$8$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $5(x+1) = 3(x-1)$.",
+    "Distribuyó mal: $5x + 5 = 3x + 3$.",
+    "Cometió un error de signo: $5x - 5 = 3x + 3$.",
+    "Llegó a $2x = -8$ y perdió el signo del resultado al dividir."
+  ],
+  "solution": "$5(x+1) = 3(x-1) \\Rightarrow 5x + 5 = 3x - 3 \\Rightarrow 2x = -8 \\Rightarrow x = -4$.",
+  "hint": "Multiplica en cruz.",
+  "check": {
+    "answer": "-4",
+    "options": [
+      "-4",
+      "-1",
+      "4",
+      "8"
+    ]
+  }
+}

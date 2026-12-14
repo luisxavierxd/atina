@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la factorización de $2x^2 + 7x + 3$?",
+  "options": [
+    "$(2x + 1)(x + 3)$",
+    "$(2x + 3)(x + 1)$",
+    "$(2x - 1)(x - 3)$",
+    "$(2x + 1)(x - 3)$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: da $2x^2 + 6x + x + 3$.",
+    "Intercambió los números: da $2x^2 + 5x + 3$.",
+    "Los signos dan $-7x$ en el término central.",
+    "Con $-3$ el término central sería $-5x$."
+  ],
+  "solution": "Se busca $(2x + a)(x + b)$ con $ab = 3$ y $2b + a = 7$: $a = 1$, $b = 3$. Así $(2x+1)(x+3)$.",
+  "hint": "Prueba parejas de factores de $3$ y revisa el término central.",
+  "check": {
+    "answer": "(2*x+1)*(x+3)",
+    "options": [
+      "(2*x+1)*(x+3)",
+      "(2*x+3)*(x+1)",
+      "(2*x-1)*(x-3)",
+      "(2*x+1)*(x-3)"
+    ]
+  }
+}

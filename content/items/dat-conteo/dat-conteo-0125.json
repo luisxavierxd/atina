@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números pares de $3$ cifras distintas se pueden formar con los dígitos $1,2,3,4,5,6$?",
+  "options": [
+    "60",
+    "90",
+    "120",
+    "216"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $3\\cdot5\\cdot4=60$.",
+    "No descuenta la cifra de las unidades al llenar las otras ($3\\cdot6\\cdot5$).",
+    "Cuenta todos los números sin exigir que sean pares.",
+    "Permite repetir cifras ($6^3$)."
+  ],
+  "solution": "Unidades: $2,4$ o $6$ ($3$ opciones). Centenas: $5$. Decenas: $4$. Total $60$.",
+  "hint": "Empieza por la restricción: la cifra de las unidades.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "60",
+      "90",
+      "120",
+      "216"
+    ]
+  }
+}

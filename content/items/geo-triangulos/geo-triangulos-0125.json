@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Tres tramos de un sendero forman un triángulo cuyos ángulos interiores están en la razón $2:3:4$. ¿Cuánto mide el ángulo mayor?",
+  "options": [
+    "$20^\\circ$",
+    "$40^\\circ$",
+    "$60^\\circ$",
+    "$80^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es el valor de una sola parte; faltó multiplicar por $4$.",
+    "Es el ángulo menor, correspondiente a la parte $2$.",
+    "Es el ángulo intermedio, correspondiente a la parte $3$.",
+    "Los ángulos son $40^\\circ$, $60^\\circ$ y $80^\\circ$; el mayor mide $80^\\circ$."
+  ],
+  "solution": "Las partes suman $2+3+4=9$, y $180^\\circ\\div 9=20^\\circ$ por parte.\n\nÁngulo mayor: $4\\times20^\\circ=80^\\circ$.",
+  "hint": "Divide $180^\\circ$ entre la suma de las partes de la razón.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "20",
+      "40",
+      "60",
+      "80"
+    ]
+  }
+}

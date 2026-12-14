@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una secante. Dos ángulos colaterales internos miden $(3x+10)^\\circ$ y $(2x+30)^\\circ$. ¿Cuál es el valor de $x$?",
+  "answer": "28",
+  "accept": [],
+  "solution": "Colaterales internos entre paralelas son suplementarios:\n\n$(3x+10)+(2x+30)=180\\Rightarrow 5x=140\\Rightarrow x=28$.",
+  "hint": "Los colaterales internos suman $180^\\circ$.",
+  "check": {
+    "answer": "28"
+  }
+}

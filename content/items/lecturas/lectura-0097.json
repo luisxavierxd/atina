@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0097",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -0.72,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0097",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es el propósito principal de la carta?",
+      "options": [
+        "Contar la historia de la banda municipal.",
+        "Describir cómo se hace el tamal.",
+        "Invitar a Sofía a mantenerse en contacto con su pueblo y aceptar que cambia mientras ella no está.",
+        "Reprochar a Sofía por haberse ido."
+      ],
+      "answer": 2,
+      "explanations": [
+        "La banda aparece solo de pasada.",
+        "Los tamales solo adornan la escena.",
+        "Correcto: la abuela pide mantenerse al tanto y comprender el cambio.",
+        "No hay reproche, hay afecto."
+      ],
+      "solution": "El cuarto párrafo concentra su petición.",
+      "hint": "Pregúntate qué quiere lograr la abuela con la carta."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En el tercer párrafo, la frase «como un cuadro colgado en la pared» (líneas 17–18) se usa para decir que el pueblo",
+      "options": [
+        "está en venta.",
+        "permanece sin cambios, esperando a quien se fue.",
+        "es muy hermoso.",
+        "está decorado con pinturas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se menciona venta.",
+        "Correcto: la abuela advierte contra imaginar al pueblo inmóvil.",
+        "No se trata de belleza.",
+        "El cuadro es una imagen figurada, no literal."
+      ],
+      "solution": "La abuela introduce la imagen para luego negarla: «No es así».",
+      "hint": "Lee la oración siguiente."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Qué se puede inferir sobre cómo ve la abuela las posibles diferencias que Sofía hallará al volver?",
+      "options": [
+        "Como un motivo para no regresar.",
+        "Como una señal de que el pueblo la olvidó.",
+        "Como algo natural que no debe tomarse como traición.",
+        "Como un error de las autoridades."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Nada sugiere no volver.",
+        "La abuela dice que no lo tome como traición.",
+        "Correcto: lo presenta como prueba de que el pueblo estuvo vivo.",
+        "No se habla de autoridades."
+      ],
+      "solution": "La abuela dice cómo tomarlo.",
+      "hint": "Busca la recomendación que da a Sofía."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Línea 33: «Cuídate del frío y de las promesas fáciles»",
+        "Línea 7: «Anoche pasé por la plaza del pueblo»",
+        "Líneas 33–34: «Yo cuido tu cuarto, que huele a naranja»",
+        "Líneas 21–22: «No lo tomes como una traición. Tómalo como una prueba de que estuvo vivo mientras no mirabas»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es un consejo distinto.",
+        "Solo ubica una escena.",
+        "Habla del cuarto, no de los cambios.",
+        "Correcto: indica cómo interpretar los cambios."
+      ],
+      "solution": "La respuesta anterior se basa en una recomendación explícita.",
+      "hint": "Busca el consejo sobre los cambios.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En «las palomas no pagaban renta», el recuerdo de la pregunta de Sofía niña sirve sobre todo para",
+      "options": [
+        "explicar por qué hay palomas en la plaza.",
+        "dar un toque cálido y humorístico que humaniza el recuerdo.",
+        "mostrar que Sofía era mal estudiante.",
+        "criticar los precios de las rentas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No explica ninguna causa.",
+        "Correcto: la ocurrencia infantil aporta ternura y humor.",
+        "Nada sugiere eso.",
+        "No hay crítica económica."
+      ],
+      "solution": "Piensa en el tono de la anécdota.",
+      "hint": "Observa la reacción que busca provocar."
+    }
+  ]
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jwge-cc"
+    "batch": "2026-12-12-jwge-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados. 1. Luego, mezcló todo con la leche. 2. Marta quiso preparar un licuado. 3. Primero, peló dos plátanos.",
   "options": [

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántas ordenaciones distintas (con o sin sentido) pueden hacerse con todas las letras de la palabra CASA?",
+  "options": [
+    "6",
+    "8",
+    "12",
+    "24"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Divide entre $4$ en lugar de $2$.",
+    "Calcula $2^3$.",
+    "Correcto: $\\frac{4!}{2!}=12$, pues la letra A se repite.",
+    "Calcula $4!$ sin considerar las A repetidas."
+  ],
+  "solution": "$4!=24$ ordenaciones, pero al intercambiar las dos A no cambia la palabra: $24/2=12$.",
+  "hint": "Cambiar las dos A entre sí no produce otra ordenación.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "24"
+    ]
+  }
+}

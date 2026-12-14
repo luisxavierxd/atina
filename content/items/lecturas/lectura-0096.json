@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0096",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -0.86,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0096",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Qué idea expresa mejor el conjunto del diario?",
+      "options": [
+        "Las casas nuevas siempre son menos cómodas que las viejas.",
+        "Los hermanos suelen olvidar su infancia.",
+        "La mudanza es un trámite práctico que se resuelve con buena organización.",
+        "Mudarse implica despedirse de objetos y rutinas que guardan la memoria familiar."
+      ],
+      "answer": 3,
+      "explanations": [
+        "No se afirma que la casa nueva sea menos cómoda.",
+        "Es un detalle, no la idea central.",
+        "El diario se concentra en lo emocional, no en lo organizativo.",
+        "Correcto: los objetos (llaves, mesa, libreta) cargan recuerdos y la mudanza obliga a despedirse."
+      ],
+      "solution": "Cada entrada se detiene en un objeto cargado de sentido.",
+      "hint": "Piensa qué comparten las llaves, la mesa y la libreta."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Por qué la madre se resistía a tocar la repisa de la entrada?",
+      "options": [
+        "Porque conservar las llaves ahí le daba la sensación de que la casa seguía siendo suya.",
+        "Porque quería regalar la repisa a los vecinos.",
+        "Porque era un mueble muy pesado.",
+        "Porque la repisa estaba rota."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: ella lo explica: mientras las llaves estén en su lugar, la casa sigue siendo suya.",
+        "No se menciona regalo.",
+        "El texto no habla de peso.",
+        "No se menciona que estuviera rota."
+      ],
+      "solution": "La madre da su propia razón en la entrada del miércoles.",
+      "hint": "Relee lo que ella dice sobre las llaves."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 8–9: «me miró como si hubiera propuesto vender al perro»",
+        "Línea 9: «Dejé la repisa en paz»",
+        "Líneas 6–7: «Dice que ahí van las llaves y que, mientras las llaves estén en su lugar, esta casa sigue siendo la nuestra»",
+        "Línea 26: «Mamá colgó las llaves en un gancho de la cocina»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Muestra su reacción, no su razón.",
+        "Es la decisión de la narradora.",
+        "Correcto: expone la razón de la madre.",
+        "Pertenece a la casa nueva."
+      ],
+      "solution": "Solo una opción incluye la explicación de la madre.",
+      "hint": "Busca la oración con «mientras».",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "En la entrada del viernes, ¿qué significa que la mesa se veía «vulnerable» (línea 21)?",
+      "options": [
+        "Demasiado grande para el camión.",
+        "Expuesta e indefensa, fuera de su lugar habitual.",
+        "Fuerte y resistente.",
+        "Muy antigua."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se habla de tamaño.",
+        "Correcto: está boca abajo y con las patas al aire, es decir, indefensa.",
+        "Lo opuesto a lo que se describe.",
+        "No se habla de edad."
+      ],
+      "solution": "La imagen de la mesa boca abajo ilumina el término.",
+      "hint": "Fíjate cómo está la mesa en el camión."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "Al final, la narradora dice que a veces uno guarda cosas ajenas porque «son la única prueba de que el pasado ocurrió de verdad». ¿Qué sugiere esta idea?",
+      "options": [
+        "Que los objetos pequeños pueden sostener la memoria cuando todo lo demás cambia.",
+        "Que la libreta no tiene valor.",
+        "Que el pasado es una invención de la memoria.",
+        "Que lo ajeno debe devolverse siempre."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: la libreta es un testimonio material de lo vivido.",
+        "Le atribuye valor probatorio.",
+        "Afirma que el pasado ocurrió de verdad.",
+        "El texto sugiere lo contrario: la narradora duda en devolverla."
+      ],
+      "solution": "La frase explica por qué guardó la libreta.",
+      "hint": "Piensa en lo que la libreta prueba."
+    }
+  ]
+}

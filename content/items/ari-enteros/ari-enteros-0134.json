@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un torneo de dominó en Mérida, un equipo gana $3$ puntos por partida ganada y pierde $2$ puntos por partida perdida. Tras $10$ partidas tiene $10$ puntos. ¿Cuántas partidas ganó?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: con $4$ ganadas y $6$ perdidas: $12-12=0$.",
+    "Incorrecta: con $5$ ganadas y $5$ perdidas: $15-10=5$.",
+    "Correcta: con $6$ ganadas y $4$ perdidas: $18-8=10$.",
+    "Incorrecta: con $7$ ganadas y $3$ perdidas: $21-6=15$."
+  ],
+  "solution": "1. Sea $g$ las ganadas; perdidas $=10-g$.\n2. $3g-2(10-g)=10$ da $5g=30$.\n3. $g=6$.",
+  "hint": "Si gana g, ¿cuántas perdió? Plantea los puntos totales.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

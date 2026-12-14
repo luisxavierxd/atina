@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El largo de un rectángulo excede en $5$ cm al doble de su ancho, y su perímetro es de $58$ cm. ¿Cuál es su área?",
+  "options": [
+    "$29\\text{ cm}^2$",
+    "$84\\text{ cm}^2$",
+    "$168\\text{ cm}^2$",
+    "$232\\text{ cm}^2$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el semiperímetro, no el área.",
+    "Divide el área entre $2$, como si fuera un triángulo.",
+    "Es correcta: $w=8$, $l=21$ y $8\\times 21=168$.",
+    "Multiplica el ancho por el semiperímetro $29$."
+  ],
+  "solution": "Sean $w$ el ancho y $l=2w+5$ el largo. Entonces $2(w+2w+5)=58$, así $3w+5=29$ y $w=8$. El largo es $21$ y el área es $8\\times 21=168\\text{ cm}^2$.",
+  "hint": "Primero halla el ancho con el perímetro.",
+  "check": {
+    "answer": "168",
+    "options": [
+      "29",
+      "84",
+      "168",
+      "232"
+    ]
+  }
+}

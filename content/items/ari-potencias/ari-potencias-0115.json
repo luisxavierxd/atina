@@ -1,0 +1,45 @@
+{
+  "id": "ari-potencias-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "draft",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $(-2)^3$?",
+  "options": [
+    "$-8$",
+    "$-6$",
+    "$6$",
+    "$8$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: un exponente impar conserva el signo: $(-2)(-2)(-2)=-8$.",
+    "Incorrecta: multiplica $-2\\cdot3$ en lugar de elevar.",
+    "Incorrecta: multiplica $2\\cdot3$ y pierde el signo.",
+    "Incorrecta: cree que el resultado siempre es positivo."
+  ],
+  "solution": "1. $(-2)(-2)=4$.\n2. $4\\cdot(-2)=-8$.",
+  "hint": "Multiplica tres veces el número −2 y vigila el signo.",
+  "check": {
+    "answer": "-8",
+    "options": [
+      "-8",
+      "-6",
+      "6",
+      "8"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0001"
+  ]
+}

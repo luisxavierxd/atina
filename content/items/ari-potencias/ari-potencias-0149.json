@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una célula mide $2\\times10^{-5}$ m de largo. ¿Cuántas células colocadas en fila cubren $3$ mm ($3\\times10^{-3}$ m)? Escribe la cantidad.",
+  "answer": "150",
+  "accept": [],
+  "solution": "1. $\\frac{3\\times10^{-3}}{2\\times10^{-5}}=1.5\\times10^{2}$.\n2. $=150$.",
+  "hint": "Divide coeficientes y resta exponentes.",
+  "check": {
+    "answer": "150"
+  }
+}

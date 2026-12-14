@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos rectas paralelas son cortadas por una secante. Dos ángulos alternos internos miden $(5x-20)^\\circ$ y $(3x+10)^\\circ$. ¿Cuánto mide cada uno de esos ángulos?",
+  "options": [
+    "$15^\\circ$",
+    "$55^\\circ$",
+    "$75^\\circ$",
+    "$125^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el valor de $x$, no la medida del ángulo.",
+    "Con $x=15$: $5(15)-20=55$ y $3(15)+10=55$.",
+    "Calculó $5x$ sin restar $20$.",
+    "Tomó el suplemento ($180^\\circ-55^\\circ$); los alternos internos son iguales."
+  ],
+  "solution": "Los alternos internos entre paralelas son iguales:\n\n$5x-20=3x+10\\Rightarrow 2x=30\\Rightarrow x=15$.\n\nÁngulo: $5(15)-20=55^\\circ$.",
+  "hint": "Iguala las dos expresiones, resuelve $x$ y sustituye.",
+  "check": {
+    "answer": "55",
+    "options": [
+      "15",
+      "55",
+      "75",
+      "125"
+    ]
+  }
+}

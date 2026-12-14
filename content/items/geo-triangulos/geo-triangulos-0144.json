@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una rampa forma un ángulo de $38^\\circ$ con el piso. ¿Cuántos grados mide el ángulo que forma la rampa con una pared vertical perpendicular al piso (el complemento de $38^\\circ$)?",
+  "answer": "52",
+  "accept": [],
+  "solution": "Complementarios suman $90^\\circ$: $90^\\circ-38^\\circ=52^\\circ$.",
+  "hint": "Los complementarios suman $90^\\circ$.",
+  "check": {
+    "answer": "52"
+  }
+}

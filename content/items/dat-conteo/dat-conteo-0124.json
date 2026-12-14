@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una reunión hay $10$ personas y cada una saluda de mano exactamente una vez a cada una de las otras. ¿Cuántos saludos hay en total?",
+  "options": [
+    "45",
+    "55",
+    "90",
+    "100"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $\\binom{10}{2}=45$.",
+    "Suma $1+2+\\dots+10$, contando un saludo de más.",
+    "Cuenta cada saludo dos veces ($10\\cdot9$).",
+    "Incluye saludos de cada persona consigo misma."
+  ],
+  "solution": "Cada persona saluda a $9$: $10\\cdot9=90$. Cada saludo se contó dos veces: $45$.",
+  "hint": "Un saludo entre A y B es el mismo que entre B y A.",
+  "check": {
+    "answer": "45",
+    "options": [
+      "45",
+      "55",
+      "90",
+      "100"
+    ]
+  }
+}

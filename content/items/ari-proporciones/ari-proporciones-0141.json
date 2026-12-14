@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una persona deposita $6000$ pesos en una cuenta que paga $8\\%$ de interés simple anual. ¿Cuántos pesos tendrá en total después de $18$ meses?",
+  "options": [
+    "$720$",
+    "$6360$",
+    "$6480$",
+    "$6720$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Solo se calculó el interés, sin sumar el capital.",
+    "Incorrecta. Se prorrateó mal el tiempo.",
+    "Incorrecta. Se calculó el interés de un año completo.",
+    "Correcta. Interés: $720$; total: $6720$."
+  ],
+  "solution": "Interés anual: $6000\\times \\frac{8}{100}=480$.\n\nPara $18$ meses: $480\\times \\frac{18}{12}=720$.\n\nTotal: $6000+720=6720$ pesos.",
+  "hint": "Calcula el interés de un año y ajústalo a los meses; luego suma el capital.",
+  "check": {
+    "answer": "6720",
+    "options": [
+      "720",
+      "6360",
+      "6480",
+      "6720"
+    ]
+  }
+}

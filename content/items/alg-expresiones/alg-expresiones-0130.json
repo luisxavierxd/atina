@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Al desarrollar $(x + 3)(x - 8)$ se obtiene un trinomio. ¿Cuál es el coeficiente de $x$?",
+  "options": [
+    "$-24$",
+    "$-5$",
+    "$5$",
+    "$11$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Ése es el término independiente, no el de $x$.",
+    "Correcta: $-8x + 3x = -5x$.",
+    "Error de signo al sumar $3 - 8$.",
+    "Sumó $3 + 8$."
+  ],
+  "solution": "$(x+3)(x-8) = x^2 - 8x + 3x - 24 = x^2 - 5x - 24$. El coeficiente de $x$ es $-5$.",
+  "hint": "El término de $x$ sale de sumar los dos productos cruzados.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-24",
+      "-5",
+      "5",
+      "11"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "La ecuación $x^2-kx+25=0$, con $k>0$, tiene una única solución real. ¿Cuánto vale esa solución?",
+  "options": [
+    "$\\frac{5}{2}$",
+    "$5$",
+    "$10$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la mitad de la solución.",
+    "Es correcta: $k=10$ y $(x-5)^2=0$.",
+    "Es el valor de $k$, no de la solución.",
+    "Es el término independiente."
+  ],
+  "solution": "Una sola solución requiere $k^2-100=0$, así que $k=10$. La ecuación es $x^2-10x+25=(x-5)^2=0$ y la solución es $x=5$.",
+  "hint": "El discriminante debe valer cero; luego resuelve la ecuación.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "Rational(5,2)",
+      "5",
+      "10",
+      "25"
+    ]
+  }
+}

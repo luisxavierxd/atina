@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve $3(x - 2) = 2x + 9$. ¿Cuál es el valor de $x$?",
+  "answer": "15",
+  "accept": [],
+  "solution": "$3x - 6 = 2x + 9 \\Rightarrow x = 15$.",
+  "hint": "Distribuye el $3$ y junta las $x$.",
+  "check": {
+    "answer": "15"
+  }
+}

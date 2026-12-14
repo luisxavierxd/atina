@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números de $2$ cifras distintas pueden formarse con los dígitos $2,4,6,8$?",
+  "options": [
+    "6",
+    "8",
+    "12",
+    "16"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calcula $\\binom{4}{2}$, ignorando que $24$ y $42$ son números distintos.",
+    "Suma $4+4$.",
+    "Correcto: $4\\cdot3=12$.",
+    "Permite repetir cifras ($4^2$)."
+  ],
+  "solution": "Decenas: $4$ opciones; unidades: $3$ (no se repite). Total $12$.",
+  "hint": "El orden de las cifras cambia el número.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ]
+  }
+}

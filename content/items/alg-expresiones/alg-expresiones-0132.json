@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de simplificar $(x + 2)^2 - (x - 2)^2$?",
+  "options": [
+    "$8$",
+    "$8x$",
+    "$2x^2 + 8$",
+    "$4x$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Usó $(x\\pm2)^2 = x^2 + 4$ y olvidó los términos centrales.",
+    "Correcta: $(x^2 + 4x + 4) - (x^2 - 4x + 4)$.",
+    "Sumó los dos cuadrados en vez de restarlos.",
+    "Sólo restó uno de los dos términos $\\pm 4x$."
+  ],
+  "solution": "$(x^2+4x+4) - (x^2-4x+4) = 8x$.",
+  "hint": "Desarrolla ambos cuadrados y resta con cuidado de los signos.",
+  "check": {
+    "answer": "8*x",
+    "options": [
+      "8",
+      "8*x",
+      "2*x^2+8",
+      "4*x"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.33,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un congreso hay $800$ asistentes. El $25\\%$ son extranjeros y, de ellos, el $40\\%$ habla español. ¿Cuántos asistentes extranjeros hablan español?",
+  "options": [
+    "$80$",
+    "$200$",
+    "$320$",
+    "$520$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $800\\times 0.25=200$ y $200\\times 0.4=80$.",
+    "Incorrecta. Solo se calculó el primer porcentaje.",
+    "Incorrecta. Se aplicó el segundo porcentaje al total de asistentes.",
+    "Incorrecta. Se sumaron los porcentajes."
+  ],
+  "solution": "Extranjeros: $800\\times \\frac{25}{100}=200$.\n\nQue hablan español: $200\\times \\frac{40}{100}=80$.",
+  "hint": "El segundo porcentaje se aplica a un subgrupo, no al total.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "80",
+      "200",
+      "320",
+      "520"
+    ]
+  }
+}

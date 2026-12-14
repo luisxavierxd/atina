@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un buzo de Cozumel se encuentra a $18$ m bajo el nivel del mar (posición $-18$). Sube $7$ m y luego desciende $12$ m. ¿En qué posición queda?",
+  "options": [
+    "$-37$",
+    "$-23$",
+    "$-11$",
+    "$1$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resta los $7$ m al subir: $-18-7-12$.",
+    "Correcta: $-18+7-12=-11-12=-23$.",
+    "Incorrecta: olvida el descenso de $12$ m y se queda con $-18+7$.",
+    "Incorrecta: suma los $12$ m al descender: $-18+7+12$."
+  ],
+  "solution": "1. Subir $7$ m: $-18+7=-11$.\n2. Descender $12$ m: $-11-12=-23$.\n3. Queda en la posición $-23$ (23 m bajo el nivel del mar).",
+  "hint": "Subir suma y descender resta; ve paso por paso.",
+  "check": {
+    "answer": "-23",
+    "options": [
+      "-37",
+      "-23",
+      "-11",
+      "1"
+    ]
+  }
+}

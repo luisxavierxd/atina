@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jwge-cc"
+    "batch": "2026-12-12-jwge-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "segmentId": "segmento-0039",
   "questions": [

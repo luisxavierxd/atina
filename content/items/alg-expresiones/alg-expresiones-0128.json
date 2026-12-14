@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Para qué valor positivo de $k$ la expresión $x^2 + kx + 36$ es un trinomio cuadrado perfecto?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$18$",
+    "$72$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sólo tomó la raíz de $36$.",
+    "Correcta: $(x+6)^2 = x^2 + 12x + 36$.",
+    "Calculó $36 \\div 2$.",
+    "Calculó $2 \\cdot 36$ en vez de $2 \\cdot 6$."
+  ],
+  "solution": "Si $x^2 + kx + 36 = (x+6)^2$, entonces $k = 2 \\cdot 6 = 12$.",
+  "hint": "El término central de un cuadrado perfecto es el doble producto de las raíces.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "72"
+    ]
+  }
+}

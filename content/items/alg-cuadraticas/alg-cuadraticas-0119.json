@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.15,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Sin resolver la ecuación $x^2+9x+14=0$, ¿cuánto suman sus soluciones?",
+  "options": [
+    "$-14$",
+    "$-9$",
+    "$9$",
+    "$14$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el producto de las soluciones.",
+    "Es correcta: la suma de las soluciones es $-b/a=-9$.",
+    "Olvida el signo negativo: la suma es $-b/a$.",
+    "Es el término independiente."
+  ],
+  "solution": "Para $ax^2+bx+c=0$, la suma de las soluciones es $-\\frac{b}{a}=-9$. (Las soluciones son $-2$ y $-7$.)",
+  "hint": "Recuerda que la suma de las soluciones es $-b/a$.",
+  "check": {
+    "answer": "-9",
+    "options": [
+      "-14",
+      "-9",
+      "9",
+      "14"
+    ]
+  }
+}

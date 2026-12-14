@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un puesto del mercado de Mérida, un kilo de mango cuesta el triple que un kilo de limón. Entre un kilo de mango y uno de limón se pagan $64$ pesos. ¿Cuánto cuesta el kilo de mango?",
+  "options": [
+    "$16$ pesos",
+    "$32$ pesos",
+    "$48$ pesos",
+    "$192$ pesos"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el precio del limón, no el del mango.",
+    "Resulta de dividir $64$ entre $2$, como si ambos costaran lo mismo.",
+    "Es correcta: si el limón cuesta $l$, el mango cuesta $3l$ y $l+3l=64$.",
+    "Multiplica $64$ por $3$ en lugar de repartir el total en $4$ partes."
+  ],
+  "solution": "Sea $l$ el precio del limón y $m=3l$ el del mango. Entonces $l+3l=64$, así que $4l=64$ y $l=16$. El mango cuesta $m=3(16)=48$ pesos.",
+  "hint": "Llama $l$ al precio del limón y escribe el del mango en términos de $l$.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "16",
+      "32",
+      "48",
+      "192"
+    ]
+  }
+}

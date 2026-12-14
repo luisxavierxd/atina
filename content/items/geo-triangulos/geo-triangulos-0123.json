@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el terreno triangular $ABC$, el ángulo exterior en $C$ mide $130^\\circ$ y el ángulo interior en $A$ mide $70^\\circ$. ¿Cuánto mide el ángulo interior en $B$?",
+  "options": [
+    "$50^\\circ$",
+    "$60^\\circ$",
+    "$110^\\circ$",
+    "$200^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calculó el ángulo interior en $C$ ($180^\\circ-130^\\circ$), no el de $B$.",
+    "El ángulo exterior es la suma de los dos interiores no adyacentes: $130^\\circ-70^\\circ=60^\\circ$.",
+    "Restó $70^\\circ$ de $180^\\circ$ sin usar el ángulo exterior.",
+    "Sumó $130^\\circ+70^\\circ$ en lugar de restar."
+  ],
+  "solution": "El ángulo exterior en $C$ es igual a $A+B$.\n\n$130^\\circ=70^\\circ+B\\Rightarrow B=60^\\circ$.\n\nComprobación: interior en $C$ $=50^\\circ$ y $70+60+50=180$.",
+  "hint": "El ángulo exterior de un triángulo es igual a la suma de los dos interiores no adyacentes.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "50",
+      "60",
+      "110",
+      "200"
+    ]
+  }
+}

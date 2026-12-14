@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El techo de un cobertizo tiene forma de triángulo isósceles con lados de $10\\text{ m}$, $10\\text{ m}$ y $12\\text{ m}$. ¿Cuál es su área en $\\text{m}^2$?",
+  "answer": "48",
+  "accept": [],
+  "solution": "Altura sobre la base de $12$: $\\sqrt{10^2-6^2}=8$.\n\nÁrea $=\\tfrac12(12)(8)=48\\text{ m}^2$.",
+  "hint": "Traza la altura sobre el lado desigual.",
+  "check": {
+    "answer": "48"
+  }
+}

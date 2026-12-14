@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Luis y Marta ponen dinero para un negocio en la razón $1:4$ y ganan en total $1250$ pesos, que se reparten en proporción a lo que aportaron. ¿Cuántos pesos le tocan a Marta?",
+  "options": [
+    "$50$",
+    "$250$",
+    "$625$",
+    "$1000$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se trató la razón como un porcentaje.",
+    "Incorrecta. Se calculó el valor de una parte, no de las partes que le tocan.",
+    "Incorrecta. Se repartió en partes iguales.",
+    "Correcta. Cada parte vale $1250\\div 5=250$; a Marta le tocan $4$ partes: $1000$."
+  ],
+  "solution": "El total de partes es $1+4=5$.\n\nCada parte vale $1250\\div 5=250$ pesos.\n\nMarta recibe $4\\times 250=1000$ pesos.",
+  "hint": "Suma las partes de la razón para saber en cuántas se divide el total.",
+  "check": {
+    "answer": "1000",
+    "options": [
+      "50",
+      "250",
+      "625",
+      "1000"
+    ]
+  }
+}

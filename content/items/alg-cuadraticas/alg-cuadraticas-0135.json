@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución mayor de la ecuación $x^2-4x+1=0$?",
+  "options": [
+    "$2-\\sqrt{3}$",
+    "$2+\\sqrt{3}$",
+    "$2+2\\sqrt{3}$",
+    "$4+2\\sqrt{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la solución menor.",
+    "Es correcta: $x=\\frac{4\\pm\\sqrt{12}}{2}=2\\pm\\sqrt{3}$.",
+    "Divide solo $-b$ entre $2$ y no el radical $\\sqrt{12}$.",
+    "Olvida dividir entre $2a=2$."
+  ],
+  "solution": "Con $a=1$, $b=-4$, $c=1$: $x=\\dfrac{4\\pm\\sqrt{16-4}}{2}=\\dfrac{4\\pm2\\sqrt{3}}{2}=2\\pm\\sqrt{3}$. La mayor es $2+\\sqrt{3}$.",
+  "hint": "Aplica la fórmula general y simplifica $\\sqrt{12}$.",
+  "check": {
+    "answer": "2+sqrt(3)",
+    "options": [
+      "2-sqrt(3)",
+      "2+sqrt(3)",
+      "2+2*sqrt(3)",
+      "4+2*sqrt(3)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un triángulo isósceles, cada ángulo de la base mide la tercera parte del ángulo del vértice. ¿Cuántos grados mide el ángulo del vértice?",
+  "answer": "108",
+  "accept": [],
+  "solution": "Base $x$ cada uno, vértice $3x$: $x+x+3x=180^\\circ\\Rightarrow x=36^\\circ$.\n\nVértice: $3(36^\\circ)=108^\\circ$.",
+  "hint": "Plantea $x+x+3x=180$.",
+  "check": {
+    "answer": "108"
+  }
+}

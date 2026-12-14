@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Un depósito tiene forma de prisma cuya base es un triángulo rectángulo de catetos $3\\text{ m}$ y $4\\text{ m}$, y su altura es de $10\\text{ m}$. ¿Cuál es su volumen?",
   "options": [

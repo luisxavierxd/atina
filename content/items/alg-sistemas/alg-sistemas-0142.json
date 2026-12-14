@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $\\dfrac{x+y}{3}+\\dfrac{x-y}{2}=6$ y $\\dfrac{x+y}{2}-\\dfrac{x-y}{4}=5$, ¿cuál es el valor de $x$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$8$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el valor de $\\frac{x-y}{2}$.",
+    "Es el valor de $y$.",
+    "Es correcta: $x+y=12$ y $x-y=4$ dan $x=8$.",
+    "Es el valor de $x+y$."
+  ],
+  "solution": "Sean $u=x+y$ y $v=x-y$. Entonces $\\frac{u}{3}+\\frac{v}{2}=6$ da $2u+3v=36$, y $\\frac{u}{2}-\\frac{v}{4}=5$ da $2u-v=20$. Al restar, $4v=16$ y $v=4$; luego $u=12$. Así $x=\\frac{u+v}{2}=8$.",
+  "hint": "Llama $u=x+y$ y $v=x-y$ y quita los denominadores.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "12"
+    ]
+  }
+}

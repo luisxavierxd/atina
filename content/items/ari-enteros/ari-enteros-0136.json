@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un número entre $100$ y $150$ deja residuo $3$ al dividirse entre $4$ y entre $6$, y además es múltiplo de $5$. ¿Cuál es?",
+  "options": [
+    "$111$",
+    "$123$",
+    "$135$",
+    "$147$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: cumple los residuos, pero no es múltiplo de $5$.",
+    "Incorrecta: cumple los residuos, pero no es múltiplo de $5$.",
+    "Correcta: $135=12\\cdot11+3$ y es múltiplo de $5$.",
+    "Incorrecta: cumple los residuos, pero no es múltiplo de $5$."
+  ],
+  "solution": "1. mcm$(4,6)=12$, así que $n=12k+3$.\n2. Entre $100$ y $150$: $111,123,135,147$.\n3. El único múltiplo de $5$ es $135$.",
+  "hint": "Los números con ese residuo son 12k+3.",
+  "check": {
+    "answer": "135",
+    "options": [
+      "111",
+      "123",
+      "135",
+      "147"
+    ]
+  }
+}

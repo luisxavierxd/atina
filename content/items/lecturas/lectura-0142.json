@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0142",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-datos",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0142",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "Según los datos, ¿aproximadamente qué porcentaje de los habitantes de Valle Hondo estaba inscrito como socio en 1980?",
+      "options": [
+        "Alrededor del 7 %.",
+        "Alrededor del 26 %.",
+        "Alrededor del 15 %.",
+        "Alrededor del 44 %."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es aproximadamente la proporción de 1950 (1 800 entre 24 000).",
+        "No corresponde a la división 6 300 entre 41 000.",
+        "6 300 socios entre 41 000 habitantes da cerca de 15 %.",
+        "Confunde socios con libros por habitante o con otra cifra."
+      ],
+      "solution": "Se divide 6 300 entre 41 000: unos 0.15, es decir, 15 %.",
+      "hint": "Divide los socios entre la población de 1980."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En 2010, ¿cuántos préstamos hizo en promedio cada socio durante el año?",
+      "options": [
+        "Alrededor de 5.",
+        "Alrededor de 12.",
+        "Alrededor de 8.",
+        "Alrededor de 61."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es el promedio de 1950 (9 000 entre 1 800).",
+        "61 000 préstamos entre 5 100 socios da casi 12.",
+        "Se acerca al promedio de 1980 (52 000 entre 6 300), no al de 2010.",
+        "Es el total de préstamos, no el promedio por socio."
+      ],
+      "solution": "Se divide 61 000 entre 5 100.",
+      "hint": "Usa los préstamos y los socios de 2010."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué puede inferirse de los datos de 1980 a 2010 sobre quienes siguieron inscritos?",
+      "options": [
+        "Que usaban la biblioteca con más intensidad que los socios de antes.",
+        "Que leían libros de menor calidad.",
+        "Que eran más numerosos que en 1980.",
+        "Que vivían todos cerca de las sucursales cerradas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Con menos socios, los préstamos totales aumentaron.",
+        "Los datos no permiten juzgar la calidad.",
+        "Los socios disminuyeron de 6 300 a 5 100.",
+        "Dos sucursales cerraron, y nada indica que vivieran cerca de ellas."
+      ],
+      "solution": "Compara cuántos socios había con cuántos préstamos.",
+      "hint": "Piensa en qué cambió y qué no."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 24–25: «los préstamos no: pasaron de 52 000 a 61 000 al año entre 1980 y 2010»",
+        "Líneas 14–15: «El resultado fue notable: los préstamos pasaron de 9 000 al año en 1950 a 52 000 en 1980»",
+        "Líneas 20–21: «En 1998 el ayuntamiento cerró dos de las cuatro sucursales por recortes de presupuesto»",
+        "Líneas 6–7: «Para 2010, el acervo alcanzaba los 38 000 libros»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Muestra que, con menos socios, los préstamos aumentaron.",
+        "Se refiere al periodo 1950-1980.",
+        "Habla de una causa posible, no del uso de los socios restantes.",
+        "Habla del acervo, no de los préstamos."
+      ],
+      "solution": "La cita debe contrastar socios y préstamos.",
+      "hint": "Busca el periodo en que los socios bajaron.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué sostiene Rosario Téllez sobre la disminución de socios?",
+      "options": [
+        "Que se debe únicamente al internet.",
+        "Que se debe únicamente al recorte presupuestal.",
+        "Que no ocurrió, porque los préstamos aumentaron.",
+        "Que no puede atribuirse a una sola causa, pues los registros no permiten medir el peso de cada una."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Ella advierte contra culpar solo a las pantallas.",
+        "También advierte contra atribuirlo solo al recorte.",
+        "Los socios sí disminuyeron; los préstamos aumentaron.",
+        "Rechaza las explicaciones simples y reconoce los límites de los registros."
+      ],
+      "solution": "Su advertencia aparece en el último párrafo.",
+      "hint": "Relee la postura de la archivista."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $5(x - 2) = 3x + 6$?",
+  "options": [
+    "$-2$",
+    "$4$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Restó $6 - 10$ al pasar términos.",
+    "No distribuyó el $5$ sobre el $-2$ ($5x - 2 = 3x + 6$) y llegó a $x = 4$.",
+    "Correcta: $5x - 10 = 3x + 6$, $2x = 16$.",
+    "Llegó a $2x = 16$ y no dividió entre $2$."
+  ],
+  "solution": "$5x - 10 = 3x + 6 \\Rightarrow 2x = 16 \\Rightarrow x = 8$.",
+  "hint": "Distribuye el $5$ en todo el paréntesis.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-2",
+      "4",
+      "8",
+      "16"
+    ]
+  }
+}

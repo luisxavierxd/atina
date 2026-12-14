@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\dfrac{6\\times10^{8}}{3\\times10^{5}}$?",
+  "options": [
+    "$2 \\times 10^{-3}$",
+    "$2 \\times 10^{2}$",
+    "$2 \\times 10^{3}$",
+    "$2 \\times 10^{13}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resta los exponentes al revés: $5-8$.",
+    "Incorrecta: calcula mal $8-5$ como $2$.",
+    "Correcta: $6\\div3=2$ y $10^{8-5}=10^3$.",
+    "Incorrecta: suma los exponentes en lugar de restarlos."
+  ],
+  "solution": "1. Dividimos coeficientes: $6\\div3=2$.\n2. Restamos exponentes: $8-5=3$.\n3. Resultado: $2\\times10^3$.",
+  "hint": "Al dividir potencias de 10, los exponentes se restan.",
+  "check": {
+    "answer": "2000",
+    "options": [
+      "Rational(2,1000)",
+      "200",
+      "2000",
+      "2*10^13"
+    ]
+  }
+}

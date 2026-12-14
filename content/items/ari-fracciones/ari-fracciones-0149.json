@@ -1,0 +1,25 @@
+{
+  "id": "ari-fracciones-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.88,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Rosa compra 5 paquetes de galletas de $15.7$ pesos cada uno y paga con un billete de $150$ pesos. ¿Cuánto recibe de cambio, en pesos?",
+  "answer": "71.5",
+  "accept": [],
+  "solution": "Total: $5\\times 15.7=78.5$ pesos.\n\nCambio: $150-78.5=71.5$ pesos.",
+  "hint": "Calcula primero cuánto cuesta toda la compra.",
+  "check": {
+    "answer": "Rational(143,2)"
+  }
+}

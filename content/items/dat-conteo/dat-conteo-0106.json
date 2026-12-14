@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Cuatro primos se toman una foto formando una fila de izquierda a derecha. ¿De cuántas maneras distintas pueden acomodarse los $4$?",
+  "options": [
+    "10",
+    "12",
+    "16",
+    "24"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Suma $4+3+2+1$ en vez de multiplicar.",
+    "Se detiene después de dos lugares ($4\\cdot 3$).",
+    "Permite que una misma persona ocupe dos lugares ($4\\cdot4$).",
+    "Correcto: $4!=4\\cdot3\\cdot2\\cdot1=24$."
+  ],
+  "solution": "Para el primer lugar hay $4$ opciones, para el segundo $3$, luego $2$ y $1$: $4\\cdot3\\cdot2\\cdot1=24$.",
+  "hint": "Cada lugar que se llena deja una persona menos para el siguiente.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "10",
+      "12",
+      "16",
+      "24"
+    ]
+  }
+}

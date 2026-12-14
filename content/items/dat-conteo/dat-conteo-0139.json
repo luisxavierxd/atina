@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Tres parejas se sientan en una mesa redonda de $6$ sillas y cada pareja debe quedar junta. Dos acomodos que difieren por rotación son iguales. ¿Cuántos acomodos distintos hay?",
+  "options": [
+    "8",
+    "16",
+    "48",
+    "120"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Olvida ordenar las parejas en el círculo.",
+    "Correcto: $(3-1)!\\cdot2^3=16$.",
+    "Usa $3!\\cdot2^3$, sin descontar rotaciones.",
+    "Calcula $5!$."
+  ],
+  "solution": "Se ordenan las $3$ parejas en círculo: $2!=2$ formas; cada pareja puede intercambiar lugares: $2^3=8$. Total $16$.",
+  "hint": "Trata a cada pareja como un solo bloque.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "8",
+      "16",
+      "48",
+      "120"
+    ]
+  }
+}

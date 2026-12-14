@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\dfrac{\\sqrt{75}}{\\sqrt{3}}+\\sqrt{16}$?",
+  "options": [
+    "$5$",
+    "$9$",
+    "$21$",
+    "$29$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: olvida sumar $\\sqrt{16}$.",
+    "Correcta: $\\sqrt{25}+4=5+4=9$.",
+    "Incorrecta: resta en lugar de sumar: $25-4$.",
+    "Incorrecta: no extrae la raíz de $25$: $25+4$."
+  ],
+  "solution": "1. $\\frac{\\sqrt{75}}{\\sqrt3}=\\sqrt{\\frac{75}{3}}=\\sqrt{25}=5$.\n2. $\\sqrt{16}=4$.\n3. $5+4=9$.",
+  "hint": "Combina las dos raíces del cociente en una sola.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "5",
+      "9",
+      "21",
+      "29"
+    ]
+  }
+}

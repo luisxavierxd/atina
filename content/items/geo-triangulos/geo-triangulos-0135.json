@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una tirolesa une las puntas de dos postes verticales de $3\\text{ m}$ y $9\\text{ m}$ de altura, separados $8\\text{ m}$ en el suelo plano. ¿Cuánto mide el cable que une ambas puntas?",
+  "options": [
+    "$6\\text{ m}$",
+    "$8\\text{ m}$",
+    "$9\\text{ m}$",
+    "$10\\text{ m}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Dio solo la diferencia de alturas.",
+    "Dio solo la separación horizontal.",
+    "Tomó la altura del poste mayor como longitud del cable.",
+    "Diferencia de alturas $6$ y separación $8$: $\\sqrt{6^2+8^2}=10$."
+  ],
+  "solution": "Se forma un triángulo rectángulo con catetos $9-3=6$ y $8$.\n\n$\\sqrt{6^2+8^2}=\\sqrt{100}=10\\text{ m}$.",
+  "hint": "Dibuja un triángulo rectángulo cuyo cateto vertical sea la diferencia de alturas.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "10"
+    ]
+  }
+}

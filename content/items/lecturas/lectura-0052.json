@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jwge-cc"
+    "batch": "2026-12-12-jwge-cc",
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "llm: q2: nota: Falta punto o coma después de «(línea 30)»."
   },
   "passageId": "lectura-0052",
   "questions": [

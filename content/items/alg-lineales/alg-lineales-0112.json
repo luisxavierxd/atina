@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve la ecuación $\\dfrac{x}{4} + 3 = 8$. ¿Cuál es el valor de $x$?",
+  "options": [
+    "$5$",
+    "$20$",
+    "$32$",
+    "$44$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restó $8 - 3$ pero no multiplicó por $4$.",
+    "Correcta: $\\frac{x}{4} = 5$, así que $x = 20$.",
+    "Multiplicó $8$ por $4$ sin restar el $3$.",
+    "Sumó $3$ a $8$ antes de multiplicar por $4$."
+  ],
+  "solution": "$\\frac{x}{4} = 8 - 3 = 5 \\Rightarrow x = 20$.",
+  "hint": "Resta $3$ en ambos lados y luego multiplica por $4$.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "5",
+      "20",
+      "32",
+      "44"
+    ]
+  }
+}

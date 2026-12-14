@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.99,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una papelería, 8 cuadernos cuestan $120$ pesos. Con la misma tarifa, ¿cuánto cuestan 10 cuadernos, en pesos?",
+  "options": [
+    "$15$",
+    "$96$",
+    "$122$",
+    "$150$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se calculó el valor unitario y no se multiplicó por la nueva cantidad.",
+    "Incorrecta. Se dividió entre la cantidad nueva en lugar de multiplicar.",
+    "Incorrecta. Se resolvió con sumas en vez de proporciones.",
+    "Correcta. $120\\div 8=15$ por unidad y $15\\times 10=150$."
+  ],
+  "solution": "Valor unitario: $120\\div 8=15$.\n\nPara 10: $15\\times 10=150$.",
+  "hint": "Calcula primero cuánto corresponde a una unidad.",
+  "check": {
+    "answer": "150",
+    "options": [
+      "15",
+      "96",
+      "122",
+      "150"
+    ]
+  }
+}

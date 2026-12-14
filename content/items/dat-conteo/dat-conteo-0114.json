@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un código de $3$ dígitos usa los dígitos del $1$ al $9$ y no puede repetir ninguno. ¿Cuántos códigos distintos hay?",
+  "options": [
+    "27",
+    "84",
+    "504",
+    "729"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Multiplica $9\\cdot3$, sin descontar dígitos usados.",
+    "Calcula $\\binom{9}{3}$, ignorando el orden.",
+    "Correcto: $9\\cdot8\\cdot7=504$.",
+    "Permite repetir dígitos ($9^3$)."
+  ],
+  "solution": "$9$ opciones, luego $8$, luego $7$: $504$.",
+  "hint": "Cada dígito usado ya no está disponible.",
+  "check": {
+    "answer": "504",
+    "options": [
+      "27",
+      "84",
+      "504",
+      "729"
+    ]
+  }
+}

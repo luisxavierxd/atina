@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Los números $a$ y $b$ cumplen $a + b = 10$ y $a^2 + b^2 = 58$. ¿Cuál es el valor de $ab$?",
+  "answer": "21",
+  "accept": [],
+  "solution": "$(a+b)^2 = a^2 + b^2 + 2ab \\Rightarrow 100 = 58 + 2ab \\Rightarrow ab = 21$.",
+  "hint": "Eleva al cuadrado $a + b = 10$.",
+  "check": {
+    "answer": "21"
+  }
+}

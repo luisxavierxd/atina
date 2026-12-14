@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Las cifras de un número de dos cifras suman $11$. Si se invierte el orden de las cifras, el número aumenta en $27$. ¿Cuál es el número original?",
+  "options": [
+    "$29$",
+    "$38$",
+    "$47$",
+    "$74$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Sus cifras suman $11$, pero al invertirlas el número aumenta en $63$, no en $27$.",
+    "Sus cifras suman $11$, pero al invertirlas el número aumenta en $45$, no en $27$.",
+    "Es correcta: $a=4$, $b=7$ y $74-47=27$.",
+    "Es el número invertido, no el original."
+  ],
+  "solution": "Sean $a$ la cifra de las decenas y $b$ la de las unidades: $a+b=11$. El número invertido menos el original: $(10b+a)-(10a+b)=9(b-a)=27$, así $b-a=3$. Entonces $b=7$ y $a=4$. El número es $47$.",
+  "hint": "Escribe el número como $10a+b$ y el invertido como $10b+a$.",
+  "check": {
+    "answer": "47",
+    "options": [
+      "29",
+      "38",
+      "47",
+      "74"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.65,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $4 - 2x = 10$?",
+  "options": [
+    "$-7$",
+    "$-3$",
+    "$3$",
+    "$7$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sumó $4$ a $10$ en lugar de restarlo.",
+    "Correcta: $-2x = 6$.",
+    "Perdió el signo negativo al dividir.",
+    "Sumó $4$ a $10$ y también perdió el signo."
+  ],
+  "solution": "$-2x = 10 - 4 = 6 \\Rightarrow x = -3$.",
+  "hint": "Pasa el $4$ restando al otro lado y divide entre $-2$.",
+  "check": {
+    "answer": "-3",
+    "options": [
+      "-7",
+      "-3",
+      "3",
+      "7"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "La ecuación $3x + k = 2x + 9$ tiene como solución $x = 4$. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$-5$",
+    "$1$",
+    "$5$",
+    "$21$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Restó al revés: $12 - 17$.",
+    "Calculó $9 - 8$ olvidando el $12$.",
+    "Correcta: $12 + k = 8 + 9$.",
+    "Sumó $12 + 9$."
+  ],
+  "solution": "Sustituye $x=4$: $12 + k = 8 + 9 \\Rightarrow k = 5$.",
+  "hint": "Si $x = 4$ es solución, sustitúyelo en ambos lados.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-5",
+      "1",
+      "5",
+      "21"
+    ]
+  }
+}

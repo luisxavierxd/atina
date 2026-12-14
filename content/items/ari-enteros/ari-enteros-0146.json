@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el mínimo común múltiplo de $14$ y $21$? Escribe el valor.",
+  "answer": "42",
+  "accept": [],
+  "solution": "1. $14=2\\cdot7$ y $21=3\\cdot7$.\n2. mcm$=2\\cdot3\\cdot7=42$.",
+  "hint": "Factoriza y toma cada primo una vez.",
+  "check": {
+    "answer": "42"
+  }
+}

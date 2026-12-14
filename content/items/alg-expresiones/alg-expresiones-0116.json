@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de desarrollar $(x + 6)(x - 6)$?",
+  "options": [
+    "$x^2 - 36$",
+    "$x^2 + 36$",
+    "$x^2 - 12x + 36$",
+    "$x^2 - 6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: es una diferencia de cuadrados, $x^2 - 6^2$.",
+    "Cambió el signo del término independiente.",
+    "Lo trató como $(x - 6)^2$.",
+    "No elevó el $6$ al cuadrado."
+  ],
+  "solution": "$(a + b)(a - b) = a^2 - b^2$, así que $(x+6)(x-6) = x^2 - 36$.",
+  "hint": "Los términos del medio se cancelan.",
+  "check": {
+    "answer": "x^2-36",
+    "options": [
+      "x^2-36",
+      "x^2+36",
+      "x^2-12*x+36",
+      "x^2-6"
+    ]
+  }
+}

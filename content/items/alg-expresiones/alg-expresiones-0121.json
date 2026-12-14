@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.65,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El piso de una bodega es un rectángulo de $(x + 2)$ m por $(x + 9)$ m. ¿Qué expresión representa su área?",
+  "options": [
+    "$x^2 + 18$",
+    "$x^2 + 11x + 11$",
+    "$2x + 11$",
+    "$x^2 + 11x + 18$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Multiplicó sólo los términos extremos.",
+    "Sumó $2 + 9$ en vez de multiplicarlos para el término independiente.",
+    "Sumó los lados (semiperímetro) en lugar de multiplicar.",
+    "Correcta: $(x+2)(x+9) = x^2 + 9x + 2x + 18$."
+  ],
+  "solution": "Área $= (x+2)(x+9) = x^2 + 9x + 2x + 18 = x^2 + 11x + 18$.",
+  "hint": "El área es largo por ancho; multiplica cada término con cada término.",
+  "check": {
+    "answer": "x^2+11*x+18",
+    "options": [
+      "x^2+18",
+      "x^2+11*x+11",
+      "2*x+11",
+      "x^2+11*x+18"
+    ]
+  }
+}

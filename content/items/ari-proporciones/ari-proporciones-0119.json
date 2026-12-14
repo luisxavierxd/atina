@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.58,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un vendedor recibe un sueldo base de $8000$ pesos al mes más una comisión del $4\\%$ de sus ventas. Si un mes vendió $20{,}000$ pesos, ¿cuánto ganó en total, en pesos?",
+  "options": [
+    "$800$",
+    "$8004$",
+    "$8800$",
+    "$16{,}000$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Solo se calculó la comisión, sin el sueldo base.",
+    "Incorrecta. Se sumó el porcentaje como si fueran pesos.",
+    "Correcta. Comisión: $800$; total: $8800$.",
+    "Incorrecta. Se desplazó mal el punto decimal."
+  ],
+  "solution": "Comisión: $20{,}000\\times \\frac{4}{100}=800$.\n\nTotal: $8000+800=8800$ pesos.",
+  "hint": "Calcula la comisión como porcentaje de las ventas y súmala al sueldo base.",
+  "check": {
+    "answer": "8800",
+    "options": [
+      "800",
+      "8004",
+      "8800",
+      "16000"
+    ]
+  }
+}

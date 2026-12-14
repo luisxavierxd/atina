@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.35,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución mayor de la ecuación $2x^2-7x+3=0$?",
+  "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{2}$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la solución menor.",
+    "Es el cociente $c/a$.",
+    "Es correcta: $(2x-1)(x-3)=0$ da $x=\\frac{1}{2}$ o $x=3$.",
+    "Es el producto $ac$."
+  ],
+  "solution": "Factoriza: $2x^2-7x+3=(2x-1)(x-3)$. Entonces $x=\\frac{1}{2}$ o $x=3$. La mayor es $3$.",
+  "hint": "Prueba factorizar como $(2x-\\_)(x-\\_)$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "Rational(1,2)",
+      "Rational(3,2)",
+      "3",
+      "6"
+    ]
+  }
+}

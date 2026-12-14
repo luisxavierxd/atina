@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números enteros del $1$ al $200$ son múltiplos de $3$ o de $5$ (o de ambos)?",
+  "options": [
+    "66",
+    "93",
+    "106",
+    "107"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Cuenta sólo los múltiplos de $3$.",
+    "Correcto: $66+40-13=93$.",
+    "Suma $66+40$ sin restar los múltiplos de $15$.",
+    "Cuenta los que no son múltiplos de $3$ ni de $5$."
+  ],
+  "solution": "Múltiplos de $3$: $66$; de $5$: $40$; de $15$: $13$. Total $66+40-13=93$.",
+  "hint": "Los múltiplos de $15$ se contaron dos veces.",
+  "check": {
+    "answer": "93",
+    "options": [
+      "66",
+      "93",
+      "106",
+      "107"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "La edad actual de Mateo, multiplicada por la edad que tendrá dentro de $3$ años, da $108$. ¿Cuántos años tiene Mateo hoy?",
+  "options": [
+    "$6$ años",
+    "$9$ años",
+    "$12$ años",
+    "$36$ años"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de estimar sin resolver la ecuación.",
+    "Es correcta: $x(x+3)=108$ da $x=9$.",
+    "Es la edad que tendrá dentro de $3$ años.",
+    "Resulta de $108\\div 3$."
+  ],
+  "solution": "Sea $x$ la edad actual: $x(x+3)=108$, es decir, $x^2+3x-108=0$ y $(x+12)(x-9)=0$. Como $x>0$, $x=9$.",
+  "hint": "La edad dentro de $3$ años es $x+3$.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "36"
+    ]
+  }
+}

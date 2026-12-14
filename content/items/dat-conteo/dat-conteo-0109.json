@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Para ir a una fiesta, Emilio elige una de sus $3$ playeras, uno de sus $4$ pantalones y uno de sus $2$ pares de tenis. ¿Cuántos atuendos distintos puede formar?",
+  "options": [
+    "9",
+    "12",
+    "24",
+    "64"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Suma $3+4+2$ en lugar de multiplicar.",
+    "Omite una de las prendas: $3\\cdot4$.",
+    "Correcto: $3\\cdot4\\cdot2=24$.",
+    "Calcula $4^3$, sin relación con el problema."
+  ],
+  "solution": "Se multiplican las opciones de cada prenda: $3\\cdot4\\cdot2=24$.",
+  "hint": "Piensa en tres decisiones sucesivas e independientes.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "9",
+      "12",
+      "24",
+      "64"
+    ]
+  }
+}

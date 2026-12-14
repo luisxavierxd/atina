@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la forma simplificada de $\\dfrac{x^2 - 5x + 6}{x^2 - 4}$, con $x \\neq \\pm 2$?",
+  "options": [
+    "$\\dfrac{x - 3}{x + 2}$",
+    "$\\dfrac{x - 3}{x - 2}$",
+    "$\\dfrac{x - 2}{x + 2}$",
+    "$\\dfrac{5x - 6}{4}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $\\frac{(x-2)(x-3)}{(x-2)(x+2)}$.",
+    "Factorizó el denominador como si fuera $(x-2)^2$.",
+    "Canceló $(x-2)$ pero cambió el otro factor del numerador.",
+    "Tachó $x^2$ en el numerador y en el denominador."
+  ],
+  "solution": "$\\frac{(x-2)(x-3)}{(x-2)(x+2)} = \\frac{x-3}{x+2}$.",
+  "hint": "Factoriza ambos polinomios y cancela el factor repetido.",
+  "check": {
+    "answer": "(x-3)/(x+2)",
+    "options": [
+      "(x-3)/(x+2)",
+      "(x-3)/(x-2)",
+      "(x-2)/(x+2)",
+      "(5*x-6)/4"
+    ]
+  }
+}

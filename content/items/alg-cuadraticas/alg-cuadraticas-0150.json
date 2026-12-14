@@ -1,0 +1,27 @@
+{
+  "id": "alg-cuadraticas-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución menor de la ecuación $6x^2-5x+1=0$? (Escribe el resultado como fracción.)",
+  "answer": "1/3",
+  "accept": [
+    "2/6"
+  ],
+  "solution": "Factoriza: $6x^2-5x+1=(3x-1)(2x-1)$. Entonces $x=\\frac{1}{3}$ o $x=\\frac{1}{2}$. La menor es $\\frac{1}{3}$.",
+  "hint": "Prueba factorizar como $(3x-\\_)(2x-\\_)$.",
+  "check": {
+    "answer": "Rational(1,3)"
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jwge-cc"
+    "batch": "2026-12-12-jwge-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados. 1. Después, se secó con una toalla. 2. Daniel se bañó con agua tibia. 3. Finalmente, se vistió y salió.",
   "options": [

@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.39,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un concierto escolar, $28$ asistentes son padres de familia, lo que representa el $35\\%$ del público. ¿Cuántas personas asistieron en total?",
+  "answer": "80",
+  "accept": [],
+  "solution": "$35\\%$ del total es $28$, así que el total es $28\\div 0.35=80$.",
+  "hint": "La parte es un porcentaje del total; divide la parte entre ese porcentaje en forma decimal.",
+  "check": {
+    "answer": "80"
+  }
+}

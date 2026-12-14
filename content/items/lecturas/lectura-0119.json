@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0119",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-datos",
+      "w": 1
+    }
+  ],
+  "b": -0.82,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0119",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "Según los datos, ¿cuánta energía deja de consumir la escuela al año con las lámparas LED?",
+      "options": [
+        "14 400 kWh",
+        "18 000 kWh",
+        "7 200 kWh",
+        "36 kWh"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es el consumo total de las lámparas fluorescentes, no el ahorro.",
+        "$18 000 es el ahorro en pesos, no en kWh.",
+        "La diferencia entre 14 400 kWh y 7 200 kWh es 7 200 kWh.",
+        "36 W es la potencia de una lámpara fluorescente, no un ahorro anual."
+      ],
+      "solution": "14 400 menos 7 200 es igual a 7 200.",
+      "hint": "Resta el consumo del LED al de la fluorescente."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "De acuerdo con la tabla de lámparas, ¿cuál de estas afirmaciones es correcta?",
+      "options": [
+        "La lámpara LED consume más potencia que la fluorescente.",
+        "El LED dura más de tres veces lo que dura la fluorescente.",
+        "La lámpara fluorescente es más cara que la LED.",
+        "Las dos lámparas duran lo mismo, pero el LED cuesta más."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El LED usa 18 W y la fluorescente, 36 W.",
+        "25 000 horas son más de tres veces las 8 000 horas de la fluorescente.",
+        "La fluorescente cuesta $48 y el LED, $95.",
+        "Su vida útil es muy distinta."
+      ],
+      "solution": "25 000 dividido entre 8 000 es poco más de 3.",
+      "hint": "Compara las filas de la tabla, columna por columna."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "En el tercer párrafo, ¿qué significa «inversión» (línea 22)?",
+      "options": [
+        "dinero que se gasta en algo con la expectativa de recuperarlo o ganar con ello",
+        "dinero que se pierde sin posibilidad de recuperarlo",
+        "dinero que se presta a la compañía eléctrica",
+        "cambio de lugar de las lámparas del plantel"
+      ],
+      "answer": 0,
+      "explanations": [
+        "El texto dice que los $19 000 «se recuperó» en poco más de un año.",
+        "El texto dice que se recupera.",
+        "No se habla de préstamos.",
+        "No se trata de mover las lámparas."
+      ],
+      "solution": "Una inversión es un gasto del que se espera retorno.",
+      "hint": "Fíjate en qué pasa con esos $19 000 al cabo de un año."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "Si la compañía eléctrica subiera la tarifa por kWh, ¿qué ocurriría con el ahorro en pesos de cambiar a LED?",
+      "options": [
+        "Disminuiría, porque se consumiría menos energía.",
+        "Sería igual, porque la tarifa no influye en los pesos ahorrados.",
+        "Desaparecería, porque las lámparas dejarían de funcionar.",
+        "Aumentaría, porque cada kWh ahorrado valdría más."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El consumo ahorrado no cambia por la tarifa.",
+        "El texto dice que el ahorro en pesos sí cambia con la tarifa.",
+        "Nada en el texto lo sugiere.",
+        "El ahorro en kWh sigue igual, pero cada uno costaría más."
+      ],
+      "solution": "Ahorro en pesos = kWh ahorrados × tarifa.",
+      "hint": "Piensa en la relación entre kWh y pesos."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 4–5: «Los estudiantes reunieron los datos de cada una y los resumieron en una tabla.»",
+        "Líneas 20–22: «Una lámpara LED cuesta casi el doble que una fluorescente, de modo que reemplazar las 200 piezas requería una inversión de $19 000.»",
+        "Líneas 27–28: «El ahorro de energía no depende de lo que cueste el kilowatt-hora, sino de cuánta potencia se deja de usar»",
+        "Líneas 30–32: «Los alumnos, además, propusieron un siguiente paso: apagar las luces de las aulas vacías durante el recreo»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Habla del método de los alumnos, no de la tarifa.",
+        "Habla del costo de las lámparas.",
+        "Distingue entre el ahorro de energía (fijo) y el ahorro en pesos (que depende de la tarifa).",
+        "Habla de una medida adicional, no de la tarifa."
+      ],
+      "solution": "La fuente es la oración que separa ahorro de energía y ahorro en pesos.",
+      "hint": "Busca la oración donde se menciona la tarifa.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

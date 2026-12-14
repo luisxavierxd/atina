@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.35,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un grupo de $32$ jóvenes va a una excursión. $\\frac{3}{8}$ se va en la primera camioneta y $\\frac{1}{4}$ de los restantes en la segunda. ¿Cuántos jóvenes quedan por transportar?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$12$",
+    "$15$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se multiplicaron las fracciones usadas en lugar de aplicarlas por separado.",
+    "Incorrecta. Se calculó solo la parte usada en el segundo paso.",
+    "Incorrecta. Se restaron ambas fracciones del total original.",
+    "Correcta. Después del primer paso quedan $20$ y luego $15$."
+  ],
+  "solution": "Primer paso: $32\\times\\left(1-\\frac{3}{8}\\right)=20$.\n\nSegundo paso: $20\\times\\left(1-\\frac{1}{4}\\right)=15$.",
+  "hint": "Calcula lo que queda después del primer paso y sobre ese resultado aplica la segunda fracción.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "3",
+      "5",
+      "12",
+      "15"
+    ]
+  }
+}

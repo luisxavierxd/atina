@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0090",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.33,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0090",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es la idea central del relato?",
+      "options": [
+        "Un panadero recién llegado roba una caja de cuotas.",
+        "Un inspector descubre que el supuesto robo fue simulado por quien lo denunció.",
+        "Una portera descubre al ladrón de un edificio.",
+        "Un plomero es acusado injustamente."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Ismael solo es una sospecha que se descarta.",
+        "Correcta: el inspector desmonta la versión del administrador.",
+        "Doña Chela solo aporta datos.",
+        "El plomero solo aparece en la lista."
+      ],
+      "solution": "Las pistas de la escalera muestran que nadie entró desde afuera.",
+      "hint": "Resume qué descubre Ruvalcaba y a quién señala."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Por qué el señor Galindo entrega rápidamente una lista de sospechosos?",
+      "options": [
+        "Para ayudar con seriedad a la investigación.",
+        "Para desviar la atención hacia otras personas.",
+        "Porque el inspector se la pidió con insistencia.",
+        "Porque quería irse del edificio."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Su actitud posterior lo contradice.",
+        "Correcta: la prisa y las acusaciones sin pruebas lo delatan.",
+        "El texto dice que él se la dio.",
+        "No hay indicio de que quisiera irse."
+      ],
+      "solution": "La prisa y la forma en que descalifica a Ismael sugieren que quiere apartar la sospecha.",
+      "hint": "Observa cómo la entrega y qué dice de cada sospechoso."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 10–11: «El señor Galindo le dio la lista de sospechosos con evidente prisa»",
+        "Líneas 8–9: «Estaba abierta, con el seguro doblado hacia fuera»",
+        "Líneas 18–19: «Ella estaba segura de que había visto a Ismael salir a las once y media»",
+        "Líneas 23–25: «Los escalones de metal estaban mojados, cubiertos de hojas pegadas por la lluvia»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la prisa revela su interés en señalar a otros.",
+        "Describe la ventana, no su actitud.",
+        "Es un dato sobre Ismael.",
+        "Describe la escalera."
+      ],
+      "solution": "El narrador destaca la prisa con que ofrece los nombres.",
+      "hint": "Busca la acción de Galindo.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué es el «alféizar» (línea 25) mencionado en el cuarto párrafo?",
+      "options": [
+        "Una escalera de metal",
+        "El borde inferior de una ventana",
+        "Una puerta de servicio",
+        "Una cerradura antigua"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es la escalera de incendios, no el alféizar.",
+        "Correcta: es la repisa de la ventana.",
+        "No se trata de una puerta.",
+        "No es una cerradura."
+      ],
+      "solution": "El alféizar se encuentra en la parte baja de la ventana, por donde se entraría.",
+      "hint": "Piensa en la ventana abierta."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué indicio principal demuestra que nadie entró desde la escalera de incendios?",
+      "options": [
+        "La escalera, el alféizar y el piso no tenían huellas, lodo ni agua ni hojas movidas pese a la lluvia.",
+        "El panadero había regresado a las seis y media.",
+        "La ventana estaba abierta.",
+        "El administrador tenía las manos temblorosas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: con lluvia, quien entrara habría dejado rastro.",
+        "Ese dato no prueba cómo entró alguien.",
+        "Una ventana abierta puede simularse.",
+        "El nerviosismo no es una prueba concluyente."
+      ],
+      "solution": "El inspector explica que con esta lluvia quien entre deja rastro, y no había ninguno.",
+      "hint": "Recuerda lo que halló en la escalera y el alféizar."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "Cuando el inspector dice «Debe de ser un ladrón muy limpio», emplea",
+      "options": [
+        "una ironía para señalar que la versión del administrador no es creíble.",
+        "un elogio sincero al ladrón.",
+        "una pregunta que busca información.",
+        "una descripción literal del ladrón."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: dice lo contrario de lo que piensa para evidenciar la mentira.",
+        "No elogia a nadie.",
+        "No es una pregunta.",
+        "No hay ladrón real: es una burla."
+      ],
+      "solution": "La ironía muestra que ningún ladrón entra sin dejar huella con lluvia.",
+      "hint": "Piensa en lo que realmente quiere decir."
+    }
+  ]
+}

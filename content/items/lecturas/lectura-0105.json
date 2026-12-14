@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0105",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0105",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los glaciares de roca se derriten más rápido que los de hielo limpio.",
+        "Los glaciares de roca ya abastecen de agua a todas las comunidades de montaña.",
+        "Los satélites permiten medir con precisión el hielo de los glaciares de roca.",
+        "Los glaciares de roca podrían ser reservas de agua en época seca, pero aún falta evidencia para contar con ellos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es lo contrario: la capa de bloques hace más lento su derretimiento.",
+        "El texto habla de una hipótesis, no de un abastecimiento ya establecido.",
+        "El texto dice que ningún satélite puede ver el hielo bajo la roca.",
+        "Resume la hipótesis atractiva y las dudas sobre ella."
+      ],
+      "solution": "El texto plantea una hipótesis y la contrasta con la evidencia disponible.",
+      "hint": "Piensa en el contraste entre «lo observado» y «lo deseado»."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "Según el texto, ¿por qué el calentamiento profundo del suelo sería una amenaza particular para los glaciares de roca?",
+      "options": [
+        "Porque la capa de roca solo protege frente al calor de la superficie y dejaría de hacerlo si el calor llega al interior.",
+        "Porque el hielo de los glaciares de roca es más delgado que el de cualquier otro.",
+        "Porque los glaciares de roca se forman donde el suelo nunca se hiela.",
+        "Porque el calentamiento solo afecta a los glaciares de hielo limpio."
+      ],
+      "answer": 0,
+      "explanations": [
+        "La protección de la capa de bloques tiene un límite.",
+        "El texto no compara el grosor del hielo.",
+        "Es falso: se forman donde el suelo permanece helado casi todo el año.",
+        "Contradice el cuarto párrafo."
+      ],
+      "solution": "El texto dice que la capa que protege podría dejar de hacerlo con calentamiento en profundidad.",
+      "hint": "Recuerda para qué sirve la capa de bloques."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 21–23: «Se ha medido el caudal en pocos manantiales, y casi nunca durante más de dos o tres temporadas»",
+        "Líneas 27–29: «la propia capa de roca que protege el hielo podría dejar de hacerlo si el calentamiento alcanza el suelo en profundidad»",
+        "Líneas 12–13: «está cubierto por una capa de bloques de uno o dos metros que actúa como aislante, y por ello su hielo se funde»",
+        "Líneas 17–19: «en ciertos arroyos de montaña, el caudal de finales del verano proviene en buena medida de manantiales que brotan al pie de estas masas»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de la falta de mediciones, no del riesgo del calentamiento.",
+        "Señala que la protección puede perderse con el calentamiento profundo.",
+        "Explica cómo protege la capa, no cuándo deja de hacerlo.",
+        "Describe el aporte de agua, no el riesgo."
+      ],
+      "solution": "El fragmento correcto habla de que la capa protectora podría fallar.",
+      "hint": "Busca la frase que dice cuándo la capa dejaría de proteger.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué función cumple el cuarto párrafo respecto del tercero?",
+      "options": [
+        "Desarrolla con más ejemplos la idea de que los glaciares de roca son reservas seguras.",
+        "Define qué es un glaciar de roca.",
+        "Contrapesa la hipótesis planteada con las limitaciones de la evidencia.",
+        "Propone una solución técnica al deshielo."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No refuerza la hipótesis, sino que la matiza.",
+        "La definición está en el segundo párrafo.",
+        "Después de presentar la hipótesis, enumera por qué aún no puede darse por segura.",
+        "No propone ninguna solución técnica."
+      ],
+      "solution": "El cuarto párrafo comienza con «Conviene, sin embargo, separar lo observado de lo deseado».",
+      "hint": "Fíjate en el conector «sin embargo»."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "En el quinto párrafo, ¿qué significa «apostara» (línea 32) en «Una comunidad que apostara su agua a un glaciar de roca»?",
+      "options": [
+        "compitiera con él por el agua",
+        "arriesgara su suministro confiando en él",
+        "ahorrara el agua que él produce",
+        "pagara por usar el agua que él guarda"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay competencia entre la comunidad y el glaciar.",
+        "Se refiere a depender de algo incierto, con riesgo de perder.",
+        "No se habla de ahorro de agua.",
+        "No se menciona ningún pago."
+      ],
+      "solution": "La frase sigue con «correría el riesgo de construir sobre una promesa».",
+      "hint": "Fíjate en la idea de riesgo que aparece después."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Cuál es el argumento de quienes sostienen que esperar a tener todos los datos equivale a no decidir nada?",
+      "options": [
+        "Que proteger estos terrenos es barato y útil aun con incertidumbre, por lo que no hay que esperar.",
+        "Que los datos nunca serán suficientes y que debe abandonarse el estudio.",
+        "Que los glaciares de roca no tienen ningún valor hídrico.",
+        "Que las comunidades deben construir de inmediato todas las obras posibles."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Defienden proteger los terrenos de forma preventiva por su bajo costo.",
+        "No piden abandonar el estudio; piden actuar sin esperar todos los datos.",
+        "Contradice la idea de que sean valiosos.",
+        "Solo proponen proteger terrenos, no construir de inmediato."
+      ],
+      "solution": "El texto menciona que proteger estos terrenos es barato y útil de todos modos.",
+      "hint": "Busca la razón que acompaña a esa postura en el quinto párrafo."
+    }
+  ]
+}

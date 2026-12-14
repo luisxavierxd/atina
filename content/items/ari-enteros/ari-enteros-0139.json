@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el menor entero positivo $n$ tal que $12n$ es un cuadrado perfecto?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$6$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: $24$ no es cuadrado perfecto.",
+    "Correcta: $12\\cdot3=36=6^2$.",
+    "Incorrecta: $72$ no es cuadrado perfecto.",
+    "Incorrecta: $144=12^2$ sí lo es, pero no es el menor."
+  ],
+  "solution": "1. $12=2^2\\cdot3$.\n2. Para un cuadrado perfecto todos los exponentes deben ser pares; falta un $3$.\n3. $n=3$ y $12\\cdot 3=36$.",
+  "hint": "En un cuadrado perfecto todos los exponentes primos son pares.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ]
+  }
+}

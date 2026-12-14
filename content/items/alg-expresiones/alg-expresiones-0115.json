@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -1.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un terreno rectangular de un ejido mide $(3x + 2)$ m de largo y $(x + 5)$ m de ancho. ¿Qué expresión representa su perímetro, en metros?",
+  "options": [
+    "$4x + 7$",
+    "$7x + 9$",
+    "$8x + 14$",
+    "$3x^2 + 17x + 10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calculó sólo la suma de largo y ancho (el semiperímetro).",
+    "Duplicó el largo pero no el ancho.",
+    "Correcta: $2[(3x + 2) + (x + 5)] = 2(4x + 7) = 8x + 14$.",
+    "Multiplicó largo por ancho: es el área, no el perímetro."
+  ],
+  "solution": "Perímetro $= 2(\\text{largo} + \\text{ancho}) = 2(4x + 7) = 8x + 14$.",
+  "hint": "El perímetro suma los cuatro lados: dos largos y dos anchos.",
+  "check": {
+    "answer": "8*x+14",
+    "options": [
+      "4*x+7",
+      "7*x+9",
+      "8*x+14",
+      "3*x^2+17*x+10"
+    ]
+  }
+}

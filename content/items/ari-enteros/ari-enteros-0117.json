@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $5 + 3 \\times 4 - 2$?",
+  "options": [
+    "$11$",
+    "$15$",
+    "$19$",
+    "$30$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: calcula $5+3\\times(4-2)=11$ agrupando por su cuenta.",
+    "Correcta: primero se multiplica: $3\\cdot4=12$; luego $5+12-2=15$.",
+    "Incorrecta: suma el $2$ en vez de restarlo: $5+12+2=19$.",
+    "Incorrecta: opera de izquierda a derecha: $(5+3)\\times4-2=30$."
+  ],
+  "solution": "1. La multiplicación va antes: $3\\times4=12$.\n2. Luego, de izquierda a derecha: $5+12-2=15$.",
+  "hint": "Aplica la jerarquía de operaciones: ¿qué se calcula primero?",
+  "check": {
+    "answer": "15",
+    "options": [
+      "11",
+      "15",
+      "19",
+      "30"
+    ]
+  }
+}

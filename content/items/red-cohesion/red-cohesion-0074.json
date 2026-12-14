@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jwge-cc"
+    "batch": "2026-12-12-jwge-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados. 1. Por ello, propusieron nombrarlo en honor de la región. 2. Durante meses analizaron las muestras en el laboratorio. 3. Los investigadores del instituto recibieron fragmentos de roca traídos de la cordillera. 4. Los resultados revelaron un mineral desconocido.",
   "options": [

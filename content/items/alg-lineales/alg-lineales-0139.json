@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "La suma de tres enteros consecutivos es $5$ unidades menor que el cuádruple del menor. ¿Cuál es el menor de los tres?",
+  "options": [
+    "$-2$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Planteó $3n + 3 = 4n + 5$.",
+    "Correcta: $3n + 3 = 4n - 5$.",
+    "Es el número de en medio.",
+    "Es el mayor de los tres."
+  ],
+  "solution": "$n + (n+1) + (n+2) = 4n - 5 \\Rightarrow 3n + 3 = 4n - 5 \\Rightarrow n = 8$.",
+  "hint": "Escribe los tres números como $n$, $n+1$ y $n+2$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "-2",
+      "8",
+      "9",
+      "10"
+    ]
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Una persona de $1.6\\text{ m}$ se coloca a $2\\text{ m}$ de un espejo en el suelo y ve en él la punta de un poste. El espejo está a $15\\text{ m}$ del poste. ¿Qué altura tiene el poste?",
   "options": [

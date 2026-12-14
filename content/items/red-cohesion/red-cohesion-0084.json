@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-jwge-cc"
+    "batch": "2026-12-12-jwge-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados. 1. Por eso, muchas ciudades han instalado ciclovías. 2. El uso excesivo del automóvil genera contaminación y congestión. 3. No obstante, su adopción masiva depende de que sean seguras. 4. Estas vías fomentan un transporte limpio y saludable.",
   "options": [

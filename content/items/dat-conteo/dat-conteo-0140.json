@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0140",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una tortería ofrece $6$ tipos de torta y $4$ bebidas. Si un cliente pide una torta y una bebida, ¿cuántas combinaciones distintas puede elegir? Escribe el número.",
+  "answer": "24",
+  "accept": [],
+  "solution": "Por el principio multiplicativo: $6\\cdot4=24$.",
+  "hint": "Multiplica las opciones de cada elección.",
+  "check": {
+    "answer": "24"
+  }
+}

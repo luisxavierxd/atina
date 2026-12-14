@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un corral hay gallinas y conejos: en total se cuentan $30$ cabezas y $84$ patas. ¿Cuántos conejos hay?",
+  "options": [
+    "$12$",
+    "$14$",
+    "$18$",
+    "$21$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $g+c=30$ y $2g+4c=84$ dan $c=12$.",
+    "Resulta de $84\\div 6$, sin plantear el sistema.",
+    "Es la cantidad de gallinas.",
+    "Resulta de $84\\div 4$, como si todos los animales fueran conejos."
+  ],
+  "solution": "Sean $g$ gallinas y $c$ conejos: $g+c=30$ y $2g+4c=84$. Con $g=30-c$: $60-2c+4c=84$, así $2c=24$ y $c=12$. Hay $18$ gallinas: $36+48=84$.",
+  "hint": "Cada gallina tiene $2$ patas y cada conejo $4$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "12",
+      "14",
+      "18",
+      "21"
+    ]
+  }
+}

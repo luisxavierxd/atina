@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un sofá cuesta $800$ pesos. En una venta nocturna tiene $50\\%$ de descuento y, al pagar con tarjeta de la tienda, otro $20\\%$ sobre el precio ya rebajado. ¿Cuánto se paga finalmente, en pesos?",
+  "options": [
+    "$320$",
+    "$400$",
+    "$560$",
+    "$640$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $800\\times 0.5\\times 0.8=320$.",
+    "Incorrecta. Solo se aplicó el primer descuento.",
+    "Incorrecta. Se calculó el descuento total, no el precio final.",
+    "Incorrecta. Solo se aplicó el segundo descuento."
+  ],
+  "solution": "Primer descuento: $800\\times 0.5=400$.\n\nSegundo descuento: $400\\times 0.8=320$ pesos.",
+  "hint": "Cada descuento se aplica sobre el precio que quedó después del anterior.",
+  "check": {
+    "answer": "320",
+    "options": [
+      "320",
+      "400",
+      "560",
+      "640"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Se sabe que $y=x+6$ y que $3x+y=30$. ¿Cuál es el valor de $y$?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$15$",
+    "$24$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el valor de $x$, no el de $y$.",
+    "Es correcta: $3x+x+6=30$ da $x=6$ y $y=12$.",
+    "Al sustituir, suma $6$ en lugar de restarlo: $4x=36$ y $x=9$, así que $y=15$.",
+    "Resulta de $30-6$, que no corresponde a ninguna incógnita."
+  ],
+  "solution": "Sustituye $y=x+6$ en la segunda ecuación: $3x+x+6=30$, de donde $4x=24$ y $x=6$. Entonces $y=6+6=12$.",
+  "hint": "Sustituye la expresión de $y$ en la otra ecuación.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "12",
+      "15",
+      "24"
+    ]
+  }
+}

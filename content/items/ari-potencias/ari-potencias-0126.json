@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿A qué expresión equivale $(3x^2)^2$?",
+  "options": [
+    "$6x^4$",
+    "$3x^4$",
+    "$9x^2$",
+    "$9x^4$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: multiplica $3\\cdot2$ en lugar de elevar al cuadrado.",
+    "Incorrecta: no eleva el coeficiente $3$.",
+    "Incorrecta: no multiplica el exponente $2$ de $x$ por $2$.",
+    "Correcta: se elevan al cuadrado el $3$ y la $x^2$: $9x^{4}$."
+  ],
+  "solution": "1. $(3x^2)^2=3^2\\cdot(x^2)^2$.\n2. $=9x^4$.",
+  "hint": "La potencia se aplica al coeficiente y a la variable.",
+  "check": {
+    "answer": "9*x^4",
+    "options": [
+      "6*x^4",
+      "3*x^4",
+      "9*x^2",
+      "9*x^4"
+    ]
+  }
+}

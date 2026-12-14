@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál de los siguientes números es el mayor?",
+  "options": [
+    "$5^{10}$",
+    "$10^{9}$",
+    "$2^{30}$",
+    "$3^{20}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: $5^{10}$ es menor que $9^{10}$.",
+    "Incorrecta: $10^9<9^{10}$ porque $10\\cdot10^8<9^{10}$.",
+    "Incorrecta: $2^{30}=8^{10}$, menor que $9^{10}$.",
+    "Correcta: $3^{20}=9^{10}\\approx3.5\\times10^9$, el mayor."
+  ],
+  "solution": "1. Escribimos todo con exponente $10$: $2^{30}=8^{10}$, $3^{20}=9^{10}$, $5^{10}$.\n2. $10^9=\\frac{10^{10}}{10}$ y $9^{10}>\\frac{10^{10}}{10}$, pues $0.9^{10}\\approx0.35>0.1$.\n3. El mayor es $3^{20}=9^{10}$.",
+  "hint": "Reescribe los números con el mismo exponente.",
+  "check": {
+    "answer": "3^20",
+    "options": [
+      "5^10",
+      "10^9",
+      "2^30",
+      "3^20"
+    ]
+  }
+}

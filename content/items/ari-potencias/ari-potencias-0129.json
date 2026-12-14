@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $(0.5)^3\\times10^{4}$?",
+  "options": [
+    "$125$",
+    "$1250$",
+    "$12500$",
+    "$15000$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: usa $10^3$ en lugar de $10^4$.",
+    "Correcta: $(0.5)^3=0.125$ y $0.125\\times10^4=1250$.",
+    "Incorrecta: calcula $(0.5)^3=1.25$.",
+    "Incorrecta: calcula $(0.5)^3=1.5$."
+  ],
+  "solution": "1. $(0.5)^3=0.125$.\n2. $0.125\\times10\\,000=1250$.",
+  "hint": "Calcula primero la potencia de 0.5.",
+  "check": {
+    "answer": "1250",
+    "options": [
+      "125",
+      "1250",
+      "12500",
+      "15000"
+    ]
+  }
+}

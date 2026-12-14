@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En un triángulo rectángulo de catetos $12\\text{ cm}$ y $24\\text{ cm}$ se inscribe un cuadrado con un vértice en el ángulo recto y el vértice opuesto sobre la hipotenusa. ¿Cuánto mide su lado?",
   "options": [

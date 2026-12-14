@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.86,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un kilogramo de aguacate cuesta $73.5$ pesos. ¿Cuánto cuestan $1.5$ kilogramos, en pesos?",
+  "options": [
+    "$11.025$",
+    "$75$",
+    "$110.25$",
+    "$1102.5$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se colocó mal el punto decimal (un lugar de menos).",
+    "Incorrecta. Se sumaron los números en lugar de multiplicarlos.",
+    "Correcta. $73.5\\times 1.5=110.25$.",
+    "Incorrecta. Se colocó mal el punto decimal (un lugar de más)."
+  ],
+  "solution": "Se multiplican como enteros: $735\\times 15=11025$. Hay 2 cifras decimales en total, así que el resultado es $110.25$ pesos.",
+  "hint": "Multiplica ignorando los puntos y luego cuenta las cifras decimales de ambos factores.",
+  "check": {
+    "answer": "Rational(441,4)",
+    "options": [
+      "Rational(441,40)",
+      "75",
+      "Rational(441,4)",
+      "Rational(2205,2)"
+    ]
+  }
+}

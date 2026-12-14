@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un taller de alfarería en Oaxaca tiene $84$ jarras y $120$ platos. Quiere formar el mayor número posible de lotes idénticos, sin que sobre ninguna pieza. ¿Cuántos lotes puede formar?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$24$",
+    "$840$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: es un divisor común, pero no permite el mayor número de lotes.",
+    "Correcta: mcd$(84,120)=12$: cada lote lleva $7$ jarras y $10$ platos.",
+    "Incorrecta: no divide a $84$ de manera exacta.",
+    "Incorrecta: es el mcm, no el mcd."
+  ],
+  "solution": "1. $84=2^2\\cdot3\\cdot7$ y $120=2^3\\cdot3\\cdot5$.\n2. mcd$=2^2\\cdot3=12$.\n3. Pueden formarse $12$ lotes de $7$ jarras y $10$ platos.",
+  "hint": "El número de lotes debe dividir a ambas cantidades.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "12",
+      "24",
+      "840"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el triángulo $ABC$, recto en $B$, se tiene $AB=9\\text{ cm}$ y $BC=12\\text{ cm}$. Desde $B$ se traza la perpendicular $BD$ al lado $AC$, con $D$ sobre $AC$. ¿Cuánto mide $DC$?",
+  "options": [
+    "$5.4\\text{ cm}$",
+    "$7.2\\text{ cm}$",
+    "$9.6\\text{ cm}$",
+    "$12\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es $AD=\\frac{81}{15}$, el otro segmento de la hipotenusa.",
+    "Es la altura $BD=\\frac{9\\cdot12}{15}$, no el segmento $DC$.",
+    "$AC=15$ y $BC^2=DC\\cdot AC$, entonces $DC=\\frac{144}{15}=9.6$.",
+    "Es el cateto $BC$, no el segmento $DC$."
+  ],
+  "solution": "$AC=\\sqrt{9^2+12^2}=15$.\n\nEn un triángulo rectángulo, cada cateto al cuadrado es igual al producto de la hipotenusa por su proyección: $BC^2=DC\\cdot AC$.\n\n$DC=\\dfrac{144}{15}=9.6\\text{ cm}$.",
+  "hint": "Los triángulos $BDC$ y $ABC$ son semejantes (comparten el ángulo $C$).",
+  "check": {
+    "answer": "Rational(48,5)",
+    "options": [
+      "Rational(27,5)",
+      "Rational(36,5)",
+      "Rational(48,5)",
+      "12"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el residuo al dividir $1000$ entre $7$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$142$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: calcula mal $7\\cdot142$ como $996$.",
+    "Incorrecta: toma $7\\cdot143=1001$ y resta mal.",
+    "Correcta: $7\\cdot142=994$ y $1000-994=6$.",
+    "Incorrecta: da el cociente en lugar del residuo."
+  ],
+  "solution": "1. $7\\cdot142=994$.\n2. $1000-994=6$.",
+  "hint": "Encuentra el múltiplo de 7 más cercano sin pasarte de 1000.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "142"
+    ]
+  }
+}

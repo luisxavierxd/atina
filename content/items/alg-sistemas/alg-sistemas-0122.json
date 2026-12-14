@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Hoy el papá de Rodrigo tiene el triple de la edad de Rodrigo. Dentro de $5$ años, la suma de las edades de ambos será $62$. ¿Cuántos años tiene Rodrigo hoy?",
+  "options": [
+    "$13$ años",
+    "$18$ años",
+    "$31$ años",
+    "$39$ años"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $(3r+5)+(r+5)=62$ da $r=13$.",
+    "Es la edad que tendrá Rodrigo dentro de $5$ años.",
+    "Resulta de $62\\div 2$, como si tuvieran la misma edad.",
+    "Es la edad actual del papá."
+  ],
+  "solution": "Sea $r$ la edad de Rodrigo; su papá tiene $3r$. Dentro de $5$ años: $(3r+5)+(r+5)=62$, es decir, $4r+10=62$ y $r=13$.",
+  "hint": "Dentro de $5$ años, a cada edad se le suman $5$.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "13",
+      "18",
+      "31",
+      "39"
+    ]
+  }
+}

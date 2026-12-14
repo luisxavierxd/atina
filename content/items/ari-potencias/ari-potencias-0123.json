@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\dfrac{2^{-3}\\cdot2^{5}}{2^{-1}}$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$8$",
+    "$128$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: resta $1$ en lugar de sumarlo: $2^{-3+5-1}=2^1$.",
+    "Incorrecta: omite el denominador: $2^{-3+5}=2^2$.",
+    "Correcta: $2^{-3+5-(-1)}=2^3=8$.",
+    "Incorrecta: ignora los signos negativos: $2^{3+5-1}=2^7$."
+  ],
+  "solution": "1. Numerador: $2^{-3+5}=2^2$.\n2. Dividir entre $2^{-1}$ es restar $-1$: $2^{2-(-1)}=2^3$.\n3. $2^3=8$.",
+  "hint": "Al dividir, restar un exponente negativo equivale a sumar.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "128"
+    ]
+  }
+}

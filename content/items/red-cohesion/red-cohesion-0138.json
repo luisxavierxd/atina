@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-6bgk-cc"
+    "batch": "2026-12-12-6bgk-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Elige la opción correcta: «___ los resultados del diagnóstico, se modificó el plan de estudios».",
   "options": [

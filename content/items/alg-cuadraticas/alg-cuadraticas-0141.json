@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuánto vale la suma de las soluciones positivas de la ecuación $x^4-13x^2+36=0$?",
+  "options": [
+    "$5$",
+    "$6$",
+    "$13$",
+    "$36$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $x^2=4$ o $x^2=9$, y $2+3=5$.",
+    "Es el producto de las soluciones positivas $2$ y $3$.",
+    "Es la suma de $x^2$ ($4+9$), sin sacar raíz.",
+    "Es el término independiente."
+  ],
+  "solution": "Sea $u=x^2$: $u^2-13u+36=0$ da $(u-4)(u-9)=0$, así $u=4$ o $u=9$. Entonces $x=\\pm2$ o $x=\\pm3$. Las positivas suman $2+3=5$.",
+  "hint": "Sustituye $u=x^2$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "6",
+      "13",
+      "36"
+    ]
+  }
+}

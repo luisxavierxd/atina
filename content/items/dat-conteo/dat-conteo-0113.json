@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Para formar un comité escolar se elige a una presidenta y a un secretario entre $6$ candidatos distintos (nadie ocupa ambos cargos). ¿Cuántas formas hay de ocupar los dos cargos?",
+  "options": [
+    "12",
+    "15",
+    "30",
+    "36"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Suma $6+6$.",
+    "Divide entre $2$, tratando los cargos como si no importaran.",
+    "Correcto: $6\\cdot5=30$.",
+    "Permite que la misma persona tenga ambos cargos ($6\\cdot6$)."
+  ],
+  "solution": "Presidencia: $6$ opciones; secretaría: $5$. Total $30$.",
+  "hint": "¿Importa quién ocupa cada cargo?",
+  "check": {
+    "answer": "30",
+    "options": [
+      "12",
+      "15",
+      "30",
+      "36"
+    ]
+  }
+}

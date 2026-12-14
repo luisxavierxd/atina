@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{50}-\\sqrt{8}$?",
+  "options": [
+    "$3$",
+    "$3\\sqrt{2}$",
+    "$\\sqrt{42}$",
+    "$7\\sqrt{2}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: resta los coeficientes $5-2$ y pierde el radical.",
+    "Correcta: $5\\sqrt2-2\\sqrt2=3\\sqrt2$.",
+    "Incorrecta: resta los radicandos $50-8$.",
+    "Incorrecta: suma los coeficientes en lugar de restarlos."
+  ],
+  "solution": "1. $\\sqrt{50}=5\\sqrt2$ y $\\sqrt8=2\\sqrt2$.\n2. $5\\sqrt2-2\\sqrt2=3\\sqrt2$.",
+  "hint": "Simplifica ambos radicales para que sean semejantes.",
+  "check": {
+    "answer": "3*sqrt(2)",
+    "options": [
+      "3",
+      "3*sqrt(2)",
+      "sqrt(42)",
+      "7*sqrt(2)"
+    ]
+  }
+}

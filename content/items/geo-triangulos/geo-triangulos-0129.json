@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos ángulos suplementarios están en la razón $2:7$. ¿Cuánto mide el menor?",
+  "options": [
+    "$20^\\circ$",
+    "$40^\\circ$",
+    "$90^\\circ$",
+    "$140^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Dio el valor de una sola parte sin multiplicar por $2$.",
+    "$180^\\circ\\div9=20^\\circ$ por parte; el menor tiene $2$ partes: $40^\\circ$.",
+    "Dividió $180^\\circ$ entre $2$ sin considerar la razón.",
+    "Es el ángulo mayor (7 partes), no el menor."
+  ],
+  "solution": "Suplementarios: suman $180^\\circ$. Partes: $2+7=9$.\n\n$180^\\circ\\div9=20^\\circ$; menor $=2\\times20^\\circ=40^\\circ$.",
+  "hint": "Reparte $180^\\circ$ en $2+7$ partes iguales.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "20",
+      "40",
+      "90",
+      "140"
+    ]
+  }
+}

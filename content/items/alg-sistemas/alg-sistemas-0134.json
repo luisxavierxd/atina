@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un laboratorio prepara $30$ litros de una solución al $20\\%$ de ácido mezclando una solución al $10\\%$ con otra al $40\\%$. ¿Cuántos litros de la solución al $40\\%$ debe usar?",
+  "options": [
+    "$6$ litros",
+    "$10$ litros",
+    "$15$ litros",
+    "$20$ litros"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la cantidad de litros de ácido puro en la mezcla final.",
+    "Es correcta: $x+y=30$ y $0.1x+0.4y=6$ dan $y=10$.",
+    "Supone que se usa la mitad de cada solución.",
+    "Es la cantidad de la solución al $10\\%$."
+  ],
+  "solution": "Sean $x$ litros al $10\\%$ y $y$ al $40\\%$: $x+y=30$ y $0.1x+0.4y=0.2(30)=6$. Con $x=30-y$: $3+0.3y=6$, así $y=10$. Entonces $x=20$.",
+  "hint": "El ácido puro de la mezcla es la suma del ácido de cada parte.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "6",
+      "10",
+      "15",
+      "20"
+    ]
+  }
+}

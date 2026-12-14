@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $r$ y $s$ son las soluciones de $x^2-6x+4=0$, ¿cuánto vale $\\dfrac{1}{r}+\\dfrac{1}{s}$?",
+  "options": [
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{2}$",
+    "$6$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Invierte la fracción: calcula $\\frac{rs}{r+s}$.",
+    "Es correcta: $\\frac{r+s}{rs}=\\frac{6}{4}=\\frac{3}{2}$.",
+    "Es solo la suma $r+s$.",
+    "Es la suma de $r+s$ y $rs$."
+  ],
+  "solution": "$\\dfrac{1}{r}+\\dfrac{1}{s}=\\dfrac{r+s}{rs}$. Por las relaciones entre soluciones y coeficientes, $r+s=6$ y $rs=4$. Así el valor es $\\frac{6}{4}=\\frac{3}{2}$.",
+  "hint": "Suma las fracciones con denominador común.",
+  "check": {
+    "answer": "Rational(3,2)",
+    "options": [
+      "Rational(2,3)",
+      "Rational(3,2)",
+      "6",
+      "10"
+    ]
+  }
+}

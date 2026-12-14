@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un triángulo rectángulo, uno de los ángulos agudos mide el doble que el otro. ¿Cuánto mide el ángulo agudo menor?",
+  "options": [
+    "$30^\\circ$",
+    "$45^\\circ$",
+    "$60^\\circ$",
+    "$90^\\circ$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Los agudos suman $90^\\circ$: $x+2x=90^\\circ$, así $x=30^\\circ$.",
+    "Supuso que los dos ángulos agudos son iguales.",
+    "Es el ángulo mayor, no el menor.",
+    "Es la suma de los dos ángulos agudos, no el menor."
+  ],
+  "solution": "Los ángulos agudos de un triángulo rectángulo suman $90^\\circ$.\n\n$x+2x=90^\\circ\\Rightarrow x=30^\\circ$. El menor mide $30^\\circ$.",
+  "hint": "Los dos ángulos agudos son complementarios.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "30",
+      "45",
+      "60",
+      "90"
+    ]
+  }
+}

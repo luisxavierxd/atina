@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el mayor valor entero de $k$ para el cual la ecuación $x^2+4x+k=0$ tiene soluciones reales?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Exige discriminante positivo, pero también $0$ da soluciones reales.",
+    "Es correcta: $16-4k\\ge 0$ da $k\\le 4$.",
+    "Con $k=5$ el discriminante es negativo.",
+    "Es $b^2$, no el valor de $k$."
+  ],
+  "solution": "Se necesita $b^2-4ac\\ge 0$: $16-4k\\ge 0$, así que $k\\le 4$. El mayor entero es $4$ (con $k=4$ hay una solución doble).",
+  "hint": "El discriminante debe ser mayor o igual que cero.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "16"
+    ]
+  }
+}

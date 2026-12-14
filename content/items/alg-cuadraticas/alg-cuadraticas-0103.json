@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un patio cuadrado en una escuela de Puebla tiene un área de $144\\text{ m}^2$. ¿Cuánto mide cada lado?",
+  "options": [
+    "$12$ m",
+    "$24$ m",
+    "$36$ m",
+    "$72$ m"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $l^2=144$ da $l=12$.",
+    "Es el doble del lado.",
+    "Es la longitud de la cuarta parte de $144$, no la raíz.",
+    "Es la mitad del área."
+  ],
+  "solution": "En un cuadrado, $l^2=144$, así que $l=\\sqrt{144}=12$ metros (la solución negativa no tiene sentido).",
+  "hint": "El área de un cuadrado es lado por lado.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "12",
+      "24",
+      "36",
+      "72"
+    ]
+  }
+}

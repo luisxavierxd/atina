@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.72,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una cooperativa cosechó $9$ kilogramos de limón y vendió $\\frac{1}{3}$ de la cosecha. ¿Cuántos kilogramos vendió?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$9$",
+    "$27$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $9\\div 3=3$ y $3\\times 1=3$.",
+    "Incorrecta. Se calculó la parte que NO se pide (el complemento).",
+    "Incorrecta. Se multiplicó por el numerador sin dividir entre el denominador.",
+    "Incorrecta. Se dividió entre la fracción en lugar de multiplicar."
+  ],
+  "solution": "Se divide el total entre el denominador y se multiplica por el numerador:\n\n$9\\div 3=3$, luego $3\\times 1=3$.",
+  "hint": "Una fracción de una cantidad: divide entre el denominador y multiplica por el numerador.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "27"
+    ]
+  }
+}

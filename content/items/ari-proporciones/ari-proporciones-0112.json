@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.65,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una receta de salsa roja para 2 personas lleva 5 jitomates. ¿Cuántos jitomates se necesitan para 8 personas con la misma receta?",
+  "options": [
+    "$4$",
+    "$11$",
+    "$20$",
+    "$40$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se calculó el factor de aumento y no se multiplicó por la cantidad.",
+    "Incorrecta. Se sumó la diferencia de personas en vez de usar proporción.",
+    "Correcta. $5\\div 2\\times 8=20$.",
+    "Incorrecta. Se multiplicaron las cantidades sin dividir entre las personas originales."
+  ],
+  "solution": "Por persona: $5\\div 2=2.5$.\n\nPara 8 personas: $2.5\\times 8=20$ jitomates.",
+  "hint": "Halla cuánto se necesita por persona.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "4",
+      "11",
+      "20",
+      "40"
+    ]
+  }
+}

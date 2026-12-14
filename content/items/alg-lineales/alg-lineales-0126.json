@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Marta tiene el doble de la edad de Luis. Dentro de $5$ años, la suma de sus edades será $40$. ¿Cuántos años tiene Marta ahora?",
+  "options": [
+    "$10$",
+    "$15$",
+    "$20$",
+    "$25$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la edad de Luis.",
+    "Dividió entre $2$ la suma futura de $30$ en lugar de entre $3$.",
+    "Correcta: Luis tiene $10$ y Marta $20$.",
+    "Dio la edad de Marta dentro de $5$ años."
+  ],
+  "solution": "Si Luis tiene $L$, Marta tiene $2L$: $(2L + 5) + (L + 5) = 40 \\Rightarrow 3L = 30 \\Rightarrow L = 10$. Marta tiene $20$.",
+  "hint": "Suma $5$ a la edad de cada uno, no sólo al total.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ]
+  }
+}

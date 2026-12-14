@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Una rampa de $16\\text{ m}$ forma un ángulo de $30^\\circ$ con el suelo. ¿Qué distancia horizontal cubre?",
   "options": [

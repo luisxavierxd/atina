@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un comerciante de Mérida tiene un saldo de $-350$ pesos (debe esa cantidad). Deposita $800$ pesos y después paga $270$ pesos de luz con ese saldo. ¿Cuál es su saldo final, en pesos?",
+  "options": [
+    "$180$",
+    "$450$",
+    "$880$",
+    "$1420$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $-350+800=450$ y $450-270=180$.",
+    "Incorrecta: olvida el pago de la luz.",
+    "Incorrecta: toma la deuda como positiva: $350+800-270$.",
+    "Incorrecta: suma todas las cantidades: $350+800+270$."
+  ],
+  "solution": "1. $-350+800=450$.\n2. $450-270=180$.\n3. Saldo final: $180$ pesos.",
+  "hint": "Una deuda es un número negativo; ordena los movimientos.",
+  "check": {
+    "answer": "180",
+    "options": [
+      "180",
+      "450",
+      "880",
+      "1420"
+    ]
+  }
+}

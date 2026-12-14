@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-6bgk-cc"
+    "batch": "2026-12-12-6bgk-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Ordena los enunciados para formar un párrafo coherente.\n1. De ahí que convenga reservar el papel para los textos que exigen atención sostenida.\n2. Algunas investigaciones, sin embargo, señalan que la comprensión de textos extensos suele ser menor en formato digital.\n3. Esto no implica rechazar lo digital, que resulta muy práctico para consultas breves.\n4. Muchos estudiantes creen que leer en pantalla equivale a leer en papel.\n5. Una explicación posible es que la pantalla invita a una lectura más rápida y superficial.",
   "options": [

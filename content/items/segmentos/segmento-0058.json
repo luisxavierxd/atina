@@ -1,6 +1,6 @@
 {
   "id": "segmento-0058",
-  "version": 1,
+  "version": 2,
   "type": "segment-set",
   "skills": [
     {
@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-tnsn-cc"
+    "batch": "2026-12-12-tnsn-cc",
+    "reviewer": "gemini-4-hydrogen-medium + claude-code",
+    "notes": "claude-code: se retira q3: su clave dependía de un dato (el vigilante) ausente del segmento."
   },
   "segmentId": "segmento-0058",
   "questions": [
@@ -69,33 +71,6 @@
       "solution": "La clave engloba taller y calles en «espacios de la historia» sin perder la consecuencia.",
       "hint": "Un término general debe abarcar los elementos sin vaciar el sentido.",
       "operation": "generalización"
-    },
-    {
-      "qid": "q3",
-      "skills": [
-        {
-          "id": "red-operaciones",
-          "w": 1
-        }
-      ],
-      "b": 0.6,
-      "stem": "¿Cuál reescritura de (6) concreta el conflicto mencionado, de acuerdo con el resto del texto?",
-      "options": [
-        "(6): El final resulta apresurado, pues resuelve en dos páginas un problema que se venía construyendo desde el inicio.",
-        "(6): El final resulta apresurado, pues resuelve en dos páginas la rivalidad entre Inés y su madre, que se venía construyendo desde el inicio.",
-        "(6): El final resulta apresurado, pues resuelve en dos páginas la rivalidad entre Inés y el vigilante del puerto, que se venía construyendo desde el inicio.",
-        "(6): El final resulta apresurado, pues resuelve en dos páginas el conflicto, que en realidad no era importante."
-      ],
-      "answer": 2,
-      "explanations": [
-        "Sustituye «conflicto» por otro término igual de vago.",
-        "Introduce un personaje (la madre) que no existe en el texto.",
-        "Nombra el conflicto con los personajes que lo protagonizan y respeta el resto de la reseña.",
-        "Cambia el juicio de la reseña sin precisar nada."
-      ],
-      "solution": "Particularizar es precisar quién protagoniza el conflicto; la clave lo hace con personajes coherentes con el texto.",
-      "hint": "Revisa que los personajes mencionados existan en el texto.",
-      "operation": "particularización"
     },
     {
       "qid": "q4",

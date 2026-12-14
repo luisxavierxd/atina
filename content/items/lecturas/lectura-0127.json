@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0127",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.32,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0127",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál es la idea central del texto?",
+      "options": [
+        "Las ciudades grandes han eliminado los vínculos íntimos entre las personas.",
+        "Los amigos cercanos son menos importantes que los desconocidos.",
+        "El diagnóstico de aislamiento urbano suele ignorar el valor de los vínculos ligeros.",
+        "La seguridad de una calle depende sólo de la policía."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto dice que esa pérdida no está demostrada.",
+        "El texto sólo dice que cumplen otra función.",
+        "Correcta: es la tesis que se enuncia al final.",
+        "El texto no menciona a la policía."
+      ],
+      "solution": "El autor sostiene que se mide sólo lo íntimo y se pasa por alto la red ligera.",
+      "hint": "Busca la tesis en el último párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "En el segundo párrafo, ¿qué significa «allegados» (línea 15) en «información que nuestros allegados ya tienen»?",
+      "options": [
+        "Personas que viven lejos",
+        "Personas que acaban de llegar",
+        "Personas con autoridad",
+        "Personas muy cercanas a uno"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es lo contrario.",
+        "No se refiere a recién llegados.",
+        "No hay idea de autoridad.",
+        "Correcta: se refiere al círculo cercano."
+      ],
+      "solution": "Se contrapone a quienes «no pertenecen a nuestro círculo».",
+      "hint": "Fíjate en el contraste con «nuestro círculo»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué se infiere del ejemplo de quien busca empleo?",
+      "options": [
+        "Que ampliar el círculo de conocidos lejanos puede traer oportunidades que el círculo cercano no ofrece.",
+        "Que los amigos íntimos nunca ayudan a nadie.",
+        "Que conviene dejar de ver a los amigos.",
+        "Que las vacantes se anuncian sólo en las panaderías."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: lo nuevo suele venir de fuera del círculo.",
+        "Se dice que su apoyo es emocional.",
+        "No se recomienda eso.",
+        "El ejemplo es ilustrativo."
+      ],
+      "solution": "El texto explica que los vínculos débiles traen información nueva.",
+      "hint": "Piensa en por qué un conocido lejano ofrece más que un amigo íntimo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 11–12: «A los primeros se les atribuye el apoyo emocional»",
+        "Líneas 16–18: «Sus amigos íntimos conocen los mismos negocios que él, frecuentan los mismos lugares y se enteran de las mismas vacantes»",
+        "Líneas 24–25: «Una calle donde el dueño de la tienda reconoce a los niños»",
+        "Líneas 32–34: «Para quien vive solo o ha llegado hace poco, la falta de vínculos fuertes puede ser dolorosa»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Trata del apoyo emocional.",
+        "Correcta: muestra por qué el círculo cercano no aporta información nueva.",
+        "Trata de la seguridad.",
+        "Trata de los límites del argumento."
+      ],
+      "solution": "El círculo cercano comparte los mismos datos.",
+      "hint": "Revisa el ejemplo del tercer párrafo.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué función cumple el último párrafo?",
+      "options": [
+        "Contradice la tesis expuesta en los párrafos anteriores.",
+        "Introduce un nuevo ejemplo de seguridad.",
+        "Reconoce una limitación y precisa el alcance de la tesis.",
+        "Repite sin cambios lo dicho en el primer párrafo."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No contradice; la acota.",
+        "El ejemplo de seguridad está en el párrafo anterior.",
+        "Correcta: admite que el anonimato puede ser doloroso y aclara lo que se sostiene.",
+        "Matiza y precisa, no repite."
+      ],
+      "solution": "El párrafo comienza con «Esto no significa…» y termina precisando «lo que se sostiene aquí».",
+      "hint": "Observa cómo inicia y cómo termina el párrafo."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.7,
+      "stem": "¿Cuál de los siguientes hallazgos debilitaría más el argumento del autor?",
+      "options": [
+        "Un estudio que muestre que a muchas personas les gusta saludar en el elevador.",
+        "Un estudio que muestre que las personas con amigos cercanos son más felices.",
+        "Un estudio que muestre que algunas personas que viven solas se sienten solas.",
+        "Un estudio que muestre que los saludos ocasionales casi nunca llevan a información nueva ni a mayor sensación de seguridad."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es compatible con el argumento.",
+        "El autor no niega el valor de los vínculos fuertes.",
+        "El autor ya lo reconoce.",
+        "Correcta: ataca los dos beneficios que sostiene."
+      ],
+      "solution": "El argumento descansa en dos beneficios de los vínculos débiles.",
+      "hint": "Identifica los dos beneficios y busca qué los refutaría."
+    }
+  ]
+}

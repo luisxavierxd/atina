@@ -1,0 +1,27 @@
+{
+  "id": "alg-lineales-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve $\\dfrac{3x - 2}{4} = \\dfrac{x + 5}{3}$. ¿Cuál es el valor de $x$? Responde como fracción o decimal.",
+  "answer": "26/5",
+  "accept": [
+    "5.2"
+  ],
+  "solution": "$3(3x-2) = 4(x+5) \\Rightarrow 9x - 6 = 4x + 20 \\Rightarrow 5x = 26$.",
+  "hint": "Multiplica en cruz.",
+  "check": {
+    "answer": "Rational(26,5)"
+  }
+}

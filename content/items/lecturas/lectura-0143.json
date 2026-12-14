@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0143",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-datos",
+      "w": 1
+    }
+  ],
+  "b": 0.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0143",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "Según los datos, ¿por cuánto se multiplicó la tirada del diario entre 1850 y 1890?",
+      "options": [
+        "Por 8.",
+        "Por 4.",
+        "Por 6.",
+        "Por 30."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Pasó de 300 a 2 400 ejemplares, es decir, ocho veces más.",
+        "La tirada de 1910 es casi cuatro veces la de 1890, no la de 1850.",
+        "No corresponde a la división 2 400 entre 300.",
+        "Confunde la tirada con otro dato."
+      ],
+      "solution": "2 400 entre 300 es 8.",
+      "hint": "Compara las tiradas de 1850 y 1890."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "Entre 1850 y 1890, ¿cómo cambió el precio de cada ejemplar del diario?",
+      "options": [
+        "Bajó a la mitad: de 6 a 3 centavos.",
+        "Bajó a una tercera parte: de 6 a 2 centavos.",
+        "Subió de 2 a 6 centavos.",
+        "Se mantuvo igual mientras bajaba el papel."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto dice 2 centavos en 1890, no 3.",
+        "De 6 a 2 centavos es una tercera parte del precio original.",
+        "Es el sentido inverso.",
+        "El precio sí cambió."
+      ],
+      "solution": "6 centavos entre 3 da 2.",
+      "hint": "Compara los precios por ejemplar."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "En el segundo párrafo, ¿qué significa «Cundió» (línea 15) en «Cundió entonces la costumbre de comprar el periódico»?",
+      "options": [
+        "Se prohibió.",
+        "Se olvidó.",
+        "Se extendió o se propagó.",
+        "Se interrumpió."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Lo contrario de lo que se describe.",
+        "No se pierde, se expande.",
+        "El hábito se volvió común en la ciudad.",
+        "La costumbre se amplía, no se detiene."
+      ],
+      "solution": "El contexto habla de niños vendiendo en las esquinas.",
+      "hint": "Piensa en un hábito que se hace cada vez más común."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué puede inferirse del razonamiento de Mateo Ibáñez sobre el periodo 1890-1910?",
+      "options": [
+        "Que el abaratamiento del papel no explica por sí solo el crecimiento de la tirada.",
+        "Que el papel dejó de ser necesario para imprimir.",
+        "Que la tirada creció porque el diario subió de precio.",
+        "Que las escuelas nocturnas hicieron más caro el papel."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Con una rebaja de papel menor, la tirada creció más, lo cual apunta a otros factores.",
+        "Ibáñez afirma que fue necesario pero no suficiente.",
+        "El precio del diario bajó a un centavo.",
+        "No se establece esa relación."
+      ],
+      "solution": "Compara cuánto bajó el papel y cuánto subió la tirada.",
+      "hint": "Repasa los números del tercer párrafo."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 11–12: «una prensa de vapor y el papel dejó de fabricarse con trapo viejo para elaborarse con pulpa de madera»",
+        "Líneas 26–27: «se abrieron escuelas nocturnas y el ferrocarril permitió repartir el diario en los pueblos vecinos el mismo día»",
+        "Líneas 5–6: «Aquel año, una resma de papel, es decir, quinientas hojas, valía 12 pesos»",
+        "Líneas 32–33: «No pretende asignar un porcentaje exacto a cada causa, pues los archivos no lo permiten»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Describe un cambio técnico, no otros factores del lector.",
+        "Menciona los factores adicionales que Ibáñez propone.",
+        "Da un precio de 1850.",
+        "Trata los límites de los archivos, no los factores propuestos."
+      ],
+      "solution": "Busca los factores distintos del precio del papel.",
+      "hint": "Revisa el cuarto párrafo.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

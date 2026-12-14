@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El producto de dos enteros positivos consecutivos es $56$. ¿Cuál es el mayor?",
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$28$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el entero menor.",
+    "Es correcta: $x(x+1)=56$ da $x=7$ y el mayor es $8$.",
+    "Es el siguiente entero después del mayor.",
+    "Resulta de $56\\div 2$."
+  ],
+  "solution": "Sean $x$ y $x+1$: $x(x+1)=56$, es decir, $x^2+x-56=0$ y $(x+8)(x-7)=0$. Como $x>0$, $x=7$ y el mayor es $8$.",
+  "hint": "Si uno es $x$, el siguiente es $x+1$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "28"
+    ]
+  }
+}

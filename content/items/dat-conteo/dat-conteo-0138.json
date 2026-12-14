@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Se reparten $8$ dulces idénticos entre $3$ niños de modo que cada uno reciba al menos un dulce. ¿De cuántas formas puede hacerse?",
+  "options": [
+    "21",
+    "28",
+    "45",
+    "56"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $\\binom{7}{2}=21$.",
+    "Calcula $\\binom{8}{2}$.",
+    "Permite que alguien reciba $0$ dulces ($\\binom{10}{2}$).",
+    "Calcula $\\binom{8}{3}$."
+  ],
+  "solution": "Se da un dulce a cada niño y quedan $5$ para repartir libremente: $\\binom{7}{2}=21$.",
+  "hint": "Reparte primero un dulce a cada niño.",
+  "check": {
+    "answer": "21",
+    "options": [
+      "21",
+      "28",
+      "45",
+      "56"
+    ]
+  }
+}

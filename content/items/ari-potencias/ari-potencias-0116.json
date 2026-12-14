@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\dfrac{3^5}{3^2}$?",
+  "options": [
+    "$1$",
+    "$9$",
+    "$27$",
+    "$2187$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: divide las bases ($3\\div3=1$) y ya no usa los exponentes.",
+    "Incorrecta: multiplica base por exponente: $3\\cdot3$.",
+    "Correcta: se restan los exponentes: $3^{5-2}=3^3=27$.",
+    "Incorrecta: suma los exponentes: $3^7$."
+  ],
+  "solution": "1. Misma base: se restan los exponentes.\n2. $3^5\\div3^2=3^3=27$.",
+  "hint": "Al dividir potencias de la misma base, los exponentes se restan.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "1",
+      "9",
+      "27",
+      "2187"
+    ]
+  }
+}

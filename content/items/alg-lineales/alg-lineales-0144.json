@@ -1,0 +1,25 @@
+{
+  "id": "alg-lineales-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve $3x + 4 = 25$. ¿Cuál es el valor de $x$?",
+  "answer": "7",
+  "accept": [],
+  "solution": "$3x = 21 \\Rightarrow x = 7$.",
+  "hint": "Resta $4$ y luego divide entre $3$.",
+  "check": {
+    "answer": "7"
+  }
+}

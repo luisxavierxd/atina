@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Las soluciones de $(x+3)(x-5)=0$ son dos números. ¿Cuánto vale su producto?",
+  "options": [
+    "$-15$",
+    "$-2$",
+    "$2$",
+    "$15$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: las soluciones son $-3$ y $5$, y $(-3)(5)=-15$.",
+    "Es la suma de las soluciones $-3$ y $5$.",
+    "Resulta de la resta $5-3$.",
+    "Olvida el signo negativo de la solución $-3$."
+  ],
+  "solution": "Las soluciones son $x=-3$ y $x=5$. Su producto es $(-3)(5)=-15$.",
+  "hint": "Obtén cada solución con su signo.",
+  "check": {
+    "answer": "-15",
+    "options": [
+      "-15",
+      "-2",
+      "2",
+      "15"
+    ]
+  }
+}

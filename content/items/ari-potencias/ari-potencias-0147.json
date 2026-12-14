@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $\\left(\\dfrac{3}{2}\\right)^{-2}$. Escribe el resultado como fracción.",
+  "answer": "4/9",
+  "accept": [],
+  "solution": "1. Un exponente negativo invierte la fracción: $\\left(\\frac23\\right)^2$.\n2. $=\\frac49$.",
+  "hint": "Invierte la fracción y cambia el signo del exponente.",
+  "check": {
+    "answer": "Rational(4,9)"
+  }
+}

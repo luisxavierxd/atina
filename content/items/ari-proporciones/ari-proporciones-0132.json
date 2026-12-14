@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.39,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un taller el número de hombres y mujeres está en la razón $5:4$. Si en total trabajan $36$ personas, ¿cuántas mujeres hay?",
+  "options": [
+    "$9$",
+    "$16$",
+    "$18$",
+    "$20$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se dividió el total entre una sola parte de la razón.",
+    "Correcta. Cada parte vale $36\\div 9=4$; mujeres: $4\\times 4=16$.",
+    "Incorrecta. Se repartió en partes iguales.",
+    "Incorrecta. Se calculó el número de hombres, no de mujeres."
+  ],
+  "solution": "Total de partes: $5+4=9$.\n\nCada parte vale $36\\div 9=4$.\n\nMujeres: $4\\times 4=16$.",
+  "hint": "Suma las partes de la razón para saber cuánto vale cada una.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "9",
+      "16",
+      "18",
+      "20"
+    ]
+  }
+}

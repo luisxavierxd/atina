@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos enteros del $1$ al $100$ son divisibles entre $4$ o entre $6$ (o entre ambos)?",
+  "options": [
+    "$25$",
+    "$33$",
+    "$36$",
+    "$41$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: cuenta sólo los múltiplos de $4$.",
+    "Correcta: $25+16-8=33$.",
+    "Incorrecta: calcula mal la intersección de $4$ y $6$ ($100\\div 12=8$).",
+    "Incorrecta: suma $25+16$ sin restar los múltiplos de $12$ contados dos veces."
+  ],
+  "solution": "1. Múltiplos de $4$: $25$; de $6$: $16$.\n2. De ambos (múltiplos de $12$): $8$.\n3. $25+16-8=33$.",
+  "hint": "Cuidado con los números que cuentas dos veces.",
+  "check": {
+    "answer": "33",
+    "options": [
+      "25",
+      "33",
+      "36",
+      "41"
+    ]
+  }
+}

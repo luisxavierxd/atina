@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una lonchería de Hermosillo, $3$ tortas y $1$ refresco cuestan $98$ pesos, y $1$ torta con $1$ refresco cuesta $46$ pesos. ¿Cuánto cuesta una torta?",
+  "options": [
+    "$20$ pesos",
+    "$26$ pesos",
+    "$46$ pesos",
+    "$52$ pesos"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el precio del refresco.",
+    "Es correcta: al restar, $2t=52$ y $t=26$.",
+    "Es lo que cuestan una torta y un refresco juntos.",
+    "Es la diferencia $98-46$, que equivale a dos tortas."
+  ],
+  "solution": "Sean $t$ la torta y $r$ el refresco: $3t+r=98$ y $t+r=46$. Al restar, $2t=52$ y $t=26$. Entonces $r=20$.",
+  "hint": "Resta las dos ecuaciones: desaparece el refresco.",
+  "check": {
+    "answer": "26",
+    "options": [
+      "20",
+      "26",
+      "46",
+      "52"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{16 \\cdot 9}$?",
+  "options": [
+    "$5$",
+    "$7$",
+    "$12$",
+    "$144$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: calcula $\\sqrt{16+9}$.",
+    "Incorrecta: suma las raíces $4+3$.",
+    "Correcta: $\\sqrt{144}=12$, o bien $4\\cdot3$.",
+    "Incorrecta: multiplica pero no extrae la raíz."
+  ],
+  "solution": "1. $\\sqrt{16}=4$ y $\\sqrt9=3$.\n2. $4\\cdot3=12$.",
+  "hint": "La raíz de un producto es el producto de las raíces.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "5",
+      "7",
+      "12",
+      "144"
+    ]
+  }
+}

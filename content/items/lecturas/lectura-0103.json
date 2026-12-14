@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0103",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1.26,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0103",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Mientras más lombrices haya en el suelo, más lechuga se cosechará, sin importar cuántas sean.",
+        "Las lombrices solo sirven para abonar el suelo y no influyen en el agua de lluvia.",
+        "Las lombrices mejoran la cosecha y el drenaje del huerto, aunque el beneficio deja de crecer a partir de cierta cantidad.",
+        "Los estudiantes demostraron cuál es la cantidad exacta de lombrices que necesita todo huerto."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Contradice los datos: de 35 a 60 lombrices la cosecha casi no cambia.",
+        "Falso: los túneles hacen que el agua se absorba más rápido.",
+        "Resume el experimento: hay mejora con más lombrices, pero se estanca después.",
+        "Exagera: la maestra pidió repetir el experimento antes de dar una cifra ideal."
+      ],
+      "solution": "El texto presenta el experimento, la mejora de 12 a 35 lombrices y el estancamiento hasta 60.",
+      "hint": "Piensa en lo que ocurre con la cosecha al pasar de una parcela a otra."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "Según los datos, ¿cuánta lechuga más por metro cuadrado se obtuvo en la parcela B que en la A?",
+      "options": [
+        "0.8 kg",
+        "0.1 kg",
+        "1.4 kg",
+        "2.6 kg"
+      ],
+      "answer": 0,
+      "explanations": [
+        "2.6 − 1.8 = 0.8 kg.",
+        "0.1 kg es la diferencia entre las parcelas B y C.",
+        "1.4 no corresponde a ninguna resta de la tabla.",
+        "2.6 kg es la cosecha total de B, no la diferencia."
+      ],
+      "solution": "En la tabla, B dio 2.6 kg y A dio 1.8 kg; la diferencia es 0.8 kg.",
+      "hint": "Resta la cosecha de A a la de B."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En el cuarto párrafo, ¿qué significa «prudente» (línea 31)?",
+      "options": [
+        "apresurado",
+        "costoso",
+        "obligatorio",
+        "sensato"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es lo contrario: se pide cautela, no prisa.",
+        "El texto no habla del costo de repetirlo.",
+        "La maestra lo sugiere; no lo impone.",
+        "Repetir el experimento antes de dar una cifra es lo sensato."
+      ],
+      "solution": "La maestra advierte que el experimento se hizo una sola vez; por eso conviene repetirlo.",
+      "hint": "Sustituye la palabra por cada opción y mira cuál conserva el sentido."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "Según el texto, si se agregaran 100 lombrices por metro cuadrado, ¿qué es más probable?",
+      "options": [
+        "La cosecha se duplicaría respecto a la de la parcela C.",
+        "La cosecha mejoraría muy poco respecto a la de la parcela C.",
+        "El agua dejaría de absorberse en el huerto.",
+        "Las plantas de lechuga dejarían de necesitar riego."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice el estancamiento observado entre B y C.",
+        "De 35 a 60 casi no hubo mejora; no hay razón para esperar más.",
+        "Los túneles ayudan a absorber el agua; no la impiden.",
+        "El texto no dice nada sobre suprimir el riego."
+      ],
+      "solution": "Entre B y C la cosecha casi no cambió, así que más lombrices tampoco darían mucho más.",
+      "hint": "Fíjate en lo que ocurrió al pasar de 35 a 60."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 14–16: «Esos túneles dejan entrar el aire y el agua hasta las raíces, y por eso el agua de lluvia se absorbe más rápido»",
+        "Líneas 7–8: «En la B agregaron un puñado moderado, y en la C, una cantidad grande. Al final del ciclo contaron las lombrices»",
+        "Líneas 27–29: «pasar de 35 a 60 la mejoró apenas. Su maestra explicó que las plantas no pueden aprovechar cantidades infinitas de nutrientes»",
+        "Líneas 17–18: «lo que expulsan es un abono rico en nutrientes que las plantas aprovechan con facilidad»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Explica el drenaje, no el límite del beneficio.",
+        "Describe el procedimiento, no el resultado.",
+        "Muestra que más lombrices ya no aumentan la cosecha.",
+        "Explica el abono, no el estancamiento."
+      ],
+      "solution": "El fragmento correcto dice que pasar de 35 a 60 apenas mejora la cosecha.",
+      "hint": "Busca dónde se habla de lo que pasa con cantidades grandes.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

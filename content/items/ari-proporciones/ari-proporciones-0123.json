@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.69,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El precio de un celular era $200$ pesos; primero subió $20\\%$ y luego se rebajó $25\\%$ sobre el nuevo precio. ¿Cuál es el precio final, en pesos?",
+  "options": [
+    "$150$",
+    "$180$",
+    "$190$",
+    "$240$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se omitió el aumento.",
+    "Correcta. $200\\times \\frac{6}{5}\\times \\frac{3}{4}=180$.",
+    "Incorrecta. Se restaron los porcentajes como si ambos fueran del precio original.",
+    "Incorrecta. Se omitió el descuento."
+  ],
+  "solution": "Tras el aumento: $200\\times \\frac{6}{5}=240$.\n\nTras el descuento: $240\\times \\frac{3}{4}=180$ pesos.",
+  "hint": "El segundo porcentaje se aplica sobre el precio que ya cambió, no sobre el original.",
+  "check": {
+    "answer": "180",
+    "options": [
+      "150",
+      "180",
+      "190",
+      "240"
+    ]
+  }
+}

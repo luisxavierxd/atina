@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Resuelve la ecuación $7x - 9 = 26$. ¿Cuál es el valor de $x$?",
+  "options": [
+    "$-5$",
+    "$\\frac{17}{7}$",
+    "$5$",
+    "$35$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error de signo al despejar.",
+    "Restó $9$ de $26$ en lugar de sumarlo.",
+    "Correcta: $7x = 35$.",
+    "Sumó $9$ correctamente pero olvidó dividir entre $7$."
+  ],
+  "solution": "$7x = 26 + 9 = 35 \\Rightarrow x = 5$.",
+  "hint": "Para quitar el $-9$ suma $9$ en ambos lados.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-5",
+      "Rational(17,7)",
+      "5",
+      "35"
+    ]
+  }
+}

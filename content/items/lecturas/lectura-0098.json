@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0098",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": 0.16,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0098",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "En el texto, la acotación {{Pausa. Mira el boleto.}} sirve para",
+      "options": [
+        "señalar que el autobús está por llegar.",
+        "anunciar que Anselmo va a dormirse otra vez.",
+        "indicar que Marta duda de lo que acaba de decir.",
+        "mostrar que Marta ha perdido su boleto."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El autobús aparece más adelante, y no es el suyo.",
+        "No hay relación con el sueño de Anselmo.",
+        "Correcto: tras la pausa, Marta corrige su frase; la acotación sugiere vacilación.",
+        "Ella lo revisa, no lo pierde."
+      ],
+      "solution": "Después de la pausa, Marta aclara «no volveré a vivir aquí»: se corrige a sí misma.",
+      "hint": "Observa lo que dice Marta inmediatamente después."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "Cuando Anselmo dice que decir «no vuelvo» {{es una forma de irse que no cuesta pasaje}}, quiere decir que",
+      "options": [
+        "quien afirma que se va a ir, aunque no se vaya, ya se separa en espíritu sin gastar nada.",
+        "Marta no tiene dinero para el boleto.",
+        "los pasajes de autobús son muy baratos.",
+        "los pobladores se van todos sin avisar."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: es un irse simbólico: decirlo es como partir sin viajar.",
+        "Más adelante ella dice que sí le costó el boleto; no es la idea de esta frase.",
+        "No habla de tarifas.",
+        "Dice lo contrario: muchos se quedan."
+      ],
+      "solution": "Anselmo contrasta irse de verdad (con pasaje) con irse solo de palabra.",
+      "hint": "Piensa en qué «cuesta» y qué no."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué se puede inferir sobre los motivos de Anselmo para ir a la estación?",
+      "options": [
+        "Que trabaja ahí como vigilante.",
+        "Que quiere convencer a Marta de quedarse a toda costa.",
+        "Que espera un autobús que llega a las doce y cuarto.",
+        "Que le reconforta ver partir a quienes todavía desean algo más."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Fue vigilante de la mina, no de la estación.",
+        "No intenta persuadirla; solo comparte su visión.",
+        "Dice que no va a ningún lado.",
+        "Correcto: ver partir a otros le confirma que el pueblo tiene gente con ganas de otra cosa."
+      ],
+      "solution": "Anselmo mismo explica por qué va: para ver quién se va.",
+      "hint": "Busca su respuesta a la pregunta de Marta sobre su destino."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 38–40: «Vengo a ver quién se va. Así sé que el pueblo todavía tiene gente con ganas de otra cosa»",
+        "Líneas 35–36: «El suyo llega a las doce y cuarto, aunque el reloj diga que son las seis y diez»",
+        "Líneas 8–9: «Duermo con un oído abierto. Es lo que queda de haber sido vigilante»",
+        "Líneas 5–6: «Ese reloj lleva así desde que cerraron la mina»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: declara su motivo.",
+        "Se refiere al horario del autobús de Marta.",
+        "Habla de su pasado de vigilante.",
+        "Habla del reloj detenido."
+      ],
+      "solution": "Solo una opción responde directamente a por qué está ahí.",
+      "hint": "Busca su explicación a la pregunta «¿Y usted a dónde va?».",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué idea sugiere el desenlace, cuando Marta guarda el boleto {{despacio, como si el papel pesara más que antes}}?",
+      "options": [
+        "Que Marta teme perder el autobús.",
+        "Que la conversación hizo más pesada y compleja su decisión de partir.",
+        "Que Marta se enojó con Anselmo.",
+        "Que Marta ha decidido quedarse definitivamente."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El autobús aún no llega y el texto no sugiere ese temor.",
+        "Correcto: el peso del papel simboliza la carga emocional de irse.",
+        "No hay señal de enojo.",
+        "El final es abierto; no confirma que se quede."
+      ],
+      "solution": "La imagen del peso es simbólica y la acotación deja el final abierto.",
+      "hint": "Piensa en qué representa el boleto."
+    }
+  ]
+}

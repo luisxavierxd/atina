@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un autobús de Oaxaca a Puebla llevó $48$ pasajeros. Cada adulto pagó $180$ pesos y cada niño pagó $90$ pesos, y en total se recaudaron $7020$ pesos. ¿Cuánto dinero se recaudó solamente por los boletos de niño?",
+  "options": [
+    "$1620$ pesos",
+    "$2700$ pesos",
+    "$3510$ pesos",
+    "$4320$ pesos"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: hubo $18$ niños y $18\\times 90=1620$.",
+    "Es lo que se recaudó por los boletos de adulto.",
+    "Resulta de $7020\\div 2$, suponiendo que cada grupo aportó lo mismo.",
+    "Es lo que se recaudaría si los $48$ pasajeros pagaran $90$ pesos."
+  ],
+  "solution": "Sean $a$ adultos y $n$ niños: $a+n=48$ y $180a+90n=7020$. Con $a=48-n$: $8640-90n=7020$, así $n=18$. Los niños aportaron $18\\times 90=1620$ pesos.",
+  "hint": "Primero halla cuántos niños viajaron.",
+  "check": {
+    "answer": "1620",
+    "options": [
+      "1620",
+      "2700",
+      "3510",
+      "4320"
+    ]
+  }
+}

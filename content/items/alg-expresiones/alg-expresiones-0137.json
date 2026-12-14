@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $a - b = 4$ y $a + b = 9$, ¿cuál es el valor de $a^2 - b^2$?",
+  "options": [
+    "$13$",
+    "$36$",
+    "$65$",
+    "$81$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sumó $4 + 9$.",
+    "Correcta: $a^2 - b^2 = (a-b)(a+b) = 4 \\cdot 9$.",
+    "Calculó $9^2 - 4^2$.",
+    "Elevó sólo $a + b$ al cuadrado."
+  ],
+  "solution": "$a^2 - b^2 = (a-b)(a+b) = 4 \\cdot 9 = 36$.",
+  "hint": "Factoriza la diferencia de cuadrados.",
+  "check": {
+    "answer": "36",
+    "options": [
+      "13",
+      "36",
+      "65",
+      "81"
+    ]
+  }
+}

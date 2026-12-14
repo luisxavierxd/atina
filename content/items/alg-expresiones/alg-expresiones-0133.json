@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de simplificar $(2x + 3)^2 - (2x - 1)(2x + 1)$?",
+  "options": [
+    "$12x + 8$",
+    "$8x^2 + 12x + 8$",
+    "$12x + 10$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "No cambió el signo de $-1$ al restar $4x^2 - 1$.",
+    "No restó bien: sumó $4x^2$ y mantuvo los signos.",
+    "Correcta: $4x^2+12x+9 - (4x^2 - 1)$.",
+    "Desarrolló $(2x+3)^2$ como $4x^2 + 9$ y perdió el término central."
+  ],
+  "solution": "$(4x^2+12x+9) - (4x^2-1) = 12x + 10$.",
+  "hint": "Un producto es binomio al cuadrado y el otro es diferencia de cuadrados.",
+  "check": {
+    "answer": "12*x+10",
+    "options": [
+      "12*x+8",
+      "8*x^2+12*x+8",
+      "12*x+10",
+      "10"
+    ]
+  }
+}

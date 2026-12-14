@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.27,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $0.75+\\frac{1}{4}\\times 0.4$.",
+  "options": [
+    "$0.1$",
+    "$0.4$",
+    "$0.85$",
+    "$1.4$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se omitió el sumando decimal.",
+    "Incorrecta. Se sumó antes de multiplicar, ignorando la jerarquía de operaciones.",
+    "Correcta. $\\frac{1}{4}\\times 0.4=0.1$ y $0.75+0.1=0.85$.",
+    "Incorrecta. Se sumaron todos los números."
+  ],
+  "solution": "Primero la multiplicación: $\\frac{1}{4}\\times 0.4=0.1$.\n\nLuego la suma: $0.75+0.1=0.85$.",
+  "hint": "Respeta la jerarquía: primero la multiplicación y después la suma.",
+  "check": {
+    "answer": "Rational(17,20)",
+    "options": [
+      "Rational(1,10)",
+      "Rational(2,5)",
+      "Rational(17,20)",
+      "Rational(7,5)"
+    ]
+  }
+}

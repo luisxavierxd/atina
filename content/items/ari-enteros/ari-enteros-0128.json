@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $7 - 3 \\times (2 - 6) + 10 \\div 5$?",
+  "options": [
+    "$-14$",
+    "$-3$",
+    "$17$",
+    "$21$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: resta primero $7-3=4$ y luego multiplica: $4\\cdot(-4)+2$.",
+    "Incorrecta: pierde el signo: $7+3\\cdot(-4)+2$.",
+    "Incorrecta: resta el $2$ en vez de sumarlo: $19-2$.",
+    "Correcta: $7-3\\cdot(-4)+2=7+12+2=21$."
+  ],
+  "solution": "1. Paréntesis: $2-6=-4$.\n2. Multiplicación y división: $3\\cdot(-4)=-12$, $10\\div5=2$.\n3. $7-(-12)+2=7+12+2=21$.",
+  "hint": "Primero el paréntesis, luego multiplicaciones y divisiones.",
+  "check": {
+    "answer": "21",
+    "options": [
+      "-14",
+      "-3",
+      "17",
+      "21"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números de $3$ cifras pueden escribirse usando sólo los dígitos $1,2,3$, si las cifras pueden repetirse?",
+  "options": [
+    "6",
+    "9",
+    "27",
+    "81"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Supone que no se repiten cifras ($3\\cdot2\\cdot1$).",
+    "Suma $3+3+3$.",
+    "Correcto: $3\\cdot3\\cdot3=27$.",
+    "Usa cuatro posiciones por error ($3^4$)."
+  ],
+  "solution": "Cada una de las $3$ posiciones admite $3$ dígitos: $3^3=27$.",
+  "hint": "Las posiciones son independientes si se permite repetir.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "6",
+      "9",
+      "27",
+      "81"
+    ]
+  }
+}

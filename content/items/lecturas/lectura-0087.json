@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0087",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.17,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0087",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿En qué consistía el defecto del espejo de la peluquería?",
+      "options": [
+        "Mostraba a los clientes con más edad de la que tenían.",
+        "Mostraba a cada cliente con el corte que realmente deseaba.",
+        "Hacía que los clientes vieran un corte distinto al que don Aurelio hacía.",
+        "Se rompía cuando don Aurelio cortaba el pelo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se habla de la edad de los clientes.",
+        "Correcta: el reflejo mostraba el corte que de verdad querían.",
+        "El corte que el espejo mostraba era el que don Aurelio terminaba haciendo.",
+        "El marco está desportillado, pero el espejo no se rompe."
+      ],
+      "solution": "El primer párrafo lo explica: muestra el corte que de verdad querían.",
+      "hint": "Lee la descripción del defecto en el primer párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En el tercer párrafo, «de esos que parecen haber nacido ya con corbata» es un recurso que sirve para",
+      "options": [
+        "indicar que el hombre era muy joven.",
+        "exagerar con humor lo formal y serio que parecía el cliente.",
+        "decir que el hombre trabajaba en una tienda de corbatas.",
+        "mostrar que don Aurelio no quería atenderlo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No habla de la edad.",
+        "Correcta: es una hipérbole sobre su seriedad.",
+        "No se trata de su empleo literal.",
+        "Don Aurelio sí lo atiende."
+      ],
+      "solution": "La exageración retrata a un hombre extremadamente formal.",
+      "hint": "Piensa si se puede nacer con corbata."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué llevó a don Aurelio a recortar apenas las puntas y dejar el pelo largo al cliente?",
+      "options": [
+        "Que se le acabó el tiempo para el corte.",
+        "Que comprendió que el cliente deseaba recuperar su vida de músico.",
+        "Que el cliente se lo pidió con insistencia.",
+        "Que no tenía tijeras adecuadas para cabello largo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay mención de tiempo.",
+        "Correcta: la confesión confirmó lo que mostraba el espejo.",
+        "El cliente había pedido un corte formal, no lo contrario.",
+        "No se menciona un problema con las tijeras."
+      ],
+      "solution": "La confesión del hombre coincide con lo que mostraba el reflejo, y don Aurelio respeta ese deseo.",
+      "hint": "Relaciona lo que dice el cliente con el reflejo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 29–30: «de joven había tocado la guitarra en una banda, que tenía el pelo hasta la cintura»",
+        "Líneas 22–24: «Una cosa era darle una cresta a un joven, y otra, arruinarle la junta a un desconocido»",
+        "Líneas 11–12: «El joven salió de ahí con la cresta, mirándose en cada vidrio de la calle»",
+        "Líneas 35–36: «Pagó, dejó una propina generosa y salió con el pelo todavía más largo de lo que había entrado»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: revela el pasado y el deseo que el espejo mostraba.",
+        "Muestra la duda de don Aurelio, no la causa de su cambio.",
+        "Se refiere a otro cliente.",
+        "Describe lo que sucedió después, no la razón."
+      ],
+      "solution": "La confesión del cliente es lo que lo convence.",
+      "hint": "Busca lo que el hombre dijo sin que se lo preguntaran.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "En el cuarto párrafo, ¿qué significa que el reflejo lo miraba «con reproche» (línea 27)?",
+      "options": [
+        "Con desaprobación",
+        "Con admiración",
+        "Con sorpresa",
+        "Con aburrimiento"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el reflejo parece criticar que no siga lo que muestra.",
+        "Contradice la duda de don Aurelio.",
+        "No hay indicio de sorpresa.",
+        "No hay indicio de aburrimiento."
+      ],
+      "solution": "Don Aurelio siente que lo juzga por ir contra el espejo.",
+      "hint": "Piensa en qué siente al no seguir lo que ve."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué sugiere el final del cuento sobre don Aurelio?",
+      "options": [
+        "Que está conforme con su vida y no desea cambiar nada.",
+        "Que no puede ver su reflejo porque el espejo está roto.",
+        "Que odia su oficio de peluquero.",
+        "Que piensa vender el espejo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el espejo no le propone cambios, es decir, no desea nada distinto.",
+        "El espejo sí muestra su reflejo.",
+        "Nada indica que odie el oficio.",
+        "No se habla de vender."
+      ],
+      "solution": "Si el espejo muestra el deseo y a él lo muestra igual, no desea otra cosa.",
+      "hint": "Recuerda qué mostraba el espejo."
+    }
+  ]
+}

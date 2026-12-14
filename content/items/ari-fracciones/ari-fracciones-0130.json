@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.78,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la fracción irreducible equivalente al número decimal $0.75$?",
+  "options": [
+    "$\\frac{3}{40}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{3}$",
+    "$\\frac{15}{2}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se colocó un cero de más en el denominador.",
+    "Correcta. $0.75=\\frac{75}{100}$, y al simplificar queda $\\frac{3}{4}$.",
+    "Incorrecta. Se invirtió la fracción (denominador sobre numerador).",
+    "Incorrecta. Se usó una potencia de 10 con un cero menos."
+  ],
+  "solution": "$0.75$ tiene 2 cifra(s) decimal(es), así que $0.75=\\frac{75}{100}$. Se simplifica dividiendo numerador y denominador entre su máximo común divisor:\n\n$\\frac{75}{100}=\\frac{3}{4}$.",
+  "hint": "Escribe el decimal sobre una potencia de 10 y simplifica.",
+  "check": {
+    "answer": "Rational(3,4)",
+    "options": [
+      "Rational(3,40)",
+      "Rational(3,4)",
+      "Rational(4,3)",
+      "Rational(15,2)"
+    ]
+  }
+}

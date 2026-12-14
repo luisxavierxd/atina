@@ -1,0 +1,45 @@
+{
+  "id": "ari-potencias-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "draft",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $2^3 \\cdot 2^2$?",
+  "options": [
+    "$10$",
+    "$32$",
+    "$64$",
+    "$1024$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: multiplica la base por la suma de exponentes: $2\\cdot5$.",
+    "Correcta: se suman los exponentes: $2^{3+2}=2^5=32$.",
+    "Incorrecta: multiplica los exponentes: $2^{3\\cdot2}=2^6$.",
+    "Incorrecta: multiplica las bases y suma los exponentes: $4^5$."
+  ],
+  "solution": "1. Misma base: se suman los exponentes.\n2. $2^3\\cdot2^2=2^5=32$.",
+  "hint": "Al multiplicar potencias de la misma base, ¿qué se hace con los exponentes?",
+  "check": {
+    "answer": "32",
+    "options": [
+      "10",
+      "32",
+      "64",
+      "1024"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a ari-potencias-0006"
+  ]
+}

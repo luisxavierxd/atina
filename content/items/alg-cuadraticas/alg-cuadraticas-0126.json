@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $2x^2+x-6=0$?",
+  "options": [
+    "$\\frac{3}{2}$",
+    "$2$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $(2x-3)(x+2)=0$ da $x=\\frac{3}{2}$ o $x=-2$.",
+    "Es el valor absoluto de la solución negativa.",
+    "Es el término $3$ del factor $2x-3$ sin dividir entre $2$.",
+    "Es el valor absoluto del término independiente."
+  ],
+  "solution": "Factoriza: $2x^2+x-6=(2x-3)(x+2)$. Entonces $x=\\frac{3}{2}$ o $x=-2$. La positiva es $\\frac{3}{2}$.",
+  "hint": "Prueba factorizar como $(2x-\\_)(x+\\_)$.",
+  "check": {
+    "answer": "Rational(3,2)",
+    "options": [
+      "Rational(3,2)",
+      "2",
+      "3",
+      "6"
+    ]
+  }
+}

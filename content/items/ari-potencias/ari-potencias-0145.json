@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $\\dfrac{5^7}{5^4}$. Escribe el valor.",
+  "answer": "125",
+  "accept": [],
+  "solution": "1. $5^{7-4}=5^3$.\n2. $5^3=125$.",
+  "hint": "Resta los exponentes.",
+  "check": {
+    "answer": "125"
+  }
+}

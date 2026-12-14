@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una señal de precaución tiene forma de triángulo equilátero. ¿Cuánto mide cada uno de sus ángulos interiores?",
+  "options": [
+    "$60^\\circ$",
+    "$90^\\circ$",
+    "$120^\\circ$",
+    "$180^\\circ$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "La suma es $180^\\circ$ y los tres ángulos son iguales: $180^\\circ\\div 3=60^\\circ$.",
+    "Es el ángulo recto; un triángulo equilátero no tiene ángulos rectos.",
+    "Es el ángulo exterior del triángulo equilátero, no el interior.",
+    "Es la suma de los tres ángulos, no cada uno."
+  ],
+  "solution": "En un triángulo equilátero los tres ángulos son iguales y suman $180^\\circ$.\n\n$180^\\circ\\div 3=60^\\circ$.",
+  "hint": "Divide la suma de los ángulos interiores entre el número de ángulos iguales.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "60",
+      "90",
+      "120",
+      "180"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Para qué valor positivo de $k$ la ecuación $x^2+kx+16=0$ tiene una sola solución real?",
+  "options": [
+    "$4$",
+    "$8$",
+    "$16$",
+    "$64$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la raíz cuadrada de $16$, no el valor de $k$.",
+    "Es correcta: $k^2-64=0$ da $k=8$.",
+    "Es el término independiente.",
+    "Es $k^2$, el valor del discriminante cuando $k=8$ antes de restar."
+  ],
+  "solution": "Una sola solución real requiere discriminante cero: $k^2-4(1)(16)=0$, entonces $k^2=64$ y $k=8$ (positivo).",
+  "hint": "El discriminante debe valer cero.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "64"
+    ]
+  }
+}

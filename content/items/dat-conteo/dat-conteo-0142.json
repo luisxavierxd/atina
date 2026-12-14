@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0142",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una galería tiene $6$ pinturas y expondrá exactamente $4$ de ellas, sin importar el orden. ¿Cuántos grupos distintos de $4$ pinturas pueden elegirse? Escribe el número.",
+  "answer": "15",
+  "accept": [],
+  "solution": "$\\binom{6}{4}=\\binom{6}{2}=15$.",
+  "hint": "Elegir $4$ para exponer es lo mismo que elegir $2$ para dejar fuera.",
+  "check": {
+    "answer": "15"
+  }
+}

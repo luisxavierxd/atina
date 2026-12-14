@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un taller, dos tablas se unen formando un ángulo de $112^\\circ$. ¿Cuánto mide el ángulo suplementario de ese ángulo?",
+  "options": [
+    "$22^\\circ$",
+    "$68^\\circ$",
+    "$112^\\circ$",
+    "$248^\\circ$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restó $112^\\circ$ de $90^\\circ$ en lugar de $180^\\circ$; eso sería el complemento.",
+    "Dos ángulos suplementarios suman $180^\\circ$: $180^\\circ-112^\\circ=68^\\circ$.",
+    "Repitió el ángulo dado; el suplemento es lo que falta para $180^\\circ$.",
+    "Restó de $360^\\circ$ (vuelta completa) en lugar de $180^\\circ$."
+  ],
+  "solution": "Suplementarios: suman $180^\\circ$.\n\n$180^\\circ-112^\\circ=68^\\circ$.",
+  "hint": "Dos ángulos son suplementarios cuando juntos forman una línea recta.",
+  "check": {
+    "answer": "68",
+    "options": [
+      "22",
+      "68",
+      "112",
+      "248"
+    ]
+  }
+}

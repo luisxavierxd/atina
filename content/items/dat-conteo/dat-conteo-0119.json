@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un grupo tiene $5$ mujeres y $4$ hombres. Se forma un equipo de $3$ personas con exactamente $2$ mujeres y $1$ hombre. ¿Cuántos equipos distintos pueden formarse?",
+  "options": [
+    "20",
+    "40",
+    "80",
+    "84"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Usa $5\\cdot4$, ignorando que el equipo incluye un hombre.",
+    "Correcto: $\\binom{5}{2}\\cdot4=10\\cdot4=40$.",
+    "Cuenta a las mujeres como ordenadas ($5\\cdot4\\cdot4$).",
+    "Calcula $\\binom{9}{3}$ sin respetar la composición."
+  ],
+  "solution": "Mujeres: $\\binom{5}{2}=10$; hombre: $4$. Producto: $40$.",
+  "hint": "Elige primero a las mujeres, luego al hombre.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "20",
+      "40",
+      "80",
+      "84"
+    ]
+  }
+}

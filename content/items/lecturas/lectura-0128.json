@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0128",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -0.98,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0128",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "La tanda es un mecanismo de ahorro valioso porque combina presión social, adelantos sin interés y confianza, aunque conviene llevar registros.",
+        "Las tandas son peligrosas y deberían reemplazarse por cuentas bancarias.",
+        "Quien recibe el primer turno siempre sale ganando más dinero que los demás.",
+        "Los folletos de educación financiera son inútiles para quienes ahorran."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: resume funcionamiento, ventajas, riesgo y recomendación.",
+        "El autor dice que merece respeto y no pide reemplazarla.",
+        "Todos reciben lo mismo; sólo cambia el momento.",
+        "El autor sólo señala que explican mal un aspecto."
+      ],
+      "solution": "El ensayo explica por qué funciona la tanda, su riesgo y propone registros.",
+      "hint": "Busca qué abarca todo el texto, no un solo párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Por qué los organizadores experimentados reservan los últimos turnos a quienes tienen menos arraigo en la cuadra?",
+      "options": [
+        "Porque esas personas necesitan el dinero con menos urgencia.",
+        "Porque quien se va pronto podría dejar de pagar después de cobrar, y así ya habría aportado casi todo.",
+        "Porque los vecinos antiguos prefieren cobrar al final.",
+        "Porque los últimos turnos reciben una cantidad mayor."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto no habla de urgencia.",
+        "Correcta: quien cobra al final ya puso casi todos los pagos antes de cobrar.",
+        "No hay base para esa afirmación.",
+        "Todos los turnos reciben lo mismo."
+      ],
+      "solution": "Si el turno de cobro llega al final, el riesgo de que alguien desaparezca después de cobrar es mínimo.",
+      "hint": "Piensa cuándo se corre el riesgo de que alguien no pague."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 21–23: «Si quien cobra el primer turno se retrasa o desaparece, el resto pierde su dinero»",
+        "Líneas 18–19: «Quien recibe el último turno, en cambio, presta durante once semanas sin cobrar nada»",
+        "Líneas 13–14: «Esa presión, que podría parecer una molestia, funciona como un candado»",
+        "Líneas 25–26: «reservan los últimos turnos para quienes tienen menos arraigo en la cuadra»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: explica el riesgo que se evita al poner al final a quien podría irse.",
+        "Describe el sacrificio del último turno, no el riesgo.",
+        "Habla de la presión social.",
+        "Sólo indica la práctica, no su razón."
+      ],
+      "solution": "El riesgo de pérdida se produce cuando alguien cobra y no sigue pagando.",
+      "hint": "Busca la oración que describe el peligro del sistema.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En el cuarto párrafo, ¿qué significa «cimiento» (línea 21) en «un único cimiento: la confianza»?",
+      "options": [
+        "Obstáculo que impide avanzar",
+        "Base sobre la que se sostiene algo",
+        "Ganancia que se obtiene al final",
+        "Castigo para quien incumple"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Se dice que el sistema «descansa» en él.",
+        "Correcta: la tanda se apoya en la confianza.",
+        "No se refiere a dinero.",
+        "No se refiere a una sanción."
+      ],
+      "solution": "El sistema «descansa» en la confianza, es decir, ésta es su base.",
+      "hint": "Fíjate en el verbo «descansa»."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué recomienda el autor a quienes organizan tandas?",
+      "options": [
+        "Cobrar intereses a quienes reciben los primeros turnos",
+        "Aceptar sólo a vecinos de muchos años",
+        "Reemplazar las tandas por cuentas bancarias",
+        "Llevar registros claros de los pagos"
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto dice que la tanda no cobra intereses.",
+        "Pide reservar los últimos turnos a los menos arraigados, no excluirlos.",
+        "Afirma que no la sustituye.",
+        "Correcta: lo dice al final del texto."
+      ],
+      "solution": "El último párrafo concluye con la recomendación de registros por escrito.",
+      "hint": "Lee el cierre del texto."
+    }
+  ]
+}

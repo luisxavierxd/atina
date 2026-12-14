@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0135",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.23,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0135",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Las tiendas de abarrotes no pueden sobrevivir sin pedidos a domicilio.",
+        "El mostrador es hoy un canal que no deja ganancias.",
+        "Jacinta decidió cerrar el servicio a domicilio por falta de clientes.",
+        "Las ventas de la tienda crecieron, pero la ganancia creció mucho menos porque el canal nuevo es menos rentable."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no sostiene que sea imprescindible.",
+        "El mostrador deja 18 % de margen.",
+        "Evalúa ajustes, no cerrar el servicio.",
+        "Correcta: ventas +12 %, ganancia +6 %."
+      ],
+      "solution": "El texto contrasta el crecimiento de las ventas con el de la ganancia.",
+      "hint": "Piensa en qué compara el cuadro."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "Aproximadamente, ¿qué porcentaje de las ventas del mostrador se perdió entre 2023 y 2025?",
+      "options": [
+        "8 %",
+        "3 %",
+        "12 %",
+        "32 %"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: 32 000 entre 412 000 es cerca de 8 %.",
+        "No corresponde al cálculo.",
+        "12 % es el crecimiento de las ventas totales.",
+        "32 es la cifra en miles, no un porcentaje."
+      ],
+      "solution": "El mostrador bajó de 412 000 a 380 000: 32 000, cerca de 8 %.",
+      "hint": "Divide la pérdida entre el valor de 2023."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuánto ganó Jacinta por los pedidos por mensaje al mes en 2025?",
+      "options": [
+        "22 680 pesos",
+        "15 120 pesos",
+        "126 000 pesos",
+        "68 400 pesos"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es lo que habría ganado con margen de 18 %.",
+        "Correcta: 12 % de 126 000 = 15 120.",
+        "Es lo que vendió, no lo que ganó.",
+        "Es la ganancia del mostrador."
+      ],
+      "solution": "El margen de pedidos es 12 %: 0.12 × 126 000 = 15 120.",
+      "hint": "Aplica el margen de la columna a las ventas de 2025."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Por qué la ganancia creció menos que las ventas?",
+      "options": [
+        "Porque los clientes del mostrador pagan con tarjeta.",
+        "Porque Jacinta redujo los precios en el mostrador.",
+        "Porque el canal que más creció deja menos ganancia por peso vendido que el que bajó.",
+        "Porque los pedidos por mensaje bajaron en 2025."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No se habla de formas de pago.",
+        "El texto no menciona cambios de precios.",
+        "Correcta: los pedidos dejan 12 % y el mostrador 18 %.",
+        "Los pedidos aumentaron."
+      ],
+      "solution": "El crecimiento se dio en un canal de menor margen.",
+      "hint": "Relaciona qué canal creció con su margen."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 36–37: «Jacinta ahora revisa cada trimestre no sólo cuánto vendió, sino también cuánto le quedó»",
+        "Líneas 14–16: «Los pedidos por mensaje, que casi no existían en 2023, aportan ahora una cuarta parte de lo que se vende»",
+        "Líneas 26–27: «Muchos de sus nuevos clientes no la habrían visitado nunca»",
+        "Líneas 19–21: «cada peso vendido a domicilio le deja sólo 12, porque debe pagar al joven que reparte»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es una práctica actual, no una explicación.",
+        "Describe el peso de los pedidos, no su rentabilidad.",
+        "Habla de nuevos clientes.",
+        "Correcta: explica el menor margen del canal a domicilio."
+      ],
+      "solution": "Busca la oración que explica cuánto deja cada peso vendido a domicilio.",
+      "hint": "Revisa el párrafo de la última columna.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué función cumple el último párrafo?",
+      "options": [
+        "Generaliza la experiencia de Jacinta como advertencia para otros comerciantes.",
+        "Presenta nuevos datos sobre las ventas.",
+        "Contradice las conclusiones del cuadro.",
+        "Narra cómo Jacinta heredó la tienda."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: extrae una lección aplicable a otros.",
+        "No incluye nuevas cifras.",
+        "Las confirma.",
+        "Eso se narra en el primer párrafo."
+      ],
+      "solution": "Se dirige a «otros pequeños comerciantes».",
+      "hint": "Observa a quién se dirige el párrafo final."
+    }
+  ]
+}

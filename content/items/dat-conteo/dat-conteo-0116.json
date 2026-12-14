@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Cinco amigos se sientan en una banca de $5$ lugares. Si Ana siempre ocupa el primer lugar, ¿de cuántas maneras pueden sentarse los demás?",
+  "options": [
+    "16",
+    "20",
+    "24",
+    "120"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calcula $4^2$, sin relación con el problema.",
+    "Calcula $5\\cdot4$, sin considerar todos los lugares restantes.",
+    "Correcto: los $4$ restantes se acomodan en $4!=24$ formas.",
+    "Calcula $5!$, sin fijar a Ana."
+  ],
+  "solution": "Ana está fija; los otros $4$ ocupan $4$ lugares: $4!=24$.",
+  "hint": "Ana ya no cuenta como opción para los demás lugares.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "16",
+      "20",
+      "24",
+      "120"
+    ]
+  }
+}

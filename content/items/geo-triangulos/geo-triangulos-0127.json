@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una pieza de vidrio tiene forma de triángulo equilátero de lado $14\\text{ cm}$. ¿Cuánto mide su altura?",
+  "options": [
+    "$3.5\\text{ cm}$",
+    "$7\\text{ cm}$",
+    "$7\\sqrt{2}\\text{ cm}$",
+    "$7\\sqrt{3}\\text{ cm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Dividió la base entre $4$ en lugar de usar Pitágoras.",
+    "Tomó solo la mitad de la base como si fuera la altura.",
+    "Usó $\\sqrt{2}$ (propio del triángulo rectángulo isósceles) en lugar de $\\sqrt{3}$.",
+    "Altura de un equilátero de lado $14$: $\\frac{14\\sqrt{3}}{2}=7\\sqrt{3}$."
+  ],
+  "solution": "La altura divide al equilátero en dos triángulos rectángulos de hipotenusa $14$ y un cateto de $7$.\n\n$h=\\sqrt{14^2-7^2}=\\sqrt{147}=7\\sqrt{3}\\text{ cm}$.",
+  "hint": "La altura baja al punto medio de la base: usa Pitágoras en uno de los triángulos rectángulos.",
+  "check": {
+    "answer": "7*sqrt(3)",
+    "options": [
+      "Rational(7,2)",
+      "7",
+      "7*sqrt(2)",
+      "7*sqrt(3)"
+    ]
+  }
+}

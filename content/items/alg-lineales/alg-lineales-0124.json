@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $x$ en la ecuación $\\dfrac{x}{3} + \\dfrac{x}{2} = 10$?",
+  "options": [
+    "$\\frac{25}{3}$",
+    "$12$",
+    "$25$",
+    "$60$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Llegó a $\\frac{5x}{6}=10$ pero multiplicó por $\\frac{5}{6}$.",
+    "Correcta: $\\frac{5x}{6} = 10$.",
+    "Sumó numeradores y denominadores: $\\frac{2x}{5}=10$.",
+    "Multiplicó $10 \\cdot 6$ sin dividir entre $5$."
+  ],
+  "solution": "$\\frac{2x}{6} + \\frac{3x}{6} = \\frac{5x}{6} = 10 \\Rightarrow x = 12$.",
+  "hint": "Multiplica toda la ecuación por $6$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "Rational(25,3)",
+      "12",
+      "25",
+      "60"
+    ]
+  }
+}

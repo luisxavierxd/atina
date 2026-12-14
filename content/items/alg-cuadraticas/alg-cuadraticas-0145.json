@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un cuadrado tiene un área de $49\\text{ cm}^2$. ¿Cuántos centímetros mide su perímetro?",
+  "answer": "28",
+  "accept": [],
+  "solution": "El lado es $\\sqrt{49}=7$ cm, así que el perímetro es $4\\times7=28$ cm.",
+  "hint": "Primero halla el lado.",
+  "check": {
+    "answer": "28"
+  }
+}

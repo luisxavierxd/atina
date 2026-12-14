@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Tres rectas paralelas cortan a dos transversales. En la primera transversal los segmentos miden $4\\text{ cm}$ y $6\\text{ cm}$. En la segunda, el primer segmento mide $10\\text{ cm}$. ¿Cuánto mide el segundo?",
   "options": [

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El número $N=2^3\\cdot3\\cdot5$ ¿cuántos divisores positivos tiene?",
+  "options": [
+    "$8$",
+    "$12$",
+    "$16$",
+    "$24$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: sólo multiplica $2\\cdot2\\cdot2$ ignorando el exponente del $2$.",
+    "Incorrecta: suma uno a los exponentes de forma incompleta: $4\\cdot3$.",
+    "Correcta: $(3+1)(1+1)(1+1)=16$.",
+    "Incorrecta: multiplica $8\\cdot3$ confundiendo valores con exponentes."
+  ],
+  "solution": "1. Sumamos $1$ a cada exponente: $3+1=4$, $1+1=2$, $1+1=2$.\n2. Multiplicamos: $4\\cdot2\\cdot2=16$.",
+  "hint": "Usa la factorización prima: suma 1 a cada exponente.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "24"
+    ]
+  }
+}

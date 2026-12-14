@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la factorización completa de $3x^3 - 12x$?",
+  "options": [
+    "$3x(x - 2)^2$",
+    "$3x(x + 2)^2$",
+    "$3x(x - 4)$",
+    "$3x(x - 2)(x + 2)$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Trató $x^2 - 4$ como cuadrado perfecto.",
+    "Trató $x^2 - 4$ como cuadrado perfecto.",
+    "Dividió mal: $12x \\div 3x = 4$, pero faltaba $x^2$ en el primer término.",
+    "Correcta: factor común $3x$ y luego diferencia de cuadrados."
+  ],
+  "solution": "$3x^3 - 12x = 3x(x^2 - 4) = 3x(x-2)(x+2)$.",
+  "hint": "Primero saca el factor común y después factoriza lo que queda.",
+  "check": {
+    "answer": "3*x*(x-2)*(x+2)",
+    "options": [
+      "3*x*(x-2)^2",
+      "3*x*(x+2)^2",
+      "3*x*(x-4)",
+      "3*x*(x-2)*(x+2)"
+    ]
+  }
+}

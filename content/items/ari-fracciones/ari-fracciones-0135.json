@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -2.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una repisa, $\\frac{1}{10}$ de los libros son de cuentos y $\\frac{6}{10}$ son de poesía. ¿Qué fracción de los libros son de cuentos o de poesía?",
+  "options": [
+    "$\\frac{7}{20}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{7}{11}$",
+    "$\\frac{7}{10}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se sumaron también los denominadores.",
+    "Incorrecta. Se multiplicaron los numeradores.",
+    "Incorrecta. Se modificó el denominador al sumar.",
+    "Correcta. $1+6=7$ con el mismo denominador $10$."
+  ],
+  "solution": "Con el mismo denominador se suman los numeradores: $\\frac{1}{10}+\\frac{6}{10}=\\frac{7}{10}$.",
+  "hint": "Con denominadores iguales, solo se suman los numeradores.",
+  "check": {
+    "answer": "Rational(7,10)",
+    "options": [
+      "Rational(7,20)",
+      "Rational(3,5)",
+      "Rational(7,11)",
+      "Rational(7,10)"
+    ]
+  }
+}

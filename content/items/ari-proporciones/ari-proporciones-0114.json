@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.27,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El precio de un kilogramo de frijol pasó de $200$ a $250$ pesos. ¿De qué porcentaje fue el aumento?",
+  "options": [
+    "$25\\%$",
+    "$35\\%$",
+    "$50\\%$",
+    "$125\\%$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. El cambio es $50$ y $50\\div 200\\times 100=25$.",
+    "Incorrecta. Hubo un error al calcular la proporción.",
+    "Incorrecta. Se dio la diferencia en pesos como si fuera porcentaje.",
+    "Incorrecta. Se dio el precio nuevo como porcentaje del original, sin restar el 100%."
+  ],
+  "solution": "Cambio: $50$.\n\nPorcentaje respecto al valor original: $\\frac{50}{200}\\times 100=25\\%$.",
+  "hint": "El cambio porcentual se calcula respecto al valor original.",
+  "check": {
+    "answer": "25",
+    "options": [
+      "25",
+      "35",
+      "50",
+      "125"
+    ]
+  }
+}

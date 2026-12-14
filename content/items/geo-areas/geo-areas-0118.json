@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Un triángulo equilátero de lado $12\\text{ cm}$ tiene inscrito un círculo (tangente a los tres lados). ¿Cuál es el área de la región del triángulo fuera del círculo? (El radio inscrito es un tercio de la altura.)",
   "options": [

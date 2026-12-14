@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $2^{x}=5$, ¿cuánto vale $4^{x}+2^{x+1}$? Escribe el valor.",
+  "answer": "35",
+  "accept": [],
+  "solution": "1. $4^x=(2^x)^2=25$.\n2. $2^{x+1}=2\\cdot2^x=10$.\n3. $25+10=35$.",
+  "hint": "Escribe 4^x y 2^(x+1) en términos de 2^x.",
+  "check": {
+    "answer": "35"
+  }
+}

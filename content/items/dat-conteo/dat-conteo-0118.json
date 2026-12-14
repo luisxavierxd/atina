@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una contraseña numérica tiene $4$ dígitos (del $0$ al $9$), puede repetir cifras y no puede comenzar con $0$. ¿Cuántas contraseñas hay?",
+  "options": [
+    "4536",
+    "5040",
+    "9000",
+    "10000"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Impide repetir cifras y descuenta $0$ al inicio.",
+    "Impide repetir cifras ($10\\cdot9\\cdot8\\cdot7$).",
+    "Correcto: $9\\cdot10\\cdot10\\cdot10=9000$.",
+    "Incluye las que empiezan con $0$."
+  ],
+  "solution": "Primer dígito: $9$ opciones (no $0$); los otros tres: $10$ cada uno. Total $9000$.",
+  "hint": "Cuenta cada posición por separado.",
+  "check": {
+    "answer": "9000",
+    "options": [
+      "4536",
+      "5040",
+      "9000",
+      "10000"
+    ]
+  }
+}

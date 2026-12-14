@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el triángulo $ABC$ se sabe que $\\angle B=2\\angle A$ y que el ángulo exterior en $C$ mide $111^\\circ$. ¿Cuánto mide $\\angle B$?",
+  "options": [
+    "$37^\\circ$",
+    "$69^\\circ$",
+    "$74^\\circ$",
+    "$111^\\circ$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es $\\angle A$, no $\\angle B$.",
+    "Es el ángulo interior en $C$ ($180^\\circ-111^\\circ$).",
+    "$A+B=111^\\circ\\Rightarrow 3A=111^\\circ$, $A=37^\\circ$ y $B=74^\\circ$.",
+    "Es la medida del ángulo exterior, no la de $\\angle B$."
+  ],
+  "solution": "El exterior en $C$ es $A+B=111^\\circ$, con $B=2A$:\n\n$3A=111^\\circ\\Rightarrow A=37^\\circ$, $B=74^\\circ$.",
+  "hint": "El ángulo exterior es la suma de los dos interiores no adyacentes.",
+  "check": {
+    "answer": "74",
+    "options": [
+      "37",
+      "69",
+      "74",
+      "111"
+    ]
+  }
+}

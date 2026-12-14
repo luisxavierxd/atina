@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $(-6)(-4) + 18 \\div (-3)$. Escribe el valor.",
+  "answer": "18",
+  "accept": [],
+  "solution": "1. $(-6)(-4)=24$.\n2. $18\\div(-3)=-6$.\n3. $24-6=18$.",
+  "hint": "Resuelve productos y cocientes antes de sumar.",
+  "check": {
+    "answer": "18"
+  }
+}

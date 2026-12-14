@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $x-\\dfrac{24}{x}=5$?",
+  "options": [
+    "$3$",
+    "$5$",
+    "$8$",
+    "$24$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el valor absoluto de la solución negativa.",
+    "Es el término del lado derecho.",
+    "Es correcta: $x^2-5x-24=0$ da $(x-8)(x+3)=0$.",
+    "Es el numerador de la fracción."
+  ],
+  "solution": "Multiplica por $x$: $x^2-24=5x$, es decir, $x^2-5x-24=0$. Entonces $(x-8)(x+3)=0$ y la solución positiva es $8$.",
+  "hint": "Multiplica toda la ecuación por $x$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "24"
+    ]
+  }
+}

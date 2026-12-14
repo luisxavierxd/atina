@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el triángulo isósceles $ABC$ con $AB=AC$, el punto $D$ está sobre $AC$ y cumple $BD=BC=AD$. ¿Cuántos grados mide el ángulo $A$?",
+  "answer": "36",
+  "accept": [],
+  "solution": "Sea $\\angle A=\\alpha$. Como $AD=BD$, $\\angle ABD=\\alpha$ y $\\angle BDC=2\\alpha$ (exterior).\n\nComo $BD=BC$, $\\angle C=\\angle BDC=2\\alpha$, y $\\angle B=\\angle C=2\\alpha$.\n\n$\\alpha+2\\alpha+2\\alpha=180^\\circ\\Rightarrow\\alpha=36^\\circ$.",
+  "hint": "Expresa todos los ángulos en términos de $\\angle A$.",
+  "check": {
+    "answer": "36"
+  }
+}

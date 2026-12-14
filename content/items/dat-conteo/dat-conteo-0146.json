@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Tres niños y tres niñas se forman en fila alternando sexos (niño, niña, niño, ... o niña, niño, niña, ...). ¿De cuántas maneras pueden formarse? Escribe el número.",
+  "answer": "72",
+  "accept": [],
+  "solution": "Hay $2$ patrones; los niños se acomodan de $3!=6$ y las niñas de $6$: $2\\cdot6\\cdot6=72$.",
+  "hint": "Primero decide con qué sexo empieza la fila.",
+  "check": {
+    "answer": "72"
+  }
+}

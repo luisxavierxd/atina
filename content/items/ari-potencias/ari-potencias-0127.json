@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $2^x=8$, ¿cuál es el valor de $4^x$?",
+  "options": [
+    "$12$",
+    "$16$",
+    "$64$",
+    "$65536$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: calcula $4\\cdot x$ con $x=3$.",
+    "Incorrecta: multiplica $8\\cdot2$.",
+    "Correcta: $x=3$ y $4^3=64$, o $(2^x)^2=8^2=64$.",
+    "Incorrecta: sustituye $x=8$ en lugar de $x=3$: $4^8$."
+  ],
+  "solution": "1. $2^x=8=2^3$, entonces $x=3$.\n2. $4^3=64$.",
+  "hint": "Primero encuentra el valor de x.",
+  "check": {
+    "answer": "64",
+    "options": [
+      "12",
+      "16",
+      "64",
+      "65536"
+    ]
+  }
+}

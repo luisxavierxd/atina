@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.26,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Con 4 bombas iguales se vacía una alberca en 9 horas. ¿Cuántas horas tardarían 9 bombas del mismo tipo?",
+  "options": [
+    "$4$",
+    "$14$",
+    "$36$",
+    "$81$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $4\\times 9=36$ y $36\\div 9=4$.",
+    "Incorrecta. Se resolvió con sumas y restas.",
+    "Incorrecta. Se multiplicaron las cantidades de trabajadores.",
+    "Incorrecta. Se multiplicó por la nueva cantidad en lugar de dividir."
+  ],
+  "solution": "Es una relación inversa: el trabajo total es constante, $4\\times 9=36$.\n\nCon 9: $36\\div 9=4$.",
+  "hint": "Al aumentar quienes trabajan, el tiempo disminuye: el producto se mantiene constante.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "14",
+      "36",
+      "81"
+    ]
+  }
+}

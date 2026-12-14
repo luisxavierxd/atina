@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.02,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Se tienen $\\frac{5}{4}$ litros de aceite y se llenan botellas de $\\frac{1}{2}$ litros. ¿Cuántas botellas se llenan?",
+  "options": [
+    "$\\frac{2}{5}$",
+    "$\\frac{5}{8}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{5}{2}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se dividió la cantidad pequeña entre la grande (división invertida).",
+    "Incorrecta. Se multiplicó en lugar de dividir.",
+    "Incorrecta. Se restó en lugar de dividir.",
+    "Correcta. $\\frac{5}{4}\\div \\frac{1}{2}=\\frac{5}{2}$."
+  ],
+  "solution": "Se divide la cantidad total entre el tamaño de cada parte, multiplicando por el inverso: $\\frac{5}{4}\\div \\frac{1}{2}=\\frac{5}{4}\\times 2=\\frac{5}{2}$.",
+  "hint": "Cuántas veces cabe una cantidad en otra se obtiene dividiendo; dividir entre una fracción es multiplicar por su inverso.",
+  "check": {
+    "answer": "Rational(5,2)",
+    "options": [
+      "Rational(2,5)",
+      "Rational(5,8)",
+      "Rational(3,4)",
+      "Rational(5,2)"
+    ]
+  }
+}

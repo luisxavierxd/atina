@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una receta de salsa roja para 4 personas lleva 9 jitomates. ¿Cuántos jitomates se necesitan para 24 personas con la misma receta?",
+  "options": [
+    "$6$",
+    "$29$",
+    "$54$",
+    "$216$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se calculó el factor de aumento y no se multiplicó por la cantidad.",
+    "Incorrecta. Se sumó la diferencia de personas en vez de usar proporción.",
+    "Correcta. $9\\div 4\\times 24=54$.",
+    "Incorrecta. Se multiplicaron las cantidades sin dividir entre las personas originales."
+  ],
+  "solution": "Por persona: $9\\div 4=2.25$.\n\nPara 24 personas: $2.25\\times 24=54$ jitomates.",
+  "hint": "Halla cuánto se necesita por persona.",
+  "check": {
+    "answer": "54",
+    "options": [
+      "6",
+      "29",
+      "54",
+      "216"
+    ]
+  }
+}

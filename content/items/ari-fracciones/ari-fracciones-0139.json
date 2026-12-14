@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un rollo de manta mide $5\\frac{1}{2}$ metros. Con él se cortan 4 manteles de $\\frac{1}{4}$ de metro cada uno. ¿Cuántos metros de manta sobran?",
+  "options": [
+    "$1$",
+    "$\\frac{9}{2}$",
+    "$\\frac{21}{4}$",
+    "$\\frac{13}{2}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se calculó la tela usada, no la que sobra.",
+    "Correcta. Se usan $4\\times \\frac{1}{4}=1$ m y sobran $\\frac{9}{2}$ m.",
+    "Incorrecta. Solo se restó un mantel en lugar de los 4.",
+    "Incorrecta. Se sumó la tela de los manteles en vez de restarla."
+  ],
+  "solution": "Tela usada: $4\\times \\frac{1}{4}=1$ m.\n\nComo $5\\frac{1}{2}=\\frac{11}{2}$, sobran $\\frac{11}{2}-1=\\frac{9}{2}$ m.",
+  "hint": "Convierte el número mixto a fracción impropia y calcula primero cuánta tela se usa en total.",
+  "check": {
+    "answer": "Rational(9,2)",
+    "options": [
+      "1",
+      "Rational(9,2)",
+      "Rational(21,4)",
+      "Rational(13,2)"
+    ]
+  }
+}

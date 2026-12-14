@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.37,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $0.7+\\frac{1}{4}\\times 0.9$.",
+  "options": [
+    "$0.225$",
+    "$0.855$",
+    "$0.925$",
+    "$1.85$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se omitió el sumando decimal.",
+    "Incorrecta. Se sumó antes de multiplicar, ignorando la jerarquía de operaciones.",
+    "Correcta. $\\frac{1}{4}\\times 0.9=0.225$ y $0.7+0.225=0.925$.",
+    "Incorrecta. Se sumaron todos los números."
+  ],
+  "solution": "Primero la multiplicación: $\\frac{1}{4}\\times 0.9=0.225$.\n\nLuego la suma: $0.7+0.225=0.925$.",
+  "hint": "Respeta la jerarquía: primero la multiplicación y después la suma.",
+  "check": {
+    "answer": "Rational(37,40)",
+    "options": [
+      "Rational(9,40)",
+      "Rational(171,200)",
+      "Rational(37,40)",
+      "Rational(37,20)"
+    ]
+  }
+}

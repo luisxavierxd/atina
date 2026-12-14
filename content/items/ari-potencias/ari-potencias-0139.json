@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\sqrt{20}+\\sqrt{45}+\\sqrt{80}$?",
+  "options": [
+    "$9$",
+    "$\\sqrt{145}$",
+    "$9\\sqrt{5}$",
+    "$9\\sqrt{15}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: suma los coeficientes y pierde el radical.",
+    "Incorrecta: suma los radicandos.",
+    "Correcta: $2\\sqrt5+3\\sqrt5+4\\sqrt5=9\\sqrt5$.",
+    "Incorrecta: suma los coeficientes pero también los radicandos mal."
+  ],
+  "solution": "1. $\\sqrt{20}=2\\sqrt5$, $\\sqrt{45}=3\\sqrt5$, $\\sqrt{80}=4\\sqrt5$.\n2. Suma: $(2+3+4)\\sqrt5=9\\sqrt5$.",
+  "hint": "Simplifica cada raíz hasta que aparezca el mismo radical.",
+  "check": {
+    "answer": "9*sqrt(5)",
+    "options": [
+      "9",
+      "sqrt(145)",
+      "9*sqrt(5)",
+      "9*sqrt(15)"
+    ]
+  }
+}

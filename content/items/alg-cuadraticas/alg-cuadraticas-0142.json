@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Las soluciones de $x^2-(k+3)x+3k=0$ suman $11$. ¿Cuánto vale su producto?",
+  "options": [
+    "$8$",
+    "$11$",
+    "$24$",
+    "$33$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el valor de $k$.",
+    "Es la suma dada.",
+    "Es correcta: $k+3=11$ da $k=8$ y el producto es $3k=24$.",
+    "Resulta de $11\\times 3$."
+  ],
+  "solution": "La suma de las soluciones es $k+3=11$, así $k=8$. El producto es $3k=24$. (La ecuación se factoriza como $(x-k)(x-3)=0$.)",
+  "hint": "La suma de las soluciones es el coeficiente de $x$ cambiado de signo.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "8",
+      "11",
+      "24",
+      "33"
+    ]
+  }
+}

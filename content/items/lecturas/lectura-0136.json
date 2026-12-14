@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0136",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1.02,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0136",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los pregoneros eran los empleados mejor pagados del ayuntamiento colonial.",
+        "El tambor y la campana se inventaron para anunciar los impuestos.",
+        "El pregonero fue un oficio esencial para comunicar noticias y órdenes en pueblos donde pocos leían, y perdió peso con los avisos impresos.",
+        "Los carteles impresos hicieron desaparecer el pregón de un día para otro."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto dice que el salario era modesto.",
+        "Los instrumentos se mencionan solo como herramienta, no como invención.",
+        "Resume el papel del oficio y su declive gradual, como desarrolla el texto.",
+        "El texto afirma que el pregón no desapareció de golpe."
+      ],
+      "solution": "El texto describe el oficio, sus tareas, su importancia para quienes no leían y su declive con las escuelas y los carteles.",
+      "hint": "Piensa en lo que sostienen los cuatro párrafos juntos, no en un detalle."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En el tercer párrafo, ¿qué significa «delicada» (línea 22) en la frase «una responsabilidad delicada»?",
+      "options": [
+        "Que exige mucho cuidado y puede traer problemas.",
+        "Que es frágil y se rompe con facilidad.",
+        "Que resulta elegante y refinada.",
+        "Que es agradable y fácil de cumplir."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Se explica que el pregonero era la voz de quienes mandaban y no siempre llevaba buenas noticias.",
+        "Es un sentido físico que no encaja con una responsabilidad.",
+        "Nada en el contexto habla de elegancia.",
+        "El texto muestra que era una tarea incómoda, no fácil."
+      ],
+      "solution": "El contexto señala que podía llevar malas noticias y provocar molestia.",
+      "hint": "Lee lo que sigue a los dos puntos."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "Por lo que dice el último párrafo, ¿por qué el pregón siguió usándose cuando ya había carteles?",
+      "options": [
+        "Porque los carteles eran más caros que pagar a un pregonero.",
+        "Porque no todas las personas leían los avisos escritos, aunque existieran.",
+        "Porque las autoridades prohibieron pegar carteles en las paredes.",
+        "Porque el pregonero escribía los carteles por las noches."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se menciona el costo de los carteles.",
+        "El texto distingue entre que el aviso exista y que todos lo lean.",
+        "Ninguna prohibición aparece en el texto.",
+        "No se dice que el pregonero redactara los carteles."
+      ],
+      "solution": "Se contrasta la existencia del aviso con su lectura efectiva.",
+      "hint": "Busca la frase que oponga existir y leerse."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 15–16: «Se detenía en la plaza, frente a la iglesia, junto al lavadero y en la salida del camino»",
+        "Líneas 4–5: «recibía un salario modesto, vestía una casaca distintiva y recorría las esquinas»",
+        "Líneas 18–19: «Se avisaba de la llegada de una feria, de la subasta de un terreno, de un animal extraviado»",
+        "Líneas 31–32: «una cosa era que el aviso existiera y otra que todos lo leyeran»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Describe dónde se detenía, no por qué subsistió.",
+        "Describe el empleo, no la causa de su permanencia.",
+        "Enumera tipos de avisos, no la razón de su permanencia.",
+        "Es la frase que explica que no todos leían los avisos."
+      ],
+      "solution": "La cita señala la diferencia entre aviso y lectura.",
+      "hint": "Ubica la frase que justifica la convivencia entre ambos medios.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Cómo está organizado el texto?",
+      "options": [
+        "Describe el oficio y sus tareas, ilustra con un ejemplo y concluye con su declive y una lección.",
+        "Compara dos oficios antiguos y elige el más útil.",
+        "Narra la vida completa de un pregonero famoso, de su nacimiento a su muerte.",
+        "Presenta una serie de órdenes oficiales ordenadas por fecha."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Coincide con la secuencia de los párrafos.",
+        "Solo se trata un oficio.",
+        "El pregonero Gaspar Ibarra aparece solo como ejemplo breve y ficticio.",
+        "No se enlistan órdenes por fecha."
+      ],
+      "solution": "Primero oficio y tareas, luego avisos y ejemplo, al final declive y enseñanza.",
+      "hint": "Revisa de qué trata cada párrafo en orden."
+    }
+  ]
+}

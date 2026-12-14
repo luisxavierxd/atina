@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1.63,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un tren transporta 240 pasajeros y el $5\\%$ baja en la primera estación. ¿Cuántos pasajeros bajan?",
+  "options": [
+    "$12$",
+    "$48$",
+    "$228$",
+    "$1200$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $5\\%$ de $240$ es $12$.",
+    "Incorrecta. Se dividió el total entre el porcentaje en lugar de calcular el porcentaje.",
+    "Incorrecta. Se calculó el complemento (lo que no se pide).",
+    "Incorrecta. Se multiplicó por el porcentaje sin dividir entre 100."
+  ],
+  "solution": "$5\\%=\\frac{5}{100}$, así que $240\\times \\frac{5}{100}=12$.",
+  "hint": "Un porcentaje es una fracción con denominador 100.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "12",
+      "48",
+      "228",
+      "1200"
+    ]
+  }
+}

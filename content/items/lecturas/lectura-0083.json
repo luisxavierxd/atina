@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0083",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0083",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál es la idea central del cuento?",
+      "options": [
+        "Un apagón obligó a los vecinos a bajar al primer piso del edificio.",
+        "Un apagón acercó por unas horas a vecinos que casi no se trataban y dejó un cambio discreto.",
+        "Los vecinos descubrieron que el edificio tiene más escalones de los que creían.",
+        "Al narrador le molestó que la luz volviera tan pronto porque tenía tarea."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Los vecinos no bajan: es la señora Villaseñor quien sube.",
+        "Correcta: la convivencia nace del apagón y deja un saludo distinto.",
+        "El conteo de escalones es un detalle anecdótico.",
+        "El narrador no expresa disgusto por el regreso de la luz."
+      ],
+      "solution": "El cuento muestra la convivencia nacida del apagón y cómo el saludo final ya es distinto.",
+      "hint": "Piensa en lo que ocurre en la sala y en el último párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En el segundo párrafo, la señora Villaseñor dice que uno se equivoca de cuenta «pero nunca de miedo». ¿Qué sugiere con esa frase?",
+      "options": [
+        "Que se equivocó al contar los escalones porque iba asustada.",
+        "Que nunca se asusta, aunque se equivoque en otras cosas.",
+        "Que el edificio tiene más escalones de los que dice el administrador.",
+        "Que el narrador debería tener más miedo que ella."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el miedo explica su error y ella lo asume con humor.",
+        "Dice lo contrario: el miedo sí lo siente.",
+        "No cuestiona al administrador; explica su propio error.",
+        "No compara su miedo con el del niño."
+      ],
+      "solution": "Ella cuenta ciento doce escalones en lugar de ciento nueve y lo atribuye al miedo, que sí es seguro.",
+      "hint": "Relaciona el error en la cuenta con la sensación de subir a oscuras."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué se puede inferir de la relación entre los vecinos antes del apagón?",
+      "options": [
+        "Eran amigos cercanos que se visitaban a diario.",
+        "Estaban peleados desde hacía años.",
+        "Casi no se conocían y se trataban con distancia cortés.",
+        "Preferían reunirse en la tienda de don Rubén."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Nada indica visitas frecuentes; el apagón las provoca.",
+        "No hay pleitos, solo distancia.",
+        "Correcta: solo se saludaban con un movimiento de cabeza.",
+        "La tienda no se menciona como lugar de reunión."
+      ],
+      "solution": "Se saludaban únicamente con un gesto en el elevador y al reunirse el narrador lo nota como algo nuevo.",
+      "hint": "Fíjate en cómo se saludaban antes de reunirse."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 17–19: «la sala estaba llena de gente que antes solo se saludaba en el elevador con un movimiento de cabeza»",
+        "Líneas 5–6: «Mi mamá gritó desde la cocina que nadie se moviera. Yo, naturalmente, me moví»",
+        "Líneas 8–9: «Era la señora Villaseñor, la del quinto piso, con una vela en un plato y su camisón de flores»",
+        "Líneas 31–32: «Nos quedamos parpadeando como animales sorprendidos»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: describe el trato previo entre los vecinos.",
+        "Habla de la reacción del niño, no de los vecinos.",
+        "Presenta a un personaje, sin hablar de su relación.",
+        "Describe el regreso de la luz."
+      ],
+      "solution": "La cita dice que antes solo se saludaban con un gesto.",
+      "hint": "Busca una frase sobre el pasado de los vecinos.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "En el cuarto párrafo, ¿qué significa «tensas» (línea 27)?",
+      "options": [
+        "Estiradas por una cuerda",
+        "Rígidas, sin relajarse",
+        "Muy cansadas por la tarea",
+        "Pintadas de un color fuerte"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sentido literal que no encaja con las caras.",
+        "Correcta: la luz las tenía serias y las velas las suavizan.",
+        "El cansancio no se relaciona con el contexto.",
+        "No hay referencia al color."
+      ],
+      "solution": "El texto las contrapone a «más suaves», así que tensas es lo contrario de relajadas.",
+      "hint": "Observa con qué se contrasta la palabra."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué efecto produce que el cuento termine repitiendo el saludo con un movimiento de cabeza?",
+      "options": [
+        "Muestra que nada cambió después del apagón.",
+        "Hace ver que el gesto es igual, pero ahora guarda un sentido distinto.",
+        "Indica que el narrador y don Rubén se pelearon.",
+        "Anuncia que habrá otro apagón."
+      ],
+      "answer": 1,
+      "explanations": [
+        "La última frase dice que ya no era el mismo saludo.",
+        "Correcta: la repetición del gesto resalta el cambio interior.",
+        "No hay indicios de pelea.",
+        "No se sugiere otro apagón."
+      ],
+      "solution": "El mismo gesto del inicio adquiere significado nuevo por la experiencia compartida.",
+      "hint": "Compara el saludo del principio con el del final."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.15,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $3x+5y=41$ y $5x+3y=39$, ¿cuál es el valor de $x+y$?",
+  "options": [
+    "$1$",
+    "$10$",
+    "$40$",
+    "$80$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el valor de $y-x$, que resulta de restar las ecuaciones.",
+    "Es correcta: al sumar, $8x+8y=80$ y $x+y=10$.",
+    "Es la mitad de $80$; olvida dividir de nuevo entre $2$.",
+    "Es la suma de los lados derechos, sin dividir entre $8$."
+  ],
+  "solution": "Al sumar las ecuaciones: $8x+8y=80$, así que $x+y=10$. No hace falta hallar cada incógnita por separado.",
+  "hint": "Suma las dos ecuaciones y observa los coeficientes.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "1",
+      "10",
+      "40",
+      "80"
+    ]
+  }
+}

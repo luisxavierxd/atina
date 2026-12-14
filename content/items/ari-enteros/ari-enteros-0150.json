@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos divisores positivos tiene el número $360$? Escribe la cantidad.",
+  "answer": "24",
+  "accept": [],
+  "solution": "1. $360=2^3\\cdot3^2\\cdot5$.\n2. $(3+1)(2+1)(1+1)=24$.",
+  "hint": "Factoriza 360 y suma 1 a cada exponente.",
+  "check": {
+    "answer": "24"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Dos números positivos difieren en $5$ y su producto es $84$. ¿Cuál es el número mayor?",
+  "options": [
+    "$7$",
+    "$12$",
+    "$17$",
+    "$42$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el número menor.",
+    "Es correcta: $x(x+5)=84$ da $x=7$ y el mayor es $12$.",
+    "Resulta de $12+5$.",
+    "Resulta de $84\\div 2$."
+  ],
+  "solution": "Sean $x$ y $x+5$: $x(x+5)=84$, así $x^2+5x-84=0$ y $(x+12)(x-7)=0$. Como $x>0$, $x=7$ y el mayor es $12$.",
+  "hint": "Si el menor es $x$, el mayor es $x+5$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "7",
+      "12",
+      "17",
+      "42"
+    ]
+  }
+}

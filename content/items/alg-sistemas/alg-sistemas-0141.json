@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 2.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El par $(2,-1)$ es solución del sistema $kx+3y=5$ y $4x-my=11$. ¿Cuál es el valor de $k+m$?",
+  "options": [
+    "$1$",
+    "$4$",
+    "$7$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Toma $m=-3$ por un error de signo y $k=4$: $4-3=1$.",
+    "Calcula $k=1$ al sumar $3$ en lugar de restarlo, y $m=3$.",
+    "Es correcta: $2k-3=5$ da $k=4$ y $8+m=11$ da $m=3$.",
+    "Es el producto $km$."
+  ],
+  "solution": "Sustituye $x=2$, $y=-1$. En la primera: $2k-3=5$, entonces $k=4$. En la segunda: $8-m(-1)=11$, o sea $8+m=11$ y $m=3$. Así $k+m=7$.",
+  "hint": "Sustituye $x=2$ y $y=-1$ en cada ecuación.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "1",
+      "4",
+      "7",
+      "12"
+    ]
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En un trapecio, las bases miden $6\\text{ cm}$ y $15\\text{ cm}$, y las diagonales se cortan en $O$. Si una diagonal mide $21\\text{ cm}$, ¿cuánto mide el segmento de esa diagonal desde $O$ hasta el extremo de la base mayor?",
   "options": [

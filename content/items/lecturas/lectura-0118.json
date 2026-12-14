@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0118",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "nolit-argumento",
+      "w": 1
+    }
+  ],
+  "b": -0.84,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0118",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la tesis que defiende el autor?",
+      "options": [
+        "Que las bicicletas deberían circular siempre junto a los autobuses.",
+        "Que una ciclovía poco usada suele indicar un mal diseño y no falta de interés en la bicicleta.",
+        "Que las ciclovías no valen la pena porque cuestan demasiado.",
+        "Que la avenida Hidalgo debe ampliarse a seis carriles."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto critica que los ciclistas deban mezclarse con los autobuses.",
+        "El primer párrafo lo dice de forma directa: una ciclovía vacía puede estar mal pensada.",
+        "El autor reconoce el costo, pero sostiene lo contrario.",
+        "Los seis carriles son un obstáculo, no una propuesta."
+      ],
+      "solution": "La tesis se plantea al inicio y se retoma al final.",
+      "hint": "Busca la idea con la que el autor responde a la crítica del primer párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "En el segundo párrafo, ¿qué significa «sensato» (línea 10)?",
+      "options": [
+        "razonable y prudente",
+        "veloz y resistente",
+        "aficionado a la bicicleta",
+        "muy sensible al ruido"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Se refiere a un ciclista que decide con buen juicio y evita un trayecto que lo obliga a bajarse o mezclarse con autobuses.",
+        "No se habla de velocidad ni de resistencia.",
+        "No se trata de afición, sino de buen juicio.",
+        "Nada se dice del ruido."
+      ],
+      "solution": "Un ciclista «sensato» no elegiría un trayecto con riesgos y desvíos.",
+      "hint": "Piensa en qué clase de persona rechazaría ese trayecto."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Para qué menciona el autor el puente que cruza «sólo la mitad de un río»?",
+      "options": [
+        "Para proponer que se construyan más puentes en la ciudad.",
+        "Para explicar cómo se miden los ríos que cruzan una avenida.",
+        "Para comparar: una vía incompleta no sirve, igual que una ciclovía que no lleva a ninguna parte.",
+        "Para mostrar que los puentes son más útiles que las ciclovías."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No hay ninguna propuesta sobre puentes.",
+        "El río es sólo parte de la imagen.",
+        "La comparación hace evidente que una vía sólo es útil si permite llegar a un destino.",
+        "No se compara la utilidad de ambos."
+      ],
+      "solution": "La imagen del puente ilustra la idea del tercer párrafo: «sirve cuando lleva a alguna parte».",
+      "hint": "Relaciona el puente con la frase que lo precede."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Qué puede inferirse de que los carriles se llenaran cuando se conectaron las rutas?",
+      "options": [
+        "Que a los vecinos antes no les interesaba pedalear y ahora les cambió el gusto.",
+        "Que las ciudades sin ciclovías tienen menos tráfico.",
+        "Que los autobuses dejaron de circular por esas avenidas.",
+        "Que el poco uso anterior se debía a la falta de conexión y de seguridad, no al gusto de los vecinos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto dice expresamente que el gusto no cambió.",
+        "No se compara el tráfico de las ciudades.",
+        "No hay datos sobre los autobuses en esas ciudades.",
+        "El texto aclara que el gusto no cambió: los usuarios pudieron llegar seguros y sin desvíos."
+      ],
+      "solution": "La causa del aumento de uso fue la conexión de las rutas.",
+      "hint": "Fíjate en la oración que empieza con «No porque…»."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 26–27: «No porque a los vecinos les hubiera cambiado el gusto, sino porque por primera vez podían llegar seguros y sin desvíos.»",
+        "Líneas 2–3: «Es un argumento cómodo, pero revisa mal la evidencia.»",
+        "Líneas 31–33: «Esa mala fama perjudica a las siguientes obras: cada ciclovía abandonada se convierte en un argumento para no construir otra.»",
+        "Líneas 8–9: «Quien pedalea por ella tiene que decidir, en cada extremo, entre bajarse a cargar la bicicleta o mezclarse con los autobuses.»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Explica por qué se llenaron los carriles: no cambió el gusto, sino que mejoró la conexión.",
+        "Es una crítica general a un argumento, sin hablar de los carriles que se llenaron.",
+        "Habla de las consecuencias de las ciclovías abandonadas.",
+        "Describe el problema de la avenida Hidalgo, no el éxito de las rutas conectadas."
+      ],
+      "solution": "La causa del aumento de uso está en la oración sobre los vecinos y el gusto.",
+      "hint": "Busca la oración que explica por qué se llenaron los carriles.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

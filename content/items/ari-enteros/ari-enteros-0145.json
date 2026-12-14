@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la suma de los múltiplos positivos de $6$ menores que $30$? Escribe el valor.",
+  "answer": "60",
+  "accept": [],
+  "solution": "1. Múltiplos: $6,12,18,24$.\n2. Suma: $60$.",
+  "hint": "Lista los múltiplos de 6 antes de llegar a 30.",
+  "check": {
+    "answer": "60"
+  }
+}

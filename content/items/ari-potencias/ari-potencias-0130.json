@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una colonia de levadura en una cervecería artesanal de Chihuahua comienza con $250$ células y se duplica cada hora. ¿Cuántas células habrá después de $5$ horas?",
+  "options": [
+    "$1250$",
+    "$2500$",
+    "$6250$",
+    "$8000$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta: multiplica $250\\cdot5$.",
+    "Incorrecta: multiplica $250\\cdot2\\cdot5$.",
+    "Incorrecta: eleva $5$ al cuadrado: $250\\cdot25$.",
+    "Correcta: $250\\cdot2^5=250\\cdot32=8000$."
+  ],
+  "solution": "1. Cada hora se multiplica por $2$: después de $5$ horas, por $2^5=32$.\n2. $250\\cdot32=8000$.",
+  "hint": "Cada hora multiplicas por 2, cinco veces.",
+  "check": {
+    "answer": "8000",
+    "options": [
+      "1250",
+      "2500",
+      "6250",
+      "8000"
+    ]
+  }
+}

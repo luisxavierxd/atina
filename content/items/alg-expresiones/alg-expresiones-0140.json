@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la forma simplificada de $\\dfrac{x^2 - x - 12}{x^2 - 9} \\cdot \\dfrac{x^2 + 3x}{x^2 - 16}$, con los valores de $x$ para los que está definida?",
+  "options": [
+    "$\\dfrac{x(x + 3)}{(x - 3)(x - 4)}$",
+    "$\\dfrac{x}{x - 3}$",
+    "$\\dfrac{x(x + 3)}{(x - 3)(x + 4)}$",
+    "$\\dfrac{x + 3}{x - 3}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Factorizó $x^2-16$ como $(x-4)^2$.",
+    "Canceló de más: eliminó $(x+3)$ de ambos lados y también $(x+4)$.",
+    "Correcta: se cancelan $(x-4)$ y $(x+3)$.",
+    "Olvidó el factor $x$ del numerador y el $(x+4)$ del denominador."
+  ],
+  "solution": "$\\frac{(x-4)(x+3)}{(x-3)(x+3)} \\cdot \\frac{x(x+3)}{(x-4)(x+4)} = \\frac{x(x+3)}{(x-3)(x+4)}$.",
+  "hint": "Factoriza los cuatro polinomios antes de multiplicar.",
+  "check": {
+    "answer": "x*(x+3)/((x-3)*(x+4))",
+    "options": [
+      "x*(x+3)/((x-3)*(x-4))",
+      "x/(x-3)",
+      "x*(x+3)/((x-3)*(x+4))",
+      "(x+3)/(x-3)"
+    ]
+  }
+}

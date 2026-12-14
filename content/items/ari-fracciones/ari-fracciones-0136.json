@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una llave llena una cisterna en $12$ horas y otra llave la llena en $3$ horas. Si ambas se abren al mismo tiempo, ¿en cuántas horas se llena la cisterna?",
+  "options": [
+    "$\\frac{12}{5}$ h",
+    "$\\frac{15}{2}$ h",
+    "$15$ h",
+    "$36$ h"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. En una hora se llena $\\frac{1}{12}+\\frac{1}{3}=\\frac{5}{12}$ de la cisterna, así que tarda $\\frac{12}{5}$ h.",
+    "Incorrecta. Se promediaron los tiempos, pero los ritmos de llenado se suman, no los tiempos.",
+    "Incorrecta. Se sumaron los tiempos.",
+    "Incorrecta. Se multiplicaron los tiempos."
+  ],
+  "solution": "En 1 hora la primera llena $\\frac{1}{12}$ y la segunda $\\frac{1}{3}$, juntas $\\frac{5}{12}$ de la cisterna.\n\nEl tiempo es el inverso: $\\frac{12}{5}$ horas.",
+  "hint": "Suma las fracciones de cisterna que llena cada llave en una hora y toma el inverso.",
+  "check": {
+    "answer": "Rational(12,5)",
+    "options": [
+      "Rational(12,5)",
+      "Rational(15,2)",
+      "15",
+      "36"
+    ]
+  }
+}

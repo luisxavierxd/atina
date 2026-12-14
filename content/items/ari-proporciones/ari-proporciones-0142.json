@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.71,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una tienda de abarrotes, 2 kilogramos de arroz cuestan $36$ pesos. ¿Cuánto cuestan $3.5$ kilogramos del mismo arroz, en pesos?",
+  "options": [
+    "$18$",
+    "$63$",
+    "$72$",
+    "$73$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Solo se calculó el precio por kilogramo.",
+    "Correcta. $36\\div 2=18$ por kg; $18\\times 3.5=63$.",
+    "Incorrecta. Se multiplicó el precio por los kilogramos de la oferta.",
+    "Incorrecta. Se dividió entre los kilogramos nuevos en lugar de multiplicar."
+  ],
+  "solution": "Precio por kg: $36\\div 2=18$.\n\nPara $3.5$ kg: $18\\times 3.5=63$ pesos.",
+  "hint": "Calcula el precio de un kilogramo y multiplica por la cantidad nueva.",
+  "check": {
+    "answer": "63",
+    "options": [
+      "18",
+      "63",
+      "72",
+      "73"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "alg-sistemas-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un taller se pesan piezas: $3$ tornillos y $2$ tuercas pesan $19$ gramos, y $1$ tornillo con $2$ tuercas pesa $11$ gramos. ¿Cuántos gramos pesa una tuerca?",
+  "answer": "7/2",
+  "accept": [
+    "3.5"
+  ],
+  "solution": "Sean $t$ el tornillo y $u$ la tuerca: $3t+2u=19$ y $t+2u=11$. Al restar, $2t=8$ y $t=4$. Entonces $2u=11-4=7$ y $u=\\frac{7}{2}=3.5$.",
+  "hint": "Resta las ecuaciones para hallar el peso del tornillo.",
+  "check": {
+    "answer": "Rational(7,2)"
+  }
+}

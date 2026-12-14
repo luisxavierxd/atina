@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0124",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0124",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "La eficiencia energética es inútil y debe abandonarse.",
+        "El consumo de energía sólo baja cuando suben los precios de la gasolina.",
+        "Las mejoras de eficiencia no siempre reducen el consumo total por el efecto rebote, por lo que conviene complementarlas con otras medidas.",
+        "Los aparatos modernos gastan más energía que los antiguos."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El autor aclara que sería un error concluir que no sirve.",
+        "El texto no limita el ahorro a ese caso.",
+        "El texto explica el efecto rebote, matiza su alcance y propone medidas complementarias.",
+        "No dice eso; al contrario, los aparatos eficientes gastan menos por uso."
+      ],
+      "solution": "Todo el texto gira en torno al efecto rebote y a qué hacer frente a él.",
+      "hint": "Piensa en el fenómeno que se explica en el primer párrafo y en lo que se propone al final."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "En el sexto párrafo, ¿qué significa que el ahorro «se disuelva» (línea 29)?",
+      "options": [
+        "que se pierda poco a poco hasta desaparecer",
+        "que se reparta de manera equitativa",
+        "que se invierta en tecnología nueva",
+        "que se mezcle con otros ahorros"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Se habla de medidas para que el ahorro no se pierda por el mayor uso, como un cubo con una fuga.",
+        "No se habla de reparto.",
+        "Por el contrario, el texto dice que se reinvierte en consumo, no en tecnología.",
+        "No se menciona mezcla de ahorros."
+      ],
+      "solution": "El contexto compara el ahorro con un cubo con una fuga.",
+      "hint": "Relaciona la palabra con la imagen del cubo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "Si un auto duplicara su eficiencia y, por ello, sus dueños aumentaran 20 % los kilómetros recorridos, ¿qué ocurriría con su consumo total de gasolina según el texto?",
+      "options": [
+        "Aumentaría, porque en todo rebote el consumo total sube.",
+        "Bajaría, pero menos de lo que se esperaba con el mismo uso.",
+        "Quedaría igual, porque el aumento anula la mejora.",
+        "Bajaría exactamente a la mitad, porque el uso no influye."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto aclara que el rebote suele ser parcial; sólo en casos extremos el consumo sube.",
+        "Con el doble de eficiencia, lo esperado era la mitad; con 20 % más de uso, el consumo sería 60 % del original: baja, aunque no tanto.",
+        "Un aumento de 20 % no anula una reducción de 50 %.",
+        "El uso sí influye: es la causa del rebote."
+      ],
+      "solution": "El rebote parcial reduce el ahorro, pero no lo elimina.",
+      "hint": "Calcula: mitad por consumo, más 20 % por uso."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 6–7: «Si un auto recorre cada kilómetro con la mitad de gasolina, conducir resulta más barato»",
+        "Líneas 21–22: «En casos extremos, el uso crece tanto que el consumo total sube»",
+        "Líneas 19–21: «de cada cien unidades de energía ahorradas en teoría, se pierden quizá veinte o treinta por mayor uso, y el resto sí se ahorra»",
+        "Líneas 32–33: «Ninguna de estas medidas es popular, pero sin ellas la eficiencia es un cubo con una fuga.»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Explica por qué aumenta el uso, no cuánto se pierde.",
+        "Describe el caso extremo, no el más común.",
+        "Describe el caso más común: un rebote parcial en el que el ahorro se reduce pero persiste.",
+        "Es una valoración sobre las medidas, no un dato del rebote."
+      ],
+      "solution": "La evidencia debe indicar que parte del ahorro se conserva.",
+      "hint": "Busca la oración sobre las cien unidades de energía.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál es la postura del autor frente a la eficiencia energética?",
+      "options": [
+        "La rechaza porque siempre aumenta el consumo.",
+        "Considera que resuelve por completo el problema energético.",
+        "Piensa que sólo sirve en casas, no en autos.",
+        "La valora, pero sostiene que por sí sola no basta y debe acompañarse de políticas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "No la rechaza; aclara que sería un error concluir que no sirve.",
+        "Afirma que, por sí sola, rara vez basta.",
+        "No limita su validez a las casas.",
+        "Lo dice en el último párrafo: un aparato eficiente más una política que cuide el ahorro es una noticia mejor."
+      ],
+      "solution": "Reconoce el valor de la eficiencia y sus límites.",
+      "hint": "Relee los dos últimos párrafos."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué función cumple la imagen del «cubo con una fuga»?",
+      "options": [
+        "Ilustrar de manera figurada cómo el ahorro se pierde si no hay medidas que lo protejan.",
+        "Explicar cómo funciona un aparato de calefacción.",
+        "Presentar un dato exacto sobre pérdidas de energía.",
+        "Mostrar que el agua es el recurso más afectado por el rebote."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Es una metáfora: la eficiencia es el cubo, y el mayor uso es la fuga por la que se escapa el ahorro.",
+        "La calefacción se menciona en otro párrafo, sin relación con esta imagen.",
+        "No aporta cifras; es una metáfora.",
+        "No se habla del agua."
+      ],
+      "solution": "La imagen tiene un sentido figurado.",
+      "hint": "Piensa a qué se parece la eficiencia y a qué la fuga."
+    }
+  ]
+}

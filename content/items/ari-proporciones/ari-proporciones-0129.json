@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El precio sin IVA de una impresora es de $1250$ pesos. Si el IVA es del $16\\%$, ¿cuánto se paga en total, en pesos?",
+  "options": [
+    "$200$",
+    "$1266$",
+    "$1450$",
+    "$14{,}500$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Solo se calculó el IVA, no el total.",
+    "Incorrecta. Se sumó $16$ pesos en lugar del $16\\%$.",
+    "Correcta. IVA: $200$; total: $1450$.",
+    "Incorrecta. Se desplazó mal el punto decimal."
+  ],
+  "solution": "IVA: $1250\\times 0.16=200$.\n\nTotal: $1250+200=1450$ pesos.",
+  "hint": "Calcula el 16 % del precio y súmalo al precio.",
+  "check": {
+    "answer": "1450",
+    "options": [
+      "200",
+      "1266",
+      "1450",
+      "14500"
+    ]
+  }
+}

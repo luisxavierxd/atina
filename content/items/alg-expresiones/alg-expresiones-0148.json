@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Para que $4x^2 + kx + 25$ sea un trinomio cuadrado perfecto con $k > 0$, ¿cuál debe ser el valor de $k$?",
+  "answer": "20",
+  "accept": [],
+  "solution": "$(2x + 5)^2 = 4x^2 + 20x + 25$, por lo que $k = 2 \\cdot 2 \\cdot 5 = 20$.",
+  "hint": "Saca la raíz cuadrada del primer y del último término.",
+  "check": {
+    "answer": "20"
+  }
+}

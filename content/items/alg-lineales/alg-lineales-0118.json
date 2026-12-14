@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -0.95,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el menor número entero $n$ que satisface la desigualdad $3n - 7 > 11$?",
+  "options": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$18$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incluyó el $6$, pero la desigualdad es estricta.",
+    "Correcta: $n > 6$, el menor entero es $7$.",
+    "Tomó un entero que sí cumple pero no es el menor.",
+    "Confundió $3n$ con el resultado de despejar."
+  ],
+  "solution": "$3n > 18 \\Rightarrow n > 6$. Como debe ser mayor que $6$, el menor entero es $7$.",
+  "hint": "La desigualdad es estricta: $6$ no cumple.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "18"
+    ]
+  }
+}

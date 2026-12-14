@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $\\dfrac{x}{2}+\\dfrac{y}{3}=7$ y $x-y=4$, ¿cuál es el valor de $x$?",
+  "options": [
+    "$6$",
+    "$10$",
+    "$14$",
+    "$16$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el valor de $y$.",
+    "Es correcta: $3x+2y=42$ y $y=x-4$ dan $x=10$.",
+    "Al multiplicar por $6$ queda $3x+2y=42$; este distractor divide $42$ entre $3$.",
+    "Es la suma $x+y$."
+  ],
+  "solution": "Multiplica la primera ecuación por $6$: $3x+2y=42$. De la segunda, $y=x-4$. Entonces $3x+2x-8=42$, $5x=50$ y $x=10$. Luego $y=6$.",
+  "hint": "Multiplica la primera ecuación por $6$ para quitar los denominadores.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "6",
+      "10",
+      "14",
+      "16"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -0.34,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un kilogramo de jamón cuesta $118$ pesos. ¿Cuánto cuestan $0.8$ kilogramos, en pesos?",
+  "options": [
+    "$94.4$",
+    "$118.8$",
+    "$147.5$",
+    "$944$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $118\\times 0.8=94.4$.",
+    "Incorrecta. Se sumaron los números en lugar de multiplicarlos.",
+    "Incorrecta. Se dividió en lugar de multiplicar.",
+    "Incorrecta. Se colocó mal el punto decimal (un lugar de más)."
+  ],
+  "solution": "Se multiplican como enteros: $1180\\times 8=9440$. Hay 2 cifras decimales en total, así que el resultado es $94.4$ pesos.",
+  "hint": "Multiplica ignorando los puntos y luego cuenta las cifras decimales de ambos factores.",
+  "check": {
+    "answer": "Rational(472,5)",
+    "options": [
+      "Rational(472,5)",
+      "Rational(594,5)",
+      "Rational(295,2)",
+      "944"
+    ]
+  }
+}

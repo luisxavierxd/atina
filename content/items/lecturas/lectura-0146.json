@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0146",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-estructura",
+      "w": 1
+    }
+  ],
+  "b": 1.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0146",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué función cumple el segundo párrafo dentro del texto?",
+      "options": [
+        "Complica el problema al introducir una segunda candidata, que separa la continuidad de la materia.",
+        "Resuelve definitivamente el acertijo a favor de la materia.",
+        "Cuenta la historia real de un astillero.",
+        "Critica a quienes responden que la nave es la misma."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Plantea que dos objetos podrían reclamar ser la original, lo cual hace visible el conflicto entre criterios.",
+        "El texto no resuelve a favor de uno solo.",
+        "No se menciona un astillero real.",
+        "El párrafo no critica a nadie, expone el dilema."
+      ],
+      "solution": "El párrafo comienza con «El asunto se complica».",
+      "hint": "Fíjate en qué cambia entre el primer y el segundo párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "En el tercer párrafo, ¿qué significa «ocioso» (línea 16) en «un acertijo ocioso»?",
+      "options": [
+        "Perezoso y lento.",
+        "Muy antiguo.",
+        "Sin utilidad práctica.",
+        "Difícil de resolver."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Se aplica a personas, no a un acertijo.",
+        "Que sea antiguo no se contrasta con el contexto.",
+        "El texto afirma justo después que tiene consecuencias prácticas, lo que contradice la idea de inutilidad.",
+        "El contraste es con la utilidad, no con la dificultad."
+      ],
+      "solution": "La oración continúa con «tiene consecuencias prácticas».",
+      "hint": "Piensa en lo opuesto a «tiene consecuencias prácticas»."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué se infiere de que los reglamentos de patrimonio acepten reemplazos documentados?",
+      "options": [
+        "Que creen que la materia original es lo único valioso.",
+        "Que consideran que un edificio sigue siendo el mismo si el cambio es gradual y conserva su forma y su uso.",
+        "Que prohíben reparar cualquier edificio histórico.",
+        "Que piensan que las réplicas son idénticas al original."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Eso sería contradictorio con aceptar reemplazos.",
+        "Aceptar reemplazos supone priorizar la continuidad sobre la materia.",
+        "Aceptan reemplazos, no los prohíben.",
+        "La réplica no se asimila al original; se acepta la continuidad."
+      ],
+      "solution": "Relaciona la aceptación de reemplazos con uno de los dos criterios.",
+      "hint": "Revisa qué criterio permite cambiar piezas."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 23–24: «aceptan reemplazos si se documentan, se conserva el uso y no se altera la forma»",
+        "Líneas 24–25: «la materia original guarda huellas del tiempo, como golpes, humo y desgaste»",
+        "Líneas 11–13: «una que conserva la forma y el servicio a lo largo del tiempo, y otra que conserva la materia»",
+        "Línea 19: «deciden de manera implícita qué cuenta como la misma cosa»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Describe las condiciones bajo las cuales aceptan los cambios.",
+        "Expresa la postura contraria, centrada en la materia.",
+        "Describe dos candidatas, no la postura de los reglamentos.",
+        "Es una afirmación general sobre las decisiones de los restauradores."
+      ],
+      "solution": "La cita debe mostrar bajo qué condiciones se admite un reemplazo.",
+      "hint": "Busca el criterio de los reglamentos.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Cuál es la tesis central del texto?",
+      "options": [
+        "Que la nave original sigue siendo la misma en cualquier caso.",
+        "Que la materia es siempre más importante que la forma.",
+        "Que el acertijo no tiene ninguna importancia práctica.",
+        "Que la identidad de un objeto que cambia depende del criterio que elijamos según lo que valoramos, no de un hecho oculto."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no sostiene una respuesta única.",
+        "Presenta ambos criterios como legítimos.",
+        "Dice que tiene consecuencias prácticas.",
+        "Es la conclusión que se desarrolla en los dos últimos párrafos."
+      ],
+      "solution": "Observa la conclusión del cuarto y quinto párrafo.",
+      "hint": "Piensa en lo que se propone como salida."
+    }
+  ]
+}

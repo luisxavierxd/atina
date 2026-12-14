@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.69,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un tianguis, Mario paga $43.06$ pesos por frutas y $12.16$ pesos por verduras. ¿Cuánto pagó en total, en pesos?",
+  "options": [
+    "$5.522$",
+    "$30.9$",
+    "$55.12$",
+    "$55.22$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se sumaron como enteros sin ubicar el punto decimal.",
+    "Incorrecta. Se restó en lugar de sumar.",
+    "Incorrecta. Se cometió un error de acarreo.",
+    "Correcta. $43.06+12.16=55.22$."
+  ],
+  "solution": "Se alinean los puntos decimales y se suma: $43.06+12.16=55.22$ pesos.",
+  "hint": "Alinea los puntos decimales antes de operar.",
+  "check": {
+    "answer": "Rational(2761,50)",
+    "options": [
+      "Rational(2761,500)",
+      "Rational(309,10)",
+      "Rational(1378,25)",
+      "Rational(2761,50)"
+    ]
+  }
+}

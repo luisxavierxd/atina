@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": -2.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Doña Lupe compró $2$ cajas de refresco del mismo precio y pagó además $\\$5$ de flete; en total pagó $\\$17$. Si $x$ es el precio de una caja, se cumple $2x + 5 = 17$. ¿Cuál es el valor de $x$?",
+  "options": [
+    "$6$",
+    "$11$",
+    "$12$",
+    "$22$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $2x = 12$, $x = 6$.",
+    "Sumó $17 + 5$ y dividió entre $2$.",
+    "Restó $17 - 5 = 12$ y olvidó dividir entre $2$.",
+    "Sumó $5$ a $17$ en lugar de restarlo."
+  ],
+  "solution": "$2x + 5 = 17 \\Rightarrow 2x = 12 \\Rightarrow x = 6$.",
+  "hint": "Primero elimina el $5$ y después divide.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "11",
+      "12",
+      "22"
+    ]
+  }
+}

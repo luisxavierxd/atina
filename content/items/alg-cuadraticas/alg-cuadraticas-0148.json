@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El largo de un terreno en Tepic mide $5$ m más que su ancho, y su área es de $84\\text{ m}^2$. ¿Cuántos metros mide el ancho?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Sea $w$ el ancho: $w(w+5)=84$, es decir, $w^2+5w-84=0$ y $(w+12)(w-7)=0$. Como $w>0$, $w=7$.",
+  "hint": "El largo es $w+5$.",
+  "check": {
+    "answer": "7"
+  }
+}

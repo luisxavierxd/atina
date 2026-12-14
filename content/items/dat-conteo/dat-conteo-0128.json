@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Ocho invitados se sientan alrededor de una mesa redonda. Dos acomodos que sólo difieren por una rotación se consideran el mismo. ¿Cuántos acomodos distintos hay?",
+  "options": [
+    "720",
+    "2520",
+    "5040",
+    "40320"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calcula $6!$.",
+    "Divide $7!$ entre $2$.",
+    "Correcto: $(8-1)!=5040$.",
+    "Calcula $8!$ sin descontar rotaciones."
+  ],
+  "solution": "Se fija a una persona y se acomodan las otras $7$: $7!=5040$.",
+  "hint": "Fija a una persona para eliminar las rotaciones.",
+  "check": {
+    "answer": "5040",
+    "options": [
+      "720",
+      "2520",
+      "5040",
+      "40320"
+    ]
+  }
+}

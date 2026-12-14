@@ -1,0 +1,25 @@
+{
+  "id": "dat-conteo-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números de $5$ cifras distintas son múltiplos de $5$? Escribe el número.",
+  "answer": "5712",
+  "accept": [],
+  "solution": "Terminan en $0$: $9\\cdot8\\cdot7\\cdot6=3024$. Terminan en $5$: $8\\cdot8\\cdot7\\cdot6=2688$. Total $5712$.",
+  "hint": "Separa si la última cifra es $0$ o $5$.",
+  "check": {
+    "answer": "5712"
+  }
+}

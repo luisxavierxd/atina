@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.05,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El largo de un terreno en Culiacán es $1$ metro menos que el doble de su ancho, y su área es $45\\text{ m}^2$. ¿Cuánto mide el ancho?",
+  "options": [
+    "$\\frac{9}{2}$ m",
+    "$5$ m",
+    "$9$ m",
+    "$10$ m"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resulta de $45\\div 10$, ignorando la relación.",
+    "Es correcta: $w(2w-1)=45$ da $w=5$.",
+    "Es la medida del largo.",
+    "Es el doble del ancho."
+  ],
+  "solution": "Sea $w$ el ancho; el largo es $2w-1$. Entonces $w(2w-1)=45$, es decir, $2w^2-w-45=0$ y $(2w+9)(w-5)=0$. Como $w>0$, $w=5$. El largo es $9$.",
+  "hint": "Escribe el largo como $2w-1$ y usa el área.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "Rational(9,2)",
+      "5",
+      "9",
+      "10"
+    ]
+  }
+}

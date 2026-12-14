@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "La fachada de una bodega es un triángulo isósceles de base $16\\text{ m}$ y lados iguales de $17\\text{ m}$. ¿Cuál es el área de la fachada?",
+  "options": [
+    "$60\\text{ m}^2$",
+    "$120\\text{ m}^2$",
+    "$136\\text{ m}^2$",
+    "$240\\text{ m}^2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calculó $\\tfrac12\\cdot 8\\cdot 15$ usando la mitad de la base dos veces.",
+    "Altura $=\\sqrt{17^2-8^2}=15$; área $=\\tfrac12(16)(15)=120$.",
+    "Usó el lado de $17$ como altura: $\\tfrac12\\cdot16\\cdot17$.",
+    "Multiplicó base por altura sin dividir entre $2$."
+  ],
+  "solution": "La altura cae en el punto medio de la base: $h=\\sqrt{17^2-8^2}=\\sqrt{225}=15$.\n\nÁrea $=\\tfrac12(16)(15)=120\\text{ m}^2$.",
+  "hint": "Traza la altura y usa Pitágoras con la mitad de la base.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "60",
+      "120",
+      "136",
+      "240"
+    ]
+  }
+}

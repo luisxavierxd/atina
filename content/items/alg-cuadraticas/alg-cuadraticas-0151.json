@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un triángulo rectángulo tiene hipotenusa de $25$ cm, y un cateto mide $17$ cm más que el otro. ¿Cuántos centímetros mide el cateto mayor?",
+  "answer": "24",
+  "accept": [],
+  "solution": "Sean $x$ y $x+17$ los catetos: $x^2+(x+17)^2=625$, así $x^2+17x-168=0$ y $(x+24)(x-7)=0$. Entonces $x=7$ y el cateto mayor mide $24$ cm (comprobación: $49+576=625$).",
+  "hint": "Usa el teorema de Pitágoras.",
+  "check": {
+    "answer": "24"
+  }
+}

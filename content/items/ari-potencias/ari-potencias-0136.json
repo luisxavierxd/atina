@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $\\dfrac{(-3)^3\\cdot 9^2}{27\\cdot3^{-1}}$?",
+  "options": [
+    "$-2187$",
+    "$-243$",
+    "$-27$",
+    "$243$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: no divide entre el denominador.",
+    "Correcta: el numerador es $-27\\cdot81=-2187$ y el denominador $27\\cdot\\frac13=9$; $-2187\\div9=-243$.",
+    "Incorrecta: toma $3^{-1}$ como $3$: el denominador sería $81$.",
+    "Incorrecta: pierde el signo negativo de $(-3)^3$."
+  ],
+  "solution": "1. $(-3)^3=-27$ y $9^2=81$, así que el numerador es $-2187$.\n2. $27\\cdot3^{-1}=9$.\n3. $-2187\\div9=-243$.",
+  "hint": "Calcula el numerador y el denominador por separado.",
+  "check": {
+    "answer": "-243",
+    "options": [
+      "-2187",
+      "-243",
+      "-27",
+      "243"
+    ]
+  }
+}

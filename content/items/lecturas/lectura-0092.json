@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0092",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0092",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "En el segundo párrafo, ¿qué significa que las casas fueron {{tasadas}}?",
+      "options": [
+        "Valoradas para fijar su precio.",
+        "Reconstruidas con mejores materiales.",
+        "Vigiladas por funcionarios.",
+        "Pintadas de rojo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: se compran después de valorarlas, es parte del trámite.",
+        "Ocurre lo contrario: serán cubiertas por el agua.",
+        "El texto no habla de vigilancia.",
+        "La cruz roja es una marca posterior."
+      ],
+      "solution": "La enumeración «compradas, tasadas y marcadas» describe fases de un trámite.",
+      "hint": "Piensa en lo que se hace antes de comprar una casa."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "Al decir que el discurso omitió, «por brevedad quizá», que el embalse cubriría el pueblo, el narrador sugiere que la omisión fue",
+      "options": [
+        "una consecuencia del poco tiempo disponible.",
+        "irrelevante para los asistentes.",
+        "un descuido de quien redactó el texto.",
+        "intencional y conveniente para quien hablaba."
+      ],
+      "answer": 3,
+      "explanations": [
+        "La brevedad es el pretexto ironizado.",
+        "Lo omitido era lo más importante para los habitantes.",
+        "La ironía de «por brevedad quizá» apunta a lo contrario de un descuido.",
+        "Correcto: el tono irónico da a entender que se calló un dato incómodo."
+      ],
+      "solution": "El «quizá» y el contraste con el dato callado revelan ironía.",
+      "hint": "Pregúntate si realmente se trató de brevedad."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué actitud tiene don Eusebio ante la ceremonia?",
+      "options": [
+        "Cortesía aparente que oculta su desacuerdo.",
+        "Enojo abierto contra el gobernador.",
+        "Entusiasmo sincero por la obra.",
+        "Indiferencia total."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcto: aplaude en los momentos correctos pero su comentario final es crítico.",
+        "No grita ni reprocha; su crítica es indirecta.",
+        "Su cortesía «podía ser sarcasmo».",
+        "Va a verla, guarda la llave y se despide: le importa."
+      ],
+      "solution": "Combina su manera de aplaudir con la frase que dice al final.",
+      "hint": "Observa sus gestos y su comentario."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 20–21: «Escuchó el discurso con las manos cruzadas sobre el bastón»",
+        "Líneas 16–17: «nacido a unos pasos de la tribuna»",
+        "Líneas 19–20: «Había vuelto, según dijo, a ver cómo quedaba el escenario»",
+        "Líneas 21–22: «aplaudió, con una cortesía que bien podía ser sarcasmo, en los momentos correctos»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Describe su postura, pero no su actitud ambigua.",
+        "Indica su origen.",
+        "Explica su motivo para ir, no su actitud.",
+        "Correcto: muestra la ambigüedad entre cortesía y crítica."
+      ],
+      "solution": "La evidencia debe mostrar que la cortesía puede ser irónica.",
+      "hint": "Busca la palabra «sarcasmo».",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "La frase de don Eusebio sobre que el agua {{tiene derecho a llegar tarde}} sugiere que",
+      "options": [
+        "los vecinos esperaban más lluvia.",
+        "la obra se impuso con prisa y sin considerar lo que se perdería con ella.",
+        "el agua es un recurso que se agota.",
+        "la presa se terminó con retraso."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se mencionan lluvias.",
+        "Correcto: reprocha, con ironía amable, la premura que no concedió tiempo al pueblo.",
+        "No se habla de escasez.",
+        "No se habla de plazos de construcción."
+      ],
+      "solution": "La frase retoma la puntualidad del gobernador desde el primer párrafo.",
+      "hint": "Relaciónala con el modo en que el poder maneja el tiempo."
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "El gesto final de don Eusebio, dejar una llave que ya no abre nada, funciona como",
+      "options": [
+        "una señal de que volverá a vivir ahí.",
+        "una prueba de que robó algo de la iglesia.",
+        "un símbolo de despedida de un lugar que desaparecerá.",
+        "un acto de protesta contra el gobernador."
+      ],
+      "answer": 2,
+      "explanations": [
+        "La iglesia quedará bajo el agua.",
+        "No hay indicios de robo.",
+        "Correcto: la llave inútil representa un vínculo que se corta.",
+        "El narrador aclara que no era un reproche."
+      ],
+      "solution": "El narrador descarta ofrenda y reproche y habla de despedida.",
+      "hint": "Lee la última oración."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Se tienen $8$ puntos en un plano, de los cuales exactamente $4$ están en una misma recta y no hay otros tres puntos colineales. ¿Cuántos triángulos con vértices en esos puntos pueden formarse?",
+  "options": [
+    "50",
+    "52",
+    "56",
+    "336"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Resta $\\binom{4}{2}=6$ en lugar de $\\binom{4}{3}=4$.",
+    "Correcto: $\\binom{8}{3}-\\binom{4}{3}=56-4=52$.",
+    "No descarta ternas colineales.",
+    "Cuenta ternas ordenadas ($8\\cdot7\\cdot6$)."
+  ],
+  "solution": "Hay $\\binom{8}{3}=56$ ternas; $\\binom{4}{3}=4$ son colineales. $56-4=52$.",
+  "hint": "Tres puntos colineales no forman triángulo.",
+  "check": {
+    "answer": "52",
+    "options": [
+      "50",
+      "52",
+      "56",
+      "336"
+    ]
+  }
+}

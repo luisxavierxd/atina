@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Se sabe que $x(x-3)=0$ y que $x\\neq 0$. ¿Cuál es el valor de $x$?",
+  "options": [
+    "$-3$",
+    "$0$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el valor de $x-3$ cambiado de signo; la solución de $x-3=0$ es $+3$.",
+    "Es la otra solución de la ecuación, que el enunciado descarta.",
+    "Es correcta: si el producto es cero y $x\\neq0$, entonces $x-3=0$ y $x=3$.",
+    "Suma $3$ en lugar de despejar $x=3$."
+  ],
+  "solution": "Un producto es cero cuando alguno de sus factores es cero: $x=0$ o $x-3=0$. Como $x\\neq 0$, $x=3$.",
+  "hint": "Un producto vale cero solo si algún factor vale cero.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-3",
+      "0",
+      "3",
+      "6"
+    ]
+  }
+}

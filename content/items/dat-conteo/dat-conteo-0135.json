@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números pares de $4$ cifras distintas existen?",
+  "options": [
+    "2016",
+    "2296",
+    "2520",
+    "4536"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Trata todas las unidades pares como si fueran $0$ ($4\\cdot504$).",
+    "Correcto: $504+1792=2296$.",
+    "Olvida que la primera cifra no puede ser $0$ ($5\\cdot9\\cdot8\\cdot7$).",
+    "Cuenta todos los de $4$ cifras distintas."
+  ],
+  "solution": "Terminan en $0$: $9\\cdot8\\cdot7=504$. Terminan en $2,4,6,8$: $4$ opciones, primera cifra $8$ (sin $0$ ni la última), luego $8$ y $7$: $4\\cdot8\\cdot8\\cdot7=1792$. Total $2296$.",
+  "hint": "Separa los casos según la última cifra sea $0$ o no.",
+  "check": {
+    "answer": "2296",
+    "options": [
+      "2016",
+      "2296",
+      "2520",
+      "4536"
+    ]
+  }
+}

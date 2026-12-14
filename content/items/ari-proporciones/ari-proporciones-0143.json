@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -0.71,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un mapa a escala $1:50{,}000$, la distancia entre dos pueblos es de $6$ cm. ¿Cuál es la distancia real entre ellos, en kilómetros?",
+  "options": [
+    "$3$",
+    "$30$",
+    "$300$",
+    "$3000$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $6\\times 50000=300000$ cm $=3$ km.",
+    "Incorrecta. Se convirtió mal de centímetros a kilómetros (un cero de más).",
+    "Incorrecta. Se omitió la conversión de unidades.",
+    "Incorrecta. Se obtuvo la distancia en metros, no en kilómetros."
+  ],
+  "solution": "Distancia real en cm: $6\\times 50000=300000$ cm.\n\nComo $100{,}000$ cm $=1$ km, se obtiene $3$ km.",
+  "hint": "Multiplica por el denominador de la escala y convierte de centímetros a kilómetros.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "30",
+      "300",
+      "3000"
+    ]
+  }
+}

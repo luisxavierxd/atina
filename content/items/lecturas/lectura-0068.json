@@ -12,7 +12,9 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-12-tnsn-cc"
+    "batch": "2026-12-12-tnsn-cc",
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "llm: q2: nota: Redacción imprecisa: se pregunta «¿cuántas veces mayor es...?» esperando la razón 34/12 ≈ 2.8, aunque estrictamente «veces mayor» alude al incremento relativo (22/12 ≈ 1.8)."
   },
   "passageId": "lectura-0068",
   "questions": [

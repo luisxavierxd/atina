@@ -1,0 +1,42 @@
+{
+  "id": "alg-lineales-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-lineales",
+      "w": 1
+    }
+  ],
+  "b": 1.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números enteros $x$ cumplen simultáneamente $2x - 3 < 9$ y $3x + 1 \\ge -8$?",
+  "options": [
+    "$6$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Contó sólo los enteros de $0$ a $5$.",
+    "No incluyó el $-3$.",
+    "Correcta: $-3 \\le x < 6$, es decir, de $-3$ a $5$.",
+    "Incluyó el $6$ aunque la primera desigualdad es estricta."
+  ],
+  "solution": "$x < 6$ y $x \\ge -3$. Los enteros son $-3, -2, \\ldots, 5$: son $9$.",
+  "hint": "Resuelve cada desigualdad por separado y revisa los extremos.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "10"
+    ]
+  }
+}

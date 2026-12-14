@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.96,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un rollo de manta mide $2\\frac{2}{3}$ metros. Con él se cortan 3 manteles de $\\frac{3}{8}$ de metro cada uno. ¿Cuántos metros de manta sobran?",
+  "options": [
+    "$\\frac{37}{24}$",
+    "$\\frac{19}{12}$",
+    "$\\frac{55}{24}$",
+    "$\\frac{91}{24}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Se usan $3\\times \\frac{3}{8}=\\frac{9}{8}$ m y sobran $\\frac{37}{24}$ m.",
+    "Incorrecta. Hubo un error al convertir a denominador común.",
+    "Incorrecta. Solo se restó un mantel en lugar de los 3.",
+    "Incorrecta. Se sumó la tela de los manteles en vez de restarla."
+  ],
+  "solution": "Tela usada: $3\\times \\frac{3}{8}=\\frac{9}{8}$ m.\n\nComo $2\\frac{2}{3}=\\frac{8}{3}$, sobran $\\frac{8}{3}-\\frac{9}{8}=\\frac{37}{24}$ m.",
+  "hint": "Convierte el número mixto a fracción impropia y calcula primero cuánta tela se usa en total.",
+  "check": {
+    "answer": "Rational(37,24)",
+    "options": [
+      "Rational(37,24)",
+      "Rational(19,12)",
+      "Rational(55,24)",
+      "Rational(91,24)"
+    ]
+  }
+}

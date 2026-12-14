@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Cuatro mujeres y tres hombres se forman en fila, de modo que no haya dos hombres juntos. ¿De cuántas maneras pueden formarse?",
+  "options": [
+    "144",
+    "720",
+    "1440",
+    "5040"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Olvida los huecos: $4!\\cdot3!$.",
+    "Calcula $6!$.",
+    "Correcto: $4!\\cdot\\binom{5}{3}\\cdot3!=24\\cdot10\\cdot6=1440$.",
+    "Calcula $7!$ sin restricción."
+  ],
+  "solution": "Se acomodan las $4$ mujeres ($24$); hay $5$ huecos, y se eligen $3$ para los hombres ($10$) que se ordenan de $3!=6$ formas: $1440$.",
+  "hint": "Coloca primero a las mujeres y mira los huecos.",
+  "check": {
+    "answer": "1440",
+    "options": [
+      "144",
+      "720",
+      "1440",
+      "5040"
+    ]
+  }
+}

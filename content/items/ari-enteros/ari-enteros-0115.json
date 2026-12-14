@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el resultado de $-20 \\div (-5)$?",
+  "options": [
+    "$-15$",
+    "$-4$",
+    "$4$",
+    "$25$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: suma $-20+5$ en lugar de dividir.",
+    "Incorrecta: conserva el signo negativo aunque ambos números son negativos.",
+    "Correcta: al dividir dos negativos el cociente es positivo: $20\\div5=4$.",
+    "Incorrecta: suma los valores absolutos $20+5$ en lugar de dividir."
+  ],
+  "solution": "1. Dividimos valores absolutos: $20\\div 5=4$.\n2. Negativo entre negativo es positivo: $4$.",
+  "hint": "Piensa en el signo de un cociente de dos números negativos.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-15",
+      "-4",
+      "4",
+      "25"
+    ]
+  }
+}

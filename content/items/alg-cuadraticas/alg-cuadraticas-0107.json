@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución mayor de la ecuación $x^2-7x+12=0$?",
+  "options": [
+    "$3$",
+    "$4$",
+    "$7$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la solución menor.",
+    "Es correcta: $(x-3)(x-4)=0$ da $x=3$ o $x=4$.",
+    "Es la suma de las soluciones.",
+    "Es el producto de las soluciones."
+  ],
+  "solution": "Se buscan dos números que sumen $7$ y multipliquen $12$: $3$ y $4$. Entonces $(x-3)(x-4)=0$ y la solución mayor es $4$.",
+  "hint": "Busca dos números que sumen $7$ y tengan producto $12$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "12"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números de $3$ cifras tienen al menos una cifra repetida?",
+  "options": [
+    "90",
+    "252",
+    "648",
+    "900"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Cuenta sólo los que tienen decenas y unidades iguales.",
+    "Correcto: $900-648=252$.",
+    "Cuenta los que no repiten cifras.",
+    "Cuenta todos los de $3$ cifras."
+  ],
+  "solution": "Hay $900$ números; sin repetidos: $9\\cdot9\\cdot8=648$. Con repetidos: $900-648=252$.",
+  "hint": "Cuenta el complemento: los que no repiten.",
+  "check": {
+    "answer": "252",
+    "options": [
+      "90",
+      "252",
+      "648",
+      "900"
+    ]
+  }
+}

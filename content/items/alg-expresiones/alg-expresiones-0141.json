@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Sin calculadora, ¿cuánto vale $1003^2 - 997^2$?",
+  "options": [
+    "$36$",
+    "$1200$",
+    "$6000$",
+    "$12000$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Calculó $(1003 - 997)^2$.",
+    "Multiplicó $6 \\cdot 200$ en lugar de $6 \\cdot 2000$.",
+    "Calculó sólo $6 \\cdot 1000$.",
+    "Correcta: $(1003-997)(1003+997) = 6 \\cdot 2000$."
+  ],
+  "solution": "$1003^2 - 997^2 = (1003 - 997)(1003 + 997) = 6 \\cdot 2000 = 12000$.",
+  "hint": "Usa diferencia de cuadrados en lugar de elevar al cuadrado.",
+  "check": {
+    "answer": "12000",
+    "options": [
+      "36",
+      "1200",
+      "6000",
+      "12000"
+    ]
+  }
+}

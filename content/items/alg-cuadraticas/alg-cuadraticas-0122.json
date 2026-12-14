@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $x(x-4)=21$?",
+  "options": [
+    "$3$",
+    "$7$",
+    "$21$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el valor absoluto de la solución negativa.",
+    "Es correcta: $x^2-4x-21=0$ da $(x-7)(x+3)=0$.",
+    "Iguala $x$ al lado derecho, sin resolver.",
+    "Resulta de $21+4$."
+  ],
+  "solution": "Desarrolla: $x^2-4x-21=0$. Se buscan dos números con producto $-21$ y suma $-4$: $-7$ y $3$. Entonces $(x-7)(x+3)=0$ y la positiva es $7$.",
+  "hint": "Pasa todo a un lado para que quede igual a cero.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "3",
+      "7",
+      "21",
+      "25"
+    ]
+  }
+}

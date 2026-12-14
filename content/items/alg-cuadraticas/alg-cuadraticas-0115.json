@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una piedra lanzada hacia arriba desde el suelo, en un rancho de Durango, tiene una altura $h=20t-5t^2$ metros después de $t$ segundos. ¿En qué instante $t>0$ vuelve a tocar el suelo?",
+  "options": [
+    "$0$ s",
+    "$2$ s",
+    "$4$ s",
+    "$20$ s"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el instante del lanzamiento.",
+    "Es el instante de altura máxima.",
+    "Es correcta: $5t(4-t)=0$ da $t=0$ o $t=4$.",
+    "Es el coeficiente de $t$, no una solución."
+  ],
+  "solution": "Se busca $h=0$: $20t-5t^2=5t(4-t)=0$, de donde $t=0$ o $t=4$. Vuelve al suelo a los $4$ segundos.",
+  "hint": "Iguala la altura a cero y factoriza.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "0",
+      "2",
+      "4",
+      "20"
+    ]
+  }
+}

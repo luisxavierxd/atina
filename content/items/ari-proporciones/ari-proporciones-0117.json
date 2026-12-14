@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 2.46,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una solución de $50$ litros contiene $30\\%$ de sal. ¿Cuántos litros de agua hay que añadirle para que la concentración de sal baje a $12\\%$?",
+  "options": [
+    "$9$",
+    "$75$",
+    "$80$",
+    "$125$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se aplicó la diferencia de porcentajes al volumen inicial.",
+    "Correcta. La sal es $15$ L; para $12\\%$ el total debe ser $125$ L; se añaden $75$ L.",
+    "Incorrecta. Se calculó mal la cantidad de sal.",
+    "Incorrecta. Se dio el volumen final, no el agua que se añade."
+  ],
+  "solution": "Sal: $50\\times 0.3=15$ L, que no cambia.\n\nPara $12\\%$: $15\\div 0.12=125$ L en total.\n\nSe añaden $125-50=75$ L.",
+  "hint": "La cantidad de sal no cambia al añadir agua; lo que cambia es el volumen total.",
+  "check": {
+    "answer": "75",
+    "options": [
+      "9",
+      "75",
+      "80",
+      "125"
+    ]
+  }
+}

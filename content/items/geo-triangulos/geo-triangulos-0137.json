@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una ventana tiene forma de rombo cuyas diagonales miden $16\\text{ dm}$ y $30\\text{ dm}$. ¿Cuál es su perímetro?",
+  "options": [
+    "$17\\text{ dm}$",
+    "$34\\text{ dm}$",
+    "$46\\text{ dm}$",
+    "$68\\text{ dm}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Calculó el lado pero no multiplicó por $4$.",
+    "Multiplicó el lado por $2$ en lugar de por $4$.",
+    "Sumó las diagonales ($16+30$).",
+    "Lado $=\\sqrt{8^2+15^2}=17$; perímetro $=4\\times17=68$."
+  ],
+  "solution": "Las diagonales del rombo se cortan perpendicularmente en su punto medio: catetos $8$ y $15$.\n\nLado $=\\sqrt{64+225}=17$; perímetro $=4(17)=68\\text{ dm}$.",
+  "hint": "Las semidiagonales y un lado forman un triángulo rectángulo.",
+  "check": {
+    "answer": "68",
+    "options": [
+      "17",
+      "34",
+      "46",
+      "68"
+    ]
+  }
+}

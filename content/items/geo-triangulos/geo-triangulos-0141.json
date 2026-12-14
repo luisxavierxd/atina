@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una pieza metálica tiene forma de triángulo rectángulo con un ángulo de $30^\\circ$ y una hipotenusa de $20\\text{ cm}$. ¿Cuál es su perímetro?",
+  "options": [
+    "$(10+10\\sqrt{3})\\text{ cm}$",
+    "$(30+10\\sqrt{2})\\text{ cm}$",
+    "$(30+10\\sqrt{3})\\text{ cm}$",
+    "$(30+20\\sqrt{3})\\text{ cm}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Omitió la hipotenusa en la suma.",
+    "Usó $\\sqrt2$, propio del triángulo de $45^\\circ$.",
+    "Catetos $10$ y $10\\sqrt3$: perímetro $=20+10+10\\sqrt3=30+10\\sqrt3$.",
+    "Duplicó el cateto largo."
+  ],
+  "solution": "En un triángulo de $30^\\circ$-$60^\\circ$-$90^\\circ$: cateto corto $=\\tfrac12$ de la hipotenusa $=10$; cateto largo $=10\\sqrt3$.\n\nPerímetro: $20+10+10\\sqrt3=30+10\\sqrt3\\text{ cm}$.",
+  "hint": "El cateto opuesto a $30^\\circ$ mide la mitad de la hipotenusa.",
+  "check": {
+    "answer": "30+10*sqrt(3)",
+    "options": [
+      "10+10*sqrt(3)",
+      "30+10*sqrt(2)",
+      "30+10*sqrt(3)",
+      "30+20*sqrt(3)"
+    ]
+  }
+}

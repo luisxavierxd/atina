@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una cafetería de Chiapas mezcla café de $80$ pesos el kilo con café de $120$ pesos el kilo para obtener $20$ kg de mezcla que vende a $110$ pesos el kilo. ¿Cuántos kilos del café de $120$ pesos usa?",
+  "options": [
+    "$5$ kg",
+    "$10$ kg",
+    "$15$ kg",
+    "$20$ kg"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la cantidad del café de $80$ pesos.",
+    "Supone que se usa la misma cantidad de ambos.",
+    "Es correcta: $x+y=20$ y $80x+120y=2200$ dan $y=15$.",
+    "Es el total de la mezcla."
+  ],
+  "solution": "Sean $x$ kg de $80$ y $y$ kg de $120$: $x+y=20$ y $80x+120y=20(110)=2200$. Con $x=20-y$: $1600+40y=2200$, así $y=15$. Entonces $x=5$.",
+  "hint": "El valor total de la mezcla es $20\\times 110$.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ]
+  }
+}

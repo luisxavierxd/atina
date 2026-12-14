@@ -1,0 +1,25 @@
+{
+  "id": "ari-potencias-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $\\sqrt{2^6\\cdot3^2}$. Escribe el valor.",
+  "answer": "24",
+  "accept": [],
+  "solution": "1. $\\sqrt{2^6}=2^3=8$ y $\\sqrt{3^2}=3$.\n2. $8\\cdot3=24$.",
+  "hint": "La raíz cuadrada reduce a la mitad cada exponente.",
+  "check": {
+    "answer": "24"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.12,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un mapa a escala $1:25{,}000$, la distancia entre dos pueblos es de $12$ cm. ¿Cuál es la distancia real entre ellos, en kilómetros?",
+  "answer": "3",
+  "accept": [],
+  "solution": "Distancia real en cm: $12\\times 25000=300000$ cm.\n\nComo $100{,}000$ cm $=1$ km, se obtiene $3$ km.",
+  "hint": "Multiplica por el denominador de la escala y convierte de centímetros a kilómetros.",
+  "check": {
+    "answer": "3"
+  }
+}

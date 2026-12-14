@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En una pieza cuadrada de tela de lado $12\\text{ cm}$ se recorta, en cada esquina, un cuarto de círculo de radio $6\\text{ cm}$. ¿Cuál es el área de la tela que queda?",
   "options": [

@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una carrera de $5$ corredores se premia al primero, segundo y tercer lugar, sin empates. ¿De cuántas maneras distintas pueden repartirse esos tres lugares?",
+  "options": [
+    "10",
+    "15",
+    "60",
+    "125"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calcula $\\binom{5}{3}$, ignorando que cada lugar es distinto.",
+    "Multiplica $5\\cdot3$, sin descontar corredores ya premiados.",
+    "Correcto: $5\\cdot4\\cdot3=60$.",
+    "Permite repetir corredor ($5^3$)."
+  ],
+  "solution": "Primer lugar: $5$; segundo: $4$; tercero: $3$. Total $5\\cdot4\\cdot3=60$.",
+  "hint": "El orden importa y nadie puede ganar dos lugares.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "10",
+      "15",
+      "60",
+      "125"
+    ]
+  }
+}

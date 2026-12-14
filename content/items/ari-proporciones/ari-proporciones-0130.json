@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una fábrica, 10 máquinas iguales producen $600$ piezas en 4 días. ¿Cuántas máquinas se necesitan para producir $900$ piezas en 2 días?",
+  "options": [
+    "$15$",
+    "$30$",
+    "$32$",
+    "$35$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se ignoró el cambio en el número de días.",
+    "Correcta. Ritmo por máquina por día: $600\\div (10\\times 4)=15$; máquinas necesarias: $30$.",
+    "Incorrecta. Se invirtió la proporción de las piezas.",
+    "Incorrecta. Se cometió un error de cálculo."
+  ],
+  "solution": "Rendimiento por máquina por día: $600\\div(10\\times 4)=15$ piezas.\n\nSe necesitan $900\\div(15\\times 2)=30$ máquinas.",
+  "hint": "Más piezas requieren más máquinas, pero menos días también requieren más máquinas.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "15",
+      "30",
+      "32",
+      "35"
+    ]
+  }
+}

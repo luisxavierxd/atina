@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor del discriminante $b^2-4ac$ de la ecuación $x^2-6x+5=0$?",
+  "options": [
+    "$4$",
+    "$16$",
+    "$36$",
+    "$56$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la raíz cuadrada del discriminante.",
+    "Es correcta: $36-4(1)(5)=16$.",
+    "Solo calcula $b^2$.",
+    "Suma $4ac$ en lugar de restarlo: $36+20$."
+  ],
+  "solution": "Con $a=1$, $b=-6$ y $c=5$: $b^2-4ac=36-20=16$.",
+  "hint": "Identifica $a$, $b$ y $c$ con sus signos.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "4",
+      "16",
+      "36",
+      "56"
+    ]
+  }
+}

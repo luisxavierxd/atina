@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En su alcancía, Marisol tiene $18$ monedas, todas de $5$ pesos o de $10$ pesos, y en total suman $130$ pesos. ¿Cuántas monedas de $10$ pesos tiene?",
+  "options": [
+    "$8$",
+    "$9$",
+    "$10$",
+    "$13$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $f+d=18$ y $5f+10d=130$ dan $d=8$.",
+    "Supone mitad y mitad ($18\\div 2$).",
+    "Es la cantidad de monedas de $5$ pesos.",
+    "Resulta de $130\\div 10$, como si todas fueran de $10$ pesos."
+  ],
+  "solution": "Sean $f$ monedas de $5$ y $d$ de $10$: $f+d=18$ y $5f+10d=130$. Con $f=18-d$: $90-5d+10d=130$, así $5d=40$ y $d=8$. Entonces $f=10$ y $50+80=130$.",
+  "hint": "Si todas fueran de $5$ pesos, ¿cuánto sumarían? ¿Cuánto falta?",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "13"
+    ]
+  }
+}

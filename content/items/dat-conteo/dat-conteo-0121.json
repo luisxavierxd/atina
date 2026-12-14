@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos números de $4$ cifras (del $1000$ al $9999$) terminan en $5$?",
+  "options": [
+    "90",
+    "900",
+    "1000",
+    "9000"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Olvida una de las cifras libres.",
+    "Correcto: $9\\cdot10\\cdot10\\cdot1=900$.",
+    "Cuenta $10^3$, incluyendo los que inician con $0$.",
+    "Cuenta todos los números de $4$ cifras, sin fijar el final."
+  ],
+  "solution": "La última cifra es $5$. La primera tiene $9$ opciones y las dos centrales $10$ cada una: $900$.",
+  "hint": "Fija la cifra de las unidades.",
+  "check": {
+    "answer": "900",
+    "options": [
+      "90",
+      "900",
+      "1000",
+      "9000"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Sean $a=2^3\\cdot3^2$ y $b=2^2\\cdot3\\cdot5$. ¿Cuál es su mínimo común múltiplo?",
+  "options": [
+    "$12$",
+    "$180$",
+    "$360$",
+    "$2160$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: es el mcd, no el mcm.",
+    "Incorrecta: usa $2^2$ en lugar de $2^3$.",
+    "Correcta: $2^3\\cdot3^2\\cdot5=360$.",
+    "Incorrecta: multiplica $a\\cdot b$ sin quitar los factores repetidos."
+  ],
+  "solution": "1. Tomamos cada primo con su mayor exponente: $2^3$, $3^2$, $5$.\n2. $8\\cdot9\\cdot5=360$.",
+  "hint": "El mcm toma cada primo con el mayor exponente.",
+  "check": {
+    "answer": "360",
+    "options": [
+      "12",
+      "180",
+      "360",
+      "2160"
+    ]
+  }
+}

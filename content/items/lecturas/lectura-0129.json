@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0129",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -0.94,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0129",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "La biblioteca perdió lectores durante el día al ampliar su horario.",
+        "Ampliar el horario por la noche atrajo a muchos visitantes nuevos, aunque implica costos que el municipio evaluará.",
+        "El municipio decidió cerrar la biblioteca por falta de visitas.",
+        "Los estudiantes son el único grupo que usa la biblioteca por la noche."
+      ],
+      "answer": 1,
+      "explanations": [
+        "La baja de día fue mínima.",
+        "Correcta: resume resultados y costos.",
+        "Ocurre lo contrario: los usuarios piden mantener el horario.",
+        "Los estudiantes son 40 %, no la totalidad."
+      ],
+      "solution": "El texto presenta los resultados, su interpretación y los costos.",
+      "hint": "Busca la idea que reúna datos y costos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "Según el cuadro, ¿en cuántas visitas por semana aumentó el total tras ampliar el horario?",
+      "options": [
+        "210",
+        "690",
+        "850",
+        "660"
+      ],
+      "answer": 3,
+      "explanations": [
+        "No corresponde a ninguna diferencia del cuadro.",
+        "Es sólo el total de la franja de la noche.",
+        "Es el total con cierre a las 17 h.",
+        "Correcta: 1 510 − 850 = 660."
+      ],
+      "solution": "El total pasó de 850 a 1 510, es decir, 660 más.",
+      "hint": "Resta los totales semanales."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "Con el horario ampliado, ¿cuál es la franja más concurrida?",
+      "options": [
+        "La noche (17 a 20 h)",
+        "La tarde (13 a 17 h)",
+        "La mañana (9 a 13 h)",
+        "La mañana y la tarde, por igual"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: 690 visitantes, más que las otras.",
+        "Tiene 520, menos que la noche.",
+        "Tiene 300.",
+        "Tienen 300 y 520, no son iguales."
+      ],
+      "solution": "690 es el valor más alto de la columna del cierre a las 20 h.",
+      "hint": "Compara los tres valores de la última columna."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Qué se infiere sobre la mayoría de los visitantes de la noche?",
+      "options": [
+        "Son personas jubiladas que prefieren salir tarde.",
+        "Dejaron de visitar la biblioteca durante el día.",
+        "Antes casi no podían asistir a la biblioteca por sus horarios.",
+        "Visitan la biblioteca sólo para usar computadoras."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Los jubilados son sólo 15 %.",
+        "La baja de día fue mínima.",
+        "Correcta: trabajan de día o estudian y salían tarde.",
+        "El texto no indica que sea su único uso."
+      ],
+      "solution": "La encargada habla de lectores nuevos que antes no tenían forma de venir.",
+      "hint": "Piensa en quiénes llegan después de las cinco."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Línea 15: «la pequeña baja, de 30 visitantes en total»",
+        "Líneas 29–30: «el gasto de luz subió casi una cuarta parte»",
+        "Líneas 31–32: «los usuarios han recogido firmas para que el horario no se revierta»",
+        "Líneas 21–23: «la noche no le quitó lectores al día, sino que sumó otros que antes no tenían forma de venir»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Habla de la mañana y la tarde, no de la noche.",
+        "Se refiere a costos.",
+        "Se refiere al apoyo de los usuarios.",
+        "Correcta: dice que son lectores nuevos que antes no podían venir."
+      ],
+      "solution": "La encargada explica de dónde salen los visitantes nocturnos.",
+      "hint": "Busca la interpretación de la encargada.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

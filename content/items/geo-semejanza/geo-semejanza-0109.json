@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Desde un punto a $20\\text{ m}$ de la base de una torre, el ángulo de elevación es de $45^\\circ$. Si los ojos del observador están a $1.6\\text{ m}$ del suelo, ¿qué altura tiene la torre?",
   "options": [

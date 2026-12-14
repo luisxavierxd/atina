@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 1.09,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Luis, Marta y Nora ponen dinero para un negocio en la razón $3:4:5$ y ganan en total $960$ pesos, que se reparten en proporción a lo que aportaron. ¿Cuántos pesos le tocan a Nora?",
+  "options": [
+    "$48$",
+    "$80$",
+    "$320$",
+    "$400$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se trató la razón como un porcentaje.",
+    "Incorrecta. Se calculó el valor de una parte, no de las partes que le tocan.",
+    "Incorrecta. Se repartió en partes iguales.",
+    "Correcta. Cada parte vale $960\\div 12=80$; a Nora le tocan $5$ partes: $400$."
+  ],
+  "solution": "El total de partes es $3+4+5=12$.\n\nCada parte vale $960\\div 12=80$ pesos.\n\nNora recibe $5\\times 80=400$ pesos.",
+  "hint": "Suma las partes de la razón para saber en cuántas se divide el total.",
+  "check": {
+    "answer": "400",
+    "options": [
+      "48",
+      "80",
+      "320",
+      "400"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $x(x-8)=0$ y $x>0$, ¿cuál es el valor de $x$?",
+  "answer": "8",
+  "accept": [],
+  "solution": "Un producto es cero cuando un factor es cero: $x=0$ o $x-8=0$. Como $x>0$, $x=8$.",
+  "hint": "Iguala a cero cada factor.",
+  "check": {
+    "answer": "8"
+  }
+}

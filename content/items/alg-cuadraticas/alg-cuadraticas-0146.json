@@ -1,0 +1,25 @@
+{
+  "id": "alg-cuadraticas-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución menor de la ecuación $x^2-9x+18=0$?",
+  "answer": "3",
+  "accept": [],
+  "solution": "Dos números con suma $9$ y producto $18$: $3$ y $6$. Entonces $(x-3)(x-6)=0$ y la menor es $3$.",
+  "hint": "Busca dos números que sumen $9$ y multipliquen $18$.",
+  "check": {
+    "answer": "3"
+  }
+}

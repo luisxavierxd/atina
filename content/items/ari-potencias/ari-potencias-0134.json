@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor de $4.2\\times10^{5}+3\\times10^{4}$?",
+  "options": [
+    "$7.2 \\times 10^{4}$",
+    "$4.5 \\times 10^{5}$",
+    "$7.2 \\times 10^{5}$",
+    "$1.26 \\times 10^{10}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: suma los coeficientes $4.2+3$ y usa $10^4$.",
+    "Correcta: $420\\,000+30\\,000=450\\,000$.",
+    "Incorrecta: suma los coeficientes $4.2+3$ sin igualar los exponentes.",
+    "Incorrecta: multiplica en lugar de sumar."
+  ],
+  "solution": "1. $4.2\\times10^5=420\\,000$.\n2. $3\\times10^4=30\\,000$.\n3. Suma: $450\\,000=4.5\\times10^5$.",
+  "hint": "Para sumar, los exponentes de 10 deben ser iguales.",
+  "check": {
+    "answer": "450000",
+    "options": [
+      "72000",
+      "450000",
+      "720000",
+      "12600000000"
+    ]
+  }
+}

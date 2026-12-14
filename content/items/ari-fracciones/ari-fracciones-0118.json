@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -2.14,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el valor decimal de $\\frac{17}{20}$?",
+  "options": [
+    "$0.085$",
+    "$0.85$",
+    "$0.95$",
+    "$8.5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Se recorrió mal el punto decimal una posición.",
+    "Correcta. $17\\div 20=0.85$.",
+    "Incorrecta. Se dividió el denominador entre el numerador.",
+    "Incorrecta. Se recorrió el punto decimal en sentido contrario."
+  ],
+  "solution": "Una fracción es una división: $17\\div 20=0.85$.",
+  "hint": "Divide el numerador entre el denominador.",
+  "check": {
+    "answer": "Rational(17,20)",
+    "options": [
+      "Rational(17,200)",
+      "Rational(17,20)",
+      "Rational(19,20)",
+      "Rational(17,2)"
+    ]
+  }
+}

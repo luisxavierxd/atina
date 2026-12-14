@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0140",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "vocab-contexto",
+      "w": 1
+    }
+  ],
+  "b": -1.02,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0140",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "En el primer párrafo, ¿qué significa «ingeniárselas» (línea 2)?",
+      "options": [
+        "Encontrar maneras hábiles de resolver un problema con los medios disponibles.",
+        "Estudiar ingeniería para fabricar máquinas.",
+        "Esperar a que otras personas resuelvan un problema.",
+        "Evitar cualquier esfuerzo para medir algo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Las personas sin reloj usaron el cielo y las sombras con ingenio.",
+        "No se habla de estudios formales.",
+        "El texto muestra iniciativa, no espera.",
+        "Lo que se describe es esfuerzo creativo."
+      ],
+      "solution": "El texto muestra cómo usaron el Sol y la sombra.",
+      "hint": "Fíjate en lo que hicieron las personas a continuación."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "Según el último párrafo, ¿qué se puede inferir sobre una sociedad sin mercados con horario, escuelas ni trenes?",
+      "options": [
+        "Que no tendría ninguna forma de medir el tiempo.",
+        "Que fabricaría relojes más exactos que los actuales.",
+        "Que necesitaría menos precisión en la hora, porque casi nadie tendría que coincidir con otros.",
+        "Que dependería solo de relojes de arena."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Aun así podría usar el Sol o la sombra.",
+        "No hay base para suponer relojes más exactos.",
+        "Si la precisión horaria surge de la necesidad de coincidir, sin esa necesidad se requiere menos.",
+        "El texto no limita la medición a un solo reloj."
+      ],
+      "solution": "El texto liga la necesidad del reloj a la complejidad social.",
+      "hint": "Piensa en por qué hizo falta coincidir en la hora."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 22–23: «Ninguno era exacto, pero para la vida diaria bastaban.»",
+        "Líneas 35–36: «hizo falta que muchas personas coincidieran en la misma hora»",
+        "Líneas 29–30: «el péndulo y los resortes permitieron fabricar relojes más pequeños y precisos»",
+        "Líneas 7–8: «no servía de noche ni en días nublados»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de la exactitud de los primeros relojes.",
+        "Une la complejidad social con la necesidad de coincidir en la hora.",
+        "Habla del tamaño y la precisión de los relojes.",
+        "Se refiere al defecto del reloj de sol."
+      ],
+      "solution": "Busca la frase sobre por qué se necesitó medir la hora.",
+      "hint": "Relee el último párrafo.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "El reloj de arena fue el mejor invento para medir el tiempo.",
+        "Los relojes de torre eran más precisos que los de pulsera.",
+        "Antes del reloj nadie necesitaba saber la hora.",
+        "Los instrumentos para medir el tiempo evolucionaron porque la vida social exigió cada vez más coordinación."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no declara a ninguno como mejor.",
+        "No se compara con relojes de pulsera en precisión.",
+        "El texto muestra que sí lo medían, con sombras, agua y arena.",
+        "Resume el recorrido desde la sombra hasta el reloj mecánico y su causa social."
+      ],
+      "solution": "El texto recorre varios inventos y cierra con su causa.",
+      "hint": "Piensa en el hilo que une todos los párrafos."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -1,
+      "stem": "¿Cómo organiza el autor la información?",
+      "options": [
+        "Compara solo dos relojes con una tabla de datos.",
+        "Sigue un orden cronológico de inventos, señalando limitaciones y cerrando con una reflexión.",
+        "Cuenta una anécdota personal sobre un relojero.",
+        "Enumera las ventajas del reloj sin mencionar problemas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Menciona varios inventos, no dos.",
+        "Va del Sol a los relojes de torre y termina con la reflexión sobre la necesidad.",
+        "No hay anécdota personal.",
+        "El tercer párrafo se dedica a las limitaciones."
+      ],
+      "solution": "Observa el orden en que aparecen los inventos.",
+      "hint": "Revisa el inicio de cada párrafo."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -2.78,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un listón mide $\\frac{3}{4}$ m y se corta una tira de $\\frac{1}{2}$ m. ¿Cuántos metros mide el listón que queda?",
+  "options": [
+    "$\\frac{1}{4}$ m",
+    "$\\frac{1}{2}$ m",
+    "$1$ m",
+    "$\\frac{5}{4}$ m"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Con denominador común 4 se obtiene $\\frac{1}{4}$.",
+    "Incorrecta. Se cometió un error al convertir a denominador común.",
+    "Incorrecta. Se restaron numeradores y denominadores por separado, lo cual no es válido.",
+    "Incorrecta. Se usó la operación contraria a la que pide el problema."
+  ],
+  "solution": "Se busca un denominador común: $\\text{mcm}(4,2)=4$.\n\n$\\frac{3}{4} - \\frac{1}{2} = \\frac{3}{4} - \\frac{2}{4} = \\frac{1}{4}$.",
+  "hint": "Convierte ambas fracciones a un denominador común antes de operar.",
+  "check": {
+    "answer": "Rational(1,4)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(1,2)",
+      "1",
+      "Rational(5,4)"
+    ]
+  }
+}

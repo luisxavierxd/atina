@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0139",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -0.92,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0139",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál es la idea central del texto?",
+      "options": [
+        "Las palabras extranjeras deben evitarse para proteger al español.",
+        "Los préstamos entre lenguas surgen del contacto entre pueblos, se adaptan con el tiempo y son señal de una lengua viva.",
+        "Solo el árabe y las lenguas indígenas han aportado palabras al español.",
+        "Los préstamos aparecen únicamente en la cocina."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto rechaza la idea de que los préstamos contaminen.",
+        "Resume la causa, la adaptación y la valoración positiva de los préstamos.",
+        "El texto menciona también el francés y el inglés.",
+        "La cocina es solo un ejemplo entre varios ámbitos."
+      ],
+      "solution": "El texto explica por qué llegan, cómo se adaptan y qué dicen de una lengua.",
+      "hint": "Piensa en lo que une a los cinco párrafos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "En el primer párrafo, ¿qué sentido tiene la palabra «huéspedes» (línea 4)?",
+      "options": [
+        "Personas que se hospedan en una casa por poco tiempo.",
+        "Viajeros que cruzan el mar en barco.",
+        "Comerciantes que visitan el mercado.",
+        "Palabras que llegaron de otras lenguas y se quedaron en la nuestra."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Se refiere a palabras, no a personas alojadas.",
+        "Los viajeros no son el tema, sino las palabras.",
+        "Los comerciantes no son los «huéspedes» del enunciado.",
+        "Es un uso figurado: las palabras prestadas son visitantes que se quedan."
+      ],
+      "solution": "El enunciado dice que las palabras deciden quedarse y enumera ejemplos.",
+      "hint": "Observa qué se enumera después de los dos puntos."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.7,
+      "stem": "¿Qué se puede inferir de que nadie piense en otro idioma al pedir un aguacate?",
+      "options": [
+        "Que la palabra se percibe como propia, aunque su origen sea otro.",
+        "Que la palabra aguacate no existe en ninguna otra lengua.",
+        "Que los hablantes conocen bien la historia de cada palabra.",
+        "Que los préstamos desaparecen con el tiempo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Los hablantes olvidan el origen y sienten la palabra como suya.",
+        "El texto dice que tiene origen en una lengua indígena.",
+        "Se afirma lo contrario: olvidan su origen.",
+        "Los préstamos permanecen y se adaptan."
+      ],
+      "solution": "Se dice que quienes las usan olvidan su origen.",
+      "hint": "Relee el tercer párrafo."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 16–18: «Pierden sonidos que resultan difíciles para los hablantes, se acomodan a las terminaciones habituales»",
+        "Líneas 9–10: «Un préstamo casi nunca ocurre por capricho. Lo normal es que llegue junto con una cosa nueva.»",
+        "Líneas 19–20: «Quienes las usan olvidan su origen y las sienten propias.»",
+        "Líneas 34–36: «Detrás de una palabra cotidiana puede haber un viaje de siglos, una ruta comercial»"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Habla de la adaptación fonética, no de cómo se perciben.",
+        "Trata la causa de los préstamos.",
+        "Afirma directamente que los hablantes sienten propias las palabras.",
+        "Habla del recorrido histórico, no de la percepción de los hablantes."
+      ],
+      "solution": "La cita responde a cómo los hablantes perciben la palabra.",
+      "hint": "Busca una frase sobre lo que sienten quienes usan las palabras.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué postura defiende el texto sobre quienes temen que los préstamos «contaminen» la lengua?",
+      "options": [
+        "Que tienen razón y deben prohibirse los préstamos nuevos.",
+        "Que ese temor está mal enfocado, pues el verdadero riesgo es dejar de hablar la lengua en casa y en la calle.",
+        "Que no importa si una lengua deja de hablarse en los hogares.",
+        "Que solo los préstamos del árabe son aceptables."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto rechaza esa postura.",
+        "El texto contrapone prestar palabras con perder hablantes.",
+        "El texto sostiene que dejar de usarla en los hogares sí debilita una lengua.",
+        "No se jerarquizan préstamos por origen."
+      ],
+      "solution": "Dice que una lengua se debilita cuando deja de usarse, no cuando recibe visitas.",
+      "hint": "Revisa el párrafo donde aparecen las comillas."
+    }
+  ]
+}

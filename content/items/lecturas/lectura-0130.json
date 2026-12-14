@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0130",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": -0.96,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0130",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Los productos nuevos casi nunca fallan durante la garantía.",
+        "Las tiendas siempre se niegan a reparar los productos defectuosos.",
+        "La garantía extendida es una estafa que nadie debe contratar.",
+        "Conviene conservar el comprobante de compra porque permite reclamar la garantía."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no habla de la frecuencia de fallas.",
+        "El texto no afirma eso.",
+        "El texto sólo recomienda leer qué incluye.",
+        "Correcta: el comprobante prueba la compra y la fecha."
+      ],
+      "solution": "Todo el texto explica por qué el ticket es útil y cómo conservarlo.",
+      "hint": "Piensa en el tema que se repite en todos los párrafos."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": -0.9,
+      "stem": "¿Qué se infiere de la situación de quien reclama un producto defectuoso sin ticket?",
+      "options": [
+        "Pierde automáticamente su derecho a la garantía.",
+        "Puede tener el derecho, pero le costará más demostrar su compra.",
+        "La tienda está obligada a reparar sin pedir ninguna prueba.",
+        "Debe pagar una garantía extendida para reclamar."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto dice que se complica, no que se pierda.",
+        "Correcta: el derecho existe, pero la demostración es difícil.",
+        "La tienda puede pedir que se demuestre la compra.",
+        "La garantía básica no se paga."
+      ],
+      "solution": "El segundo párrafo dice que sin ticket la demostración se complica.",
+      "hint": "Relaciona la garantía con la prueba de compra."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": -0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 10–11: «Sin ticket, esa demostración se vuelve complicada»",
+        "Líneas 14–15: «la garantía básica no se compra: la ley la reconoce a quien adquiere un bien nuevo»",
+        "Líneas 20–21: «El papel térmico con el que se imprimen muchos comprobantes pierde su texto con el calor»",
+        "Líneas 33–35: «Un hábito de diez segundos, fotografiar el papel antes de salir, puede ahorrar semanas de discusiones»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la ausencia de ticket dificulta probar la compra.",
+        "Trata de la gratuidad de la garantía básica.",
+        "Se refiere a la tinta que se borra.",
+        "Propone una solución, no describe la dificultad."
+      ],
+      "solution": "Busca la oración que habla directamente de no tener ticket.",
+      "hint": "Revisa el segundo párrafo.",
+      "evidenceFor": "q2"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "En el tercer párrafo, ¿qué significa «cobertura» (línea 17) en «amplía el tiempo de cobertura»?",
+      "options": [
+        "Precio de un producto",
+        "Empaque del producto",
+        "Protección que ofrece un servicio",
+        "Lugar donde se compra"
+      ],
+      "answer": 2,
+      "explanations": [
+        "No se habla del precio.",
+        "No se refiere al empaque.",
+        "Correcta: es el periodo durante el que se está protegido.",
+        "No se refiere a la tienda."
+      ],
+      "solution": "La garantía extendida alarga el tiempo en que se está protegido.",
+      "hint": "Piensa en qué amplía la garantía extendida."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": -0.8,
+      "stem": "¿Qué función cumple el cuarto párrafo dentro del texto?",
+      "options": [
+        "Presenta un problema que afecta al ticket y propone soluciones sencillas.",
+        "Contradice la idea de que el ticket es útil.",
+        "Explica la diferencia entre garantía básica y extendida.",
+        "Narra la historia de una persona que perdió su comprobante."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la tinta se borra y se sugiere fotografiar el ticket o pedirlo por correo.",
+        "No la contradice: sólo advierte una limitación.",
+        "Eso se hace en el párrafo anterior.",
+        "No hay ninguna narración."
+      ],
+      "solution": "El párrafo describe que la tinta se borra y ofrece alternativas.",
+      "hint": "Fíjate en lo que se plantea y lo que se sugiere."
+    }
+  ]
+}

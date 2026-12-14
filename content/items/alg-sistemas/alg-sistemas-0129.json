@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una tienda de Torreón, $2$ kg de frijol y $3$ kg de arroz cuestan $126$ pesos, y $3$ kg de frijol con $1$ kg de arroz cuestan $112$ pesos. ¿Cuánto cuesta $1$ kg de arroz?",
+  "options": [
+    "$22$ pesos",
+    "$30$ pesos",
+    "$42$ pesos",
+    "$52$ pesos"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Es correcta: $f=30$ y $a=112-90=22$.",
+    "Es el precio de $1$ kg de frijol.",
+    "Resulta de $126\\div 3$, como si todo fuera arroz.",
+    "Es lo que cuestan $1$ kg de frijol y $1$ kg de arroz juntos."
+  ],
+  "solution": "Sean $f$ y $a$ los precios por kilo: $2f+3a=126$ y $3f+a=112$. De la segunda, $a=112-3f$. Entonces $2f+336-9f=126$, $7f=210$ y $f=30$. Luego $a=112-90=22$.",
+  "hint": "Despeja $a$ de la segunda ecuación y sustituye.",
+  "check": {
+    "answer": "22",
+    "options": [
+      "22",
+      "30",
+      "42",
+      "52"
+    ]
+  }
+}

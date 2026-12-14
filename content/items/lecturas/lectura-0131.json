@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0131",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0131",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la idea central del texto?",
+      "options": [
+        "El dinero gastado nunca debe influir en lo que se decide después.",
+        "Los psicólogos consideran que toda obstinación es un error de razonamiento.",
+        "Las familias deberían evitar comprar boletos con mucha anticipación.",
+        "Un gasto pasado es una mala razón cuando sólo expresa remordimiento, pero puede ser legítima cuando anticipa consecuencias futuras."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto matiza esa idea en el tercer párrafo.",
+        "El texto no generaliza de ese modo.",
+        "El ejemplo del concierto no propone eso.",
+        "Correcta: sintetiza la explicación habitual y su matiz."
+      ],
+      "solution": "El texto explica la falacia y luego distingue entre razones débiles y legítimas.",
+      "hint": "Considera el matiz que se introduce a partir del tercer párrafo."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "En el segundo párrafo, ¿qué significa «pertinente» (línea 11) en «La comparación pertinente es, por tanto, entre una noche incómoda…»?",
+      "options": [
+        "Que resulta atractiva",
+        "Que es relevante para la decisión",
+        "Que resulta inevitable",
+        "Que se hace con prisa"
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se trata de atractivo.",
+        "Correcta: es la comparación que sí importa para decidir.",
+        "No se dice que sea inevitable.",
+        "Nada indica prisa."
+      ],
+      "solution": "Se habla de la comparación que realmente importa, porque el dinero se perdió en ambos casos.",
+      "hint": "Sustituye la palabra por otra y revisa si el sentido se mantiene."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué función cumple el tercer párrafo respecto a los dos anteriores?",
+      "options": [
+        "Repite el ejemplo del concierto con otros datos.",
+        "Introduce un matiz que complica la explicación habitual.",
+        "Refuta la existencia de la falacia del costo hundido.",
+        "Resume lo dicho antes para concluir el texto."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No retoma el ejemplo.",
+        "Correcta: la frase «Hasta aquí, la explicación habitual. Pero…» marca el matiz.",
+        "No niega la falacia; la acota.",
+        "El texto continúa después de él."
+      ],
+      "solution": "El párrafo inicia con «Hasta aquí… Pero…».",
+      "hint": "Fíjate en las palabras que marcan un cambio de dirección."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué opinaría probablemente el autor de alguien que sigue en una carrera que ya no le interesa sólo para «no perder los tres años que ya cursó»?",
+      "options": [
+        "Que debe abandonar la carrera de inmediato, sin importar su situación.",
+        "Que su decisión es legítima, pues el pasado siempre debe pesar.",
+        "Que su razón es débil, pues expresa remordimiento anticipado y no consecuencias futuras.",
+        "Que su caso es igual al de quien promete un proyecto a sus socios."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El autor no da órdenes generales.",
+        "El autor sólo acepta el pasado como razón si anticipa consecuencias.",
+        "Correcta: «habré tirado mis años» es remordimiento anticipado.",
+        "Aquí no hay expectativas de terceros."
+      ],
+      "solution": "El autor distingue razones de remordimiento de razones con consecuencias futuras.",
+      "hint": "Compara la frase del enunciado con el ejemplo de «si me voy, habré tirado el dinero»."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 19–21: «Quien abandona un proyecto a medias, aun por buenas razones, puede perder la confianza de otros»",
+        "Líneas 25–26: «Un costo pasado es una mala razón cuando únicamente funciona como remordimiento anticipado»",
+        "Líneas 11–13: «La comparación pertinente es, por tanto, entre una noche incómoda con fiebre y una noche tranquila en casa»",
+        "Líneas 21–23: «En esos casos, el pasado influye en la decisión no por nostalgia, sino porque ha creado expectativas ajenas»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Describe un caso en que el pasado sí importa.",
+        "Correcta: define cuándo el pasado es una mala razón.",
+        "Se refiere al ejemplo inicial del concierto.",
+        "Explica por qué el pasado a veces cuenta, no cuándo es mala razón."
+      ],
+      "solution": "La definición de «mala razón» es lo que permite juzgar el caso.",
+      "hint": "Busca dónde el autor caracteriza una razón débil.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Cuál de los siguientes casos consideraría el autor una razón legítima para continuar?",
+      "options": [
+        "Seguir con una obra porque ya se gastó mucho dinero en ella",
+        "Continuar con una obra para no sentir tristeza por lo invertido",
+        "Terminar una obra porque abandonarla haría perder la confianza de futuros clientes",
+        "Seguir con una obra porque otros contratistas lo hacen"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es la falacia del costo hundido.",
+        "Es remordimiento anticipado.",
+        "Correcta: señala una consecuencia futura sobre las expectativas ajenas.",
+        "El texto no menciona la imitación como razón."
+      ],
+      "solution": "El autor acepta el pasado cuando señala consecuencias que todavía no ocurren.",
+      "hint": "Piensa en el ejemplo de los socios que dejan de creer en uno."
+    }
+  ]
+}

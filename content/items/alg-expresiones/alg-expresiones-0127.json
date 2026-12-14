@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la factorización de $25x^2 - 16$?",
+  "options": [
+    "$(5x - 4)^2$",
+    "$(5x + 4)^2$",
+    "$(5x - 4)(5x + 4)$",
+    "$(x - 4)(25x + 4)$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Daría $25x^2 - 40x + 16$.",
+    "Daría $25x^2 + 40x + 16$.",
+    "Correcta: $(5x)^2 - 4^2$.",
+    "Tomó $25x$ como raíz y no comprobó el producto."
+  ],
+  "solution": "$25x^2 - 16 = (5x)^2 - 4^2 = (5x-4)(5x+4)$.",
+  "hint": "Saca la raíz cuadrada de cada término.",
+  "check": {
+    "answer": "(5*x-4)*(5*x+4)",
+    "options": [
+      "(5*x-4)^2",
+      "(5*x+4)^2",
+      "(5*x-4)*(5*x+4)",
+      "(x-4)*(25*x+4)"
+    ]
+  }
+}

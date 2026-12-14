@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.04,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Qué número se encuentra exactamente a la mitad entre $\\frac{2}{5}$ y $\\frac{7}{8}$ en la recta numérica?",
+  "options": [
+    "$\\frac{19}{80}$",
+    "$\\frac{19}{40}$",
+    "$\\frac{51}{80}$",
+    "$\\frac{51}{40}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se calculó la mitad de la distancia, no el punto medio.",
+    "Incorrecta. Se calculó la distancia entre ambos números en lugar del punto medio.",
+    "Correcta. $\\frac{1}{2}\\left(\\frac{2}{5}+\\frac{7}{8}\\right)=\\frac{51}{80}$.",
+    "Incorrecta. Se sumaron los números pero no se dividió entre 2."
+  ],
+  "solution": "El punto medio es el promedio: $\\frac{2}{5}+\\frac{7}{8}=\\frac{51}{40}$, y $\\frac{51}{40}\\div 2=\\frac{51}{80}$.",
+  "hint": "El punto medio entre dos números es su promedio.",
+  "check": {
+    "answer": "Rational(51,80)",
+    "options": [
+      "Rational(19,80)",
+      "Rational(19,40)",
+      "Rational(51,80)",
+      "Rational(51,40)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ari-fracciones-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2.94,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $0.75+\\frac{1}{4}\\times 1.2$.",
+  "answer": "1.05",
+  "accept": [],
+  "solution": "Primero la multiplicación: $\\frac{1}{4}\\times 1.2=0.3$.\n\nLuego la suma: $0.75+0.3=1.05$.",
+  "hint": "Respeta la jerarquía: primero la multiplicación y después la suma.",
+  "check": {
+    "answer": "Rational(21,20)"
+  }
+}

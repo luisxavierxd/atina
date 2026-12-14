@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0123",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0123",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea central del Texto A?",
+      "options": [
+        "Las granjas solares comunitarias son inviables por su costo.",
+        "Los paneles solares sólo funcionan en casas con consumo alto.",
+        "Un sistema solar en el techo propio es rentable, sencillo y no depende de los vecinos.",
+        "Las plantas eléctricas grandes deben desaparecer de inmediato."
+      ],
+      "answer": 2,
+      "explanations": [
+        "No dice que sean inviables por costo; las menciona como más baratas por panel.",
+        "Menciona que la producción cubre el consumo de su hogar, no un requisito de consumo alto.",
+        "El texto A defiende el techo individual con cifras de ahorro y autonomía.",
+        "Habla de una ciudad menos dependiente, no de su desaparición inmediata."
+      ],
+      "solution": "El autor justifica su elección con ahorro, tiempo de recuperación e independencia.",
+      "hint": "Piensa en la postura que defiende el autor del Texto A."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "Según los datos del Texto A, ¿en cuánto tiempo aproximado se recupera la inversión en el sistema?",
+      "options": [
+        "En unos dos años",
+        "En poco más de diez años",
+        "En veinticinco años",
+        "En seis meses"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sería mucho menos de lo que sugiere el cálculo.",
+        "$54 000 entre $5 100 de ahorro anual es alrededor de 10.6 años.",
+        "Veinticinco años es la vida útil de los paneles.",
+        "No hay datos que lo sustenten."
+      ],
+      "solution": "El texto lo afirma y se comprueba con la división.",
+      "hint": "Divide el costo entre el ahorro anual."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "En el Texto B, ¿qué significa «rendimiento» (línea 39) según la definición que da el propio texto?",
+      "options": [
+        "número de paneles instalados en un terreno",
+        "cantidad de hogares que viven en un barrio",
+        "energía obtenida por cada peso invertido",
+        "tiempo que tarda en construirse una obra"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Los paneles son parte del sistema, no el rendimiento.",
+        "Los hogares son el contexto del barrio.",
+        "El texto B lo define: «es decir, de energía obtenida por cada peso invertido».",
+        "El tiempo de obra no se menciona como rendimiento."
+      ],
+      "solution": "La definición está dentro de la misma oración.",
+      "hint": "Lee con atención la frase que sigue a «es decir»."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué se infiere del hecho de que el 40 % de los hogares del barrio no pueda instalar paneles en su techo?",
+      "options": [
+        "Que los paneles solares no funcionan en departamentos.",
+        "Que los vecinos con techo propio no quieren paneles.",
+        "Que la granja comunitaria sería más cara que un techo individual.",
+        "Que la opción del Texto A no está al alcance de una parte importante del barrio."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El texto no dice que no funcionen, sino que esos hogares no tienen dónde instalarlos.",
+        "No se habla de falta de interés.",
+        "Según la tabla, la granja es más barata por hogar.",
+        "Si 40 % no cumple condiciones, esas personas quedan fuera de la solución individual."
+      ],
+      "solution": "El argumento muestra una limitación de la propuesta individual.",
+      "hint": "Relaciona el 40 % con el requisito del techo propio."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 25–26: «el 40 % no cumple esas condiciones: viven en departamentos, rentan, o tienen árboles o edificios que les dan sombra»",
+        "Línea 27: «Para ellos, la energía solar individual simplemente no existe.»",
+        "Líneas 30–32: «Comprar en volumen abarata el equipo, y el terreno despejado hace que cada participación produzca más.»",
+        "Líneas 41–42: «Quien rentaba y antes no podía generar un solo watt ahora puede hacerlo.»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Indica quiénes no cumplen las condiciones y por qué, lo que respalda la inferencia.",
+        "Es una consecuencia, pero no explica por qué no pueden instalar paneles.",
+        "Habla de la ventaja de comprar en volumen.",
+        "Habla del beneficio para quien renta, no de la proporción del barrio."
+      ],
+      "solution": "La mejor evidencia da la proporción y las causas.",
+      "hint": "Busca la oración con el porcentaje.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿En qué coinciden y en qué discrepan los dos textos?",
+      "options": [
+        "Coinciden en que la granja comunitaria es la mejor opción; discrepan en el costo del techo propio.",
+        "Coinciden en que los paneles son poco rentables; discrepan en cuántos paneles instalar.",
+        "Coinciden en que sólo los dueños de casa pueden usar energía solar; discrepan en la tarifa.",
+        "Coinciden en que la energía solar reduce el gasto del hogar; discrepan en si conviene más el sistema propio o el comunitario."
+      ],
+      "answer": 3,
+      "explanations": [
+        "El Texto A defiende el techo propio.",
+        "Ambos consideran rentable la energía solar.",
+        "El Texto B dice que los inquilinos también pueden participar.",
+        "Ambos presentan beneficios económicos de la energía solar, pero proponen modelos distintos."
+      ],
+      "solution": "El Texto A defiende el sistema individual y el B, el comunitario.",
+      "hint": "Compara la postura de cada autor."
+    }
+  ]
+}

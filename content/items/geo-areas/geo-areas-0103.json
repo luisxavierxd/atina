@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Una vela triangular de un velero tiene base de $14\\text{ m}$ y altura de $6\\text{ m}$. ¿Cuál es su área?",
   "options": [

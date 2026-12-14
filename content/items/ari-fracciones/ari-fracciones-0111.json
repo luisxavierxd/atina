@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula el valor de $\\left(\\frac{1}{2} + \\frac{1}{3}\\right)\\div \\frac{3}{4}$.",
+  "options": [
+    "$\\frac{5}{8}$",
+    "$\\frac{9}{10}$",
+    "$\\frac{17}{18}$",
+    "$\\frac{10}{9}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se multiplicó por la fracción en lugar de dividir.",
+    "Incorrecta. Se invirtió el cociente (se dividió al revés).",
+    "Incorrecta. Se dividió solo el segundo término, ignorando el paréntesis.",
+    "Correcta. $\\frac{5}{6}\\div \\frac{3}{4}=\\frac{10}{9}$."
+  ],
+  "solution": "Primero el paréntesis: $\\frac{1}{2} + \\frac{1}{3}=\\frac{5}{6}$.\n\nLuego se divide multiplicando por el inverso: $\\frac{5}{6}\\times \\frac{4}{3}=\\frac{10}{9}$.",
+  "hint": "Resuelve primero el paréntesis; después divide multiplicando por el inverso.",
+  "check": {
+    "answer": "Rational(10,9)",
+    "options": [
+      "Rational(5,8)",
+      "Rational(9,10)",
+      "Rational(17,18)",
+      "Rational(10,9)"
+    ]
+  }
+}

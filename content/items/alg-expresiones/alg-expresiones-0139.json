@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $x + \\dfrac{1}{x} = 5$, ¿cuál es el valor de $x^2 + \\dfrac{1}{x^2}$?",
+  "options": [
+    "$21$",
+    "$23$",
+    "$25$",
+    "$27$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restó $4$ en lugar de $2$.",
+    "Correcta: $25 - 2 = 23$.",
+    "Sólo elevó $5$ al cuadrado.",
+    "Sumó $2$ en lugar de restarlo."
+  ],
+  "solution": "$\\left(x + \\frac{1}{x}\\right)^2 = x^2 + 2 + \\frac{1}{x^2} = 25$, por lo que $x^2 + \\frac{1}{x^2} = 23$.",
+  "hint": "Eleva al cuadrado ambos lados de la igualdad.",
+  "check": {
+    "answer": "23",
+    "options": [
+      "21",
+      "23",
+      "25",
+      "27"
+    ]
+  }
+}

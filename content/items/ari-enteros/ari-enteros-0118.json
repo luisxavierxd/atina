@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos múltiplos positivos de $9$ hay entre $1$ y $100$?",
+  "options": [
+    "$9$",
+    "$10$",
+    "$11$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: confunde la cantidad con el número $9$ mismo.",
+    "Incorrecta: se detiene en $90$ y olvida el $99$.",
+    "Correcta: son $9\\cdot1,\\dots,9\\cdot11=99$; como $100\\div9\\approx11.1$, hay $11$.",
+    "Incorrecta: redondea $100\\div9$ hacia arriba, contando $108$."
+  ],
+  "solution": "1. $100\\div 9=11$ con residuo $1$.\n2. Hay $11$ múltiplos: $9,18,\\dots,99$.",
+  "hint": "Divide 100 entre 9 y fíjate en la parte entera.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  }
+}

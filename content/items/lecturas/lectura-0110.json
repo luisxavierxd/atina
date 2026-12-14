@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0110",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.37,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0110",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "¿Cuál es la idea central del Texto A?",
+      "options": [
+        "La Luna llena ilumina las habitaciones y por eso impide dormir.",
+        "Los voluntarios supieron en todo momento en qué fase estaba la Luna.",
+        "Un experimento en cuartos aislados sugiere que la Luna llena podría alterar el sueño, y pide más estudios.",
+        "Dormir en cuartos sin ventanas mejora el sueño profundo."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El texto dice que el efecto no se debe a la luz de la ventana.",
+        "Los participantes no sabían en qué fase estaba la Luna.",
+        "Resume los resultados y la petición de nuevas investigaciones.",
+        "Los cuartos aislados servían para el control, no como mejora."
+      ],
+      "solution": "A presenta un experimento con aislamiento y sugiere un ritmo interno.",
+      "hint": "Piensa en lo que se concluye y en lo que se pide al final."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "En el último párrafo del Texto A, ¿qué significa «prejuicio» (línea 24)?",
+      "options": [
+        "opinión formada sin examinar los hechos",
+        "castigo por un delito",
+        "daño económico",
+        "conocimiento científico comprobado"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Es un juicio previo que impide mirar los datos.",
+        "No se habla de castigos.",
+        "No se refiere a dinero.",
+        "Es lo contrario: se rechazan datos por una idea previa."
+      ],
+      "solution": "El autor critica ignorar datos «por no encajar con lo que ya sabemos».",
+      "hint": "Relaciona la palabra con lo que se hace al ignorar los resultados."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuántas veces mayor es la diferencia en tiempo total de sueño entre noches normales y de Luna llena en el Texto A que en el Texto B?",
+      "options": [
+        "4 veces",
+        "5 veces",
+        "16 veces",
+        "20 veces"
+      ],
+      "answer": 1,
+      "explanations": [
+        "4 es la diferencia en minutos de B, no la proporción.",
+        "A: 7 h − 6 h 40 min = 20 min; B: 4 min; 20 ÷ 4 = 5.",
+        "16 es la diferencia de minutos entre A y B.",
+        "20 es la diferencia de A en minutos."
+      ],
+      "solution": "En A la diferencia es de 20 min y en B de 4 min, así que A es 5 veces mayor.",
+      "hint": "Calcula la diferencia en cada texto y divide."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "Según el Texto B, ¿por qué sigue extendida la creencia de que la Luna llena afecta el sueño?",
+      "options": [
+        "Porque se recuerdan más los casos que la confirman que los que no.",
+        "Porque los estudios con muchas personas siempre la confirman.",
+        "Porque la Luna llena ilumina más el cuarto.",
+        "Porque la cafeína solo actúa en esas noches."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Se recuerdan las malas noches de Luna llena y se olvidan las demás.",
+        "El estudio grande no encontró un efecto notable.",
+        "El texto no menciona la luz de la Luna.",
+        "Se menciona la cafeína como hábito, no ligada a la Luna."
+      ],
+      "solution": "B habla de un sesgo de memoria selectiva.",
+      "hint": "Busca la explicación que da B de por qué persiste la creencia."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 26–28: «Con tan pocas personas, un par de noches malas por otras causas, como el estrés o el café, pueden inclinar el promedio»",
+        "Líneas 33–34: «La diferencia fue de apenas 3 minutos en el tiempo para dormirse y de 4 minutos en el tiempo total de sueño»",
+        "Líneas 44–46: «quien duerma mal en cualquier fase lunar debería revisar primero sus hábitos, como la cafeína, las pantallas y el horario»",
+        "Líneas 40–42: «recordamos las noches malas de Luna llena porque tenían una explicación que las hacía memorables, y olvidamos las malas noches de Luna nueva»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Critica el estudio pequeño, no explica la creencia.",
+        "Da los resultados, no la causa de la creencia.",
+        "Es una recomendación práctica, no una explicación.",
+        "Explica por qué se recuerdan solo ciertos casos."
+      ],
+      "solution": "El fragmento correcto habla de recordar unas noches y olvidar otras.",
+      "hint": "Busca el sesgo de memoria que menciona B.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Cuál es la diferencia principal entre cómo interpretan sus datos el Texto A y el Texto B?",
+      "options": [
+        "A cree que la Luna no influye; B cree que influye mucho.",
+        "A ve en sus diferencias un posible efecto real; B las considera demasiado pequeñas para notarse.",
+        "A usa más voluntarios que B y por eso es más confiable.",
+        "Ambos textos concluyen que el efecto está demostrado."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es lo contrario: A sugiere un efecto y B lo minimiza.",
+        "A propone un ritmo interno; B atribuye la diferencia a la variación normal.",
+        "B revisó 30 000 noches y A solo 40 voluntarios.",
+        "B no concluye que esté demostrado; lo considera, como mucho, minúsculo."
+      ],
+      "solution": "A interpreta sus cifras como señal de un efecto; B las ve dentro de la variación normal.",
+      "hint": "Compara qué concluye cada texto con sus cifras."
+    }
+  ]
+}

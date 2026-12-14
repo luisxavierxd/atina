@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -2.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuántos divisores positivos tiene el número $12$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: omite el $1$ y el $12$, contando sólo $2,3,4,6$.",
+    "Incorrecta: olvida uno de los divisores, por ejemplo el $12$ mismo.",
+    "Correcta: los divisores son $1,2,3,4,6,12$, es decir, $6$.",
+    "Incorrecta: confunde el número con la cantidad de divisores."
+  ],
+  "solution": "1. Buscamos los pares que multiplican $12$: $1\\cdot12$, $2\\cdot6$, $3\\cdot4$.\n2. Divisores: $1,2,3,4,6,12$.\n3. Son $6$.",
+  "hint": "Busca parejas de números cuyo producto sea 12.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "12"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la suma de todos los números primos entre $10$ y $20$?",
+  "options": [
+    "$41$",
+    "$60$",
+    "$75$",
+    "$77$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: omite el $19$.",
+    "Correcta: los primos son $11,13,17,19$ y suman $60$.",
+    "Incorrecta: incluye al $15$, que no es primo.",
+    "Incorrecta: cuenta dos veces el $17$."
+  ],
+  "solution": "1. Primos entre $10$ y $20$: $11,13,17,19$.\n2. Suma: $11+13+17+19=60$.",
+  "hint": "Revisa uno por uno los impares entre 10 y 20.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "41",
+      "60",
+      "75",
+      "77"
+    ]
+  }
+}

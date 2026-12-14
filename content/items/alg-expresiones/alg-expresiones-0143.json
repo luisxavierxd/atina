@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el cociente $\\dfrac{6x^2 + x - 12}{2x + 3}$, para $x \\neq -\\frac{3}{2}$?",
+  "options": [
+    "$3x - 4$",
+    "$3x + 4$",
+    "$4x - 3$",
+    "$3x - 6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $(2x+3)(3x-4) = 6x^2 + x - 12$.",
+    "Da $6x^2 + 17x + 12$ al multiplicar por $2x+3$.",
+    "Al multiplicar por $2x+3$ da $8x^2 + 6x - 9$, que no es el numerador.",
+    "Dividió sólo $6x^2 \\div 2x$ y restó el $-12$ mal."
+  ],
+  "solution": "Se factoriza $6x^2 + x - 12 = (2x+3)(3x-4)$ y se cancela $(2x+3)$: queda $3x - 4$.",
+  "hint": "Factoriza el numerador y busca el factor $(2x+3)$.",
+  "check": {
+    "answer": "3*x-4",
+    "options": [
+      "3*x-4",
+      "3*x+4",
+      "4*x-3",
+      "3*x-6"
+    ]
+  }
+}

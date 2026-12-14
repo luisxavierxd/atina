@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En un triángulo rectángulo los catetos miden $6\\text{ cm}$ y $8\\text{ cm}$ y la hipotenusa $10\\text{ cm}$. ¿Cuánto vale el seno del ángulo opuesto al cateto de $6\\text{ cm}$?",
   "options": [

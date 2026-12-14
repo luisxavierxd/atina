@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un concurso de ciencias participan $7$ alumnos y se premia al primero, segundo y tercer lugar. ¿De cuántas formas puede quedar el podio si Luis debe estar en él?",
+  "options": [
+    "20",
+    "30",
+    "90",
+    "210"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Cuenta sólo las elecciones de los otros dos sin orden.",
+    "Fija a Luis en un lugar.",
+    "Correcto: $3\\cdot6\\cdot5=90$.",
+    "Cuenta todos los podios posibles ($7\\cdot6\\cdot5$)."
+  ],
+  "solution": "Luis puede ocupar $3$ lugares y los otros dos lugares se llenan de $6\\cdot5=30$ formas: $90$.",
+  "hint": "Decide primero en qué lugar queda Luis.",
+  "check": {
+    "answer": "90",
+    "options": [
+      "20",
+      "30",
+      "90",
+      "210"
+    ]
+  }
+}

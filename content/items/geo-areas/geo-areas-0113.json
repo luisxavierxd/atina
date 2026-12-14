@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Una ventana tiene forma de rectángulo de $12\\text{ dm}$ de largo y $8\\text{ dm}$ de ancho, con un semicírculo sobre uno de los lados de $8\\text{ dm}$ (el diámetro del semicírculo). ¿Cuál es el área total de la ventana?",
   "options": [

@@ -1,0 +1,25 @@
+{
+  "id": "alg-sistemas-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el cine de un pueblo de Hidalgo, $3$ boletos de adulto y $2$ de niño cuestan $260$ pesos, y $2$ de adulto con $3$ de niño cuestan $240$ pesos. ¿Cuántos pesos cuestan juntos un boleto de adulto y uno de niño?",
+  "answer": "100",
+  "accept": [],
+  "solution": "Sean $a$ y $n$ los precios: $3a+2n=260$ y $2a+3n=240$. Al sumar, $5a+5n=500$, así que $a+n=100$. (Individualmente, $a=60$ y $n=40$.)",
+  "hint": "Suma las dos ecuaciones.",
+  "check": {
+    "answer": "100"
+  }
+}

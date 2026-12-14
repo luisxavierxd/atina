@@ -1,0 +1,42 @@
+{
+  "id": "geo-triangulos-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En el triángulo $ABC$, $\\angle A=40^\\circ$ y $\\angle B=80^\\circ$. La bisectriz del ángulo $C$ corta al lado $AB$ en $D$. ¿Cuánto mide $\\angle ADC$?",
+  "options": [
+    "$30^\\circ$",
+    "$60^\\circ$",
+    "$70^\\circ$",
+    "$110^\\circ$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es la mitad de $\\angle C$, no $\\angle ADC$.",
+    "Es $\\angle C$ completo.",
+    "Es $\\angle BDC$ ($180^\\circ-80^\\circ-30^\\circ$), el suplemento de $\\angle ADC$.",
+    "$\\angle C=60^\\circ$, la bisectriz forma $30^\\circ$ y $\\angle ADC=180^\\circ-40^\\circ-30^\\circ=110^\\circ$."
+  ],
+  "solution": "$\\angle C=180^\\circ-40^\\circ-80^\\circ=60^\\circ$; la bisectriz forma $\\angle ACD=30^\\circ$.\n\nEn el triángulo $ADC$: $\\angle ADC=180^\\circ-40^\\circ-30^\\circ=110^\\circ$.",
+  "hint": "Halla $\\angle C$, divídelo a la mitad y completa el triángulo $ADC$.",
+  "check": {
+    "answer": "110",
+    "options": [
+      "30",
+      "60",
+      "70",
+      "110"
+    ]
+  }
+}

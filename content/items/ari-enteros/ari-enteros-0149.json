@@ -1,0 +1,25 @@
+{
+  "id": "ari-enteros-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el menor número de tres cifras que es múltiplo de $8$, de $12$ y de $18$? Escribe el valor.",
+  "answer": "144",
+  "accept": [],
+  "solution": "1. mcm$(8,12,18)=2^3\\cdot3^2=72$.\n2. El menor múltiplo de tres cifras es $72\\cdot2=144$.",
+  "hint": "Primero encuentra el mcm de los tres números.",
+  "check": {
+    "answer": "144"
+  }
+}

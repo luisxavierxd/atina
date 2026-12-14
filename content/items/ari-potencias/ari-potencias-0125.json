@@ -1,0 +1,42 @@
+{
+  "id": "ari-potencias-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-potencias",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "El virus de una muestra mide $1.2\\times10^{-7}$ m de largo. ¿Cuántos virus colocados en fila cubren $6\\times10^{-4}$ m?",
+  "options": [
+    "$5 \\times 10^{-11}$",
+    "$5 \\times 10^{-3}$",
+    "$5 \\times 10^{3}$",
+    "$5 \\times 10^{11}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta: suma los exponentes en lugar de restarlos.",
+    "Incorrecta: resta los exponentes al revés: $-7-(-4)$.",
+    "Correcta: $\\frac{6}{1.2}=5$ y $10^{-4-(-7)}=10^3$.",
+    "Incorrecta: calcula $4+7=11$ con signo positivo."
+  ],
+  "solution": "1. Número de virus: $\\frac{6\\times10^{-4}}{1.2\\times10^{-7}}$.\n2. $6\\div1.2=5$ y $10^{-4}\\div10^{-7}=10^{3}$.\n3. Resultado: $5\\times10^3=5000$ virus.",
+  "hint": "Divide coeficientes y resta exponentes de 10.",
+  "check": {
+    "answer": "5000",
+    "options": [
+      "Rational(5,10^11)",
+      "Rational(5,1000)",
+      "5000",
+      "5*10^11"
+    ]
+  }
+}

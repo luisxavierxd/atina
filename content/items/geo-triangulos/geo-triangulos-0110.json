@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Una escalera de $25\\text{ m}$ para bomberos se apoya en un muro con su pie a $7\\text{ m}$ de la pared. Si el pie se aleja $8\\text{ m}$ más de la pared (la escalera sigue apoyada), ¿a qué altura queda ahora su extremo superior?",
   "options": [

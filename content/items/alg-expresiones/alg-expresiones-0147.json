@@ -1,0 +1,25 @@
+{
+  "id": "alg-expresiones-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $x + y = 12$ y $x - y = \\frac{5}{2}$, ¿cuál es el valor de $x^2 - y^2$?",
+  "answer": "30",
+  "accept": [],
+  "solution": "$x^2 - y^2 = (x+y)(x-y) = 12 \\cdot \\frac{5}{2} = 30$.",
+  "hint": "Factoriza $x^2 - y^2$.",
+  "check": {
+    "answer": "30"
+  }
+}

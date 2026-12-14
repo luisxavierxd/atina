@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0099",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lit-recursos",
+      "w": 1
+    }
+  ],
+  "b": 0.26,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0099",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "En el primer párrafo, la lluvia se describe como si {{llamara}} con timidez al techo. Este recurso se llama",
+      "options": [
+        "ironía, porque dice lo contrario de lo que piensa.",
+        "onomatopeya, porque imita directamente un sonido.",
+        "hipérbole, porque exagera la fuerza de la lluvia.",
+        "personificación, porque atribuye a la lluvia acciones humanas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "No hay contraste entre lo dicho y lo pensado.",
+        "Aunque hay sonido, el recurso es una imagen humana.",
+        "No se exagera; se describe un tamborileo suave.",
+        "Correcto: «dedos que no se atreven a llamar» es una personificación."
+      ],
+      "solution": "Los dedos que no se atreven a llamar otorgan rasgos humanos a la lluvia.",
+      "hint": "Fíjate en qué tipo de acciones se atribuyen a la lluvia."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En el segundo párrafo, ¿qué significa {{alero}}?",
+      "options": [
+        "El hueco de una escalera.",
+        "Una parte del techo que sobresale de la pared.",
+        "Un tipo de árbol.",
+        "Un cuarto pequeño de herramientas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No tiene relación con la lluvia.",
+        "Correcto: se usa para resguardarse de la lluvia.",
+        "Ningún árbol se menciona en esa oración.",
+        "No se trata de un cuarto."
+      ],
+      "solution": "El perro busca resguardo de la lluvia bajo el alero.",
+      "hint": "Piensa qué ofrece protección bajo un techo."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "Por cómo el texto presenta a la madre bajo la lluvia, ¿qué se puede inferir sobre ella?",
+      "options": [
+        "Que se había quedado sin ropa limpia.",
+        "Que esa lluvia significaba un momento de alivio o de emoción que ella vivía en silencio.",
+        "Que quería regañar a la narradora.",
+        "Que no sabía que estaba lloviendo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay indicios de ropa o problemas domésticos.",
+        "Correcto: abre los brazos y cierra los ojos; su gesto expresa sentimiento íntimo.",
+        "No hay regaño.",
+        "Sale al patio y extiende los brazos, así que lo sabe."
+      ],
+      "solution": "Sus gestos (brazos extendidos, ojos cerrados) y su silencio indican emoción.",
+      "hint": "Describe qué hace y qué no dice."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 21–22: «Yo la miré desde la ventana con la certeza, que solo los niños tienen»",
+        "Línea 17: «Era marzo y nadie la esperaba»",
+        "Líneas 5–6: «el tinaco escucha con la paciencia de los viejos»",
+        "Líneas 18–19: «extendió los brazos y se quedó así un minuto, con los ojos cerrados y el delantal de flores empapándose»"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Describe la perspectiva de la niña.",
+        "Ubica la escena, pero no muestra la emoción de la madre.",
+        "Pertenece a la azotea de la tía.",
+        "Correcto: describe sus gestos, que revelan su emoción."
+      ],
+      "solution": "La evidencia debe mostrar la conducta de la madre.",
+      "hint": "Busca la descripción de sus gestos.",
+      "evidenceFor": "q3"
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.6,
+      "stem": "¿Qué función cumple el cuarto párrafo, que empieza con «Ahora entiendo»?",
+      "options": [
+        "Introduce un tema totalmente nuevo.",
+        "Interpreta el recuerdo anterior desde la madurez de quien narra.",
+        "Cierra el poema con una pregunta.",
+        "Describe el paisaje de la colonia."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Retoma el recuerdo del patio.",
+        "Correcto: reflexiona sobre el sentido de aquella lluvia.",
+        "No hay una pregunta en ese párrafo.",
+        "El paisaje se describe en los primeros párrafos."
+      ],
+      "solution": "Tras el recuerdo, la voz adulta le da un significado.",
+      "hint": "Relaciona «Ahora» con el tiempo del recuerdo."
+    }
+  ]
+}

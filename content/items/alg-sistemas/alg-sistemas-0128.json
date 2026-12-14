@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Rafael tiene ahorrados $150$ pesos y guarda $25$ pesos cada semana. Lupita tiene $90$ pesos y guarda $35$ pesos cada semana. ¿Dentro de cuántas semanas tendrán la misma cantidad?",
+  "options": [
+    "$1$ semanas",
+    "$6$ semanas",
+    "$9$ semanas",
+    "$15$ semanas"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Divide $60$ entre $60$, sumando los ahorros semanales en vez de restarlos.",
+    "Es correcta: $150+25w=90+35w$ da $w=6$.",
+    "Resulta de $90\\div 10$, usando el ahorro inicial de Lupita.",
+    "Resulta de $150\\div 10$, usando el ahorro inicial de Rafael."
+  ],
+  "solution": "Después de $w$ semanas, Rafael tiene $150+25w$ y Lupita $90+35w$. Al igualar: $60=10w$, así que $w=6$. Cada uno tendrá $300$ pesos.",
+  "hint": "Escribe lo que tiene cada quien después de $w$ semanas e iguala.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "1",
+      "6",
+      "9",
+      "15"
+    ]
+  }
+}

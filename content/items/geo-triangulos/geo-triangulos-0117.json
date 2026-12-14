@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En un triángulo $ABC$, la altura desde $A$ llega al lado $BC$ en $H$ y mide $6\\text{ cm}$. Si $\\angle B=45^\\circ$ y $\\angle C=30^\\circ$, ¿cuánto mide $BC$?",
   "options": [

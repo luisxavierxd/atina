@@ -1,0 +1,42 @@
+{
+  "id": "ari-proporciones-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": 0.36,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una persona deposita $4000$ pesos en una cuenta que paga $5\\%$ de interés simple anual. ¿Cuántos pesos tendrá en total después de $9$ meses?",
+  "options": [
+    "$150$",
+    "$4075$",
+    "$4150$",
+    "$4200$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Solo se calculó el interés, sin sumar el capital.",
+    "Incorrecta. Se prorrateó mal el tiempo.",
+    "Correcta. Interés: $150$; total: $4150$.",
+    "Incorrecta. Se calculó el interés de un año completo."
+  ],
+  "solution": "Interés anual: $4000\\times \\frac{5}{100}=200$.\n\nPara $9$ meses: $200\\times \\frac{9}{12}=150$.\n\nTotal: $4000+150=4150$ pesos.",
+  "hint": "Calcula el interés de un año y ajústalo a los meses; luego suma el capital.",
+  "check": {
+    "answer": "4150",
+    "options": [
+      "150",
+      "4075",
+      "4150",
+      "4200"
+    ]
+  }
+}

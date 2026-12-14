@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": -1.06,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En un tianguis, Mario paga $29.59$ pesos por frutas y $7.22$ pesos por verduras. ¿Cuánto pagó en total, en pesos?",
+  "options": [
+    "$3.681$",
+    "$22.37$",
+    "$36.71$",
+    "$36.81$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Se sumaron como enteros sin ubicar el punto decimal.",
+    "Incorrecta. Se restó en lugar de sumar.",
+    "Incorrecta. Se cometió un error de acarreo.",
+    "Correcta. $29.59+7.22=36.81$."
+  ],
+  "solution": "Se alinean los puntos decimales y se suma: $29.59+7.22=36.81$ pesos.",
+  "hint": "Alinea los puntos decimales antes de operar.",
+  "check": {
+    "answer": "Rational(3681,100)",
+    "options": [
+      "Rational(3681,1000)",
+      "Rational(2237,100)",
+      "Rational(3671,100)",
+      "Rational(3681,100)"
+    ]
+  }
+}

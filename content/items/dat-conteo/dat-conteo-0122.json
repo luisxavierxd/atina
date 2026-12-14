@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Se lanzan dos dados de colores distintos (uno rojo y uno azul). ¿En cuántos de los $36$ resultados la suma es un número par?",
+  "options": [
+    "12",
+    "18",
+    "21",
+    "36"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Cuenta sólo $12$ combinaciones, olvidando casos.",
+    "Correcto: $18$ (ambos pares, $9$, o ambos impares, $9$).",
+    "Cuenta pares no ordenados.",
+    "Cuenta todos los resultados."
+  ],
+  "solution": "La suma es par si ambos son pares ($3\\cdot3=9$) o ambos impares ($3\\cdot3=9$): $18$.",
+  "hint": "Una suma es par cuando los dos sumandos tienen la misma paridad.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "12",
+      "18",
+      "21",
+      "36"
+    ]
+  }
+}

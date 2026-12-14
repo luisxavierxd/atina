@@ -1,0 +1,151 @@
+{
+  "id": "lectura-0132",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.06,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "passageId": "lectura-0132",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "El municipio perdió población en los últimos veinte años.",
+        "Los jóvenes de San Gabriel del Monte no quieren estudiar.",
+        "El municipio crece, pero envejece, y conviene prepararse para sus consecuencias.",
+        "Las personas mayores son una carga para el comercio local."
+      ],
+      "answer": 2,
+      "explanations": [
+        "El cuadro muestra que ganó habitantes.",
+        "El texto dice que se van a estudiar a otras ciudades.",
+        "Correcta: resume los datos, las causas y la propuesta.",
+        "El texto afirma lo contrario en el último párrafo."
+      ],
+      "solution": "El texto describe el cambio, sus causas y consecuencias, y propone planear.",
+      "hint": "Busca la idea que abarca cuadro, causas y propuesta."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "Según el cuadro, ¿cuántos puntos porcentuales aumentó la proporción de personas de 65 años o más entre 2005 y 2025?",
+      "options": [
+        "15",
+        "23",
+        "10",
+        "7"
+      ],
+      "answer": 3,
+      "explanations": [
+        "15 % es el valor de 2025, no el aumento.",
+        "23 000 son los habitantes de 2025, no un aumento.",
+        "10 % es el valor de 2015.",
+        "Correcta: 15 − 8 = 7."
+      ],
+      "solution": "La proporción pasó de 8 % a 15 %, es decir, 7 puntos.",
+      "hint": "Resta el valor de 2005 al de 2025."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "nolit-datos",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál de las siguientes afirmaciones respalda el cuadro?",
+      "options": [
+        "Entre 2005 y 2015, el número de menores de 15 años casi no cambió, aunque su porcentaje bajó.",
+        "El número de menores de 15 años aumentó entre 2015 y 2025.",
+        "La población de 15 a 64 años disminuyó en número entre 2005 y 2025.",
+        "La población de 65 años o más era 10 % en 2025."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: 31 % de 18 000 y 26 % de 21 500 dan cerca de 5 600 en ambos casos.",
+        "Pasó de unos 5 590 a unos 4 830.",
+        "Pasó de unos 10 980 a unos 14 720: aumentó.",
+        "En 2025 fue 15 %."
+      ],
+      "solution": "Al calcular 31 % de 18 000 y 26 % de 21 500 se obtienen cantidades casi iguales.",
+      "hint": "Convierte cada porcentaje en personas con la fila de habitantes."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué se infiere sobre el efecto de la migración de jóvenes en el municipio?",
+      "options": [
+        "Elimina la necesidad de servicios de salud.",
+        "Aumenta el número de niños en las primarias.",
+        "Reduce el peso de los adultos jóvenes y contribuye a que el municipio envejezca.",
+        "Es la única causa del envejecimiento."
+      ],
+      "answer": 2,
+      "explanations": [
+        "La clínica tiene lista de espera.",
+        "Las primarias están cerrando grupos.",
+        "Correcta: el texto lo vincula al peso de los mayores.",
+        "El texto menciona dos causas."
+      ],
+      "solution": "Los jóvenes que se van reducen el peso del grupo de adultos jóvenes.",
+      "hint": "Piensa en qué ocurre con la proporción cuando se van los jóvenes."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 20–21: «el promedio por mujer bajó de manera sostenida»",
+        "Líneas 21–24: «muchos jóvenes de entre 18 y 25 años se van a estudiar o a trabajar a otras ciudades y no regresan, lo que reduce el peso de los adultos jóvenes y aumenta el de los mayores»",
+        "Líneas 25–26: «Dos primarias del municipio fusionaron grupos por falta de alumnos»",
+        "Líneas 29–30: «en 2035 una de cada cinco personas tendrá 65 años o más»"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de la natalidad, otra causa.",
+        "Correcta: describe el efecto de la migración.",
+        "Es una consecuencia, no explica la migración.",
+        "Es una proyección."
+      ],
+      "solution": "La oración sobre los jóvenes que se van explica el efecto.",
+      "hint": "Busca la causa que menciona a los jóvenes que se van.",
+      "evidenceFor": "q4"
+    }
+  ]
+}

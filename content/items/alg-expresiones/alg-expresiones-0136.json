@@ -1,0 +1,42 @@
+{
+  "id": "alg-expresiones-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-expresiones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Si $x + y = 7$ y $xy = 10$, ¿cuál es el valor de $x^2 + y^2$?",
+  "options": [
+    "$19$",
+    "$29$",
+    "$39$",
+    "$49$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restó $2 \\cdot 10$ dos veces ($49 - 30$).",
+    "Correcta: $(x+y)^2 - 2xy = 49 - 20$.",
+    "Restó sólo $10$ en lugar de $2xy = 20$.",
+    "Elevó $x + y$ al cuadrado y se detuvo."
+  ],
+  "solution": "$x^2 + y^2 = (x+y)^2 - 2xy = 49 - 20 = 29$.",
+  "hint": "Parte de $(x+y)^2 = x^2 + 2xy + y^2$.",
+  "check": {
+    "answer": "29",
+    "options": [
+      "19",
+      "29",
+      "39",
+      "49"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-sistemas-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Las rectas $2x+3y=19$ y $4x-y=3$ se cortan en un punto. ¿Cuál es su coordenada $y$?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$5$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la coordenada $x$ del punto de corte.",
+    "Es el término independiente de la segunda recta.",
+    "Es correcta: $y=4x-3$ y $2x+12x-9=19$ dan $x=2$, $y=5$.",
+    "Es la suma de las coordenadas."
+  ],
+  "solution": "De la segunda, $y=4x-3$. En la primera: $2x+3(4x-3)=19$, es decir, $14x=28$ y $x=2$. Entonces $y=4(2)-3=5$.",
+  "hint": "Despeja $y$ en la segunda ecuación y sustituye.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "7"
+    ]
+  }
+}

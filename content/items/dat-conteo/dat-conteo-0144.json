@@ -1,0 +1,27 @@
+{
+  "id": "dat-conteo-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una rifa de feria cada boleto consiste en elegir $3$ números distintos del $1$ al $6$ (sin importar el orden) y gana el boleto que coincide con el sorteo. ¿Cuál es la probabilidad de ganar con un solo boleto? Escribe la fracción.",
+  "answer": "1/20",
+  "accept": [
+    "0.05"
+  ],
+  "solution": "Hay $\\binom{6}{3}=20$ boletos posibles y uno gana: $1/20$.",
+  "hint": "Cuenta primero cuántos boletos distintos existen.",
+  "check": {
+    "answer": "Rational(1,20)"
+  }
+}

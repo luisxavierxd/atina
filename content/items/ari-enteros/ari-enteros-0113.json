@@ -1,0 +1,42 @@
+{
+  "id": "ari-enteros-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-enteros",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es el máximo común divisor de $24$ y $36$?",
+  "options": [
+    "$6$",
+    "$12$",
+    "$24$",
+    "$72$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta: es un divisor común, pero no el mayor.",
+    "Correcta: $24=2^3\\cdot 3$ y $36=2^2\\cdot 3^2$; el mcd es $2^2\\cdot 3=12$.",
+    "Incorrecta: toma el menor de los números, que no divide a $36$.",
+    "Incorrecta: calcula el mínimo común múltiplo en lugar del máximo común divisor."
+  ],
+  "solution": "1. Factorizamos: $24=2^3\\cdot3$, $36=2^2\\cdot3^2$.\n2. Tomamos los factores comunes con el menor exponente: $2^2\\cdot 3=12$.",
+  "hint": "Factoriza ambos números y toma sólo lo que tienen en común.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "6",
+      "12",
+      "24",
+      "72"
+    ]
+  }
+}

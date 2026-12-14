@@ -1,0 +1,25 @@
+{
+  "id": "ari-proporciones-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-proporciones",
+      "w": 1
+    }
+  ],
+  "b": -2.37,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una máquina empacadora llena 9 cajas de galletas en $405$ minutos. Con el mismo ritmo, ¿cuántos minutos tarda en llenar 20 cajas?",
+  "answer": "900",
+  "accept": [],
+  "solution": "Valor unitario: $405\\div 9=45$.\n\nPara 20: $45\\times 20=900$.",
+  "hint": "Calcula primero cuánto corresponde a una unidad.",
+  "check": {
+    "answer": "900"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "alg-sistemas-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-sistemas",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "En una papelería de Querétaro, $5$ lápices y $3$ plumas cuestan $41$ pesos, y $3$ lápices con $5$ plumas cuestan $39$ pesos. ¿Cuántos pesos cuesta una pluma? (Escribe el resultado como decimal o fracción.)",
+  "answer": "9/2",
+  "accept": [
+    "4.5"
+  ],
+  "solution": "Sean $l$ el lápiz y $p$ la pluma: $5l+3p=41$ y $3l+5p=39$. Multiplica por $5$ y por $3$: $25l+15p=205$ y $9l+15p=117$. Al restar, $16l=88$ y $l=\\frac{11}{2}$. Entonces $3p=41-\\frac{55}{2}=\\frac{27}{2}$ y $p=\\frac{9}{2}=4.5$.",
+  "hint": "Elimina $l$ multiplicando las ecuaciones por $3$ y por $5$.",
+  "check": {
+    "answer": "Rational(9,2)"
+  }
+}

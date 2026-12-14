@@ -1,0 +1,42 @@
+{
+  "id": "alg-cuadraticas-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una de las soluciones de $x^2-9x+14=0$ es $2$. ¿Cuál es la otra?",
+  "options": [
+    "$-7$",
+    "$7$",
+    "$9$",
+    "$14$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Cambia el signo de la solución.",
+    "Es correcta: las soluciones suman $9$, así que la otra es $9-2=7$.",
+    "Es la suma de las soluciones.",
+    "Es el producto de las soluciones."
+  ],
+  "solution": "La suma de las soluciones es $9$, así que la otra es $9-2=7$. Comprobación: $(x-2)(x-7)=x^2-9x+14$.",
+  "hint": "¿Cuánto deben sumar las dos soluciones?",
+  "check": {
+    "answer": "7",
+    "options": [
+      "-7",
+      "7",
+      "9",
+      "14"
+    ]
+  }
+}

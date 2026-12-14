@@ -1,0 +1,28 @@
+{
+  "id": "alg-cuadraticas-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-cuadraticas",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "¿Cuál es la solución positiva de la ecuación $2x^2-x-3=0$? (Escribe el resultado como fracción o decimal.)",
+  "answer": "3/2",
+  "accept": [
+    "1.5",
+    "6/4"
+  ],
+  "solution": "Factoriza: $2x^2-x-3=(2x-3)(x+1)$. Entonces $x=\\frac{3}{2}$ o $x=-1$. La positiva es $\\frac{3}{2}=1.5$.",
+  "hint": "Prueba factorizar como $(2x-\\_)(x+\\_)$.",
+  "check": {
+    "answer": "Rational(3,2)"
+  }
+}

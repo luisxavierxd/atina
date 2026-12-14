@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Una vela de velero tiene forma de triángulo rectángulo con hipotenusa de $10\\text{ m}$ y un cateto de $6\\text{ m}$. ¿Cuál es su área en $\\text{m}^2$?",
+  "answer": "24",
+  "accept": [],
+  "solution": "Otro cateto: $\\sqrt{100-36}=8$.\n\nÁrea $=\\tfrac12(6)(8)=24\\text{ m}^2$.",
+  "hint": "Halla el otro cateto con Pitágoras.",
+  "check": {
+    "answer": "24"
+  }
+}

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Desde un punto en el suelo a $8\\text{ m}$ de la base de un poste, el ángulo de elevación a su punta es de $60^\\circ$. ¿Cuál es la altura del poste?",
   "options": [

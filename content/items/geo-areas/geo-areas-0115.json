@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "Una cisterna con forma de prisma rectangular mide $4\\text{ m}$ de largo, $3\\text{ m}$ de ancho y $2\\text{ m}$ de profundidad. Si está llena hasta $\\frac34$ de su capacidad, ¿cuántos litros de agua contiene? (1 m$^3=1000$ L)",
   "options": [

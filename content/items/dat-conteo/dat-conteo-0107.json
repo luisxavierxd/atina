@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "De $4$ vecinos se eligen $2$ para ir juntos a la junta del condominio (no importa el orden). ¿Cuántas parejas distintas pueden formarse?",
+  "options": [
+    "6",
+    "8",
+    "12",
+    "16"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $\\binom{4}{2}=\\frac{4\\cdot3}{2}=6$.",
+    "Multiplica $4\\times 2$, sin relación con el conteo de parejas.",
+    "Cuenta parejas ordenadas ($4\\cdot3$) y no divide entre $2$.",
+    "Calcula $4^2$, permitiendo repetir a la misma persona."
+  ],
+  "solution": "Parejas ordenadas: $4\\cdot3=12$. Cada pareja se cuenta dos veces, así que $12/2=6$.",
+  "hint": "¿Es lo mismo la pareja A–B que la B–A?",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ]
+  }
+}

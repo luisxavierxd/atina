@@ -1,0 +1,42 @@
+{
+  "id": "dat-conteo-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-conteo",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "De Puebla a Tlaxcala hay $3$ caminos distintos y de Tlaxcala a Apizaco hay $4$. Julia va de Puebla a Apizaco pasando por Tlaxcala y regresa por Tlaxcala, pudiendo repetir caminos. ¿Cuántos recorridos de ida y vuelta distintos hay?",
+  "options": [
+    "12",
+    "49",
+    "132",
+    "144"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Cuenta sólo la ida.",
+    "Calcula $(3+4)^2$, sumando en lugar de multiplicar.",
+    "Exige que el regreso sea distinto de la ida ($12\\cdot11$).",
+    "Correcto: $(3\\cdot4)^2=144$."
+  ],
+  "solution": "Una dirección: $3\\cdot4=12$. Ida y vuelta (con repetición permitida): $12\\cdot12=144$.",
+  "hint": "Cada dirección es un conteo independiente.",
+  "check": {
+    "answer": "144",
+    "options": [
+      "12",
+      "49",
+      "132",
+      "144"
+    ]
+  }
+}

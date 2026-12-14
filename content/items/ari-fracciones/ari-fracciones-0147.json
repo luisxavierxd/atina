@@ -1,0 +1,30 @@
+{
+  "id": "ari-fracciones-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 0.26,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un depósito de agua de lluvia se llena y se usan $\\frac{1}{5}$ de su contenido para regar; después se usan $\\frac{1}{4}$ de lo que quedó. ¿Qué fracción de la capacidad total queda?",
+  "answer": "0.6",
+  "accept": [
+    "3/5",
+    ".6",
+    "6/10",
+    "9/15"
+  ],
+  "solution": "Tras el primer gasto queda $1-\\frac{1}{5}=\\frac{4}{5}$ del total.\n\nDe eso queda $1-\\frac{1}{4}=\\frac{3}{4}$, así que el resto es $\\frac{4}{5}\\times \\frac{3}{4}=\\frac{3}{5}$ del total.",
+  "hint": "La segunda fracción se toma de lo que sobró, no del total.",
+  "check": {
+    "answer": "Rational(3,5)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ari-fracciones-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "ari-fracciones",
+      "w": 1
+    }
+  ],
+  "b": 1.69,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Calcula $0.75+\\frac{3}{4}\\times 0.9$.",
+  "options": [
+    "$0.675$",
+    "$1.35$",
+    "$1.425$",
+    "$2.4$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Se omitió el sumando decimal.",
+    "Incorrecta. Se sumó antes de multiplicar, ignorando la jerarquía de operaciones.",
+    "Correcta. $\\frac{3}{4}\\times 0.9=0.675$ y $0.75+0.675=1.425$.",
+    "Incorrecta. Se sumaron todos los números."
+  ],
+  "solution": "Primero la multiplicación: $\\frac{3}{4}\\times 0.9=0.675$.\n\nLuego la suma: $0.75+0.675=1.425$.",
+  "hint": "Respeta la jerarquía: primero la multiplicación y después la suma.",
+  "check": {
+    "answer": "Rational(57,40)",
+    "options": [
+      "Rational(27,40)",
+      "Rational(27,20)",
+      "Rational(57,40)",
+      "Rational(12,5)"
+    ]
+  }
+}

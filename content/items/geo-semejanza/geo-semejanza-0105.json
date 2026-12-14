@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "claude-sonnet-5-5",
-    "batch": "2026-12-14-xqe5-cc"
+    "batch": "2026-12-14-xqe5-cc",
+    "reviewer": "gemini-4-hydrogen-medium"
   },
   "stem": "En un mapa con escala $1:50000$, dos ciudades están a $4\\text{ cm}$. ¿Cuál es la distancia real?",
   "options": [

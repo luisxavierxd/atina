@@ -1,0 +1,25 @@
+{
+  "id": "geo-triangulos-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-triangulos",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-vyre-cc"
+  },
+  "stem": "Un tirante metálico de $17\\text{ m}$ de longitud sujeta una antena desde un punto del suelo situado a $8\\text{ m}$ de la base de la antena, que es vertical. ¿A qué altura, en metros, está sujeto el tirante?",
+  "answer": "15",
+  "accept": [],
+  "solution": "$\\sqrt{17^2-8^2}=\\sqrt{225}=15$ m.",
+  "hint": "El tirante es la hipotenusa.",
+  "check": {
+    "answer": "15"
+  }
+}
