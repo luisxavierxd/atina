@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una imprenta en Monterrey cobra un costo fijo por preparación de placas más una tarifa constante por cada cartel impreso, de modo que el costo total $C(n)$, en pesos, es una función lineal del número de carteles $n$. Si imprimir $50$ carteles cuesta $470$ pesos e imprimir $120$ carteles cuesta $890$ pesos, ¿cuánto cuesta, en pesos, imprimir $90$ carteles?",
   "options": [

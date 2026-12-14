@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Sobre la base circular de una vitrina se coloca un tapete rectangular cuyos cuatro vértices tocan exactamente el borde de la circunferencia. Si el tapete mide $8\\text{ dm}$ de largo y $6\\text{ dm}$ de ancho, ¿cuál es el área de la superficie circular que queda descubierta, en $\\text{dm}^2$?",
   "options": [

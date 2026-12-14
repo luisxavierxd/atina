@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un empaque de cartón para barras de amaranto tiene forma de prisma triangular recto. Cada base es un triángulo de $6\\text{ cm}$ de base y $4\\text{ cm}$ de altura, y el empaque mide $11\\text{ cm}$ de largo. ¿Cuál es el volumen del empaque, en $\\text{cm}^3$?",
   "options": [

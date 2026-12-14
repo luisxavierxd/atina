@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una cartulina rectangular $ABCD$ mide $12\\text{ cm}$ de ancho ($AB = CD = 12\\text{ cm}$) y $16\\text{ cm}$ de largo ($BC = AD = 16\\text{ cm}$). Se dobla la cartulina en línea recta de modo que el vértice $C$ coincida exactamente con el vértice opuesto $A$, formando un doblez que corta al lado $AD$ en el punto $E$ y al lado $BC$ en el punto $F$. ¿Cuánto mide el segmento $AE$?",
   "options": [

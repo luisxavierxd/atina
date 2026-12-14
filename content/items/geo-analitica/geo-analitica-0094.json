@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano, una recta pasa por los puntos $P(2, -1)$ y $Q(6, 7)$. ¿Cuál expresión representa a $y$ en términos de $x$ para esta recta?",
   "options": [

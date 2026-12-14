@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un torneo escolar de ajedrez en Zacatecas participaron $30$ estudiantes. La siguiente tabla muestra cuántos partidos ganó cada participante:\n\n| Partidos ganados | Número de estudiantes |\n| :---: | :---: |\n| $0$ | $2$ |\n| $1$ | $8$ |\n| $2$ | $4$ |\n| $3$ | $6$ |\n| $4$ | $5$ |\n| $5$ | $5$ |\n\n¿Cuál es la mediana del número de partidos ganados por los $30$ estudiantes?",
   "options": [

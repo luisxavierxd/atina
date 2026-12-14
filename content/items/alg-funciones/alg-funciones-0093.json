@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "La gráfica de la función cuadrática $f(x) = 2x^2 - 12x + 5$ es una parábola. ¿Cuál es la coordenada $x$ de su vértice?",
   "options": [

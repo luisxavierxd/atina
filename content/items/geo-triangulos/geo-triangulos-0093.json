@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una ménsula metálica para sostener una repisa tiene forma de triángulo rectángulo cuyos ángulos agudos miden $30^\\circ$ y $60^\\circ$. Si el cateto opuesto al ángulo de $30^\\circ$ mide $6\\text{ cm}$, ¿cuánto mide la hipotenusa de la ménsula?",
   "options": [

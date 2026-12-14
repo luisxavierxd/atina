@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Si $a$, $b$ y $c$ son números reales distintos de cero tales que $a + b + c = 7$ y $\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} = \\frac{5}{abc}$, ¿cuál es el valor de $a^2 + b^2 + c^2$?",
   "options": [

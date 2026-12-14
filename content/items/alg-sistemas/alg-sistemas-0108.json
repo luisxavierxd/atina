@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un museo de historia, el boleto de entrada general cuesta $90$ pesos y el boleto con credencial de estudiante cuesta $50$ pesos. Un grupo de $16$ visitantes pagó en total $1\\,080$ pesos por sus entradas. ¿Cuántos boletos con credencial de estudiante compró el grupo?",
   "options": [

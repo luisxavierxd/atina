@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un termo de acero tenía un precio regular de $150$ pesos y se vendió en promoción a $120$ pesos. ¿Qué porcentaje de descuento se aplicó?",
   "options": [

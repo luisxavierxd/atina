@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una papelería en Saltillo vende plumas en paquetes de $8$ piezas y cuadernos en paquetes de $6$ piezas. Un maestro quiere comprar la menor cantidad posible de paquetes para obtener exactamente el mismo número de plumas que de cuadernos y armar al menos $40$ juegos de una pluma con un cuaderno. ¿Cuántos paquetes de cuadernos debe comprar?",
   "options": [

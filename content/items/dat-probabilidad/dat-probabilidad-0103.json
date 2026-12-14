@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una caja de un taller mecánico en León hay $30$ llaves españolas y cierta cantidad de desarmadores. Si al sacar una herramienta al azar la probabilidad de obtener un desarmador es $\\frac{2}{5}$, ¿cuántos desarmadores hay en la caja?",
   "options": [

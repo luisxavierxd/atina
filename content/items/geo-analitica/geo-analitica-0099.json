@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano, un triángulo tiene vértices en $A(-2, 1)$, $B(6, 5)$ y $C(1, 10)$. ¿Cuál es la longitud de la altura trazada desde el vértice $C$ hacia el lado $AB$?",
   "options": [

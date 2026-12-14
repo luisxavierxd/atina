@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un parque de Monterrey se lanza una pelota verticalmente hacia arriba desde una plataforma. Su altura $h$, en metros, a los $t$ segundos del lanzamiento se modela con la expresión $h(t) = -5t^2 + 25t + 10$. ¿A los cuántos segundos después del lanzamiento la pelota pasa por una altura de $30\\text{ m}$ por segunda vez?",
   "options": [

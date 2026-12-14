@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una clínica dental en Aguascalientes se registró el tiempo de espera, en minutos, de $8$ pacientes durante la mañana: $22, 18, 4, 12, 20, 24, 21, 15$. ¿Cuál es la mediana del tiempo de espera, en minutos?",
   "options": [

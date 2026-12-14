@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un festival de cine en Guadalajara se exhibirán $8$ cortometrajes distintos. Si Valeria solo tiene tiempo para ver exactamente $3$ de ellos y no le importa el orden en que los vea, ¿cuántas selecciones diferentes puede hacer?",
   "options": [

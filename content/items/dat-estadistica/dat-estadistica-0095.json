@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una fábrica de calzado en León se inspeccionó un lote de cajas y se anotó cuántos pares defectuosos contenía cada una:\n\n| Pares defectuosos por caja | Número de cajas |\n| :---: | :---: |\n| $0$ | $4$ |\n| $1$ | $6$ |\n| $2$ | $5$ |\n| $3$ | $4$ |\n| $4$ | $1$ |\n\n¿Cuál es la media de pares defectuosos por caja en este lote?",
   "options": [

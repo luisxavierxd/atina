@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un entrenador de basquetbol en Chihuahua anotó los puntos que encestó una jugadora en $7$ partidos: $8, 19, 6, 15, 11, 9, 16$. ¿Cuál es la mediana de los puntos encestados?",
   "options": [

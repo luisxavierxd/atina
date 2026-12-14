@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano de un parque ecológico en Chiapas, donde cada unidad equivale a $1\\text{ km}$, un sendero recto une la entrada en $E(-5, 3)$ con un mirador en $M(3, 9)$. Si se instala una caseta de descanso exactamente a la mitad del sendero, ¿a qué distancia, en kilómetros, queda la caseta del campamento ubicado en $C(4, -6)$?",
   "options": [

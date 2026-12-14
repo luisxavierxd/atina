@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Para todo $t \\neq 2$ y $t \\neq -2$, ¿a qué expresión equivale $\\frac{3}{t - 2} - \\frac{t + 10}{t^2 - 4}$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una jornada de reforestación se plantaron pinos, encinos y oyameles en la razón $4:3:2$, respectivamente. Si se plantaron $18$ pinos más que oyameles, ¿cuántos árboles se plantaron en total?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una fracción irreducible $\\frac{p}{q}$, con $p$ y $q$ enteros positivos, cumple dos condiciones: al sumar $1$ al numerador se obtiene una fracción equivalente a $0.8\\overline{3}$, y al sumar $3$ al denominador se obtiene una fracción equivalente a $0.\\overline{7}$. ¿Cuál es el valor de $p + q$?",
   "options": [

@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Para decorar un patio en Oaxaca, se colgarán en línea recta $7$ banderines de papel picado del mismo tamaño: $3$ verdes, $2$ blancos y $2$ rojos. Si los banderines del mismo color son indistinguibles entre sí, ¿cuántas secuencias visualmente distintas se pueden formar?",
   "options": [

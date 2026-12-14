@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una clase de música en Querétaro hay dos bolsas con fichas: la primera contiene $3$ fichas blancas y $2$ negras, y la segunda contiene $1$ ficha azul y $3$ verdes. Si un alumno saca al azar una ficha de cada bolsa, ¿cuál es la probabilidad de obtener una ficha blanca y una azul?",
   "options": [

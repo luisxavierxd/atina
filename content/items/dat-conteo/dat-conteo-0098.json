@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una liga municipal de futbol rápido en Aguascalientes participan $10$ equipos. Durante la fase regular, cada equipo juega exactamente un partido contra cada uno de los demás equipos. ¿Cuántos partidos se disputan en total en esa fase?",
   "options": [

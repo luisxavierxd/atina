@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Si $x \\neq 0$ y $y \\neq 0$, ¿cuál expresión es equivalente a $\\frac{(2x^3y^{-2})^3}{4x^5y^{-4}}$?",
   "options": [

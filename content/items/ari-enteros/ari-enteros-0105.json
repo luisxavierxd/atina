@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un montacargas en una mina de Zacatecas se encuentra a $140\\text{ m}$ bajo el nivel del suelo (posición $-140$). Primero sube a razón de $12\\text{ m}$ por minuto durante $5$ minutos y después desciende $25\\text{ m}$. ¿Cuál es la posición final del montacargas respecto al nivel del suelo, expresada en metros?",
   "options": [

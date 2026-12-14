@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En un taller de talavera en Puebla se elabora una placa decorativa cuadrada cuya área es de $324\\text{ cm}^2$. Si se desea colocar un marco metálico alrededor de todo su borde, ¿cuántos centímetros de marco se necesitan?",
   "options": [

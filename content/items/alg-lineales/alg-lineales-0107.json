@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Un taller de serigrafía en Puebla cobra $180$ pesos de costo fijo por preparar la malla y $50$ pesos por cada playera estampada. Si un equipo escolar cuenta con un presupuesto máximo de $770$ pesos, ¿cuál es la mayor cantidad de playeras que puede mandar estampar?",
   "options": [

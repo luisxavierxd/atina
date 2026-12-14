@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una nevería de Morelia se ofrecen $4$ sabores distintos de nieve y $3$ coberturas diferentes. Si un cliente pide un vaso con $1$ sabor de nieve y $1$ cobertura, ¿cuántas combinaciones distintas puede formar?",
   "options": [

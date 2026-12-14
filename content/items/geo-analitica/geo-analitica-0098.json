@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En el plano cartesiano de una zona urbana en Puebla, una avenida recta sigue la ecuación $y = 2x - 4$. Se planea instalar una parada de transporte sobre la avenida de modo que quede a la misma distancia de dos escuelas ubicadas en $A(-2, 1)$ y $B(4, 5)$. ¿Cuál es la coordenada $x$ del punto donde debe ubicarse la parada?",
   "options": [

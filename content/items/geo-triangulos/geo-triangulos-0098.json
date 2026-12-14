@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Una escalera de bomberos de $25\\text{ m}$ está apoyada contra la fachada vertical de un edificio sobre un piso horizontal, con su extremo superior a $24\\text{ m}$ de altura. Después se aleja la base de la escalera $8\\text{ m}$ más de la pared, manteniendo su longitud de $25\\text{ m}$ y su extremo superior apoyado en la fachada. ¿Cuántos metros descendió el extremo superior de la escalera?",
   "options": [

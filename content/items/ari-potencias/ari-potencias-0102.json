@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Si $k \\neq 0$, ¿a qué expresión equivale $\\frac{k^8 \\cdot k^2}{k^4}$?",
   "options": [

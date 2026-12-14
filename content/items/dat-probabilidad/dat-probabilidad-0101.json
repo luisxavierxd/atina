@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Se lanzan al mismo tiempo dos dados comunes de seis caras. ¿Cuál es la probabilidad de que la suma de los números obtenidos sea menor que $5$?",
   "options": [

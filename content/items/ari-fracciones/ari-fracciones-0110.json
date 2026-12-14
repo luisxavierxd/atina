@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Dos garrafones, $A$ y $B$, contienen agua. Al inicio, el garrafón $A$ tiene $\\frac{3}{5}$ de la cantidad de agua que tiene el garrafón $B$. Primero se traspasa $\\frac{1}{4}$ del agua del garrafón $B$ al garrafón $A$. Después, se toma $0.2$ del agua que ahora tiene el garrafón $A$ y se vierte en el garrafón $B$. Al final de ambos movimientos, ¿qué fracción de la cantidad total de agua entre los dos garrafones queda en el garrafón $B$?",
   "options": [

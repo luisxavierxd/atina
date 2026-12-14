@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "Cinco productores de una feria agrícola en Irapuato vendieron cada uno una cantidad entera y positiva de cajas de fresas. La media de las cinco cantidades fue de $14$ cajas, la mediana fue de $12$ cajas y la moda única fue de $12$ cajas. ¿Cuál es la mayor cantidad de cajas que pudo haber vendido uno de los productores?",
   "options": [

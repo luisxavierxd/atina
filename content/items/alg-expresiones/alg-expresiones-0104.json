@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "¿Cuál es la factorización completa de la expresión $12x^3y^2 - 18x^2y^3 + 6x^2y^2$?",
   "options": [

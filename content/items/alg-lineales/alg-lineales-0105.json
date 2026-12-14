@@ -12,7 +12,8 @@
   "status": "review",
   "source": {
     "model": "gemini-4-neon-high",
-    "batch": "2026-12-13-q8yq"
+    "batch": "2026-12-13-q8yq",
+    "reviewer": "claude-sonnet-5-5-code"
   },
   "stem": "En una alberca comunitaria de Querétaro, la inscripción cuesta $150$ pesos y cada clase de natación cuesta $75$ pesos. Si Renata pagó en total $675$ pesos por la inscripción y un paquete de clases, ¿cuántas clases de natación pagó?",
   "options": [
