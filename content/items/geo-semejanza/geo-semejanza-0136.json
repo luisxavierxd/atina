@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una persona de ojos a $1.6\\text{ m}$ del suelo se para a $2\\text{ m}$ de un espejo en el piso y ve en él la punta de una torre que está a $30\\text{ m}$ del espejo. ¿Qué altura tiene la torre, en metros?",
+  "options": [
+    "$24$",
+    "$32$",
+    "$37.5$",
+    "$48$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Por semejanza: $\\frac{h}{30}=\\frac{1.6}{2}\\Rightarrow h=24$.",
+    "Incorrecta. Suma $30+2$.",
+    "Incorrecta. Invierte la razón: $30\\cdot\\frac{2}{1.6}$.",
+    "Incorrecta. Multiplica $30\\cdot1.6$."
+  ],
+  "solution": "Los ángulos de incidencia y reflexión son iguales, así que los triángulos son semejantes: $\\frac{h}{30}=\\frac{1.6}{2}\\Rightarrow h=24\\text{ m}$.",
+  "hint": "Traza los dos triángulos rectángulos que forman la persona y la torre con el espejo.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "24",
+      "32",
+      "Rational(75,2)",
+      "48"
+    ]
+  }
+}

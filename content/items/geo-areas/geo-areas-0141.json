@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una pirámide de base cuadrada de $6\\text{ cm}$ de lado tiene caras triangulares cuya altura (apotema) mide $5\\text{ cm}$. ¿Cuál es su volumen, en $\\text{cm}^3$?",
+  "options": [
+    "$48$",
+    "$60$",
+    "$144$",
+    "$180$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. La altura de la pirámide es $\\sqrt{5^2-3^2}=4$; $V=\\frac13\\cdot36\\cdot4=48$.",
+    "Incorrecta. Usa el apotema $5$ como altura: $\\frac13\\cdot36\\cdot5$.",
+    "Incorrecta. Usa altura $4$ pero olvida el $\\frac13$.",
+    "Incorrecta. Usa altura $5$ y olvida el $\\frac13$."
+  ],
+  "solution": "Mitad de la base $=3$; altura $h=\\sqrt{25-9}=4$. $V=\\frac13(36)(4)=48\\text{ cm}^3$.",
+  "hint": "La altura de la pirámide no es la de la cara triangular.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "48",
+      "60",
+      "144",
+      "180"
+    ]
+  }
+}

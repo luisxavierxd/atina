@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un curso de Química en Mérida, el primer parcial vale $30\\%$, el segundo $30\\%$ y el examen final $40\\%$ de la calificación. Ana obtuvo $80$, $70$ y $90$. ¿Cuál es su calificación final del curso?",
+  "options": [
+    "$72$",
+    "$80$",
+    "$81$",
+    "$90$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Usa $30\\%$ para los tres exámenes.",
+    "Es el promedio simple de las tres calificaciones.",
+    "Correcta: $24+21+36=81$.",
+    "Es la calificación del examen final."
+  ],
+  "solution": "$0.30(80)+0.30(70)+0.40(90)=24+21+36=81$.",
+  "hint": "Multiplica cada calificación por su peso y suma.",
+  "check": {
+    "answer": "81",
+    "options": [
+      "72",
+      "80",
+      "81",
+      "90"
+    ]
+  }
+}

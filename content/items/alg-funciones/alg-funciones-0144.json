@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Sea $f(x)=4x-3$. ¿Cuál es el valor de $f(6)$?",
+  "answer": "21",
+  "accept": [],
+  "solution": "$4\\cdot 6-3=21$.",
+  "hint": "Sustituye $x$ por 6.",
+  "check": {
+    "answer": "21"
+  }
+}

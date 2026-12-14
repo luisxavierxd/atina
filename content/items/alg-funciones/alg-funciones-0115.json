@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Las rectas $y=2x+3$ y $y=-x+12$ se cortan en un punto. ¿Cuál es la suma de sus coordenadas?",
+  "options": [
+    "$3$",
+    "$9$",
+    "$12$",
+    "$15$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Sólo da la abscisa.",
+    "Sólo da la ordenada.",
+    "Correcto: el punto es $(3,9)$.",
+    "Suma $3+12$: toma la ordenada al origen de la segunda recta como si fuera $y$."
+  ],
+  "solution": "$2x+3=-x+12\\Rightarrow x=3$, $y=9$. Suma $12$.",
+  "hint": "Iguala las dos expresiones de $y$.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "3",
+      "9",
+      "12",
+      "15"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un triángulo rectángulo de catetos $6\\text{ cm}$ y $8\\text{ cm}$ se traza la altura sobre la hipotenusa. ¿Cuánto mide esa altura, en cm?",
+  "options": [
+    "$3.6$",
+    "$4.8$",
+    "$5$",
+    "$6.4$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Es la proyección del cateto $6$ sobre la hipotenusa.",
+    "Correcta. Por área: $6\\cdot8=10\\cdot h\\Rightarrow h=4.8$.",
+    "Incorrecta. Toma la mediana a la hipotenusa.",
+    "Incorrecta. Es la proyección del cateto $8$ sobre la hipotenusa."
+  ],
+  "solution": "Hipotenusa $=10$. Calculando el área de dos formas: $\\frac{6\\cdot8}{2}=\\frac{10\\cdot h}{2}\\Rightarrow h=\\frac{48}{10}=4.8\\text{ cm}$.",
+  "hint": "Calcula el área del triángulo usando como base cada uno de los lados.",
+  "check": {
+    "answer": "Rational(24,5)",
+    "options": [
+      "Rational(18,5)",
+      "Rational(24,5)",
+      "5",
+      "Rational(32,5)"
+    ]
+  }
+}

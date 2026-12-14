@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un sendero pasa por $(0,-3)$ y tiene pendiente $\\frac23$. ¿Cuál es la abscisa del punto del sendero cuya ordenada es $1$?",
+  "options": [
+    "$-3$",
+    "$\\frac{3}{2}$",
+    "$\\frac{8}{3}$",
+    "$6$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Planteó $1=\\frac23x+3$.",
+    "Olvidó el $-3$ al resolver.",
+    "Usó pendiente $\\frac32$.",
+    "Correcta: $1=\\frac23x-3\\Rightarrow x=6$."
+  ],
+  "solution": "$y=\\frac23x-3$; $1=\\frac23x-3\\Rightarrow \\frac23x=4\\Rightarrow x=6$.",
+  "hint": "Escribe la ecuación con ordenada al origen $-3$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-3",
+      "Rational(3,2)",
+      "Rational(8,3)",
+      "6"
+    ]
+  }
+}

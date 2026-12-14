@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un tinaco con forma de cubo mide $1.2\\text{ m}$ de arista interior. ¿Cuántos litros de agua caben si $1\\text{ m}^3=1000$ litros?",
+  "answer": "1728",
+  "accept": [],
+  "solution": "$V=1.2^3=1.728\\text{ m}^3=1728$ litros.",
+  "hint": "Eleva al cubo y luego convierte.",
+  "check": {
+    "answer": "1728"
+  }
+}

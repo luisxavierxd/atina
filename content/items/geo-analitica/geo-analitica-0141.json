@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El punto $(2,7)$ se refleja sobre la recta $y=x+1$. ¿Cuál es la abscisa de la imagen?",
+  "options": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: imagen $(6,3)$.",
+    "Reflejó sobre $y=x$.",
+    "Reflejó sobre $y=x-1$.",
+    "Sumó $2+7$."
+  ],
+  "solution": "$(x,y)\\to(y-1,x+1)=(6,3)$.",
+  "hint": "La reflexión intercambia coordenadas tras trasladar.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  }
+}

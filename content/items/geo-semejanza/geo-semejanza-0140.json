@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un triángulo rectángulo la hipotenusa mide $25\\text{ cm}$ y la altura sobre ella la divide en dos segmentos; el segmento adyacente al cateto menor mide $9\\text{ cm}$. ¿Cuánto mide el cateto menor, en cm?",
+  "options": [
+    "$9$",
+    "$15$",
+    "$16$",
+    "$20$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Toma el segmento como si fuera el cateto.",
+    "Correcta. Teorema del cateto: $c^2=9\\cdot25=225\\Rightarrow c=15$.",
+    "Incorrecta. Es el otro segmento, $25-9$.",
+    "Incorrecta. Es el cateto mayor: $\\sqrt{16\\cdot25}$."
+  ],
+  "solution": "Cada cateto es media proporcional entre la hipotenusa y su proyección: $c^2=9\\cdot25=225\\Rightarrow c=15\\text{ cm}$.",
+  "hint": "Los triángulos formados por la altura son semejantes al triángulo original.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "9",
+      "15",
+      "16",
+      "20"
+    ]
+  }
+}

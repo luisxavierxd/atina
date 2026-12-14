@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un terreno rectangular de $12$ m por $8$ m tiene en una esquina una zona cuadrada de $4$ m de lado reservada para un huerto. Un aspersor lanza una gota a un punto al azar del terreno. ¿Cuál es la probabilidad de que caiga en el huerto?",
+  "options": [
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{5}{6}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Dividió el área 16 entre 192, duplicando el área del terreno.",
+    "Correcta: $\\frac{16}{96}=\\frac16$.",
+    "Comparó el lado del huerto con el largo (4 de 12) y no las áreas.",
+    "Es la probabilidad de caer fuera del huerto."
+  ],
+  "solution": "Área del huerto: $16$. Área del terreno: $96$.\n\n$P=\\frac{16}{96}=\\frac16$.",
+  "hint": "Compara áreas, no longitudes.",
+  "check": {
+    "answer": "Rational(1,6)",
+    "options": [
+      "Rational(1,12)",
+      "Rational(1,6)",
+      "Rational(1,3)",
+      "Rational(5,6)"
+    ]
+  }
+}

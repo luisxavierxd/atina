@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanzan dos dados comunes y alguien avisa que al menos uno de ellos mostró un $6$. ¿Cuál es la probabilidad de que la suma de ambos sea $10$ o más?",
+  "options": [
+    "$\\frac{5}{36}$",
+    "$\\frac{5}{11}$",
+    "$\\frac{6}{11}$",
+    "$\\frac{5}{6}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "No restringió el espacio muestral a los 11 resultados con algún 6.",
+    "Correcta: de 11 resultados con algún 6, 5 suman 10 o más.",
+    "Contó 6 resultados favorables, incluyendo $(6,3)$ con suma 9.",
+    "Dividió entre los 6 valores posibles del otro dado."
+  ],
+  "solution": "Resultados con al menos un 6: $11$. Con suma $\\ge10$: $(6,4),(4,6),(6,5),(5,6),(6,6)$, o sea $5$.\n\n$P=\\frac5{11}$.",
+  "hint": "Reduce primero el universo a los resultados con algún 6.",
+  "check": {
+    "answer": "Rational(5,11)",
+    "options": [
+      "Rational(5,36)",
+      "Rational(5,11)",
+      "Rational(6,11)",
+      "Rational(5,6)"
+    ]
+  }
+}

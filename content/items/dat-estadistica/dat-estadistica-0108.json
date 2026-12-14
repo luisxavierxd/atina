@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Seis empleados de una papelería en Cuernavaca midieron cuántos minutos tardaron en atender a un cliente, y obtuvieron $12, 18, 15, 20, 22, 16$. ¿Cuál es la mediana?",
+  "options": [
+    "$16$",
+    "$17$",
+    "$\\frac{103}{6}$",
+    "$18$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Toma solo el tercer dato ordenado.",
+    "Correcta: promedio de $16$ y $18$.",
+    "Es la media, no la mediana.",
+    "Toma solo el cuarto dato ordenado."
+  ],
+  "solution": "Ordenados: $12,15,16,18,20,22$. Hay $6$ datos; la mediana es el promedio de los centrales: $\\frac{16+18}{2}=17$.",
+  "hint": "Con una cantidad par de datos hay dos valores centrales.",
+  "check": {
+    "answer": "17",
+    "options": [
+      "16",
+      "17",
+      "Rational(103,6)",
+      "18"
+    ]
+  }
+}

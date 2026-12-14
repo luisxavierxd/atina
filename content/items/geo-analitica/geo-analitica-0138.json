@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una recta pasa por $(4,2)$ y corta los ejes en puntos positivos que están a la misma distancia del origen. ¿En qué valor corta el eje $y$?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$6$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Tomó la ordenada de $(4,2)$.",
+    "Tomó la abscisa.",
+    "Correcta: $x+y=6$.",
+    "Duplicó el valor de $x$."
+  ],
+  "solution": "Pendiente $-1$; $2=-4+b$; $b=6$.",
+  "hint": "Si cortes iguales, la pendiente es $-1$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ]
+  }
+}

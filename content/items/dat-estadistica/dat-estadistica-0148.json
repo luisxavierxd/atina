@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un conjunto de datos de pesos de mochilas en una secundaria de Ciudad Juárez, el peso mayor es el triple del menor y el rango es de $18$ kg. ¿Cuántos kilogramos pesa la mochila más ligera?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Sea $m$ el menor: mayor $=3m$ y rango $=3m-m=2m=18$, así que $m=9$.",
+  "hint": "Expresa el rango con una sola incógnita.",
+  "check": {
+    "answer": "9"
+  }
+}

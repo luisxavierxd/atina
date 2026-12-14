@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una pieza de joyería de plata tiene forma de rombo con diagonales de $16\\text{ mm}$ y $12\\text{ mm}$. ¿Cuál es su perímetro, en mm?",
+  "options": [
+    "$28$",
+    "$40$",
+    "$56$",
+    "$96$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Suma las diagonales.",
+    "Correcta. Las diagonales se cortan en ángulo recto: cada lado es $\\sqrt{8^2+6^2}=10$, y el perímetro $4\\cdot10=40$.",
+    "Incorrecta. Toma $2(16+12)$, perímetro de un rectángulo con esos lados.",
+    "Incorrecta. Es el área del rombo, $\\frac{16\\cdot12}{2}$."
+  ],
+  "solution": "Semidiagonales $8$ y $6$; lado $=\\sqrt{64+36}=10$. Perímetro $=4\\cdot10=40\\text{ mm}$.",
+  "hint": "Las diagonales de un rombo se cortan en ángulo recto en su punto medio.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "28",
+      "40",
+      "56",
+      "96"
+    ]
+  }
+}

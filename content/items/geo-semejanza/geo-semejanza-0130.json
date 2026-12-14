@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una maqueta de un edificio está a escala $1:20$. La fachada en la maqueta tiene un área de $0.5\\text{ m}^2$. ¿Cuál es el área real de la fachada, en $\\text{m}^2$?",
+  "options": [
+    "$0.025$",
+    "$10$",
+    "$200$",
+    "$4000$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Divide entre $20$ en lugar de ampliar.",
+    "Incorrecta. Multiplica por $20$ (razón lineal) sin elevar al cuadrado.",
+    "Correcta. Razón de áreas $20^2=400$; $0.5\\cdot400=200$.",
+    "Incorrecta. Multiplica por $20^3$, razón de volúmenes."
+  ],
+  "solution": "La escala de áreas es $20^2=400$: $0.5\\cdot400=200\\text{ m}^2$.",
+  "hint": "Para áreas, la razón lineal se eleva al cuadrado.",
+  "check": {
+    "answer": "200",
+    "options": [
+      "Rational(1,40)",
+      "10",
+      "200",
+      "4000"
+    ]
+  }
+}

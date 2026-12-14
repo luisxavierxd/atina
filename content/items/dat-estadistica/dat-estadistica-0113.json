@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una noche de invierno en la sierra de Chihuahua, la temperatura mínima fue de $-4\\,^\\circ\\text{C}$ y la máxima del día siguiente de $17\\,^\\circ\\text{C}$. ¿Cuál es el rango de temperaturas?",
+  "options": [
+    "$4$",
+    "$13$",
+    "$17$",
+    "$21$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es el valor absoluto de la mínima.",
+    "Calcula $17-4$, ignorando el signo negativo.",
+    "Es la temperatura máxima, no el rango.",
+    "Correcta: $17-(-4)=21$."
+  ],
+  "solution": "Rango $=17-(-4)=17+4=21\\,^\\circ\\text{C}$.",
+  "hint": "Restar un negativo equivale a sumar.",
+  "check": {
+    "answer": "21",
+    "options": [
+      "4",
+      "13",
+      "17",
+      "21"
+    ]
+  }
+}

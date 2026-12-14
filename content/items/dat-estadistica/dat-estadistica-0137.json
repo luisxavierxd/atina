@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La media de siete números enteros consecutivos es $20$. Si se elimina el mayor de ellos, ¿cuál es la media de los seis números restantes?",
+  "options": [
+    "$19$",
+    "$19.5$",
+    "$20$",
+    "$21$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Supone que al quitar el mayor la media baja exactamente $1$.",
+    "Correcta: $\\frac{140-23}{6}=19.5$.",
+    "Supone que la media no cambia.",
+    "Supone que la media sube al quitar un dato."
+  ],
+  "solution": "Los números son $17,18,\\dots,23$ (suma $140$). Sin el $23$: $\\frac{117}{6}=19.5$.",
+  "hint": "En una lista de consecutivos, la media es el número central.",
+  "check": {
+    "answer": "Rational(39,2)",
+    "options": [
+      "19",
+      "Rational(39,2)",
+      "20",
+      "21"
+    ]
+  }
+}

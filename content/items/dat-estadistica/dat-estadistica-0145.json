@@ -1,0 +1,27 @@
+{
+  "id": "dat-estadistica-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Ocho mensajeros de una empresa de Cancún entregaron esta cantidad de paquetes en un día: $5, 9, 3, 12, 7, 10, 4, 8$. ¿Cuál es la mediana?",
+  "answer": "7.5",
+  "accept": [
+    "15/2"
+  ],
+  "solution": "Ordenados: $3,4,5,7,8,9,10,12$. Los centrales son $7$ y $8$; mediana $=\\frac{7+8}{2}=7.5$.",
+  "hint": "Ordena y promedia los dos datos centrales.",
+  "check": {
+    "answer": "Rational(15,2)"
+  }
+}

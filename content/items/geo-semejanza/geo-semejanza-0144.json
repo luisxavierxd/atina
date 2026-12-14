@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos triángulos son semejantes. En el primero, un lado mide $4\\text{ cm}$ y otro $10\\text{ cm}$. En el segundo, el lado correspondiente al de $4\\text{ cm}$ mide $6\\text{ cm}$. ¿Cuántos cm mide el lado correspondiente al de $10\\text{ cm}$?",
+  "answer": "15",
+  "accept": [],
+  "solution": "Razón $\\frac64=1.5$; $10\\cdot1.5=15$.",
+  "hint": "Calcula la razón de semejanza.",
+  "check": {
+    "answer": "15"
+  }
+}

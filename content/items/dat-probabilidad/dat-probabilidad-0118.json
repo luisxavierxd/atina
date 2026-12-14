@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanza una moneda tres veces. ¿Cuál es la probabilidad de obtener al menos dos soles?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{7}{8}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Contó únicamente 2 de 8 resultados.",
+    "Sólo contó los casos con exactamente dos soles.",
+    "Correcta: SSS y los 3 casos con exactamente dos soles dan 4 de 8.",
+    "Es la probabilidad de obtener al menos un sol."
+  ],
+  "solution": "Casos favorables: SSS, SSA, SAS, ASS: $4$ de $8$.\n\n$P=\\frac12$.",
+  "hint": "Escribe los 8 resultados posibles.",
+  "check": {
+    "answer": "Rational(1,2)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(3,8)",
+      "Rational(1,2)",
+      "Rational(7,8)"
+    ]
+  }
+}

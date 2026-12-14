@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una taquería de Monterrey registró cuántos pedidos recibió cada hora durante siete horas: $3, 5, 5, 7, 8, 8, 9$. El conjunto tiene dos modas. ¿Cuánto suman ambas modas?",
+  "options": [
+    "$5$",
+    "$8$",
+    "$13$",
+    "$45$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Solo considera una de las modas.",
+    "Solo considera una de las modas.",
+    "Correcta: las modas son $5$ y $8$; $5+8=13$.",
+    "Suma todos los datos."
+  ],
+  "solution": "Se repiten $5$ (dos veces) y $8$ (dos veces); ningún otro se repite. Suma: $5+8=13$.",
+  "hint": "Un conjunto puede tener más de una moda.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "5",
+      "8",
+      "13",
+      "45"
+    ]
+  }
+}

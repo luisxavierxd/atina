@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un sistema de riego de Culiacán tiene tres válvulas independientes con probabilidades de falla de $0.1$, $0.2$ y $0.5$. ¿Cuál es la probabilidad de que las tres funcionen?",
+  "options": [
+    "$0.01$",
+    "$0.09$",
+    "$0.36$",
+    "$0.64$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la probabilidad de que las tres fallen.",
+    "Mezcló una probabilidad de falla ($0.2$) con las de funcionamiento.",
+    "Correcta: $0.9\\cdot0.8\\cdot0.5=0.36$.",
+    "Es la probabilidad de que al menos una falle."
+  ],
+  "solution": "Funcionar: $0.9$, $0.8$, $0.5$.\n\n$P=0.9\\cdot0.8\\cdot0.5=0.36$.",
+  "hint": "Convierte cada falla en la probabilidad de funcionar.",
+  "check": {
+    "answer": "Rational(9,25)",
+    "options": [
+      "Rational(1,100)",
+      "Rational(9,100)",
+      "Rational(9,25)",
+      "Rational(16,25)"
+    ]
+  }
+}

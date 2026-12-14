@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El plano de un terreno está a escala $1:2000$, es decir, $1\\text{ cm}$ en el plano son $20\\text{ m}$ reales. Un lote ocupa $12\\text{ cm}^2$ en el plano. ¿Cuántos $\\text{m}^2$ mide el lote real?",
+  "answer": "4800",
+  "accept": [],
+  "solution": "Cada $\\text{cm}^2$ del plano son $20^2=400\\text{ m}^2$. Lote: $12\\cdot400=4800\\text{ m}^2$.",
+  "hint": "Las áreas se escalan con el cuadrado de la razón.",
+  "check": {
+    "answer": "4800"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un rectángulo de $8\\text{ cm}\\times12\\text{ cm}$ es semejante a otro de perímetro $100\\text{ cm}$. ¿Cuál es el área del segundo, en $\\text{cm}^2$?",
+  "options": [
+    "$96$",
+    "$240$",
+    "$600$",
+    "$625$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Es el área del rectángulo original.",
+    "Incorrecta. Multiplica el área $96$ por la razón lineal $2.5$.",
+    "Correcta. Razón $\\frac{100}{40}=2.5$; lados $20$ y $30$; área $600$.",
+    "Incorrecta. Supone un cuadrado de lado $25$."
+  ],
+  "solution": "Perímetro original: $40$. Razón lineal $2.5$, lados $20$ y $30$. Área: $20\\cdot30=600\\text{ cm}^2$.",
+  "hint": "Obtén primero los lados del rectángulo grande.",
+  "check": {
+    "answer": "600",
+    "options": [
+      "96",
+      "240",
+      "600",
+      "625"
+    ]
+  }
+}

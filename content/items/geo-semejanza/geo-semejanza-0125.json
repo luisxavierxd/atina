@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un triángulo de lados $6$, $8$ y $10$ cm es semejante a otro triángulo cuyo perímetro mide $72\\text{ cm}$. ¿Cuánto mide el lado mayor del segundo triángulo, en cm?",
+  "options": [
+    "$18$",
+    "$24$",
+    "$30$",
+    "$62$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Triplica el lado menor, no el mayor.",
+    "Incorrecta. Triplica el lado mediano.",
+    "Correcta. Razón $\\frac{72}{24}=3$; $10\\cdot3=30$.",
+    "Incorrecta. Suma $72-10$ en lugar de multiplicar por la razón."
+  ],
+  "solution": "Perímetro original: $24$. Razón: $\\frac{72}{24}=3$. Lado mayor: $10\\cdot3=30\\text{ cm}$.",
+  "hint": "La razón entre perímetros es la razón de semejanza.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "18",
+      "24",
+      "30",
+      "62"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una pista recta en un plano tiene ecuación $y=2x+1$. ¿Cuál es la ordenada del punto de la pista cuyo valor de $x$ es $4$?",
+  "options": [
+    "$5$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Sumó $4+1$ sin multiplicar por 2.",
+    "Olvidó sumar el término independiente 1.",
+    "Correcta: $2(4)+1=9$.",
+    "Calculó $2(4+1)$ al asociar mal."
+  ],
+  "solution": "Sustituye: $y=2(4)+1=8+1=9$.",
+  "hint": "Sustituye $x=4$ en la ecuación.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "5",
+      "8",
+      "9",
+      "10"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "De una baraja española de $40$ cartas (cuatro palos de $10$ cartas, con $3$ figuras por palo) se saca una carta. ¿Cuál es la probabilidad de que sea de oros o sea una figura?",
+  "options": [
+    "$\\frac{9}{40}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{19}{40}$",
+    "$\\frac{11}{20}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Sólo contó las figuras que no son de oros.",
+    "Restó dos veces las figuras de oros.",
+    "Correcta: $\\frac{10+12-3}{40}$.",
+    "Sumó oros y figuras sin restar las 3 figuras de oros contadas dos veces."
+  ],
+  "solution": "Oros: $10$. Figuras: $12$. Figuras de oros: $3$.\n\n$P=\\frac{10+12-3}{40}=\\frac{19}{40}$.",
+  "hint": "Evita contar dos veces las figuras de oros.",
+  "check": {
+    "answer": "Rational(19,40)",
+    "options": [
+      "Rational(9,40)",
+      "Rational(2,5)",
+      "Rational(19,40)",
+      "Rational(11,20)"
+    ]
+  }
+}

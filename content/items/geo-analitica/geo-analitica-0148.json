@@ -1,0 +1,27 @@
+{
+  "id": "geo-analitica-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una recta pasa por $(1,2)$ con pendiente $-\\frac34$. ¿En qué valor de $x$ corta el eje $x$?",
+  "answer": "11/3",
+  "accept": [
+    "3.67"
+  ],
+  "solution": "$0=2-\\frac34(x-1)\\Rightarrow x=\\frac{11}{3}$.",
+  "hint": "Usa punto-pendiente.",
+  "check": {
+    "answer": "Rational(11,3)"
+  }
+}

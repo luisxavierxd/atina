@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una fábrica la máquina A produce el $60\\%$ de las piezas y la máquina B el $40\\%$. El $2\\%$ de las piezas de A y el $5\\%$ de las de B salen defectuosas. Si una pieza elegida al azar resulta defectuosa, ¿cuál es la probabilidad de que provenga de B?",
+  "options": [
+    "$\\frac{1}{20}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{5}{8}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Sólo usó el porcentaje de defectos de B (5 %).",
+    "Es la probabilidad de que provenga de A.",
+    "Usó la proporción de producción de B sin considerar los defectos.",
+    "Correcta: $\\frac{0.4\\cdot0.05}{0.6\\cdot0.02+0.4\\cdot0.05}=\\frac{0.02}{0.032}$."
+  ],
+  "solution": "Defectuosas de A: $0.6\\cdot0.02=0.012$. De B: $0.4\\cdot0.05=0.020$.\n\n$P=\\frac{0.020}{0.032}=\\frac58$.",
+  "hint": "Compara las piezas defectuosas de cada máquina.",
+  "check": {
+    "answer": "Rational(5,8)",
+    "options": [
+      "Rational(1,20)",
+      "Rational(3,8)",
+      "Rational(2,5)",
+      "Rational(5,8)"
+    ]
+  }
+}

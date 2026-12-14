@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un tanque cilíndrico de radio $3\\text{ dm}$ y altura $6\\text{ dm}$ se coloca dentro de una caja cúbica de arista $6\\text{ dm}$. ¿Cuál es el volumen, en $\\text{dm}^3$, del espacio libre entre la caja y el tanque?",
+  "options": [
+    "$216-54\\pi$",
+    "$216-27\\pi$",
+    "$216-18\\pi$",
+    "$216-9\\pi$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $216-\\pi\\cdot9\\cdot6=216-54\\pi$.",
+    "Incorrecta. Resta la mitad del volumen del tanque.",
+    "Incorrecta. Resta $\\pi r h$ en lugar de $\\pi r^2h$.",
+    "Incorrecta. Resta solo el área de la base del tanque."
+  ],
+  "solution": "Caja: $6^3=216$. Tanque: $\\pi(3)^2(6)=54\\pi$. Libre: $216-54\\pi\\text{ dm}^3$.",
+  "hint": "Restar volumen del cilindro al volumen de la caja.",
+  "check": {
+    "answer": "216-54*pi",
+    "options": [
+      "216-54*pi",
+      "216-27*pi",
+      "216-18*pi",
+      "216-9*pi"
+    ]
+  }
+}

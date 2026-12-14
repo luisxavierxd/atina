@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una zapatería de Puebla se registraron las tallas de zapato escolar vendidas en una mañana: $25, 26, 26, 27, 26, 28, 25, 27$. ¿Cuál es la moda?",
+  "options": [
+    "$3$",
+    "$25$",
+    "$26$",
+    "$27$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es cuántas veces se repite la moda, no la moda misma.",
+    "Aparece solo $2$ veces.",
+    "Correcta: aparece $3$ veces, más que las demás.",
+    "Aparece solo $2$ veces."
+  ],
+  "solution": "Frecuencias: $25\to2$, $26\to3$, $27\to2$, $28\to1$. La moda es $26$.",
+  "hint": "La moda es el dato que más se repite.",
+  "check": {
+    "answer": "26",
+    "options": [
+      "3",
+      "25",
+      "26",
+      "27"
+    ]
+  }
+}

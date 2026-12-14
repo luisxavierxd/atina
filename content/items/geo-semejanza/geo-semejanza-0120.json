@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un triángulo rectángulo la hipotenusa mide $14\\text{ cm}$ y uno de sus ángulos agudos es de $30^\\circ$. Sabiendo que $\\sin30^\\circ=\\tfrac12$, ¿cuánto mide el cateto opuesto a ese ángulo?",
+  "options": [
+    "$7$",
+    "$7\\sqrt{3}$",
+    "$14$",
+    "$28$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $14\\cdot\\frac12=7$.",
+    "Incorrecta. Usa $\\cos30^\\circ=\\frac{\\sqrt3}{2}$, que da el cateto adyacente.",
+    "Incorrecta. Toma la hipotenusa como el cateto.",
+    "Incorrecta. Divide entre $\\frac12$ en lugar de multiplicar."
+  ],
+  "solution": "$\\sin30^\\circ=\\frac{\\text{opuesto}}{\\text{hipotenusa}}\\Rightarrow \\text{opuesto}=14\\cdot\\frac12=7\\text{ cm}$.",
+  "hint": "Seno es cateto opuesto entre hipotenusa.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "7",
+      "7*sqrt(3)",
+      "14",
+      "28"
+    ]
+  }
+}

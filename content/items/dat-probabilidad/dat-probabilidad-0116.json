@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se elige al azar un número entero de dos cifras (del $10$ al $99$). ¿Cuál es la probabilidad de que sus dos cifras sean iguales?",
+  "options": [
+    "$\\frac{9}{100}$",
+    "$\\frac{1}{11}$",
+    "$\\frac{1}{10}$",
+    "$\\frac{1}{9}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Usó 100 como total, contando también los números del 0 al 9.",
+    "Pensó en el 11 como único caso entre 11 elementos.",
+    "Correcta: $11,22,\\ldots,99$ son 9 números de 90.",
+    "Dividió entre 9 (las cifras posibles) en vez de entre los 90 números."
+  ],
+  "solution": "Favorables: $11,22,33,44,55,66,77,88,99$, o sea $9$. Posibles: $99-10+1=90$.\n\n$P=\\frac{9}{90}=\\frac{1}{10}$.",
+  "hint": "¿Cuántos números de dos cifras hay en total?",
+  "check": {
+    "answer": "Rational(1,10)",
+    "options": [
+      "Rational(9,100)",
+      "Rational(1,11)",
+      "Rational(1,10)",
+      "Rational(1,9)"
+    ]
+  }
+}

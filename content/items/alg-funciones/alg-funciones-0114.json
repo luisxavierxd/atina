@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un cohete de feria en Tlaquepaque sube y su altura en metros es $h(t)=-4t^2+24t+10$ a los $t$ segundos. ¿Cuál es la altura máxima que alcanza?",
+  "options": [
+    "$3$ m",
+    "$36$ m",
+    "$46$ m",
+    "$82$ m"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Da el instante del máximo, no la altura.",
+    "Calcula $-36+72$ olvidando los 10 m iniciales.",
+    "Correcto: máximo en $t=3$, $h(3)=46$.",
+    "Suma $10+72$ sin restar el término cuadrático $36$."
+  ],
+  "solution": "$t=-\\frac{24}{2(-4)}=3$. $h(3)=-36+72+10=46$.",
+  "hint": "El máximo ocurre en $t=-b/(2a)$.",
+  "check": {
+    "answer": "46",
+    "options": [
+      "3",
+      "36",
+      "46",
+      "82"
+    ]
+  }
+}

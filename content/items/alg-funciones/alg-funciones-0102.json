@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una papelería de Puebla se registró cuánto cuesta imprimir cierto número de hojas, con una cuota fija más un precio constante por hoja:\n\n| Hojas $x$ | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Costo $f(x)$ en pesos | 7 | 10 | 13 | 16 |\n\n¿Cuánto costarían 10 hojas con la misma regla?",
+  "options": [
+    "$30$ pesos",
+    "$34$ pesos",
+    "$37$ pesos",
+    "$40$ pesos"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Multiplica $3\\cdot 10$ y omite la cuota fija de 4.",
+    "Correcto: $f(x)=3x+4$ y $f(10)=34$.",
+    "Calcula el costo de 11 hojas: se equivoca en uno al contar.",
+    "Intercambia los papeles: usa $4\\cdot 10$, tomando la cuota fija como si fuera el precio por hoja."
+  ],
+  "solution": "La diferencia entre costos consecutivos es 3, así que cada hoja cuesta 3 pesos. Con 1 hoja cuesta 7, luego la cuota fija es $7-3=4$. Entonces $f(x)=3x+4$ y $f(10)=34$.",
+  "hint": "Mira cuánto aumenta el costo al pasar de una hoja a la siguiente.",
+  "check": {
+    "answer": "34",
+    "options": [
+      "30",
+      "34",
+      "37",
+      "40"
+    ]
+  }
+}

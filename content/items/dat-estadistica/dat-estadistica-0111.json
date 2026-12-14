@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una gráfica circular de $240$ personas encuestadas en Xalapa sobre su café favorito, el sector de \"café de olla\" mide $90^\\circ$. ¿Cuántas personas lo eligieron?",
+  "options": [
+    "$60$",
+    "$90$",
+    "$150$",
+    "$216$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $\\frac{90}{360}\\times240=60$.",
+    "Confunde los grados con el número de personas.",
+    "Es $240-90$.",
+    "Calcula $90\\%$ de $240$ en vez de $\\frac{90}{360}$."
+  ],
+  "solution": "El sector es $\\frac{90}{360}=\\frac14$ del círculo, así que $\\frac14\\times240=60$ personas.",
+  "hint": "Los $360^\\circ$ representan a todas las personas.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "60",
+      "90",
+      "150",
+      "216"
+    ]
+  }
+}

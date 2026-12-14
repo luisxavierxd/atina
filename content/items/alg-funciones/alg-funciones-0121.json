@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La gráfica de $f(x)=x^2$ se desplaza 3 unidades a la derecha y 2 hacia abajo, obteniendo la gráfica de $g$. ¿Cuánto vale $g(6)$?",
+  "options": [
+    "$7$",
+    "$11$",
+    "$31$",
+    "$79$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $g(x)=(x-3)^2-2$.",
+    "Sube 2 en lugar de bajar.",
+    "Aplica los desplazamientos como restas a $x^2$: $36-3-2$.",
+    "Desplaza a la izquierda: $(6+3)^2-2$."
+  ],
+  "solution": "$g(x)=(x-3)^2-2$, así que $g(6)=9-2=7$.",
+  "hint": "A la derecha se resta dentro del paréntesis.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "7",
+      "11",
+      "31",
+      "79"
+    ]
+  }
+}

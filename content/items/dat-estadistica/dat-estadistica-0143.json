@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Diez estudiantes de una preparatoria en Chiapas obtuvieron en un simulacro un promedio de $12$ aciertos. Tras revisar el examen, a $4$ estudiantes se les sumaron $5$ aciertos cada uno y a $3$ se les restaron $2$ cada uno; los otros $3$ no cambiaron. ¿Cuál es el nuevo promedio?",
+  "options": [
+    "$12.3$",
+    "$13.4$",
+    "$14$",
+    "$15$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Suma al promedio $+5-2$ y divide entre $10$ de nuevo.",
+    "Correcta: $\\frac{120+20-6}{10}=13.4$.",
+    "Suma al promedio el cambio total ($20-6$) sin dividir entre $10$.",
+    "Suma $5$ y resta $2$ al promedio, como si todos cambiaran."
+  ],
+  "solution": "Suma inicial: $10\\times12=120$. Cambio total: $4(5)-3(2)=14$. Nueva suma: $134$; nuevo promedio: $13.4$.",
+  "hint": "Trabaja con la suma total de aciertos.",
+  "check": {
+    "answer": "Rational(67,5)",
+    "options": [
+      "Rational(123,10)",
+      "Rational(67,5)",
+      "14",
+      "15"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "alg-funciones-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.7,
+  "status": "draft",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuál es el menor número entero que pertenece al dominio de la función real $f(x)=\\sqrt{3x-12}$?",
+  "options": [
+    "$-4$",
+    "$3$",
+    "$4$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Despeja mal: pasa el 12 con signo equivocado.",
+    "Con $x=3$ el radicando es $-3$, negativo.",
+    "Correcto: $3x-12\\ge 0$ implica $x\\ge 4$.",
+    "Iguala $x$ al 12 sin dividir entre 3."
+  ],
+  "solution": "El radicando debe ser no negativo: $3x-12\\ge 0\\Rightarrow x\\ge 4$. El menor entero es 4.",
+  "hint": "El contenido de una raíz cuadrada no puede ser negativo.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "-4",
+      "3",
+      "4",
+      "12"
+    ]
+  },
+  "flags": [
+    "sympy: casi idéntico a alg-funciones-0017"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos triángulos semejantes: el menor tiene lados $5$, $12$ y $13$ cm; el mayor tiene un área de $270\\text{ cm}^2$. ¿Cuál es el perímetro del mayor, en cm?",
+  "options": [
+    "$30$",
+    "$90$",
+    "$270$",
+    "$810$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Es el perímetro del triángulo menor.",
+    "Correcta. Área menor $30$; razón de áreas $9$, razón lineal $3$; perímetro $30\\cdot3=90$.",
+    "Incorrecta. Multiplica el perímetro por la razón de áreas, $30\\cdot9$.",
+    "Incorrecta. Multiplica por $27$, razón cúbica."
+  ],
+  "solution": "Área menor: $\\frac{5\\cdot12}{2}=30$. Razón de áreas: $\\frac{270}{30}=9$, razón lineal $3$. Perímetro mayor: $30\\cdot3=90\\text{ cm}$.",
+  "hint": "Obtén la razón lineal sacando raíz cuadrada a la razón de áreas.",
+  "check": {
+    "answer": "90",
+    "options": [
+      "30",
+      "90",
+      "270",
+      "810"
+    ]
+  }
+}

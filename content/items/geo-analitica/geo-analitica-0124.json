@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El punto $P(k,0)$ del eje $x$ está a igual distancia de $A(1,3)$ y de $B(5,1)$. ¿Cuánto vale $k$?",
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Tomó la abscisa de $A$.",
+    "Correcta: $(k-1)^2+9=(k-5)^2+1\\Rightarrow k=2$.",
+    "Usó el punto medio de las abscisas.",
+    "Sumó las abscisas $1+5$."
+  ],
+  "solution": "$k^2-2k+10=k^2-10k+26\\Rightarrow 8k=16\\Rightarrow k=2$.",
+  "hint": "Iguala los cuadrados de las distancias.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ]
+  }
+}

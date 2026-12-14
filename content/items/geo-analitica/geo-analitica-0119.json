@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una calle sigue la recta $3x-4y=8$. ¿Cuál es la pendiente de una calle perpendicular a ella?",
+  "options": [
+    "$-\\frac{4}{3}$",
+    "$-\\frac{3}{4}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{4}{3}$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $m=\\frac34$ y el recíproco opuesto es $-\\frac43$.",
+    "Sólo cambió el signo, sin invertir.",
+    "Usó la pendiente de la recta dada.",
+    "Invirtió sin cambiar el signo."
+  ],
+  "solution": "$y=\\frac34x-2$, $m=\\frac34$; la perpendicular tiene $-\\frac43$.",
+  "hint": "Perpendicular: recíproco con signo contrario.",
+  "check": {
+    "answer": "Rational(-4,3)",
+    "options": [
+      "Rational(-4,3)",
+      "Rational(-3,4)",
+      "Rational(3,4)",
+      "Rational(4,3)"
+    ]
+  }
+}

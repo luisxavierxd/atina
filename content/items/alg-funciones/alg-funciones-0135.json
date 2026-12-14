@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La función $f(x)=x^2-ax+12$ tiene dos raíces positivas y una es el triple de la otra. ¿Cuánto vale $a$?",
+  "options": [
+    "$7$",
+    "$8$",
+    "$12$",
+    "$13$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Suma $3+4$, factores de 12 sin relación triple.",
+    "Correcto: raíces $2$ y $6$.",
+    "Da el producto de las raíces.",
+    "Suma $1+12$."
+  ],
+  "solution": "Raíces $r$ y $3r$: producto $3r^2=12$, $r=2$. $a=2+6=8$.",
+  "hint": "La suma de las raíces es $a$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "7",
+      "8",
+      "12",
+      "13"
+    ]
+  }
+}

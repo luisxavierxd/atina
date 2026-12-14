@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un jardín rectangular de $20\\text{ m}\\times12\\text{ m}$ tiene un andador de $1\\text{ m}$ de ancho que recorre todo el borde por dentro. ¿Cuál es el área, en $\\text{m}^2$, de la parte con pasto (sin el andador)?",
+  "options": [
+    "$176$",
+    "$180$",
+    "$208$",
+    "$240$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Resta $2(20+12)=64$ al área total, pero olvida que las esquinas se cuentan dos veces.",
+    "Correcta. El pasto es un rectángulo de $18\\times10=180$.",
+    "Incorrecta. Resta solo $20+12=32$ al área total.",
+    "Incorrecta. Es el área del jardín completo."
+  ],
+  "solution": "Al quitar $1$ m por cada lado, el pasto mide $20-2=18$ m por $12-2=10$ m. Área: $18\\cdot10=180\\text{ m}^2$.",
+  "hint": "Al restar el andador, cada dimensión pierde 1 m en ambos lados.",
+  "check": {
+    "answer": "180",
+    "options": [
+      "176",
+      "180",
+      "208",
+      "240"
+    ]
+  }
+}

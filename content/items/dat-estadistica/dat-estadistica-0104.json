@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Los tiempos de traslado (en minutos) de siete trabajadores de una oficina en Guadalajara son: $25, 40, 15, 35, 30, 20, 60$. ¿Cuál es la mediana?",
+  "options": [
+    "$25$",
+    "$30$",
+    "$35$",
+    "$45$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el primer dato de la lista, no el central.",
+    "Correcta: ordenados, el dato central es $30$.",
+    "Es el dato de en medio de la lista sin ordenar.",
+    "Es el rango ($60-15$)."
+  ],
+  "solution": "Ordenamos: $15,20,25,30,35,40,60$. Con $7$ datos, la mediana es el cuarto dato: $30$.",
+  "hint": "Ordena los datos antes de buscar el valor central.",
+  "check": {
+    "answer": "30",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "45"
+    ]
+  }
+}

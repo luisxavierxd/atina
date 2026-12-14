@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0148",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.22,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "passageId": "lectura-0148",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es la idea central del texto?",
+      "options": [
+        "Los murciélagos son prácticamente ciegos y dependen solo del oído.",
+        "La ecolocalización del murciélago es un recurso complejo, con ventajas, límites y efectos en otras especies.",
+        "Las polillas han logrado eliminar a los murciélagos que las cazan.",
+        "Los sonidos graves son siempre mejores que los agudos para cazar."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El segundo párrafo desmiente esa creencia.",
+        "Correcta: el texto explica cómo funciona, qué compromisos implica y cómo influye en las presas.",
+        "Las polillas solo se defienden; no se dice que eliminen a nadie.",
+        "Cada tipo de sonido tiene ventajas y desventajas según el entorno."
+      ],
+      "solution": "El texto describe el mecanismo, sus compromisos y sus consecuencias, y termina con un debate.",
+      "hint": "Piensa en lo que abarcan los cinco párrafos y no solo uno."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": -0.1,
+      "stem": "En el segundo párrafo, ¿qué significa «se complementan» (línea 14)?",
+      "options": [
+        "cada uno compensa lo que le falta al otro",
+        "uno de ellos reemplaza por completo al otro",
+        "ambos funcionan igual de bien en cualquier situación",
+        "los dos se estorban entre sí"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: la vista orienta en trayectos largos y el eco da precisión cercana.",
+        "La oración dice justamente que no se sustituyen.",
+        "Cada sentido se usa en situaciones distintas, no en cualquiera.",
+        "Se describen como útiles en conjunto, no como obstáculos."
+      ],
+      "solution": "La vista sirve para trayectos largos y el eco para detalles cercanos, de modo que uno suple al otro.",
+      "hint": "Fíjate en lo que se dice justo antes, para qué sirve cada sentido."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué función cumple el segundo párrafo dentro del texto?",
+      "options": [
+        "Corrige una creencia previa y matiza el papel del eco.",
+        "Presenta un ejemplo de murciélago que no usa el eco.",
+        "Resume los resultados de una investigación reciente.",
+        "Introduce la polémica entre dos grupos de científicos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: desmiente que el murciélago vea poco y explica cómo se reparten las tareas la vista y el eco.",
+        "No se menciona ninguna especie que prescinda del eco.",
+        "No se describe ninguna investigación concreta.",
+        "La controversia aparece hasta el último párrafo."
+      ],
+      "solution": "El párrafo abre con una creencia difundida, la califica de falsa y explica que ambos sentidos cooperan.",
+      "hint": "Observa cómo empieza el párrafo y qué hace con esa primera afirmación."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué se puede inferir sobre un murciélago que emite principalmente tonos graves?",
+      "options": [
+        "Probablemente caza en espacios abiertos.",
+        "No es capaz de producir sonidos agudos.",
+        "Depende más de la vista que del eco para cazar.",
+        "Se alimenta sobre todo de polillas con escamas peludas."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el texto asocia los tonos graves con el vuelo en campo abierto.",
+        "El texto no dice que sea incapaz; dice que elige el tipo de tono según el entorno.",
+        "Nada indica que prescinda del eco; los tonos graves también son ecolocalización.",
+        "No se relaciona un tipo de tono con una presa específica."
+      ],
+      "solution": "Los tonos graves se asocian en el texto con el vuelo en campo abierto.",
+      "hint": "Recuerda qué tipo de tono usa cada tipo de cazador según el lugar."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 22–23: «mientras que los que vuelan en campo abierto usan tonos más graves»",
+        "Líneas 16–18: «Un sonido de frecuencia muy alta rebota incluso en objetos diminutos, como una polilla, y permite distinguir detalles finos»",
+        "Líneas 27–28: «Otras tienen escamas peludas que absorben parte del sonido y devuelven un eco más débil»",
+        "Líneas 11–13: «Los murciélagos tienen ojos funcionales y, al atardecer, los usan para orientarse en trayectos largos»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: vincula directamente los tonos graves con el vuelo en campo abierto.",
+        "Se refiere a los tonos agudos, no a los graves.",
+        "Habla de una defensa de las polillas, no de los tonos del murciélago.",
+        "Trata de la vista, no del tipo de tono."
+      ],
+      "solution": "La frase une tonos graves y campo abierto, que es lo que sostiene la inferencia.",
+      "hint": "Busca dónde se mencionan juntos los tonos graves y un entorno.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "nolit-argumento",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué objeción plantean quienes advierten que la explicación de la carrera entre cazador y presa es incompleta?",
+      "options": [
+        "Que las polillas no tienen defensas eficaces contra el murciélago.",
+        "Que no explica la variedad de ecos en murciélagos que comen fruta y no cazan polillas.",
+        "Que los murciélagos modifican su chillido sin que importe lo que haga la presa.",
+        "Que la ecolocalización solo aparece en murciélagos de cuevas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El texto describe defensas eficaces; no es la objeción.",
+        "Correcta: si esa variedad existe en especies sin polillas, la carrera no puede ser la única causa.",
+        "Eso es lo que sostiene la primera postura, no la objeción.",
+        "El texto no plantea esa limitación."
+      ],
+      "solution": "Los críticos señalan que los murciélagos frugívoros, que no persiguen polillas, también producen ecos muy variados.",
+      "hint": "Relee la postura que empieza con Otros advierten y qué caso presenta."
+    }
+  ]
+}

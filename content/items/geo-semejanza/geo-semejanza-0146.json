@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos triángulos semejantes tienen áreas de $20\\text{ cm}^2$ y $45\\text{ cm}^2$. Un lado del menor mide $6\\text{ cm}$. ¿Cuántos cm mide el lado correspondiente del mayor?",
+  "answer": "9",
+  "accept": [],
+  "solution": "Razón de áreas $\\frac{45}{20}=\\frac94$; razón lineal $\\frac32$; $6\\cdot\\frac32=9$.",
+  "hint": "La razón lineal es la raíz de la razón de áreas.",
+  "check": {
+    "answer": "9"
+  }
+}

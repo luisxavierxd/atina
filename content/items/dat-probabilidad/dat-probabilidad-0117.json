@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanzan dos dados comunes y se multiplican los números obtenidos. ¿Cuál es la probabilidad de que el producto sea par?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{4}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es la probabilidad de que el producto sea impar.",
+    "Supuso que par e impar son igual de probables.",
+    "Contó sólo 24 de los 36 casos, olvidando parejas con un solo número par.",
+    "Correcta: el producto es impar sólo si ambos son impares ($\\frac14$), así que es par con $\\frac34$."
+  ],
+  "solution": "Producto impar: ambos impares, $\\frac12\\cdot\\frac12=\\frac14$.\n\nPar: $1-\\frac14=\\frac34$.",
+  "hint": "Es más fácil pensar cuándo el producto es impar.",
+  "check": {
+    "answer": "Rational(3,4)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(1,2)",
+      "Rational(2,3)",
+      "Rational(3,4)"
+    ]
+  }
+}

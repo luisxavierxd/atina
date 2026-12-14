@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una función cuadrática está dada por $f(x)=x^2+x-12$. ¿Cuál es el menor valor de $x$ en el que su gráfica corta al eje $x$?",
+  "options": [
+    "$-12$",
+    "$-4$",
+    "$3$",
+    "$4$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la ordenada al origen, no una raíz.",
+    "Correcto: $x^2+x-12=(x+4)(x-3)$, raíces $-4$ y $3$.",
+    "Es la otra raíz, la mayor.",
+    "Cambia el signo de la raíz negativa al factorizar."
+  ],
+  "solution": "$x^2+x-12=(x+4)(x-3)=0$, así que $x=-4$ o $x=3$. El menor es $-4$.",
+  "hint": "Busca dos números que multiplicados den $-12$ y sumados den $1$.",
+  "check": {
+    "answer": "-4",
+    "options": [
+      "-12",
+      "-4",
+      "3",
+      "4"
+    ]
+  }
+}

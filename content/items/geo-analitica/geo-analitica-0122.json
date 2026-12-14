@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos rutas siguen las rectas $y=x+2$ y $y=-2x+8$. ¿Cuál es la abscisa del punto en que se cruzan?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $x+2=-2x+8\\Rightarrow x=2$.",
+    "Sumó 2 en lugar de restarlo y obtuvo $3x=9$.",
+    "Dio la ordenada $y=4$ del cruce.",
+    "Resolvió $3x=6$ y no dividió entre 3."
+  ],
+  "solution": "$x+2=-2x+8\\Rightarrow 3x=6\\Rightarrow x=2$.",
+  "hint": "Iguala los lados derechos.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ]
+  }
+}

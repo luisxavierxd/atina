@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un dron sale del origen de un plano cartesiano (en metros) y aterriza en el punto $(9, 12)$. ¿Qué distancia recta, en metros, separa el punto de despegue del de aterrizaje?",
+  "options": [
+    "$3$",
+    "$15$",
+    "$21$",
+    "$225$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sólo restó las coordenadas $12-9$.",
+    "Correcta: $\\sqrt{9^2+12^2}=\\sqrt{225}=15$.",
+    "Sumó las coordenadas en lugar de usar el teorema de Pitágoras.",
+    "Calculó $9^2+12^2$ pero olvidó sacar la raíz cuadrada."
+  ],
+  "solution": "Distancia al origen: $d=\\sqrt{9^2+12^2}=\\sqrt{81+144}=\\sqrt{225}=15$.",
+  "hint": "Piensa en un triángulo rectángulo cuyos catetos son las coordenadas.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "3",
+      "15",
+      "21",
+      "225"
+    ]
+  }
+}

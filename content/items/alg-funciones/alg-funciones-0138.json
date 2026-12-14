@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuántos enteros $k$ con $k<10$ hacen que la gráfica de $y=x^2-4x+k$ NO corte al eje $x$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$9$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Cuenta mal los extremos.",
+    "Correcto: $5,6,7,8,9$.",
+    "Incluye $k=4$, donde sólo toca.",
+    "Cuenta $1,\\ldots,9$."
+  ],
+  "solution": "Discriminante $16-4k<0\\Rightarrow k>4$. Con $k<10$: $5,\\ldots,9$.",
+  "hint": "Discriminante negativo.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "9"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "alg-funciones-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La recta $y=-x+k$ toca en un solo punto a la parábola $y=x^2-4x+9$. ¿Cuánto vale $k$? Escribe el valor como fracción o decimal.",
+  "answer": "27/4",
+  "accept": [
+    "6.75"
+  ],
+  "solution": "$x^2-3x+(9-k)=0$; discriminante $9-4(9-k)=0\\Rightarrow k=\\frac{27}{4}$.",
+  "hint": "Discriminante igual a cero.",
+  "check": {
+    "answer": "Rational(27,4)"
+  }
+}

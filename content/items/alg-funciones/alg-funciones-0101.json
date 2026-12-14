@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Sea la función $g(x)=5-2x$. ¿Cuál es el valor de $g(-3)$?",
+  "options": [
+    "$-11$",
+    "$-9$",
+    "$-1$",
+    "$11$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Cambia el signo de todo el resultado.",
+    "Hace $(5-2)(-3)$, como si el $-2$ restara sólo al 5 antes de multiplicar.",
+    "Calcula $5-6$: olvida que $-2\\cdot(-3)=+6$.",
+    "Correcto: $5-2(-3)=5+6=11$."
+  ],
+  "solution": "Se sustituye $x=-3$: $g(-3)=5-2(-3)=5+6=11$.",
+  "hint": "Sustituye $x$ por $-3$ y respeta la regla de los signos.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "-11",
+      "-9",
+      "-1",
+      "11"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuántos números enteros $x$ cumplen $|x-2|+|x+3|=5$?",
+  "options": [
+    "$2$",
+    "$5$",
+    "$6$",
+    "$7$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Sólo cuenta los extremos.",
+    "Omite un extremo.",
+    "Correcto: $-3\\le x\\le 2$.",
+    "Cuenta de más."
+  ],
+  "solution": "Para $-3\\le x\\le 2$ la suma de distancias es $5$. Enteros: $-3,-2,-1,0,1,2$.",
+  "hint": "Piensa en distancias a $2$ y a $-3$.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "2",
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

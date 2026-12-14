@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una tienda en Toluca vende un artículo a $p$ pesos y su ingreso es $I(p)=p(100-2p)$. ¿Cuál es el ingreso máximo posible?",
+  "options": [
+    "$25$ pesos",
+    "$1200$ pesos",
+    "$1250$ pesos",
+    "$2500$ pesos"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el precio que maximiza, no el ingreso.",
+    "Es $I(20)$, un valor cercano pero no máximo.",
+    "Correcto: $p=25$ da $25\\cdot 50$.",
+    "Calcula $25\\cdot 100$ sin restar $2p$."
+  ],
+  "solution": "$I(p)=-2p^2+100p$, vértice $p=25$, $I(25)=25\\cdot 50=1250$.",
+  "hint": "El vértice está en $p=-b/(2a)$.",
+  "check": {
+    "answer": "1250",
+    "options": [
+      "25",
+      "1200",
+      "1250",
+      "2500"
+    ]
+  }
+}

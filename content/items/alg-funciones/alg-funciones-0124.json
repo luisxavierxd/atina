@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Sea $f(x)=-x^2+4x+1$ en el intervalo $[0,5]$. ¿Cuál es la diferencia entre su valor máximo y su valor mínimo en ese intervalo?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$9$",
+    "$10$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Compara el máximo con $f(0)=1$.",
+    "Sólo da el máximo.",
+    "Correcto: máximo $5$, mínimo $-4$.",
+    "Toma $f(5)=-5$ por un error de cuenta."
+  ],
+  "solution": "Vértice $(2,5)$ y $f(5)=-25+20+1=-4$. Diferencia $5-(-4)=9$.",
+  "hint": "Compara el vértice con los extremos del intervalo.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "4",
+      "5",
+      "9",
+      "10"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La gráfica de $f(x)=(x-2)^2-7$ es una parábola. ¿Cuál es la suma de las coordenadas de su vértice?",
+  "options": [
+    "$-9$",
+    "$-5$",
+    "$5$",
+    "$9$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Toma el vértice como $(-2,-7)$.",
+    "Correcto: el vértice es $(2,-7)$ y $2+(-7)=-5$.",
+    "Toma el vértice como $(-2,7)$.",
+    "Toma el vértice como $(2,7)$, ignorando el signo de $-7$."
+  ],
+  "solution": "En la forma $f(x)=(x-h)^2+k$ el vértice es $(h,k)=(2,-7)$. Suma: $2-7=-5$.",
+  "hint": "Compara con la forma $(x-h)^2+k$.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-9",
+      "-5",
+      "5",
+      "9"
+    ]
+  }
+}

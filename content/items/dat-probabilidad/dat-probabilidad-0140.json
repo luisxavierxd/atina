@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0140",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un cajón hay $7$ calcetines negros y $5$ grises, todos revueltos. Se saca uno sin ver. Escribe la probabilidad de que sea gris como fracción.",
+  "answer": "5/12",
+  "accept": [],
+  "solution": "Favorables: $5$. Total: $12$.\n\n$P=\\frac5{12}$.",
+  "hint": "Divide los calcetines grises entre el total.",
+  "check": {
+    "answer": "Rational(5,12)"
+  }
+}

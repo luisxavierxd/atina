@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanzan dos dados comunes. Escribe la probabilidad de que el mayor de los dos números sea al menos $5$.",
+  "answer": "5/9",
+  "accept": [],
+  "solution": "Ningún dado $\\ge5$: ambos en $\\{1,2,3,4\\}$: $\\frac{16}{36}$.\n\n$P=1-\\frac{16}{36}=\\frac{20}{36}=\\frac59$.",
+  "hint": "Usa el complemento: ambos números menores que 5.",
+  "check": {
+    "answer": "Rational(5,9)"
+  }
+}

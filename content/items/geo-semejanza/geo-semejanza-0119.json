@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una fotografía de $4\\text{ cm}$ de ancho se amplía con un factor de $3$ para un cartel. ¿Cuántos centímetros mide el ancho en el cartel?",
+  "options": [
+    "$7$",
+    "$12$",
+    "$16$",
+    "$64$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Suma $3$ en lugar de multiplicar.",
+    "Correcta. Al ampliar por factor $3$ se multiplica: $4\\cdot3=12$.",
+    "Incorrecta. Eleva $4$ al cuadrado.",
+    "Incorrecta. Eleva $4$ al cubo."
+  ],
+  "solution": "Las longitudes se multiplican por la razón de semejanza: $4\\cdot3=12\\text{ cm}$.",
+  "hint": "Un factor de ampliación multiplica las longitudes.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "7",
+      "12",
+      "16",
+      "64"
+    ]
+  }
+}

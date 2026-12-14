@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una función cuadrática tiene $f(0)=8$, $f(1)=2$ y $f(3)=2$. ¿Cuánto vale $f(5)$?",
+  "options": [
+    "$8$",
+    "$18$",
+    "$32$",
+    "$50$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el valor de $f(4)$.",
+    "Correcto: $f(x)=2(x-2)^2$.",
+    "Es el valor de $f(6)$.",
+    "Calcula $2\\cdot 5^2$ sin trasladar el vértice."
+  ],
+  "solution": "Como $f(1)=f(3)$, el eje es $x=2$: $f(x)=a(x-2)^2+c$. De $f(1)=a+c=2$ y $f(0)=4a+c=8$: $a=2$, $c=0$. $f(5)=2\\cdot 9=18$.",
+  "hint": "$f(1)=f(3)$ indica dónde está el eje de simetría.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "8",
+      "18",
+      "32",
+      "50"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una escalera de $8\\text{ m}$ se apoya en una pared formando un ángulo de $60^\\circ$ con el suelo. Sabiendo que $\\cos60^\\circ=\\tfrac12$, ¿a qué distancia de la pared está el pie de la escalera?",
+  "options": [
+    "$4$",
+    "$4\\sqrt{3}$",
+    "$8$",
+    "$16$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $8\\cdot\\cos60^\\circ=4$.",
+    "Incorrecta. Usa $\\sin60^\\circ$, que da la altura alcanzada, no la distancia al piso.",
+    "Incorrecta. Toma la longitud de la escalera.",
+    "Incorrecta. Divide entre $\\frac12$."
+  ],
+  "solution": "La distancia al pie es el cateto adyacente: $8\\cos60^\\circ=8\\cdot\\frac12=4\\text{ m}$.",
+  "hint": "El pie de la escalera está sobre el cateto adyacente al ángulo con el suelo.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "4",
+      "4*sqrt(3)",
+      "8",
+      "16"
+    ]
+  }
+}

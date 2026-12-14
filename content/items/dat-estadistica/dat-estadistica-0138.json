@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0138",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un autobús recorre los primeros $120$ km de Mazatlán a Tepic a $60$ km/h y los siguientes $120$ km a $40$ km/h. ¿Cuál fue su velocidad media en todo el trayecto, en km/h?",
+  "options": [
+    "$40$",
+    "$48$",
+    "$50$",
+    "$100$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Toma solo la menor velocidad.",
+    "Correcta: $\\frac{240\\text{ km}}{2\\text{ h}+3\\text{ h}}=48$.",
+    "Promedia las dos velocidades; los tiempos son distintos.",
+    "Suma las dos velocidades."
+  ],
+  "solution": "Tiempos: $\\frac{120}{60}=2$ h y $\\frac{120}{40}=3$ h. Velocidad media $=\\frac{240}{5}=48$ km/h.",
+  "hint": "Velocidad media es distancia total entre tiempo total.",
+  "check": {
+    "answer": "48",
+    "options": [
+      "40",
+      "48",
+      "50",
+      "100"
+    ]
+  }
+}

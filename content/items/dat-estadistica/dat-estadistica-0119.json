@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El número de visitantes diarios a una galería de Taxco en cinco días fue $12, 13, 14, 15$ y $56$. ¿Cuál es la diferencia entre la media y la mediana?",
+  "options": [
+    "$8$",
+    "$14$",
+    "$22$",
+    "$44$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: media $22$, mediana $14$; $22-14=8$.",
+    "Es la mediana.",
+    "Es la media.",
+    "Es el rango."
+  ],
+  "solution": "Media: $\\frac{110}{5}=22$. Mediana: $14$. Diferencia: $22-14=8$.",
+  "hint": "Calcula por separado la media y la mediana.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "14",
+      "22",
+      "44"
+    ]
+  }
+}

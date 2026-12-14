@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Cinco cuentas del agua (en cientos de pesos) de una familia de Campeche son $4, 7, x, 10$ y $14$, y su media es $9$. ¿Cuál es la mediana de las cinco cuentas?",
+  "options": [
+    "$7$",
+    "$9$",
+    "$10$",
+    "$14$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el segundo dato, no el central.",
+    "Es la media, no la mediana.",
+    "Correcta: $x=10$ y el dato central ordenado es $10$.",
+    "Es el dato mayor."
+  ],
+  "solution": "$4+7+x+10+14=45\\Rightarrow x=10$. Ordenados: $4,7,10,10,14$; el central es $10$.",
+  "hint": "Encuentra primero $x$ con la media.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "14"
+    ]
+  }
+}

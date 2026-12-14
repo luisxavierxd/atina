@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La urna A tiene $3$ canicas rojas y $2$ azules; la urna B tiene $1$ roja y $4$ azules. Se lanza una moneda: si cae águila se elige la urna A y si cae sol, la B. Luego se saca una canica al azar de la urna elegida. ¿Cuál es la probabilidad de que sea roja?",
+  "options": [
+    "$\\frac{3}{25}$",
+    "$\\frac{3}{10}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{4}{5}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Multiplicó $\\frac35\\cdot\\frac15$.",
+    "Sólo consideró el camino por la urna A.",
+    "Correcta: $\\frac12\\cdot\\frac35+\\frac12\\cdot\\frac15=\\frac25$.",
+    "Sumó $\\frac35+\\frac15$ sin ponderar por la moneda."
+  ],
+  "solution": "$P=\\frac12\\cdot\\frac35+\\frac12\\cdot\\frac15=\\frac3{10}+\\frac1{10}=\\frac25$.",
+  "hint": "Considera los dos caminos posibles según la moneda.",
+  "check": {
+    "answer": "Rational(2,5)",
+    "options": [
+      "Rational(3,25)",
+      "Rational(3,10)",
+      "Rational(2,5)",
+      "Rational(4,5)"
+    ]
+  }
+}

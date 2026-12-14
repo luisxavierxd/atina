@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un pictograma, cada $\\bullet$ representa $25$ kg de jitomate recogido por día en un invernadero de Culiacán: lunes $3\\,\\bullet$, martes $5\\,\\bullet$, miércoles $2\\,\\bullet$, jueves $4\\,\\bullet$, viernes $6\\,\\bullet$. ¿Cuántos kilogramos se recogieron en promedio por día?",
+  "options": [
+    "$4$",
+    "$25$",
+    "$100$",
+    "$500$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el promedio de símbolos por día; falta multiplicar por $25$.",
+    "Es el valor de un símbolo.",
+    "Correcta: $20$ símbolos $\\times25=500$ kg; $500\\div5=100$.",
+    "Es el total de la semana; falta dividir entre $5$."
+  ],
+  "solution": "Símbolos: $3+5+2+4+6=20$, o sea $500$ kg. Promedio: $500\\div5=100$ kg por día.",
+  "hint": "Convierte los símbolos a kilogramos antes de promediar.",
+  "check": {
+    "answer": "100",
+    "options": [
+      "4",
+      "25",
+      "100",
+      "500"
+    ]
+  }
+}

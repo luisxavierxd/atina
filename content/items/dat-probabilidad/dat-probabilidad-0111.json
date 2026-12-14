@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanza una moneda y un dado común a la vez. ¿Cuál es la probabilidad de que la moneda caiga sol y el dado muestre un número mayor que $4$?",
+  "options": [
+    "$\\frac{1}{12}$",
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{5}{6}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Contó un solo número favorable del dado (sólo el 6).",
+    "Correcta: $\\frac12\\cdot\\frac{2}{6}=\\frac{1}{6}$.",
+    "Olvidó multiplicar por la probabilidad de la moneda.",
+    "Sumó $\\frac12+\\frac13$ en lugar de multiplicar."
+  ],
+  "solution": "Dado mayor que 4: $5$ o $6$, o sea $\\frac{2}{6}=\\frac13$. Sol: $\\frac12$.\n\n$P=\\frac12\\cdot\\frac13=\\frac16$.",
+  "hint": "Calcula por separado cada evento y multiplica.",
+  "check": {
+    "answer": "Rational(1,6)",
+    "options": [
+      "Rational(1,12)",
+      "Rational(1,6)",
+      "Rational(1,3)",
+      "Rational(5,6)"
+    ]
+  }
+}

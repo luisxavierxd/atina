@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se sabe que $f(x+2)=3x+5$ para todo $x$. ¿Cuánto vale $f(7)$?",
+  "options": [
+    "$20$",
+    "$24$",
+    "$26$",
+    "$32$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: con $x=5$, $f(7)=3\\cdot 5+5$.",
+    "Obtiene $f(x)=3x+3$ al restar 2 al final.",
+    "Evalúa la expresión $3x+5$ con $x=7$.",
+    "Sustituye al revés: $3(7+2)+5$."
+  ],
+  "solution": "Se necesita $x+2=7$, o sea $x=5$: $f(7)=3\\cdot 5+5=20$.",
+  "hint": "¿Qué $x$ hace que $x+2=7$?",
+  "check": {
+    "answer": "20",
+    "options": [
+      "20",
+      "24",
+      "26",
+      "32"
+    ]
+  }
+}

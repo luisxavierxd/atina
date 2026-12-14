@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.15,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una fábrica de Monterrey, la probabilidad de que una pieza salga defectuosa es $\\frac{3}{50}$. En un lote de $2000$ piezas, ¿cuántas se espera que sean defectuosas?",
+  "options": [
+    "$40$",
+    "$120$",
+    "$1200$",
+    "$1880$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calculó $\\frac{2000}{50}$ y olvidó multiplicar por 3.",
+    "Correcta: $2000\\cdot\\frac{3}{50}=120$.",
+    "Tomó $\\frac{3}{50}$ como $0.6$ en lugar de $0.06$.",
+    "Es el número esperado de piezas sin defecto."
+  ],
+  "solution": "$2000\\cdot\\frac{3}{50}=40\\cdot3=120$.",
+  "hint": "Multiplica la probabilidad por el tamaño del lote.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "40",
+      "120",
+      "1200",
+      "1880"
+    ]
+  }
+}

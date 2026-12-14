@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una rampa para sillas de ruedas forma un ángulo de $45^\\circ$ con el suelo y alcanza una altura de $6\\text{ m}$. Sabiendo que $\\tan45^\\circ=1$, ¿cuántos metros avanza horizontalmente?",
+  "options": [
+    "$3\\sqrt{2}$",
+    "$6$",
+    "$6\\sqrt{2}$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Divide $6$ entre $\\sqrt2$ al dividir, mezclando con la hipotenusa.",
+    "Correcta. $\\tan45^\\circ=1$, así que el avance horizontal es igual a la altura.",
+    "Incorrecta. Calcula la longitud de la rampa (hipotenusa), no el avance.",
+    "Incorrecta. Duplica la altura sin justificación."
+  ],
+  "solution": "$\\tan45^\\circ=\\frac{6}{x}=1\\Rightarrow x=6\\text{ m}$.",
+  "hint": "Con $45^\\circ$ los dos catetos son iguales.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "3*sqrt(2)",
+      "6",
+      "6*sqrt(2)",
+      "12"
+    ]
+  }
+}

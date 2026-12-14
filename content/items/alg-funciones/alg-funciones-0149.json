@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una función lineal cumple $f(2)=5$ y $f(5)=14$. ¿Para qué valor de $x$ se cumple $f(x)=50$?",
+  "answer": "17",
+  "accept": [],
+  "solution": "$m=3$, $f(x)=3x-1$; $3x-1=50\\Rightarrow x=17$.",
+  "hint": "Halla primero la regla de $f$.",
+  "check": {
+    "answer": "17"
+  }
+}

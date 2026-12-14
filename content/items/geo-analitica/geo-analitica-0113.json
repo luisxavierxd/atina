@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una antena está en el punto $(-5, 12)$ del plano cartesiano (en km). ¿A qué distancia está del origen?",
+  "options": [
+    "$7$",
+    "$13$",
+    "$17$",
+    "$169$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calculó $12-5$.",
+    "Correcta: $\\sqrt{25+144}=13$.",
+    "Sumó $5+12$.",
+    "No extrajo la raíz de $169$."
+  ],
+  "solution": "$d=\\sqrt{(-5)^2+12^2}=\\sqrt{169}=13$.",
+  "hint": "Usa la distancia al origen $\\sqrt{x^2+y^2}$.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "7",
+      "13",
+      "17",
+      "169"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuántos enteros entre $-3$ y $7$, incluyendo ambos, pertenecen al dominio de $f(x)=\\sqrt{x^2-4x-5}$?",
+  "options": [
+    "$4$",
+    "$6$",
+    "$7$",
+    "$9$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Excluye las raíces $-1$ y $5$, que sí pertenecen.",
+    "Correcto: $-3,-2,-1,5,6,7$.",
+    "Cuenta la región entre las raíces.",
+    "Resta sólo 2 de los 11 enteros."
+  ],
+  "solution": "$x^2-4x-5=(x-5)(x+1)\\ge 0$ para $x\\le -1$ o $x\\ge 5$. Enteros: $-3,-2,-1,5,6,7$.",
+  "hint": "Resuelve la desigualdad del radicando.",
+  "check": {
+    "answer": "6",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "9"
+    ]
+  }
+}

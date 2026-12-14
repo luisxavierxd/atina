@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0101",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una vendedora de tamales en Mérida anotó cuántas docenas vendió en cinco días: $7, 12, 9, 15, 12$. ¿Cuál es el promedio diario de docenas vendidas?",
+  "options": [
+    "$8$",
+    "$11$",
+    "$12$",
+    "$55$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el rango ($15-7$), no el promedio.",
+    "Correcta: $55\\div 5=11$.",
+    "Es la mediana y la moda, no la media.",
+    "Es la suma total; falta dividir entre $5$."
+  ],
+  "solution": "Suma: $7+12+9+15+12=55$. Promedio: $55\\div5=11$ docenas.",
+  "hint": "El promedio es la suma entre el número de datos.",
+  "check": {
+    "answer": "11",
+    "options": [
+      "8",
+      "11",
+      "12",
+      "55"
+    ]
+  }
+}

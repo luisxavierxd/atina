@@ -1,0 +1,27 @@
+{
+  "id": "dat-probabilidad-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanza un dado común y se sabe que el resultado fue par. Escribe la probabilidad de que el número sea mayor que $2$.",
+  "answer": "2/3",
+  "accept": [
+    "4/6"
+  ],
+  "solution": "Resultados pares: $2,4,6$. Mayores que 2: $4,6$.\n\n$P=\\frac23$.",
+  "hint": "Restringe los casos a los números pares.",
+  "check": {
+    "answer": "Rational(2,3)"
+  }
+}

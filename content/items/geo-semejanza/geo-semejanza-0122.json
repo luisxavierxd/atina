@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "A cierta hora, una varilla vertical de $1\\text{ m}$ proyecta una sombra de $1.5\\text{ m}$. En ese mismo momento un edificio proyecta una sombra de $30\\text{ m}$. ¿Qué altura tiene el edificio, en metros?",
+  "options": [
+    "$15$",
+    "$20$",
+    "$30.5$",
+    "$45$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Divide la sombra entre $2$ sin usar la razón.",
+    "Correcta. $\\frac{h}{30}=\\frac{1}{1.5}\\Rightarrow h=20$.",
+    "Incorrecta. Suma la diferencia de $0.5$ a la sombra.",
+    "Incorrecta. Multiplica $30\\cdot1.5$ en vez de dividir."
+  ],
+  "solution": "Triángulos semejantes: $\\frac{h}{30}=\\frac{1}{1.5}\\Rightarrow h=\\frac{30}{1.5}=20\\text{ m}$.",
+  "hint": "La altura y la sombra mantienen la misma razón.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "15",
+      "20",
+      "Rational(61,2)",
+      "45"
+    ]
+  }
+}

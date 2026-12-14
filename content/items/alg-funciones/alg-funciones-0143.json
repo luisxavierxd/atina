@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una función cuadrática cumple $f(x)=f(6-x)$ para todo $x$, además $f(0)=5$ y $f(3)=-4$. ¿Cuánto vale $f(5)$?",
+  "options": [
+    "$-4$",
+    "$0$",
+    "$4$",
+    "$5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es $f(3)$.",
+    "Correcto.",
+    "Omite el $-4$ al evaluar.",
+    "Es $f(6)$."
+  ],
+  "solution": "Eje $x=3$: $f=a(x-3)^2-4$. $f(0)=9a-4=5\\Rightarrow a=1$. $f(5)=4-4=0$.",
+  "hint": "El eje de simetría es $x=3$.",
+  "check": {
+    "answer": "0",
+    "options": [
+      "-4",
+      "0",
+      "4",
+      "5"
+    ]
+  }
+}

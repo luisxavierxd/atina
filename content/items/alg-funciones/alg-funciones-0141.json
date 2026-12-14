@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuál es el menor entero $k$ para que $f(x)=\\dfrac{1}{x^2-6x+k}$ esté definida para todo número real?",
+  "options": [
+    "$9$",
+    "$10$",
+    "$18$",
+    "$36$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Con $k=9$ falla en $x=3$.",
+    "Correcto: $36-4k<0$ da $k>9$.",
+    "Usa mal el discriminante.",
+    "Olvida el 4."
+  ],
+  "solution": "El denominador nunca debe ser $0$: discriminante $36-4k<0\\Rightarrow k>9$. Menor entero: $10$.",
+  "hint": "El denominador no debe tener raíces reales.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "9",
+      "10",
+      "18",
+      "36"
+    ]
+  }
+}

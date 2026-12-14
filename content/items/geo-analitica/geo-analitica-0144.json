@@ -1,0 +1,27 @@
+{
+  "id": "geo-analitica-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una vía recta pasa por los puntos $(2,1)$ y $(5,8)$ del plano. ¿Cuál es su pendiente? Escribe el valor.",
+  "answer": "7/3",
+  "accept": [
+    "14/6"
+  ],
+  "solution": "$m=\\frac{8-1}{5-2}=\\frac73$.",
+  "hint": "Divide $\\Delta y$ entre $\\Delta x$.",
+  "check": {
+    "answer": "Rational(7,3)"
+  }
+}

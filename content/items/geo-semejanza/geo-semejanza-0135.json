@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En el triángulo $ABC$ el área es $90\\text{ cm}^2$. Un segmento $DE$ paralelo a $BC$ está sobre $AB$ y $AC$ con $AD=\\frac13AB$. ¿Cuál es el área, en $\\text{cm}^2$, del trapecio $DBCE$?",
+  "options": [
+    "$10$",
+    "$30$",
+    "$60$",
+    "$80$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Es el área del triángulo pequeño.",
+    "Incorrecta. Toma un tercio del área total.",
+    "Incorrecta. Resta $\\frac13$ del área en lugar de usar el cuadrado.",
+    "Correcta. $\\triangle ADE$ mide $90\\cdot\\frac19=10$; el trapecio es $90-10=80$."
+  ],
+  "solution": "Razón de áreas $\\left(\\frac13\\right)^2=\\frac19$: $A_{ADE}=10$. Trapecio: $90-10=80\\text{ cm}^2$.",
+  "hint": "Primero halla el área del triángulo pequeño con la razón al cuadrado.",
+  "check": {
+    "answer": "80",
+    "options": [
+      "10",
+      "30",
+      "60",
+      "80"
+    ]
+  }
+}

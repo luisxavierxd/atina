@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un triángulo rectángulo el ángulo agudo $\\theta$ cumple $\\tan\\theta=\\frac34$ y el cateto adyacente mide $20\\text{ cm}$. ¿Cuál es su perímetro, en cm?",
+  "options": [
+    "$35$",
+    "$45$",
+    "$60$",
+    "$80$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Suma solo los catetos.",
+    "Incorrecta. Suma el cateto adyacente y la hipotenusa.",
+    "Correcta. Opuesto $15$, hipotenusa $25$: $20+15+25=60$.",
+    "Incorrecta. Toma el cateto adyacente $20$ como hipotenusa y suma $20+20+40$."
+  ],
+  "solution": "$\\tan\\theta=\\frac{\\text{op}}{20}=\\frac34\\Rightarrow\\text{op}=15$. Hipotenusa: $\\sqrt{15^2+20^2}=25$. Perímetro: $60\\text{ cm}$.",
+  "hint": "Obtén el cateto opuesto y luego usa Pitágoras.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "35",
+      "45",
+      "60",
+      "80"
+    ]
+  }
+}

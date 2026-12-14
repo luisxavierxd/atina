@@ -1,0 +1,27 @@
+{
+  "id": "geo-areas-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una caja con forma de prisma rectangular tiene base de $6\\text{ cm}$ por $5\\text{ cm}$ y un volumen de $105\\text{ cm}^3$. ¿Cuántos cm mide su altura?",
+  "answer": "3.5",
+  "accept": [
+    "7/2"
+  ],
+  "solution": "$h=\\frac{105}{30}=3.5$.",
+  "hint": "Volumen entre área de la base.",
+  "check": {
+    "answer": "Rational(7,2)"
+  }
+}

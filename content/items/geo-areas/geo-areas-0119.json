@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una parcela rectangular para sembrar frijol en Zacatecas mide $14\\text{ m}$ de largo y $9\\text{ m}$ de ancho. ¿Cuál es su área, en $\\text{m}^2$?",
+  "options": [
+    "$23$",
+    "$46$",
+    "$63$",
+    "$126$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Incorrecta. Suma los lados en lugar de multiplicarlos.",
+    "Incorrecta. Es el perímetro, $2(14+9)=46$, no el área.",
+    "Incorrecta. Divide entre 2 como si fuera un triángulo; el rectángulo no se divide.",
+    "Correcta. El área del rectángulo es largo por ancho: $14\\cdot 9=126$."
+  ],
+  "solution": "$A=\\ell\\cdot a=14\\cdot 9=126\\text{ m}^2$.",
+  "hint": "El área de un rectángulo se obtiene multiplicando sus dos dimensiones.",
+  "check": {
+    "answer": "126",
+    "options": [
+      "23",
+      "46",
+      "63",
+      "126"
+    ]
+  }
+}

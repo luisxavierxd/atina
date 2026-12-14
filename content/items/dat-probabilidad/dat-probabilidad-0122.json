@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un grupo de $30$ estudiantes hay $18$ mujeres, y de ellas $12$ usan lentes. Si se elige al azar a una de las mujeres, ¿cuál es la probabilidad de que use lentes?",
+  "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{2}{3}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es la probabilidad de que NO use lentes.",
+    "Dividió entre los 30 estudiantes en lugar de entre las 18 mujeres.",
+    "Es la proporción de mujeres en el grupo, $\\frac{18}{30}$.",
+    "Correcta: $\\frac{12}{18}=\\frac23$."
+  ],
+  "solution": "Se elige entre las $18$ mujeres; $12$ usan lentes.\n\n$P=\\frac{12}{18}=\\frac23$.",
+  "hint": "El universo ya está restringido a las mujeres.",
+  "check": {
+    "answer": "Rational(2,3)",
+    "options": [
+      "Rational(1,3)",
+      "Rational(2,5)",
+      "Rational(3,5)",
+      "Rational(2,3)"
+    ]
+  }
+}

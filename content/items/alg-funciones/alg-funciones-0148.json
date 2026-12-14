@@ -1,0 +1,27 @@
+{
+  "id": "alg-funciones-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuál es el valor mínimo de $f(x)=x^2-5x+9$? Escribe el valor como fracción o decimal.",
+  "answer": "11/4",
+  "accept": [
+    "2.75"
+  ],
+  "solution": "El vértice está en $x=\\frac{5}{2}$; $f(5/2)=\\frac{25}{4}-\\frac{25}{2}+9=\\frac{11}{4}$.",
+  "hint": "Evalúa la función en el vértice.",
+  "check": {
+    "answer": "Rational(11,4)"
+  }
+}

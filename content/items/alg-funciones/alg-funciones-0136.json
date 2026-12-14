@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La parábola $y=x^2-6x+5$ se refleja respecto al eje $x$ y luego se sube 4 unidades. ¿Cuál es el valor máximo de la función resultante?",
+  "options": [
+    "$0$",
+    "$4$",
+    "$5$",
+    "$8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Baja 4 unidades en lugar de subir.",
+    "Omite el desplazamiento.",
+    "Toma la ordenada al origen original.",
+    "Correcto: $4+4$."
+  ],
+  "solution": "Vértice original $(3,-4)$; reflejado $(3,4)$; subido $(3,8)$.",
+  "hint": "Sigue el vértice en cada transformación.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "0",
+      "4",
+      "5",
+      "8"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0137",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un cartel publicitario tiene forma de triángulo equilátero de lado $8\\text{ m}$. ¿Cuál es su área, en $\\text{m}^2$?",
+  "options": [
+    "$8\\sqrt{3}$",
+    "$16\\sqrt{3}$",
+    "$32$",
+    "$32\\sqrt{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Toma una altura de $2\\sqrt3$ por error: $\\frac{8\\cdot2\\sqrt3}{2}$.",
+    "Correcta. Altura $4\\sqrt3$; $A=\\frac{8\\cdot4\\sqrt3}{2}=16\\sqrt3$.",
+    "Incorrecta. Usa altura $8$ (igual al lado): $\\frac{8\\cdot 8}{2}$.",
+    "Incorrecta. Olvida dividir entre 2 y toma altura $4\\sqrt3$."
+  ],
+  "solution": "Altura: $\\sqrt{8^2-4^2}=4\\sqrt3$. Área: $\\frac{8\\cdot4\\sqrt3}{2}=16\\sqrt3\\text{ m}^2$.",
+  "hint": "Traza la altura, que divide la base en dos partes iguales.",
+  "check": {
+    "answer": "16*sqrt(3)",
+    "options": [
+      "8*sqrt(3)",
+      "16*sqrt(3)",
+      "32",
+      "32*sqrt(3)"
+    ]
+  }
+}

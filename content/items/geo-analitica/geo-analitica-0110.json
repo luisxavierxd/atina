@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El punto $(k, 5)$ pertenece a la recta $y=2x-3$. ¿Cuánto vale $k$?",
+  "options": [
+    "$1$",
+    "$4$",
+    "$7$",
+    "$8$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Hizo $2k=5-3$ en lugar de $5+3$.",
+    "Correcta: $5=2k-3\\Rightarrow k=4$.",
+    "Sustituyó $y=5$ en lugar de $x$: $2(5)-3$.",
+    "Llegó a $2k=8$ y no dividió entre 2."
+  ],
+  "solution": "$5=2k-3\\Rightarrow 2k=8\\Rightarrow k=4$.",
+  "hint": "Sustituye $y=5$ y despeja $k$.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "1",
+      "4",
+      "7",
+      "8"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Desde la azotea de un faro de $60\\text{ m}$ de altura se ve un barco con ángulo de depresión de $30^\\circ$. Sabiendo que $\\tan30^\\circ=\\tfrac{\\sqrt3}{3}$, ¿a qué distancia horizontal del faro está el barco, en metros?",
+  "options": [
+    "$20\\sqrt{3}$",
+    "$30\\sqrt{3}$",
+    "$60\\sqrt{3}$",
+    "$120$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Multiplica $60\\cdot\\frac{\\sqrt3}{3}$, que invierte la relación.",
+    "Incorrecta. Usa $\\sin30^\\circ$ para calcular la distancia.",
+    "Correcta. $\\tan30^\\circ=\\frac{60}{d}\\Rightarrow d=\\frac{60}{\\sqrt3/3}=60\\sqrt3$.",
+    "Incorrecta. Calcula la distancia en línea recta (hipotenusa), no la horizontal."
+  ],
+  "solution": "El ángulo de depresión es igual al de elevación desde el barco: $\\tan30^\\circ=\\frac{60}{d}\\Rightarrow d=60\\cdot\\frac{3}{\\sqrt3}=60\\sqrt3\\text{ m}$.",
+  "hint": "Relaciona altura y distancia horizontal con la tangente.",
+  "check": {
+    "answer": "60*sqrt(3)",
+    "options": [
+      "20*sqrt(3)",
+      "30*sqrt(3)",
+      "60*sqrt(3)",
+      "120"
+    ]
+  }
+}

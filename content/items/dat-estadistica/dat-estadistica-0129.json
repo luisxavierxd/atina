@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un taller mecánico de Aguascalientes trabajan $8$ técnicos con un sueldo quincenal de $\\$6\\,000$ cada uno y $2$ supervisores con $\\$12\\,000$ cada uno. ¿Cuál es el sueldo quincenal promedio de los $10$ trabajadores?",
+  "options": [
+    "$6000$",
+    "$7200$",
+    "$9000$",
+    "$72000$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el sueldo más frecuente (moda), no el promedio.",
+    "Correcta: $\\frac{48\\,000+24\\,000}{10}=7\\,200$.",
+    "Promedia $6\\,000$ y $12\\,000$ sin considerar cuántos trabajadores hay de cada tipo.",
+    "Es la nómina total; falta dividir entre $10$."
+  ],
+  "solution": "Nómina: $8(6000)+2(12000)=48000+24000=72000$. Promedio: $72000\\div10=7200$ pesos.",
+  "hint": "Hay muchos más técnicos que supervisores: pondera.",
+  "check": {
+    "answer": "7200",
+    "options": [
+      "6000",
+      "7200",
+      "9000",
+      "72000"
+    ]
+  }
+}

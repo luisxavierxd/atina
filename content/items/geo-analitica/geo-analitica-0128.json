@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Para qué valor de $k$ las rectas $kx+2y=5$ y $3x-y=1$ son paralelas?",
+  "options": [
+    "$-6$",
+    "$-\\frac{3}{2}$",
+    "$\\frac{3}{2}$",
+    "$6$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $-\\frac k2=3\\Rightarrow k=-6$.",
+    "Dividió entre 2 en lugar de multiplicar.",
+    "Además perdió el signo.",
+    "Ignoró el signo."
+  ],
+  "solution": "$m_1=-\\frac k2$, $m_2=3$. $-\\frac k2=3\\Rightarrow k=-6$.",
+  "hint": "Paralelas: misma pendiente.",
+  "check": {
+    "answer": "-6",
+    "options": [
+      "-6",
+      "Rational(-3,2)",
+      "Rational(3,2)",
+      "6"
+    ]
+  }
+}

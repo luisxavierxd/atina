@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un jugador de beisbol conecta hit con probabilidad $0.3$ en cada turno. En $40$ turnos, ¿cuántos hits se espera que conecte?",
+  "answer": "12",
+  "accept": [],
+  "solution": "$40\\cdot0.3=12$.",
+  "hint": "Multiplica la probabilidad por el número de turnos.",
+  "check": {
+    "answer": "12"
+  }
+}

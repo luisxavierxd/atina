@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una ciclovía de Mérida, el costo de rentar una bicicleta es $C(h)=20h+35$ pesos por $h$ horas. Si una persona pagó 195 pesos, ¿cuántas horas la rentó?",
+  "options": [
+    "$8$ horas",
+    "$9.75$ horas",
+    "$11.5$ horas",
+    "$160$ horas"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $20h=160$ y $h=8$.",
+    "Divide 195 entre 20 sin restar la cuota fija.",
+    "Suma la cuota fija en lugar de restarla: $(195+35)/20$.",
+    "Resta la cuota fija pero olvida dividir entre 20."
+  ],
+  "solution": "$20h+35=195\\Rightarrow 20h=160\\Rightarrow h=8$.",
+  "hint": "Primero quita la parte fija del cobro.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "8",
+      "Rational(39,4)",
+      "Rational(23,2)",
+      "160"
+    ]
+  }
+}

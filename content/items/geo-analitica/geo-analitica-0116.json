@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0116",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una recta pasa por $(-1,4)$ y $(3,-4)$. ¿Cuál es su ordenada al origen?",
+  "options": [
+    "$-2$",
+    "$2$",
+    "$4$",
+    "$6$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Confundió la pendiente con la ordenada al origen.",
+    "Correcta: $m=-2$ y $4=-2(-1)+b$ da $b=2$.",
+    "Tomó la ordenada del primer punto.",
+    "Resolvió $4=-2(-1)+b$ con el signo mal: $4+2$."
+  ],
+  "solution": "$m=\\frac{-4-4}{3+1}=-2$. $4=-2(-1)+b\\Rightarrow b=2$.",
+  "hint": "Primero calcula la pendiente.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "-2",
+      "2",
+      "4",
+      "6"
+    ]
+  }
+}

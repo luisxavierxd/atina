@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Para el costo $y=3x-5$ de un servicio (en pesos) en función de $x$, ¿cuál es la ordenada al origen de su gráfica?",
+  "options": [
+    "$-5$",
+    "$-3$",
+    "$3$",
+    "$5$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: en $y=mx+b$, $b=-5$.",
+    "Tomó la pendiente con signo contrario.",
+    "Confundió la pendiente con la ordenada al origen.",
+    "Ignoró el signo negativo de $b$."
+  ],
+  "solution": "En la forma $y=mx+b$, $b$ es la ordenada al origen. Aquí $b=-5$.",
+  "hint": "Compara con $y=mx+b$.",
+  "check": {
+    "answer": "-5",
+    "options": [
+      "-5",
+      "-3",
+      "3",
+      "5"
+    ]
+  }
+}

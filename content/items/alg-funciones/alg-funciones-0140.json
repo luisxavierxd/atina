@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Sea $f(x)=mx+4$ con $m>0$ y $f(f(1))=25$. ¿Cuánto vale $f(5)$?",
+  "options": [
+    "$-31$",
+    "$19$",
+    "$29$",
+    "$119$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Usa $m=-7$.",
+    "Correcto: $m=3$.",
+    "Toma $m=5$.",
+    "Toma $m=23$."
+  ],
+  "solution": "$f(1)=m+4$ y $f(m+4)=m^2+4m+4=(m+2)^2=25$, con $m>0$: $m=3$. $f(5)=19$.",
+  "hint": "Desarrolla $f(f(1))$.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "-31",
+      "19",
+      "29",
+      "119"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0141",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una carrera atlética de Mérida, $100$ corredores se agruparon por edad con la siguiente frecuencia acumulada:\n\n| Edad | Menos de $20$ | Menos de $30$ | Menos de $40$ | Menos de $50$ |\n|---|---|---|---|---|\n| Corredores | $12$ | $40$ | $76$ | $100$ |\n\n¿Qué porcentaje de los corredores tiene $30$ años o más?",
+  "options": [
+    "$36$",
+    "$40$",
+    "$60$",
+    "$76$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el número de corredores entre $30$ y $39$ años.",
+    "Es el porcentaje de los menores de $30$.",
+    "Correcta: $100-40=60$ corredores, que es $60\\%$ de $100$.",
+    "Es el porcentaje de los menores de $40$."
+  ],
+  "solution": "Menores de $30$: $40$. Con $30$ años o más: $100-40=60$, es decir $60\\%$.",
+  "hint": "La frecuencia acumulada cuenta a los menores de cada límite.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "36",
+      "40",
+      "60",
+      "76"
+    ]
+  }
+}

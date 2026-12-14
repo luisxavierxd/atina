@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un cable une los puntos $A(-2,3)$ y $B(4,-5)$ (en metros). ¿Cuánto mide?",
+  "options": [
+    "$2$",
+    "$10$",
+    "$14$",
+    "$100$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calculó $|6-8|$.",
+    "Correcta: $\\sqrt{36+64}=10$.",
+    "Sumó $6+8$.",
+    "No sacó la raíz."
+  ],
+  "solution": "$d=\\sqrt{6^2+(-8)^2}=10$.",
+  "hint": "Las diferencias son $6$ y $-8$.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "2",
+      "10",
+      "14",
+      "100"
+    ]
+  }
+}

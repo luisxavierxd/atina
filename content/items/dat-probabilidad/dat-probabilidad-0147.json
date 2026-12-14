@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una charola hay $4$ paletas de fresa y $2$ de limón. Se toman dos al azar, una tras otra y sin devolverlas. Escribe la probabilidad de que sean de sabores distintos.",
+  "answer": "8/15",
+  "accept": [],
+  "solution": "Fresa y luego limón: $\\frac46\\cdot\\frac25=\\frac8{30}$. Limón y luego fresa: $\\frac26\\cdot\\frac45=\\frac8{30}$.\n\n$P=\\frac{16}{30}=\\frac8{15}$.",
+  "hint": "Considera los dos órdenes posibles.",
+  "check": {
+    "answer": "Rational(8,15)"
+  }
+}

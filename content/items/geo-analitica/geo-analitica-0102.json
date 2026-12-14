@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0102",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una rampa recta pasa por los puntos $(2, 3)$ y $(6, 11)$ del plano cartesiano. ¿Cuál es su pendiente?",
+  "options": [
+    "$-2$",
+    "$\\frac{1}{2}$",
+    "$2$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Restó las coordenadas en distinto orden y cambió el signo.",
+    "Invirtió el cociente: $\\Delta x/\\Delta y$.",
+    "Correcta: $\\frac{11-3}{6-2}=\\frac{8}{4}=2$.",
+    "Sólo calculó el cambio vertical $11-3$."
+  ],
+  "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{11-3}{6-2}=\\dfrac{8}{4}=2$.",
+  "hint": "Divide el cambio en $y$ entre el cambio en $x$.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "-2",
+      "Rational(1,2)",
+      "2",
+      "8"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un cuadrado tiene vértices opuestos en $(0,1)$ y $(6,5)$. ¿Cuál es su área?",
+  "options": [
+    "$13$",
+    "$24$",
+    "$26$",
+    "$52$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Dividió entre 4.",
+    "Usó $6\\cdot4$.",
+    "Correcta: $\\frac{52}{2}$.",
+    "Dio el cuadrado de la diagonal."
+  ],
+  "solution": "$d^2=36+16=52$; $A=\\frac{d^2}{2}=26$.",
+  "hint": "El área es $d^2/2$.",
+  "check": {
+    "answer": "26",
+    "options": [
+      "13",
+      "24",
+      "26",
+      "52"
+    ]
+  }
+}

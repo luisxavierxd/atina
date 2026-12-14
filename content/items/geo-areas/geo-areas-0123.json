@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un salón de Mérida tiene piso rectangular de $6\\text{ m}$ por $5\\text{ m}$ y se cubrirá con losetas cuadradas de $50\\text{ cm}$ de lado. ¿Cuántas losetas se necesitan?",
+  "options": [
+    "$30$",
+    "$60$",
+    "$120$",
+    "$240$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Es el área del piso en $\\text{m}^2$, no el número de losetas.",
+    "Incorrecta. Toma el lado $0.5$ como si fuera el área de la loseta.",
+    "Correcta. Cada loseta cubre $0.25\\text{ m}^2$ y el piso $30\\text{ m}^2$: $30/0.25=120$.",
+    "Incorrecta. Divide entre $0.125$ (la mitad del área correcta)."
+  ],
+  "solution": "Área del piso: $6\\cdot 5=30\\text{ m}^2$. Área de una loseta: $0.5\\cdot0.5=0.25\\text{ m}^2$. Losetas: $30\\div0.25=120$.",
+  "hint": "Calcula primero cuántos metros cuadrados cubre una sola loseta.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "30",
+      "60",
+      "120",
+      "240"
+    ]
+  }
+}

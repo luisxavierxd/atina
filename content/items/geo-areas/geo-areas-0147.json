@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un cono tiene radio de base $3\\text{ cm}$. Si se construye otro cono con la misma altura pero radio de base $9\\text{ cm}$, ¿por qué número se multiplica el volumen?",
+  "answer": "9",
+  "accept": [],
+  "solution": "El volumen depende de $r^2$: $\\left(\\frac{9}{3}\\right)^2=9$.",
+  "hint": "En el volumen el radio aparece al cuadrado.",
+  "check": {
+    "answer": "9"
+  }
+}

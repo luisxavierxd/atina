@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Los datos $2, 3, 3, 4, 4, 4, 6$ tienen moda $4$. ¿Cuál es el mínimo número de datos iguales a $6$ que deben agregarse para que $6$ sea la única moda?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Con $2$ nuevos, el $6$ aparecería $3$ veces y empataría con el $4$.",
+    "Correcta: $6$ pasaría a aparecer $4$ veces, más que el $4$ ($3$ veces).",
+    "Cuenta de más: con $3$ ya basta.",
+    "Cuenta de más: con $3$ ya basta."
+  ],
+  "solution": "El $6$ aparece $1$ vez y el $4$ aparece $3$. Con $k$ nuevos, el $6$ aparece $1+k$ veces; necesitamos $1+k>3$, o sea $k\\ge3$.",
+  "hint": "La nueva moda debe superar, no empatar, la frecuencia del $4$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  }
+}

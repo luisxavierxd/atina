@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0112",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Considera $h(x)=\\dfrac{1}{x^2-5x+6}$. ¿Cuál es la suma de los números reales que NO pertenecen a su dominio?",
+  "options": [
+    "$-6$",
+    "$-5$",
+    "$5$",
+    "$6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Toma el término independiente con signo contrario.",
+    "Suma $-2$ y $-3$, los números dentro de los factores, con su signo.",
+    "Correcto: se excluyen $2$ y $3$.",
+    "Da el producto de las raíces (término independiente)."
+  ],
+  "solution": "$x^2-5x+6=(x-2)(x-3)=0$ en $x=2$ y $x=3$. Suma: $5$.",
+  "hint": "El denominador no puede ser cero; factorízalo.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "-6",
+      "-5",
+      "5",
+      "6"
+    ]
+  }
+}

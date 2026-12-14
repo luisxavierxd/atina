@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.35,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Sea $f(x)=\\dfrac{\\sqrt{x-2}}{x-5}$. ¿Cuál es la suma de los enteros $x$ con $x\\le 7$ que pertenecen a su dominio?",
+  "options": [
+    "$22$",
+    "$25$",
+    "$27$",
+    "$30$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $2,3,4,6,7$.",
+    "Empieza en $3$.",
+    "Incluye $x=5$, que anula el denominador.",
+    "Incluye el $8$."
+  ],
+  "solution": "Dominio: $x\\ge 2$ y $x\\ne 5$. Enteros hasta 7: $2,3,4,6,7$; suma $22$.",
+  "hint": "Hay dos condiciones: raíz y denominador.",
+  "check": {
+    "answer": "22",
+    "options": [
+      "22",
+      "25",
+      "27",
+      "30"
+    ]
+  }
+}

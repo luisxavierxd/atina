@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un herrero en Oaxaca quiere un marco rectangular con perímetro de 40 dm. Si un lado mide $x$ dm, el área es $A(x)=x(20-x)$. ¿Cuál es el menor valor de $x$ para que el área sea de $96$ dm$^2$?",
+  "options": [
+    "$6$ dm",
+    "$8$ dm",
+    "$12$ dm",
+    "$16$ dm"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Tantea un valor que da área $84$, no $96$.",
+    "Correcto: $x^2-20x+96=0$ da $8$ y $12$.",
+    "Es la otra solución, la mayor.",
+    "Da un área de $64$, no $96$."
+  ],
+  "solution": "$x(20-x)=96\\Rightarrow x^2-20x+96=0\\Rightarrow(x-8)(x-12)=0$. Menor: $8$.",
+  "hint": "Plantea $x(20-x)=96$ y factoriza.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ]
+  }
+}

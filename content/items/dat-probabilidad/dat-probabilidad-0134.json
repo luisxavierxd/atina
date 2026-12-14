@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanzan tres dados comunes. ¿Cuál es la probabilidad de que salga al menos un $6$?",
+  "options": [
+    "$\\frac{1}{216}$",
+    "$\\frac{91}{216}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{125}{216}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la probabilidad de que los tres sean 6.",
+    "Correcta: $1-\\left(\\frac56\\right)^3$.",
+    "Sumó $\\frac16+\\frac16+\\frac16$, contando dos veces los casos con varios 6.",
+    "Es la probabilidad de que no salga ningún 6."
+  ],
+  "solution": "Ningún 6: $\\left(\\frac56\\right)^3=\\frac{125}{216}$.\n\nAl menos uno: $1-\\frac{125}{216}=\\frac{91}{216}$.",
+  "hint": "Usa el complemento.",
+  "check": {
+    "answer": "Rational(91,216)",
+    "options": [
+      "Rational(1,216)",
+      "Rational(91,216)",
+      "Rational(1,2)",
+      "Rational(125,216)"
+    ]
+  }
+}

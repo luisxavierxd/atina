@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Seis alumnos de una secundaria de Pachuca lanzaron una pelota de beisbol y el promedio de sus lanzamientos fue de $7.5$ m. Cinco de ellos lanzaron $4, 9, 6, 11$ y $8$ m. ¿Cuántos metros lanzó el sexto?",
+  "answer": "7",
+  "accept": [],
+  "solution": "Suma total: $6\\times7.5=45$. Suma de cinco: $4+9+6+11+8=38$. Sexto: $45-38=7$.",
+  "hint": "Obtén la suma total con el promedio.",
+  "check": {
+    "answer": "7"
+  }
+}

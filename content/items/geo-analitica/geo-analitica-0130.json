@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un paralelogramo $ABCD$ tiene $A(0,0)$, $B(5,1)$, $C(7,4)$. ¿Cuál es la abscisa de $D$?",
+  "options": [
+    "$-2$",
+    "$2$",
+    "$7$",
+    "$12$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Calculó $A+B-C$.",
+    "Correcta: $D=A+C-B=(2,3)$.",
+    "Tomó la abscisa de $C$.",
+    "Calculó $B+C-A$."
+  ],
+  "solution": "Diagonales con mismo punto medio: $D=(0+7-5,0+4-1)=(2,3)$.",
+  "hint": "Las diagonales se cortan en su punto medio.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "-2",
+      "2",
+      "7",
+      "12"
+    ]
+  }
+}

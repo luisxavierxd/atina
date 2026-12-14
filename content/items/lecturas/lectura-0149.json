@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0149",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-idea",
+      "w": 1
+    }
+  ],
+  "b": 0.07,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "passageId": "lectura-0149",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-idea",
+          "w": 1
+        }
+      ],
+      "b": -0.4,
+      "stem": "¿Cuál es la idea central del cuento?",
+      "options": [
+        "Un niño repara el daño que causó y recibe, sin reproches, el perdón del dueño.",
+        "Un niño descubre que su vecino lo espía desde la ventana.",
+        "Un niño aprende a reparar bicicletas en una tienda de refacciones.",
+        "Un niño oculta a su madre que perdió el dinero del almuerzo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: Rodrigo arregla la bicicleta en secreto y don Ismael responde sin acusarlo.",
+        "Nada indica que lo espíe; la puerta de la casa estaba sin llave y el vecino se había ido.",
+        "Aprende a cambiar la cámara, pero eso es un medio, no el centro del relato.",
+        "Gasta el dinero del almuerzo en la refacción; no lo pierde."
+      ],
+      "solution": "Rodrigo daña la bicicleta, la arregla a escondidas y don Ismael le responde con amabilidad.",
+      "hint": "Piensa en cómo empieza el conflicto y cómo termina."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué sugiere la comparación «como un animal herido» (línea 11)?",
+      "options": [
+        "Que la bicicleta se ha vuelto peligrosa para Rodrigo.",
+        "Que Rodrigo ve la bicicleta como algo frágil y siente culpa por haberla dañado.",
+        "Que la bicicleta está viva y se mueve por sí sola.",
+        "Que Rodrigo está enojado con la bicicleta por haberlo hecho caer."
+      ],
+      "answer": 1,
+      "explanations": [
+        "La comparación no habla de peligro, sino de fragilidad.",
+        "Correcta: la imagen del animal herido transmite fragilidad y la culpa del niño.",
+        "Es una comparación; no significa que esté viva.",
+        "No hay caída ni enojo; lo que predomina es la culpa."
+      ],
+      "solution": "El cuerpo inerte de la bicicleta en sus brazos refleja el peso de su culpa, como señala la palabra ladrón.",
+      "hint": "Fíjate en la emoción que acompaña a Rodrigo en esa escena."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "vocab-contexto",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "En el tercer párrafo, ¿qué significa «refacciones» (línea 16)?",
+      "options": [
+        "piezas de repuesto para reparar una máquina",
+        "comidas ligeras entre las comidas principales",
+        "herramientas para medir con exactitud",
+        "dinero que se devuelve por una compra"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: allí compra una cámara nueva para la llanta.",
+        "Es otro sentido de la palabra, que no encaja en el contexto.",
+        "Las herramientas no son lo que compra; compra una pieza.",
+        "No se habla de devolver dinero."
+      ],
+      "solution": "En la tienda compra una cámara para la llanta, es decir, una pieza de repuesto.",
+      "hint": "Piensa en lo que se compra en esa tienda."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Qué se puede inferir de las palabras de don Ismael sobre la llanta?",
+      "options": [
+        "Que ignora que Rodrigo usó la bicicleta y solo comenta un detalle.",
+        "Que sabe lo que ocurrió y prefiere perdonarlo sin hacerlo sentir mal.",
+        "Que está molesto y busca castigarlo con una tarea.",
+        "Que quiere que Rodrigo le pague la reparación."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Sus palabras no tendrían sentido si no supiera que alguien la cambió.",
+        "Correcta: finge que fue un favor para no avergonzarlo, y luego lo invita a ayudarle.",
+        "La invitación a acompañarlo es un gesto de confianza, no un castigo.",
+        "No se menciona ningún pago."
+      ],
+      "solution": "Don Ismael sabe que alguien cambió la llanta y presenta el hecho como algo bueno, sin reproche.",
+      "hint": "Piensa en por qué un dueño daría las gracias por un cambio que nadie le avisó."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 30–31: «tenía un parche viejo que nunca me gustó. Qué bueno que alguien la cambió.»",
+        "Líneas 7–9: «Esa mañana don Ismael se había ido temprano a la ferretería, y la puerta, como siempre, estaba sin llave.»",
+        "Líneas 28–29: «Rodrigo se detuvo. Durante un rato largo solo se oyeron los gorriones.»",
+        "Línea 13: «Durante tres días no se atrevió a tocar a la puerta de enfrente.»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: reconoce que la llanta fue cambiada y lo celebra, sin acusar a nadie.",
+        "Explica cómo Rodrigo tomó la bicicleta, no lo que sabe don Ismael.",
+        "Describe el silencio del encuentro, pero no revela lo que el hombre sabe.",
+        "Muestra el temor de Rodrigo, no la actitud del vecino."
+      ],
+      "solution": "Don Ismael dice que qué bueno que alguien cambió la llanta, es decir, reconoce el arreglo.",
+      "hint": "Busca las palabras del vecino que muestran que notó el cambio.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué sugiere la expresión «comió despacio» (líneas 34–35) al final del cuento?",
+      "options": [
+        "Que Rodrigo sigue con hambre por haber gastado su dinero.",
+        "Que Rodrigo se siente aliviado y por fin puede disfrutar la comida.",
+        "Que Rodrigo está enfermo del estómago.",
+        "Que Rodrigo quiere retrasar la visita a la panadería."
+      ],
+      "answer": 1,
+      "explanations": [
+        "El hambre se menciona antes, pero ahora se subraya la calma.",
+        "Correcta: después de semanas de angustia, el ritmo pausado indica tranquilidad.",
+        "No hay ninguna señal de enfermedad.",
+        "No hay razón para suponer que quiera retrasar la visita; él asintió."
+      ],
+      "solution": "La frase por primera vez en semanas indica que la angustia terminó y puede disfrutar la comida.",
+      "hint": "Fíjate en la expresión que acompaña a comió despacio."
+    }
+  ]
+}

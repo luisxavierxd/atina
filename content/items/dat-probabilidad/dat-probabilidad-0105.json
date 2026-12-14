@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una rifa de un mercado de Oaxaca se venden boletos numerados del $1$ al $25$ y se extrae uno al azar. ¿Cuál es la probabilidad de que el número extraído termine en $5$?",
+  "options": [
+    "$\\frac{1}{25}$",
+    "$\\frac{3}{25}$",
+    "$\\frac{3}{22}$",
+    "$\\frac{1}{5}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Consideró un solo boleto favorable.",
+    "Correcta: los números que terminan en 5 son 5, 15 y 25, es decir, 3 de 25.",
+    "Dividió los casos favorables entre los desfavorables (22) en lugar de entre el total.",
+    "Contó los múltiplos de 5 (5 de 25), pero 10 y 20 no terminan en 5."
+  ],
+  "solution": "Casos favorables: $5, 15, 25$, es decir $3$. Casos posibles: $25$.\n\n$P=\\frac{3}{25}$.",
+  "hint": "Escribe los números del 1 al 25 que terminan en 5.",
+  "check": {
+    "answer": "Rational(3,25)",
+    "options": [
+      "Rational(1,25)",
+      "Rational(3,25)",
+      "Rational(3,22)",
+      "Rational(1,5)"
+    ]
+  }
+}

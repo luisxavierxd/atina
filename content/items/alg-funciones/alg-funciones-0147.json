@@ -1,0 +1,27 @@
+{
+  "id": "alg-funciones-0147",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿En qué valor de $x$ está el vértice de la parábola $f(x)=2x^2-10x+3$? Escribe el valor como fracción o decimal.",
+  "answer": "5/2",
+  "accept": [
+    "2.5"
+  ],
+  "solution": "$x=\\frac{10}{4}=\\frac{5}{2}$.",
+  "hint": "Usa $-b/(2a)$.",
+  "check": {
+    "answer": "Rational(5,2)"
+  }
+}

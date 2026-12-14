@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una gráfica circular sobre los deportes favoritos de los alumnos de una escuela de San Luis Potosí, el sector de natación mide $72^\\circ$. ¿Qué porcentaje de los alumnos prefiere natación? Escribe solo el número.",
+  "answer": "20",
+  "accept": [],
+  "solution": "$\\frac{72}{360}=\\frac15=20\\%$.",
+  "hint": "El círculo completo mide $360^\\circ$.",
+  "check": {
+    "answer": "20"
+  }
+}

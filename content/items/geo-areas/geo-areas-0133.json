@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un prisma recto tiene por base un triángulo rectángulo de catetos $6\\text{ cm}$ y $8\\text{ cm}$, y su altura es de $10\\text{ cm}$. ¿Cuál es su volumen, en $\\text{cm}^3$?",
+  "options": [
+    "$120$",
+    "$240$",
+    "$480$",
+    "$800$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Divide entre 2 una segunda vez.",
+    "Correcta. Base $\\frac{6\\cdot8}{2}=24$; $V=24\\cdot10=240$.",
+    "Incorrecta. Olvida dividir entre 2 el área de la base.",
+    "Incorrecta. Multiplica el cateto $8$ por la hipotenusa $10$ y por $10$."
+  ],
+  "solution": "$A_{base}=\\frac{6\\cdot8}{2}=24$. $V=A_{base}\\cdot h=24\\cdot10=240\\text{ cm}^3$.",
+  "hint": "Volumen del prisma: área de la base por altura.",
+  "check": {
+    "answer": "240",
+    "options": [
+      "120",
+      "240",
+      "480",
+      "800"
+    ]
+  }
+}

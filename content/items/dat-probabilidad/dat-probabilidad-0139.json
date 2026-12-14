@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Ana y Beto lanzan por turnos un dado común, empezando Ana; gana quien obtenga primero un $6$. ¿Cuál es la probabilidad de que gane Ana?",
+  "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{5}{11}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{6}{11}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Sólo consideró el primer lanzamiento de Ana.",
+    "Es la probabilidad de que gane Beto.",
+    "Supuso que ambos tienen la misma probabilidad pese a que Ana empieza.",
+    "Correcta: $\\frac{1/6}{1-25/36}=\\frac{6}{11}$."
+  ],
+  "solution": "Ana gana en su turno $k$ con probabilidad $\\left(\\frac{25}{36}\\right)^{k-1}\\cdot\\frac16$.\n\n$P=\\frac{1/6}{1-25/36}=\\frac{1/6}{11/36}=\\frac{6}{11}$.",
+  "hint": "Suma una serie geométrica con razón $\\frac{25}{36}$.",
+  "check": {
+    "answer": "Rational(6,11)",
+    "options": [
+      "Rational(1,6)",
+      "Rational(5,11)",
+      "Rational(1,2)",
+      "Rational(6,11)"
+    ]
+  }
+}

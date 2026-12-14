@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un recipiente cilíndrico de radio $5\\text{ cm}$ está lleno de agua hasta $12\\text{ cm}$ de altura. Toda el agua se vierte en otro recipiente de base cuadrada de $10\\text{ cm}$ de lado. ¿Hasta qué altura, en cm, llega el agua? (Deja el resultado en términos de $\\pi$.)",
+  "options": [
+    "$3\\pi$",
+    "$6\\pi$",
+    "$12\\pi$",
+    "$30\\pi$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $V=300\\pi$, base $100$: $h=3\\pi$.",
+    "Incorrecta. Toma la base cuadrada como $50$.",
+    "Incorrecta. Divide entre $25$ (el $r^2$) en vez de entre el área de la base cuadrada.",
+    "Incorrecta. Divide entre el lado $10$ y no entre el área $100$."
+  ],
+  "solution": "$V=\\pi(5)^2(12)=300\\pi$. Base cuadrada: $10^2=100$. $h=\\frac{300\\pi}{100}=3\\pi\\text{ cm}$.",
+  "hint": "El volumen no cambia al verter el agua.",
+  "check": {
+    "answer": "3*pi",
+    "options": [
+      "3*pi",
+      "6*pi",
+      "12*pi",
+      "30*pi"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0125",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un tinaco cilíndrico tiene radio de base de $3\\text{ m}$ y altura de $10\\text{ m}$. ¿Cuál es su volumen, en $\\text{m}^3$?",
+  "options": [
+    "$30\\pi$",
+    "$60\\pi$",
+    "$90\\pi$",
+    "$180\\pi$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Usa $\\pi r h$: no eleva el radio al cuadrado.",
+    "Incorrecta. Es el área lateral $2\\pi r h$, no el volumen.",
+    "Correcta. $V=\\pi r^2h=\\pi\\cdot9\\cdot10=90\\pi$.",
+    "Incorrecta. Duplica el volumen con un factor 2 que no existe en la fórmula."
+  ],
+  "solution": "$V=\\pi r^2h=\\pi(3)^2(10)=90\\pi\\text{ m}^3$.",
+  "hint": "Área de la base circular por la altura.",
+  "check": {
+    "answer": "90*pi",
+    "options": [
+      "30*pi",
+      "60*pi",
+      "90*pi",
+      "180*pi"
+    ]
+  }
+}

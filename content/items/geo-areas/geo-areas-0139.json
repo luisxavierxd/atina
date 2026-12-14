@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una alfombra circular de radio $13\\text{ m}$ tiene al centro una zona circular de radio $12\\text{ m}$ en otro color; el resto es una franja exterior. ¿Cuál es el área de la franja, en $\\text{m}^2$?",
+  "options": [
+    "$\\pi$",
+    "$5\\pi$",
+    "$25\\pi$",
+    "$313\\pi$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Eleva al cuadrado la diferencia: $\\pi(13-12)^2=\\pi$.",
+    "Incorrecta. Calcula $\\pi\\sqrt{13^2-12^2}=5\\pi$.",
+    "Correcta. $\\pi(13^2-12^2)=25\\pi$.",
+    "Incorrecta. Suma los cuadrados en lugar de restarlos."
+  ],
+  "solution": "$A=\\pi R^2-\\pi r^2=\\pi(169-144)=25\\pi\\text{ m}^2$.",
+  "hint": "Resta el área del círculo pequeño a la del grande; no restes los radios primero.",
+  "check": {
+    "answer": "25*pi",
+    "options": [
+      "pi",
+      "5*pi",
+      "25*pi",
+      "313*pi"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "dat-probabilidad-0142",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una rueda de la fortuna tiene números del $1$ al $20$. Escribe la probabilidad de que al girarla se detenga en un múltiplo de $4$.",
+  "answer": "1/4",
+  "accept": [
+    "5/20",
+    "0.25"
+  ],
+  "solution": "Múltiplos de 4: $4,8,12,16,20$, es decir $5$ de $20$.\n\n$P=\\frac{5}{20}=\\frac14$.",
+  "hint": "Haz la lista de múltiplos de 4 hasta 20.",
+  "check": {
+    "answer": "Rational(1,4)"
+  }
+}

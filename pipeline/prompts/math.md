@@ -17,7 +17,7 @@ REGLAS:
 1. Sin calculadora: la aritmética debe poder hacerse a mano en menos de 90 segundos.
 2. Notación matemática en LaTeX entre signos de dólar ($\frac{3}{4}$, $x^2$). Sin HTML. Escapa las barras invertidas como en JSON ("$\\frac{3}{4}$").
 3. Originales: no copies reactivos de guías oficiales ni de libros. Contextos variados y realistas de México (sin marcas).
-4. Opción múltiple: exactamente 4 opciones, una sola correcta, los distractores salen de errores típicos (signo, paso omitido, operación invertida). Si son numéricas, ordénalas de menor a mayor. La clave no siempre en la misma letra.
+4. Opción múltiple: exactamente 4 opciones, una sola correcta, los distractores salen de errores típicos (signo, paso omitido, operación invertida). Si son numéricas, ordénalas de menor a mayor. La clave no siempre en la misma letra. Decide de antemano la posición de la clave repartiéndola por igual entre A, B, C y D (en este lote: una cuarta parte en cada letra) y elige los distractores para que, al ordenarlos, la clave caiga ahí (p. ej., clave en A: los tres distractores mayores que ella; clave en D: los tres menores).
 5. `explanations`: una por opción, en el mismo orden; para la correcta di por qué es correcta, para cada distractor qué error lleva a ella.
 6. `solution`: solución verificada paso a paso (markdown + LaTeX). `hint`: una pista que oriente sin dar el resultado.
 7. `check.answer`: el valor de la clave como expresión de SymPy (ej. "Rational(3,4)", "2*sqrt(3)", "15"). Para opción múltiple, `check.options`: el valor SymPy de cada opción en orden, o null si la opción no es numérica (ej. una expresión con x se escribe como expresión SymPy en x; un enunciado verbal es null).

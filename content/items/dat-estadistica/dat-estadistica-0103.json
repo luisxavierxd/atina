@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El precio por kilo de tortilla en cinco tortillerías de Toluca fue $18, 22, 19, 25$ y $21$ pesos. ¿Cuál es el rango de los precios?",
+  "options": [
+    "$7$",
+    "$21$",
+    "$25$",
+    "$43$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $25-18=7$.",
+    "Es la media aproximada de los precios, no la diferencia.",
+    "Es el precio máximo, no el rango.",
+    "Suma el mayor y el menor en lugar de restarlos."
+  ],
+  "solution": "Mayor $=25$, menor $=18$. Rango $=25-18=7$ pesos.",
+  "hint": "Rango = valor máximo menos valor mínimo.",
+  "check": {
+    "answer": "7",
+    "options": [
+      "7",
+      "21",
+      "25",
+      "43"
+    ]
+  }
+}

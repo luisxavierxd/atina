@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un laboratorio de Guanajuato agrupó el tiempo de reacción de $20$ voluntarios:\n\n| Tiempo (s) | $0$–$10$ | $10$–$20$ | $20$–$30$ |\n|---|---|---|---|\n| Voluntarios | $4$ | $6$ | $10$ |\n\nUsando el punto medio de cada intervalo, ¿cuál es la media estimada del tiempo, en segundos?",
+  "options": [
+    "$15$",
+    "$18$",
+    "$20$",
+    "$360$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el punto medio del intervalo central, sin ponderar.",
+    "Correcta: $\\frac{4(5)+6(15)+10(25)}{20}=18$.",
+    "Es el total de voluntarios.",
+    "Es la suma estimada; falta dividir entre $20$."
+  ],
+  "solution": "Puntos medios: $5,15,25$. Suma: $20+90+250=360$. Media: $360\\div20=18$ s.",
+  "hint": "Usa el punto medio como el valor de cada intervalo y pondera con la frecuencia.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "360"
+    ]
+  }
+}

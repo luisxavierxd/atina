@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un club de $40$ socios, $18$ practican ciclismo, $15$ practican natación y $6$ practican ambos deportes. Si se elige un socio al azar, ¿cuál es la probabilidad de que practique al menos uno de los dos deportes?",
+  "options": [
+    "$\\frac{13}{40}$",
+    "$\\frac{21}{40}$",
+    "$\\frac{27}{40}$",
+    "$\\frac{33}{40}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la probabilidad de que no practique ninguno.",
+    "Restó 12 (el doble de los que practican ambos).",
+    "Correcta: $\\frac{18+15-6}{40}=\\frac{27}{40}$.",
+    "Sumó 18 y 15 sin restar a quienes practican ambos."
+  ],
+  "solution": "Unión: $18+15-6=27$ socios.\n\n$P=\\frac{27}{40}$.",
+  "hint": "Los que practican ambos se contaron dos veces.",
+  "check": {
+    "answer": "Rational(27,40)",
+    "options": [
+      "Rational(13,40)",
+      "Rational(21,40)",
+      "Rational(27,40)",
+      "Rational(33,40)"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una función $f(x)=ax^2+bx+c$ cumple $f(1)=4$, $f(-1)=6$ y $f(2)=9$. ¿Cuánto vale $f(3)$?",
+  "options": [
+    "$12$",
+    "$15$",
+    "$18$",
+    "$24$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Toma $c=-3$.",
+    "Toma $c=0$.",
+    "Correcto: $f(x)=2x^2-x+3$.",
+    "Toma $b=+1$."
+  ],
+  "solution": "$f(1)-f(-1)=2b=-2\\Rightarrow b=-1$; $a+c=5$; $4a+c=11$. Luego $a=2$, $c=3$. $f(3)=18-3+3=18$.",
+  "hint": "Resta las dos primeras ecuaciones.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "24"
+    ]
+  }
+}

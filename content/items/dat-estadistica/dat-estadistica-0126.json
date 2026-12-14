@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Las estaturas de un grupo de basquetbol en Durango tienen un rango de $15$ cm. Cada estatura se multiplica por $3$ y luego se suma $2$ para un modelo de escala. ¿Cuál es el rango de los nuevos valores?",
+  "options": [
+    "$15$",
+    "$17$",
+    "$45$",
+    "$47$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Cree que el rango no cambia.",
+    "Suma $2$ al rango sin multiplicar.",
+    "Correcta: el rango se multiplica por $3$ y la suma no lo afecta.",
+    "Multiplica por $3$ pero también suma $2$ al rango: sumar una constante a todos no cambia el rango."
+  ],
+  "solution": "Nuevo máximo $-$ nuevo mínimo $=(3M+2)-(3m+2)=3(M-m)=45$.",
+  "hint": "Sumar una constante a todos no cambia las diferencias.",
+  "check": {
+    "answer": "45",
+    "options": [
+      "15",
+      "17",
+      "45",
+      "47"
+    ]
+  }
+}

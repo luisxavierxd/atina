@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un taxi cobra con tarifa lineal: $2$ km cuestan $\\$38$ y $7$ km cuestan $\\$78$. ¿Cuánto cuesta un viaje de $10$ km?",
+  "options": [
+    "$80$",
+    "$102$",
+    "$108$",
+    "$118$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sólo multiplicó $8\\cdot10$.",
+    "Correcta: $m=8$, banderazo $22$; $22+80=102$.",
+    "Extrapoló sumando $\\$10$ por km desde $78$.",
+    "Sumó $80$ a $38$."
+  ],
+  "solution": "$m=\\frac{78-38}{5}=8$; $y=8x+22$; $y(10)=102$.",
+  "hint": "Halla la pendiente y la tarifa fija.",
+  "check": {
+    "answer": "102",
+    "options": [
+      "80",
+      "102",
+      "108",
+      "118"
+    ]
+  }
+}

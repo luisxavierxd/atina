@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un hexágono regular de baldosa tiene perímetro de $24\\text{ cm}$ y apotema de $2\\sqrt{3}\\text{ cm}$. ¿Cuál es su área, en $\\text{cm}^2$?",
+  "options": [
+    "$12\\sqrt{3}$",
+    "$24$",
+    "$24\\sqrt{3}$",
+    "$48\\sqrt{3}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Divide entre 4 en vez de entre 2.",
+    "Incorrecta. Ignora el factor $\\sqrt3$ del apotema.",
+    "Correcta. $\\frac{24\\cdot2\\sqrt3}{2}=24\\sqrt3$.",
+    "Incorrecta. Olvida dividir entre 2."
+  ],
+  "solution": "$A=\\frac{P\\cdot a}{2}=\\frac{24\\cdot2\\sqrt3}{2}=24\\sqrt3\\text{ cm}^2$.",
+  "hint": "Área de un polígono regular: perímetro por apotema entre 2.",
+  "check": {
+    "answer": "24*sqrt(3)",
+    "options": [
+      "12*sqrt(3)",
+      "24",
+      "24*sqrt(3)",
+      "48*sqrt(3)"
+    ]
+  }
+}

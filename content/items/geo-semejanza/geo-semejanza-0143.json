@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0143",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un triángulo rectángulo de catetos $15\\text{ cm}$ y $20\\text{ cm}$ se inscribe un cuadrado con un vértice en el ángulo recto y el vértice opuesto sobre la hipotenusa. ¿Cuánto mide su lado, en cm?",
+  "options": [
+    "$\\frac{60}{7}$",
+    "$10$",
+    "$12$",
+    "$17.5$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. $\\frac{15-s}{15}=\\frac{s}{20}\\Rightarrow s=\\frac{60}{7}$.",
+    "Incorrecta. Toma la mitad del cateto de $20$.",
+    "Incorrecta. Es la altura sobre la hipotenusa.",
+    "Incorrecta. Toma el promedio de los catetos."
+  ],
+  "solution": "El triángulo pequeño sobre el cateto de $15$ es semejante al grande: $\\frac{15-s}{15}=\\frac{s}{20}\\Rightarrow300-20s=15s\\Rightarrow s=\\frac{60}{7}\\text{ cm}$.",
+  "hint": "Aparece un triángulo pequeño semejante al original arriba del cuadrado.",
+  "check": {
+    "answer": "Rational(60,7)",
+    "options": [
+      "Rational(60,7)",
+      "10",
+      "12",
+      "Rational(35,2)"
+    ]
+  }
+}

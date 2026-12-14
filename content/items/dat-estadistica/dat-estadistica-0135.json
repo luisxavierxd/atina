@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Los visitantes (en miles) de una zona arqueológica de Yucatán pasaron de $80$ en 2022 a $100$ en 2023. ¿En qué porcentaje aumentó el número de visitantes?",
+  "options": [
+    "$20$",
+    "$25$",
+    "$80$",
+    "$125$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Divide el aumento entre $100$ en vez de entre el valor inicial $80$.",
+    "Correcta: $\\frac{20}{80}=25\\%$.",
+    "Es el valor inicial, no el porcentaje.",
+    "Es el porcentaje que representa $100$ respecto a $80$, no el aumento."
+  ],
+  "solution": "Aumento: $100-80=20$. Porcentaje respecto al valor inicial: $\\frac{20}{80}=0.25=25\\%$.",
+  "hint": "El porcentaje de cambio se calcula respecto al valor inicial.",
+  "check": {
+    "answer": "25",
+    "options": [
+      "20",
+      "25",
+      "80",
+      "125"
+    ]
+  }
+}

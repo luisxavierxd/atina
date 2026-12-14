@@ -1,0 +1,27 @@
+{
+  "id": "geo-analitica-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Las rutas $2x-3y=6$ y $x+2y=11$ se cruzan. ¿Cuál es la abscisa del cruce?",
+  "answer": "45/7",
+  "accept": [
+    "6.43"
+  ],
+  "solution": "$x=11-2y$; $22-7y=6$; $y=\\frac{16}{7}$; $x=\\frac{45}{7}$.",
+  "hint": "Despeja $x$ de la segunda.",
+  "check": {
+    "answer": "Rational(45,7)"
+  }
+}

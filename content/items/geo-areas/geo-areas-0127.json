@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.55,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un parque de Guadalajara hay un jardín con forma de semicírculo cuyo diámetro mide $10\\text{ m}$. ¿Cuál es su área, en $\\text{m}^2$?",
+  "options": [
+    "$6.25\\pi$",
+    "$12.5\\pi$",
+    "$25\\pi$",
+    "$50\\pi$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Divide entre 4, como si fuera un cuarto de círculo.",
+    "Correcta. Radio $5$: $\\frac{\\pi\\cdot25}{2}=12.5\\pi$.",
+    "Incorrecta. Es el área del círculo completo.",
+    "Incorrecta. Usa el diámetro como radio y divide entre 2: $\\frac{\\pi\\cdot 10^2}{2}$."
+  ],
+  "solution": "$r=5$. $A=\\frac{\\pi r^2}{2}=\\frac{25\\pi}{2}=12.5\\pi\\text{ m}^2$.",
+  "hint": "Primero obtén el radio a partir del diámetro.",
+  "check": {
+    "answer": "Rational(25,2)*pi",
+    "options": [
+      "Rational(25,4)*pi",
+      "Rational(25,2)*pi",
+      "25*pi",
+      "50*pi"
+    ]
+  }
+}

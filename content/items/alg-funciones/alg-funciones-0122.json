@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.15,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La función $f(x)=x^2+bx+7$ tiene su vértice en $x=-3$. ¿Cuánto vale $f(1)$?",
+  "options": [
+    "$2$",
+    "$11$",
+    "$14$",
+    "$20$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Usa $b=-6$.",
+    "Toma $x=-b$, así $b=3$.",
+    "Correcto: $b=6$ y $f(1)=1+6+7$.",
+    "Toma $b=12$."
+  ],
+  "solution": "$-\\frac{b}{2}=-3\\Rightarrow b=6$. $f(1)=1+6+7=14$.",
+  "hint": "El vértice está en $x=-b/(2a)$.",
+  "check": {
+    "answer": "14",
+    "options": [
+      "2",
+      "11",
+      "14",
+      "20"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una torre se observa desde dos puntos alineados con su base: desde el más cercano el ángulo de elevación es de $60^\\circ$ y desde el más lejano de $30^\\circ$. Los puntos están a $40\\text{ m}$ entre sí. Con $\\tan30^\\circ=\\frac{\\sqrt3}{3}$ y $\\tan60^\\circ=\\sqrt3$, ¿cuál es la altura de la torre, en metros?",
+  "options": [
+    "$20$",
+    "$20\\sqrt{3}$",
+    "$40$",
+    "$40\\sqrt{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Divide $40$ entre $2$ sin usar las tangentes.",
+    "Correcta. $h\\sqrt3-\\frac{h}{\\sqrt3}=40\\Rightarrow h\\cdot\\frac{2}{\\sqrt3}=40\\Rightarrow h=20\\sqrt3$.",
+    "Incorrecta. Toma la distancia entre los puntos como la altura.",
+    "Incorrecta. Supone que la distancia cercana es $40$ y usa solo una tangente."
+  ],
+  "solution": "Sea $h$ la altura: distancias $\\frac{h}{\\sqrt3}$ y $h\\sqrt3$. Su diferencia es $40$: $h\\left(\\sqrt3-\\frac{1}{\\sqrt3}\\right)=\\frac{2h}{\\sqrt3}=40\\Rightarrow h=20\\sqrt3\\text{ m}$.",
+  "hint": "Escribe cada distancia horizontal como $h/\\tan$ y réstalas.",
+  "check": {
+    "answer": "20*sqrt(3)",
+    "options": [
+      "20",
+      "20*sqrt(3)",
+      "40",
+      "40*sqrt(3)"
+    ]
+  }
+}

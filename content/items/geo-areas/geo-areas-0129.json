@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El perímetro de una cancha rectangular es de $36\\text{ m}$ y su largo es el doble de su ancho. ¿Cuál es su área, en $\\text{m}^2$?",
+  "options": [
+    "$72$",
+    "$81$",
+    "$144$",
+    "$288$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta. Ancho $6$, largo $12$: $6\\cdot12=72$.",
+    "Incorrecta. Supone un cuadrado de lado $9$.",
+    "Incorrecta. Toma ancho $12$ y largo $12$.",
+    "Incorrecta. Plantea $w+2w=36$ (semiperímetro mal usado): ancho $12$, largo $24$."
+  ],
+  "solution": "$2(w+2w)=36\\Rightarrow 6w=36\\Rightarrow w=6$ y $\\ell=12$. Área: $6\\cdot12=72\\text{ m}^2$.",
+  "hint": "Escribe el perímetro en función del ancho.",
+  "check": {
+    "answer": "72",
+    "options": [
+      "72",
+      "81",
+      "144",
+      "288"
+    ]
+  }
+}

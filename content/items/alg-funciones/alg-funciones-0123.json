@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0123",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una parábola pasa por $(0,6)$ y corta al eje $x$ en $x=1$ y $x=3$. ¿Cuál es su valor en $x=5$?",
+  "options": [
+    "$-16$",
+    "$8$",
+    "$16$",
+    "$48$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Error de signo en el producto.",
+    "Olvida el coeficiente $a$ (usa $a=1$).",
+    "Correcto: $f(x)=2(x-1)(x-3)$.",
+    "Toma $a=6$, el valor de $f(0)$."
+  ],
+  "solution": "$f(x)=a(x-1)(x-3)$, $f(0)=3a=6\\Rightarrow a=2$. $f(5)=2\\cdot 4\\cdot 2=16$.",
+  "hint": "Usa la forma factorizada.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "-16",
+      "8",
+      "16",
+      "48"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una puerta rectangular tiene una diagonal de $17\\text{ dm}$ y un lado de $8\\text{ dm}$. ¿Cuál es su área, en $\\text{dm}^2$?",
+  "options": [
+    "$60$",
+    "$120$",
+    "$136$",
+    "$255$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Divide entre 2, como si fuera un triángulo.",
+    "Correcta. El otro lado es $\\sqrt{17^2-8^2}=15$; área $8\\cdot15=120$.",
+    "Incorrecta. Multiplica el lado por la diagonal.",
+    "Incorrecta. Multiplica la diagonal por el lado desconocido."
+  ],
+  "solution": "Pitágoras: otro lado $=\\sqrt{289-64}=15$. Área $=8\\cdot15=120\\text{ dm}^2$.",
+  "hint": "La diagonal forma un triángulo rectángulo con los lados.",
+  "check": {
+    "answer": "120",
+    "options": [
+      "60",
+      "120",
+      "136",
+      "255"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0105",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La siguiente tabla da las bolsas de pan dulce vendidas por día en una panadería de Oaxaca:\n\n| Día | Lun | Mar | Mié | Jue | Vie |\n|---|---|---|---|---|---|\n| Bolsas | $12$ | $18$ | $9$ | $15$ | $21$ |\n\n¿Cuántas bolsas más se vendieron el mejor día que el peor día?",
+  "options": [
+    "$9$",
+    "$12$",
+    "$21$",
+    "$30$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el valor del peor día, no la diferencia.",
+    "Correcta: $21-9=12$.",
+    "Es el valor del mejor día, no la diferencia.",
+    "Suma $21+9$ en lugar de restar."
+  ],
+  "solution": "Mejor día: viernes, $21$. Peor día: miércoles, $9$. Diferencia: $21-9=12$.",
+  "hint": "Compara el valor mayor con el menor de la tabla.",
+  "check": {
+    "answer": "12",
+    "options": [
+      "9",
+      "12",
+      "21",
+      "30"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0103",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una recta numérica de un mapa, un pozo está en $x=-4$ y una bodega en $x=10$. ¿En qué valor de $x$ está el punto medio entre ambos?",
+  "options": [
+    "$3$",
+    "$6$",
+    "$7$",
+    "$14$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $\\frac{-4+10}{2}=3$.",
+    "Sumó $-4+10$ y no dividió entre 2.",
+    "Calculó la mitad de la distancia, $\\frac{14}{2}$, no la posición.",
+    "Calculó la distancia $10-(-4)$."
+  ],
+  "solution": "$x_m=\\dfrac{-4+10}{2}=\\dfrac{6}{2}=3$.",
+  "hint": "El punto medio es el promedio de las dos posiciones.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "3",
+      "6",
+      "7",
+      "14"
+    ]
+  }
+}

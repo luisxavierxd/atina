@@ -1,0 +1,25 @@
+{
+  "id": "geo-areas-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un terreno rectangular tiene un área de $96\\text{ m}^2$ y su largo mide $12\\text{ m}$. ¿Cuántos metros mide su perímetro?",
+  "answer": "40",
+  "accept": [],
+  "solution": "Ancho $=96/12=8$. Perímetro $=2(12+8)=40$.",
+  "hint": "Obtén primero el ancho.",
+  "check": {
+    "answer": "40"
+  }
+}

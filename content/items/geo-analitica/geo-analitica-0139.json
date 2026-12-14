@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En el triángulo $A(1,1)$, $B(3,5)$, $C(k,4)$ el ángulo en $B$ es recto. ¿Cuánto vale $k$?",
+  "options": [
+    "$1$",
+    "$\\frac{5}{2}$",
+    "$5$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Resolvió $-\\frac{1}{k-3}=\\frac12$.",
+    "Igualó pendientes en lugar de usar perpendicularidad.",
+    "Correcta: pendientes $2$ y $-\\frac12$, $k=5$.",
+    "Sumó $3+5$."
+  ],
+  "solution": "$m_{AB}=2$; $m_{BC}=\\frac{-1}{k-3}=-\\frac12\\Rightarrow k=5$.",
+  "hint": "Pendientes perpendiculares.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "1",
+      "Rational(5,2)",
+      "5",
+      "8"
+    ]
+  }
+}

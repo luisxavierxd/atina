@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El punto $M(3,-1)$ es el punto medio del segmento $AB$, con $A(-2,4)$. ¿Cuál es la abscisa de $B$?",
+  "options": [
+    "$\\frac{1}{2}$",
+    "$1$",
+    "$5$",
+    "$8$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Promedió las abscisas de $A$ y $M$.",
+    "Sumó $-2+3$.",
+    "Calculó $M-A$ y no duplicó.",
+    "Correcta: $\\frac{-2+x_B}{2}=3\\Rightarrow x_B=8$."
+  ],
+  "solution": "$3=\\dfrac{-2+x_B}{2}\\Rightarrow x_B=6+2=8$.",
+  "hint": "La abscisa de $M$ es el promedio de las abscisas de $A$ y $B$.",
+  "check": {
+    "answer": "8",
+    "options": [
+      "Rational(1,2)",
+      "1",
+      "5",
+      "8"
+    ]
+  }
+}

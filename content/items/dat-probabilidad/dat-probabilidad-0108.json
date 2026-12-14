@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0108",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se escoge al azar una letra de la palabra GUADALAJARA. ¿Cuál es la probabilidad de que sea la letra A?",
+  "options": [
+    "$\\frac{1}{11}$",
+    "$\\frac{5}{11}$",
+    "$\\frac{6}{11}$",
+    "$\\frac{5}{6}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Contó la A como una sola letra favorable.",
+    "Correcta: la palabra tiene 11 letras y la A aparece 5 veces.",
+    "Es la probabilidad de que NO sea A.",
+    "Comparó las A (5) contra las otras letras (6) sin sumar el total."
+  ],
+  "solution": "G-U-A-D-A-L-A-J-A-R-A: $11$ letras, de las cuales $5$ son A.\n\n$P=\\frac{5}{11}$.",
+  "hint": "Cuenta con cuidado cuántas letras tiene la palabra y cuántas veces aparece la A.",
+  "check": {
+    "answer": "Rational(5,11)",
+    "options": [
+      "Rational(1,11)",
+      "Rational(5,11)",
+      "Rational(6,11)",
+      "Rational(5,6)"
+    ]
+  }
+}

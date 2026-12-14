@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una cisterna cilíndrica de radio interior $1\\text{ m}$ y altura $2\\text{ m}$ se llena por completo. Sabiendo que $1\\text{ m}^3=1000$ litros, ¿cuántos litros contiene? (Deja el resultado en términos de $\\pi$.)",
+  "options": [
+    "$2\\pi$",
+    "$2000\\pi$",
+    "$4000\\pi$",
+    "$8000\\pi$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Olvida convertir $\\text{m}^3$ a litros.",
+    "Correcta. $V=\\pi\\cdot1\\cdot2=2\\pi\\text{ m}^3=2000\\pi$ L.",
+    "Incorrecta. Usa el área lateral $2\\pi r h=4\\pi$ y la convierte.",
+    "Incorrecta. Toma el diámetro $2$ como radio: $\\pi\\cdot4\\cdot2$."
+  ],
+  "solution": "$V=\\pi r^2h=2\\pi\\text{ m}^3$. En litros: $2\\pi\\cdot1000=2000\\pi$.",
+  "hint": "Primero el volumen en $\\text{m}^3$ y luego conviértelo.",
+  "check": {
+    "answer": "2000*pi",
+    "options": [
+      "2*pi",
+      "2000*pi",
+      "4000*pi",
+      "8000*pi"
+    ]
+  }
+}

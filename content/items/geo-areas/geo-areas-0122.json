@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0122",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una rueda de la fortuna de feria tiene una circunferencia exterior formada por un círculo de radio $7\\text{ m}$. ¿Cuál es la longitud de esa circunferencia, en metros? (Deja el resultado en términos de $\\pi$.)",
+  "options": [
+    "$7\\pi$",
+    "$14\\pi$",
+    "$28\\pi$",
+    "$49\\pi$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Usa $\\pi r$ y olvida el factor 2.",
+    "Correcta. $C=2\\pi r=2\\pi\\cdot 7=14\\pi$.",
+    "Incorrecta. Duplica dos veces: $2\\pi\\cdot 2r$.",
+    "Incorrecta. Usa $\\pi r^2$, que es el área, no la longitud."
+  ],
+  "solution": "$C=2\\pi r=2\\pi(7)=14\\pi\\text{ m}$.",
+  "hint": "La longitud de la circunferencia es $2\\pi r$.",
+  "check": {
+    "answer": "14*pi",
+    "options": [
+      "7*pi",
+      "14*pi",
+      "28*pi",
+      "49*pi"
+    ]
+  }
+}

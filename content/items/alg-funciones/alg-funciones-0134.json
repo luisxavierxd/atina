@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuál es el área del triángulo formado por la recta $3x+4y=24$ y los dos ejes coordenados?",
+  "options": [
+    "$12$",
+    "$14$",
+    "$24$",
+    "$48$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Divide entre 2 dos veces.",
+    "Suma las intersecciones $8+6$.",
+    "Correcto: $\\frac{8\\cdot 6}{2}$.",
+    "Olvida la mitad de base por altura."
+  ],
+  "solution": "Cortes: $(8,0)$ y $(0,6)$. Área $=\\frac{8\\cdot 6}{2}=24$.",
+  "hint": "Halla primero los cortes con los ejes.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "12",
+      "14",
+      "24",
+      "48"
+    ]
+  }
+}

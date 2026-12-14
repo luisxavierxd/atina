@@ -1,0 +1,25 @@
+{
+  "id": "geo-semejanza-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos conos semejantes tienen alturas de $6\\text{ cm}$ y $9\\text{ cm}$. ¿Cuál es la razón entre el volumen del menor y el del mayor? Escríbela como fracción.",
+  "answer": "8/27",
+  "accept": [],
+  "solution": "Razón lineal $\\frac69=\\frac23$; razón de volúmenes $\\left(\\frac23\\right)^3=\\frac{8}{27}$.",
+  "hint": "Los volúmenes se relacionan con el cubo de la razón lineal.",
+  "check": {
+    "answer": "Rational(8,27)"
+  }
+}

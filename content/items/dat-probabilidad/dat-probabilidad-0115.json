@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una ruleta de una feria de Zacatecas tiene $8$ sectores iguales: $3$ verdes, $2$ rojos, $1$ azul y $2$ blancos. ¿Cuál es la probabilidad de que la flecha se detenga en un sector que no sea verde ni rojo?",
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{5}{8}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sólo contó los sectores blancos (2 de 8).",
+    "Correcta: azul y blancos suman 3 sectores de 8.",
+    "Dividió entre los 5 sectores verdes y rojos en vez de entre los 8.",
+    "Es la probabilidad de que sea verde o rojo."
+  ],
+  "solution": "Sectores que no son verdes ni rojos: $1+2=3$.\n\n$P=\\frac{3}{8}$.",
+  "hint": "Cuenta directamente los sectores que sí cumplen.",
+  "check": {
+    "answer": "Rational(3,8)",
+    "options": [
+      "Rational(1,4)",
+      "Rational(3,8)",
+      "Rational(3,5)",
+      "Rational(5,8)"
+    ]
+  }
+}

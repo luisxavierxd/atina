@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El siguiente diagrama de tallo y hoja muestra las edades de $9$ visitantes a un museo en Tuxtla Gutiérrez.\n\n| Tallo | Hojas |\n|---|---|\n| $2$ | $1\\ 4\\ 8$ |\n| $3$ | $0\\ 5\\ 7\\ 9$ |\n| $4$ | $2\\ 6$ |\n\n¿Cuál es la mediana de las edades?",
+  "options": [
+    "$30$",
+    "$35$",
+    "$37$",
+    "$46$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el primer dato de la fila del tallo $3$.",
+    "Correcta: el quinto dato es $35$.",
+    "Es el sexto dato, no el quinto.",
+    "Es el dato mayor."
+  ],
+  "solution": "Los datos son $21,24,28,30,35,37,39,42,46$. Con $9$ datos, la mediana es el quinto: $35$.",
+  "hint": "Lee los datos en orden y cuenta hasta el quinto.",
+  "check": {
+    "answer": "35",
+    "options": [
+      "30",
+      "35",
+      "37",
+      "46"
+    ]
+  }
+}

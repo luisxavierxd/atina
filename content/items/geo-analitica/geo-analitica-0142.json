@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un cuadrilátero tiene vértices $(0,0)$, $(6,0)$, $(8,5)$ y $(2,7)$. ¿Cuál es su área?",
+  "options": [
+    "$19$",
+    "$38$",
+    "$40$",
+    "$76$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Dividió entre 4.",
+    "Correcta: fórmula del zapatero $\\frac{76}{2}=38$.",
+    "Sumó áreas aproximadas.",
+    "Olvidó dividir entre 2."
+  ],
+  "solution": "Suma de productos cruzados $=76$; $A=38$.",
+  "hint": "Usa la fórmula de Gauss.",
+  "check": {
+    "answer": "38",
+    "options": [
+      "19",
+      "38",
+      "40",
+      "76"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "geo-areas-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "De una lámina cuadrada de $6\\text{ dm}$ de lado se cortan, en cada esquina, triángulos rectángulos isósceles cuyos catetos miden $1.5\\text{ dm}$. ¿Cuántos $\\text{dm}^2$ de área quedan en la lámina?",
+  "answer": "31.5",
+  "accept": [
+    "63/2"
+  ],
+  "solution": "Cada triángulo: $\\frac{1.5\\cdot1.5}{2}=1.125$. Cuatro: $4.5$. Queda $36-4.5=31.5$.",
+  "hint": "Calcula el área de un triángulo y multiplícala por cuatro.",
+  "check": {
+    "answer": "Rational(63,2)"
+  }
+}

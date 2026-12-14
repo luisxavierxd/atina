@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0126",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un triángulo tiene vértices $A(0,0)$, $B(6,0)$ y $C(0,8)$. ¿Cuánto mide la mediana desde $A$?",
+  "options": [
+    "$4$",
+    "$5$",
+    "$7$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Dio la ordenada del punto medio.",
+    "Correcta: el punto medio de $BC$ es $(3,4)$, distancia $5$.",
+    "Sumó $3+4$.",
+    "Calculó el lado $BC$."
+  ],
+  "solution": "$M=(3,4)$; $AM=\\sqrt{9+16}=5$.",
+  "hint": "Primero halla el punto medio de $BC$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "10"
+    ]
+  }
+}

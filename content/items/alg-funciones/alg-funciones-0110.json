@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una función cumple $f(x)=ax^2$ y se sabe que $f(2)=12$. ¿Cuánto vale $f(-3)$?",
+  "options": [
+    "$-27$",
+    "$18$",
+    "$27$",
+    "$36$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Piensa que $(-3)^2=-9$.",
+    "Escala proporcionalmente $12\\cdot\\frac{3}{2}$, como si fuera lineal.",
+    "Correcto: $4a=12$, $a=3$, $f(-3)=3\\cdot 9=27$.",
+    "Multiplica $12\\cdot 3$."
+  ],
+  "solution": "$f(2)=4a=12\\Rightarrow a=3$. Luego $f(-3)=3(-3)^2=27$.",
+  "hint": "Primero encuentra $a$ con el dato.",
+  "check": {
+    "answer": "27",
+    "options": [
+      "-27",
+      "18",
+      "27",
+      "36"
+    ]
+  }
+}

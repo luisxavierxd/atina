@@ -1,0 +1,27 @@
+{
+  "id": "geo-analitica-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuál es la abscisa del punto medio entre $P(3,-2)$ y $Q(8,5)$? Escribe el valor.",
+  "answer": "11/2",
+  "accept": [
+    "5.5"
+  ],
+  "solution": "$\\frac{3+8}{2}=\\frac{11}{2}$.",
+  "hint": "Promedia abscisas.",
+  "check": {
+    "answer": "Rational(11,2)"
+  }
+}

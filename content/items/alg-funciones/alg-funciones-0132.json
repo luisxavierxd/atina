@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una función lineal $f(x)=ax+b$ con $a>0$ cumple $f(f(x))=4x+9$ para todo $x$. ¿Cuánto vale $f(5)$?",
+  "options": [
+    "$-19$",
+    "$13$",
+    "$19$",
+    "$29$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Usa $a=-2$, que no cumple $a>0$.",
+    "Correcto: $a=2$, $b=3$.",
+    "Toma $b=9$.",
+    "Evalúa $f(f(5))$ en lugar de $f(5)$."
+  ],
+  "solution": "$f(f(x))=a(ax+b)+b=a^2x+ab+b$. Así $a^2=4$, $a=2$, y $3b=9$, $b=3$. $f(5)=13$.",
+  "hint": "Compón $f$ consigo misma.",
+  "check": {
+    "answer": "13",
+    "options": [
+      "-19",
+      "13",
+      "19",
+      "29"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0136",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se eligen al azar tres vértices distintos de un hexágono regular. ¿Cuál es la probabilidad de que formen un triángulo equilátero?",
+  "options": [
+    "$\\frac{1}{20}$",
+    "$\\frac{1}{10}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{3}{10}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sólo contó uno de los dos triángulos equiláteros.",
+    "Correcta: 2 triángulos equiláteros entre $\\binom63=20$ ternas.",
+    "Contó 4 ternas favorables, incluyendo triángulos que no son equiláteros.",
+    "Contó 6 ternas, las de vértices consecutivos, que son isósceles."
+  ],
+  "solution": "Ternas: $\\binom63=20$. Equiláteros: $\\{1,3,5\\}$ y $\\{2,4,6\\}$.\n\n$P=\\frac{2}{20}=\\frac1{10}$.",
+  "hint": "Hay exactamente dos triángulos equiláteros entre los vértices.",
+  "check": {
+    "answer": "Rational(1,10)",
+    "options": [
+      "Rational(1,20)",
+      "Rational(1,10)",
+      "Rational(1,5)",
+      "Rational(3,10)"
+    ]
+  }
+}

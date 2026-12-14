@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un gimnasio de Mexicali se pesó a $30$ socios y se obtuvo esta distribución:\n\n| Peso (kg) | $40$–$50$ | $50$–$60$ | $60$–$70$ | $70$–$80$ |\n|---|---|---|---|---|\n| Socios | $6$ | $11$ | $9$ | $4$ |\n\n¿Cuántos socios pesan menos de $60$ kg?",
+  "options": [
+    "$11$",
+    "$17$",
+    "$20$",
+    "$30$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Solo cuenta el intervalo $50$–$60$.",
+    "Correcta: $6+11=17$.",
+    "Suma los intervalos $50$–$60$ y $60$–$70$.",
+    "Es el total de socios."
+  ],
+  "solution": "Pesan menos de $60$ kg los de los dos primeros intervalos: $6+11=17$.",
+  "hint": "Suma las frecuencias de los intervalos por debajo de $60$.",
+  "check": {
+    "answer": "17",
+    "options": [
+      "11",
+      "17",
+      "20",
+      "30"
+    ]
+  }
+}

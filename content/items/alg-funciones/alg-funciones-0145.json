@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El volumen de agua de un tinaco, en litros, es $V(t)=40+15t$, con $t$ en minutos. ¿En cuántos minutos llega a 205 litros?",
+  "answer": "11",
+  "accept": [],
+  "solution": "$40+15t=205\\Rightarrow t=11$.",
+  "hint": "Despeja $t$.",
+  "check": {
+    "answer": "11"
+  }
+}

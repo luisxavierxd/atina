@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un triángulo rectángulo tiene catetos de $5$ y $12$ y por lo tanto hipotenusa $13$. ¿Cuánto vale la tangente del ángulo agudo opuesto al cateto de $5$?",
+  "options": [
+    "$\\frac{5}{13}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{12}{13}$",
+    "$2.4$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Es el seno, opuesto entre hipotenusa.",
+    "Correcta. $\\tan=\\frac{\\text{opuesto}}{\\text{adyacente}}=\\frac5{12}$.",
+    "Incorrecta. Es el coseno.",
+    "Incorrecta. Invierte la razón (es la cotangente)."
+  ],
+  "solution": "Opuesto $=5$ y adyacente $=12$: $\\tan\\theta=\\frac{5}{12}$.",
+  "hint": "Tangente es opuesto entre adyacente.",
+  "check": {
+    "answer": "Rational(5,12)",
+    "options": [
+      "Rational(5,13)",
+      "Rational(5,12)",
+      "Rational(12,13)",
+      "Rational(12,5)"
+    ]
+  }
+}

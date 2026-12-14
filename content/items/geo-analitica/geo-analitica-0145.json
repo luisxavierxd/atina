@@ -1,0 +1,27 @@
+{
+  "id": "geo-analitica-0145",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos pueblos están en $(-2,-1)$ y $(10,4)$ del mapa (km). ¿Cuántos kilómetros los separan en línea recta?",
+  "answer": "13",
+  "accept": [
+    "13.0"
+  ],
+  "solution": "$\\sqrt{144+25}=13$.",
+  "hint": "Distancia.",
+  "check": {
+    "answer": "13"
+  }
+}

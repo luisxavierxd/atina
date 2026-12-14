@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0106",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La probabilidad de que una tortillería de un barrio de Puebla abra un domingo es $\\frac{9}{11}$. ¿Cuál es la probabilidad de que ese domingo permanezca cerrada?",
+  "options": [
+    "$\\frac{1}{11}$",
+    "$\\frac{2}{11}$",
+    "$\\frac{2}{9}$",
+    "$\\frac{9}{11}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restó mal: tomó $\\frac{10}{11}-\\frac{9}{11}$.",
+    "Correcta: el complemento es $1-\\frac{9}{11}=\\frac{2}{11}$.",
+    "Dividió los casos de cierre entre los de apertura en vez de entre el total.",
+    "Es la probabilidad de que abra, no de que cierre."
+  ],
+  "solution": "Cerrar es el evento complementario de abrir.\n\n$P=1-\\frac{9}{11}=\\frac{2}{11}$.",
+  "hint": "La probabilidad de un evento y la de su complemento suman 1.",
+  "check": {
+    "answer": "Rational(2,11)",
+    "options": [
+      "Rational(1,11)",
+      "Rational(2,11)",
+      "Rational(2,9)",
+      "Rational(9,11)"
+    ]
+  }
+}

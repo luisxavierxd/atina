@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se elige al azar un número entero de tres cifras (del $100$ al $999$). Escribe, en forma decimal, la probabilidad de que sus tres cifras sean distintas.",
+  "answer": "0.72",
+  "accept": [],
+  "solution": "Casos favorables: $9\\cdot9\\cdot8=648$. Total: $900$.\n\n$P=\\frac{648}{900}=0.72$.",
+  "hint": "Cuenta las opciones para cada cifra sin repetir.",
+  "check": {
+    "answer": "Rational(18,25)"
+  }
+}

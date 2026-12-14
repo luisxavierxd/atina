@@ -1,0 +1,27 @@
+{
+  "id": "alg-funciones-0146",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "¿Cuál es la pendiente de la recta que pasa por $(2,3)$ y $(8,11)$? Escribe el valor como fracción o decimal.",
+  "answer": "4/3",
+  "accept": [
+    "8/6"
+  ],
+  "solution": "$\\frac{11-3}{8-2}=\\frac{8}{6}=\\frac{4}{3}$.",
+  "hint": "Cambio en $y$ entre cambio en $x$.",
+  "check": {
+    "answer": "Rational(4,3)"
+  }
+}

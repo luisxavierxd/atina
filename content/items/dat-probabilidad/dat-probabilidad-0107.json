@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un dado de ocho caras, numeradas del $1$ al $8$, se lanza una vez. ¿Cuál es la probabilidad de que salga un número mayor que $5$?",
+  "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{3}{5}$",
+    "$\\frac{5}{8}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Dividió entre los 3 resultados favorables, ignorando las 8 caras.",
+    "Correcta: favorables $6,7,8$ (3) entre 8 caras.",
+    "Dividió entre 5 en vez de entre las 8 caras.",
+    "Contó los números que no son mayores que 5 (del 1 al 5)."
+  ],
+  "solution": "Favorables: $6,7,8$, es decir $3$. Posibles: $8$.\n\n$P=\\frac{3}{8}$.",
+  "hint": "Cuenta cuántas caras cumplen y divide entre las 8 caras.",
+  "check": {
+    "answer": "Rational(3,8)",
+    "options": [
+      "Rational(1,3)",
+      "Rational(3,8)",
+      "Rational(3,5)",
+      "Rational(5,8)"
+    ]
+  }
+}

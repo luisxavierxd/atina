@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "El sueldo mensual promedio de los empleados de una fábrica en Querétaro es de $\\$7\\,500$. Si a todos se les aumenta $10\\%$, ¿cuál es el nuevo sueldo promedio, en pesos?",
+  "options": [
+    "$825$",
+    "$7510$",
+    "$8250$",
+    "$9000$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calcula solo el aumento de $10\\%$, no el nuevo promedio.",
+    "Suma $10$ pesos en lugar de $10\\%$.",
+    "Correcta: $7500\\times1.10=8250$.",
+    "Aumenta $20\\%$ en vez de $10\\%$."
+  ],
+  "solution": "Un aumento general de $10\\%$ aumenta la media en $10\\%$: $7500+750=8250$.",
+  "hint": "Si todos los datos crecen $10\\%$, ¿cómo cambia la media?",
+  "check": {
+    "answer": "8250",
+    "options": [
+      "825",
+      "7510",
+      "8250",
+      "9000"
+    ]
+  }
+}

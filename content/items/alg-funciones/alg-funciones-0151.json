@@ -1,0 +1,25 @@
+{
+  "id": "alg-funciones-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La parábola $f(x)=-x^2+8x-7$ corta al eje $x$ en $A$ y $B$ y tiene vértice $V$. ¿Cuál es el área del triángulo $ABV$?",
+  "answer": "27",
+  "accept": [],
+  "solution": "Raíces $1$ y $7$; vértice $(4,9)$; área $=\\frac{6\\cdot 9}{2}=27$.",
+  "hint": "Base entre las raíces, altura la del vértice.",
+  "check": {
+    "answer": "27"
+  }
+}

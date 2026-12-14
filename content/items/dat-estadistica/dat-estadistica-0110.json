@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0110",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una parcela de Sinaloa, cuatro surcos produjeron en promedio $20$ kg de calabaza. Un quinto surco produjo $30$ kg. ¿Cuál es el nuevo promedio de los cinco surcos?",
+  "options": [
+    "$22$",
+    "$25$",
+    "$50$",
+    "$110$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $\\frac{80+30}{5}=22$.",
+    "Promedia $20$ y $30$ como si fueran solo dos datos.",
+    "Suma el promedio y el nuevo dato.",
+    "Es la suma total; falta dividir entre $5$."
+  ],
+  "solution": "Suma de los cuatro: $4\\times20=80$. Con el nuevo: $80+30=110$. Promedio: $110\\div5=22$ kg.",
+  "hint": "Recupera primero la suma de los cuatro surcos.",
+  "check": {
+    "answer": "22",
+    "options": [
+      "22",
+      "25",
+      "50",
+      "110"
+    ]
+  }
+}

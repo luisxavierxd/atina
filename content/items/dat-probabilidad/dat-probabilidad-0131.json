@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "De diez tarjetas numeradas del $1$ al $10$ se sacan dos al azar, una tras otra y sin devolverlas. ¿Cuál es la probabilidad de que la suma de los dos números sea par?",
+  "options": [
+    "$\\frac{2}{9}$",
+    "$\\frac{4}{9}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{5}{9}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sólo contó el caso en que ambos son pares.",
+    "Correcta: ambos pares o ambos impares: $2\\cdot\\frac{5}{10}\\cdot\\frac49$.",
+    "Supuso que la segunda tarjeta es par o impar con probabilidad $\\frac12$, ignorando que no se devuelve la primera.",
+    "Es la probabilidad de que la suma sea impar."
+  ],
+  "solution": "Suma par: ambos pares o ambos impares.\n\nAmbos pares: $\\frac5{10}\\cdot\\frac49=\\frac29$; igual para impares.\n\n$P=\\frac29+\\frac29=\\frac49$.",
+  "hint": "La suma es par si los dos números tienen la misma paridad.",
+  "check": {
+    "answer": "Rational(4,9)",
+    "options": [
+      "Rational(2,9)",
+      "Rational(4,9)",
+      "Rational(1,2)",
+      "Rational(5,9)"
+    ]
+  }
+}

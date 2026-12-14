@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un examen de práctica tiene $4$ preguntas, cada una con $4$ opciones y una sola correcta. Si una persona contesta todas al azar, ¿cuál es la probabilidad de que acierte exactamente una?",
+  "options": [
+    "$\\frac{27}{256}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{81}{256}$",
+    "$\\frac{27}{64}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Olvidó multiplicar por las 4 posiciones del acierto.",
+    "Tomó la probabilidad de acertar una pregunta.",
+    "Es la probabilidad de fallar las cuatro.",
+    "Correcta: $4\\cdot\\frac14\\cdot\\left(\\frac34\\right)^3$."
+  ],
+  "solution": "Una posición acierta y 3 fallan: $\\frac14\\cdot\\left(\\frac34\\right)^3=\\frac{27}{256}$.\n\nHay $4$ posiciones: $P=4\\cdot\\frac{27}{256}=\\frac{27}{64}$.",
+  "hint": "Cuenta en cuántas preguntas puede estar el acierto.",
+  "check": {
+    "answer": "Rational(27,64)",
+    "options": [
+      "Rational(27,256)",
+      "Rational(1,4)",
+      "Rational(81,256)",
+      "Rational(27,64)"
+    ]
+  }
+}

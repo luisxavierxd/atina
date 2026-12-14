@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Sean $f(x)=2x+1$ y $g(x)=x^2$. ¿Cuál es el valor de $f(g(3))$?",
+  "options": [
+    "$7$",
+    "$19$",
+    "$49$",
+    "$63$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sólo calcula $f(3)$.",
+    "Correcto: $g(3)=9$ y $f(9)=19$.",
+    "Compone en el orden contrario: $g(f(3))=7^2$.",
+    "Multiplica $f(3)\\cdot g(3)=7\\cdot 9$ en lugar de componer."
+  ],
+  "solution": "Primero $g(3)=3^2=9$; luego $f(9)=2\\cdot 9+1=19$.",
+  "hint": "Evalúa primero la función de adentro.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "7",
+      "19",
+      "49",
+      "63"
+    ]
+  }
+}

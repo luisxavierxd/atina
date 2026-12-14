@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un juego de feria en Zapopan, las puntuaciones obtenidas fueron: $6$ puntos ($4$ jugadores), $8$ puntos ($x$ jugadores) y $10$ puntos ($2$ jugadores). La puntuación media fue de $7.5$. ¿Cuántos jugadores obtuvieron $8$ puntos?",
+  "options": [
+    "$2$",
+    "$4$",
+    "$6$",
+    "$8$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: $\\frac{44+8x}{6+x}=7.5\\Rightarrow x=2$.",
+    "Es el número de jugadores con $6$ puntos.",
+    "Es el número total de jugadores sin los de $8$ puntos.",
+    "Es la puntuación, no el número de jugadores."
+  ],
+  "solution": "Suma: $24+8x+20=44+8x$; jugadores: $6+x$. Entonces $44+8x=7.5(6+x)=45+7.5x$, de donde $0.5x=1$ y $x=2$. Comprobación: $\\frac{60}{8}=7.5$.",
+  "hint": "Escribe la media como suma ponderada entre total de jugadores.",
+  "check": {
+    "answer": "2",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ]
+  }
+}

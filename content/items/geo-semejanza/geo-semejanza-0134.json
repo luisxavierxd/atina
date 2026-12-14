@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0134",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un cable de $50\\text{ m}$ sube con un ángulo $\\theta$ tal que $\\sin\\theta=0.6$ y $\\cos\\theta=0.8$. ¿Cuántos metros avanza horizontalmente?",
+  "options": [
+    "$10$",
+    "$30$",
+    "$40$",
+    "$70$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Resta $50-40$.",
+    "Incorrecta. Es la altura ($50\\cdot0.6$).",
+    "Correcta. $50\\cdot0.8=40$.",
+    "Incorrecta. Suma $30+40$, que no es una distancia pedida."
+  ],
+  "solution": "Avance horizontal $=50\\cos\\theta=50\\cdot0.8=40\\text{ m}$.",
+  "hint": "La distancia horizontal es el cateto adyacente.",
+  "check": {
+    "answer": "40",
+    "options": [
+      "10",
+      "30",
+      "40",
+      "70"
+    ]
+  }
+}

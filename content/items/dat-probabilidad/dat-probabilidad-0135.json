@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0135",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una caja contiene $12$ focos, de los cuales $3$ están fundidos. Se toman tres focos al azar, sin reemplazo. ¿Cuál es la probabilidad de que ninguno esté fundido?",
+  "options": [
+    "$\\frac{1}{220}$",
+    "$\\frac{21}{55}$",
+    "$\\frac{27}{64}$",
+    "$\\frac{34}{55}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la probabilidad de que los tres estén fundidos.",
+    "Correcta: $\\frac{9}{12}\\cdot\\frac{8}{11}\\cdot\\frac{7}{10}$.",
+    "Supuso reemplazo: $\\left(\\frac34\\right)^3$.",
+    "Es la probabilidad de que al menos uno esté fundido."
+  ],
+  "solution": "$P=\\frac9{12}\\cdot\\frac8{11}\\cdot\\frac7{10}=\\frac{504}{1320}=\\frac{21}{55}$.",
+  "hint": "Cada extracción reduce el número de focos buenos y el total.",
+  "check": {
+    "answer": "Rational(21,55)",
+    "options": [
+      "Rational(1,220)",
+      "Rational(21,55)",
+      "Rational(27,64)",
+      "Rational(34,55)"
+    ]
+  }
+}

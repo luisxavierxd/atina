@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0117",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La parábola $f(x)=-(x+2)(x-8)$ corta al eje $x$ en dos puntos. ¿Cuál es su valor máximo?",
+  "options": [
+    "$3$",
+    "$16$",
+    "$25$",
+    "$50$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la abscisa del vértice.",
+    "Es $f(0)$, la ordenada al origen.",
+    "Correcto: vértice en $x=3$, $f(3)=25$.",
+    "Duplica el valor máximo."
+  ],
+  "solution": "El vértice está a la mitad de las raíces $-2$ y $8$: $x=3$. $f(3)=-(5)(-5)=25$.",
+  "hint": "El vértice queda a la mitad entre las raíces.",
+  "check": {
+    "answer": "25",
+    "options": [
+      "3",
+      "16",
+      "25",
+      "50"
+    ]
+  }
+}

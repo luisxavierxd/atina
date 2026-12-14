@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0150",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Cinco alumnos de un taller de pintura en Morelia dedican en promedio $7.2$ horas semanales a practicar. Se incorpora un sexto alumno que practica $8.4$ horas semanales. ¿Cuál es el nuevo promedio de horas? Escribe el resultado como decimal.",
+  "answer": "7.4",
+  "accept": [],
+  "solution": "Suma anterior: $5\\times7.2=36$. Nueva suma: $36+8.4=44.4$. Promedio: $\\frac{44.4}{6}=7.4$.",
+  "hint": "Recupera la suma anterior.",
+  "check": {
+    "answer": "Rational(37,5)"
+  }
+}

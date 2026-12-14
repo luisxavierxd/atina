@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0149",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanza una moneda $5$ veces. Escribe la probabilidad de obtener exactamente $2$ soles.",
+  "answer": "5/16",
+  "accept": [],
+  "solution": "Formas de ubicar 2 soles: $\\binom52=10$. Total: $2^5=32$.\n\n$P=\\frac{10}{32}=\\frac5{16}$.",
+  "hint": "Cuenta cuántas secuencias tienen exactamente 2 soles.",
+  "check": {
+    "answer": "Rational(5,16)"
+  }
+}

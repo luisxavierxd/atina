@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una encuesta a $80$ vecinos de una unidad habitacional en Toluca se registraron las frecuencias relativas de cuántos días a la semana usan el transporte público:\n\n| Días | $0$–$1$ | $2$–$3$ | $4$–$5$ | $6$–$7$ |\n|---|---|---|---|---|\n| Frecuencia relativa | $0.25$ | $0.35$ | $x$ | $0.15$ |\n\n¿Cuántos vecinos usan el transporte público $4$ o $5$ días?",
+  "options": [
+    "$12$",
+    "$20$",
+    "$25$",
+    "$28$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la cantidad del grupo $6$–$7$ ($0.15\\times80$).",
+    "Correcta: $x=0.25$ y $0.25\\times80=20$.",
+    "Es $x$ expresado en porcentaje, no el número de vecinos.",
+    "Es la cantidad del grupo $2$–$3$."
+  ],
+  "solution": "Las frecuencias relativas suman $1$: $x=1-0.25-0.35-0.15=0.25$. Vecinos: $0.25\\times80=20$.",
+  "hint": "Las frecuencias relativas deben sumar $1$.",
+  "check": {
+    "answer": "20",
+    "options": [
+      "12",
+      "20",
+      "25",
+      "28"
+    ]
+  }
+}

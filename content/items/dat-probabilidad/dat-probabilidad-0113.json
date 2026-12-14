@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0113",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos amigas, de manera independiente, llaman a un número de atención y cada una tiene probabilidad $\\frac{1}{5}$ de ser atendida a la primera. ¿Cuál es la probabilidad de que al menos una sea atendida a la primera?",
+  "options": [
+    "$\\frac{1}{25}$",
+    "$\\frac{9}{25}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{16}{25}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la probabilidad de que ambas sean atendidas.",
+    "Correcta: $1-\\left(\\frac45\\right)^2=\\frac{9}{25}$.",
+    "Sumó las dos probabilidades sin restar el caso en que ambas son atendidas.",
+    "Es la probabilidad de que ninguna sea atendida."
+  ],
+  "solution": "Ninguna atendida: $\\frac45\\cdot\\frac45=\\frac{16}{25}$.\n\nAl menos una: $1-\\frac{16}{25}=\\frac{9}{25}$.",
+  "hint": "Piensa en el complemento: que ninguna sea atendida.",
+  "check": {
+    "answer": "Rational(9,25)",
+    "options": [
+      "Rational(1,25)",
+      "Rational(9,25)",
+      "Rational(2,5)",
+      "Rational(16,25)"
+    ]
+  }
+}

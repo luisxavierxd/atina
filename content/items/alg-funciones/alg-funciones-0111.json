@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una recta pasa por los puntos $(1,1)$ y $(4,7)$. ¿Cuál es la pendiente de cualquier recta perpendicular a ella?",
+  "options": [
+    "$-2$",
+    "$-\\frac{1}{2}$",
+    "$\\frac{1}{2}$",
+    "$2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Sólo cambia el signo, sin invertir.",
+    "Correcto: $m=2$ y la perpendicular tiene $-\\frac{1}{m}$.",
+    "Sólo invierte, sin cambiar el signo.",
+    "Da la pendiente de la recta original (o de una paralela)."
+  ],
+  "solution": "$m=\\frac{7-1}{4-1}=2$. Perpendicular: $-\\frac{1}{2}$.",
+  "hint": "El producto de las pendientes de rectas perpendiculares es $-1$.",
+  "check": {
+    "answer": "-Rational(1,2)",
+    "options": [
+      "-2",
+      "-Rational(1,2)",
+      "Rational(1,2)",
+      "2"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Los minutos de espera de $30$ pacientes en una clínica de Pachuca se resumen así:\n\n| Minutos | $10$ | $15$ | $20$ | $25$ | $30$ |\n|---|---|---|---|---|---|\n| Pacientes | $6$ | $9$ | $6$ | $5$ | $4$ |\n\n¿Cuál es la mediana del tiempo de espera?",
+  "options": [
+    "$15$",
+    "$17.5$",
+    "$\\frac{56}{3}$",
+    "$20$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la moda y el dato número $15$, pero la mediana promedia los lugares $15$ y $16$.",
+    "Correcta: los datos $15.^{\\text{o}}$ y $16.^{\\text{o}}$ son $15$ y $20$; su promedio es $17.5$.",
+    "Es la media, no la mediana.",
+    "Es el valor central de la lista de tiempos, sin considerar las frecuencias."
+  ],
+  "solution": "Frecuencias acumuladas: $6, 15, 21, 26, 30$. Con $30$ datos, los centrales son el $15.^{\\text{o}}$ ($15$ min) y el $16.^{\\text{o}}$ ($20$ min). Mediana: $\\frac{15+20}{2}=17.5$.",
+  "hint": "Con $30$ datos, ¿qué lugares son los centrales?",
+  "check": {
+    "answer": "Rational(35,2)",
+    "options": [
+      "15",
+      "Rational(35,2)",
+      "Rational(56,3)",
+      "20"
+    ]
+  }
+}

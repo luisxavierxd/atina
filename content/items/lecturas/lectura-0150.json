@@ -1,0 +1,177 @@
+{
+  "id": "lectura-0150",
+  "version": 1,
+  "type": "passage-set",
+  "skills": [
+    {
+      "id": "lec-estructura",
+      "w": 1
+    }
+  ],
+  "b": 1.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "passageId": "lectura-0150",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "lec-estructura",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Qué función cumple el primer párrafo dentro del cuento?",
+      "options": [
+        "Presenta una actitud práctica y distante de Lucía que contrasta con lo que descubrirá después.",
+        "Describe con detalle el oficio de carpintero del señor Efrén.",
+        "Anuncia que el taller será vendido a un pariente de la familia.",
+        "Explica por qué Lucía y su padre dejaron de hablarse."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el narrador muestra que Lucía quiere despachar el trabajo sin sentimentalismos, y eso se transforma en el desarrollo.",
+        "Solo se mencionan olores y objetos; no se describe un oficio.",
+        "El comprador es alguien externo; no se dice que sea pariente.",
+        "No se habla de una ruptura entre ellos."
+      ],
+      "solution": "Lucía llega con intención de no abrir nada sin precio, actitud que el resto del cuento pone en duda.",
+      "hint": "Piensa en qué quiere Lucía al principio y qué ocurre después."
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué revela la expresión «con un golpe que sonó más fuerte de lo que quería» (líneas 12–13)?",
+      "options": [
+        "Que la caja estaba demasiado llena para cerrarse.",
+        "Que Lucía no logra ocultar del todo su molestia y su emoción.",
+        "Que Lucía quiere que el comprador escuche el ruido.",
+        "Que los objetos eran muy pesados."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Nada indica problemas con la caja.",
+        "Correcta: el golpe delata una emoción contenida que ella misma no esperaba.",
+        "No hay comprador presente en esa escena.",
+        "El texto habla de una cinta, unas llaves y lija, que no son pesadas."
+      ],
+      "solution": "El golpe excesivo muestra que Lucía reacciona con más emoción de la que quiere aceptar.",
+      "hint": "Fíjate en la contradicción entre lo que Lucía piensa y lo que su gesto expresa."
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "lit-recursos",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Qué efecto produce la repetición de la fórmula «Sobró este» (línea 20) en las etiquetas?",
+      "options": [
+        "Acentúa el desorden con el que el padre trabajaba.",
+        "Convierte una anotación técnica en una forma de memoria, que reúne los episodios familiares.",
+        "Indica que el padre cometía errores frecuentes en sus trabajos.",
+        "Sirve para que el comprador calcule el valor de las piezas."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No hay desorden: los frascos están alineados y rotulados con disciplina.",
+        "Correcta: la fórmula, repetida con fechas y nombres, vuelve cada sobrante un recuerdo de la familia.",
+        "Después se aclara que ninguno guardaba una falla.",
+        "El comprador no participa en esa escena."
+      ],
+      "solution": "La repetición enlaza obras de la casa con personas de la familia, de modo que los tornillos funcionan como recuerdos.",
+      "hint": "Observa qué acompaña a la fórmula en cada etiqueta."
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "inf-inferencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué se puede inferir sobre cómo concebía el padre los tornillos sobrantes?",
+      "options": [
+        "Como desechos que no tuvo tiempo de tirar.",
+        "Como huellas valiosas de su trabajo y de su vida con la familia.",
+        "Como un material que pensaba usar en reparaciones futuras.",
+        "Como una colección que quería vender al comprador."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Los guardó con cuidado, rotulados y fechados; no son descuido.",
+        "Correcta: no pudo tirarlos porque eran la prueba de cada obra y de su relación con los suyos.",
+        "Ningún frasco sugiere uso futuro; son restos de obras ya terminadas.",
+        "Nada sugiere un propósito comercial."
+      ],
+      "solution": "Los frascos conservan, con fecha y nombre, restos de obras hechas para la familia.",
+      "hint": "Piensa en por qué alguien rotularía y fecharía algo que no sirve."
+    },
+    {
+      "qid": "q5",
+      "skills": [
+        {
+          "id": "inf-evidencia",
+          "w": 1
+        }
+      ],
+      "b": 1.4,
+      "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
+      "options": [
+        "Líneas 27–29: «todos guardaban un trabajo terminado y un pequeño excedente que su padre no había sido capaz de tirar»",
+        "Líneas 15–17: «Adentro había frascos de vidrio, decenas, alineados con una disciplina casi militar»",
+        "Líneas 10–11: «Este último la detuvo: contenía una cinta métrica rota, tres llaves sin cerradura y un pedazo de lija envuelto en periódico»",
+        "Líneas 2–3: «Lucía había prometido terminar en una tarde: el comprador llegaba el lunes»"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Correcta: el narrador explica que cada frasco conservaba un trabajo terminado y un excedente que el padre no pudo desechar.",
+        "Describe el orden, pero no el valor que el padre les daba.",
+        "Se refiere a otro cajón, cuyo contenido Lucía considera inútil.",
+        "Trata de los plazos de Lucía, no del padre."
+      ],
+      "solution": "El narrador indica que el padre no fue capaz de tirar un excedente que conservaba de cada obra.",
+      "hint": "Busca la frase en la que el narrador explica lo que contenían los frascos.",
+      "evidenceFor": "q4"
+    },
+    {
+      "qid": "q6",
+      "skills": [
+        {
+          "id": "lit-sentido",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "Al final, ¿qué sentido adquiere la frase «Lo que sobra me lo llevo yo» (línea 36)?",
+      "options": [
+        "Lucía se queda con las herramientas más caras del taller.",
+        "Lucía decide conservar lo que su padre apreciaba, aunque otros lo juzguen sobrante.",
+        "Lucía se niega a vender el taller al comprador.",
+        "Lucía acusa al comprador de querer quedarse con lo mejor."
+      ],
+      "answer": 1,
+      "explanations": [
+        "No se mencionan herramientas caras; lo que se lleva son frascos y una cinta rota.",
+        "Correcta: la palabra sobra se carga de un valor afectivo y ella asume la herencia de su padre.",
+        "Ella acepta vender; solo separa lo que desea conservar.",
+        "No hay acusación; el tono de la respuesta es sereno."
+      ],
+      "solution": "Lucía deja lo útil al comprador y conserva lo que el padre guardaba y que ella ya reconoce como valioso.",
+      "hint": "Relaciona la frase con lo que hizo Lucía con la cinta métrica y con los frascos."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "dat-estadistica-0144",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Seis familias de una colonia de Torreón registraron cuántos minutos esperaron el camión de basura: $12, 9, 15, 8, 11$ y $13$. ¿Cuál es el promedio de espera, en minutos? Escribe la respuesta como fracción o decimal.",
+  "answer": "34/3",
+  "accept": [
+    "68/6"
+  ],
+  "solution": "Suma: $12+9+15+8+11+13=68$. Promedio: $\\frac{68}{6}=\\frac{34}{3}$ minutos.",
+  "hint": "Suma los seis tiempos y divide entre $6$.",
+  "check": {
+    "answer": "Rational(34,3)"
+  }
+}

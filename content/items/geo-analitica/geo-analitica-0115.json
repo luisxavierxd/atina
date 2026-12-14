@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0115",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un lote triangular tiene vértices $(0,0)$, $(6,0)$ y $(2,5)$ (en metros). ¿Cuál es su área en metros cuadrados?",
+  "options": [
+    "$11$",
+    "$13$",
+    "$15$",
+    "$30$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Sumó base y altura.",
+    "Sumó todas las coordenadas.",
+    "Correcta: $\\frac{6\\cdot5}{2}=15$.",
+    "Olvidó dividir entre 2."
+  ],
+  "solution": "Base $6$ sobre el eje $x$, altura $5$: $A=\\frac{6\\cdot5}{2}=15$.",
+  "hint": "La altura es la ordenada del tercer vértice.",
+  "check": {
+    "answer": "15",
+    "options": [
+      "11",
+      "13",
+      "15",
+      "30"
+    ]
+  }
+}

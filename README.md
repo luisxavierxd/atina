@@ -109,6 +109,17 @@ alumno, ninguna petición sale del navegador. El Worker (`worker/`) valida el es
 guarda IP ni encabezados y escribe una fila por sesión en D1; `.github/workflows/calibrate.yml`
 recalibra cada noche (y de forma conjunta cada mes).
 
+## Estado del banco (14 dic 2026)
+
+Metas de `content/targets.yaml` cumplidas: 2,400 reactivos de Matemáticas, 150 lecturas, 100 segmentos y
+150 reactivos de cohesión (~2,800 unidades, ~3,500 preguntas). Todo pasó los filtros automáticos.
+Pendientes de calidad:
+- **Revisión a ciegas de ~1,050 preguntas generadas por Sonnet**: la hace Gemini en las corridas
+  programadas en cuanto se reinicie su cuota semanal (17 dic); hasta entonces no se publican.
+- **Balance de la posición de la clave en Matemáticas**: B y C son la clave en 62 % de los reactivos de
+  opción múltiple (ideal 50 %), porque los distractores rodean a la clave al ordenarse. El prompt ya lo
+  corrige para lo nuevo; para lo existente falta reescribir distractores en ~220 reactivos.
+
 ## Pendiente del dueño
 
 - Nombre del proyecto (`app/brand.ts`), dominio y hosting.

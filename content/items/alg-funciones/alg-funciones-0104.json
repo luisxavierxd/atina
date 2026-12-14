@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0104",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": -1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La recta $3x+2y=12$ corta al eje $y$ en el punto $(0,k)$. ¿Cuánto vale $k$?",
+  "options": [
+    "$-\\frac{3}{2}$",
+    "$4$",
+    "$6$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es la pendiente de la recta, no la ordenada al origen.",
+    "Es la abscisa donde corta al eje $x$ (con $y=0$).",
+    "Correcto: con $x=0$, $2y=12$ y $y=6$.",
+    "Toma el término independiente sin dividirlo entre el coeficiente de $y$."
+  ],
+  "solution": "Para cortar el eje $y$ se hace $x=0$: $2y=12$, de donde $y=6$.",
+  "hint": "¿Qué valor de $x$ tienen todos los puntos del eje $y$?",
+  "check": {
+    "answer": "6",
+    "options": [
+      "-Rational(3,2)",
+      "4",
+      "6",
+      "12"
+    ]
+  }
+}

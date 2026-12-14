@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una bandera triangular de un equipo escolar tiene base de $10\\text{ cm}$ y altura de $7\\text{ cm}$. ¿Cuál es su área, en $\\text{cm}^2$?",
+  "options": [
+    "$17$",
+    "$35$",
+    "$40$",
+    "$70$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Suma base y altura.",
+    "Correcta. $\\frac{10\\cdot 7}{2}=35$.",
+    "Incorrecta. Calcula $10\\cdot 4$ sin sentido geométrico; no corresponde a la fórmula.",
+    "Incorrecta. Olvida dividir entre 2; ese es el área de un rectángulo de $10\\times 7$."
+  ],
+  "solution": "$A=\\frac{b\\cdot h}{2}=\\frac{10\\cdot 7}{2}=35\\text{ cm}^2$.",
+  "hint": "El área de un triángulo es la mitad de base por altura.",
+  "check": {
+    "answer": "35",
+    "options": [
+      "17",
+      "35",
+      "40",
+      "70"
+    ]
+  }
+}

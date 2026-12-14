@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En el trapecio $ABCD$, con $AB\\parallel CD$, las diagonales se cortan en $O$. Si $AB=12$, $CD=8$ y la diagonal $AC$ mide $30$, ¿cuánto mide $AO$?",
+  "options": [
+    "$12$",
+    "$15$",
+    "$18$",
+    "$20$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Toma $AO=AB$.",
+    "Incorrecta. Supone que $O$ es el punto medio de la diagonal.",
+    "Correcta. $\\triangle AOB\\sim\\triangle COD$ con razón $\\frac{12}{8}$: $AO=30\\cdot\\frac35=18$.",
+    "Incorrecta. Invierte la razón: $30\\cdot\\frac23$."
+  ],
+  "solution": "$\\frac{AO}{OC}=\\frac{AB}{CD}=\\frac{12}{8}=\\frac32$, así que $AO=\\frac35\\cdot30=18$.",
+  "hint": "Los triángulos que forman las bases y las diagonales son semejantes.",
+  "check": {
+    "answer": "18",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "20"
+    ]
+  }
+}

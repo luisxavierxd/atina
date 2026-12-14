@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0107",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -1.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un mapa, un mercado está en $A(1, 2)$ y una iglesia en $B(4, 6)$, con unidades en cuadras. ¿Cuántas cuadras hay en línea recta entre ambos?",
+  "options": [
+    "$1$",
+    "$5$",
+    "$7$",
+    "$25$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restó $4-3$ y usó diferencias mal elegidas.",
+    "Correcta: $\\sqrt{3^2+4^2}=5$.",
+    "Sumó $3+4$ en lugar de aplicar la fórmula de distancia.",
+    "No sacó la raíz cuadrada de $3^2+4^2$."
+  ],
+  "solution": "$d=\\sqrt{(4-1)^2+(6-2)^2}=\\sqrt{9+16}=5$.",
+  "hint": "Forma un triángulo rectángulo con las diferencias en $x$ y en $y$.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "1",
+      "5",
+      "7",
+      "25"
+    ]
+  }
+}

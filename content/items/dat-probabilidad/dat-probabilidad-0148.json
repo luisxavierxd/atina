@@ -1,0 +1,25 @@
+{
+  "id": "dat-probabilidad-0148",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Se lanzan dos dados comunes. Escribe la probabilidad de que la suma sea $9$ o más.",
+  "answer": "5/18",
+  "accept": [],
+  "solution": "Suma 9: $4$ casos; 10: $3$; 11: $2$; 12: $1$. Total $10$ de $36$.\n\n$P=\\frac{10}{36}=\\frac5{18}$.",
+  "hint": "Cuenta las parejas de cada suma.",
+  "check": {
+    "answer": "Rational(5,18)"
+  }
+}

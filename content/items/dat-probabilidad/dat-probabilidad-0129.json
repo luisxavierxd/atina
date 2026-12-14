@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": 0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una colonia, el $60\\%$ de las casas tiene internet fijo, el $35\\%$ tiene televisión de paga y el $20\\%$ tiene ambos servicios. Si se elige una casa al azar, ¿cuál es la probabilidad de que no tenga ninguno de los dos?",
+  "options": [
+    "$5\\%$",
+    "$25\\%$",
+    "$75\\%$",
+    "$95\\%$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Restó 60 y 35 de 100 sin sumar el 20 de los que tienen ambos.",
+    "Correcta: $100-(60+35-20)=25$.",
+    "Es la probabilidad de tener al menos uno.",
+    "Sumó 60 y 35 y lo tomó como la respuesta."
+  ],
+  "solution": "Al menos uno: $60+35-20=75\\%$.\n\nNinguno: $100-75=25\\%$.",
+  "hint": "Primero halla el porcentaje que tiene al menos un servicio.",
+  "check": {
+    "answer": "Rational(1,4)",
+    "options": [
+      "Rational(1,20)",
+      "Rational(1,4)",
+      "Rational(3,4)",
+      "Rational(19,20)"
+    ]
+  }
+}

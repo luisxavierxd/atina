@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": 2.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un trapecio isósceles tiene bases de $20\\text{ cm}$ y $8\\text{ cm}$, y sus lados no paralelos miden $10\\text{ cm}$ cada uno. ¿Cuál es su área, en $\\text{cm}^2$?",
+  "options": [
+    "$84$",
+    "$112$",
+    "$140$",
+    "$224$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Toma $6$ (la proyección) como altura.",
+    "Correcta. Altura $\\sqrt{100-36}=8$; $A=\\frac{28}{2}\\cdot8=112$.",
+    "Incorrecta. Usa el lado $10$ como altura.",
+    "Incorrecta. Olvida dividir entre 2."
+  ],
+  "solution": "Proyección de cada lado: $\\frac{20-8}{2}=6$. Altura $=\\sqrt{10^2-6^2}=8$. $A=\\frac{(20+8)\\cdot8}{2}=112\\text{ cm}^2$.",
+  "hint": "Baja alturas desde los extremos de la base menor.",
+  "check": {
+    "answer": "112",
+    "options": [
+      "84",
+      "112",
+      "140",
+      "224"
+    ]
+  }
+}

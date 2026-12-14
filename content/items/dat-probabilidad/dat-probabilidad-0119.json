@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0119",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Con las tarjetas $1$, $2$ y $3$ se forma un número de tres cifras colocándolas en fila al azar, sin repetir. ¿Cuál es la probabilidad de que el número formado sea par?",
+  "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{2}{3}$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Contó un solo arreglo favorable de 6.",
+    "Correcta: sólo si la tarjeta 2 queda al final; 2 de los 6 arreglos.",
+    "Supuso que par e impar son igual de probables.",
+    "Es la probabilidad de que sea impar."
+  ],
+  "solution": "Hay $3!=6$ arreglos. Es par si termina en $2$: $132$ y $312$.\n\n$P=\\frac26=\\frac13$.",
+  "hint": "Un número es par según su última cifra.",
+  "check": {
+    "answer": "Rational(1,3)",
+    "options": [
+      "Rational(1,6)",
+      "Rational(1,3)",
+      "Rational(1,2)",
+      "Rational(2,3)"
+    ]
+  }
+}

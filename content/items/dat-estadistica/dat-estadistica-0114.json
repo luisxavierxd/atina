@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0114",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La tabla muestra las edades de $9$ participantes de un taller de teatro en Puebla:\n\n| Edad | $18$ | $19$ | $20$ | $21$ |\n|---|---|---|---|---|\n| Participantes | $3$ | $2$ | $2$ | $2$ |\n\n¿Cuál es la mediana de las edades?",
+  "options": [
+    "$18$",
+    "$19$",
+    "$\\frac{58}{3}$",
+    "$19.5$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la moda (la edad más frecuente), no la mediana.",
+    "Correcta: el quinto dato ordenado es $19$.",
+    "Es la media.",
+    "Promedia $19$ y $20$, que no son los centrales."
+  ],
+  "solution": "Hay $9$ datos; la mediana es el quinto. Ordenados: $18,18,18,19,19,\\dots$; el quinto es $19$.",
+  "hint": "Con $9$ datos, el valor central ocupa el lugar $5$.",
+  "check": {
+    "answer": "19",
+    "options": [
+      "18",
+      "19",
+      "Rational(58,3)",
+      "Rational(39,2)"
+    ]
+  }
+}

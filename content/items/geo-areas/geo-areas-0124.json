@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0124",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "La sección lateral de una rampa de patinetas tiene forma de trapecio con bases de $12\\text{ dm}$ y $8\\text{ dm}$ y altura de $5\\text{ dm}$. ¿Cuál es su área, en $\\text{dm}^2$?",
+  "options": [
+    "$40$",
+    "$50$",
+    "$60$",
+    "$100$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Multiplica solo la base menor por la altura.",
+    "Correcta. $\\frac{(12+8)\\cdot5}{2}=50$.",
+    "Incorrecta. Multiplica solo la base mayor por la altura.",
+    "Incorrecta. Olvida dividir entre 2."
+  ],
+  "solution": "$A=\\frac{(B+b)h}{2}=\\frac{(12+8)(5)}{2}=50\\text{ dm}^2$.",
+  "hint": "Promedia las dos bases y multiplica por la altura.",
+  "check": {
+    "answer": "50",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "100"
+    ]
+  }
+}

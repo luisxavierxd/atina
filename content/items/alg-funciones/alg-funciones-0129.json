@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0129",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Sean $f(x)=2x+1$ y $g(x)=x^2$. ¿Cuál es la suma de los valores de $x$ para los que $f(g(x))=g(f(x))$?",
+  "options": [
+    "$-2$",
+    "$0$",
+    "$2$",
+    "$4$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcto: $x=0$ y $x=-2$.",
+    "Sólo encuentra $x=0$ al simplificar.",
+    "Error de signo al resolver $x+2=0$.",
+    "Duplica la suma."
+  ],
+  "solution": "$f(g(x))=2x^2+1$ y $g(f(x))=(2x+1)^2=4x^2+4x+1$. Igualando: $2x^2+4x=0$, $x=0$ o $x=-2$. Suma $-2$.",
+  "hint": "Desarrolla $(2x+1)^2$.",
+  "check": {
+    "answer": "-2",
+    "options": [
+      "-2",
+      "0",
+      "2",
+      "4"
+    ]
+  }
+}

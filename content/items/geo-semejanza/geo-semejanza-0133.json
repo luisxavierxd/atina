@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0133",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un poste de luz de $6\\text{ m}$ de altura ilumina a una persona de $1.5\\text{ m}$ que está de pie a $9\\text{ m}$ del poste. ¿Cuánto mide su sombra, en metros?",
+  "options": [
+    "$2.25$",
+    "$3$",
+    "$4.5$",
+    "$6$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Incorrecta. Usa $9\\cdot\\frac{1.5}{6}$, sin considerar que la sombra se suma a la distancia.",
+    "Correcta. $\\frac{x}{x+9}=\\frac{1.5}{6}\\Rightarrow x=3$.",
+    "Incorrecta. Divide $9$ entre $2$ sin usar la proporción.",
+    "Incorrecta. Toma la altura del poste como la sombra."
+  ],
+  "solution": "Triángulos semejantes: $\\frac{x}{x+9}=\\frac{1.5}{6}=\\frac14\\Rightarrow4x=x+9\\Rightarrow x=3\\text{ m}$.",
+  "hint": "El triángulo pequeño (persona y sombra) es semejante al grande (poste y sombra más distancia).",
+  "check": {
+    "answer": "3",
+    "options": [
+      "Rational(9,4)",
+      "3",
+      "Rational(9,2)",
+      "6"
+    ]
+  }
+}

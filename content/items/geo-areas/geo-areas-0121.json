@@ -1,0 +1,42 @@
+{
+  "id": "geo-areas-0121",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-areas",
+      "w": 1
+    }
+  ],
+  "b": -1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un dado de madera para un juego de mesa es un cubo de arista $4\\text{ dm}$. ¿Cuál es su volumen, en $\\text{dm}^3$?",
+  "options": [
+    "$12$",
+    "$16$",
+    "$64$",
+    "$96$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Multiplica $3\\cdot 4$ en lugar de elevar al cubo.",
+    "Incorrecta. Es el área de una sola cara, $4^2$.",
+    "Correcta. $V=a^3=4^3=64$.",
+    "Incorrecta. Es el área total, $6\\cdot 4^2=96$, no el volumen."
+  ],
+  "solution": "$V=a^3=4^3=64\\text{ dm}^3$.",
+  "hint": "El volumen de un cubo es la arista multiplicada por sí misma tres veces.",
+  "check": {
+    "answer": "64",
+    "options": [
+      "12",
+      "16",
+      "64",
+      "96"
+    ]
+  }
+}

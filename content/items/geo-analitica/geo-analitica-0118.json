@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0118",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Los puntos $A(1,2)$, $B(3,6)$ y $C(5,k)$ están alineados. ¿Cuál es el valor de $k$?",
+  "options": [
+    "$8$",
+    "$9$",
+    "$10$",
+    "$12$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Sumó 2 a la ordenada $6$ y no 4.",
+    "Sumó $1$ por cada unidad de $x$.",
+    "Correcta: pendiente $2$; $k=6+2\\cdot2=10$.",
+    "Duplicó $6$."
+  ],
+  "solution": "$m_{AB}=\\frac{6-2}{3-1}=2$. De $B$ a $C$ avanza 2 en $x$: $k=6+4=10$.",
+  "hint": "La pendiente entre puntos alineados es constante.",
+  "check": {
+    "answer": "10",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ]
+  }
+}

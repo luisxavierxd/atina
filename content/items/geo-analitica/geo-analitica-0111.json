@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0111",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": -0.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un canal de riego sigue la recta $6x-2y=9$. ¿Cuál es su pendiente?",
+  "options": [
+    "$-3$",
+    "$\\frac{1}{3}$",
+    "$3$",
+    "$6$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Se equivocó de signo al despejar $y$.",
+    "Tomó la razón inversa de los coeficientes.",
+    "Correcta: $y=3x-\\frac{9}{2}$, $m=3$.",
+    "Tomó el coeficiente de $x$ sin despejar."
+  ],
+  "solution": "$-2y=-6x+9\\Rightarrow y=3x-\\frac{9}{2}$; pendiente $3$.",
+  "hint": "Despeja $y$.",
+  "check": {
+    "answer": "3",
+    "options": [
+      "-3",
+      "Rational(1,3)",
+      "3",
+      "6"
+    ]
+  }
+}

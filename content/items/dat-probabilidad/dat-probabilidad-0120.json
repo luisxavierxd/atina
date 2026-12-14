@@ -1,0 +1,42 @@
+{
+  "id": "dat-probabilidad-0120",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un patio cuadrado de $8$ m de lado hay una fuente circular inscrita (toca los cuatro lados). Cae una gota de lluvia en un punto al azar del patio. ¿Cuál es la probabilidad de que caiga dentro de la fuente?",
+  "options": [
+    "$\\frac{\\pi}{16}$",
+    "$\\frac{1}{\\pi}$",
+    "$\\frac{\\pi}{8}$",
+    "$\\frac{\\pi}{4}$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Usó un área de $4\\pi$ para la fuente (radio 2), que no corresponde al radio 4.",
+    "Invirtió el cociente de áreas y omitió el factor del radio.",
+    "Calculó el área del círculo como $\\pi r$ en lugar de $\\pi r^2$.",
+    "Correcta: $\\frac{16\\pi}{64}=\\frac{\\pi}{4}$."
+  ],
+  "solution": "Radio $=4$: área del círculo $=16\\pi$; área del patio $=64$.\n\n$P=\\frac{16\\pi}{64}=\\frac{\\pi}{4}$.",
+  "hint": "Compara el área de la fuente con el área del patio.",
+  "check": {
+    "answer": "pi/4",
+    "options": [
+      "pi/16",
+      "1/pi",
+      "pi/8",
+      "pi/4"
+    ]
+  }
+}

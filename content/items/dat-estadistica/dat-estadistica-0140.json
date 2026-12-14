@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0140",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 2.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En un curso de $40$ estudiantes de Tijuana, el promedio de los hombres fue $70$ y el de las mujeres $80$; el promedio de todo el grupo fue $76$. ¿Cuántas mujeres hay en el grupo?",
+  "options": [
+    "$16$",
+    "$20$",
+    "$24$",
+    "$30$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el número de hombres.",
+    "Supone grupos iguales, pero entonces el promedio sería $75$.",
+    "Correcta: $m=24$, $h=16$ y $\\frac{1120+1920}{40}=76$.",
+    "Con $30$ mujeres y $10$ hombres el promedio sería $77.5$."
+  ],
+  "solution": "Sean $h$ hombres y $m=40-h$ mujeres: $70h+80(40-h)=76(40)$, o sea $3200-10h=3040$, $h=16$ y $m=24$.",
+  "hint": "Plantea la suma de calificaciones con una sola incógnita.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "16",
+      "20",
+      "24",
+      "30"
+    ]
+  }
+}

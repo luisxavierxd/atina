@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una gráfica circular de $480$ turistas que visitaron Bacalar, los sectores miden $120^\\circ$ (lancha), $90^\\circ$ (kayak), $75^\\circ$ (snorkel) y $75^\\circ$ (senderismo). ¿Cuántos turistas más eligieron la actividad más popular que la menos popular?",
+  "options": [
+    "$45$",
+    "$60$",
+    "$100$",
+    "$160$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es la diferencia de ángulos ($120-75$), no de personas.",
+    "Correcta: $160-100=60$.",
+    "Es la cantidad de la actividad menos popular.",
+    "Es la cantidad de la actividad más popular."
+  ],
+  "solution": "Cada $1^\\circ$ equivale a $\\frac{480}{360}=\\frac43$ turistas. Lancha: $160$; snorkel y senderismo: $100$. Diferencia: $60$.",
+  "hint": "Convierte cada ángulo en número de personas.",
+  "check": {
+    "answer": "60",
+    "options": [
+      "45",
+      "60",
+      "100",
+      "160"
+    ]
+  }
+}

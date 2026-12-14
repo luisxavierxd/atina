@@ -1,0 +1,25 @@
+{
+  "id": "dat-estadistica-0151",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Tres grupos de una escuela de Chihuahua presentaron un examen: el grupo A, con $10$ alumnos, obtuvo promedio $6$; el grupo B, con $20$ alumnos, promedio $7$; y el grupo C, con $10$ alumnos, promedio $9$. ¿Cuál es el promedio de los $40$ alumnos? Escribe el resultado como decimal.",
+  "answer": "7.25",
+  "accept": [],
+  "solution": "Suma total: $60+140+90=290$. Promedio: $\\frac{290}{40}=7.25$.",
+  "hint": "No promedies los promedios: pondera por el tamaño del grupo.",
+  "check": {
+    "answer": "Rational(29,4)"
+  }
+}

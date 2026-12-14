@@ -1,0 +1,42 @@
+{
+  "id": "alg-funciones-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "alg-funciones",
+      "w": 1
+    }
+  ],
+  "b": 0.5,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un plan de internet cobra 90 pesos fijos más 2 pesos por cada minuto de uso extra; otro cobra 150 pesos fijos más 1 peso por minuto extra. ¿Cuánto cuestan ambos cuando coinciden?",
+  "options": [
+    "$60$ pesos",
+    "$150$ pesos",
+    "$210$ pesos",
+    "$270$ pesos"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Es el número de minutos, no el costo.",
+    "Es el costo fijo del segundo plan.",
+    "Correcto: $90+2m=150+m$ da $m=60$.",
+    "Mezcla los planes: $150+2\\cdot 60$."
+  ],
+  "solution": "$90+2m=150+m\\Rightarrow m=60$. Costo: $90+120=210$.",
+  "hint": "Iguala los costos de ambos planes.",
+  "check": {
+    "answer": "210",
+    "options": [
+      "60",
+      "150",
+      "210",
+      "270"
+    ]
+  }
+}

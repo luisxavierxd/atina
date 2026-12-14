@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0132",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 1,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Una recta pasa por $(2,5)$ y es perpendicular a $y=-\\frac12x+3$. ¿En qué abscisa corta el eje $x$?",
+  "options": [
+    "$-1$",
+    "$-\\frac{1}{2}$",
+    "$\\frac{1}{2}$",
+    "$2$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Dividió mal en $0=2x+1$.",
+    "Correcta: $y=2x+1$, $x=-\\frac12$.",
+    "Perdió el signo.",
+    "Tomó la pendiente."
+  ],
+  "solution": "$m=2$; $5=4+b$, $b=1$; $0=2x+1\\Rightarrow x=-\\frac12$.",
+  "hint": "La perpendicular tiene pendiente $2$.",
+  "check": {
+    "answer": "Rational(-1,2)",
+    "options": [
+      "-1",
+      "Rational(-1,2)",
+      "Rational(1,2)",
+      "2"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0131",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un círculo tiene como diámetro el segmento de $(-1,2)$ a $(5,10)$. ¿Cuánto mide su radio?",
+  "options": [
+    "$5$",
+    "$10$",
+    "$25$",
+    "$100$"
+  ],
+  "answer": 0,
+  "explanations": [
+    "Correcta: diámetro $=10$, radio $5$.",
+    "Dio el diámetro.",
+    "Dio $r^2$.",
+    "Dio el cuadrado del diámetro."
+  ],
+  "solution": "$d=\\sqrt{36+64}=10$; $r=5$.",
+  "hint": "Calcula la longitud del segmento.",
+  "check": {
+    "answer": "5",
+    "options": [
+      "5",
+      "10",
+      "25",
+      "100"
+    ]
+  }
+}

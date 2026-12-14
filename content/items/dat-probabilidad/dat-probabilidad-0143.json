@@ -1,0 +1,28 @@
+{
+  "id": "dat-probabilidad-0143",
+  "version": 1,
+  "type": "grid",
+  "skills": [
+    {
+      "id": "dat-probabilidad",
+      "w": 1
+    }
+  ],
+  "b": -0.7,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos sensores independientes detectan un fallo con probabilidades $\\frac25$ y $\\frac14$, respectivamente. Escribe la probabilidad de que ambos lo detecten.",
+  "answer": "1/10",
+  "accept": [
+    "0.1",
+    "2/20"
+  ],
+  "solution": "$\\frac25\\cdot\\frac14=\\frac{2}{20}=\\frac1{10}$.",
+  "hint": "Eventos independientes: multiplica.",
+  "check": {
+    "answer": "Rational(1,10)"
+  }
+}

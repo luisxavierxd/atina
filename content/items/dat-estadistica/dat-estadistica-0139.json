@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0139",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.8,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Ocho trabajadores de una cooperativa de Michoacán ganan en promedio $\\$15$ mil mensuales. ¿Cuántos trabajadores nuevos, cada uno con $\\$21$ mil mensuales, deben contratarse para que el promedio de todos suba a $\\$17$ mil?",
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$8$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Con $2$ nuevos el promedio sería $16.2$, aún menor que $17$.",
+    "Con $3$ nuevos el promedio sería $\\frac{183}{11}\\approx16.6$, menor que $17$.",
+    "Correcta: $\\frac{120+21k}{8+k}=17\\Rightarrow k=4$.",
+    "Con $8$ nuevos el promedio sería $18$, mayor que $17$."
+  ],
+  "solution": "$120+21k=17(8+k)=136+17k\\Rightarrow 4k=16\\Rightarrow k=4$. Comprobación: $\\frac{204}{12}=17$.",
+  "hint": "Plantea suma total entre número total de trabajadores.",
+  "check": {
+    "answer": "4",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ]
+  }
+}

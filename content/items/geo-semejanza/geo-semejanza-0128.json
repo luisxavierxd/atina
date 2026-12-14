@@ -1,0 +1,42 @@
+{
+  "id": "geo-semejanza-0128",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-semejanza",
+      "w": 1
+    }
+  ],
+  "b": -0.3,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos triángulos son semejantes con razón de lados $\\frac23$ (del menor al mayor). Si el menor tiene un área de $36\\text{ cm}^2$, ¿cuál es el área del mayor, en $\\text{cm}^2$?",
+  "options": [
+    "$24$",
+    "$54$",
+    "$81$",
+    "$144$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Incorrecta. Multiplica por $\\frac23$ en vez de ampliar.",
+    "Incorrecta. Multiplica solo por la razón lineal $\\frac32$.",
+    "Correcta. Razón de áreas $\\frac49$: $36\\cdot\\frac94=81$.",
+    "Incorrecta. Multiplica por $4$, usando el cuadrado del numerador."
+  ],
+  "solution": "La razón de áreas es el cuadrado: $\\left(\\frac32\\right)^2=\\frac94$. Área mayor: $36\\cdot\\frac94=81\\text{ cm}^2$.",
+  "hint": "Las áreas se relacionan con el cuadrado de la razón de semejanza.",
+  "check": {
+    "answer": "81",
+    "options": [
+      "24",
+      "54",
+      "81",
+      "144"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0142",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 1.9,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Dos mesas de dominó en Campeche anotaron sus puntos: la mesa A, $3, 7, 9, 11, 15$; la mesa B, $2, 5, 8, 12, 13, 14$. Si se juntan los $11$ puntajes, ¿cuál es la mediana del conjunto?",
+  "options": [
+    "$8$",
+    "$9$",
+    "$9.5$",
+    "$10$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Es el quinto dato ordenado, no el sexto.",
+    "Correcta: el sexto dato ordenado es $9$.",
+    "Promedia las medianas de A ($9$) y B ($10$).",
+    "Es la mediana de la mesa B."
+  ],
+  "solution": "Ordenados: $2,3,5,7,8,9,11,12,13,14,15$. Con $11$ datos la mediana es el sexto: $9$. (No es el promedio de las medianas.)",
+  "hint": "Junta y ordena todos los datos antes de buscar el centro.",
+  "check": {
+    "answer": "9",
+    "options": [
+      "8",
+      "9",
+      "Rational(19,2)",
+      "10"
+    ]
+  }
+}

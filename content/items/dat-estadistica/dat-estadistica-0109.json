@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0109",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": -1.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "En una tienda de abarrotes de Tlaxcala se vendieron $10$ bolsas de frijol: $3$ a $\\$10$ cada una, $2$ a $\\$15$ y $5$ a $\\$20$. ¿Cuál es el precio promedio por bolsa vendida?",
+  "options": [
+    "$15$",
+    "$16$",
+    "$20$",
+    "$160$"
+  ],
+  "answer": 1,
+  "explanations": [
+    "Promedia los tres precios sin considerar cuántas bolsas se vendieron de cada uno.",
+    "Correcta: $\\frac{30+30+100}{10}=16$.",
+    "Es el precio que más bolsas tuvo (la moda), no el promedio.",
+    "Es el ingreso total; falta dividir entre $10$ bolsas."
+  ],
+  "solution": "Ingreso: $3(10)+2(15)+5(20)=30+30+100=160$. Promedio: $160\\div10=16$ pesos.",
+  "hint": "Pondera cada precio por el número de bolsas.",
+  "check": {
+    "answer": "16",
+    "options": [
+      "15",
+      "16",
+      "20",
+      "160"
+    ]
+  }
+}

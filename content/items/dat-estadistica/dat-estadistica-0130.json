@@ -1,0 +1,42 @@
+{
+  "id": "dat-estadistica-0130",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "dat-estadistica",
+      "w": 1
+    }
+  ],
+  "b": 0.6,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Siete grupos de una preparatoria de Veracruz tienen en promedio $18$ alumnos. Al cerrarse un grupo, los seis restantes quedan con un promedio de $17$ alumnos. ¿Cuántos alumnos tenía el grupo que cerró?",
+  "options": [
+    "$1$",
+    "$17$",
+    "$18$",
+    "$24$"
+  ],
+  "answer": 3,
+  "explanations": [
+    "Es la diferencia entre los dos promedios.",
+    "Es el promedio de los grupos restantes.",
+    "Es el promedio original de los siete grupos.",
+    "Correcta: $126-102=24$."
+  ],
+  "solution": "Total inicial: $7\\times18=126$. Total final: $6\\times17=102$. Grupo que cerró: $126-102=24$ alumnos.",
+  "hint": "Calcula el total antes y después.",
+  "check": {
+    "answer": "24",
+    "options": [
+      "1",
+      "17",
+      "18",
+      "24"
+    ]
+  }
+}

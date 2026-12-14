@@ -1,0 +1,42 @@
+{
+  "id": "geo-analitica-0127",
+  "version": 1,
+  "type": "mc",
+  "skills": [
+    {
+      "id": "geo-analitica",
+      "w": 1
+    }
+  ],
+  "b": 0.4,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-2sn8-cc"
+  },
+  "stem": "Un camino recto sube $30$ m al avanzar $200$ m horizontales, desde $(0,0)$ hasta $(200,30)$. ¿Cuál es su pendiente?",
+  "options": [
+    "$\\frac{1}{20}$",
+    "$\\frac{3}{23}$",
+    "$\\frac{3}{20}$",
+    "$\\frac{20}{3}$"
+  ],
+  "answer": 2,
+  "explanations": [
+    "Calculó $10/200$.",
+    "Dividió entre $230$.",
+    "Correcta: $\\frac{30}{200}=\\frac{3}{20}$.",
+    "Invirtió el cociente."
+  ],
+  "solution": "$m=\\frac{30}{200}=\\frac{3}{20}$.",
+  "hint": "Divide el cambio vertical entre el horizontal.",
+  "check": {
+    "answer": "Rational(3,20)",
+    "options": [
+      "Rational(1,20)",
+      "Rational(3,23)",
+      "Rational(3,20)",
+      "Rational(20,3)"
+    ]
+  }
+}
