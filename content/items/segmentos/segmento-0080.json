@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0080",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.2,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0080",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Qué enunciado contradice la postura del texto y debe eliminarse?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Plantea una objeción que el texto responde en (7).",
+        "Afirma que el ajedrez es aburrido, lo que contradice la defensa del texto.",
+        "Aporta un beneficio más del ajedrez.",
+        "Responde a la objeción de los padres."
+      ],
+      "solution": "El enunciado (5) va contra la tesis del texto y no se rebate después; eliminarlo da coherencia argumentativa.",
+      "hint": "Busca la idea que va en contra de la tesis sin ser una objeción refutada.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (2) y (3)?",
+      "options": [
+        "(2) y (3): Este juego exige a los niños concentrarse durante largos periodos, por lo tanto obliga a anticipar las consecuencias de cada jugada.",
+        "(2) y (3): Este juego exige concentrarse durante largos periodos, obliga a anticipar las consecuencias de cada jugada.",
+        "(2) y (3): Este juego exige a los niños concentrarse durante largos periodos, mientras que obliga a anticipar las consecuencias de cada jugada.",
+        "(2) y (3): Este juego exige a los niños concentrarse durante largos periodos y anticipar las consecuencias de cada jugada."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Presenta como consecuencia lo que es una segunda exigencia.",
+        "Une con coma sin conector y pierde a los destinatarios.",
+        "«Mientras que» introduce un contraste inexistente.",
+        "Coordina ambas exigencias con «y» sin repetir el verbo ni perder información."
+      ],
+      "solution": "Ambas ideas son exigencias paralelas del juego y se coordinan con «y».",
+      "hint": "Define si las ideas son paralelas o si una causa la otra.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (7) concreta la idea de «un tiempo breve»?",
+      "options": [
+        "(7): Sin embargo, bastaría con una sesión semanal de una hora, en el horario del taller, para obtener esos beneficios.",
+        "(7): Sin embargo, bastaría con dedicarle muy poco tiempo para obtener esos beneficios.",
+        "(7): Sin embargo, bastaría con jugar todos los días toda la mañana para obtener esos beneficios.",
+        "(7): Sin embargo, bastaría con un tiempo que no afecte nada para obtener esos beneficios."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Da una duración y un momento concretos y responde a la objeción.",
+        "Repite la vaguedad con otras palabras.",
+        "Contradice la objeción: propone dedicar mucho tiempo.",
+        "Es otra expresión vaga."
+      ],
+      "solution": "Particularizar es dar una frecuencia y duración concretas que respondan a la objeción de los padres.",
+      "hint": "Busca el dato exacto que responda a la objeción.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué enunciado conviene agregar después de (4) como argumento adicional a favor?",
+      "options": [
+        "El ajedrez tiene sesenta y cuatro casillas, la mitad blancas y la mitad negras.",
+        "Algunos niños prefieren jugar en el celular.",
+        "También fomenta la paciencia, pues cada decisión requiere pensarse antes de ejecutarse.",
+        "Hay torneos de ajedrez en varios países del mundo."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un dato del tablero que no argumenta.",
+        "Introduce una preferencia contraria sin refutarla.",
+        "Añade otro beneficio coherente con los anteriores.",
+        "Es información general que no argumenta a favor de incluirlo en la escuela."
+      ],
+      "solution": "En un texto argumentativo, la adición debe sumar una razón en favor de la tesis.",
+      "hint": "Busca la razón que apoye la tesis.",
+      "operation": "adición"
+    }
+  ]
+}

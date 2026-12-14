@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0084",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.95,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0084",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué enunciado aporta menos al argumento por limitarse a enunciar una obviedad y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (4)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Define algo que el lector ya sabe y no sustenta la tesis.",
+        "Es la concesión que permite el contraste posterior.",
+        "Presenta un problema concreto del turismo masivo.",
+        "Introduce la objeción a la concesión y desarrolla la tesis."
+      ],
+      "solution": "El enunciado (2) es una definición evidente que no contribuye a la argumentación; los demás desarrollan la tesis.",
+      "hint": "Descarta lo que no apoya ni matiza la tesis.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-cohesion",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4) conservando el contraste?",
+      "options": [
+        "(3) y (4): Es cierto que genera empleos en hoteles, restaurantes y transporte, porque suelen ser temporales y mal pagados.",
+        "(3) y (4): Es cierto que genera empleos en hoteles, restaurantes y transporte y suelen ser temporales y mal pagados.",
+        "(3) y (4): Es cierto que genera empleos en hoteles, restaurantes y transporte; sin embargo, suelen ser temporales y mal pagados.",
+        "(3) y (4): Genera empleos en hoteles, restaurantes y transporte, por eso son temporales y mal pagados."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Porque» introduce una causa inexistente entre ambas ideas.",
+        "La conjunción «y» suma ideas que en realidad se oponen y pierde el contraste.",
+        "Mantiene la concesión y el contraste con «sin embargo», precedido de punto y coma.",
+        "Invierte la relación: presenta la precariedad como consecuencia de los empleos."
+      ],
+      "solution": "La estructura concesiva exige un conector adversativo; la clave lo coloca con la puntuación adecuada.",
+      "hint": "Reconoce la relación adversativa entre «es cierto que» y la segunda idea.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura de (6) sustituye la enumeración de negocios por un término general conservando el contraste?",
+      "options": [
+        "(6): Los comercios tradicionales son reemplazados por otros negocios.",
+        "(6): Los comercios tradicionales son reemplazados por negocios pensados solo para el visitante.",
+        "(6): Los comercios tradicionales son reemplazados por tiendas de souvenirs, cadenas de comida rápida y hoteles de lujo.",
+        "(6): Los comercios tradicionales son reemplazados por negocios que venden artesanías."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es tan general que se pierde el contraste con lo tradicional.",
+        "Engloba souvenirs y cadenas de comida rápida y mantiene la crítica al enfoque turístico.",
+        "Alarga la lista y agrega un elemento nuevo; no generaliza.",
+        "Cambia el sentido: las artesanías no son lo que el texto critica."
+      ],
+      "solution": "La generalización debe resumir la enumeración con una categoría que mantenga el sentido crítico.",
+      "hint": "Identifica qué tienen en común los negocios nombrados.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué enunciado conviene agregar al final para cerrar la argumentación de forma coherente con la tesis?",
+      "options": [
+        "En cualquier caso, lo más sensato sería prohibir por completo la llegada de turistas.",
+        "De este modo, el turismo podría convertirse en un aliado del desarrollo local y no en una amenaza para sus habitantes.",
+        "Hace unos años, yo visité un pueblo en el que me atendieron muy bien.",
+        "Los pueblos pequeños tienen paisajes y tradiciones muy variados."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Propone una medida extrema que contradice las propuestas moderadas de (8) y (9).",
+        "Cierra retomando la tesis y la propuesta: regular para que el turismo beneficie a la comunidad.",
+        "Introduce una anécdota personal que no cierra la argumentación.",
+        "Es una afirmación general que no concluye el razonamiento."
+      ],
+      "solution": "Un cierre argumentativo debe retomar la tesis y las propuestas sin contradecirlas ni salirse del tema.",
+      "hint": "Verifica que el cierre sea congruente con las medidas planteadas.",
+      "operation": "adición"
+    }
+  ]
+}

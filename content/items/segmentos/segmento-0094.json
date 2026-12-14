@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0094",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0094",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.7,
+      "stem": "¿Qué enunciado debe eliminarse porque no se relaciona con la noticia?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Menciona un partido de futbol, que no tiene relación con el tianguis.",
+        "Informa de los precios, dato pertinente.",
+        "Informa sobre la asistencia esperada.",
+        "Informa del horario, dato útil para el lector."
+      ],
+      "solution": "El enunciado (5) trata de un suceso deportivo ajeno al tianguis; sin él, la noticia mantiene su enfoque.",
+      "hint": "Busca el dato que no ayuda a informar sobre el tianguis.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (6) y (7)?",
+      "options": [
+        "(6) y (7): El tianguis abrirá todos los sábados de diez de la mañana a seis de la tarde, aunque se instalará hasta finales de diciembre.",
+        "(6) y (7): El tianguis abrirá todos los sábados de diez de la mañana a seis de la tarde, el tianguis se instalará hasta finales de diciembre.",
+        "(6) y (7): El tianguis abrirá todos los sábados, de diez de la mañana a seis de la tarde, hasta finales de diciembre.",
+        "(6) y (7): El tianguis abrirá todos los sábados hasta finales de diciembre."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Aunque» expresa una oposición que no existe.",
+        "Repite el sujeto y une dos oraciones solo con una coma.",
+        "Reúne el día, el horario y la duración en una sola oración sin repetir.",
+        "Elimina el horario, información útil para el lector."
+      ],
+      "solution": "La clave conserva toda la información en una oración fluida y sin repeticiones.",
+      "hint": "Comprueba que no se pierda ningún dato al unir.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál reescritura de (2) sustituye la lista por un término general conservando el sentido?",
+      "options": [
+        "(2): Participan veinte puestos que venden algo de lectura.",
+        "(2): Participan veinte puestos que venden novelas y otras cosas.",
+        "(2): Participan veinte puestos que venden novelas, cuentos, poemarios, ensayos y crónicas.",
+        "(2): Participan veinte puestos que venden obras literarias."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es ambigua y poco natural.",
+        "Mantiene solo un elemento y añade «otras cosas», que es impreciso.",
+        "Alarga la lista en vez de generalizar.",
+        "«Obras literarias» abarca novelas, cuentos, poemarios y ensayos."
+      ],
+      "solution": "Un término que englobe la enumeración, como «obras literarias», es la generalización adecuada.",
+      "hint": "Busca el concepto que incluya todos los géneros mencionados.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para completar la noticia?",
+      "options": [
+        "Los libros más antiguos de la biblioteca están en mal estado.",
+        "La entrada es gratuita y las familias pueden llevar libros propios para intercambiarlos.",
+        "La plaza central fue construida hace más de cien años.",
+        "El futbol es muy popular entre los jóvenes de la colonia."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Habla de otra biblioteca y de otro tema.",
+        "Aporta información útil sobre el acceso y la participación.",
+        "Es un dato histórico sin relación con el evento.",
+        "Introduce un tema deportivo ya descartado."
+      ],
+      "solution": "Un dato práctico sobre el acceso al evento complementa la información de la noticia.",
+      "hint": "La adición debe aportar algo útil sobre el tianguis.",
+      "operation": "adición"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0081",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.15,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0081",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál reescritura de (4) sustituye la lista de animales por un término general sin perder sentido?",
+      "options": [
+        "(4): Después visitamos la sala de mamíferos, donde vimos algunas cosas.",
+        "(4): Después visitamos la sala de mamíferos, donde vimos osos y jaguares.",
+        "(4): Después visitamos la sala de mamíferos, donde vimos osos, jaguares, venados, lobos y coyotes disecados.",
+        "(4): Después visitamos la sala de mamíferos, donde vimos ejemplares disecados de especies mexicanas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«Algunas cosas» es demasiado vago.",
+        "Solo reduce la lista; no usa un término general.",
+        "Alarga la lista en vez de generalizar.",
+        "Agrupa los animales en una categoría sin perder la idea de que estaban disecados."
+      ],
+      "solution": "La generalización reemplaza la enumeración por una categoría que la abarque.",
+      "hint": "Busca el término que reúna los animales de la lista.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué enunciado debe eliminarse porque no corresponde al informe de la visita?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (8)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Habla de los estudios de una hermana, ajeno al recorrido.",
+        "Informa de la duración y la guía.",
+        "Describe la última sala visitada.",
+        "Informa del regreso, parte del relato."
+      ],
+      "solution": "El enunciado (5) agrega un dato personal que no pertenece a la visita.",
+      "hint": "Busca el dato que no forma parte del recorrido.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (7) la hace más precisa?",
+      "options": [
+        "(7): Los alumnos hicieron muchas preguntas de diversos temas.",
+        "(7): Los alumnos hicieron preguntas porque querían terminar rápido.",
+        "(7): Los alumnos hicieron muchas preguntas sobre la extinción de los dinosaurios y la dieta de los jaguares.",
+        "(7): Los alumnos hicieron preguntas, y la guía las respondió todas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Mantiene la vaguedad.",
+        "Atribuye una intención que no aparece en el texto.",
+        "Especifica los temas de las preguntas y se relaciona con las salas visitadas.",
+        "Añade información sobre la guía pero no concreta las preguntas."
+      ],
+      "solution": "Particularizar es indicar sobre qué eran las preguntas, con temas coherentes con la visita.",
+      "hint": "Busca el detalle que concrete «muchas preguntas».",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué enunciado conviene agregar al final del informe para concluir?",
+      "options": [
+        "Los museos suelen cerrar los lunes por mantenimiento.",
+        "En conclusión, la visita permitió reconocer la diversidad de especies y la importancia de protegerlas.",
+        "Compramos recuerdos en la tienda del museo.",
+        "La entrada al museo cuesta lo mismo para todos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un dato práctico ajeno a las conclusiones.",
+        "Cierra el informe con una valoración basada en lo observado.",
+        "Es un detalle anecdótico que no concluye.",
+        "Es información administrativa que no concluye."
+      ],
+      "solution": "Un informe termina con una conclusión derivada de lo observado; la clave resume el aprendizaje.",
+      "hint": "Piensa qué idea sintetiza el recorrido.",
+      "operation": "adición"
+    }
+  ]
+}

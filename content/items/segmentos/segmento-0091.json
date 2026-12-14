@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0091",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0091",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4) evitando repeticiones y sin alterar el sentido?",
+      "options": [
+        "(3) y (4): En el Valle de México, la extracción constante ha provocado hundimientos de varios centímetros por año; en consecuencia, calles, drenajes, tuberías y cimientos de edificios.",
+        "(3) y (4): En el Valle de México, la extracción constante ha provocado hundimientos de varios centímetros por año, aunque dañan calles, drenajes, tuberías y cimientos de edificios.",
+        "(3) y (4): En el Valle de México, la extracción constante ha provocado hundimientos de varios centímetros por año que dañan calles, drenajes, tuberías y cimientos de edificios.",
+        "(3) y (4): En el Valle de México, la extracción constante ha provocado hundimientos de varios centímetros por año y los hundimientos dañan calles, drenajes, tuberías y cimientos de edificios."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Deja sin verbo la segunda parte: la oración queda incompleta.",
+        "«Aunque» introduce una concesión que no existe.",
+        "La oración de relativo «que dañan» retoma «hundimientos» sin repetirlos y conserva toda la información.",
+        "Repite «hundimientos» innecesariamente."
+      ],
+      "solution": "La clave subordina (4) como relativa de «hundimientos», lo que evita la repetición y mantiene el sentido.",
+      "hint": "Busca una forma de unir sin repetir el sujeto y sin conectores incorrectos.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Cuál reescritura de (8) sustituye la enumeración de acciones por una formulación general sin perder lo esencial?",
+      "options": [
+        "(8): Para revertir la tendencia se requieren medidas que disminuyan la extracción y aumenten la recarga de los acuíferos.",
+        "(8): Para revertir la tendencia se requieren medidas.",
+        "(8): Para revertir la tendencia se requiere reducir fugas y reutilizar el agua tratada.",
+        "(8): Para revertir la tendencia se requiere cambiar los hábitos de consumo de la población."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Agrupa las tres acciones según su efecto (menos extracción, más recarga) y conserva el sentido.",
+        "Es tan vaga que pierde el objetivo de las acciones.",
+        "Omite una de las acciones; reduce la lista pero no generaliza.",
+        "Introduce una idea nueva que el texto no menciona."
+      ],
+      "solution": "Generalizar es agrupar acciones concretas en una categoría informativa; la clave las agrupa por su efecto sobre el acuífero.",
+      "hint": "Busca qué tienen en común las tres acciones.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué enunciado debe eliminarse porque no se vincula con las consecuencias de la sobreexplotación?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Describe una consecuencia sobre la calidad del agua.",
+        "Señala una consecuencia económica de los hundimientos.",
+        "Define cuándo un acuífero está sobreexplotado; es necesario.",
+        "Habla del consumo de agua embotellada, sin conexión directa con la sobreexplotación."
+      ],
+      "solution": "El enunciado (6) no se relaciona causalmente con el tema y desvía la secuencia de consecuencias.",
+      "hint": "Identifica qué enunciado no es consecuencia ni explicación del problema.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 2,
+      "stem": "¿Cuál reescritura de (7) concreta la idea de que reparar es «caro» de manera coherente con el texto?",
+      "options": [
+        "(7): Reparar la infraestructura dañada resulta caro, aunque el gobierno cuenta con recursos suficientes.",
+        "(7): Reparar la infraestructura dañada, como tuberías de agua y drenaje, implica gastos millonarios que finalmente paga la población con sus impuestos.",
+        "(7): Reparar la infraestructura dañada resulta caro, por eso conviene no repararla.",
+        "(7): Reparar la infraestructura dañada es muy complicado y muy costoso para todos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Contradice la idea de que reparar es un problema económico.",
+        "Concreta qué se repara y quién asume el costo sin alterar el sentido.",
+        "Propone una conclusión absurda y no particulariza.",
+        "Repite la idea con otras palabras sin concretarla."
+      ],
+      "solution": "Particularizar es dar ejemplos y datos específicos de la afirmación; la clave nombra la infraestructura y quién paga.",
+      "hint": "Busca la opción que añada precisión sin contradecir el texto.",
+      "operation": "particularización"
+    }
+  ]
+}

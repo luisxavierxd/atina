@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0085",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.03,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0085",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado debe eliminarse porque rompe la referencia de «Esa diferencia» y no pertenece al informe?",
+      "options": [
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Aporta los valores bajos, necesarios para el informe.",
+        "Explica la diferencia entre aula y patio; es clave.",
+        "Indica el método de medición.",
+        "Expresa una preferencia personal ajena al informe e interrumpe la relación entre (5) y (7)."
+      ],
+      "solution": "El enunciado (6) es irrelevante para el informe y separa «Esa diferencia» de su antecedente en (5).",
+      "hint": "Busca el enunciado que interpone una idea ajena entre una comparación y su explicación.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura de (2) precisa los momentos de medición de forma coherente con (3) y (4)?",
+      "options": [
+        "(2): Se tomaron mediciones a las ocho, a las doce y a las dos de la tarde.",
+        "(2): Se tomaron mediciones a las seis, a las diez y a las cuatro de la tarde.",
+        "(2): Se tomaron mediciones en cuatro horarios distintos a lo largo del día.",
+        "(2): Se tomaron mediciones a las ocho y a las doce de la mañana."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Concreta tres horarios que incluyen las ocho y las dos de la tarde, mencionadas en (3) y (4).",
+        "Los horarios no incluyen las ocho ni las dos de la tarde, así que contradice (3) y (4).",
+        "Cuantifica los horarios, pero no los precisa y no confirma los citados después.",
+        "Omite las dos de la tarde, que (4) menciona como momento de medición."
+      ],
+      "solution": "Particularizar debe ser coherente con el resto del texto: la clave incluye las horas que luego se citan.",
+      "hint": "Contrasta los horarios con los que aparecen en (3) y (4).",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4)?",
+      "options": [
+        "(3) y (4): Los valores más altos se registraron a las ocho, cuando llegan los autos que dejan a los alumnos, y los más bajos a las dos de la tarde, cuando el tránsito ya se había dispersado.",
+        "(3) y (4): Los valores más altos se registraron a las ocho, cuando llegan los autos que dejan a los alumnos, por lo tanto los valores más bajos se registraron a las dos de la tarde.",
+        "(3) y (4): Los valores más altos y más bajos se registraron a las ocho y a las dos de la tarde.",
+        "(3) y (4): Los valores más altos se registraron a las ocho y los más bajos, cuando el tránsito ya se había dispersado."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Coordina los dos extremos, evita repetir el verbo y conserva las causas de cada uno.",
+        "«Por lo tanto» presenta como consecuencia lo que es un contraste, y omite la explicación del tránsito.",
+        "No aclara cuál valor corresponde a cada hora y pierde las explicaciones.",
+        "Omite la hora de los valores bajos y la causa de los altos."
+      ],
+      "solution": "La clave conserva todos los datos y emplea elipsis del verbo en la segunda parte.",
+      "hint": "Verifica que cada hora siga ligada a su valor y a su explicación.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Qué enunciado conviene agregar al final para dar continuidad al estudio?",
+      "options": [
+        "El club de ciencias fue fundado hace tres años por un grupo de alumnos.",
+        "Los sensores portátiles se fabrican en varios países.",
+        "Se propone repetir las mediciones en temporada de lluvias para comprobar si el patrón se mantiene.",
+        "La contaminación del aire causa muchos problemas de salud en las ciudades."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un dato histórico del club que no continúa el estudio.",
+        "Es información técnica general que no da continuidad.",
+        "Propone un seguimiento metodológico coherente con los hallazgos y las recomendaciones.",
+        "Es una afirmación general que no se relaciona con el estudio concreto."
+      ],
+      "solution": "Un informe suele cerrar con una propuesta de seguimiento derivada de sus resultados.",
+      "hint": "Busca el enunciado que prolongue la investigación.",
+      "operation": "adición"
+    }
+  ]
+}

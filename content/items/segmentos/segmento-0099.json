@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0099",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.17,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0099",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué enunciado debe eliminarse por no guardar relación con el tema?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (8)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Explica cómo se distinguen las familias artesanas.",
+        "Da el origen y la particularidad oaxaqueña.",
+        "Cierra con la difusión actual de las piezas.",
+        "Habla de autos eléctricos, un asunto ajeno a los alebrijes."
+      ],
+      "solution": "El enunciado (7) rompe la unidad temática al tratar de vehículos.",
+      "hint": "Busca la oración que no habla de los alebrijes.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): Después la lijan y la dejan secar al sol, luego pintan cada figura con motivos geométricos, y no hay más.",
+        "(4) y (5): Después la lijan, la dejan secar al sol y luego pintan cada figura con motivos geométricos.",
+        "(4) y (5): Después la lijan y la dejan secar al sol, porque pintan cada figura con motivos geométricos.",
+        "(4) y (5): Después la lijan y luego pintan cada figura."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Añade una frase innecesaria y mantiene comas encadenadas.",
+        "Enlaza los tres pasos en orden y sin perder información.",
+        "«Porque» establece una causa que no existe entre los pasos.",
+        "Omite el secado y los motivos geométricos."
+      ],
+      "solution": "La clave conserva la secuencia de pasos en una sola oración coordinada.",
+      "hint": "Comprueba que el orden y la información se mantengan.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (6) concreta la idea de «rasgos propios»?",
+      "options": [
+        "(6): Cada familia de artesanos desarrolla rasgos propios, como una paleta de colores o un patrón de puntos, que la distinguen.",
+        "(6): Cada familia de artesanos desarrolla rasgos que son distintos de los de otras familias.",
+        "(6): Cada familia de artesanos desarrolla rasgos propios y comparte con otras familias los mismos diseños.",
+        "(6): Cada familia de artesanos trabaja con madera de copal de la región."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Da ejemplos concretos de rasgos distintivos.",
+        "Repite la idea con otras palabras sin concretar.",
+        "Se contradice: dice que son propios y a la vez comunes.",
+        "Cambia el tema hacia el material."
+      ],
+      "solution": "Particularizar es ejemplificar lo general; la clave da ejemplos específicos de rasgos.",
+      "hint": "Busca ejemplos concretos de lo que distingue a cada familia.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.5,
+      "stem": "¿Qué enunciado conviene agregar al final del párrafo para concluirlo?",
+      "options": [
+        "Los alebrijes también pueden hacerse con papel y cartón.",
+        "Hay fábricas que producen figuras de plástico muy parecidas.",
+        "Por ello, comprar un alebrije ayuda a sostener el oficio de muchas familias oaxaqueñas.",
+        "El copal es un árbol que crece en climas cálidos."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Introduce una variante del material que no concluye la idea.",
+        "Sugiere competencia industrial, ajena al sentido artesanal.",
+        "Concluye vinculando la venta con la preservación del oficio.",
+        "Es un dato botánico que no cierra el párrafo."
+      ],
+      "solution": "Un cierre que conecta la difusión con el sostén del oficio da unidad al párrafo.",
+      "hint": "La adición final debe derivarse de lo ya dicho.",
+      "operation": "adición"
+    }
+  ]
+}

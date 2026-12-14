@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0100",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.13,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0100",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué enunciado repite lo dicho en (2) y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (1)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Informa de una tarea realizada y no repite nada.",
+        "Informa de la venta del material.",
+        "Repite con otras palabras que el PET se usa para envases de bebidas.",
+        "Presenta el dato principal del informe."
+      ],
+      "solution": "El enunciado (3) reitera la idea de (2) sin aportar información nueva.",
+      "hint": "Compara (2) con los enunciados cercanos.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): Los alumnos de segundo grado separaron las botellas por tamaño y los de primero les quitaron las tapas y las etiquetas.",
+        "(4) y (5): Los alumnos de segundo grado separaron las botellas por tamaño, por lo tanto los alumnos de primer grado les quitaron las tapas y las etiquetas.",
+        "(4) y (5): Los alumnos de segundo grado separaron las botellas por tamaño y los alumnos de primer grado quitaron tapas.",
+        "(4) y (5): Los alumnos de segundo y primer grado separaron las botellas por tamaño."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Coordina las tareas, evita repetir «alumnos» y conserva todos los datos.",
+        "«Por lo tanto» crea una consecuencia inexistente.",
+        "Pierde el dato de las etiquetas.",
+        "Atribuye a ambos grupos una sola tarea y omite el resto."
+      ],
+      "solution": "La clave une ambas tareas con «y» y usa elipsis para evitar repeticiones.",
+      "hint": "Revisa que cada grupo conserve su tarea.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (8) precisa el destino del dinero?",
+      "options": [
+        "(8): El dinero se destinará a mejorar el entorno de la escuela de distintas formas.",
+        "(8): El dinero se destinará a pagar la renta del centro de acopio.",
+        "(8): El dinero se destinará a repartirse entre los alumnos que participaron.",
+        "(8): El dinero se destinará a comprar seis botes de basura con tapa para el patio y los pasillos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Sigue siendo vaga.",
+        "Cambia el destino por uno que no corresponde.",
+        "Contradice el sentido de mejorar espacios comunes.",
+        "Concreta qué se comprará y dónde se usará."
+      ],
+      "solution": "Particularizar es sustituir «espacios comunes» por un destino concreto que se mantiene dentro de esa idea.",
+      "hint": "Busca el detalle concreto compatible con «espacios comunes».",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué enunciado conviene agregar después de (1) para indicar el propósito de la campaña?",
+      "options": [
+        "Las botellas de vidrio también pueden reciclarse varias veces.",
+        "La campaña buscó reducir los residuos de la escuela y fomentar la separación de basura.",
+        "La campaña terminó el último día del mes.",
+        "El PET se empezó a usar a mediados del siglo XX."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un dato ajeno a la campaña.",
+        "Declara el objetivo de la campaña y se enlaza con el resto del informe.",
+        "Da una fecha, pero no un propósito.",
+        "Es un dato histórico que no explica el propósito."
+      ],
+      "solution": "Un informe suele explicar su objetivo; la clave lo hace sin salirse del tema.",
+      "hint": "Busca el enunciado que responda para qué se hizo la campaña.",
+      "operation": "adición"
+    }
+  ]
+}

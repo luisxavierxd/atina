@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0092",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.72,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0092",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-cohesion",
+          "w": 1
+        }
+      ],
+      "b": 1.7,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (5) y (6) conservando el contraste y la puntuación correcta?",
+      "options": [
+        "(5) y (6): En algunos casos conviene ser fiel a la letra aunque el resultado suene extraño, por lo tanto en otros es preferible recrear el efecto en el lector, aun a costa de alejarse de las palabras exactas.",
+        "(5) y (6): En algunos casos conviene ser fiel a la letra, aunque el resultado suene extraño; en otros, es preferible recrear el efecto en el lector, aun a costa de alejarse de las palabras exactas.",
+        "(5) y (6): En algunos casos conviene ser fiel a la letra y en otros es preferible recrear el efecto, aunque el resultado suene extraño y aun a costa de alejarse de las palabras exactas.",
+        "(5) y (6): Conviene ser fiel a la letra o recrear el efecto en el lector."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Por lo tanto» presenta como consecuencia lo que es un contraste entre dos opciones.",
+        "El punto y coma separa dos opciones paralelas, la elipsis «en otros» evita repetir y se mantiene cada matiz.",
+        "Mezcla las concesiones de ambas opciones y borra a cuál corresponde cada una.",
+        "Elimina «en algunos casos / en otros» y los matices de cada opción."
+      ],
+      "solution": "Se trata de dos opciones contrapuestas con matices propios; el punto y coma las articula sin mezclarlas.",
+      "hint": "Comprueba que cada matiz siga unido a su opción.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.5,
+      "stem": "¿Qué enunciado debe eliminarse porque se aparta de la reflexión sobre las decisiones del traductor y de su valor?",
+      "options": [
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (9)",
+        "Eliminar el enunciado (8)",
+        "Eliminar el enunciado (1)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Introduce las decisiones sin respuesta única; es central.",
+        "Cierra con el valor social de la traducción.",
+        "Describe las condiciones de trabajo, algo que no contribuye al argumento sobre la traducción.",
+        "Presenta la tesis negativa: traducir no es sustituir palabras."
+      ],
+      "solution": "El enunciado (8) describe una circunstancia anecdótica que interrumpe el paso de la reflexión a la valoración final.",
+      "hint": "Identifica qué enunciado no desarrolla la idea de las decisiones ni su valor.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Cuál reescritura de (3) sustituye la lista de ejemplos por un término general sin cambiar el sentido?",
+      "options": [
+        "(3): Algunos textos rara vez tienen equivalente exacto en otro idioma.",
+        "(3): Un juego de palabras, un refrán, un verso rimado y un chiste rara vez tienen equivalente exacto en otro idioma.",
+        "(3): Todo lo que se escribe en una lengua carece de equivalente exacto en otras.",
+        "(3): Las expresiones que dependen del sonido o de la cultura de una lengua rara vez tienen equivalente exacto en otro idioma."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es tan general que deja de referirse a recursos de la lengua.",
+        "Alarga la lista en lugar de generalizarla.",
+        "Exagera: afirma que nada tiene equivalente, cuando el texto dice «rara vez».",
+        "Agrupa los ejemplos por lo que comparten (dependen del sonido o de la cultura) y conserva el matiz."
+      ],
+      "solution": "La generalización agrupa los ejemplos por su rasgo común y conserva la cautela de «rara vez».",
+      "hint": "Pregunta qué tienen en común el juego de palabras, el refrán y el verso rimado.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "¿Qué enunciado conviene agregar después de (7) para ilustrar la idea con un caso?",
+      "options": [
+        "Por ejemplo, un mismo poema puede traducirse con rima en una versión y con verso libre en otra, sin que ninguna sea necesariamente errónea.",
+        "Existen más de siete mil lenguas en el mundo, según cálculos de lingüistas.",
+        "Las traducciones automáticas son cada vez más rápidas, por lo que el traductor humano resulta innecesario.",
+        "Algunas editoriales pagan poco a quienes traducen."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Ejemplifica cómo conviven versiones distintas igualmente válidas.",
+        "Es un dato general que no ilustra la pluralidad de versiones.",
+        "Contradice el sentido del párrafo, que valora el trabajo del traductor.",
+        "Es una queja laboral que no ilustra la idea de (7)."
+      ],
+      "solution": "La adición debe ejemplificar lo afirmado en (7); la clave da un caso concreto de versiones distintas válidas.",
+      "hint": "Busca un ejemplo de «versiones muy distintas de una misma obra».",
+      "operation": "adición"
+    }
+  ]
+}

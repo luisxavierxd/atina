@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0089",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.75,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0089",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.6,
+      "stem": "¿Qué enunciado repite la idea de otro sin aportar nada nuevo y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Ejemplifica la definición; aporta un caso concreto.",
+        "Reformula con otras palabras lo que (2) ya establece: que no es un engaño deliberado.",
+        "Precisa que se trata de un atajo mental; es información necesaria.",
+        "Presenta el efecto de los algoritmos en la percepción de las opiniones."
+      ],
+      "solution": "El enunciado (3) reitera que el sesgo es automático y no intencional, lo cual ya dice (2).",
+      "hint": "Compara (2) con (3) y pregunta qué agrega el segundo.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-cohesion",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (7) y (8) en uno solo?",
+      "options": [
+        "(7) y (8): Para contrarrestar el sesgo, conviene buscar activamente argumentos contrarios a la propia postura, sin embargo ayuda formular, antes de leer, qué evidencia haría cambiar de opinión.",
+        "(7) y (8): Para contrarrestar el sesgo, conviene buscar activamente argumentos contrarios a la propia postura, por lo tanto ayuda formular, antes de leer, qué evidencia haría cambiar de opinión.",
+        "(7) y (8): Para contrarrestar el sesgo, conviene buscar activamente argumentos contrarios a la propia postura y formular, antes de leer, qué evidencia haría cambiar de opinión.",
+        "(7) y (8): Para contrarrestar el sesgo, conviene buscar argumentos contrarios y formular qué evidencia."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Sin embargo» indica oposición, pero ambas acciones se suman; además hay coma en lugar de punto o punto y coma.",
+        "«Por lo tanto» presenta la segunda acción como consecuencia de la primera, relación inexistente.",
+        "Coordina dos acciones complementarias dependientes de «conviene» y conserva todos los datos.",
+        "Elimina detalles esenciales («activamente», «propia postura», «antes de leer»)."
+      ],
+      "solution": "Ambas estrategias son complementarias y se coordinan con «y» bajo un mismo verbo principal.",
+      "hint": "Revisa si la relación es de oposición, de consecuencia o de suma.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Qué enunciado conviene insertar entre (6) y (7) para pasar del problema a la solución?",
+      "options": [
+        "El sesgo de confirmación es un concepto de la psicología cognitiva.",
+        "Los algoritmos de las redes sociales cambian constantemente.",
+        "Por eso, conviene evitar a quienes piensan distinto de nosotros.",
+        "Reconocer este sesgo es un primer paso para reducir sus efectos, aunque conocerlo no basta."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Repite la definición de (1) y no conecta con (7).",
+        "Es un dato tangencial que no prepara la solución.",
+        "Contradice la solución de (7), que propone buscar argumentos contrarios.",
+        "Funciona como puente: reconoce el problema y anuncia que se requieren acciones, como las de (7) y (8)."
+      ],
+      "solution": "La clave enlaza la descripción del problema con las estrategias posteriores sin contradecirlas.",
+      "hint": "El enunciado nuevo debe preparar lo que dicen (7) y (8).",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.7,
+      "stem": "¿Cuál reescritura de (5) sustituye la enumeración final por un término general sin cambiar el sentido?",
+      "options": [
+        "(5): Algo semejante ocurre con las redes sociales, cuyos algoritmos muestran contenidos afines a nuestras preferencias.",
+        "(5): Algo semejante ocurre con las redes sociales, cuyos algoritmos muestran contenidos.",
+        "(5): Algo semejante ocurre con las redes sociales, cuyos algoritmos muestran contenidos afines a nuestros gustos, nuestras ideas políticas, nuestras amistades y nuestras compras.",
+        "(5): Algo semejante ocurre con las redes sociales, cuyos algoritmos ocultan los contenidos contrarios a nuestras preferencias."
+      ],
+      "answer": 0,
+      "explanations": [
+        "«Preferencias» agrupa gustos, ideas políticas y amistades y conserva la idea de afinidad.",
+        "Elimina la afinidad, que es la clave del fenómeno.",
+        "Alarga la enumeración en vez de generalizarla.",
+        "Cambia lo que hacen los algoritmos: de mostrar a ocultar."
+      ],
+      "solution": "Generalizar es sustituir la lista por una categoría que la abarque sin alterar el mecanismo descrito.",
+      "hint": "Busca una palabra que englobe gustos, ideas y amistades y mantenga «afines».",
+      "operation": "generalización"
+    }
+  ]
+}

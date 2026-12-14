@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0079",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.45,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0079",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.7,
+      "stem": "¿Qué enunciado debe eliminarse porque no se relaciona con el tema del párrafo?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (8)",
+        "Eliminar el enunciado (4)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Presenta a los participantes del juego; es parte de la escena.",
+        "Habla de un examen de matemáticas, algo ajeno a la tarde de dominó.",
+        "Muestra la actitud del abuelo y cierra la escena con humor.",
+        "Describe cómo comienza la partida."
+      ],
+      "solution": "El enunciado (5) introduce una preocupación escolar que no tiene relación con el juego; eliminarlo mantiene la unidad del relato.",
+      "hint": "Busca la oración que habla de otra cosa distinta del dominó.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (6) y (7) en uno solo?",
+      "options": [
+        "(6) y (7): Abre la partida quien tenga el doble seis, por lo tanto casi siempre esa ficha le toca a mi abuelo.",
+        "(6) y (7): Abre la partida quien tenga el doble seis, abre la partida casi siempre mi abuelo porque esa ficha le toca.",
+        "(6) y (7): Abre la partida quien tenga el doble seis, aunque casi siempre esa ficha le toca a mi abuelo.",
+        "(6) y (7): Abre la partida quien tenga el doble seis, ficha que casi siempre le toca a mi abuelo."
+      ],
+      "answer": 3,
+      "explanations": [
+        "«Por lo tanto» indica consecuencia, pero tener la ficha no es consecuencia de abrir la partida.",
+        "Repite «abre la partida» y vuelve confusa la oración.",
+        "«Aunque» expresa oposición donde no la hay.",
+        "Une las ideas con una oración de relativo, sin repetir palabras y sin cambiar el sentido."
+      ],
+      "solution": "La clave junta ambos enunciados mediante «ficha que», evitando repeticiones y conectores incorrectos.",
+      "hint": "Revisa que el conector exprese la relación real entre las dos ideas.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál reescritura de (2) sustituye la enumeración por un término general sin perder el sentido?",
+      "options": [
+        "(2): En un cajón de su cómoda guarda sus juegos de mesa.",
+        "(2): En un cajón de su cómoda guarda varias cosas.",
+        "(2): En un cajón de su cómoda guarda el dominó, la lotería, las cartas, el ajedrez y las damas.",
+        "(2): En un cajón de su cómoda guarda los juegos que compró hace años en Puebla."
+      ],
+      "answer": 0,
+      "explanations": [
+        "«Juegos de mesa» agrupa dominó, lotería, cartas y ajedrez.",
+        "«Varias cosas» es tan vago que pierde la idea de juegos.",
+        "Agrega otro elemento a la lista en lugar de generalizar.",
+        "Introduce un dato nuevo (Puebla) y no generaliza."
+      ],
+      "solution": "Generalizar es sustituir una lista por un término que la abarque; «juegos de mesa» lo hace con precisión.",
+      "hint": "Busca la palabra que englobe todos los elementos de la lista.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué enunciado conviene agregar al final del texto para cerrarlo?",
+      "options": [
+        "El dominó se inventó hace muchos siglos en China, según algunos historiadores.",
+        "Mañana me toca repasar las fracciones y los decimales.",
+        "Esas tardes son lo que más disfruto de mis fines de semana con mi abuelo.",
+        "Los juegos de mesa se venden en tiendas departamentales."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es un dato histórico que rompe el tono personal del relato.",
+        "Retoma el tema escolar ya descartado.",
+        "Cierra el relato con una valoración personal coherente con la escena.",
+        "Introduce un tema comercial ajeno a la narración."
+      ],
+      "solution": "Un cierre emotivo y coherente con la anécdota completa el texto sin desviarlo.",
+      "hint": "El final debe seguir el tono y el tema del relato.",
+      "operation": "adición"
+    }
+  ]
+}

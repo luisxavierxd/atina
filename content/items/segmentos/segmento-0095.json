@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0095",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.38,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0095",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): Algunas plantas necesitan mucha luz y deben ponerse junto a una ventana, por lo tanto otras prefieren la sombra y se secan con el sol directo.",
+        "(4) y (5): Algunas plantas necesitan luz y otras sombra.",
+        "(4) y (5): Algunas plantas necesitan mucha luz y deben ponerse junto a una ventana, mientras que otras prefieren la sombra y se secan con el sol directo.",
+        "(4) y (5): Algunas plantas necesitan mucha luz y otras prefieren la sombra y se secan."
+      ],
+      "answer": 2,
+      "explanations": [
+        "«Por lo tanto» presenta como consecuencia lo que en realidad es un contraste.",
+        "Resume demasiado: pierde la ventana y el efecto del sol directo.",
+        "«Mientras que» marca bien el contraste y conserva todos los datos.",
+        "No aclara a qué grupo se refiere «se secan»; pierde precisión."
+      ],
+      "solution": "La clave contrasta ambos grupos de plantas con «mientras que» sin perder información.",
+      "hint": "Identifica la relación entre las dos ideas: ¿contraste o consecuencia?",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.6,
+      "stem": "¿Qué enunciado debe eliminarse porque se aparta del tema del cuidado de las plantas?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Habla de la venta de macetas, que no se relaciona con el cuidado de las plantas.",
+        "Introduce el factor de la luz, necesario para (4) y (5).",
+        "Explica el riego, otro cuidado básico.",
+        "Presenta la idea de los cuidados básicos."
+      ],
+      "solution": "El enunciado (7) trata de una venta de macetas y no aporta al tema.",
+      "hint": "Busca el enunciado que no habla de cómo cuidar las plantas.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.2,
+      "stem": "¿Qué enunciado conviene agregar al final del párrafo?",
+      "options": [
+        "Las plantas son seres vivos que realizan la fotosíntesis.",
+        "Con estos cuidados, las plantas crecerán fuertes y adornarán la casa por muchos años.",
+        "Las plantas artificiales no necesitan ningún cuidado.",
+        "Comprar plantas es más barato en temporada de lluvias."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es un dato científico general que no cierra las ideas del párrafo.",
+        "Concluye el párrafo con el resultado de seguir los cuidados mencionados.",
+        "Cambia de tema hacia plantas artificiales.",
+        "Introduce un asunto de precios ajeno al texto."
+      ],
+      "solution": "La clave cierra el párrafo recuperando la idea inicial de plantas sanas que adornan la casa.",
+      "hint": "El cierre debe retomar lo dicho sobre los cuidados.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál reescritura de (6) vuelve más precisa la idea del exceso de riego?",
+      "options": [
+        "(6): El agua también importa, porque regarlas mucho es malo.",
+        "(6): El agua también importa, porque regarlas todos los días es indispensable.",
+        "(6): El agua también importa, porque regarlas más de dos veces por semana pudre las raíces de la mayoría.",
+        "(6): El agua también importa, porque regarlas con abono líquido las fortalece."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Sigue siendo vaga y pierde la consecuencia (raíces).",
+        "Contradice el sentido: sugiere regar todos los días.",
+        "Concreta la frecuencia excesiva y mantiene la consecuencia.",
+        "Cambia la idea hacia el abono, que no se discute en el texto."
+      ],
+      "solution": "Particularizar es dar un dato concreto (frecuencia) a una idea general, sin cambiar su sentido.",
+      "hint": "Busca el dato concreto que mantenga la idea original.",
+      "operation": "particularización"
+    }
+  ]
+}

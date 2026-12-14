@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0087",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.02,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0087",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.7,
+      "stem": "¿Qué enunciado debe eliminarse porque se desvía del tema de los glaciares y el agua?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Explica una consecuencia del retroceso para la época seca.",
+        "Presenta la situación actual de los glaciares.",
+        "Habla del equipo para escalar, un asunto ajeno a la pérdida de agua.",
+        "Sitúa el tema en México."
+      ],
+      "solution": "El enunciado (5) aborda la práctica del montañismo y rompe la progresión sobre el retroceso glaciar y sus consecuencias.",
+      "hint": "Descarta las ideas que no se relacionan con el agua ni con el hielo.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (8) y (9)?",
+      "options": [
+        "(8) y (9): Los científicos recomiendan medir cada año el espesor del hielo, y esos registros permitirán diseñar planes de adaptación, para documentar su pérdida.",
+        "(8) y (9): Los científicos recomiendan medir cada año el espesor del hielo, pero esos registros permitirán diseñar planes de adaptación para las comunidades afectadas.",
+        "(8) y (9): Los científicos recomiendan medir cada año el espesor del hielo y planes de adaptación.",
+        "(8) y (9): Los científicos recomiendan medir cada año el espesor del hielo para documentar su pérdida y, con esos registros, diseñar planes de adaptación para las comunidades afectadas."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Desordena las finalidades y rompe la relación entre registros y planes.",
+        "«Pero» plantea una oposición que no existe y omite el objetivo de documentar.",
+        "Pierde el propósito de documentar y la finalidad de los planes.",
+        "Une las finalidades en secuencia lógica y conserva todos los datos."
+      ],
+      "solution": "La clave presenta la medición con dos propósitos encadenados y respeta el orden lógico.",
+      "hint": "Verifica el orden entre medir, documentar y diseñar planes.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para explicar la causa del retroceso?",
+      "options": [
+        "El calentamiento hace que el hielo se derrita más de lo que la nieve invernal logra reponer.",
+        "La nieve es agua en estado sólido que se forma al condensarse el vapor a bajas temperaturas.",
+        "El Popocatépetl es uno de los volcanes más altos de México.",
+        "Los glaciares polares son más extensos que los tropicales."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Explica el mecanismo del retroceso: el balance entre derretimiento y reposición.",
+        "Define la nieve, pero no explica el retroceso.",
+        "Da un dato geográfico irrelevante para la causa.",
+        "Compara glaciares polares y tropicales sin explicar la causa."
+      ],
+      "solution": "La adición debe desarrollar la causa mencionada en (4); la clave explica el balance negativo del hielo.",
+      "hint": "Busca el enunciado que explique el «por qué» de (4).",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.3,
+      "stem": "¿Cuál reescritura de (6) sustituye la enumeración por un término general sin perder el sentido?",
+      "options": [
+        "(6): Su desaparición afectará primero a las comunidades que dependen del agua.",
+        "(6): Su desaparición afectará primero a las comunidades que dependen de fuentes de agua alimentadas por el deshielo.",
+        "(6): Su desaparición afectará primero a las comunidades que viven en zonas altas.",
+        "(6): Su desaparición afectará primero a las comunidades que dependen de manantiales, arroyos, pozos y ríos."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es demasiado general: pierde el vínculo con el deshielo.",
+        "«Fuentes de agua» engloba manantiales, arroyos y pozos y conserva la relación con el deshielo.",
+        "Cambia el criterio de afectación y omite la dependencia del agua.",
+        "Alarga la lista en vez de generalizarla."
+      ],
+      "solution": "La generalización resume la lista con una categoría y conserva la condición de que el agua provenga del deshielo.",
+      "hint": "Busca el término que agrupe las fuentes sin perder la relación con el deshielo.",
+      "operation": "generalización"
+    }
+  ]
+}

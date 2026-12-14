@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0097",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -0.03,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0097",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-cohesion",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5) en uno solo?",
+      "options": [
+        "(4) y (5): Esa cancha tiene espacio para unos doscientos alumnos, por eso en el recreo la ocupan más de quinientos estudiantes.",
+        "(4) y (5): Esa cancha tiene espacio para unos doscientos alumnos, pero en el recreo la ocupan más de quinientos estudiantes.",
+        "(4) y (5): Esa cancha tiene espacio para unos doscientos alumnos, en el recreo la ocupan más de quinientos estudiantes.",
+        "(4) y (5): Esa cancha tiene espacio para unos quinientos alumnos durante el recreo."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Por eso» presenta como efecto lo que en realidad es un contraste.",
+        "«Pero» expresa el contraste entre la capacidad y la ocupación real.",
+        "Une dos oraciones solo con coma, sin conector.",
+        "Altera el dato y elimina la idea de sobrecupo."
+      ],
+      "solution": "Las dos ideas se oponen (capacidad frente a ocupación), por lo que «pero» es el conector adecuado.",
+      "hint": "Define si la relación entre ambas cifras es de causa o de contraste.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué enunciado conviene agregar entre (7) y (8) para reforzar la petición con un tono adecuado a una carta formal?",
+      "options": [
+        "Si no abren el patio, nos quejaremos con el supervisor de zona.",
+        "El patio trasero tiene una banca rota que nadie ha reparado.",
+        "Los alumnos de primero también quisieran jugar ahí.",
+        "Nos comprometemos a cuidar el espacio y a dejarlo limpio al terminar el recreo."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es una amenaza que no corresponde al tono respetuoso de una solicitud.",
+        "Introduce un problema distinto que desvía la petición.",
+        "Es una idea marginal que no refuerza el argumento.",
+        "Ofrece un compromiso, respalda la petición y mantiene el tono formal."
+      ],
+      "solution": "Un compromiso de los solicitantes fortalece la petición y conserva el registro formal.",
+      "hint": "Considera el tono y que la adición apoye la solicitud.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.2,
+      "stem": "¿Qué enunciado debe eliminarse porque no contribuye al propósito de la carta?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Habla del menú de la cafetería, ajeno a la solicitud sobre el patio.",
+        "Explica por qué se hace la solicitud.",
+        "Expone las consecuencias del problema.",
+        "Formula la petición central."
+      ],
+      "solution": "El enunciado (6) trata de la cafetería y no apoya la solicitud del patio.",
+      "hint": "Pregunta qué enunciado no apoya la petición.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Cuál reescritura de (7) concreta mejor las consecuencias del problema?",
+      "options": [
+        "(7): Como consecuencia, ocurren problemas de distintos tipos.",
+        "(7): Como consecuencia, algunos alumnos prefieren quedarse en el salón.",
+        "(7): Como consecuencia, hay empujones y caídas, y la semana pasada dos compañeros terminaron en la enfermería.",
+        "(7): Como consecuencia, ocurre lo mismo que en otras escuelas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es más vaga que el original.",
+        "Introduce otra idea que no concreta el problema.",
+        "Añade un ejemplo reciente y específico de los efectos.",
+        "Compara con otras escuelas sin dar datos propios."
+      ],
+      "solution": "Particularizar es añadir un caso concreto; la clave ilustra las caídas con un hecho reciente.",
+      "hint": "Busca el ejemplo concreto vinculado al problema.",
+      "operation": "particularización"
+    }
+  ]
+}

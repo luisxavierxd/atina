@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0088",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.03,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0088",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado debe eliminarse porque se aparta del asunto laboral y deja sin antecedente claro a «ella» en (3)?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Trata de las razones para cocinar en casa y separa «ella» (la actividad de reparto) de su antecedente.",
+        "Matiza la libertad de horarios; es necesario para el argumento.",
+        "Ilustra las consecuencias de la falta de seguridad social.",
+        "Introduce la propuesta de los especialistas."
+      ],
+      "solution": "El enunciado (2) es tangencial y rompe la referencia de «ella» a la actividad de reparto mencionada en (1).",
+      "hint": "Revisa el antecedente de «ella» y busca qué enunciado lo interrumpe.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (5) y (6)?",
+      "options": [
+        "(5) y (6): Los repartidores no cuentan con un salario fijo ni con seguridad social, pues se les considera trabajadores independientes y deben pagar por su cuenta la atención médica.",
+        "(5) y (6): Los repartidores no cuentan con un salario fijo ni con seguridad social, aunque, si sufren un accidente, deben pagar por su cuenta la atención médica y la reparación de su vehículo.",
+        "(5) y (6): Los repartidores, pues se les considera trabajadores independientes, no cuentan con seguridad social y deben pagar sus accidentes.",
+        "(5) y (6): Los repartidores no cuentan con un salario fijo ni con seguridad social, pues se les considera trabajadores independientes, de modo que, si sufren un accidente, deben pagar por su cuenta la atención médica y la reparación de su vehículo."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Omite la reparación del vehículo y mezcla la causa con la consecuencia.",
+        "«Aunque» plantea una oposición inexistente.",
+        "Pierde el salario fijo y la reparación del vehículo y desordena la causa.",
+        "Conserva la causa de la falta de prestaciones y presenta el accidente como una consecuencia concreta."
+      ],
+      "solution": "La clave encadena causa y consecuencia con «de modo que» sin perder información.",
+      "hint": "Verifica el orden causa-consecuencia y que no se pierda ningún dato.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué enunciado conviene agregar después de (4) para ejemplificar la «libertad relativa»?",
+      "options": [
+        "Algunos repartidores usan bicicleta y otros motocicleta.",
+        "Los clientes pueden calificar el servicio con estrellas.",
+        "La libertad de horarios es total y no tiene ningún costo para el trabajador.",
+        "Por ejemplo, quien rechaza varios pedidos seguidos puede recibir menos solicitudes en las horas de mayor demanda."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es un dato sobre el vehículo que no ilustra la libertad relativa.",
+        "Es un aspecto del servicio que no ilustra la restricción de libertad.",
+        "Contradice lo afirmado en (4).",
+        "Ilustra con un caso concreto cómo se castiga rechazar pedidos."
+      ],
+      "solution": "La adición debe ejemplificar lo dicho en (4); la clave muestra cómo se limita la libertad en la práctica.",
+      "hint": "Busca el ejemplo que ilustre la penalización por rechazar pedidos.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (7) concreta la expresión «prestaciones básicas»?",
+      "options": [
+        "(7): Por ello, diversos especialistas proponen que se reconozca su derecho a todas las prestaciones de la ley laboral sin excepción.",
+        "(7): Por ello, diversos especialistas proponen que se reconozca su derecho a prestaciones como seguro médico, seguro contra accidentes y días de descanso pagados.",
+        "(7): Por ello, diversos especialistas proponen que se reconozca su derecho a prestaciones que otros trabajadores ya tienen.",
+        "(7): Por ello, diversos especialistas proponen que se reconozca su derecho a usar gratis la aplicación."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Amplía el alcance a todas las prestaciones, contradiciendo «básicas».",
+        "Enumera prestaciones concretas coherentes con (5) y (6).",
+        "Sigue siendo vaga y no precisa cuáles son.",
+        "Cambia el sentido: no es una prestación laboral ni responde a los problemas descritos."
+      ],
+      "solution": "La particularización especifica qué son las prestaciones básicas y se vincula con los problemas descritos.",
+      "hint": "Relaciona las prestaciones con los problemas de (5) y (6).",
+      "operation": "particularización"
+    }
+  ]
+}

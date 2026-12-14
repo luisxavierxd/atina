@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0093",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.85,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0093",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.9,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4) sin perder la relación entre el antiguo sistema y su abandono?",
+      "options": [
+        "(3) y (4): Hasta el siglo XIX cada ciudad fijaba su hora a partir de la posición del Sol, por lo cual la expansión del ferrocarril hizo inviable ese sistema, pues los horarios resultaban confusos.",
+        "(3) y (4): Hasta el siglo XIX cada ciudad fijaba su hora a partir de la posición del Sol, con diferencias de unos cuantos minutos entre localidades vecinas, de modo que la expansión del ferrocarril hizo inviable ese sistema porque los horarios de los trenes resultaban confusos.",
+        "(3) y (4): Hasta el siglo XIX cada ciudad fijaba su hora a partir de la posición del Sol, con diferencias de unos cuantos minutos entre localidades vecinas, pero la expansión del ferrocarril hizo inviable ese sistema porque los horarios de los trenes resultaban confusos.",
+        "(3) y (4): Hasta el siglo XIX cada ciudad fijaba su hora a partir del Sol, y la expansión del ferrocarril, con diferencias de minutos, hizo confusos los horarios."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Presenta el abandono del sistema como consecuencia de que cada ciudad fijaba su hora, lo cual altera la causa real (el ferrocarril) y omite las diferencias de minutos.",
+        "«De modo que» presenta el ferrocarril como efecto de las diferencias de minutos; la relación causal está invertida.",
+        "«Pero» marca el contraste entre el sistema que funcionaba y la llegada del ferrocarril, y «porque» da la razón del abandono sin perder datos.",
+        "Reubica «con diferencias de minutos» junto al ferrocarril, lo que cambia el sentido y omite información."
+      ],
+      "solution": "La clave conserva todos los datos y expresa el contraste (sistema funcional frente a ferrocarril) y la causa del abandono.",
+      "hint": "Distingue qué es el contraste y qué es la causa del abandono.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.7,
+      "stem": "¿Qué enunciado debe eliminarse porque, aunque es veraz, no contribuye a explicar por qué existen los husos horarios?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (9)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Explica cómo funciona la regla dentro de un huso.",
+        "Habla del reloj de pulsera, un invento que no explica el origen ni el funcionamiento de los husos.",
+        "Matiza la regla en la práctica; es información pertinente.",
+        "Vincula el giro de la Tierra con las diferencias de hora."
+      ],
+      "solution": "El enunciado (9) es verídico pero tangencial: no explica los husos ni su uso.",
+      "hint": "No basta con que sea cierto: debe servir a la explicación.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.8,
+      "stem": "¿Cuál reescritura de (8) concreta el enunciado con ejemplos correctos?",
+      "options": [
+        "(8): Algunos países extensos, como Luxemburgo, abarcan varios husos, mientras que otros, como China, usan una sola hora oficial.",
+        "(8): Algunos países extensos, como China, abarcan varios husos, mientras que otros, como Rusia, usan una sola hora oficial.",
+        "(8): Algunos países extensos, como Rusia y China, abarcan varios husos, mientras que otros usan una sola hora oficial.",
+        "(8): Algunos países extensos, como Rusia, abarcan varios husos, mientras que otros, como China, usan una sola hora oficial."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Luxemburgo es muy pequeño y no abarca varios husos.",
+        "Invierte los ejemplos: Rusia abarca varios husos y China usa una sola hora oficial.",
+        "Atribuye a China algo que no corresponde y deja sin ejemplo la segunda parte.",
+        "Ejemplifica cada término del contraste con el caso adecuado."
+      ],
+      "solution": "La particularización debe dar ejemplos correctos para cada parte del contraste: Rusia abarca varios husos y China usa una sola hora.",
+      "hint": "Verifica qué país corresponde a cada parte del contraste.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 2,
+      "stem": "¿Qué enunciado conviene agregar al final del texto para concretar el valor de esta convención?",
+      "options": [
+        "Sin ella, algo tan cotidiano como programar una videollamada con otro país exigiría cálculos complejos.",
+        "Los relojes de pared suelen funcionar con pilas.",
+        "Algunos viajeros sufren cansancio al cruzar varios husos.",
+        "La hora oficial de cada país la fijan sus gobiernos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Ejemplifica la utilidad de la convención y cierra la idea de coordinación de (10).",
+        "Es un dato técnico sin relación con la convención.",
+        "Es un efecto del viaje que no concreta el valor de la convención.",
+        "Es un dato administrativo que no desarrolla el valor señalado."
+      ],
+      "solution": "La adición debe reforzar y concretar lo dicho en (10); la clave ilustra el beneficio con un caso cotidiano.",
+      "hint": "Busca el enunciado que desarrolle el valor de la «convención».",
+      "operation": "adición"
+    }
+  ]
+}

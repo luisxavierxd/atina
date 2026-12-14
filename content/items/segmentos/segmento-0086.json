@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0086",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 1.03,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0086",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado repite una idea ya expresada y puede eliminarse sin perder información?",
+      "options": [
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (9)",
+        "Eliminar el enunciado (8)",
+        "Eliminar el enunciado (3)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Aporta una valoración distinta, sobre el estilo.",
+        "Repite en términos generales lo que (8) ya afirma sobre el interés sostenido.",
+        "Se vincula con (7) mediante «Pese a ello» y añade datos del desenlace.",
+        "Desarrolla la trama; no es redundante."
+      ],
+      "solution": "El enunciado (9) resume lo que (8) ya dijo con más precisión; eliminarlo evita la redundancia.",
+      "hint": "Busca una frase general que repita otra más específica.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (4) y (5)?",
+      "options": [
+        "(4) y (5): La autora alterna dos épocas, el presente de Ximena y los años en que la abuela era aprendiz, por lo cual el misterio se revela de manera gradual y hay explicaciones forzadas.",
+        "(4) y (5): La autora alterna dos épocas: el presente de Ximena y los años en que la abuela era aprendiz; sin embargo, ese recurso permite que el misterio se revele sin explicaciones forzadas.",
+        "(4) y (5): La autora alterna dos épocas, el presente de Ximena y los años en que la abuela era aprendiz, recurso que permite revelar el misterio de manera gradual, sin explicaciones forzadas.",
+        "(4) y (5): La autora alterna dos épocas, el presente de Ximena y los años en que la abuela era aprendiz, recurso que revela el misterio, sin explicaciones forzadas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Se contradice: atribuye explicaciones forzadas a un recurso que (5) elogia.",
+        "«Sin embargo» establece un contraste inexistente y omite «gradual».",
+        "Une las ideas con una aposición que recoge «ese recurso» y conserva todo el sentido.",
+        "Pierde la idea de que el misterio se revela de manera gradual."
+      ],
+      "solution": "La clave convierte «Ese recurso» en aposición y mantiene los datos sin cambiar la relación lógica.",
+      "hint": "Identifica a qué se refiere «Ese recurso» y qué relación tiene con la oración anterior.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué enunciado conviene agregar después de (2) para explicar la importancia del jardín en la trama?",
+      "options": [
+        "El jardín funciona como símbolo de la memoria familiar y como el escenario donde se esconden las pistas.",
+        "Las plantas medicinales se han usado en México desde la época prehispánica.",
+        "La novela tiene trescientas páginas y se divide en doce capítulos.",
+        "Tepoztlán es un municipio de Morelos conocido por sus paisajes."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Explica el papel del jardín en la historia y prepara (3).",
+        "Es un dato cultural general que no explica el papel del jardín en la trama.",
+        "Es un dato editorial que no explica la trama.",
+        "Es un dato geográfico que no explica la trama."
+      ],
+      "solution": "La adición debe desarrollar la función del jardín dentro de la historia, como hace la clave.",
+      "hint": "Busca lo que relacione el jardín con el argumento.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.2,
+      "stem": "¿Cuál reescritura de (7) concreta el defecto señalado sin cambiar la valoración?",
+      "options": [
+        "(7): Algunos personajes secundarios, como el boticario, resultan poco desarrollados en varios aspectos.",
+        "(7): Algunos personajes secundarios, como el boticario, resultan poco desarrollados, aunque la autora escribe muy bien.",
+        "(7): Algunos personajes secundarios, como el boticario, resultan poco desarrollados porque son demasiados y cuesta seguirlos.",
+        "(7): Algunos personajes secundarios, como el boticario, resultan poco desarrollados: apenas se conoce su pasado y se insinúan sus motivos."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Mantiene la vaguedad con otras palabras.",
+        "Añade un elogio que no concreta el defecto.",
+        "Cambia la causa del defecto y atribuye un problema que el texto no menciona.",
+        "Especifica en qué consiste la falta de desarrollo."
+      ],
+      "solution": "Particularizar es detallar en qué consiste el defecto; la clave lo hace sin alterar la valoración.",
+      "hint": "Busca el detalle que explique por qué están «poco desarrollados».",
+      "operation": "particularización"
+    }
+  ]
+}

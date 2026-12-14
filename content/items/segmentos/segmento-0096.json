@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0096",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.48,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0096",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.5,
+      "stem": "¿Cuál reescritura de (8) sustituye la lista de prendas por un término general sin cambiar el sentido?",
+      "options": [
+        "(8): Conviene llevar cosas, porque la madrugada será fría.",
+        "(8): Conviene llevar ropa abrigadora, porque la madrugada será fría.",
+        "(8): Conviene llevar cobija y chamarra, porque la madrugada será fría.",
+        "(8): Conviene llevar todo lo necesario, porque la madrugada será fría."
+      ],
+      "answer": 1,
+      "explanations": [
+        "«Cosas» es tan vago que no indica qué proteger del frío.",
+        "«Ropa abrigadora» abarca cobija, chamarra, guantes y bufanda.",
+        "Solo omite elementos; no generaliza, reduce la lista.",
+        "«Todo lo necesario» es impreciso y no remite al frío."
+      ],
+      "solution": "Generalizar es sustituir la lista por una categoría que la englobe; «ropa abrigadora» conserva el sentido.",
+      "hint": "Busca la categoría que reúna todas las prendas.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.7,
+      "stem": "¿Qué enunciado debe eliminarse porque no se relaciona con el tema de la noticia?",
+      "options": [
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (7)"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Explica qué son los meteoros, información pertinente.",
+        "Informa que no se necesita telescopio, dato útil.",
+        "Identifica la lluvia de estrellas.",
+        "Habla de los gustos de un hermano por los videojuegos, ajenos al fenómeno."
+      ],
+      "solution": "El enunciado (7) expresa una preferencia personal sin relación con la lluvia de estrellas.",
+      "hint": "Busca el enunciado que no aporta datos sobre el fenómeno.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4)?",
+      "options": [
+        "(3) y (4): Los expertos recomiendan alejarse de las luces de la ciudad, pues en un cielo oscuro pueden verse hasta cien meteoros por hora.",
+        "(3) y (4): Los expertos recomiendan alejarse de las luces de la ciudad, aunque en un cielo oscuro pueden verse hasta cien meteoros por hora.",
+        "(3) y (4): Los expertos recomiendan alejarse de las luces de la ciudad, en un cielo oscuro pueden verse hasta cien meteoros por hora.",
+        "(3) y (4): Los expertos recomiendan alejarse de las luces de la ciudad y de cien meteoros por hora."
+      ],
+      "answer": 0,
+      "explanations": [
+        "«Pues» introduce la razón de la recomendación y une bien las ideas.",
+        "«Aunque» plantea una oposición inexistente.",
+        "Une dos oraciones con una coma sin conector.",
+        "Cambia el sentido: parece que hay que alejarse de los meteoros."
+      ],
+      "solution": "La clave relaciona recomendación y razón con «pues», conservando toda la información.",
+      "hint": "Identifica si el segundo enunciado explica o contradice al primero.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál reescritura de (1) precisa mejor el momento del fenómeno?",
+      "options": [
+        "(1): En algún momento de la madrugada podrá verse una lluvia de estrellas en gran parte del país.",
+        "(1): La madrugada del jueves podrá verse una lluvia de estrellas, como en otros años.",
+        "(1): Entre las dos y las cinco de la madrugada del jueves podrá verse una lluvia de estrellas en gran parte del país.",
+        "(1): Muy pronto podrá verse una lluvia de estrellas en gran parte del país."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es todavía más vaga que el original.",
+        "Agrega una comparación y no precisa el horario.",
+        "Concreta el horario de la observación.",
+        "Reemplaza la fecha por una expresión imprecisa."
+      ],
+      "solution": "Particularizar es dar un dato específico; el intervalo de horas concreta el momento.",
+      "hint": "Busca el dato exacto que falta en el enunciado.",
+      "operation": "particularización"
+    }
+  ]
+}

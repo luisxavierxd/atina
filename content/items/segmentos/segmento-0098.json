@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0098",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.08,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0098",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -0.3,
+      "stem": "¿Qué enunciado debe eliminarse porque se aparta del propósito de la reseña?",
+      "options": [
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (2)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es una consecuencia del estilo de filmación y valora la película.",
+        "Es una crítica sobre el contenido de la obra.",
+        "Habla del precio de los boletos, un tema ajeno a la valoración del documental.",
+        "Describe una decisión de la directora."
+      ],
+      "solution": "El enunciado (7) trata de precios de cine en general y no evalúa el documental.",
+      "hint": "Busca el enunciado que no valora ni describe la película.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (5) y (6)?",
+      "options": [
+        "(5) y (6): El ritmo resulta lento en la segunda hora porque algunas escenas repiten la misma idea sin aportar información nueva.",
+        "(5) y (6): El ritmo resulta lento en la segunda hora, aunque algunas escenas repiten la misma idea sin aportar información nueva.",
+        "(5) y (6): El ritmo resulta lento en la segunda hora, por lo que algunas escenas repiten la misma idea.",
+        "(5) y (6): El ritmo resulta lento en la segunda hora, algunas escenas repiten la idea."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Explica la causa del ritmo lento y conserva toda la información.",
+        "«Aunque» no expresa la relación causal entre las ideas.",
+        "Invierte la causalidad: la repetición no es consecuencia de la lentitud.",
+        "Usa coma sin conector y omite información."
+      ],
+      "solution": "La segunda idea es la causa de la primera, por lo que «porque» las integra con precisión.",
+      "hint": "Determina cuál enunciado es causa y cuál es efecto.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál reescritura de (4) sustituye la lista de elementos por una expresión general?",
+      "options": [
+        "(4): La fotografía muestra amaneceres, dunas, rocas y cielos estrellados.",
+        "(4): La fotografía muestra algunas imágenes del desierto.",
+        "(4): La fotografía muestra lagartijas y amaneceres rojizos.",
+        "(4): La fotografía muestra paisajes desérticos de gran belleza."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Alarga la enumeración en lugar de generalizar.",
+        "Es vaga y pierde la idea de belleza.",
+        "Cambia el contenido y mantiene una lista.",
+        "«Paisajes desérticos» engloba dunas, rocas y amaneceres y conserva la valoración."
+      ],
+      "solution": "La generalización reúne los elementos en una categoría sin perder el juicio positivo.",
+      "hint": "Busca la categoría que englobe todos los elementos mencionados.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Qué enunciado conviene agregar después de (3) para ejemplificar el estilo de la directora?",
+      "options": [
+        "Los reptiles son animales de sangre fría que regulan su temperatura con el ambiente.",
+        "Por ejemplo, la cámara permanece largos minutos sobre una lagartija inmóvil hasta que atrapa un insecto.",
+        "Otras directoras han filmado documentales sobre aves y mamíferos.",
+        "El desierto de Sonora es uno de los más extensos de México."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es información científica que no ilustra el estilo de filmación.",
+        "Ejemplifica la paciencia de la cámara y la ausencia de explicaciones.",
+        "Es una referencia general sin relación directa con el estilo comentado.",
+        "Es un dato geográfico que no desarrolla la idea."
+      ],
+      "solution": "La adición debe ilustrar lo afirmado en (2) y (3); la clave da un ejemplo concreto de la filmación paciente.",
+      "hint": "Busca el ejemplo que demuestre lo dicho sobre la forma de filmar.",
+      "operation": "adición"
+    }
+  ]
+}

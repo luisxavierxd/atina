@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0082",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.25,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0082",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.1,
+      "stem": "¿Qué enunciado repite lo dicho en (3) y puede eliminarse?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (4)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (1)"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Da la fecha y el trayecto, información nueva.",
+        "Repite que el transporte era lento y tardaba varios días.",
+        "Presenta el cambio que trajo el tren.",
+        "Enuncia la idea central."
+      ],
+      "solution": "El enunciado (4) reitera la lentitud descrita en (3) sin aportar nada nuevo.",
+      "hint": "Busca la idea que ya se dijo con otras palabras.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.2,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (6) y (7)?",
+      "options": [
+        "(6) y (7): Las minas del norte pudieron enviar sus metales a los puertos, por lo tanto las haciendas del centro pudieron vender sus cosechas.",
+        "(6) y (7): Las minas del norte pudieron enviar sus metales a los puertos, las haciendas del centro pudieron vender sus cosechas en otras regiones.",
+        "(6) y (7): Las minas del norte pudieron enviar sus metales a los puertos y las haciendas del centro, vender sus cosechas en otras regiones.",
+        "(6) y (7): Las minas del norte y las haciendas del centro pudieron enviar metales y cosechas."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Presenta como consecuencia una relación que no existe y omite «en otras regiones».",
+        "Usa comas encadenadas y repite el verbo.",
+        "Coordina ambas ideas y evita repetir el verbo con una elipsis.",
+        "Cambia el sentido: mezcla destinos y pierde información."
+      ],
+      "solution": "La clave usa «y» y la coma de elipsis para unir las dos ideas sin repetir el verbo ni perder datos.",
+      "hint": "Revisa que no se repita el verbo y que no se pierda información.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.3,
+      "stem": "¿Qué enunciado conviene agregar después de (7) para completar la idea de sus efectos?",
+      "options": [
+        "Por esta razón, muchos pueblos cercanos a las estaciones crecieron y se convirtieron en ciudades.",
+        "Los trenes de hoy son más modernos que los de entonces.",
+        "El ferrocarril se inventó en Inglaterra.",
+        "Muchas personas viajaron en tren por primera vez."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Añade una consecuencia económica coherente con el párrafo.",
+        "Compara con el presente, lo que rompe la secuencia histórica.",
+        "Es un dato histórico sobre el origen del tren, no un efecto en México.",
+        "Introduce un aspecto social sin relación con la economía."
+      ],
+      "solution": "La adición debe continuar la idea de efectos económicos del tren.",
+      "hint": "Busca la consecuencia que siga la cadena de ideas.",
+      "operation": "adición"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.4,
+      "stem": "¿Cuál reescritura de (3) sustituye la mención de carretas y mulas por un término general?",
+      "options": [
+        "(3): Antes de esa línea, mover mercancías entre ambos puntos dependía de carretas, mulas y caballos.",
+        "(3): Antes de esa línea, mover mercancías entre ambos puntos era un asunto de mulas.",
+        "(3): Antes de esa línea, mover mercancías entre ambos puntos era muy complicado.",
+        "(3): Antes de esa línea, mover mercancías entre ambos puntos dependía del transporte animal y tardaba muchos días."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Alarga la enumeración en lugar de generalizar.",
+        "Reduce la lista a un solo elemento.",
+        "Es demasiado vaga: pierde el medio de transporte y la duración.",
+        "«Transporte animal» engloba carretas y mulas y conserva la duración."
+      ],
+      "solution": "Generalizar es reemplazar elementos concretos por una categoría que los incluya y mantener el resto del sentido.",
+      "hint": "Busca la categoría que incluya ambos medios.",
+      "operation": "generalización"
+    }
+  ]
+}

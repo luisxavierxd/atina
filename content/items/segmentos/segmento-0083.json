@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0083",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": 0.95,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0083",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.8,
+      "stem": "¿Qué enunciado debe eliminarse porque interrumpe la progresión de ideas y deja sin antecedente claro a «Sus efectos»?",
+      "options": [
+        "Eliminar el enunciado (7)",
+        "Eliminar el enunciado (3)",
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (9)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Aporta un efecto en los seres humanos, pertinente al tema.",
+        "Introduce la serie de efectos; es necesario.",
+        "Es una queja local sobre una luminaria que rompe el vínculo entre la definición y «Sus efectos».",
+        "Cierra con el resultado de las medidas mencionadas."
+      ],
+      "solution": "El enunciado (2) es una anécdota ajena al tema que separa la definición de la serie de efectos; eliminarlo restablece la cohesión.",
+      "hint": "Revisa a qué se refiere «Sus efectos» y qué enunciado interrumpe esa relación.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1,
+      "stem": "¿Cuál reescritura sustituye (4), (5) y (6) por una formulación general que conserve lo esencial?",
+      "options": [
+        "(4), (5) y (6): Las aves migratorias y las tortugas recién nacidas pierden el rumbo por la luz artificial.",
+        "(4), (5) y (6): Numerosas especies animales ven alterada su orientación o su conducta por la luz artificial, con efectos incluso sobre la polinización.",
+        "(4), (5) y (6): La luz artificial es perjudicial para los animales.",
+        "(4), (5) y (6): Las aves, las tortugas, los insectos y los murciélagos se desorientan con la luz artificial."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Omite a los insectos y no generaliza: solo reduce la lista.",
+        "Agrupa los casos en «especies animales», incluye la desorientación y mantiene el efecto sobre la polinización.",
+        "Es tan general que pierde el tipo de daño y los efectos descritos.",
+        "Agrega a los murciélagos, que el texto no menciona, y sigue enumerando."
+      ],
+      "solution": "Generalizar implica sustituir ejemplos por una categoría que los abarque sin perder lo esencial; la clave lo logra.",
+      "hint": "Identifica la categoría que incluya a los tres grupos y conserve el efecto.",
+      "operation": "generalización"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 0.9,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (8) y (9)?",
+      "options": [
+        "(8) y (9): Algunas ciudades han adoptado luminarias dirigidas hacia abajo y de menor intensidad, medidas que reducen el desperdicio de energía y devuelven visibilidad al cielo.",
+        "(8) y (9): Algunas ciudades han adoptado luminarias dirigidas hacia abajo y de menor intensidad, aunque reducen el desperdicio de energía y devuelven visibilidad al cielo.",
+        "(8) y (9): Algunas ciudades, que reducen el desperdicio de energía y devuelven visibilidad al cielo, han adoptado luminarias dirigidas hacia abajo y de menor intensidad.",
+        "(8) y (9): Algunas ciudades han adoptado luminarias dirigidas hacia abajo y de menor intensidad, pero reducen el desperdicio de energía y devuelven visibilidad al cielo."
+      ],
+      "answer": 0,
+      "explanations": [
+        "La aposición «medidas que…» recoge la información de (8) y expresa sus efectos sin ambigüedad.",
+        "«Aunque» introduce una oposición inexistente.",
+        "Invierte la relación: presenta los efectos como causa de adoptar las luminarias.",
+        "«Pero» plantea un contraste que no existe."
+      ],
+      "solution": "La clave convierte (9) en una aposición que sintetiza (8) y atribuye los efectos a las medidas.",
+      "hint": "Identifica a qué se refiere «Estas medidas» y qué relación lógica hay.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": 1.1,
+      "stem": "¿Qué enunciado conviene insertar entre (7) y (8) para enlazar los problemas descritos con las soluciones?",
+      "options": [
+        "La luna llena tiene un brillo natural que ilumina algunas noches del mes.",
+        "Las luces LED existen desde hace varias décadas.",
+        "Los astrónomos aficionados organizan salidas al campo para observar el cielo.",
+        "Frente a estos efectos, varios gobiernos locales han comenzado a regular el alumbrado público."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Introduce un fenómeno natural que no enlaza problema y solución.",
+        "Es un dato tecnológico sin relación con el paso del problema a la solución.",
+        "Es una actividad tangencial que no conecta con las medidas.",
+        "Funciona como transición: cierra los efectos y anticipa las medidas de (8)."
+      ],
+      "solution": "La clave opera como puente lógico entre los daños de la luz nocturna y las medidas adoptadas.",
+      "hint": "Busca el enunciado que conecte «efectos» con «medidas».",
+      "operation": "adición"
+    }
+  ]
+}

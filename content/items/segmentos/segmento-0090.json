@@ -1,0 +1,128 @@
+{
+  "id": "segmento-0090",
+  "version": 1,
+  "type": "segment-set",
+  "skills": [
+    {
+      "id": "red-operaciones",
+      "w": 1
+    }
+  ],
+  "b": -1.35,
+  "status": "review",
+  "source": {
+    "model": "claude-sonnet-5-5",
+    "batch": "2026-12-14-mujc-cc"
+  },
+  "segmentId": "segmento-0090",
+  "questions": [
+    {
+      "qid": "q1",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.6,
+      "stem": "¿Qué enunciado debe eliminarse porque no forma parte de las instrucciones?",
+      "options": [
+        "Eliminar el enunciado (2)",
+        "Eliminar el enunciado (6)",
+        "Eliminar el enunciado (5)",
+        "Eliminar el enunciado (8)"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Es el primer paso de la preparación.",
+        "Indica un paso necesario para que la mezcla repose.",
+        "Habla del agua de horchata, que no es el tema del instructivo.",
+        "Es el último paso de la receta."
+      ],
+      "solution": "El enunciado (5) describe otra bebida y desvía al lector de la receta de jamaica.",
+      "hint": "En un instructivo, cada oración debe ser un paso o un dato de la receta.",
+      "operation": "elisión"
+    },
+    {
+      "qid": "q2",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.3,
+      "stem": "¿Cuál es la mejor manera de integrar los enunciados (3) y (4)?",
+      "options": [
+        "(3) y (4): Después hierve un litro de agua, agrega las flores y deja que hiervan unos cinco minutos.",
+        "(3) y (4): Después hierve un litro de agua y agrega las flores, por eso deja que hiervan unos cinco minutos.",
+        "(3) y (4): Después hierve un litro de agua y agrega las flores, cinco minutos.",
+        "(3) y (4): Después hierve las flores y deja un litro de agua unos cinco minutos."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Une los tres pasos con una enumeración clara y conserva toda la información.",
+        "«Por eso» indica una causa que no existe entre los pasos.",
+        "Deja la oración incompleta: no se entiende qué pasa durante cinco minutos.",
+        "Cambia el sentido: invierte lo que se hierve y lo que se deja reposar."
+      ],
+      "solution": "La clave coordina las tres acciones con comas y «y», sin cambiar el orden ni el sentido.",
+      "hint": "Verifica que no cambien los pasos ni su orden.",
+      "operation": "integración"
+    },
+    {
+      "qid": "q3",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.4,
+      "stem": "¿Cuál reescritura de (1) vuelve más precisa la parte «un recipiente grande»?",
+      "options": [
+        "(1): Para preparar agua de jamaica necesitas flores secas, azúcar, agua y algunas cosas más.",
+        "(1): Para preparar agua de jamaica necesitas flores secas, azúcar, agua y una jarra con capacidad para dos litros.",
+        "(1): Para preparar agua de jamaica necesitas flores secas, azúcar, agua y un recipiente que sea bastante amplio.",
+        "(1): Para preparar agua de jamaica necesitas flores secas, azúcar, agua y flores de buena calidad, que cuestan caro."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Es más vago que el original.",
+        "Sustituye «recipiente grande» por un objeto y una medida concretos.",
+        "Repite la vaguedad con otras palabras.",
+        "Cambia el elemento y agrega un dato sobre precio sin relación."
+      ],
+      "solution": "Particularizar es reemplazar lo general por algo específico; «una jarra de dos litros» lo hace.",
+      "hint": "Busca la opción que da un objeto y una medida concretos.",
+      "operation": "particularización"
+    },
+    {
+      "qid": "q4",
+      "skills": [
+        {
+          "id": "red-operaciones",
+          "w": 1
+        }
+      ],
+      "b": -1.1,
+      "stem": "¿Qué enunciado conviene agregar al final de las instrucciones?",
+      "options": [
+        "Hierve el agua una vez más antes de tomarla.",
+        "La jamaica es originaria de África, según algunos botánicos.",
+        "Mi tía siempre la prepara cuando hay fiestas en casa.",
+        "Si sobra, guárdala en el refrigerador dentro de un recipiente tapado."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Es una instrucción incorrecta que echaría a perder la bebida fría.",
+        "Es un dato botánico ajeno a la preparación.",
+        "Es una anécdota personal que no corresponde a un instructivo.",
+        "Agrega un último paso útil y congruente con el instructivo."
+      ],
+      "solution": "En un instructivo, la adición debe ser un paso o consejo práctico relacionado con la receta.",
+      "hint": "Piensa qué haría falta saber después de servir.",
+      "operation": "adición"
+    }
+  ]
+}
