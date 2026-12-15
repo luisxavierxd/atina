@@ -1,6 +1,6 @@
 {
   "id": "alg-lineales-0136",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Un ciclista sale de una caseta a $18$ km/h. Dos horas después sale tras él otro ciclista a $27$ km/h. ¿Cuántas horas después de su salida alcanza el segundo al primero?",
   "options": [
-    "$\\frac{4}{5}$",
-    "$\\frac{4}{3}$",
     "$4$",
+    "$\\frac{4}{3}$",
+    "$\\frac{4}{5}$",
     "$6$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Dividió la ventaja de $36$ km entre la suma de las velocidades.",
-    "Dividió la ventaja entre $27$.",
     "Correcta: $18(t+2) = 27t$.",
+    "Dividió la ventaja entre $27$.",
+    "Dividió la ventaja de $36$ km entre la suma de las velocidades.",
     "Dio el tiempo contado desde la salida del primero."
   ],
   "solution": "$18(t + 2) = 27t \\Rightarrow 36 = 9t \\Rightarrow t = 4$ horas.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "4",
     "options": [
-      "Rational(4,5)",
-      "Rational(4,3)",
       "4",
+      "Rational(4,3)",
+      "Rational(4,5)",
       "6"
     ]
   }

@@ -1,6 +1,6 @@
 {
   "id": "alg-lineales-0029",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "¿Para qué valor de $k$ la ecuación $3(kx - 2) - 4x = \\frac{5x + 1}{2}$ no tiene solución?",
   "options": [
-    "$\\frac{1}{2}$",
-    "$\\frac{3}{2}$",
     "$\\frac{13}{6}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{1}{2}$",
     "$3$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Resulta de sumar $5x$ en el lado izquierdo en lugar de restarlo ($6kx - 8x + 5x = 13$), llegando a $6k - 3 = 0$ y $k = \\frac{1}{2}$.",
-    "Incorrecta. Resulta de multiplicar la ecuación por $2$ olvidando multiplicar el término $-4x$ ($6kx - 12 - 4x = 5x + 1$), lo que lleva a $6k - 9 = 0$ y $k = \\frac{3}{2}$.",
     "Correcta. Al multiplicar por $2$ y agrupar se obtiene $(6k - 13)x = 13$; la ecuación no tiene solución cuando el coeficiente de $x$ es cero ($6k - 13 = 0$), es decir, $k = \\frac{13}{6}$.",
+    "Incorrecta. Resulta de multiplicar la ecuación por $2$ olvidando multiplicar el término $-4x$ ($6kx - 12 - 4x = 5x + 1$), lo que lleva a $6k - 9 = 0$ y $k = \\frac{3}{2}$.",
+    "Incorrecta. Resulta de sumar $5x$ en el lado izquierdo en lugar de restarlo ($6kx - 8x + 5x = 13$), llegando a $6k - 3 = 0$ y $k = \\frac{1}{2}$.",
     "Incorrecta. Resulta de ignorar el denominador $2$ y resolver $3(kx - 2) - 4x = 5x + 1$, lo que da $(3k - 9)x = 7$ y $k = 3$."
   ],
   "solution": "Multiplicamos toda la ecuación por $2$ para eliminar el denominador:\n\n$$6(kx - 2) - 8x = 5x + 1$$\n$$6kx - 12 - 8x = 5x + 1$$\n\nAgrupamos los términos con $x$ en el lado izquierdo y las constantes en el lado derecho:\n\n$$6kx - 8x - 5x = 1 + 12$$\n$$(6k - 13)x = 13$$\n\nUna ecuación de la forma $Ax = B$ con $B \\ne 0$ no tiene solución cuando $A = 0$. Igualamos el coeficiente de $x$ a cero:\n\n$$6k - 13 = 0 \\implies k = \\frac{13}{6}$$\n\nCon este valor, la ecuación se reduce a $0 \\cdot x = 13$, lo cual es imposible.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(13,6)",
     "options": [
-      "Rational(1,2)",
-      "Rational(3,2)",
       "Rational(13,6)",
+      "Rational(3,2)",
+      "Rational(1,2)",
       "3"
     ]
   }

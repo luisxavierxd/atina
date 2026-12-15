@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0127",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Un rollo de manta mide $3\\frac{1}{3}$ metros. Con él se cortan 3 manteles de $\\frac{2}{5}$ de metro cada uno. ¿Cuántos metros de manta sobran?",
   "options": [
     "$\\frac{6}{5}$",
-    "$\\frac{32}{15}$",
+    "$\\frac{68}{15}$",
     "$\\frac{44}{15}$",
-    "$\\frac{68}{15}$"
+    "$\\frac{32}{15}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Se calculó la tela usada, no la que sobra.",
-    "Correcta. Se usan $3\\times \\frac{2}{5}=\\frac{6}{5}$ m y sobran $\\frac{32}{15}$ m.",
+    "Incorrecta. Se sumó la tela de los manteles en vez de restarla.",
     "Incorrecta. Solo se restó un mantel en lugar de los 3.",
-    "Incorrecta. Se sumó la tela de los manteles en vez de restarla."
+    "Correcta. Se usan $3\\times \\frac{2}{5}=\\frac{6}{5}$ m y sobran $\\frac{32}{15}$ m."
   ],
   "solution": "Tela usada: $3\\times \\frac{2}{5}=\\frac{6}{5}$ m.\n\nComo $3\\frac{1}{3}=\\frac{10}{3}$, sobran $\\frac{10}{3}-\\frac{6}{5}=\\frac{32}{15}$ m.",
   "hint": "Convierte el número mixto a fracción impropia y calcula primero cuánta tela se usa en total.",
@@ -35,9 +35,9 @@
     "answer": "Rational(32,15)",
     "options": [
       "Rational(6,5)",
-      "Rational(32,15)",
+      "Rational(68,15)",
       "Rational(44,15)",
-      "Rational(68,15)"
+      "Rational(32,15)"
     ]
   }
 }

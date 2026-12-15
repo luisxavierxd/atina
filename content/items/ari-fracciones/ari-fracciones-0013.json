@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0013",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "En una papelería, Diego compró un cuaderno de $28.50$ pesos y un lápiz de $6.75$ pesos. Si pagó con un billete de $50$ pesos, ¿cuántos pesos recibió de cambio?",
   "options": [
-    "$14.25$",
     "$14.75$",
+    "$14.25$",
     "$15.25$",
     "$15.75$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: se obtiene al restar bien la parte entera hasta $14$, pero conservar los $.25$ del total gastado en lugar de calcular $1.00 - 0.25 = 0.75$.",
     "Correcta: el gasto total es $28.50 + 6.75 = 35.25$ pesos, y el cambio es $50.00 - 35.25 = 14.75$ pesos.",
+    "Incorrecta: se obtiene al restar bien la parte entera hasta $14$, pero conservar los $.25$ del total gastado en lugar de calcular $1.00 - 0.25 = 0.75$.",
     "Incorrecta: resulta de restar $50 - 35 = 15$ y bajar el $.25$ sin hacer el préstamo necesario en los decimales.",
     "Incorrecta: se produce al olvidar llevar $1$ unidad cuando se suma $0.50 + 0.75$, obteniendo un gasto erróneo de $34.25$ y luego $50.00 - 34.25 = 15.75$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(59,4)",
     "options": [
-      "Rational(57,4)",
       "Rational(59,4)",
+      "Rational(57,4)",
       "Rational(61,4)",
       "Rational(63,4)"
     ]

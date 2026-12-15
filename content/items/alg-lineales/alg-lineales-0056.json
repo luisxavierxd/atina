@@ -1,6 +1,6 @@
 {
   "id": "alg-lineales-0056",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "¿Cuál es el conjunto solución de la inecuación $2x + 9 > 5x - 3$?",
   "options": [
-    "$x < -2$",
-    "$x > -2$",
     "$x < 4$",
+    "$x > -2$",
+    "$x < -2$",
     "$x > 4$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Se cometió un error de signo al pasar el $9$ sumando al lado derecho ($-3x > 6$), obteniendo $x < -2$.",
-    "Incorrecta. Se pasó el $9$ sumando al lado derecho ($-3x > 6$) y además se olvidó invertir el sentido de la desigualdad al dividir entre $-3$.",
     "Correcta. Al agrupar términos se obtiene $-3x > -12$, y al dividir ambos lados entre $-3$ se invierte el sentido de la desigualdad: $x < 4$.",
+    "Incorrecta. Se pasó el $9$ sumando al lado derecho ($-3x > 6$) y además se olvidó invertir el sentido de la desigualdad al dividir entre $-3$.",
+    "Incorrecta. Se cometió un error de signo al pasar el $9$ sumando al lado derecho ($-3x > 6$), obteniendo $x < -2$.",
     "Incorrecta. Se llegó correctamente a $-3x > -12$, pero se olvidó invertir el sentido de la desigualdad al dividir entre un número negativo."
   ],
   "solution": "Agrupamos los términos con $x$ en el lado izquierdo y las constantes en el derecho:\n\n$$2x - 5x > -3 - 9$$\n$$-3x > -12$$\n\nDividimos ambos lados entre $-3$. Como dividimos entre un número negativo, invertimos el sentido de la desigualdad:\n\n$$x < \\frac{-12}{-3}$$\n$$x < 4$$\n\nComprobación con $x = 0$ (que cumple $x < 4$): $2(0) + 9 = 9 > 5(0) - 3 = -3$, lo cual es verdadero.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "x < 4",
     "options": [
-      "x < -2",
-      "x > -2",
       "x < 4",
+      "x > -2",
+      "x < -2",
       "x > 4"
     ]
   }

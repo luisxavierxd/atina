@@ -1,6 +1,6 @@
 {
   "id": "geo-areas-0130",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Un embudo de laboratorio tiene forma de cono con radio de $6\\text{ cm}$ y altura de $5\\text{ cm}$. ¿Cuál es su volumen, en $\\text{cm}^3$?",
   "options": [
-    "$10\\pi$",
-    "$36\\pi$",
     "$60\\pi$",
+    "$36\\pi$",
+    "$10\\pi$",
     "$180\\pi$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Usa $\\frac13\\pi r h$, sin elevar el radio al cuadrado.",
-    "Incorrecta. Solo calcula el área de la base, $\\pi r^2$.",
     "Correcta. $\\frac13\\pi\\cdot36\\cdot5=60\\pi$.",
+    "Incorrecta. Solo calcula el área de la base, $\\pi r^2$.",
+    "Incorrecta. Usa $\\frac13\\pi r h$, sin elevar el radio al cuadrado.",
     "Incorrecta. Olvida el factor $\\frac13$."
   ],
   "solution": "$V=\\frac13\\pi r^2h=\\frac13\\pi(36)(5)=60\\pi\\text{ cm}^3$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "60*pi",
     "options": [
-      "10*pi",
-      "36*pi",
       "60*pi",
+      "36*pi",
+      "10*pi",
       "180*pi"
     ]
   }

@@ -1,6 +1,6 @@
 {
   "id": "alg-funciones-0120",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$-\\frac{11}{3}$",
     "$\\frac{5}{3}$",
-    "$\\frac{11}{3}$",
-    "$11$"
+    "$11$",
+    "$\\frac{11}{3}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Error de signo al despejar.",
     "Usa $-3x+5=0$ sin trasladar por el punto.",
-    "Correcto: $y=-3x+11$, con $y=0$ da $x=\\frac{11}{3}$.",
-    "Es la ordenada al origen, no el cruce con el eje $x$."
+    "Es la ordenada al origen, no el cruce con el eje $x$.",
+    "Correcto: $y=-3x+11$, con $y=0$ da $x=\\frac{11}{3}$."
   ],
   "solution": "$y-5=-3(x-2)\\Rightarrow y=-3x+11$. Con $y=0$: $x=\\frac{11}{3}$.",
   "hint": "Las paralelas tienen la misma pendiente.",
@@ -36,8 +36,8 @@
     "options": [
       "-Rational(11,3)",
       "Rational(5,3)",
-      "Rational(11,3)",
-      "11"
+      "11",
+      "Rational(11,3)"
     ]
   }
 }

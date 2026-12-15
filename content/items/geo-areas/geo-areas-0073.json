@@ -1,6 +1,6 @@
 {
   "id": "geo-areas-0073",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Una tapa metálica circular para un frasco de mermelada tiene un radio de $5\\text{ cm}$. ¿Cuál es el área de la tapa, en centímetros cuadrados?",
   "options": [
     "$10\\pi$",
-    "$25\\pi$",
+    "$100\\pi$",
     "$50\\pi$",
-    "$100\\pi$"
+    "$25\\pi$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Corresponde a la longitud de la circunferencia ($2\\pi r = 2\\pi(5) = 10\\pi$) en lugar del área del círculo.",
-    "Correcta. El área de un círculo es $A = \\pi r^2 = \\pi(5)^2 = 25\\pi\\text{ cm}^2$.",
+    "Incorrecta. Resulta de duplicar el radio para obtener el diámetro ($10\\text{ cm}$) y elevar ese valor al cuadrado ($\\pi(10)^2 = 100\\pi$).",
     "Incorrecta. Surge de multiplicar por $2$ el área correcta ($2\\pi r^2 = 50\\pi$), mezclando las fórmulas de perímetro y área.",
-    "Incorrecta. Resulta de duplicar el radio para obtener el diámetro ($10\\text{ cm}$) y elevar ese valor al cuadrado ($\\pi(10)^2 = 100\\pi$)."
+    "Correcta. El área de un círculo es $A = \\pi r^2 = \\pi(5)^2 = 25\\pi\\text{ cm}^2$."
   ],
   "solution": "El área de un círculo de radio $r$ está dada por $A = \\pi r^2$. Sustituyendo $r = 5\\text{ cm}$:\n\n$$A = \\pi(5)^2 = 25\\pi\\text{ cm}^2$$",
   "hint": "Aplica la fórmula del área del círculo elevando el radio al cuadrado y multiplicándolo por $\\pi$.",
@@ -35,9 +35,9 @@
     "answer": "25*pi",
     "options": [
       "10*pi",
-      "25*pi",
+      "100*pi",
       "50*pi",
-      "100*pi"
+      "25*pi"
     ]
   }
 }

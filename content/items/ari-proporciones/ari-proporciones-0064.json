@@ -1,6 +1,6 @@
 {
   "id": "ari-proporciones-0064",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "En una maqueta construida a escala $1:200$, se representa un puente peatonal que en la realidad mide $50$ metros de largo. ¿Cuántos centímetros mide el puente en la maqueta?",
   "options": [
-    "$2.5$",
-    "$4$",
     "$25$",
+    "$4$",
+    "$2.5$",
     "$250$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Se obtiene al convertir mal metros a centímetros multiplicando por $10$ en lugar de $100$ ($\\frac{500}{200} = 2.5$).",
-    "Incorrecta. Resulta de dividir $200 \\div 50 = 4$ invirtiendo la razón y sin convertir unidades.",
     "Correcta. Los $50$ metros equivalen a $5{,}000$ centímetros; al dividir entre $200$ se obtiene $\\frac{5{,}000}{200} = 25$ centímetros.",
+    "Incorrecta. Resulta de dividir $200 \\div 50 = 4$ invirtiendo la razón y sin convertir unidades.",
+    "Incorrecta. Se obtiene al convertir mal metros a centímetros multiplicando por $10$ en lugar de $100$ ($\\frac{500}{200} = 2.5$).",
     "Incorrecta. Se obtiene al omitir un cero de la escala y dividir $5{,}000 \\div 20 = 250$."
   ],
   "solution": "Primero convertimos la longitud real del puente a centímetros:\n\n$$50\\text{ m} = 50 \\times 100\\text{ cm} = 5{,}000\\text{ cm}$$\n\nComo la escala es $1:200$, cada $200\\text{ cm}$ reales se representan con $1\\text{ cm}$ en la maqueta:\n\n$$\\frac{5{,}000}{200} = \\frac{50}{2} = 25\\text{ cm}$$\n\nPor lo tanto, el puente mide **$25$** centímetros en la maqueta.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "25",
     "options": [
-      "Rational(5,2)",
-      "4",
       "25",
+      "4",
+      "Rational(5,2)",
       "250"
     ]
   }

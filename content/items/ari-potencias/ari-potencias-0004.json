@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0004",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "En una planta de ensamble electrónico en Tijuana se utiliza una lámina metálica con un espesor de $0.000075$ metros. ¿Cómo se expresa esta medida en notación científica?",
   "options": [
-    "$7.5 \\times 10^{-6}$",
     "$7.5 \\times 10^{-5}$",
+    "$7.5 \\times 10^{-6}$",
     "$7.5 \\times 10^{-4}$",
     "$7.5 \\times 10^{5}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: se cuentan seis posiciones al incluir el cero anterior al punto decimal o al recorrer el punto un lugar de más.",
     "Correcta: el punto decimal se desplaza $5$ lugares hacia la derecha para quedar entre el $7$ y el $5$, lo cual corresponde al exponente $-5$.",
+    "Incorrecta: se cuentan seis posiciones al incluir el cero anterior al punto decimal o al recorrer el punto un lugar de más.",
     "Incorrecta: se cuentan solo los $4$ ceros posteriores al punto decimal y se omite el desplazamiento sobre el dígito $7$.",
     "Incorrecta: tiene error de signo en el exponente; como $0.000075$ es menor que $1$, la potencia de $10$ debe llevar exponente negativo."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(3,40000)",
     "options": [
-      "Rational(3,400000)",
       "Rational(3,40000)",
+      "Rational(3,400000)",
       "Rational(3,4000)",
       "750000"
     ]

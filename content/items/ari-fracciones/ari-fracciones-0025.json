@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0025",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "¿Cuál de las siguientes fracciones se encuentra entre $0.6$ y $0.7$?",
   "options": [
-    "$\\frac{5}{9}$",
-    "$\\frac{4}{7}$",
     "$\\frac{5}{8}$",
+    "$\\frac{4}{7}$",
+    "$\\frac{5}{9}$",
     "$\\frac{3}{4}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: $\\frac{5}{9} = 0.\\overline{5}$, que es menor que $0.6$; el error suele venir de suponer que por ser mayor a $\\frac{1}{2}$ ya supera a $0.6$.",
-    "Incorrecta: $\\frac{4}{7} \\approx 0.571$, que también es menor que $0.6$ (pues $4 \\times 10 = 40 < 42 = 6 \\times 7$).",
     "Correcta: $\\frac{5}{8} = 0.625$, valor que cumple $0.6 < 0.625 < 0.7$.",
+    "Incorrecta: $\\frac{4}{7} \\approx 0.571$, que también es menor que $0.6$ (pues $4 \\times 10 = 40 < 42 = 6 \\times 7$).",
+    "Incorrecta: $\\frac{5}{9} = 0.\\overline{5}$, que es menor que $0.6$; el error suele venir de suponer que por ser mayor a $\\frac{1}{2}$ ya supera a $0.6$.",
     "Incorrecta: $\\frac{3}{4} = 0.75$, que es mayor que $0.7$; el error proviene de no comparar bien las centésimas de $0.75$ frente a $0.70$."
   ],
   "solution": "Convertimos cada fracción a decimal o la comparamos con $\\frac{6}{10}$ y $\\frac{7}{10}$:\n\n- $\\frac{5}{9} = 0.555\\ldots < 0.6$\n- $\\frac{4}{7} \\approx 0.571 < 0.6$\n- $\\frac{5}{8} = 5 \\div 8 = 0.625$\n- $\\frac{3}{4} = 0.75 > 0.7$\n\nComo $0.6 < 0.625 < 0.7$, la única fracción dentro del intervalo es $\\frac{5}{8}$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(5,8)",
     "options": [
-      "Rational(5,9)",
-      "Rational(4,7)",
       "Rational(5,8)",
+      "Rational(4,7)",
+      "Rational(5,9)",
       "Rational(3,4)"
     ]
   }

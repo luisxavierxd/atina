@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0130",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$0.025$",
     "$10$",
-    "$200$",
-    "$4000$"
+    "$4000$",
+    "$200$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Divide entre $20$ en lugar de ampliar.",
     "Incorrecta. Multiplica por $20$ (razón lineal) sin elevar al cuadrado.",
-    "Correcta. Razón de áreas $20^2=400$; $0.5\\cdot400=200$.",
-    "Incorrecta. Multiplica por $20^3$, razón de volúmenes."
+    "Incorrecta. Multiplica por $20^3$, razón de volúmenes.",
+    "Correcta. Razón de áreas $20^2=400$; $0.5\\cdot400=200$."
   ],
   "solution": "La escala de áreas es $20^2=400$: $0.5\\cdot400=200\\text{ m}^2$.",
   "hint": "Para áreas, la razón lineal se eleva al cuadrado.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(1,40)",
       "10",
-      "200",
-      "4000"
+      "4000",
+      "200"
     ]
   }
 }

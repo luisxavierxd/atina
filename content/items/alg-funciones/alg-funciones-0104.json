@@ -1,6 +1,6 @@
 {
   "id": "alg-funciones-0104",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$-\\frac{3}{2}$",
     "$4$",
-    "$6$",
-    "$12$"
+    "$12$",
+    "$6$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Es la pendiente de la recta, no la ordenada al origen.",
     "Es la abscisa donde corta al eje $x$ (con $y=0$).",
-    "Correcto: con $x=0$, $2y=12$ y $y=6$.",
-    "Toma el término independiente sin dividirlo entre el coeficiente de $y$."
+    "Toma el término independiente sin dividirlo entre el coeficiente de $y$.",
+    "Correcto: con $x=0$, $2y=12$ y $y=6$."
   ],
   "solution": "Para cortar el eje $y$ se hace $x=0$: $2y=12$, de donde $y=6$.",
   "hint": "¿Qué valor de $x$ tienen todos los puntos del eje $y$?",
@@ -36,8 +36,8 @@
     "options": [
       "-Rational(3,2)",
       "4",
-      "6",
-      "12"
+      "12",
+      "6"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0052",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$4.5 \\times 10^{-4}$",
     "$4.5 \\times 10^3$",
-    "$4.5 \\times 10^4$",
-    "$4.5 \\times 10^5$"
+    "$4.5 \\times 10^5$",
+    "$4.5 \\times 10^4$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Error de signo en el exponente: el exponente negativo corresponde a un número decimal muy pequeño ($0.00045$), no a $45{,}000$.",
     "Error de conteo: se contaron solo los tres ceros del número en lugar de todos los lugares que se recorre el punto decimal ($4.5 \\times 10^3 = 4{,}500$).",
-    "Correcta: al mover el punto decimal $4$ lugares hacia la izquierda se obtiene $4.5$, por lo que $45{,}000 = 4.5 \\times 10^4$.",
-    "Error de conteo: se usó la cantidad total de dígitos del número ($5$) como exponente en vez del número de desplazamientos del punto ($4.5 \\times 10^5 = 450{,}000$)."
+    "Error de conteo: se usó la cantidad total de dígitos del número ($5$) como exponente en vez del número de desplazamientos del punto ($4.5 \\times 10^5 = 450{,}000$).",
+    "Correcta: al mover el punto decimal $4$ lugares hacia la izquierda se obtiene $4.5$, por lo que $45{,}000 = 4.5 \\times 10^4$."
   ],
   "solution": "Para escribir $45{,}000$ en notación científica, colocamos el punto decimal después del primer dígito distinto de cero para obtener $4.5$.\nEl punto decimal se desplazó $4$ lugares hacia la izquierda desde el final del número:\n$$45{,}000 = 4.5 \\times 10{,}000 = 4.5 \\times 10^4$$",
   "hint": "Cuenta cuántos lugares debes mover el punto decimal hacia la izquierda para obtener un número entre $1$ y $10$.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(9,20000)",
       "4500",
-      "45000",
-      "450000"
+      "450000",
+      "45000"
     ]
   }
 }

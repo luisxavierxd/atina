@@ -1,6 +1,6 @@
 {
   "id": "ari-proporciones-0095",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "En un mapa carretero elaborado a escala $1:400\\,000$, la distancia real entre dos municipios es de $24\\text{ km}$. ¿Cuántos centímetros separan a estos municipios en el mapa?",
   "options": [
-    "$0.6\\text{ cm}$",
     "$6\\text{ cm}$",
+    "$0.6\\text{ cm}$",
     "$60\\text{ cm}$",
     "$96\\text{ cm}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: surge de convertir erróneamente $1\\text{ km}$ a $10\\,000\\text{ cm}$ en lugar de $100\\,000\\text{ cm}$.",
     "Correcta: $24\\text{ km}$ equivalen a $2\\,400\\,000\\text{ cm}$, y al dividir entre $400\\,000$ se obtienen $6\\text{ cm}$.",
+    "Incorrecta: surge de convertir erróneamente $1\\text{ km}$ a $10\\,000\\text{ cm}$ en lugar de $100\\,000\\text{ cm}$.",
     "Incorrecta: se obtiene al agregar un cero de más en la conversión de kilómetros a centímetros.",
     "Incorrecta: resulta de multiplicar $24 \\times 4 = 96$ en lugar de dividir la distancia real entre el factor de escala."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "6",
     "options": [
-      "Rational(3,5)",
       "6",
+      "Rational(3,5)",
       "60",
       "96"
     ]

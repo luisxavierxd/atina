@@ -1,6 +1,6 @@
 {
   "id": "geo-areas-0132",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "Un pedazo de lámina con forma de sector circular tiene radio de $12\\text{ cm}$ y ángulo central de $60^\\circ$. ¿Cuál es su área, en $\\text{cm}^2$?",
   "options": [
-    "$12\\pi$",
     "$24\\pi$",
+    "$12\\pi$",
     "$48\\pi$",
     "$144\\pi$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Toma la fracción $\\frac1{12}$.",
     "Correcta. $\\frac{60}{360}\\pi\\cdot144=24\\pi$.",
+    "Incorrecta. Toma la fracción $\\frac1{12}$.",
     "Incorrecta. Toma un tercio del círculo en lugar de un sexto.",
     "Incorrecta. Es el área del círculo completo."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "24*pi",
     "options": [
-      "12*pi",
       "24*pi",
+      "12*pi",
       "48*pi",
       "144*pi"
     ]

@@ -1,6 +1,6 @@
 {
   "id": "geo-triangulos-0010",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En un triángulo $ABC$, el ángulo en $A$ mide $30^\\circ$, el ángulo en $B$ mide $135^\\circ$ y el lado $BC$ mide $4\\sqrt{2}\\text{ cm}$. ¿Cuál es la longitud del lado $AB$?",
   "options": [
     "$(4\\sqrt{2} - 4)\\text{ cm}$",
-    "$(4\\sqrt{3} - 4)\\text{ cm}$",
+    "$(4\\sqrt{3} + 4)\\text{ cm}$",
     "$4\\sqrt{3}\\text{ cm}$",
-    "$(4\\sqrt{3} + 4)\\text{ cm}$"
+    "$(4\\sqrt{3} - 4)\\text{ cm}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Resulta de restar $4$ directamente a $BC = 4\\sqrt{2}$ (o confundir la razón $\\sqrt{3}$ del triángulo de $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$ con $\\sqrt{2}$).",
-    "Correcta: al trazar la altura exterior $CH$ sobre la prolongación de $AB$, se forman triángulos notables de $45^\\circ$ y $30^\\circ$ que dan $BH = 4\\text{ cm}$ y $AH = 4\\sqrt{3}\\text{ cm}$, así que $AB = AH - BH = (4\\sqrt{3} - 4)\\text{ cm}$.",
+    "Proviene de sumar $AH + BH$ suponiendo que la altura cae dentro del segmento $AB$, sin considerar que el ángulo en $B$ es obtuso.",
     "Corresponde a la longitud total $AH = 4\\sqrt{3}\\text{ cm}$, olvidando restar el segmento externo $BH = 4\\text{ cm}$.",
-    "Proviene de sumar $AH + BH$ suponiendo que la altura cae dentro del segmento $AB$, sin considerar que el ángulo en $B$ es obtuso."
+    "Correcta: al trazar la altura exterior $CH$ sobre la prolongación de $AB$, se forman triángulos notables de $45^\\circ$ y $30^\\circ$ que dan $BH = 4\\text{ cm}$ y $AH = 4\\sqrt{3}\\text{ cm}$, así que $AB = AH - BH = (4\\sqrt{3} - 4)\\text{ cm}$."
   ],
   "solution": "Como $\\angle B = 135^\\circ$ es obtuso, la altura trazada desde $C$ hacia la recta $AB$ cae fuera del triángulo, en un punto $H$ sobre la prolongación de $AB$ más allá de $B$.\n\n1. Hallamos el ángulo suplementario en $B$:\n$$\\angle CBH = 180^\\circ - 135^\\circ = 45^\\circ$$\n2. En el triángulo rectángulo $CHB$ ($45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$), la hipotenusa es $BC = 4\\sqrt{2}\\text{ cm}$, por lo que sus catetos miden:\n$$CH = BH = \\frac{4\\sqrt{2}}{\\sqrt{2}} = 4\\text{ cm}$$\n3. En el triángulo rectángulo $CHA$ ($30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$), el cateto opuesto a $30^\\circ$ es $CH = 4\\text{ cm}$, así que el cateto adyacente a $30^\\circ$ es:\n$$AH = 4\\sqrt{3}\\text{ cm}$$\n4. Como $B$ se encuentra entre $A$ y $H$, restamos:\n$$AB = AH - BH = (4\\sqrt{3} - 4)\\text{ cm}$$\n\nLa longitud del lado $AB$ es $(4\\sqrt{3} - 4)\\text{ cm}$.",
   "hint": "Prolonga el lado $AB$ más allá de $B$ para trazar la altura desde $C$; notarás que el ángulo suplementario de $135^\\circ$ forma un triángulo notable de $45^\\circ$.",
@@ -35,9 +35,9 @@
     "answer": "4*sqrt(3) - 4",
     "options": [
       "4*sqrt(2) - 4",
-      "4*sqrt(3) - 4",
+      "4*sqrt(3) + 4",
       "4*sqrt(3)",
-      "4*sqrt(3) + 4"
+      "4*sqrt(3) - 4"
     ]
   }
 }

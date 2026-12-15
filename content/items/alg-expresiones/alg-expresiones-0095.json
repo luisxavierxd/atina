@@ -1,6 +1,6 @@
 {
   "id": "alg-expresiones-0095",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -16,16 +16,16 @@
   },
   "stem": "Un autobús cubre una ruta en Veracruz dividida en tres tramos. El primer tramo mide $(2d + 5)$ kilómetros, el segundo mide el doble del primero y el tercero mide $(d - 3)$ kilómetros. ¿Qué expresión representa la distancia total, en kilómetros, del recorrido?",
   "options": [
-    "$5d + 7$",
-    "$7d + 7$",
     "$7d + 12$",
+    "$7d + 7$",
+    "$5d + 7$",
     "$7d + 18$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: se sumó el primer tramo como si el segundo midiera igual en vez del doble: $(2d + 5) + (2d + 5) + (d - 3) = 5d + 7$.",
-    "Incorrecta: al duplicar el primer tramo solo se multiplicó $2d$ por $2$ y se omitió multiplicar el $5$, obteniendo $4d + 5$.",
     "Correcta: el segundo tramo mide $2(2d + 5) = 4d + 10$, y la suma de los tres tramos es $(2d + 5) + (4d + 10) + (d - 3) = 7d + 12$.",
+    "Incorrecta: al duplicar el primer tramo solo se multiplicó $2d$ por $2$ y se omitió multiplicar el $5$, obteniendo $4d + 5$.",
+    "Incorrecta: se sumó el primer tramo como si el segundo midiera igual en vez del doble: $(2d + 5) + (2d + 5) + (d - 3) = 5d + 7$.",
     "Incorrecta: se sumó el $3$ del tercer tramo en lugar de restarlo ($5 + 10 + 3 = 18$)."
   ],
   "solution": "Escribimos la longitud de cada tramo en kilómetros:\n\n- Primer tramo: $2d + 5$\n- Segundo tramo: $2(2d + 5) = 4d + 10$\n- Tercer tramo: $d - 3$\n\nSumamos los tres tramos para hallar la distancia total:\n\n$$(2d + 5) + (4d + 10) + (d - 3) = (2 + 4 + 1)d + (5 + 10 - 3) = 7d + 12$$",
@@ -33,9 +33,9 @@
   "check": {
     "answer": "7*d + 12",
     "options": [
-      "5*d + 7",
-      "7*d + 7",
       "7*d + 12",
+      "7*d + 7",
+      "5*d + 7",
       "7*d + 18"
     ]
   },

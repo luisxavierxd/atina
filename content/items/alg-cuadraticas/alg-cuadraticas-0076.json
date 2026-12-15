@@ -1,6 +1,6 @@
 {
   "id": "alg-cuadraticas-0076",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "¿Cuál es la solución positiva de la ecuación $6x^2 + 5x = 4$?",
   "options": [
-    "$\\frac{1}{6}$",
     "$\\frac{1}{2}$",
+    "$\\frac{1}{6}$",
     "$1$",
     "$\\frac{4}{3}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Se omite el factor $4$ en el discriminante al calcular $5^2 - (6)(-4) = 49$ y $\\frac{-5 + 7}{12} = \\frac{1}{6}$.",
     "Correcta. Al reescribir como $6x^2 + 5x - 4 = 0$ y factorizar como $(2x - 1)(3x + 4) = 0$, las soluciones son $x = \\frac{1}{2}$ y $x = -\\frac{4}{3}$; la positiva es $\\frac{1}{2}$.",
+    "Se omite el factor $4$ en el discriminante al calcular $5^2 - (6)(-4) = 49$ y $\\frac{-5 + 7}{12} = \\frac{1}{6}$.",
     "Al aplicar la fórmula general se divide entre $a = 6$ en lugar de $2a = 12$, obteniendo $\\frac{-5 + 11}{6} = 1$.",
     "Se invierten los signos al factorizar como $(2x + 1)(3x - 4) = 0$, o se usa $+b$ en vez de $-b$ en la fórmula general ($\\frac{5 + 11}{12} = \\frac{4}{3}$)."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(1,2)",
     "options": [
-      "Rational(1,6)",
       "Rational(1,2)",
+      "Rational(1,6)",
       "1",
       "Rational(4,3)"
     ]

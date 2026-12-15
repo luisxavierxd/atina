@@ -1,6 +1,6 @@
 {
   "id": "geo-analitica-0140",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "El punto $P(0,y)$ del eje $y$ equidista de $A(4,2)$ y $B(-2,6)$. ¿Cuánto vale $y$?",
   "options": [
     "$-\\frac{5}{2}$",
-    "$\\frac{5}{2}$",
+    "$5$",
     "$4$",
-    "$5$"
+    "$\\frac{5}{2}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Perdió el signo.",
-    "Correcta: $8y=20$.",
+    "Dividió mal $20/4$.",
     "Tomó la ordenada media.",
-    "Dividió mal $20/4$."
+    "Correcta: $8y=20$."
   ],
   "solution": "$16+(y-2)^2=4+(y-6)^2\\Rightarrow 8y=20\\Rightarrow y=\\frac52$.",
   "hint": "Iguala los cuadrados.",
@@ -35,9 +35,9 @@
     "answer": "Rational(5,2)",
     "options": [
       "Rational(-5,2)",
-      "Rational(5,2)",
+      "5",
       "4",
-      "5"
+      "Rational(5,2)"
     ]
   }
 }

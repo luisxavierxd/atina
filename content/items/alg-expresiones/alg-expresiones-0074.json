@@ -1,6 +1,6 @@
 {
   "id": "alg-expresiones-0074",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "En una huerta de Michoacán se cercará un terreno rectangular cuyo largo mide $(3x + 5)$ metros y cuyo ancho mide $(2x - 1)$ metros, con $x > 1$. ¿Qué expresión representa el perímetro del terreno, en metros?",
   "options": [
-    "$5x + 4$",
     "$10x + 8$",
+    "$5x + 4$",
     "$10x + 12$",
     "$6x^2 + 7x - 5$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Error: se sumó un largo y un ancho sin multiplicar por $2$ para incluir los cuatro lados del rectángulo.",
     "Correcta: el perímetro es $2(3x + 5) + 2(2x - 1) = 6x + 10 + 4x - 2 = 10x + 8$.",
+    "Error: se sumó un largo y un ancho sin multiplicar por $2$ para incluir los cuatro lados del rectángulo.",
     "Error: al simplificar los términos independientes se sumó $10 + 2 = 12$ en lugar de restar $10 - 2 = 8$.",
     "Error: se multiplicó el largo por el ancho, obteniendo el área en lugar del perímetro."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "10*x + 8",
     "options": [
-      "5*x + 4",
       "10*x + 8",
+      "5*x + 4",
       "10*x + 12",
       "6*x**2 + 7*x - 5"
     ]

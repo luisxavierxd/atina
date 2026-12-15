@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0063",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -16,16 +16,16 @@
   },
   "stem": "¿Cuál es el valor de $\\sqrt{3} \\cdot \\sqrt{27}$?",
   "options": [
-    "$3\\sqrt{3}$",
-    "$\\sqrt{30}$",
     "$9$",
+    "$\\sqrt{30}$",
+    "$3\\sqrt{3}$",
     "$81$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: se obtiene al simplificar únicamente $\\sqrt{27} = 3\\sqrt{3}$ y olvidar multiplicarlo por $\\sqrt{3}$.",
-    "Incorrecta: resulta de sumar los radicandos ($3 + 27 = 30$) en lugar de multiplicarlos.",
     "Correcta: al multiplicar radicales del mismo índice se multiplican los radicandos, $\\sqrt{3 \\cdot 27} = \\sqrt{81} = 9$.",
+    "Incorrecta: resulta de sumar los radicandos ($3 + 27 = 30$) en lugar de multiplicarlos.",
+    "Incorrecta: se obtiene al simplificar únicamente $\\sqrt{27} = 3\\sqrt{3}$ y olvidar multiplicarlo por $\\sqrt{3}$.",
     "Incorrecta: proviene de multiplicar los radicandos ($3 \\cdot 27 = 81$) y olvidar extraer la raíz cuadrada."
   ],
   "solution": "Usamos la propiedad del producto de raíces cuadradas, $\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}$:\n\n$$\\sqrt{3} \\cdot \\sqrt{27} = \\sqrt{3 \\cdot 27} = \\sqrt{81} = 9$$\n\nEl valor de la expresión es $9$.",
@@ -33,9 +33,9 @@
   "check": {
     "answer": "9",
     "options": [
-      "3*sqrt(3)",
-      "sqrt(30)",
       "9",
+      "sqrt(30)",
+      "3*sqrt(3)",
       "81"
     ]
   },

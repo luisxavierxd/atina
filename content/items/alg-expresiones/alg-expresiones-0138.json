@@ -1,6 +1,6 @@
 {
   "id": "alg-expresiones-0138",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "¿Cuál es la factorización completa de $x^3 + 2x^2 - 9x - 18$?",
   "options": [
     "$(x + 2)(x - 3)^2$",
-    "$(x + 2)(x - 3)(x + 3)$",
+    "$(x + 2)(x^2 + 9)$",
     "$(x - 2)(x + 3)^2$",
-    "$(x + 2)(x^2 + 9)$"
+    "$(x + 2)(x - 3)(x + 3)$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Trató $x^2 - 9$ como cuadrado perfecto.",
-    "Correcta: $x^2(x+2) - 9(x+2) = (x+2)(x^2-9)$.",
+    "Cambió el signo al factorizar $-9$ en el segundo grupo.",
     "Cambió el signo del primer factor y trató $x^2-9$ como cuadrado perfecto.",
-    "Cambió el signo al factorizar $-9$ en el segundo grupo."
+    "Correcta: $x^2(x+2) - 9(x+2) = (x+2)(x^2-9)$."
   ],
   "solution": "Por agrupación: $x^2(x+2) - 9(x+2) = (x+2)(x^2-9) = (x+2)(x-3)(x+3)$.",
   "hint": "Agrupa los dos primeros y los dos últimos términos.",
@@ -35,9 +35,9 @@
     "answer": "(x+2)*(x-3)*(x+3)",
     "options": [
       "(x+2)*(x-3)^2",
-      "(x+2)*(x-3)*(x+3)",
+      "(x+2)*(x^2+9)",
       "(x-2)*(x+3)^2",
-      "(x+2)*(x^2+9)"
+      "(x+2)*(x-3)*(x+3)"
     ]
   }
 }

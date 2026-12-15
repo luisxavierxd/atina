@@ -1,6 +1,6 @@
 {
   "id": "geo-areas-0105",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$30\\pi\\text{ cm}^3$",
     "$60\\pi\\text{ cm}^3$",
-    "$90\\pi\\text{ cm}^3$",
-    "$180\\pi\\text{ cm}^3$"
+    "$180\\pi\\text{ cm}^3$",
+    "$90\\pi\\text{ cm}^3$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Calcula $\\pi r h$, olvidando elevar $r$ al cuadrado.",
     "Calcula el área lateral $2\\pi rh$.",
-    "Correcta. $\\pi r^2h=\\pi\\cdot9\\cdot10$.",
-    "Duplica el resultado correcto."
+    "Duplica el resultado correcto.",
+    "Correcta. $\\pi r^2h=\\pi\\cdot9\\cdot10$."
   ],
   "solution": "$V=\\pi r^2h=\\pi\\cdot3^2\\cdot10=90\\pi\\text{ cm}^3$.",
   "hint": "Área de la base por la altura.",
@@ -36,8 +36,8 @@
     "options": [
       "30*pi",
       "60*pi",
-      "90*pi",
-      "180*pi"
+      "180*pi",
+      "90*pi"
     ]
   }
 }

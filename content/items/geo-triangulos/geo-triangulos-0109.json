@@ -1,6 +1,6 @@
 {
   "id": "geo-triangulos-0109",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Una pieza decorativa tiene forma de triángulo equilátero de lado $10\\text{ cm}$. ¿Cuánto mide su altura?",
   "options": [
-    "$5\\text{ cm}$",
-    "$5\\sqrt{2}\\text{ cm}$",
     "$5\\sqrt{3}\\text{ cm}$",
+    "$5\\sqrt{2}\\text{ cm}$",
+    "$5\\text{ cm}$",
     "$10\\sqrt{3}\\text{ cm}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Es la mitad del lado, no la altura.",
-    "Confunde con la razón del triángulo de $45^\\circ$.",
     "Correcta. La altura divide la base en $5$ y $5$: $\\sqrt{100-25}=5\\sqrt{3}$.",
+    "Confunde con la razón del triángulo de $45^\\circ$.",
+    "Es la mitad del lado, no la altura.",
     "No divide el lado entre 2 antes de aplicar la razón."
   ],
   "solution": "La altura biseca la base. Por Pitágoras: $h^2=10^2-5^2=75$, así que $h=5\\sqrt{3}$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "5*sqrt(3)",
     "options": [
-      "5",
-      "5*sqrt(2)",
       "5*sqrt(3)",
+      "5*sqrt(2)",
+      "5",
       "10*sqrt(3)"
     ]
   }

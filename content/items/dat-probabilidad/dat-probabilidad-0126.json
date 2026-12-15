@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0126",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Un comité de dos personas se elige al azar entre $6$ aspirantes: $4$ mujeres y $2$ hombres. ¿Cuál es la probabilidad de que el comité esté formado sólo por mujeres?",
   "options": [
     "$\\frac{1}{15}$",
-    "$\\frac{2}{5}$",
+    "$\\frac{2}{3}$",
     "$\\frac{4}{9}$",
-    "$\\frac{2}{3}$"
+    "$\\frac{2}{5}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Contó un único comité favorable de 15.",
-    "Correcta: $\\frac{\\binom42}{\\binom62}=\\frac{6}{15}$.",
+    "Sólo consideró la primera elección ($\\frac46$).",
     "Supuso reemplazo: $\\frac46\\cdot\\frac46$.",
-    "Sólo consideró la primera elección ($\\frac46$)."
+    "Correcta: $\\frac{\\binom42}{\\binom62}=\\frac{6}{15}$."
   ],
   "solution": "Comités posibles: $\\binom62=15$. Sólo mujeres: $\\binom42=6$.\n\n$P=\\frac{6}{15}=\\frac25$.",
   "hint": "También puedes multiplicar $\\frac46\\cdot\\frac35$.",
@@ -35,9 +35,9 @@
     "answer": "Rational(2,5)",
     "options": [
       "Rational(1,15)",
-      "Rational(2,5)",
+      "Rational(2,3)",
       "Rational(4,9)",
-      "Rational(2,3)"
+      "Rational(2,5)"
     ]
   }
 }

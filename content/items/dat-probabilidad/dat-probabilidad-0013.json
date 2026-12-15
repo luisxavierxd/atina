@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0013",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "El pronóstico indica que la probabilidad de que llueva mañana en Toluca es de $35\\,\\%$. ¿Cuál es la probabilidad de que no llueva?",
   "options": [
-    "$35\\,\\%$",
-    "$55\\,\\%$",
     "$65\\,\\%$",
+    "$55\\,\\%$",
+    "$35\\,\\%$",
     "$135\\,\\%$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Error común: dar la probabilidad de lluvia en lugar de su complemento.",
-    "Error común: restar mal: $100-45$.",
     "Correcta: el complemento es $100\\,\\%-35\\,\\%=65\\,\\%$.",
+    "Error común: restar mal: $100-45$.",
+    "Error común: dar la probabilidad de lluvia en lugar de su complemento.",
     "Error común: sumar $100\\,\\%+35\\,\\%$."
   ],
   "solution": "$$P(\\text{no llueva})=1-0.35=0.65=65\\,\\%$$",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(13,20)",
     "options": [
-      "Rational(7,20)",
-      "Rational(11,20)",
       "Rational(13,20)",
+      "Rational(11,20)",
+      "Rational(7,20)",
       "Rational(27,20)"
     ]
   }

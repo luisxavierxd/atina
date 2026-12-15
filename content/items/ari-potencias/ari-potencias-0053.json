@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0053",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "¿A qué expresión equivale $(m^3)^4$?",
   "options": [
-    "$m^7$",
     "$m^{12}$",
+    "$m^7$",
     "$m^{81}$",
     "$12m$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Error de ley de exponentes: se sumaron los exponentes ($3 + 4 = 7$) como si fuera un producto de potencias de igual base ($m^3 \\cdot m^4$).",
     "Correcta: en la potencia de una potencia se conserva la base y se multiplican los exponentes, $(m^3)^4 = m^{3 \\cdot 4} = m^{12}$.",
+    "Error de ley de exponentes: se sumaron los exponentes ($3 + 4 = 7$) como si fuera un producto de potencias de igual base ($m^3 \\cdot m^4$).",
     "Error de operación: se calculó $3^4 = 81$ en lugar de multiplicar $3 \\times 4$.",
     "Error conceptual: se multiplicaron los exponentes y el resultado se colocó como coeficiente multiplicando a $m$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "m**12",
     "options": [
-      "m**7",
       "m**12",
+      "m**7",
       "m**81",
       "12*m"
     ]

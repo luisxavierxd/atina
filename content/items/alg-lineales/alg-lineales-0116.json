@@ -1,6 +1,6 @@
 {
   "id": "alg-lineales-0116",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "¿Cuál es el valor de $x$ en la ecuación $3x + 4 = x + 14$?",
   "options": [
     "$\\frac{9}{2}$",
-    "$5$",
+    "$10$",
     "$9$",
-    "$10$"
+    "$5$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Pasó $x$ sumando en vez de restando: $4x = 18$.",
-    "Correcta: $2x = 10$.",
+    "Llegó a $2x = 10$ pero no dividió entre $2$.",
     "Restó $4$ de $14$ mal y obtuvo $2x = 18$.",
-    "Llegó a $2x = 10$ pero no dividió entre $2$."
+    "Correcta: $2x = 10$."
   ],
   "solution": "$3x - x = 14 - 4 \\Rightarrow 2x = 10 \\Rightarrow x = 5$.",
   "hint": "Junta los términos con $x$ de un lado y los números del otro.",
@@ -35,9 +35,9 @@
     "answer": "5",
     "options": [
       "Rational(9,2)",
-      "5",
+      "10",
       "9",
-      "10"
+      "5"
     ]
   }
 }

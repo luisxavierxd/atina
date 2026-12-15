@@ -1,6 +1,6 @@
 {
   "id": "geo-analitica-0102",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$-2$",
     "$\\frac{1}{2}$",
-    "$2$",
-    "$8$"
+    "$8$",
+    "$2$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Restó las coordenadas en distinto orden y cambió el signo.",
     "Invirtió el cociente: $\\Delta x/\\Delta y$.",
-    "Correcta: $\\frac{11-3}{6-2}=\\frac{8}{4}=2$.",
-    "Sólo calculó el cambio vertical $11-3$."
+    "Sólo calculó el cambio vertical $11-3$.",
+    "Correcta: $\\frac{11-3}{6-2}=\\frac{8}{4}=2$."
   ],
   "solution": "$m=\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{11-3}{6-2}=\\dfrac{8}{4}=2$.",
   "hint": "Divide el cambio en $y$ entre el cambio en $x$.",
@@ -36,8 +36,8 @@
     "options": [
       "-2",
       "Rational(1,2)",
-      "2",
-      "8"
+      "8",
+      "2"
     ]
   }
 }

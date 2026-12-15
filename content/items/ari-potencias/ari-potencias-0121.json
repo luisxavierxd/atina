@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0121",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$2 \\times 10^{-3}$",
     "$2 \\times 10^{2}$",
-    "$2 \\times 10^{3}$",
-    "$2 \\times 10^{13}$"
+    "$2 \\times 10^{13}$",
+    "$2 \\times 10^{3}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta: resta los exponentes al revés: $5-8$.",
     "Incorrecta: calcula mal $8-5$ como $2$.",
-    "Correcta: $6\\div3=2$ y $10^{8-5}=10^3$.",
-    "Incorrecta: suma los exponentes en lugar de restarlos."
+    "Incorrecta: suma los exponentes en lugar de restarlos.",
+    "Correcta: $6\\div3=2$ y $10^{8-5}=10^3$."
   ],
   "solution": "1. Dividimos coeficientes: $6\\div3=2$.\n2. Restamos exponentes: $8-5=3$.\n3. Resultado: $2\\times10^3$.",
   "hint": "Al dividir potencias de 10, los exponentes se restan.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(2,1000)",
       "200",
-      "2000",
-      "2*10^13"
+      "2*10^13",
+      "2000"
     ]
   }
 }

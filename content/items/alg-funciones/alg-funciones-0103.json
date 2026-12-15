@@ -1,6 +1,6 @@
 {
   "id": "alg-funciones-0103",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "¿Cuál es la pendiente de la recta que pasa por los puntos $(1,2)$ y $(5,10)$?",
   "options": [
-    "$-2$",
-    "$\\frac{1}{2}$",
     "$2$",
+    "$\\frac{1}{2}$",
+    "$-2$",
     "$8$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Resta las coordenadas en distinto orden en numerador y denominador.",
-    "Invierte el cociente: divide el cambio en $x$ entre el cambio en $y$.",
     "Correcto: $\\frac{10-2}{5-1}=\\frac{8}{4}=2$.",
+    "Invierte el cociente: divide el cambio en $x$ entre el cambio en $y$.",
+    "Resta las coordenadas en distinto orden en numerador y denominador.",
     "Sólo calcula el cambio vertical y no divide entre el cambio horizontal."
   ],
   "solution": "$m=\\frac{y_2-y_1}{x_2-x_1}=\\frac{10-2}{5-1}=\\frac{8}{4}=2$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "2",
     "options": [
-      "-2",
-      "Rational(1,2)",
       "2",
+      "Rational(1,2)",
+      "-2",
       "8"
     ]
   }

@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0103",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "¿Cuál es el resultado simplificado de $\\left(\\frac{1}{2} + \\frac{1}{4}\\right) \\times \\frac{4}{5}$?",
   "options": [
-    "$\\frac{4}{15}$",
     "$\\frac{3}{5}$",
+    "$\\frac{4}{15}$",
     "$\\frac{7}{10}$",
     "$\\frac{15}{16}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Este resultado aparece al sumar numeradores y denominadores por separado dentro del paréntesis ($\\frac{1+1}{2+4} = \\frac{2}{6} = \\frac{1}{3}$) y luego multiplicar $\\frac{1}{3} \\times \\frac{4}{5} = \\frac{4}{15}$.",
     "Correcta: dentro del paréntesis se obtiene $\\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4}$, y al multiplicar $\\frac{3}{4} \\times \\frac{4}{5}$ el factor $4$ se cancela, quedando $\\frac{3}{5}$.",
+    "Este resultado aparece al sumar numeradores y denominadores por separado dentro del paréntesis ($\\frac{1+1}{2+4} = \\frac{2}{6} = \\frac{1}{3}$) y luego multiplicar $\\frac{1}{3} \\times \\frac{4}{5} = \\frac{4}{15}$.",
     "Este resultado se obtiene al ignorar los paréntesis y realizar primero la multiplicación: $\\frac{1}{2} + \\left(\\frac{1}{4} \\times \\frac{4}{5}\\right) = \\frac{1}{2} + \\frac{1}{5} = \\frac{7}{10}$.",
     "Este resultado surge al dividir $\\frac{3}{4}$ entre $\\frac{4}{5}$ ($\\frac{3}{4} \\times \\frac{5}{4} = \\frac{15}{16}$) en lugar de multiplicar."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(3,5)",
     "options": [
-      "Rational(4,15)",
       "Rational(3,5)",
+      "Rational(4,15)",
       "Rational(7,10)",
       "Rational(15,16)"
     ]

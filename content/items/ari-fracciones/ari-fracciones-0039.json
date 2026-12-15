@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0039",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "En una panadería se preparó una cantidad de masa para pan. En la mañana se utilizó $\\frac{1}{4}$ de la masa total; por la tarde se utilizó $\\frac{2}{5}$ de la masa que quedaba, y al final sobraron $6.3\\text{ kg}$. ¿Cuántos kilogramos de masa había inicialmente?",
   "options": [
-    "$10.5$",
     "$14$",
+    "$10.5$",
     "$18$",
     "$21$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: se obtiene al deshacer únicamente la reducción de la tarde ($6.3 \\div \\frac{3}{5} = 10.5$), lo que da la masa que quedó después de la mañana y no la inicial.",
     "Correcta: tras la mañana queda $\\frac{3}{4}$ y tras la tarde queda $\\frac{3}{5}$ de ese resto, es decir, $\\frac{3}{4} \\times \\frac{3}{5} = \\frac{9}{20}$ del total; así, la masa inicial es $6.3 \\div \\frac{9}{20} = 14\\text{ kg}$.",
+    "Incorrecta: se obtiene al deshacer únicamente la reducción de la tarde ($6.3 \\div \\frac{3}{5} = 10.5$), lo que da la masa que quedó después de la mañana y no la inicial.",
     "Incorrecta: surge al sumar ambas fracciones sobre el total ($\\frac{1}{4} + \\frac{2}{5} = \\frac{13}{20}$, sobrando $\\frac{7}{20}$) y calcular $6.3 \\div \\frac{7}{20} = 18$.",
     "Incorrecta: proviene de igualar los $6.3\\text{ kg}$ sobrantes con la fracción usada en la tarde ($\\frac{3}{4} \\times \\frac{2}{5} = \\frac{3}{10}$) y calcular $6.3 \\div \\frac{3}{10} = 21$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "14",
     "options": [
-      "Rational(21,2)",
       "14",
+      "Rational(21,2)",
       "18",
       "21"
     ]

@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0094",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$\\frac{4}{25}$",
     "$\\frac{36}{125}$",
-    "$\\frac{44}{125}$",
-    "$\\frac{98}{125}$"
+    "$\\frac{98}{125}$",
+    "$\\frac{44}{125}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta: se obtiene al calcular $\\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$ ignorando la tercera prueba, o al olvidar multiplicar por los $3$ órdenes posibles del fallo ($\\frac{8}{125} + \\frac{12}{125} = \\frac{20}{125} = \\frac{4}{25}$).",
     "Incorrecta: corresponde únicamente a completar exactamente $2$ pruebas ($\\frac{36}{125}$), olvidando sumar la probabilidad de completar las $3$.",
-    "Correcta: se suman las probabilidades de completar exactamente $2$ pruebas ($3 \\cdot \\frac{4}{25} \\cdot \\frac{3}{5} = \\frac{36}{125}$) y de completar las $3$ pruebas ($\\frac{8}{125}$), obteniendo $\\frac{44}{125}$.",
-    "Incorrecta: corresponde a $1 - \\left(\\frac{3}{5}\\right)^3 = \\frac{98}{125}$, que es la probabilidad de completar al menos $1$ prueba en lugar de al menos $2$."
+    "Incorrecta: corresponde a $1 - \\left(\\frac{3}{5}\\right)^3 = \\frac{98}{125}$, que es la probabilidad de completar al menos $1$ prueba en lugar de al menos $2$.",
+    "Correcta: se suman las probabilidades de completar exactamente $2$ pruebas ($3 \\cdot \\frac{4}{25} \\cdot \\frac{3}{5} = \\frac{36}{125}$) y de completar las $3$ pruebas ($\\frac{8}{125}$), obteniendo $\\frac{44}{125}$."
   ],
   "solution": "Completar al menos $2$ de las $3$ pruebas ocurre en dos casos mutuamente excluyentes: completar exactamente $2$ pruebas o completar las $3$ pruebas.\n\nEn cada prueba, $P(\\text{éxito}) = \\frac{2}{5}$ y $P(\\text{fallo}) = 1 - \\frac{2}{5} = \\frac{3}{5}$.\n\n1. **Exactamente $2$ éxitos y $1$ fallo:** hay $3$ órdenes posibles en que puede ocurrir el fallo (en la $1.\\text{a}$, $2.\\text{a}$ o $3.\\text{a}$ prueba), cada uno con probabilidad $\\left(\\frac{2}{5}\\right)^2\\left(\\frac{3}{5}\\right) = \\frac{12}{125}$. Así:\n$$P(\\text{exactamente } 2) = 3 \\times \\frac{12}{125} = \\frac{36}{125}$$\n\n2. **Los $3$ éxitos:**\n$$P(\\text{exactamente } 3) = \\left(\\frac{2}{5}\\right)^3 = \\frac{8}{125}$$\n\nSumamos ambos casos:\n$$P(\\text{al menos } 2) = \\frac{36}{125} + \\frac{8}{125} = \\frac{44}{125}$$",
   "hint": "Separa el evento en dos casos: lograr exactamente $2$ pruebas (considerando en cuál prueba ocurre el fallo) y lograr las $3$ pruebas.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(4,25)",
       "Rational(36,125)",
-      "Rational(44,125)",
-      "Rational(98,125)"
+      "Rational(98,125)",
+      "Rational(44,125)"
     ]
   }
 }

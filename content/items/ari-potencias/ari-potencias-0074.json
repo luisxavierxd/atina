@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0074",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En un monitoreo ambiental en Monterrey se detectaron partículas suspendidas con un diámetro de $0.00038\\text{ cm}$. ¿Cómo se expresa esta medida, en centímetros, en notación científica?",
   "options": [
     "$3.8 \\times 10^{-5}$",
-    "$3.8 \\times 10^{-4}$",
+    "$3.8 \\times 10^{4}$",
     "$3.8 \\times 10^{-3}$",
-    "$3.8 \\times 10^{4}$"
+    "$3.8 \\times 10^{-4}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Error común: contar todas las cifras después del punto decimal ($5$) en lugar de los lugares que se recorre el punto hasta quedar después del $3$.",
-    "Correcta: para obtener $3.8$, el punto decimal se recorre $4$ lugares a la derecha, por lo que el exponente de $10$ es $-4$.",
+    "Error común: usar un exponente positivo en lugar de negativo para un número menor que $1$.",
     "Error común: contar únicamente los $3$ ceros que aparecen después del punto decimal como valor del exponente.",
-    "Error común: usar un exponente positivo en lugar de negativo para un número menor que $1$."
+    "Correcta: para obtener $3.8$, el punto decimal se recorre $4$ lugares a la derecha, por lo que el exponente de $10$ es $-4$."
   ],
   "solution": "Para escribir $0.00038$ en notación científica necesitamos un coeficiente entre $1$ y $10$, que es $3.8$.\n\nContamos cuántos lugares se recorre el punto decimal hacia la derecha desde su posición original hasta quedar entre el $3$ y el $8$:\n\n$$0.00038 \\longrightarrow 3.8$$\n\nEl punto se desplazó $4$ posiciones a la derecha. Como el número original es menor que $1$, el exponente es negativo:\n\n$$0.00038 = 3.8 \\times 10^{-4}$$",
   "hint": "Cuenta exactamente cuántas posiciones debes mover el punto decimal hacia la derecha para obtener un número entre $1$ y $10$.",
@@ -35,9 +35,9 @@
     "answer": "Rational(19, 50000)",
     "options": [
       "Rational(19, 500000)",
-      "Rational(19, 50000)",
+      "38000",
       "Rational(19, 5000)",
-      "38000"
+      "Rational(19, 50000)"
     ]
   }
 }

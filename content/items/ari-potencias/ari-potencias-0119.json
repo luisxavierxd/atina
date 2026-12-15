@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0119",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,15 +18,15 @@
   "options": [
     "$\\frac{2}{27}$",
     "$\\frac{2}{9}$",
-    "$\\frac{8}{27}$",
-    "$\\frac{8}{9}$"
+    "$\\frac{8}{9}$",
+    "$\\frac{8}{27}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta: eleva sólo el denominador.",
     "Incorrecta: eleva el denominador al cuadrado y deja el numerador en $2$: $\\frac{2}{3^2}$",
-    "Correcta: se elevan numerador y denominador: $\\frac{2^3}{3^3}$.",
-    "Incorrecta: eleva sólo el numerador y cambia el denominador a $9$."
+    "Incorrecta: eleva sólo el numerador y cambia el denominador a $9$.",
+    "Correcta: se elevan numerador y denominador: $\\frac{2^3}{3^3}$."
   ],
   "solution": "1. $\\left(\\frac23\\right)^3=\\frac{2^3}{3^3}$.\n2. $=\\frac{8}{27}$.",
   "hint": "El exponente afecta tanto al numerador como al denominador.",
@@ -35,8 +35,8 @@
     "options": [
       "Rational(2,27)",
       "Rational(2,9)",
-      "Rational(8,27)",
-      "Rational(8,9)"
+      "Rational(8,9)",
+      "Rational(8,27)"
     ]
   },
   "flags": [

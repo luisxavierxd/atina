@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0017",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En un partido, una jugadora anota un tiro libre con probabilidad $0.8$ y otra, de forma independiente, con probabilidad $0.5$. ¿Cuál es la probabilidad de que ambas anoten?",
   "options": [
     "$0.3$",
-    "$0.4$",
+    "$1.3$",
     "$0.65$",
-    "$1.3$"
+    "$0.4$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Error común: restar $0.8-0.5$.",
-    "Correcta: $0.8\\times0.5=0.4$.",
+    "Error común: sumar las probabilidades ($1.3>1$, imposible).",
     "Error común: promediar: $\\frac{0.8+0.5}{2}$.",
-    "Error común: sumar las probabilidades ($1.3>1$, imposible)."
+    "Correcta: $0.8\\times0.5=0.4$."
   ],
   "solution": "Eventos independientes: se multiplican.\n$$0.8\\times0.5=0.4$$",
   "hint": "Para 'ambas' con eventos independientes, ¿suma o producto?",
@@ -35,9 +35,9 @@
     "answer": "Rational(2,5)",
     "options": [
       "Rational(3,10)",
-      "Rational(2,5)",
+      "Rational(13,10)",
       "Rational(13,20)",
-      "Rational(13,10)"
+      "Rational(2,5)"
     ]
   }
 }

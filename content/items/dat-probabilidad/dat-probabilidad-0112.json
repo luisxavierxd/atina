@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0112",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En una vaporera hay $7$ tamales envueltos iguales: $3$ de rajas y $4$ de dulce. Una persona toma dos al azar, uno después del otro y sin devolverlos. ¿Cuál es la probabilidad de que ambos sean de dulce?",
   "options": [
     "$\\frac{12}{49}$",
-    "$\\frac{2}{7}$",
+    "$\\frac{3}{7}$",
     "$\\frac{16}{49}$",
-    "$\\frac{3}{7}$"
+    "$\\frac{2}{7}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Mantuvo el denominador 7 en la segunda extracción: $\\frac47\\cdot\\frac37$.",
-    "Correcta: $\\frac{4}{7}\\cdot\\frac{3}{6}=\\frac{2}{7}$.",
+    "Es la probabilidad de sacar uno de rajas en el primer intento.",
     "Supuso que el primer tamal se devuelve: $\\frac47\\cdot\\frac47$.",
-    "Es la probabilidad de sacar uno de rajas en el primer intento."
+    "Correcta: $\\frac{4}{7}\\cdot\\frac{3}{6}=\\frac{2}{7}$."
   ],
   "solution": "Primero: $\\frac47$. Quedan $6$ tamales, $3$ de dulce: $\\frac36$.\n\n$P=\\frac47\\cdot\\frac36=\\frac{12}{42}=\\frac27$.",
   "hint": "Después de la primera extracción, cambia el número de tamales en la vaporera.",
@@ -35,9 +35,9 @@
     "answer": "Rational(2,7)",
     "options": [
       "Rational(12,49)",
-      "Rational(2,7)",
+      "Rational(3,7)",
       "Rational(16,49)",
-      "Rational(3,7)"
+      "Rational(2,7)"
     ]
   }
 }

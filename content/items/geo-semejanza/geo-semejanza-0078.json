@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0078",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "En un triángulo rectángulo cuyos catetos miden $6\\text{ cm}$ y $8\\text{ cm}$, se inscribe un cuadrado de tal manera que uno de sus lados descansa sobre la hipotenusa y los otros dos vértices se ubican sobre los catetos (uno en cada cateto). ¿Cuánto mide el lado del cuadrado?",
   "options": [
-    "$\\frac{12}{5}\\text{ cm}$",
-    "$\\frac{30}{11}\\text{ cm}$",
     "$\\frac{120}{37}\\text{ cm}$",
+    "$\\frac{30}{11}\\text{ cm}$",
+    "$\\frac{12}{5}\\text{ cm}$",
     "$\\frac{24}{7}\\text{ cm}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: corresponde a suponer que el lado del cuadrado es la mitad de la altura sobre la hipotenusa ($\\frac{1}{2} \\cdot \\frac{24}{5} = \\frac{12}{5}$).",
-    "Incorrecta: surge de suponer que los dos triángulos rectángulos de las esquinas sobre la hipotenusa tienen la misma base $\\frac{4}{3}s$, planteando $(\\frac{4}{3} + 1 + \\frac{4}{3})s = 10$.",
     "Correcta: los dos segmentos laterales sobre la hipotenusa miden $\\frac{3}{4}s$ y $\\frac{4}{3}s$, por lo que $\\frac{3}{4}s + s + \\frac{4}{3}s = 10$, de donde $\\frac{37}{12}s = 10$ y $s = \\frac{120}{37}\\text{ cm}$.",
+    "Incorrecta: surge de suponer que los dos triángulos rectángulos de las esquinas sobre la hipotenusa tienen la misma base $\\frac{4}{3}s$, planteando $(\\frac{4}{3} + 1 + \\frac{4}{3})s = 10$.",
+    "Incorrecta: corresponde a suponer que el lado del cuadrado es la mitad de la altura sobre la hipotenusa ($\\frac{1}{2} \\cdot \\frac{24}{5} = \\frac{12}{5}$).",
     "Incorrecta: resulta de aplicar la fórmula $\\frac{ab}{a+b} = \\frac{6 \\cdot 8}{6 + 8} = \\frac{24}{7}$, que solo vale cuando el cuadrado comparte el ángulo recto del triángulo."
   ],
   "solution": "Por el teorema de Pitágoras, la hipotenusa del triángulo rectángulo $ABC$ (con ángulo recto en $C$, $AC = 6\\text{ cm}$ y $BC = 8\\text{ cm}$) mide:\n$$AB = \\sqrt{6^2 + 8^2} = 10\\text{ cm}$$\n\nSea $s$ el lado del cuadrado $PQRS$, con $P$ y $Q$ sobre la hipotenusa $AB$, $R$ sobre $BC$ y $S$ sobre $AC$.\n\nEn el triángulo grande se cumple que $\\tan A = \\frac{8}{6} = \\frac{4}{3}$ y $\\tan B = \\frac{6}{8} = \\frac{3}{4}$. Como los lados $PS$ y $QR$ son perpendiculares a la hipotenusa:\n- En el triángulo rectángulo $\\triangle APS$: $\\tan A = \\frac{s}{AP} \\Rightarrow AP = \\frac{s}{4/3} = \\frac{3}{4}s$.\n- En el triángulo rectángulo $\\triangle BQR$: $\\tan B = \\frac{s}{BQ} \\Rightarrow BQ = \\frac{s}{3/4} = \\frac{4}{3}s$.\n\nLa suma de los tres segmentos sobre la hipotenusa es $AB = 10$:\n$$\\frac{3}{4}s + s + \\frac{4}{3}s = 10$$\n\nSumamos las fracciones con denominador común $12$:\n$$\\frac{9 + 12 + 16}{12}s = 10 \\Rightarrow \\frac{37}{12}s = 10 \\Rightarrow s = \\frac{120}{37}\\text{ cm}$$",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(120,37)",
     "options": [
-      "Rational(12,5)",
-      "Rational(30,11)",
       "Rational(120,37)",
+      "Rational(30,11)",
+      "Rational(12,5)",
       "Rational(24,7)"
     ]
   }

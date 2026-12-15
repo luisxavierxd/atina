@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0080",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "Para ingresar a un laboratorio universitario en Veracruz se emplean dos cerraduras electrónicas que operan de manera independiente: una de tarjeta y otra de huella digital. En un intento, la probabilidad de que falle la cerradura de tarjeta es $0.2$. Si la probabilidad de que falle **al menos una** de las dos cerraduras es $0.44$, ¿cuál es la probabilidad de que falle la cerradura de huella digital?",
   "options": [
-    "$0.24$",
     "$0.30$",
+    "$0.24$",
     "$0.36$",
     "$0.70$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Error de exclusividad: resta directamente $0.44 - 0.20 = 0.24$, ignorando que ambas cerraduras pueden fallar al mismo tiempo.",
     "Correcta: la probabilidad de que ninguna falle es $1 - 0.44 = 0.56$; como $0.8(1 - p) = 0.56$, resulta $1 - p = 0.70$ y, por tanto, $p = 0.30$.",
+    "Error de exclusividad: resta directamente $0.44 - 0.20 = 0.24$, ignorando que ambas cerraduras pueden fallar al mismo tiempo.",
     "Error algebraico: calcula el complemento $1 - 0.44 = 0.56$, pero luego resta $0.20$ ($0.56 - 0.20 = 0.36$) en lugar de dividir entre $0.80$.",
     "Paso omitido: despeja correctamente $1 - p = 0.70$, que es la probabilidad de que la cerradura de huella funcione, pero olvida restar de $1$ para obtener la probabilidad de falla."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(3,10)",
     "options": [
-      "Rational(6,25)",
       "Rational(3,10)",
+      "Rational(6,25)",
       "Rational(9,25)",
       "Rational(7,10)"
     ]

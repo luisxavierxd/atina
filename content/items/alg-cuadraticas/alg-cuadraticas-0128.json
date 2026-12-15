@@ -1,6 +1,6 @@
 {
   "id": "alg-cuadraticas-0128",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "¿Cuál de las siguientes ecuaciones tiene como soluciones $x=2$ y $x=-5$?",
   "options": [
     "$x^2-3x-10=0$",
-    "$x^2+3x-10=0$",
+    "$x^2-3x+10=0$",
     "$x^2+3x+10=0$",
-    "$x^2-3x+10=0$"
+    "$x^2+3x-10=0$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Tiene soluciones $5$ y $-2$: invierte los signos de las soluciones.",
-    "Es correcta: $(x-2)(x+5)=x^2+3x-10$.",
+    "Cambia el signo de la suma y del producto.",
     "El producto de las soluciones debe ser $-10$, no $10$.",
-    "Cambia el signo de la suma y del producto."
+    "Es correcta: $(x-2)(x+5)=x^2+3x-10$."
   ],
   "solution": "Si las soluciones son $2$ y $-5$, la ecuación es $(x-2)(x+5)=0$, es decir, $x^2+3x-10=0$.",
   "hint": "Multiplica los factores $(x-2)(x+5)$.",
@@ -35,9 +35,9 @@
     "answer": "x^2+3*x-10",
     "options": [
       "x^2-3*x-10",
-      "x^2+3*x-10",
+      "x^2-3*x+10",
       "x^2+3*x+10",
-      "x^2-3*x+10"
+      "x^2+3*x-10"
     ]
   }
 }

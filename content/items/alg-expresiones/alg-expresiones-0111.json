@@ -1,6 +1,6 @@
 {
   "id": "alg-expresiones-0111",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$14x + 6$",
     "$4x + 2$",
-    "$4x + 6$",
-    "$10x$"
+    "$10x$",
+    "$4x + 6$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Suma $9x + 5x$ en lugar de restar $5x$.",
     "Restó los números ($4 - 2$) aunque el $2$ se suma.",
-    "Correcta: se agrupan los términos con $x$ ($9x - 5x = 4x$) y los números ($4 + 2 = 6$).",
-    "Sumó todos los coeficientes y números como si fueran términos semejantes."
+    "Sumó todos los coeficientes y números como si fueran términos semejantes.",
+    "Correcta: se agrupan los términos con $x$ ($9x - 5x = 4x$) y los números ($4 + 2 = 6$)."
   ],
   "solution": "Agrupa términos semejantes: $(9x - 5x) + (4 + 2) = 4x + 6$.",
   "hint": "Junta por separado los términos con $x$ y los que sólo son números.",
@@ -36,8 +36,8 @@
     "options": [
       "14*x+6",
       "4*x+2",
-      "4*x+6",
-      "10*x"
+      "10*x",
+      "4*x+6"
     ]
   }
 }

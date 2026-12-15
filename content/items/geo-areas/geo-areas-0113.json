@@ -1,6 +1,6 @@
 {
   "id": "geo-areas-0113",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Una ventana tiene forma de rectángulo de $12\\text{ dm}$ de largo y $8\\text{ dm}$ de ancho, con un semicírculo sobre uno de los lados de $8\\text{ dm}$ (el diámetro del semicírculo). ¿Cuál es el área total de la ventana?",
   "options": [
     "$(96+4\\pi)\\text{ dm}^2$",
-    "$(96+8\\pi)\\text{ dm}^2$",
+    "$(96+32\\pi)\\text{ dm}^2$",
     "$(96+16\\pi)\\text{ dm}^2$",
-    "$(96+32\\pi)\\text{ dm}^2$"
+    "$(96+8\\pi)\\text{ dm}^2$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Calcula $\\frac12\\pi r$ con otro factor, quedándose con la mitad del resultado.",
-    "Correcta. Semicírculo: $\\frac12\\pi\\cdot4^2=8\\pi$.",
+    "Toma el diámetro $8$ como radio.",
     "Suma un círculo completo.",
-    "Toma el diámetro $8$ como radio."
+    "Correcta. Semicírculo: $\\frac12\\pi\\cdot4^2=8\\pi$."
   ],
   "solution": "Rectángulo: $12\\cdot8=96$. Semicírculo de radio $4$: $\\frac12\\pi\\cdot16=8\\pi$.\n\nTotal: $96+8\\pi\\text{ dm}^2$.",
   "hint": "Suma el área del rectángulo y la del semicírculo.",
@@ -35,9 +35,9 @@
     "answer": "96+8*pi",
     "options": [
       "96+4*pi",
-      "96+8*pi",
+      "96+32*pi",
       "96+16*pi",
-      "96+32*pi"
+      "96+8*pi"
     ]
   }
 }

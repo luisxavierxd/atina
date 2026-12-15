@@ -1,6 +1,6 @@
 {
   "id": "geo-analitica-0029",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Sobre una avenida recta representada por el eje $x$ en un plano cartesiano, se quiere instalar una antena de telecomunicaciones en un punto $P(a, 0)$ que esté a la misma distancia de dos comunidades ubicadas en $A(-2, 5)$ y $B(4, 3)$. ¿Cuál debe ser el valor de $a$?",
   "options": [
     "$-\\frac{2}{3}$",
-    "$-\\frac{1}{3}$",
+    "$1$",
     "$\\frac{5}{6}$",
-    "$1$"
+    "$-\\frac{1}{3}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Se obtiene al omitir el doble producto al desarrollar los binomios al cuadrado: $a^2 + 2a + 29 = a^2 - 4a + 25$, lo que lleva a $6a = -4$ y $a = -\\frac{2}{3}$.",
-    "Correcta. Al igualar los cuadrados de las distancias, $(a + 2)^2 + 25 = (a - 4)^2 + 9$, se reduce a $12a = -4$, de donde $a = -\\frac{1}{3}$.",
+    "Proviene de tomar simplemente la abscisa del punto medio de $A$ y $B$ ($\\frac{-2 + 4}{2} = 1$), ignorando que las dos comunidades tienen ordenadas distintas.",
     "Resulta de olvidar elevar al cuadrado las ordenadas $5$ y $3$ en la fórmula de distancia: $(a + 2)^2 + 5 = (a - 4)^2 + 3$, obteniendo $12a = 10$ y $a = \\frac{5}{6}$.",
-    "Proviene de tomar simplemente la abscisa del punto medio de $A$ y $B$ ($\\frac{-2 + 4}{2} = 1$), ignorando que las dos comunidades tienen ordenadas distintas."
+    "Correcta. Al igualar los cuadrados de las distancias, $(a + 2)^2 + 25 = (a - 4)^2 + 9$, se reduce a $12a = -4$, de donde $a = -\\frac{1}{3}$."
   ],
   "solution": "1. Como $d(P, A) = d(P, B)$, también sus cuadrados son iguales:\n   $(a - (-2))^2 + (0 - 5)^2 = (a - 4)^2 + (0 - 3)^2$\n   $(a + 2)^2 + 25 = (a - 4)^2 + 9$\n\n2. Desarrollamos ambos lados:\n   $a^2 + 4a + 4 + 25 = a^2 - 8a + 16 + 9$\n   $a^2 + 4a + 29 = a^2 - 8a + 25$\n\n3. Cancelamos $a^2$ y despejamos $a$:\n   $4a + 8a = 25 - 29$\n   $12a = -4 \\Rightarrow a = -\\frac{4}{12} = -\\frac{1}{3}$.",
   "hint": "Iguala los cuadrados de las distancias $d(P, A)^2 = d(P, B)^2$; al desarrollar los binomios, el término $a^2$ se cancelará.",
@@ -35,9 +35,9 @@
     "answer": "Rational(-1,3)",
     "options": [
       "Rational(-2,3)",
-      "Rational(-1,3)",
+      "1",
       "Rational(5,6)",
-      "1"
+      "Rational(-1,3)"
     ]
   }
 }

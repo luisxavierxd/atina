@@ -1,6 +1,6 @@
 {
   "id": "geo-triangulos-0118",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "Un triángulo rectángulo tiene catetos de $9\\text{ cm}$ y $12\\text{ cm}$. ¿Qué distancia hay entre el pie de la altura trazada a la hipotenusa y el punto medio de la hipotenusa?",
   "options": [
-    "$0.3\\text{ cm}$",
     "$2.1\\text{ cm}$",
+    "$0.3\\text{ cm}$",
     "$5.4\\text{ cm}$",
     "$7.2\\text{ cm}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Resta mediana y altura ($7.5-7.2$) en lugar de usar Pitágoras.",
     "Correcta. Mediana $7.5$, altura $7.2$: $\\sqrt{7.5^2-7.2^2}=2.1$.",
+    "Resta mediana y altura ($7.5-7.2$) en lugar de usar Pitágoras.",
     "Es la proyección del cateto $9$ sobre la hipotenusa, no la distancia al punto medio.",
     "Es la altura sobre la hipotenusa."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(21,10)",
     "options": [
-      "Rational(3,10)",
       "Rational(21,10)",
+      "Rational(3,10)",
       "Rational(27,5)",
       "Rational(36,5)"
     ]

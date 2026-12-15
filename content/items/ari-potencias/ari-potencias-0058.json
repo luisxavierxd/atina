@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0058",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "¿Cuál es el resultado de simplificar $\\frac{\\sqrt{50} + \\sqrt{18}}{\\sqrt{2}}$?",
   "options": [
     "$4$",
-    "$8$",
+    "$34$",
     "$8\\sqrt{2}$",
-    "$34$"
+    "$8$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Error de simplificación: tras obtener $\\frac{8\\sqrt{2}}{\\sqrt{2}}$ se dividió $8$ entre $2$ en lugar de cancelar $\\sqrt{2}$ con $\\sqrt{2}$.",
-    "Correcta: $\\frac{\\sqrt{50}}{\\sqrt{2}} + \\frac{\\sqrt{18}}{\\sqrt{2}} = \\sqrt{25} + \\sqrt{9} = 5 + 3 = 8$.",
+    "Error conceptual: se eliminaron los signos de raíz y se calculó $\\frac{50 + 18}{2} = 34$.",
     "Paso omitido: se simplificó el numerador como $5\\sqrt{2} + 3\\sqrt{2} = 8\\sqrt{2}$, pero se olvidó dividir entre $\\sqrt{2}$.",
-    "Error conceptual: se eliminaron los signos de raíz y se calculó $\\frac{50 + 18}{2} = 34$."
+    "Correcta: $\\frac{\\sqrt{50}}{\\sqrt{2}} + \\frac{\\sqrt{18}}{\\sqrt{2}} = \\sqrt{25} + \\sqrt{9} = 5 + 3 = 8$."
   ],
   "solution": "Separamos la fracción y aplicamos la propiedad $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$:\n$$\\frac{\\sqrt{50} + \\sqrt{18}}{\\sqrt{2}} = \\frac{\\sqrt{50}}{\\sqrt{2}} + \\frac{\\sqrt{18}}{\\sqrt{2}} = \\sqrt{\\frac{50}{2}} + \\sqrt{\\frac{18}{2}} = \\sqrt{25} + \\sqrt{9} = 5 + 3 = 8$$\nTambién se puede simplificar primero el numerador: $\\frac{5\\sqrt{2} + 3\\sqrt{2}}{\\sqrt{2}} = \\frac{8\\sqrt{2}}{\\sqrt{2}} = 8$.",
   "hint": "Divide cada término del numerador entre $\\sqrt{2}$ usando la propiedad $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$.",
@@ -35,9 +35,9 @@
     "answer": "8",
     "options": [
       "4",
-      "8",
+      "34",
       "8*sqrt(2)",
-      "34"
+      "8"
     ]
   }
 }

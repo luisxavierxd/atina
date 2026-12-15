@@ -1,6 +1,6 @@
 {
   "id": "alg-funciones-0019",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Sea $f$ una función lineal cuya gráfica es perpendicular a la recta $4x - 3y = 12$ y corta al eje $x$ en el punto $(2, 0)$. ¿Cuál es el valor de $f(7)$?",
   "options": [
     "$-\\frac{20}{3}$",
-    "$-\\frac{15}{4}$",
+    "$\\frac{15}{4}$",
     "$-\\frac{13}{4}$",
-    "$\\frac{15}{4}$"
+    "$-\\frac{15}{4}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Se obtiene al cambiar el signo de la pendiente $m_1 = \\frac{4}{3}$ sin invertir la fracción ($m = -\\frac{4}{3}$), calculando $-\\frac{4}{3}(7 - 2) = -\\frac{20}{3}$.",
-    "Correcta. La recta dada tiene pendiente $\\frac{4}{3}$, por lo que la pendiente perpendicular es $-\\frac{3}{4}$. Con el punto $(2, 0)$ se obtiene $f(x) = -\\frac{3}{4}(x - 2)$ y $f(7) = -\\frac{3}{4}(5) = -\\frac{15}{4}$.",
+    "Incorrecta. Se obtiene al invertir la pendiente $\\frac{4}{3}$ sin cambiarle el signo ($m = \\frac{3}{4}$), calculando $\\frac{3}{4}(7 - 2) = \\frac{15}{4}$.",
     "Incorrecta. Se obtiene al usar la pendiente correcta $-\\frac{3}{4}$, pero confundir el punto $(2, 0)$ con la ordenada al origen $b = 2$: $-\\frac{3}{4}(7) + 2 = -\\frac{13}{4}$.",
-    "Incorrecta. Se obtiene al invertir la pendiente $\\frac{4}{3}$ sin cambiarle el signo ($m = \\frac{3}{4}$), calculando $\\frac{3}{4}(7 - 2) = \\frac{15}{4}$."
+    "Correcta. La recta dada tiene pendiente $\\frac{4}{3}$, por lo que la pendiente perpendicular es $-\\frac{3}{4}$. Con el punto $(2, 0)$ se obtiene $f(x) = -\\frac{3}{4}(x - 2)$ y $f(7) = -\\frac{3}{4}(5) = -\\frac{15}{4}$."
   ],
   "solution": "Determinamos paso a paso la expresión de $f(x)$:\n\n1. Despejamos $y$ en la recta dada para hallar su pendiente:\n   $$4x - 3y = 12 \\implies 3y = 4x - 12 \\implies y = \\frac{4}{3}x - 4$$\n   Su pendiente es $m_1 = \\frac{4}{3}$.\n2. Como la gráfica de $f$ es perpendicular, su pendiente es el recíproco negativo:\n   $$m_2 = -\\frac{1}{m_1} = -\\frac{3}{4}$$\n3. Al pasar por $(2, 0)$, usamos la forma punto-pendiente:\n   $$f(x) = -\\frac{3}{4}(x - 2) = -\\frac{3}{4}x + \\frac{3}{2}$$\n4. Evaluamos en $x = 7$:\n   $$f(7) = -\\frac{3}{4}(7 - 2) = -\\frac{3}{4}(5) = -\\frac{15}{4}$$\n\nPor lo tanto, $f(7) = -\\frac{15}{4}$.",
   "hint": "Despeja $y$ para obtener la pendiente de la recta dada, usa la condición de perpendicularidad $m_1 m_2 = -1$ y recuerda que $(2, 0)$ indica $f(2) = 0$.",
@@ -35,9 +35,9 @@
     "answer": "Rational(-15,4)",
     "options": [
       "Rational(-20,3)",
-      "Rational(-15,4)",
+      "Rational(15,4)",
       "Rational(-13,4)",
-      "Rational(15,4)"
+      "Rational(-15,4)"
     ]
   }
 }

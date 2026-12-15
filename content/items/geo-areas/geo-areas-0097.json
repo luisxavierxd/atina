@@ -1,6 +1,6 @@
 {
   "id": "geo-areas-0097",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Sobre la base circular de una vitrina se coloca un tapete rectangular cuyos cuatro vértices tocan exactamente el borde de la circunferencia. Si el tapete mide $8\\text{ dm}$ de largo y $6\\text{ dm}$ de ancho, ¿cuál es el área de la superficie circular que queda descubierta, en $\\text{dm}^2$?",
   "options": [
     "$16\\pi - 48$",
-    "$25\\pi - 48$",
+    "$100\\pi - 48$",
     "$25\\pi - 28$",
-    "$100\\pi - 48$"
+    "$25\\pi - 48$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Error al tomar la mitad del lado mayor del tapete ($4\\text{ dm}$) como el radio de la circunferencia, obteniendo $16\\pi - 48$.",
-    "Correcta. La diagonal del rectángulo inscrito es el diámetro del círculo ($d = \\sqrt{8^2 + 6^2} = 10\\text{ dm}$), por lo que $r = 5\\text{ dm}$ y el área descubierta es $\\pi(5^2) - (8 \\times 6) = 25\\pi - 48\\text{ dm}^2$.",
+    "Error al usar el diámetro ($10\\text{ dm}$) directamente como radio en la fórmula del área del círculo ($\\pi \\cdot 10^2 - 48 = 100\\pi - 48$).",
     "Error al restar el perímetro del tapete ($2(8 + 6) = 28$) en lugar de su área ($48$).",
-    "Error al usar el diámetro ($10\\text{ dm}$) directamente como radio en la fórmula del área del círculo ($\\pi \\cdot 10^2 - 48 = 100\\pi - 48$)."
+    "Correcta. La diagonal del rectángulo inscrito es el diámetro del círculo ($d = \\sqrt{8^2 + 6^2} = 10\\text{ dm}$), por lo que $r = 5\\text{ dm}$ y el área descubierta es $\\pi(5^2) - (8 \\times 6) = 25\\pi - 48\\text{ dm}^2$."
   ],
   "solution": "Cuando un rectángulo está inscrito en una circunferencia, su diagonal coincide con el diámetro del círculo.\n\n1. Calculamos la diagonal $d$ usando el teorema de Pitágoras:\n$$d = \\sqrt{8^2 + 6^2} = \\sqrt{64 + 36} = \\sqrt{100} = 10\\text{ dm}$$\n\n2. El radio del círculo es la mitad del diámetro:\n$$r = \\frac{10}{2} = 5\\text{ dm}$$\n\n3. Calculamos el área del círculo y la del tapete:\n$$A_{\\text{círculo}} = \\pi r^2 = \\pi (5^2) = 25\\pi\\text{ dm}^2$$\n$$A_{\\text{tapete}} = 8 \\times 6 = 48\\text{ dm}^2$$\n\n4. Restamos ambas áreas para obtener la superficie descubierta:\n$$A_{\\text{descubierta}} = 25\\pi - 48\\text{ dm}^2$$",
   "hint": "Relaciona la diagonal del rectángulo inscrito con el diámetro de la circunferencia.",
@@ -35,9 +35,9 @@
     "answer": "25*pi - 48",
     "options": [
       "16*pi - 48",
-      "25*pi - 48",
+      "100*pi - 48",
       "25*pi - 28",
-      "100*pi - 48"
+      "25*pi - 48"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0014",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "¿Cuál de las siguientes fracciones está entre $\\frac{2}{5}$ y $\\frac{1}{2}$?",
   "options": [
-    "$\\frac{1}{3}$",
-    "$\\frac{3}{8}$",
     "$\\frac{9}{20}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{3}$",
     "$\\frac{5}{8}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: $\\frac{1}{3} \\approx 0.333$, que es menor que $\\frac{2}{5} = 0.4$; este error ocurre al comparar solo los denominadores pensando que $2 < 3 < 5$.",
-    "Incorrecta: $\\frac{3}{8} = 0.375$, que sigue siendo menor que $\\frac{2}{5} = 0.4$; suele elegirse por ver que $3 > 2$ y $8 > 5$.",
     "Correcta: $\\frac{2}{5} = \\frac{8}{20} = 0.4$ y $\\frac{1}{2} = \\frac{10}{20} = 0.5$, por lo que $\\frac{9}{20} = 0.45$ está exactamente entre ambas.",
+    "Incorrecta: $\\frac{3}{8} = 0.375$, que sigue siendo menor que $\\frac{2}{5} = 0.4$; suele elegirse por ver que $3 > 2$ y $8 > 5$.",
+    "Incorrecta: $\\frac{1}{3} \\approx 0.333$, que es menor que $\\frac{2}{5} = 0.4$; este error ocurre al comparar solo los denominadores pensando que $2 < 3 < 5$.",
     "Incorrecta: $\\frac{5}{8} = 0.625$, que supera a $\\frac{1}{2} = \\frac{4}{8} = 0.5$."
   ],
   "solution": "Convertimos los extremos del intervalo a fracciones con denominador $20$ (o a decimales):\n\n$$\\frac{2}{5} = \\frac{8}{20} = 0.4 \\quad \\text{y} \\quad \\frac{1}{2} = \\frac{10}{20} = 0.5$$\n\nComparamos cada opción:\n- $\\frac{1}{3} \\approx 0.333 < 0.4$\n- $\\frac{3}{8} = 0.375 < 0.4$\n- $\\frac{9}{20} = 0.45$, y cumple $0.4 < 0.45 < 0.5$\n- $\\frac{5}{8} = 0.625 > 0.5$\n\nPor lo tanto, la fracción buscada es $\\frac{9}{20}$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(9,20)",
     "options": [
-      "Rational(1,3)",
-      "Rational(3,8)",
       "Rational(9,20)",
+      "Rational(3,8)",
+      "Rational(1,3)",
       "Rational(5,8)"
     ]
   }

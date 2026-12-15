@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0024",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$\\frac{3}{8}$",
     "$\\frac{1}{2}$",
-    "$\\frac{5}{8}$",
-    "$\\frac{3}{4}$"
+    "$\\frac{3}{4}$",
+    "$\\frac{5}{8}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Error común: dar la probabilidad de que sea blanca.",
     "Error común: considerar sólo la urna A.",
-    "Correcta: $\\frac12\\cdot\\frac12+\\frac12\\cdot\\frac34=\\frac58$.",
-    "Error común: considerar sólo la urna B."
+    "Error común: considerar sólo la urna B.",
+    "Correcta: $\\frac12\\cdot\\frac12+\\frac12\\cdot\\frac34=\\frac58$."
   ],
   "solution": "$$P=\\frac12\\cdot\\frac24+\\frac12\\cdot\\frac34=\\frac14+\\frac38=\\frac58$$",
   "hint": "Calcula la probabilidad en cada urna y pondera por $\\frac12$.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(3,8)",
       "Rational(1,2)",
-      "Rational(5,8)",
-      "Rational(3,4)"
+      "Rational(3,4)",
+      "Rational(5,8)"
     ]
   }
 }

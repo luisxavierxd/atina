@@ -1,6 +1,6 @@
 {
   "id": "dat-estadistica-0125",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$3$",
     "$8.25$",
-    "$9$",
-    "$12$"
+    "$12$",
+    "$9$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Resta mal: usa solo los años que pasaron.",
     "Resta $3$ solo de un hermano y divide entre $4$.",
-    "Correcta: $12-3=9$.",
-    "Piensa que el promedio no cambia."
+    "Piensa que el promedio no cambia.",
+    "Correcta: $12-3=9$."
   ],
   "solution": "Hace $3$ años cada hermano era $3$ años menor, así que el promedio también: $12-3=9$.",
   "hint": "Si cada dato baja $3$, ¿qué pasa con la media?",
@@ -36,8 +36,8 @@
     "options": [
       "3",
       "Rational(33,4)",
-      "9",
-      "12"
+      "12",
+      "9"
     ]
   }
 }

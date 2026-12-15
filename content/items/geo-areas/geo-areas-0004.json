@@ -1,6 +1,6 @@
 {
   "id": "geo-areas-0004",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Una fuente circular en una plaza pública tiene un diámetro de $12\\text{ m}$. ¿Cuál es el área que ocupa la fuente, en $\\text{m}^2$?",
   "options": [
-    "$12\\pi$",
-    "$24\\pi$",
     "$36\\pi$",
+    "$24\\pi$",
+    "$12\\pi$",
     "$144\\pi$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Este valor corresponde al perímetro de la circunferencia ($\\pi d = 12\\pi$) en lugar del área del círculo.",
-    "Incorrecta. Este valor resulta de aplicar la fórmula del perímetro $2\\pi r$ sustituyendo el diámetro en lugar del radio ($2\\pi(12) = 24\\pi$).",
     "Correcta. El radio es la mitad del diámetro, $r = \\frac{12}{2} = 6\\text{ m}$, por lo que el área es $A = \\pi r^2 = \\pi(6^2) = 36\\pi\\text{ m}^2$.",
+    "Incorrecta. Este valor resulta de aplicar la fórmula del perímetro $2\\pi r$ sustituyendo el diámetro en lugar del radio ($2\\pi(12) = 24\\pi$).",
+    "Incorrecta. Este valor corresponde al perímetro de la circunferencia ($\\pi d = 12\\pi$) en lugar del área del círculo.",
     "Incorrecta. Este valor se obtiene al usar directamente el diámetro en lugar del radio en la fórmula del área ($\\pi(12^2) = 144\\pi$)."
   ],
   "solution": "1. Primero obtenemos el radio $r$, que es la mitad del diámetro $d$:\n\n$$r = \\frac{d}{2} = \\frac{12}{2} = 6\\text{ m}$$\n\n2. Después aplicamos la fórmula del área del círculo:\n\n$$A = \\pi r^2 = \\pi (6)^2 = 36\\pi\\text{ m}^2$$\n\nEl área de la fuente es **$36\\pi$** $\\text{m}^2$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "36*pi",
     "options": [
-      "12*pi",
-      "24*pi",
       "36*pi",
+      "24*pi",
+      "12*pi",
       "144*pi"
     ]
   }

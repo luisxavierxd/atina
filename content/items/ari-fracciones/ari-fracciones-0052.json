@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0052",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "¿Cuál es el resultado de $0.3 \\times 0.5$?",
   "options": [
-    "$0.015$",
     "$0.15$",
+    "$0.015$",
     "$0.8$",
     "$1.5$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecto: se recorrió el punto decimal tres lugares a la izquierda en lugar de dos.",
     "Correcto: $3 \\times 5 = 15$ y, como entre los dos factores hay $2$ cifras decimales en total, el resultado es $0.15$.",
+    "Incorrecto: se recorrió el punto decimal tres lugares a la izquierda en lugar de dos.",
     "Incorrecto: corresponde a sumar los números ($0.3 + 0.5 = 0.8$) en vez de multiplicarlos.",
     "Incorrecto: se colocó solo una cifra decimal en el producto, omitiendo la segunda cifra decimal de los factores."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(3,20)",
     "options": [
-      "Rational(3,200)",
       "Rational(3,20)",
+      "Rational(3,200)",
       "Rational(4,5)",
       "Rational(3,2)"
     ]

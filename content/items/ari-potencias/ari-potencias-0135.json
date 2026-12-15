@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0135",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "Sean $a=\\sqrt{18}$ y $b=\\sqrt{8}$. ¿Cuál es el valor de $\\dfrac{a}{b}$?",
   "options": [
-    "$\\frac{2}{3}$",
     "$\\frac{3}{2}$",
+    "$\\frac{2}{3}$",
     "$\\frac{9}{4}$",
     "$5$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: invierte el cociente.",
     "Correcta: $\\frac{3\\sqrt2}{2\\sqrt2}=\\frac32$.",
+    "Incorrecta: invierte el cociente.",
     "Incorrecta: calcula $\\frac{18}{8}$ sin sacar la raíz.",
     "Incorrecta: suma los coeficientes $3+2$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(3,2)",
     "options": [
-      "Rational(2,3)",
       "Rational(3,2)",
+      "Rational(2,3)",
       "Rational(9,4)",
       "5"
     ]

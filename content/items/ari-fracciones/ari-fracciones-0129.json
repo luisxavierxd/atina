@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0129",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$\\frac{1}{4}$",
     "$\\frac{5}{12}$",
-    "$\\frac{1}{2}$",
-    "$\\frac{11}{12}$"
+    "$\\frac{11}{12}$",
+    "$\\frac{1}{2}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Se calculó la parte gastada en el segundo paso, no la que queda.",
     "Incorrecta. Se restaron ambas fracciones del total como si las dos fueran del total original.",
-    "Correcta. Queda $\\frac{3}{4}$ y luego $\\frac{2}{3}$ de eso: $\\frac{1}{2}$.",
-    "Incorrecta. Se restó solo el producto de las fracciones."
+    "Incorrecta. Se restó solo el producto de las fracciones.",
+    "Correcta. Queda $\\frac{3}{4}$ y luego $\\frac{2}{3}$ de eso: $\\frac{1}{2}$."
   ],
   "solution": "Tras el primer gasto queda $1-\\frac{1}{4}=\\frac{3}{4}$ del total.\n\nDe eso queda $1-\\frac{1}{3}=\\frac{2}{3}$, así que el resto es $\\frac{3}{4}\\times \\frac{2}{3}=\\frac{1}{2}$ del total.",
   "hint": "La segunda fracción se toma de lo que sobró, no del total.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(1,4)",
       "Rational(5,12)",
-      "Rational(1,2)",
-      "Rational(11,12)"
+      "Rational(11,12)",
+      "Rational(1,2)"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0003",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "A cierta hora de la tarde, una persona de $1.8\\text{ m}$ de estatura proyecta una sombra de $2.7\\text{ m}$ sobre una banqueta plana. En ese mismo instante, un poste de alumbrado público cercano proyecta una sombra de $9\\text{ m}$. ¿Cuál es la altura del poste?",
   "options": [
-    "$5\\text{ m}$",
     "$6\\text{ m}$",
+    "$5\\text{ m}$",
     "$8.1\\text{ m}$",
     "$13.5\\text{ m}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: se obtiene al dividir la sombra del poste entre la estatura de la persona ($9 \\div 1.8 = 5$), ignorando la sombra de $2.7\\text{ m}$.",
     "Correcta: por semejanza de triángulos, $\\frac{h}{9} = \\frac{1.8}{2.7} = \\frac{2}{3}$, de donde $h = 9 \\times \\frac{2}{3} = 6\\text{ m}$.",
+    "Incorrecta: se obtiene al dividir la sombra del poste entre la estatura de la persona ($9 \\div 1.8 = 5$), ignorando la sombra de $2.7\\text{ m}$.",
     "Incorrecta: proviene de sumar la diferencia de sombras ($9 - 2.7 = 6.3$) a la estatura de la persona ($1.8 + 6.3 = 8.1$).",
     "Incorrecta: resulta de invertir la proporción y calcular $h = 9 \\times \\frac{2.7}{1.8} = 13.5\\text{ m}$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "6",
     "options": [
-      "5",
       "6",
+      "5",
       "Rational(81,10)",
       "Rational(27,2)"
     ]

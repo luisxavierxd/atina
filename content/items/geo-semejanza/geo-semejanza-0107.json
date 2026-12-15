@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0107",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$\\frac{8\\sqrt{3}}{3}\\text{ m}$",
     "$8\\text{ m}$",
-    "$8\\sqrt{3}\\text{ m}$",
-    "$16\\text{ m}$"
+    "$16\\text{ m}$",
+    "$8\\sqrt{3}\\text{ m}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Divide por $\\tan60^\\circ$.",
     "Toma la distancia como altura.",
-    "Correcta. $8\\tan60^\\circ$.",
-    "Usa $\\tan60^\\circ=2$."
+    "Usa $\\tan60^\\circ=2$.",
+    "Correcta. $8\\tan60^\\circ$."
   ],
   "solution": "$\\tan60^\\circ=\\frac{h}{8}$, así que $h=8\\sqrt{3}$ m.",
   "hint": "La tangente relaciona el cateto opuesto con el adyacente.",
@@ -36,8 +36,8 @@
     "options": [
       "8*sqrt(3)/3",
       "8",
-      "8*sqrt(3)",
-      "16"
+      "16",
+      "8*sqrt(3)"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0056",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En la recta numérica, ¿qué fracción se encuentra exactamente a la mitad entre $\\frac{1}{3}$ y $\\frac{3}{4}$?",
   "options": [
     "$\\frac{5}{24}$",
-    "$\\frac{13}{24}$",
+    "$\\frac{13}{12}$",
     "$\\frac{4}{7}$",
-    "$\\frac{13}{12}$"
+    "$\\frac{13}{24}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecto: este valor es la mitad de la distancia entre las fracciones ($\\frac{\\frac{3}{4} - \\frac{1}{3}}{2} = \\frac{5}{24}$), pues se restaron en lugar de sumarse.",
-    "Correcto: el punto medio es el promedio de ambas fracciones: $\\frac{1}{2}\\left(\\frac{1}{3} + \\frac{3}{4}\\right) = \\frac{1}{2}\\left(\\frac{13}{12}\\right) = \\frac{13}{24}$.",
+    "Incorrecto: corresponde a la suma de las dos fracciones ($\\frac{1}{3} + \\frac{3}{4} = \\frac{13}{12}$), olvidando dividir entre $2$.",
     "Incorrecto: se obtiene con el falso atajo de sumar numeradores y denominadores por separado ($\\frac{1+3}{3+4} = \\frac{4}{7}$), lo cual no da el punto medio.",
-    "Incorrecto: corresponde a la suma de las dos fracciones ($\\frac{1}{3} + \\frac{3}{4} = \\frac{13}{12}$), olvidando dividir entre $2$."
+    "Correcto: el punto medio es el promedio de ambas fracciones: $\\frac{1}{2}\\left(\\frac{1}{3} + \\frac{3}{4}\\right) = \\frac{1}{2}\\left(\\frac{13}{12}\\right) = \\frac{13}{24}$."
   ],
   "solution": "El número ubicado exactamente a la mitad entre dos valores es su promedio. Primero se suman las dos fracciones usando el denominador común $12$:\n\n$$\\frac{1}{3} + \\frac{3}{4} = \\frac{4}{12} + \\frac{9}{12} = \\frac{13}{12}$$\n\nLuego se divide esa suma entre $2$:\n\n$$\\frac{13}{12} \\div 2 = \\frac{13}{12} \\times \\frac{1}{2} = \\frac{13}{24}$$",
   "hint": "El punto medio entre dos números se obtiene sumándolos y dividiendo el resultado entre $2$.",
@@ -35,9 +35,9 @@
     "answer": "Rational(13,24)",
     "options": [
       "Rational(5,24)",
-      "Rational(13,24)",
+      "Rational(13,12)",
       "Rational(4,7)",
-      "Rational(13,12)"
+      "Rational(13,24)"
     ]
   }
 }

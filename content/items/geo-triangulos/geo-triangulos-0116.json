@@ -1,6 +1,6 @@
 {
   "id": "geo-triangulos-0116",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "Dos postes verticales de $3\\text{ m}$ y $8\\text{ m}$ de altura están separados $12\\text{ m}$ sobre un terreno plano. ¿Cuál es la longitud de un cable recto que une sus puntas?",
   "options": [
-    "$12\\text{ m}$",
     "$13\\text{ m}$",
+    "$12\\text{ m}$",
     "$\\sqrt{265}\\text{ m}$",
     "$17\\text{ m}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Es sólo la distancia horizontal.",
     "Correcta. Diferencia de alturas $5$; $\\sqrt{144+25}=13$.",
+    "Es sólo la distancia horizontal.",
     "Suma las alturas ($11$) en lugar de restarlas.",
     "Suma los dos catetos $12+5$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "13",
     "options": [
-      "12",
       "13",
+      "12",
       "sqrt(265)",
       "17"
     ]

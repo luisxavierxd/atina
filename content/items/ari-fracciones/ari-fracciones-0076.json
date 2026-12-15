@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0076",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Si al número $\\frac{7}{8}$ se le resta una fracción $p$, y el resultado se multiplica por $\\frac{4}{3}$, se obtiene $\\frac{5}{6}$. ¿Cuál es el valor de $p$?",
   "options": [
     "$\\frac{1}{24}$",
-    "$\\frac{1}{4}$",
+    "$\\frac{3}{2}$",
     "$\\frac{5}{8}$",
-    "$\\frac{3}{2}$"
+    "$\\frac{1}{4}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta: se obtiene al ignorar la multiplicación por $\\frac{4}{3}$ y calcular directamente $\\frac{7}{8}-\\frac{5}{6}=\\frac{1}{24}$.",
-    "Correcta: deshaciendo la multiplicación se tiene $\\frac{7}{8}-p=\\frac{5}{6}\\div\\frac{4}{3}=\\frac{5}{8}$, por lo que $p=\\frac{7}{8}-\\frac{5}{8}=\\frac{2}{8}=\\frac{1}{4}$.",
+    "Incorrecta: proviene de sumar $\\frac{7}{8}+\\frac{5}{8}=\\frac{12}{8}=\\frac{3}{2}$ en lugar de restar al despejar $p$.",
     "Incorrecta: corresponde al valor de la diferencia $\\frac{7}{8}-p=\\frac{5}{8}$, pero falta despejar $p$.",
-    "Incorrecta: proviene de sumar $\\frac{7}{8}+\\frac{5}{8}=\\frac{12}{8}=\\frac{3}{2}$ en lugar de restar al despejar $p$."
+    "Correcta: deshaciendo la multiplicación se tiene $\\frac{7}{8}-p=\\frac{5}{6}\\div\\frac{4}{3}=\\frac{5}{8}$, por lo que $p=\\frac{7}{8}-\\frac{5}{8}=\\frac{2}{8}=\\frac{1}{4}$."
   ],
   "solution": "Traducimos el enunciado a una igualdad:\n$$\\left(\\frac{7}{8} - p\\right) \\times \\frac{4}{3} = \\frac{5}{6}$$\n\n1. Dividimos ambos lados entre $\\frac{4}{3}$ (multiplicamos por su recíproco $\\frac{3}{4}$):\n$$\\frac{7}{8} - p = \\frac{5}{6} \\times \\frac{3}{4} = \\frac{15}{24} = \\frac{5}{8}$$\n\n2. Despejamos $p$:\n$$p = \\frac{7}{8} - \\frac{5}{8} = \\frac{2}{8} = \\frac{1}{4}$$",
   "hint": "Trabaja en orden inverso: primero divide $\\frac{5}{6}$ entre $\\frac{4}{3}$ para hallar cuánto vale $\\frac{7}{8}-p$.",
@@ -35,9 +35,9 @@
     "answer": "Rational(1,4)",
     "options": [
       "Rational(1,24)",
-      "Rational(1,4)",
+      "Rational(3,2)",
       "Rational(5,8)",
-      "Rational(3,2)"
+      "Rational(1,4)"
     ]
   }
 }

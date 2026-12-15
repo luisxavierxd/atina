@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0069",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "Para todo $a > 0$, ¿qué valor de $k$ hace válida la igualdad $\\sqrt{a \\cdot \\sqrt[3]{a^2}} = a^k$?",
   "options": [
-    "$\\frac{1}{3}$",
     "$\\frac{5}{6}$",
+    "$\\frac{1}{3}$",
     "$\\frac{4}{3}$",
     "$\\frac{5}{3}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: proviene de omitir el factor $a^1$ dentro de la raíz cuadrada y calcular únicamente $\\sqrt{\\sqrt[3]{a^2}} = a^{\\frac{2}{3} \\cdot \\frac{1}{2}} = a^{\\frac{1}{3}}$.",
     "Correcta: reescribiendo las raíces como exponentes fraccionarios, $\\left(a^1 \\cdot a^{\\frac{2}{3}}\\right)^{\\frac{1}{2}} = \\left(a^{\\frac{5}{3}}\\right)^{\\frac{1}{2}} = a^{\\frac{5}{6}}$.",
+    "Incorrecta: proviene de omitir el factor $a^1$ dentro de la raíz cuadrada y calcular únicamente $\\sqrt{\\sqrt[3]{a^2}} = a^{\\frac{2}{3} \\cdot \\frac{1}{2}} = a^{\\frac{1}{3}}$.",
     "Incorrecta: se obtiene al aplicar la raíz cuadrada solo a $\\sqrt[3]{a^2}$ y dejar intacto a $a^1$, resultando $a^1 \\cdot a^{\\frac{1}{3}} = a^{\\frac{4}{3}}$.",
     "Incorrecta: resulta de sumar los exponentes dentro de la raíz ($1 + \\frac{2}{3} = \\frac{5}{3}$) y olvidar aplicar la raíz cuadrada exterior."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(5, 6)",
     "options": [
-      "Rational(1, 3)",
       "Rational(5, 6)",
+      "Rational(1, 3)",
       "Rational(4, 3)",
       "Rational(5, 3)"
     ]

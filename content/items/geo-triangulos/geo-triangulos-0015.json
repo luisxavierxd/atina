@@ -1,6 +1,6 @@
 {
   "id": "geo-triangulos-0015",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "Una escalera de $13\\text{ m}$ de longitud se apoya contra una pared vertical. Si el pie de la escalera está sobre el piso horizontal a $5\\text{ m}$ de la base de la pared, ¿a qué altura sobre el piso toca la escalera la pared?",
   "options": [
-    "$8\\text{ m}$",
     "$12\\text{ m}$",
+    "$8\\text{ m}$",
     "$\\sqrt{194}\\text{ m}$",
     "$18\\text{ m}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecto: resulta de restar directamente las longitudes ($13 - 5 = 8$) sin usar el teorema de Pitágoras.",
     "Correcto: la escalera es la hipotenusa ($13\\text{ m}$) y la distancia a la pared es un cateto ($5\\text{ m}$), por lo que la altura es $\\sqrt{13^2 - 5^2} = \\sqrt{144} = 12\\text{ m}$.",
+    "Incorrecto: resulta de restar directamente las longitudes ($13 - 5 = 8$) sin usar el teorema de Pitágoras.",
     "Incorrecto: proviene de sumar los cuadrados ($\\sqrt{13^2 + 5^2} = \\sqrt{194}$) como si la altura buscada fuera la hipotenusa.",
     "Incorrecto: se obtiene al sumar directamente las longitudes dadas ($13 + 5 = 18$)."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "12",
     "options": [
-      "8",
       "12",
+      "8",
       "sqrt(194)",
       "18"
     ]

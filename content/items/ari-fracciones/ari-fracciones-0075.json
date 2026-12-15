@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0075",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "En una fonda se prepara agua de jamaica mezclando $1\\frac{1}{4}$ litros de concentrado, $2.35$ litros de agua natural y $\\frac{3}{5}$ de litro de jarabe de azúcar. Si toda la bebida se reparte en partes iguales en $4$ botellas, ¿cuántos litros contiene cada botella?",
   "options": [
-    "$0.8$",
-    "$0.9$",
     "$1.05$",
+    "$0.9$",
+    "$0.8$",
     "$1.5$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: resulta de omitir la parte entera de $1\\frac{1}{4}$ y usar $0.25$ en su lugar, calculando $(0.25+2.35+0.6)\\div 4=0.8$.",
-    "Incorrecta: se obtiene al olvidar sumar el jarabe de azúcar y dividir solo $(1.25+2.35)\\div 4=3.6\\div 4=0.9$.",
     "Correcta: el total es $1.25+2.35+0.6=4.2$ litros, y al dividir entre $4$ botellas se obtienen $4.2\\div 4=1.05$ litros por botella.",
+    "Incorrecta: se obtiene al olvidar sumar el jarabe de azúcar y dividir solo $(1.25+2.35)\\div 4=3.6\\div 4=0.9$.",
+    "Incorrecta: resulta de omitir la parte entera de $1\\frac{1}{4}$ y usar $0.25$ en su lugar, calculando $(0.25+2.35+0.6)\\div 4=0.8$.",
     "Incorrecta: proviene de omitir el cero en las décimas al realizar la división $4.2\\div 4$, escribiendo $1.5$ en vez de $1.05$."
   ],
   "solution": "1. Expresamos todas las cantidades en forma decimal:\n- $1\\frac{1}{4} = 1 + 0.25 = 1.25$ litros\n- $2.35$ litros\n- $\\frac{3}{5} = 0.6$ litros\n\n2. Sumamos los volúmenes para obtener el total de bebida:\n$$1.25 + 2.35 + 0.6 = 3.60 + 0.60 = 4.2\\text{ litros}$$\n\n3. Repartimos el total entre las $4$ botellas:\n$$4.2 \\div 4 = 1.05\\text{ litros}$$\n\nCada botella contiene $1.05$ litros.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(21,20)",
     "options": [
-      "Rational(4,5)",
-      "Rational(9,10)",
       "Rational(21,20)",
+      "Rational(9,10)",
+      "Rational(4,5)",
       "Rational(3,2)"
     ]
   }

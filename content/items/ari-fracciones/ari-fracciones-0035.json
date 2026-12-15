@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0035",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "¿Cuál de los siguientes números se encuentra entre $\\frac{3}{5}$ y $\\frac{3}{4}$?",
   "options": [
-    "$0.58$",
     "$\\frac{2}{3}$",
+    "$0.58$",
     "$0.78$",
     "$\\frac{4}{5}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: $0.58$ es menor que $\\frac{3}{5} = 0.60$; suele elegirse al confundir $\\frac{3}{5}$ con $0.35$ o $0.53$.",
     "Correcta: $\\frac{3}{5} = 0.60$, $\\frac{3}{4} = 0.75$ y $\\frac{2}{3} = 0.\\overline{6}$, por lo que $0.60 < \\frac{2}{3} < 0.75$.",
+    "Incorrecta: $0.58$ es menor que $\\frac{3}{5} = 0.60$; suele elegirse al confundir $\\frac{3}{5}$ con $0.35$ o $0.53$.",
     "Incorrecta: $0.78$ es mayor que $\\frac{3}{4} = 0.75$; resulta de estimar mal el valor decimal de $\\frac{3}{4}$.",
     "Incorrecta: $\\frac{4}{5} = 0.80$, que supera a $\\frac{3}{4} = 0.75$; surge al creer que sumar $1$ al numerador de $\\frac{3}{5}$ lo mantiene debajo de $\\frac{3}{4}$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(2,3)",
     "options": [
-      "Rational(29,50)",
       "Rational(2,3)",
+      "Rational(29,50)",
       "Rational(39,50)",
       "Rational(4,5)"
     ]

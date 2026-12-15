@@ -1,6 +1,6 @@
 {
   "id": "alg-cuadraticas-0079",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Si $r$ y $s$ son las dos soluciones reales de la ecuación $2x^2 - 8x + 5 = 0$, ¿cuál es el valor de $\\frac{r}{s} + \\frac{s}{r}$?",
   "options": [
     "$\\frac{11}{5}$",
-    "$\\frac{22}{5}$",
+    "$\\frac{42}{5}$",
     "$\\frac{32}{5}$",
-    "$\\frac{42}{5}$"
+    "$\\frac{22}{5}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Se obtiene correctamente $r^2 + s^2 = 11$, pero se divide entre el término independiente $c = 5$ en lugar de usar el producto de las raíces $rs = \\frac{5}{2}$.",
-    "Correcta. Por las relaciones de Vieta, $r + s = 4$ y $rs = \\frac{5}{2}$, de modo que $r^2 + s^2 = (r + s)^2 - 2rs = 16 - 5 = 11$, y $\\frac{r}{s} + \\frac{s}{r} = \\frac{r^2 + s^2}{rs} = \\frac{11}{5/2} = \\frac{22}{5}$.",
+    "Se aplica con signo equivocado la identidad algebraica, calculando $r^2 + s^2 = (r + s)^2 + 2rs = 16 + 5 = 21$ y obteniendo $\\frac{21}{5/2} = \\frac{42}{5}$.",
     "Se confunde $r^2 + s^2$ con $(r + s)^2 = 16$ y se calcula $\\frac{16}{5/2} = \\frac{32}{5}$.",
-    "Se aplica con signo equivocado la identidad algebraica, calculando $r^2 + s^2 = (r + s)^2 + 2rs = 16 + 5 = 21$ y obteniendo $\\frac{21}{5/2} = \\frac{42}{5}$."
+    "Correcta. Por las relaciones de Vieta, $r + s = 4$ y $rs = \\frac{5}{2}$, de modo que $r^2 + s^2 = (r + s)^2 - 2rs = 16 - 5 = 11$, y $\\frac{r}{s} + \\frac{s}{r} = \\frac{r^2 + s^2}{rs} = \\frac{11}{5/2} = \\frac{22}{5}$."
   ],
   "solution": "Primero verificamos que la ecuación tiene dos soluciones reales distintas: $\\Delta = (-8)^2 - 4(2)(5) = 64 - 40 = 24 > 0$, y ninguna es cero porque $c = 5 \\neq 0$.\n\nReescribimos la expresión con denominador común:\n\n$$\\frac{r}{s} + \\frac{s}{r} = \\frac{r^2 + s^2}{rs}$$\n\nUsando las relaciones de Vieta para $2x^2 - 8x + 5 = 0$:\n- $r + s = -\\frac{-8}{2} = 4$\n- $rs = \\frac{5}{2}$\n\nExpresamos $r^2 + s^2$ en términos de $r + s$ y $rs$:\n\n$$r^2 + s^2 = (r + s)^2 - 2rs = 4^2 - 2\\left(\\frac{5}{2}\\right) = 16 - 5 = 11$$\n\nFinalmente sustituimos:\n\n$$\\frac{r}{s} + \\frac{s}{r} = \\frac{11}{5/2} = \\frac{22}{5}$$",
   "hint": "Suma las fracciones con denominador común y expresa $r^2 + s^2$ usando la suma y el producto de las soluciones.",
@@ -35,9 +35,9 @@
     "answer": "Rational(22,5)",
     "options": [
       "Rational(11,5)",
-      "Rational(22,5)",
+      "Rational(42,5)",
       "Rational(32,5)",
-      "Rational(42,5)"
+      "Rational(22,5)"
     ]
   }
 }

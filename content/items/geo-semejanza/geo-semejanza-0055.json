@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0055",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$2\\sqrt{3}\\text{ m}$",
     "$3\\sqrt{3}\\text{ m}$",
-    "$4\\sqrt{3}\\text{ m}$",
-    "$8\\sqrt{3}\\text{ m}$"
+    "$8\\sqrt{3}\\text{ m}$",
+    "$4\\sqrt{3}\\text{ m}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecto. Este valor corresponde a la altura vertical del techo ($6\\tan 30^\\circ = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}\\text{ m}$), no a la longitud de la vertiente inclinada.",
     "Incorrecto. Este valor resulta de multiplicar por $\\cos 30^\\circ$ en lugar de dividir: $6 \\cdot \\frac{\\sqrt{3}}{2} = 3\\sqrt{3}\\text{ m}$.",
-    "Correcto. Al dividir el triángulo isósceles por su altura se forman dos triángulos rectángulos de cateto adyacente $6\\text{ m}$, por lo que la hipotenusa es $L = \\frac{6}{\\cos 30^\\circ} = \\frac{12}{\\sqrt{3}} = 4\\sqrt{3}\\text{ m}$.",
-    "Incorrecto. Este valor se obtiene al usar toda la base de $12\\text{ m}$ como cateto adyacente sin dividirla entre $2$: $\\frac{12}{\\cos 30^\\circ} = 8\\sqrt{3}\\text{ m}$."
+    "Incorrecto. Este valor se obtiene al usar toda la base de $12\\text{ m}$ como cateto adyacente sin dividirla entre $2$: $\\frac{12}{\\cos 30^\\circ} = 8\\sqrt{3}\\text{ m}$.",
+    "Correcto. Al dividir el triángulo isósceles por su altura se forman dos triángulos rectángulos de cateto adyacente $6\\text{ m}$, por lo que la hipotenusa es $L = \\frac{6}{\\cos 30^\\circ} = \\frac{12}{\\sqrt{3}} = 4\\sqrt{3}\\text{ m}$."
   ],
   "solution": "Al trazar la altura desde el punto más alto del techo hacia la base horizontal, el triángulo isósceles se divide en dos triángulos rectángulos congruentes. Cada uno tiene:\n\n- Cateto horizontal (adyacente al ángulo de $30^\\circ$): $\\frac{12}{2} = 6\\text{ m}$.\n- Hipotenusa: la longitud $L$ de una vertiente inclinada.\n\nAplicamos la razón coseno para el ángulo de $30^\\circ$:\n\n$$\\cos 30^\\circ = \\frac{6}{L}$$\n\nComo $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$, despejamos $L$:\n\n$$L = \\frac{6}{\\frac{\\sqrt{3}}{2}} = \\frac{12}{\\sqrt{3}} = \\frac{12\\sqrt{3}}{3} = 4\\sqrt{3}\\text{ m}$$",
   "hint": "Traza la altura del triángulo isósceles para obtener dos triángulos rectángulos y relaciona la mitad de la base con la hipotenusa mediante $\\cos 30^\\circ$.",
@@ -36,8 +36,8 @@
     "options": [
       "2*sqrt(3)",
       "3*sqrt(3)",
-      "4*sqrt(3)",
-      "8*sqrt(3)"
+      "8*sqrt(3)",
+      "4*sqrt(3)"
     ]
   }
 }

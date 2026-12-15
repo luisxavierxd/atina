@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0057",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En un puesto de aguas frescas en León hay $20$ vasos servidos en la barra: $3$ son de horchata, $4$ de jamaica, $5$ de limón y el resto de tamarindo. Si se toma un vaso al azar, ¿cuál es la probabilidad de que sea de tamarindo?",
   "options": [
     "$\\frac{1}{4}$",
-    "$\\frac{2}{5}$",
+    "$\\frac{2}{3}$",
     "$\\frac{3}{5}$",
-    "$\\frac{2}{3}$"
+    "$\\frac{2}{5}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta: surge de suponer que, al haber $4$ sabores distintos, todos tienen la misma probabilidad ($\\frac{1}{4}$), o bien de calcular la probabilidad de elegir limón ($\\frac{5}{20}$).",
-    "Correcta: los vasos de tamarindo son $20 - (3 + 4 + 5) = 8$, por lo que la probabilidad es $\\frac{8}{20} = \\frac{2}{5}$.",
+    "Incorrecta: proviene de dividir los $8$ vasos de tamarindo entre los $12$ vasos de los demás sabores ($\\frac{8}{12} = \\frac{2}{3}$) en lugar del total de $20$.",
     "Incorrecta: corresponde a la probabilidad de que el vaso elegido no sea de tamarindo ($\\frac{12}{20} = \\frac{3}{5}$).",
-    "Incorrecta: proviene de dividir los $8$ vasos de tamarindo entre los $12$ vasos de los demás sabores ($\\frac{8}{12} = \\frac{2}{3}$) en lugar del total de $20$."
+    "Correcta: los vasos de tamarindo son $20 - (3 + 4 + 5) = 8$, por lo que la probabilidad es $\\frac{8}{20} = \\frac{2}{5}$."
   ],
   "solution": "Primero se calcula cuántos vasos son de tamarindo restando los otros sabores del total:\n\n$$20 - (3 + 4 + 5) = 20 - 12 = 8$$\n\nLuego se calcula la probabilidad clásica y se simplifica la fracción:\n\n$$P(\\text{tamarindo}) = \\frac{8}{20} = \\frac{2}{5}$$",
   "hint": "Determina primero cuántos vasos de tamarindo hay en la barra y después divide esa cantidad entre el total de vasos.",
@@ -35,9 +35,9 @@
     "answer": "Rational(2,5)",
     "options": [
       "Rational(1,4)",
-      "Rational(2,5)",
+      "Rational(2,3)",
       "Rational(3,5)",
-      "Rational(2,3)"
+      "Rational(2,5)"
     ]
   }
 }

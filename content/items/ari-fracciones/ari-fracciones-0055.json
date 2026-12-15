@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0055",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "En una cremería, el kilogramo de queso Oaxaca cuesta $148$ pesos. Si Mariana compra $\\frac{3}{4}$ de kilogramo de este queso y un paquete de crema de $26.50$ pesos, ¿cuántos pesos debe pagar en total?",
   "options": [
-    "$63.50$",
-    "$111.00$",
     "$137.50$",
+    "$111.00$",
+    "$63.50$",
     "$174.50$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecto: se calculó solo $\\frac{1}{4}$ de kilogramo de queso ($37$ pesos) en vez de $\\frac{3}{4}$, obteniendo $37 + 26.50 = 63.50$.",
-    "Incorrecto: corresponde únicamente al precio de los $\\frac{3}{4}$ de kilogramo de queso ($111$ pesos), omitiendo sumar la crema.",
     "Correcto: $\\frac{3}{4}$ de $148$ pesos son $111$ pesos, y al sumar los $26.50$ pesos de la crema resulta $111 + 26.50 = 137.50$ pesos.",
+    "Incorrecto: corresponde únicamente al precio de los $\\frac{3}{4}$ de kilogramo de queso ($111$ pesos), omitiendo sumar la crema.",
+    "Incorrecto: se calculó solo $\\frac{1}{4}$ de kilogramo de queso ($37$ pesos) en vez de $\\frac{3}{4}$, obteniendo $37 + 26.50 = 63.50$.",
     "Incorrecto: se sumó el precio de un kilogramo completo de queso más la crema ($148 + 26.50 = 174.50$), sin aplicar la fracción $\\frac{3}{4}$."
   ],
   "solution": "Primero se calcula el costo de $\\frac{3}{4}$ de kilogramo de queso Oaxaca:\n\n$$148 \\div 4 = 37$$\n\n$$37 \\times 3 = 111\\text{ pesos}$$\n\nDespués se suma el costo del paquete de crema:\n\n$$111 + 26.50 = 137.50\\text{ pesos}$$",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(275,2)",
     "options": [
-      "Rational(127,2)",
-      "111",
       "Rational(275,2)",
+      "111",
+      "Rational(127,2)",
       "Rational(349,2)"
     ]
   }

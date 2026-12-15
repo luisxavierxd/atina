@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0097",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$\\frac{2}{3}$",
     "$\\frac{5}{6}$",
-    "$\\frac{11}{12}$",
-    "$\\frac{13}{12}$"
+    "$\\frac{13}{12}$",
+    "$\\frac{11}{12}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Proviene de multiplicar los exponentes en $x^2 \\cdot x^{1/2}$ (obteniendo $x^1$) en lugar de sumarlos, lo que llevaría a $\\sqrt{x\\sqrt[3]{x}} = x^{2/3}$.",
     "Incorrecta. Resulta de omitir el factor más interno $\\sqrt{x}$, simplificando únicamente $\\sqrt{x\\sqrt[3]{x^2}} = x^{5/6}$.",
-    "Correcta. Al convertir cada radical a exponente fraccionario de adentro hacia afuera se obtiene $\\left(x \\cdot (x^{5/2})^{1/3}\\right)^{1/2} = (x^{11/6})^{1/2} = x^{11/12}$.",
-    "Incorrecta. Resulta de no aplicar la raíz cúbica al término $\\sqrt{x}$, sumando $\\frac{1}{2} + \\frac{2}{6} + \\frac{1}{4} = \\frac{13}{12}$ en lugar de $\\frac{1}{2} + \\frac{1}{3} + \\frac{1}{12}$."
+    "Incorrecta. Resulta de no aplicar la raíz cúbica al término $\\sqrt{x}$, sumando $\\frac{1}{2} + \\frac{2}{6} + \\frac{1}{4} = \\frac{13}{12}$ en lugar de $\\frac{1}{2} + \\frac{1}{3} + \\frac{1}{12}$.",
+    "Correcta. Al convertir cada radical a exponente fraccionario de adentro hacia afuera se obtiene $\\left(x \\cdot (x^{5/2})^{1/3}\\right)^{1/2} = (x^{11/6})^{1/2} = x^{11/12}$."
   ],
   "solution": "Simplificamos de adentro hacia afuera expresando cada raíz como potencia fraccionaria:\n\n1. Dentro de la raíz cúbica:\n$$x^2 \\sqrt{x} = x^2 \\cdot x^{\\frac{1}{2}} = x^{\\frac{5}{2}}.$$\n\n2. Aplicamos la raíz cúbica:\n$$\\sqrt[3]{x^{\\frac{5}{2}}} = \\left(x^{\\frac{5}{2}}\\right)^{\\frac{1}{3}} = x^{\\frac{5}{6}}.$$\n\n3. Multiplicamos por el $x$ exterior y aplicamos la raíz cuadrada:\n$$\\sqrt{x \\cdot x^{\\frac{5}{6}}} = \\left(x^{1 + \\frac{5}{6}}\\right)^{\\frac{1}{2}} = \\left(x^{\\frac{11}{6}}\\right)^{\\frac{1}{2}} = x^{\\frac{11}{12}}.$$\n\nPor lo tanto, $k = \\frac{11}{12}$.",
   "hint": "Reescribe los radicales como exponentes fraccionarios empezando desde la raíz más interna hacia la externa.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(2, 3)",
       "Rational(5, 6)",
-      "Rational(11, 12)",
-      "Rational(13, 12)"
+      "Rational(13, 12)",
+      "Rational(11, 12)"
     ]
   }
 }

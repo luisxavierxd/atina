@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0118",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "Desde un punto $A$ el ángulo de elevación a la punta de una torre es de $30^\\circ$. Al acercarse $40\\text{ m}$ hasta $B$, el ángulo es de $60^\\circ$. ¿Cuál es la altura de la torre?",
   "options": [
-    "$20\\text{ m}$",
     "$20\\sqrt{3}\\text{ m}$",
+    "$20\\text{ m}$",
     "$60\\text{ m}$",
     "$40\\sqrt{3}\\text{ m}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Toma la mitad de la distancia.",
     "Correcta. $h\\cdot\\frac{2}{\\sqrt3}=40$.",
+    "Toma la mitad de la distancia.",
     "Multiplica por $\\sqrt{3}$ dos veces.",
     "Multiplica $40\\tan60^\\circ$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "20*sqrt(3)",
     "options": [
-      "20",
       "20*sqrt(3)",
+      "20",
       "60",
       "40*sqrt(3)"
     ]

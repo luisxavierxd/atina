@@ -1,6 +1,6 @@
 {
   "id": "geo-areas-0025",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$6\\pi$",
     "$12\\pi$",
-    "$36\\pi$",
-    "$144\\pi$"
+    "$144\\pi$",
+    "$36\\pi$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Error: obtiene el radio $r = 6$, pero multiplica $\\pi \\cdot 6$ sin elevar el radio al cuadrado.",
     "Error: calcula el perímetro de la circunferencia ($C = \\pi d = 12\\pi$) en lugar del área.",
-    "Correcta: el radio es $r = \\frac{12}{2} = 6\\text{ m}$, por lo que $A = \\pi r^2 = \\pi(6^2) = 36\\pi\\text{ m}^2$.",
-    "Error: sustituye directamente el diámetro en la fórmula del área ($\\pi \\cdot 12^2 = 144\\pi$)."
+    "Error: sustituye directamente el diámetro en la fórmula del área ($\\pi \\cdot 12^2 = 144\\pi$).",
+    "Correcta: el radio es $r = \\frac{12}{2} = 6\\text{ m}$, por lo que $A = \\pi r^2 = \\pi(6^2) = 36\\pi\\text{ m}^2$."
   ],
   "solution": "Primero se determina el radio a partir del diámetro:\n\n$$r = \\frac{d}{2} = \\frac{12}{2} = 6\\text{ m}$$\n\nLuego se aplica la fórmula del área del círculo:\n\n$$A = \\pi r^2 = \\pi(6^2) = 36\\pi$$\n\nEl área de la base es $36\\pi\\text{ m}^2$.",
   "hint": "La fórmula del área del círculo utiliza el radio, que es la mitad del diámetro.",
@@ -36,8 +36,8 @@
     "options": [
       "6*pi",
       "12*pi",
-      "36*pi",
-      "144*pi"
+      "144*pi",
+      "36*pi"
     ]
   }
 }

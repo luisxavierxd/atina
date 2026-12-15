@@ -1,6 +1,6 @@
 {
   "id": "alg-lineales-0131",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$\\frac{5}{2}$",
     "$\\frac{35}{6}$",
-    "$10$",
-    "$\\frac{70}{3}$"
+    "$\\frac{70}{3}$",
+    "$10$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Dividió la diferencia entre la suma de los ahorros semanales.",
     "Sumó los ahorros iniciales y dividió entre la suma de los semanales.",
-    "Correcta: $400 + 150w = 1000 + 90w$.",
-    "Sumó los ahorros iniciales y dividió entre la diferencia."
+    "Sumó los ahorros iniciales y dividió entre la diferencia.",
+    "Correcta: $400 + 150w = 1000 + 90w$."
   ],
   "solution": "$400 + 150w = 1000 + 90w \\Rightarrow 60w = 600 \\Rightarrow w = 10$.",
   "hint": "Iguala lo que tiene cada uno después de $w$ semanas.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(5,2)",
       "Rational(35,6)",
-      "10",
-      "Rational(70,3)"
+      "Rational(70,3)",
+      "10"
     ]
   }
 }

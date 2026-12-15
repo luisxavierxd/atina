@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0068",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "En la recta numérica, el punto $M$ se encuentra exactamente a la mitad entre los números $A$ y $B$. Si $A = 0.45$ y $M = \\frac{5}{6}$, ¿cuál es el valor de $B$ expresado como fracción irreducible?",
   "options": [
-    "$\\frac{23}{60}$",
-    "$\\frac{77}{120}$",
     "$\\frac{73}{60}$",
+    "$\\frac{77}{120}$",
+    "$\\frac{23}{60}$",
     "$\\frac{77}{60}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: corresponde únicamente a la distancia entre $A$ y $M$ ($\\frac{5}{6} - \\frac{9}{20} = \\frac{23}{60}$), omitiendo sumarla a $M$ para llegar a $B$.",
-    "Incorrecta: se obtiene al calcular el punto medio entre $A$ y $M$ ($\\frac{\\frac{9}{20} + \\frac{5}{6}}{2} = \\frac{77}{120}$) en lugar de usar $M$ como el punto medio entre $A$ y $B$.",
     "Correcta: como $A = \\frac{9}{20}$ y $\\frac{A + B}{2} = M$, se despeja $B = 2M - A = \\frac{5}{3} - \\frac{9}{20} = \\frac{100 - 27}{60} = \\frac{73}{60}$.",
+    "Incorrecta: se obtiene al calcular el punto medio entre $A$ y $M$ ($\\frac{\\frac{9}{20} + \\frac{5}{6}}{2} = \\frac{77}{120}$) en lugar de usar $M$ como el punto medio entre $A$ y $B$.",
+    "Incorrecta: corresponde únicamente a la distancia entre $A$ y $M$ ($\\frac{5}{6} - \\frac{9}{20} = \\frac{23}{60}$), omitiendo sumarla a $M$ para llegar a $B$.",
     "Incorrecta: surge de sumar directamente $A + M = \\frac{9}{20} + \\frac{5}{6} = \\frac{77}{60}$ en vez de calcular $2M - A$."
   ],
   "solution": "1. Expresamos $A$ como fracción irreducible:\n\n$$A = 0.45 = \\frac{45}{100} = \\frac{9}{20}$$\n\n2. Dado que $M$ es el punto medio entre $A$ y $B$, se cumple:\n\n$$\\frac{A + B}{2} = M \\implies B = 2M - A$$\n\n3. Sustituimos los valores y usamos el denominador común $60$:\n\n$$B = 2\\left(\\frac{5}{6}\\right) - \\frac{9}{20} = \\frac{5}{3} - \\frac{9}{20} = \\frac{100 - 27}{60} = \\frac{73}{60}$$\n\nComo $73$ es primo y no divide a $60$, la fracción $\\frac{73}{60}$ es irreducible.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(73,60)",
     "options": [
-      "Rational(23,60)",
-      "Rational(77,120)",
       "Rational(73,60)",
+      "Rational(77,120)",
+      "Rational(23,60)",
       "Rational(77,60)"
     ]
   }

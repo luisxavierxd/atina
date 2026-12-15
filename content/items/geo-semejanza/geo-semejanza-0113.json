@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0113",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Una persona de $1.6\\text{ m}$ se coloca a $2\\text{ m}$ de un espejo en el suelo y ve en él la punta de un poste. El espejo está a $15\\text{ m}$ del poste. ¿Qué altura tiene el poste?",
   "options": [
     "$3.2\\text{ m}$",
-    "$12\\text{ m}$",
+    "$24\\text{ m}$",
     "$15\\text{ m}$",
-    "$24\\text{ m}$"
+    "$12\\text{ m}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Multiplica $1.6\\cdot2$.",
-    "Correcta. $\\frac{h}{15}=\\frac{1.6}{2}$.",
+    "Multiplica $1.6\\cdot15$.",
     "Toma la distancia como altura.",
-    "Multiplica $1.6\\cdot15$."
+    "Correcta. $\\frac{h}{15}=\\frac{1.6}{2}$."
   ],
   "solution": "Los triángulos formados con el rayo son semejantes: $\\frac{h}{15}=\\frac{1.6}{2}$, $h=12$ m.",
   "hint": "Ángulos de incidencia iguales dan triángulos semejantes.",
@@ -35,9 +35,9 @@
     "answer": "12",
     "options": [
       "Rational(16,5)",
-      "12",
+      "24",
       "15",
-      "24"
+      "12"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "alg-sistemas-0099",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "La solución $(x, y)$ del siguiente sistema de ecuaciones pertenece a la recta $y = 2 - x$:\n$5x + 2y = 3k - 4$\n$2x + 5y = k + 1$\n¿Cuál es el valor de $k$?",
   "options": [
-    "$\\frac{11}{4}$",
     "$\\frac{17}{4}$",
+    "$\\frac{11}{4}$",
     "$\\frac{19}{4}$",
     "$\\frac{11}{2}$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Este resultado surge de llegar a $4k - 3 = 14$ y restar $3$ en lugar de sumarlo, obteniendo $4k = 11$.",
     "Correcta. Como $y = 2 - x$ equivale a $x + y = 2$, al sumar las dos ecuaciones del sistema se obtiene $7(x + y) = 4k - 3$; sustituyendo $x + y = 2$ resulta $14 = 4k - 3$, de donde $k = \\frac{17}{4}$.",
+    "Incorrecta. Este resultado surge de llegar a $4k - 3 = 14$ y restar $3$ en lugar de sumarlo, obteniendo $4k = 11$.",
     "Incorrecta. Este error proviene de sumar mal las constantes del lado derecho ($-4 + 1 = -5$ en vez de $-3$), llegando a $4k - 5 = 14$.",
     "Incorrecta. Este valor aparece si se interpreta la condición $y = 2 - x$ como $x - y = 2$ y se restan las ecuaciones, obteniendo $3(2) = 2k - 5$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(17,4)",
     "options": [
-      "Rational(11,4)",
       "Rational(17,4)",
+      "Rational(11,4)",
       "Rational(19,4)",
       "Rational(11,2)"
     ]

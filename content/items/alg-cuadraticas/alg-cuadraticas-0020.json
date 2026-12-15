@@ -1,6 +1,6 @@
 {
   "id": "alg-cuadraticas-0020",
-  "version": 2,
+  "version": 3,
   "type": "mc",
   "skills": [
     {
@@ -19,16 +19,16 @@
   "stem": "La ecuación cuadrática $(m - 3)x^2 - 2mx + (m + 5) = 0$, con $m \\neq 3$, tiene exactamente una solución real. ¿Cuál es el valor de esa solución?",
   "options": [
     "$-\\frac{5}{3}$",
-    "$\\frac{5}{3}$",
+    "$\\frac{15}{2}$",
     "$\\frac{10}{3}$",
-    "$\\frac{15}{2}$"
+    "$\\frac{5}{3}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Surge de un error de signo al calcular la raíz única como $\\frac{b}{2a}$ en lugar de $\\frac{-b}{2a}$.",
-    "Correcto. Al igualar el discriminante a cero se obtiene $m = \\frac{15}{2}$ (con $m \\neq 3$), lo que lleva a la ecuación $9x^2 - 30x + 25 = 0$, cuya única solución es $x = \\frac{5}{3}$.",
+    "Corresponde al valor del parámetro $m$ que anula el discriminante, pero el problema pide la solución $x$ de la ecuación.",
     "Surge de olvidar el factor $2$ en el denominador de $x = \\frac{-b}{2a}$ y calcular $\\frac{-b}{a} = \\frac{10}{3}$.",
-    "Corresponde al valor del parámetro $m$ que anula el discriminante, pero el problema pide la solución $x$ de la ecuación."
+    "Correcto. Al igualar el discriminante a cero se obtiene $m = \\frac{15}{2}$ (con $m \\neq 3$), lo que lleva a la ecuación $9x^2 - 30x + 25 = 0$, cuya única solución es $x = \\frac{5}{3}$."
   ],
   "solution": "1. Para que la ecuación sea cuadrática debe cumplirse $m - 3 \\neq 0$, es decir, $m \\neq 3$.\n2. Para que tenga exactamente una solución real, su discriminante debe ser cero, con $a = m - 3$, $b = -2m$ y $c = m + 5$:\n$$\\Delta = (-2m)^2 - 4(m - 3)(m + 5) = 0$$\n$$4m^2 - 4(m^2 + 2m - 15) = 0$$\n$$4m^2 - 4m^2 - 8m + 60 = 0$$\n$$-8m + 60 = 0 \\implies m = \\frac{60}{8} = \\frac{15}{2}$$\n3. Como $\\frac{15}{2} \\neq 3$, el valor es válido. Cuando $\\Delta = 0$, la solución única es $x = \\frac{-b}{2a}$:\n$$x = \\frac{-(-2m)}{2(m - 3)} = \\frac{m}{m - 3} = \\frac{\\frac{15}{2}}{\\frac{15}{2} - 3} = \\frac{\\frac{15}{2}}{\\frac{9}{2}} = \\frac{15}{9} = \\frac{5}{3}$$",
   "hint": "Primero determina el valor de $m$ haciendo que el discriminante sea cero (verificando que $m \\neq 3$) y después encuentra la solución única $x = \\frac{-b}{2a}$.",
@@ -36,9 +36,9 @@
     "answer": "Rational(5,3)",
     "options": [
       "Rational(-5,3)",
-      "Rational(5,3)",
+      "Rational(15,2)",
       "Rational(10,3)",
-      "Rational(15,2)"
+      "Rational(5,3)"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "alg-lineales-0132",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "¿Cuál es el valor de $x$ en la ecuación $0.5x + 1.5 = 0.2x + 3$?",
   "options": [
-    "$\\frac{15}{7}$",
     "$5$",
+    "$\\frac{15}{7}$",
     "$\\frac{45}{7}$",
     "$15$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Sumó los coeficientes de $x$: $0.7x = 1.5$.",
     "Correcta: $0.3x = 1.5$.",
+    "Sumó los coeficientes de $x$: $0.7x = 1.5$.",
     "Sumó los coeficientes de $x$ y también mal los números: $0.7x = 4.5$.",
     "Obtuvo $0.3x = 4.5$ al sumar $3 + 1.5$."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "5",
     "options": [
-      "Rational(15,7)",
       "5",
+      "Rational(15,7)",
       "Rational(45,7)",
       "15"
     ]

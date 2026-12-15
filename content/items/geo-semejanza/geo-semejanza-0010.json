@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0010",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Desde un punto $A$ en un malecón horizontal, el ángulo de elevación hacia la cima de un faro vertical es de $30^\\circ$. Al avanzar $12\\text{ m}$ en línea recta hacia la base del faro hasta un punto $B$, el ángulo de elevación aumenta a $45^\\circ$. ¿Cuál es la altura del faro?",
   "options": [
     "$(6\\sqrt{3} - 6)\\text{ m}$",
-    "$(6\\sqrt{3} + 6)\\text{ m}$",
+    "$(12\\sqrt{3} + 12)\\text{ m}$",
     "$12\\sqrt{3}\\text{ m}$",
-    "$(12\\sqrt{3} + 12)\\text{ m}$"
+    "$(6\\sqrt{3} + 6)\\text{ m}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta: se produce por un error de signo al racionalizar $\\frac{12}{\\sqrt{3} - 1}$, escribiendo $\\sqrt{3} - 1$ en lugar del conjugado $\\sqrt{3} + 1$ en el numerador.",
-    "Correcta: del triángulo de $45^\\circ$ se tiene $x = h$, y del triángulo de $30^\\circ$ resulta $\\frac{h}{h + 12} = \\frac{1}{\\sqrt{3}}$, cuya solución racionalizada es $h = \\frac{12}{\\sqrt{3} - 1} = 6\\sqrt{3} + 6\\text{ m}$.",
+    "Incorrecta: proviene de multiplicar el numerador por el conjugado $(\\sqrt{3} + 1)$ al racionalizar $\\frac{12}{\\sqrt{3} - 1}$, olvidando dividir entre el denominador resultante $(\\sqrt{3})^2 - 1^2 = 2$.",
     "Incorrecta: resulta de usar la distancia recorrida de $12\\text{ m}$ como si fuera el cateto opuesto de un triángulo rectángulo con ángulo de $30^\\circ$ y multiplicar por $\\sqrt{3}$.",
-    "Incorrecta: proviene de multiplicar el numerador por el conjugado $(\\sqrt{3} + 1)$ al racionalizar $\\frac{12}{\\sqrt{3} - 1}$, olvidando dividir entre el denominador resultante $(\\sqrt{3})^2 - 1^2 = 2$."
+    "Correcta: del triángulo de $45^\\circ$ se tiene $x = h$, y del triángulo de $30^\\circ$ resulta $\\frac{h}{h + 12} = \\frac{1}{\\sqrt{3}}$, cuya solución racionalizada es $h = \\frac{12}{\\sqrt{3} - 1} = 6\\sqrt{3} + 6\\text{ m}$."
   ],
   "solution": "Sea $h$ la altura del faro y $x$ la distancia horizontal desde el punto $B$ hasta la base del faro.\n\nEn el triángulo rectángulo formado desde el punto $B$:\n\n$$\\tan 45^\\circ = \\frac{h}{x} \\implies 1 = \\frac{h}{x} \\implies x = h$$\n\nEn el triángulo rectángulo formado desde el punto $A$, la distancia horizontal total es $x + 12 = h + 12$:\n\n$$\\tan 30^\\circ = \\frac{h}{h + 12} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{h + 12}$$\n\nMultiplicamos en cruz y despejamos $h$:\n\n$$h + 12 = h\\sqrt{3} \\implies h\\sqrt{3} - h = 12 \\implies h(\\sqrt{3} - 1) = 12 \\implies h = \\frac{12}{\\sqrt{3} - 1}$$\n\nRacionalizamos el denominador multiplicando por el conjugado $(\\sqrt{3} + 1)$:\n\n$$h = \\frac{12(\\sqrt{3} + 1)}{(\\sqrt{3} - 1)(\\sqrt{3} + 1)} = \\frac{12(\\sqrt{3} + 1)}{3 - 1} = \\frac{12(\\sqrt{3} + 1)}{2} = (6\\sqrt{3} + 6)\\text{ m}$$",
   "hint": "Llama $h$ a la altura del faro y $x$ a la distancia de $B$ a la base; usa primero $\\tan 45^\\circ$ para expresar $x$ en términos de $h$ y luego aplica $\\tan 30^\\circ$ en el triángulo mayor.",
@@ -35,9 +35,9 @@
     "answer": "6*sqrt(3)+6",
     "options": [
       "6*sqrt(3)-6",
-      "6*sqrt(3)+6",
+      "12*sqrt(3)+12",
       "12*sqrt(3)",
-      "12*sqrt(3)+12"
+      "6*sqrt(3)+6"
     ]
   }
 }

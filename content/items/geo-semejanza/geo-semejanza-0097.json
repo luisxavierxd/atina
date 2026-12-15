@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0097",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En un triángulo rectángulo $\\triangle MNP$, con ángulo recto en $N$, el ángulo en $M$ mide $60^\\circ$ y el lado $NP$ mide $9\\text{ cm}$. ¿Cuál es la longitud de la hipotenusa $MP$?",
   "options": [
     "$3\\sqrt{3}\\text{ cm}$",
-    "$6\\sqrt{3}\\text{ cm}$",
+    "$18\\text{ cm}$",
     "$9\\sqrt{3}\\text{ cm}$",
-    "$18\\text{ cm}$"
+    "$6\\sqrt{3}\\text{ cm}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Este valor corresponde al cateto adyacente $MN = \\frac{9}{\\tan 60^\\circ} = 3\\sqrt{3}\\text{ cm}$, no a la hipotenusa.",
-    "Correcta. Como $NP$ es opuesto al ángulo de $60^\\circ$, $\\sin 60^\\circ = \\frac{9}{MP}$, de donde $MP = \\frac{18}{\\sqrt{3}} = 6\\sqrt{3}\\text{ cm}$.",
+    "Incorrecta. Se utilizó $\\sin 30^\\circ = \\frac{1}{2}$ en lugar de $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, obteniendo $MP = \\frac{9}{1/2} = 18\\text{ cm}$.",
     "Incorrecta. Se multiplicó $9$ por $\\sqrt{3}$ en lugar de dividir entre $\\frac{\\sqrt{3}}{2}$.",
-    "Incorrecta. Se utilizó $\\sin 30^\\circ = \\frac{1}{2}$ en lugar de $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$, obteniendo $MP = \\frac{9}{1/2} = 18\\text{ cm}$."
+    "Correcta. Como $NP$ es opuesto al ángulo de $60^\\circ$, $\\sin 60^\\circ = \\frac{9}{MP}$, de donde $MP = \\frac{18}{\\sqrt{3}} = 6\\sqrt{3}\\text{ cm}$."
   ],
   "solution": "Como el ángulo recto está en $N$, el lado $MP$ es la hipotenusa y el lado $NP = 9\\text{ cm}$ es el cateto opuesto al ángulo $M = 60^\\circ$.\n\nAplicamos la razón seno:\n$$\\sin 60^\\circ = \\frac{NP}{MP} \\implies \\frac{\\sqrt{3}}{2} = \\frac{9}{MP}$$\n\nDespejamos $MP$ y racionalizamos el denominador:\n$$MP = \\frac{18}{\\sqrt{3}} = \\frac{18\\sqrt{3}}{3} = 6\\sqrt{3}\\text{ cm}$$",
   "hint": "El lado $NP$ es el cateto opuesto al ángulo de $60^\\circ$; plantea $\\sin 60^\\circ = \\frac{NP}{MP}$ y simplifica la raíz del denominador.",
@@ -35,9 +35,9 @@
     "answer": "6*sqrt(3)",
     "options": [
       "3*sqrt(3)",
-      "6*sqrt(3)",
+      "18",
       "9*sqrt(3)",
-      "18"
+      "6*sqrt(3)"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0125",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$5 \\times 10^{-11}$",
     "$5 \\times 10^{-3}$",
-    "$5 \\times 10^{3}$",
-    "$5 \\times 10^{11}$"
+    "$5 \\times 10^{11}$",
+    "$5 \\times 10^{3}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta: suma los exponentes en lugar de restarlos.",
     "Incorrecta: resta los exponentes al revés: $-7-(-4)$.",
-    "Correcta: $\\frac{6}{1.2}=5$ y $10^{-4-(-7)}=10^3$.",
-    "Incorrecta: calcula $4+7=11$ con signo positivo."
+    "Incorrecta: calcula $4+7=11$ con signo positivo.",
+    "Correcta: $\\frac{6}{1.2}=5$ y $10^{-4-(-7)}=10^3$."
   ],
   "solution": "1. Número de virus: $\\frac{6\\times10^{-4}}{1.2\\times10^{-7}}$.\n2. $6\\div1.2=5$ y $10^{-4}\\div10^{-7}=10^{3}$.\n3. Resultado: $5\\times10^3=5000$ virus.",
   "hint": "Divide coeficientes y resta exponentes de 10.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(5,10^11)",
       "Rational(5,1000)",
-      "5000",
-      "5*10^11"
+      "5*10^11",
+      "5000"
     ]
   }
 }

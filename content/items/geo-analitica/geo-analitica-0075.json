@@ -1,6 +1,6 @@
 {
   "id": "geo-analitica-0075",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "En el plano cartesiano de un jardín botánico en Oaxaca, donde cada unidad representa $1\\text{ m}$, la taquilla se ubica en el punto $T(-2, 5)$ y un mirador en $M(3, -7)$. ¿Cuál es la distancia en metros, en línea recta, entre la taquilla y el mirador?",
   "options": [
-    "$\\sqrt{17}$",
-    "$7$",
     "$13$",
+    "$7$",
+    "$\\sqrt{17}$",
     "$17$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecto: proviene de sumar los desplazamientos dentro de la raíz sin elevarlos al cuadrado, $\\sqrt{5 + 12} = \\sqrt{17}$.",
-    "Incorrecto: resulta de restar los desplazamientos horizontales y verticales, $|12 - 5| = 7$.",
     "Correcto: los desplazamientos son $3 - (-2) = 5$ y $-7 - 5 = -12$, por lo que $d = \\sqrt{5^2 + (-12)^2} = \\sqrt{169} = 13$.",
+    "Incorrecto: resulta de restar los desplazamientos horizontales y verticales, $|12 - 5| = 7$.",
+    "Incorrecto: proviene de sumar los desplazamientos dentro de la raíz sin elevarlos al cuadrado, $\\sqrt{5 + 12} = \\sqrt{17}$.",
     "Incorrecto: corresponde a sumar los valores absolutos de los desplazamientos, $5 + 12 = 17$, en vez de usar el teorema de Pitágoras."
   ],
   "solution": "Aplicamos la fórmula de la distancia entre dos puntos $T(x_1, y_1)$ y $M(x_2, y_2)$:\n$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\n\nSustituyendo $T(-2, 5)$ y $M(3, -7)$:\n$$d = \\sqrt{(3 - (-2))^2 + (-7 - 5)^2}$$\n$$d = \\sqrt{5^2 + (-12)^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$$\n\nLa distancia en línea recta es de $13\\text{ m}$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "13",
     "options": [
-      "sqrt(17)",
-      "7",
       "13",
+      "7",
+      "sqrt(17)",
       "17"
     ]
   }

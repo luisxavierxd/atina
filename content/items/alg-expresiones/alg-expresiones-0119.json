@@ -1,6 +1,6 @@
 {
   "id": "alg-expresiones-0119",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "¿Cuál es el resultado de simplificar $3(2x - 1) - 2(x - 4)$?",
   "options": [
-    "$4x - 7$",
-    "$4x - 11$",
     "$4x + 5$",
+    "$4x - 11$",
+    "$4x - 7$",
     "$8x + 5$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Al distribuir $-2$ no multiplicó el $-4$ y dejó $-4$.",
-    "Calculó $-2 \\cdot (-4) = -8$; el signo correcto es $+8$.",
     "Correcta: $6x - 3 - 2x + 8 = 4x + 5$.",
+    "Calculó $-2 \\cdot (-4) = -8$; el signo correcto es $+8$.",
+    "Al distribuir $-2$ no multiplicó el $-4$ y dejó $-4$.",
     "No cambió el signo de $-2x$ al distribuir."
   ],
   "solution": "$3(2x-1) - 2(x-4) = 6x - 3 - 2x + 8 = 4x + 5$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "4*x+5",
     "options": [
-      "4*x-7",
-      "4*x-11",
       "4*x+5",
+      "4*x-11",
+      "4*x-7",
       "8*x+5"
     ]
   }

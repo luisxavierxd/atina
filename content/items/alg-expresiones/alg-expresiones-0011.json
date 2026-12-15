@@ -1,6 +1,6 @@
 {
   "id": "alg-expresiones-0011",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "¿Cuál es el resultado de simplificar la expresión $5x + 3 - 2x + 4$?",
   "options": [
     "$3x - 1$",
-    "$3x + 7$",
+    "$10x$",
     "$7x + 7$",
-    "$10x$"
+    "$3x + 7$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Se restaron las constantes ($3 - 4 = -1$) en lugar de sumarlas.",
-    "Correcta. Al agrupar términos semejantes se obtiene $(5x - 2x) + (3 + 4) = 3x + 7$.",
+    "Incorrecta. Se combinaron coeficientes y términos independientes como si todos fueran términos semejantes ($5 + 3 - 2 + 4 = 10$).",
     "Incorrecta. Se sumaron los coeficientes de $x$ ($5 + 2 = 7$) en lugar de restar $2x$.",
-    "Incorrecta. Se combinaron coeficientes y términos independientes como si todos fueran términos semejantes ($5 + 3 - 2 + 4 = 10$)."
+    "Correcta. Al agrupar términos semejantes se obtiene $(5x - 2x) + (3 + 4) = 3x + 7$."
   ],
   "solution": "Agrupamos los términos semejantes (los que tienen $x$ por un lado y las constantes por otro):\n\n$$5x + 3 - 2x + 4 = (5x - 2x) + (3 + 4) = 3x + 7$$",
   "hint": "Suma o resta únicamente los términos que tengan la misma variable con el mismo exponente, y haz lo mismo aparte con los números solos.",
@@ -35,9 +35,9 @@
     "answer": "3*x + 7",
     "options": [
       "3*x - 1",
-      "3*x + 7",
+      "10*x",
       "7*x + 7",
-      "10*x"
+      "3*x + 7"
     ]
   },
   "flags": [

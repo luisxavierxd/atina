@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0121",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "En un mapa de carreteras de Puebla con escala $1:50\\,000$, la distancia entre dos pueblos mide $3\\text{ cm}$. ¿Cuál es la distancia real, en km?",
   "options": [
-    "$0.15$",
     "$1.5$",
+    "$0.15$",
     "$15$",
     "$150$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Se equivoca por un factor $10$ al convertir.",
     "Correcta. $3\\cdot50\\,000=150\\,000\\text{ cm}=1.5\\text{ km}$.",
+    "Incorrecta. Se equivoca por un factor $10$ al convertir.",
     "Incorrecta. Se equivoca por un factor $10$ al convertir.",
     "Incorrecta. Da el resultado en metros o en centímetros recortados, no en km."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(3,2)",
     "options": [
-      "Rational(3,20)",
       "Rational(3,2)",
+      "Rational(3,20)",
       "15",
       "150"
     ]

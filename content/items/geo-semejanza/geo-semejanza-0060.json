@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0060",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Una tarjeta rectangular mide $12\\text{ cm}$ de largo y $9\\text{ cm}$ de ancho. Se dobla en línea recta de manera que dos de sus vértices opuestos coincidan exactamente. ¿Cuál es la longitud del segmento formado por el doblez dentro de la tarjeta?",
   "options": [
-    "$\\frac{45}{8}\\text{ cm}$",
-    "$9\\text{ cm}$",
     "$\\frac{45}{4}\\text{ cm}$",
+    "$9\\text{ cm}$",
+    "$\\frac{45}{8}\\text{ cm}$",
     "$15\\text{ cm}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecto. Este valor corresponde solo a la mitad del doblez (del centro de la tarjeta a uno de los lados largos), olvidando multiplicar por $2$.",
-    "Incorrecto. Este valor supone erróneamente que el doblez es paralelo al lado menor de la tarjeta, pero para hacer coincidir vértices opuestos el doblez debe quedar inclinado.",
     "Correcto. El doblez es la mediatriz de la diagonal de $15\\text{ cm}$; la mitad del doblez forma un triángulo rectángulo semejante a la mitad de la tarjeta, con cateto $\\frac{15}{2} \\cdot \\frac{9}{12} = \\frac{45}{8}\\text{ cm}$, por lo que el doblez completo mide $2 \\cdot \\frac{45}{8} = \\frac{45}{4}\\text{ cm}$.",
+    "Incorrecto. Este valor supone erróneamente que el doblez es paralelo al lado menor de la tarjeta, pero para hacer coincidir vértices opuestos el doblez debe quedar inclinado.",
+    "Incorrecto. Este valor corresponde solo a la mitad del doblez (del centro de la tarjeta a uno de los lados largos), olvidando multiplicar por $2$.",
     "Incorrecto. Este valor corresponde a la longitud de la diagonal de la tarjeta ($\\sqrt{12^2 + 9^2} = 15\\text{ cm}$), confundiendo la diagonal con el segmento del doblez."
   ],
   "solution": "Sean $P, Q, R, S$ los vértices de la tarjeta con $PQ = 12\\text{ cm}$ y $QR = 9\\text{ cm}$, y supongamos que el vértice $R$ se dobla hasta coincidir con el vértice opuesto $P$.\n\n1. **Longitud de la diagonal $PR$:**\n$$PR = \\sqrt{12^2 + 9^2} = \\sqrt{144 + 81} = \\sqrt{225} = 15\\text{ cm}$$\n\n2. **Posición del doblez:**\nPara que $R$ coincida con $P$, la línea del doblez $EF$ debe ser la mediatriz de la diagonal $PR$. Por tanto, pasa por el punto medio $M$ de $PR$ (que es el centro de la tarjeta) formando un ángulo recto con $PR$, con $PM = \\frac{15}{2}\\text{ cm}$.\n\n3. **Semejanza o trigonometría en $\\triangle PME$:**\nSea $E$ la intersección del doblez con el lado largo $PQ$. El triángulo rectángulo $\\triangle PME$ (recto en $M$) comparte el ángulo $\\theta = \\angle QPR$ con el triángulo rectángulo $\\triangle PQR$ (recto en $Q$), así que $\\triangle PME \\sim \\triangle PQR$. Usando $\\tan\\theta$:\n\n$$\\tan\\theta = \\frac{QR}{PQ} = \\frac{9}{12} = \\frac{3}{4}$$\n\nEn $\\triangle PME$:\n\n$$\\tan\\theta = \\frac{EM}{PM} \\implies \\frac{3}{4} = \\frac{EM}{\\frac{15}{2}} \\implies EM = \\frac{3}{4} \\cdot \\frac{15}{2} = \\frac{45}{8}\\text{ cm}$$\n\n(Podemos comprobar que $E$ cae dentro del segmento $PQ$ porque $PE = \\frac{15/2}{\\cos\\theta} = \\frac{15/2}{12/15} = \\frac{75}{8} = 9.375 < 12$.)\n\n4. **Longitud total del doblez:**\nPor simetría central del rectángulo respecto a $M$, el otro extremo $F$ sobre $RS$ cumple $MF = EM = \\frac{45}{8}\\text{ cm}$. Así:\n\n$$EF = 2 \\cdot \\frac{45}{8} = \\frac{45}{4}\\text{ cm}$$",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(45,4)",
     "options": [
-      "Rational(45,8)",
-      "9",
       "Rational(45,4)",
+      "9",
+      "Rational(45,8)",
       "15"
     ]
   }

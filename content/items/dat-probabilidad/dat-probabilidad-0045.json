@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0045",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En una panadería de Puebla hay una charola con $3$ conchas y $4$ cuernitos. Si se elige una pieza de pan al azar, ¿cuál es la probabilidad de que sea una concha?",
   "options": [
     "$\\frac{1}{7}$",
-    "$\\frac{3}{7}$",
+    "$\\frac{3}{4}$",
     "$\\frac{4}{7}$",
-    "$\\frac{3}{4}$"
+    "$\\frac{3}{7}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Este resultado se obtiene al considerar solo $1$ caso favorable en lugar de las $3$ conchas disponibles en la charola.",
-    "Correcta. Hay $3$ conchas de un total de $3 + 4 = 7$ piezas de pan, por lo que la probabilidad es $\\frac{3}{7}$.",
+    "Resulta de dividir el número de conchas entre el número de cuernitos ($\\frac{3}{4}$) en vez de dividir entre el total de piezas.",
     "Corresponde al evento complementario: la probabilidad de elegir un cuernito ($4$ de $7$ piezas).",
-    "Resulta de dividir el número de conchas entre el número de cuernitos ($\\frac{3}{4}$) en vez de dividir entre el total de piezas."
+    "Correcta. Hay $3$ conchas de un total de $3 + 4 = 7$ piezas de pan, por lo que la probabilidad es $\\frac{3}{7}$."
   ],
   "solution": "Primero determinamos el total de piezas de pan en la charola:\n$$3 + 4 = 7$$\nComo hay $3$ conchas, la probabilidad de elegir una al azar es:\n$$P(\\text{concha}) = \\frac{3}{7}$$",
   "hint": "Divide la cantidad de conchas entre el total de piezas de pan que hay en la charola.",
@@ -35,9 +35,9 @@
     "answer": "Rational(3,7)",
     "options": [
       "Rational(1,7)",
-      "Rational(3,7)",
+      "Rational(3,4)",
       "Rational(4,7)",
-      "Rational(3,4)"
+      "Rational(3,7)"
     ]
   }
 }

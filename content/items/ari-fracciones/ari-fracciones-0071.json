@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0071",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "En una reunión familiar, una pizza se partió en $8$ rebanadas iguales. Si primero se comieron $3$ rebanadas y después otras $2$ rebanadas, ¿qué fracción de la pizza se comieron en total?",
   "options": [
-    "$\\frac{5}{16}$",
-    "$\\frac{3}{8}$",
     "$\\frac{5}{8}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{5}{16}$",
     "$\\frac{3}{4}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: se obtiene al sumar tanto los numeradores como los denominadores ($\\frac{3+2}{8+8}=\\frac{5}{16}$), pero en fracciones con igual denominador este se conserva.",
-    "Incorrecta: corresponde a la fracción de pizza que sobró ($1-\\frac{5}{8}=\\frac{3}{8}$), no a la que se comió.",
     "Correcta: como las rebanadas son del mismo tamaño, se suman las fracciones con denominador común: $\\frac{3}{8}+\\frac{2}{8}=\\frac{5}{8}$.",
+    "Incorrecta: corresponde a la fracción de pizza que sobró ($1-\\frac{5}{8}=\\frac{3}{8}$), no a la que se comió.",
+    "Incorrecta: se obtiene al sumar tanto los numeradores como los denominadores ($\\frac{3+2}{8+8}=\\frac{5}{16}$), pero en fracciones con igual denominador este se conserva.",
     "Incorrecta: resulta de multiplicar los numeradores en lugar de sumarlos ($\\frac{3\\times 2}{8}=\\frac{6}{8}=\\frac{3}{4}$)."
   ],
   "solution": "Cada rebanada representa $\\frac{1}{8}$ de la pizza.\n\n1. Primero se comieron $\\frac{3}{8}$ y luego $\\frac{2}{8}$.\n2. Al sumar fracciones con el mismo denominador, se suman los numeradores y se conserva el denominador:\n$$\\frac{3}{8} + \\frac{2}{8} = \\frac{3 + 2}{8} = \\frac{5}{8}$$\n\nEn total se comieron $\\frac{5}{8}$ de la pizza.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(5,8)",
     "options": [
-      "Rational(5,16)",
-      "Rational(3,8)",
       "Rational(5,8)",
+      "Rational(3,8)",
+      "Rational(5,16)",
       "Rational(3,4)"
     ]
   }

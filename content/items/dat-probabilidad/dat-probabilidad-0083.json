@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0083",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$\\frac{19}{36}$",
     "$\\frac{2}{3}$",
-    "$\\frac{31}{36}$",
-    "$\\frac{35}{36}$"
+    "$\\frac{35}{36}$",
+    "$\\frac{31}{36}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Confusión de evento: calcula la probabilidad de que funcione exactamente una de las dos rutas ($\\frac{3}{4}\\cdot\\frac{5}{9} + \\frac{1}{4}\\cdot\\frac{4}{9} = \\frac{19}{36}$), excluyendo el caso en que ambas rutas funcionan.",
     "Complemento incorrecto: resta de $1$ la probabilidad de que funcionen ambas rutas ($1 - \\frac{3}{4}\\cdot\\frac{4}{9} = \\frac{2}{3}$) en lugar del complemento de que fallen ambas.",
-    "Correcta: la segunda ruta funciona con probabilidad $\\frac{2}{3}\\cdot\\frac{2}{3} = \\frac{4}{9}$, así que falla con probabilidad $\\frac{5}{9}$; la primera falla con probabilidad $\\frac{1}{4}$. Luego, la señal llega con probabilidad $1 - \\frac{1}{4}\\cdot\\frac{5}{9} = \\frac{31}{36}$.",
-    "Error en el complemento de serie: supone que la segunda ruta solo falla si fallan sus dos repetidores ($\\frac{1}{3}\\cdot\\frac{1}{3} = \\frac{1}{9}$), obteniendo $1 - \\frac{1}{4}\\cdot\\frac{1}{9} = \\frac{35}{36}$."
+    "Error en el complemento de serie: supone que la segunda ruta solo falla si fallan sus dos repetidores ($\\frac{1}{3}\\cdot\\frac{1}{3} = \\frac{1}{9}$), obteniendo $1 - \\frac{1}{4}\\cdot\\frac{1}{9} = \\frac{35}{36}$.",
+    "Correcta: la segunda ruta funciona con probabilidad $\\frac{2}{3}\\cdot\\frac{2}{3} = \\frac{4}{9}$, así que falla con probabilidad $\\frac{5}{9}$; la primera falla con probabilidad $\\frac{1}{4}$. Luego, la señal llega con probabilidad $1 - \\frac{1}{4}\\cdot\\frac{5}{9} = \\frac{31}{36}$."
   ],
   "solution": "1. Probabilidad de que funcione la ruta $1$: $P(R_1) = \\frac{3}{4}$, por lo que falla con probabilidad:\n$$P(R_1^c) = 1 - \\frac{3}{4} = \\frac{1}{4}$$\n2. Como los dos repetidores de la ruta $2$ están en serie y son independientes, la ruta $2$ funciona con probabilidad:\n$$P(R_2) = \\frac{2}{3} \\cdot \\frac{2}{3} = \\frac{4}{9}$$\nPor tanto, la ruta $2$ falla con probabilidad:\n$$P(R_2^c) = 1 - \\frac{4}{9} = \\frac{5}{9}$$\n3. La señal no llega únicamente si fallan ambas rutas:\n$$P(R_1^c \\cap R_2^c) = \\frac{1}{4} \\cdot \\frac{5}{9} = \\frac{5}{36}$$\n4. Por complemento, la probabilidad de que la señal llegue es:\n$$P = 1 - \\frac{5}{36} = \\frac{31}{36}$$",
   "hint": "Calcula primero la probabilidad de que funcione la ruta en serie, luego halla la probabilidad de que falle cada ruta por separado y aplica el complemento.",
@@ -36,8 +36,8 @@
     "options": [
       "Rational(19,36)",
       "Rational(2,3)",
-      "Rational(31,36)",
-      "Rational(35,36)"
+      "Rational(35,36)",
+      "Rational(31,36)"
     ]
   }
 }

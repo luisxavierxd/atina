@@ -1,6 +1,6 @@
 {
   "id": "geo-triangulos-0078",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$4\\sqrt{3}\\text{ m}$",
     "$8\\text{ m}$",
-    "$4\\sqrt{5}\\text{ m}$",
-    "$12\\text{ m}$"
+    "$12\\text{ m}$",
+    "$4\\sqrt{5}\\text{ m}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecto. Surge de usar la razón del triángulo $45^\\circ$-$45^\\circ$-$90^\\circ$ para obtener $BD = 4\\sqrt{2}\\text{ m}$ y luego calcular $\\sqrt{(4\\sqrt{2})^2 + 4^2} = \\sqrt{48} = 4\\sqrt{3}\\text{ m}$.",
     "Incorrecto. Proviene de confundir la hipotenusa $BD$ con el cateto opuesto a $60^\\circ$ ($4\\sqrt{3}\\text{ m}$) y calcular $\\sqrt{(4\\sqrt{3})^2 + 4^2} = 8\\text{ m}$, o bien de detenerse al hallar $BD = 8\\text{ m}$.",
-    "Correcto. En $\\triangle ABD$, $AB = 4\\text{ m}$ es opuesto a $30^\\circ$, así que $BD = 8\\text{ m}$; luego, en $\\triangle BCD$, $CD = \\sqrt{8^2 + 4^2} = \\sqrt{80} = 4\\sqrt{5}\\text{ m}$.",
-    "Incorrecto. Resulta de sumar directamente los catetos $BD + BC = 8 + 4 = 12\\text{ m}$ en vez de aplicar el teorema de Pitágoras."
+    "Incorrecto. Resulta de sumar directamente los catetos $BD + BC = 8 + 4 = 12\\text{ m}$ en vez de aplicar el teorema de Pitágoras.",
+    "Correcto. En $\\triangle ABD$, $AB = 4\\text{ m}$ es opuesto a $30^\\circ$, así que $BD = 8\\text{ m}$; luego, en $\\triangle BCD$, $CD = \\sqrt{8^2 + 4^2} = \\sqrt{80} = 4\\sqrt{5}\\text{ m}$."
   ],
   "solution": "1. En el triángulo rectángulo $ABD$, como $\\angle A = 90^\\circ$ y $\\angle ABD = 60^\\circ$, se cumple que $\\angle ADB = 30^\\circ$.\nEl lado $AB = 4\\text{ m}$ es el cateto opuesto al ángulo de $30^\\circ$, por lo que la hipotenusa $BD$ mide el doble:\n$$BD = 2(4\\text{ m}) = 8\\text{ m}$$\n\n2. En el triángulo rectángulo $BCD$ (con ángulo recto en $B$), los catetos son $BD = 8\\text{ m}$ y $BC = 4\\text{ m}$, y $CD$ es la hipotenusa. Aplicamos el teorema de Pitágoras:\n$$CD = \\sqrt{8^2 + 4^2} = \\sqrt{64 + 16} = \\sqrt{80} = \\sqrt{16 \\cdot 5} = 4\\sqrt{5}\\text{ m}$$",
   "hint": "Encuentra primero la longitud de la diagonal $BD$ usando las proporciones del triángulo notable $ABD$, y úsala después como cateto en el triángulo $BCD$.",
@@ -36,8 +36,8 @@
     "options": [
       "4*sqrt(3)",
       "8",
-      "4*sqrt(5)",
-      "12"
+      "12",
+      "4*sqrt(5)"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0105",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -16,16 +16,16 @@
   },
   "stem": "¿Cuál es el valor de $3^{-2} + 3^0$?",
   "options": [
-    "$-8$",
-    "$\\frac{1}{9}$",
     "$\\frac{10}{9}$",
+    "$\\frac{1}{9}$",
+    "$-8$",
     "$\\frac{28}{9}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Se interpreta $3^{-2}$ como $-3^2 = -9$ y al sumar $1$ resulta $-9 + 1 = -8$.",
-    "Incorrecta. Se asume que $3^0 = 0$, obteniendo $\\frac{1}{9} + 0 = \\frac{1}{9}$.",
     "Correcta. Como $3^{-2} = \\frac{1}{3^2} = \\frac{1}{9}$ y $3^0 = 1$, la suma es $\\frac{1}{9} + 1 = \\frac{10}{9}$.",
+    "Incorrecta. Se asume que $3^0 = 0$, obteniendo $\\frac{1}{9} + 0 = \\frac{1}{9}$.",
+    "Incorrecta. Se interpreta $3^{-2}$ como $-3^2 = -9$ y al sumar $1$ resulta $-9 + 1 = -8$.",
     "Incorrecta. Se asume que $3^0 = 3$, obteniendo $\\frac{1}{9} + 3 = \\frac{28}{9}$."
   ],
   "solution": "Evaluamos cada término usando las leyes de los exponentes:\n- $3^{-2} = \\frac{1}{3^2} = \\frac{1}{9}$\n- $3^0 = 1$\n\nSumamos los resultados:\n$$\\frac{1}{9} + 1 = \\frac{1}{9} + \\frac{9}{9} = \\frac{10}{9}$$",
@@ -33,9 +33,9 @@
   "check": {
     "answer": "Rational(10,9)",
     "options": [
-      "-8",
-      "Rational(1,9)",
       "Rational(10,9)",
+      "Rational(1,9)",
+      "-8",
       "Rational(28,9)"
     ]
   },

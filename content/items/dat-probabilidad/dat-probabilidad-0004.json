@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0004",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En un juego de mesa se lanza una moneda justa y un dado común de $6$ caras. ¿Cuál es la probabilidad de obtener sol en la moneda y un número menor que $5$ en el dado?",
   "options": [
     "$\\frac{1}{6}$",
-    "$\\frac{1}{3}$",
+    "$\\frac{2}{3}$",
     "$\\frac{5}{12}$",
-    "$\\frac{2}{3}$"
+    "$\\frac{1}{3}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Error común: confundir 'menor que $5$' con 'mayor que $4$' y calcular $\\frac{1}{2} \\cdot \\frac{2}{6} = \\frac{1}{6}$.",
-    "Correcta: los eventos son independientes; $P(\\text{sol}) = \\frac{1}{2}$ y $P(\\text{menor que } 5) = \\frac{4}{6} = \\frac{2}{3}$, así que la probabilidad conjunta es $\\frac{1}{2} \\cdot \\frac{2}{3} = \\frac{1}{3}$.",
+    "Error común: reportar únicamente la probabilidad del dado ($\\frac{4}{6} = \\frac{2}{3}$) sin multiplicarla por la probabilidad de la moneda.",
     "Error común: incluir el $5$ como 'menor que $5$' y calcular $\\frac{1}{2} \\cdot \\frac{5}{6} = \\frac{5}{12}$.",
-    "Error común: reportar únicamente la probabilidad del dado ($\\frac{4}{6} = \\frac{2}{3}$) sin multiplicarla por la probabilidad de la moneda."
+    "Correcta: los eventos son independientes; $P(\\text{sol}) = \\frac{1}{2}$ y $P(\\text{menor que } 5) = \\frac{4}{6} = \\frac{2}{3}$, así que la probabilidad conjunta es $\\frac{1}{2} \\cdot \\frac{2}{3} = \\frac{1}{3}$."
   ],
   "solution": "El lanzamiento de la moneda y el del dado son eventos independientes:\n- Probabilidad de obtener sol: $P(\\text{sol}) = \\frac{1}{2}$.\n- Números menores que $5$ en un dado: $1, 2, 3, 4$, es decir, $4$ de $6$: $P(<5) = \\frac{4}{6} = \\frac{2}{3}$.\n\nMultiplicamos ambas probabilidades:\n$$P(\\text{sol y } <5) = \\frac{1}{2} \\cdot \\frac{2}{3} = \\frac{1}{3}$$",
   "hint": "Calcula por separado la probabilidad de cada evento y multiplícalas porque son independientes.",
@@ -35,9 +35,9 @@
     "answer": "Rational(1,3)",
     "options": [
       "Rational(1,6)",
-      "Rational(1,3)",
+      "Rational(2,3)",
       "Rational(5,12)",
-      "Rational(2,3)"
+      "Rational(1,3)"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "geo-semejanza-0020",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En un triángulo rectángulo $\\triangle ABC$, con ángulo recto en $B$, se cumple que $\\tan A = \\frac{3}{4}$ y la hipotenusa $AC$ mide $25\\text{ cm}$. Dentro del triángulo se inscribe un cuadrado $BDEF$ de modo que $D$ está sobre el lado $AB$, $F$ sobre el lado $BC$ y $E$ sobre la hipotenusa $AC$. ¿Cuál es la longitud del lado del cuadrado?",
   "options": [
     "$\\frac{45}{7}\\text{ cm}$",
-    "$\\frac{60}{7}\\text{ cm}$",
+    "$12\\text{ cm}$",
     "$\\frac{75}{7}\\text{ cm}$",
-    "$12\\text{ cm}$"
+    "$\\frac{60}{7}\\text{ cm}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Resulta de invertir la razón trigonométrica en el triángulo superior $\\triangle EFC$ al plantear $\\frac{s}{15 - s} = \\frac{3}{4}$, lo que lleva a $7s = 45$.",
-    "Correcta: los catetos miden $15\\text{ cm}$ y $20\\text{ cm}$, y por semejanza $\\triangle ADE \\sim \\triangle ABC$ se obtiene $\\frac{s}{20 - s} = \\frac{3}{4}$, de donde $s = \\frac{60}{7}\\text{ cm}$.",
+    "Corresponde a la altura relativa a la hipotenusa ($\\frac{15 \\times 20}{25} = 12\\text{ cm}$), obtenida al dividir el producto de los catetos entre la hipotenusa en vez de entre su suma.",
     "Se obtiene al usar la hipotenusa $25\\text{ cm}$ en lugar del cateto $AB = 20\\text{ cm}$ al plantear $\\frac{s}{25 - s} = \\frac{3}{4}$.",
-    "Corresponde a la altura relativa a la hipotenusa ($\\frac{15 \\times 20}{25} = 12\\text{ cm}$), obtenida al dividir el producto de los catetos entre la hipotenusa en vez de entre su suma."
+    "Correcta: los catetos miden $15\\text{ cm}$ y $20\\text{ cm}$, y por semejanza $\\triangle ADE \\sim \\triangle ABC$ se obtiene $\\frac{s}{20 - s} = \\frac{3}{4}$, de donde $s = \\frac{60}{7}\\text{ cm}$."
   ],
   "solution": "Primero determinamos las longitudes de los catetos $BC$ y $AB$. Como $\\tan A = \\frac{BC}{AB} = \\frac{3}{4}$, podemos escribir $BC = 3k$ y $AB = 4k$ para algún $k > 0$.\n\nPor el teorema de Pitágoras:\n\n$$AC = \\sqrt{(3k)^2 + (4k)^2} = \\sqrt{25k^2} = 5k$$\n\nDado que $AC = 25\\text{ cm}$, tenemos $5k = 25 \\implies k = 5$. Por lo tanto:\n\n$$BC = 15\\text{ cm}, \\qquad AB = 20\\text{ cm}$$\n\nSea $s$ la longitud del lado del cuadrado $BDEF$. Entonces $BD = s$ y $DE = s$, de modo que $AD = AB - s = 20 - s$.\n\nComo $DE \\parallel BC$, el triángulo $\\triangle ADE$ es semejante al triángulo $\\triangle ABC$ (y en particular $\\tan A = \\frac{DE}{AD}$):\n\n$$\\frac{s}{20 - s} = \\frac{3}{4}$$\n\nMultiplicamos en cruz y despejamos $s$:\n\n$$4s = 3(20 - s)$$\n\n$$4s = 60 - 3s \\implies 7s = 60 \\implies s = \\frac{60}{7}\\text{ cm}$$",
   "hint": "Encuentra primero los dos catetos usando $\\tan A = \\frac{3}{4}$ y la hipotenusa de $25\\text{ cm}$; luego aplica semejanza al triángulo pequeño $\\triangle ADE$.",
@@ -35,9 +35,9 @@
     "answer": "Rational(60,7)",
     "options": [
       "Rational(45,7)",
-      "Rational(60,7)",
+      "12",
       "Rational(75,7)",
-      "12"
+      "Rational(60,7)"
     ]
   }
 }

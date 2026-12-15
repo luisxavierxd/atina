@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0028",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Se lanza un dado común repetidamente. ¿Cuál es la probabilidad de que el primer $6$ aparezca exactamente en el tercer lanzamiento?",
   "options": [
     "$\\frac{1}{216}$",
-    "$\\frac{25}{216}$",
+    "$\\frac{91}{216}$",
     "$\\frac{25}{72}$",
-    "$\\frac{91}{216}$"
+    "$\\frac{25}{216}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Error común: calcular la probabilidad de tres $6$ seguidos.",
-    "Correcta: $\\frac56\\cdot\\frac56\\cdot\\frac16=\\frac{25}{216}$.",
+    "Error común: calcular la probabilidad de al menos un $6$ en tres tiros.",
     "Error común: calcular la probabilidad de exactamente un $6$ en tres tiros: $3\\cdot\\frac{25}{216}$.",
-    "Error común: calcular la probabilidad de al menos un $6$ en tres tiros."
+    "Correcta: $\\frac56\\cdot\\frac56\\cdot\\frac16=\\frac{25}{216}$."
   ],
   "solution": "Los dos primeros no son $6$ y el tercero sí:\n$$\\frac56\\cdot\\frac56\\cdot\\frac16=\\frac{25}{216}$$",
   "hint": "El orden es fijo: dos fracasos y luego un éxito.",
@@ -35,9 +35,9 @@
     "answer": "Rational(25,216)",
     "options": [
       "Rational(1,216)",
-      "Rational(25,216)",
+      "Rational(91,216)",
       "Rational(25,72)",
-      "Rational(91,216)"
+      "Rational(25,216)"
     ]
   }
 }

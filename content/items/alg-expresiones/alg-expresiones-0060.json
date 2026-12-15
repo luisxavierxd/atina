@@ -1,6 +1,6 @@
 {
   "id": "alg-expresiones-0060",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Si $x$ y $y$ son números reales distintos de cero tales que $\\frac{x}{y} + \\frac{y}{x} = 7$, ¿cuál es el valor de $\\frac{(x + y)^2}{(x - y)^2}$?",
   "options": [
-    "$\\frac{5}{9}$",
-    "$\\frac{4}{3}$",
     "$\\frac{9}{5}$",
+    "$\\frac{4}{3}$",
+    "$\\frac{5}{9}$",
     "$\\frac{11}{3}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta. Se invirtió el numerador y el denominador al sustituir $x^2 + y^2 = 7xy$.",
-    "Incorrecta. Se omitió el factor $2$ en el término central de los binomios al cuadrado, calculando $\\frac{7 + 1}{7 - 1} = \\frac{8}{6} = \\frac{4}{3}$.",
     "Correcta. De la condición se obtiene $x^2 + y^2 = 7xy$; al desarrollar los binomios y sustituir resulta $\\frac{7xy + 2xy}{7xy - 2xy} = \\frac{9xy}{5xy} = \\frac{9}{5}$.",
+    "Incorrecta. Se omitió el factor $2$ en el término central de los binomios al cuadrado, calculando $\\frac{7 + 1}{7 - 1} = \\frac{8}{6} = \\frac{4}{3}$.",
+    "Incorrecta. Se invirtió el numerador y el denominador al sustituir $x^2 + y^2 = 7xy$.",
     "Incorrecta. Se elevó al cuadrado el coeficiente $2$ del término central de los binomios, calculando $\\frac{7 + 4}{7 - 4} = \\frac{11}{3}$."
   ],
   "solution": "Primero reescribimos la condición dada sumando las fracciones:\n\n$$\\frac{x}{y} + \\frac{y}{x} = \\frac{x^2 + y^2}{xy} = 7 \\implies x^2 + y^2 = 7xy$$\n\nAdemás, $x \\neq y$, ya que si $x = y \\neq 0$ se tendría $\\frac{x}{y} + \\frac{y}{x} = 2 \\neq 7$, por lo que el denominador $(x - y)^2$ no es cero.\n\nAhora desarrollamos los binomios al cuadrado en la expresión buscada y agrupamos $x^2 + y^2$:\n\n$$\\frac{(x + y)^2}{(x - y)^2} = \\frac{x^2 + 2xy + y^2}{x^2 - 2xy + y^2} = \\frac{(x^2 + y^2) + 2xy}{(x^2 + y^2) - 2xy}$$\n\nSustituimos $x^2 + y^2 = 7xy$ y simplificamos (como $xy \\neq 0$):\n\n$$\\frac{7xy + 2xy}{7xy - 2xy} = \\frac{9xy}{5xy} = \\frac{9}{5}$$",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(9,5)",
     "options": [
-      "Rational(5,9)",
-      "Rational(4,3)",
       "Rational(9,5)",
+      "Rational(4,3)",
+      "Rational(5,9)",
       "Rational(11,3)"
     ]
   }

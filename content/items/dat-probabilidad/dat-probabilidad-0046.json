@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0046",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Una ruleta circular está dividida en $10$ sectores del mismo tamaño: $6$ son anaranjados, $2$ son celestes y $2$ son grises. Si se gira la ruleta una vez, ¿cuál es la probabilidad de que la flecha señale un sector anaranjado?",
   "options": [
-    "$\\frac{1}{3}$",
-    "$\\frac{2}{5}$",
     "$\\frac{3}{5}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{1}{3}$",
     "$\\frac{3}{4}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Surge al considerar $1$ color favorable entre los $3$ colores distintos sin tomar en cuenta cuántos sectores tiene cada color.",
-    "Corresponde a la probabilidad de que la flecha no señale un sector anaranjado ($\\frac{4}{10} = \\frac{2}{5}$).",
     "Correcta. Hay $6$ sectores anaranjados de $10$ en total, y al simplificar $\\frac{6}{10}$ se obtiene $\\frac{3}{5}$.",
+    "Corresponde a la probabilidad de que la flecha no señale un sector anaranjado ($\\frac{4}{10} = \\frac{2}{5}$).",
+    "Surge al considerar $1$ color favorable entre los $3$ colores distintos sin tomar en cuenta cuántos sectores tiene cada color.",
     "Se obtiene al omitir uno de los otros colores en el denominador y calcular $\\frac{6}{6+2} = \\frac{6}{8} = \\frac{3}{4}$."
   ],
   "solution": "Todos los sectores tienen el mismo tamaño, así que aplicamos la probabilidad clásica dividiendo los sectores anaranjados entre el total de sectores:\n$$P(\\text{anaranjado}) = \\frac{6}{10}$$\nSimplificamos dividiendo numerador y denominador entre $2$:\n$$\\frac{6}{10} = \\frac{3}{5}$$",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(3,5)",
     "options": [
-      "Rational(1,3)",
-      "Rational(2,5)",
       "Rational(3,5)",
+      "Rational(2,5)",
+      "Rational(1,3)",
       "Rational(3,4)"
     ]
   }

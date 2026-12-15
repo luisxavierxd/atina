@@ -94,8 +94,9 @@ hay cuota, no hace nada. Para que avance solo, prográmala cada 5 horas (Windows
 schtasks /Create /TN "banco-admision" /SC HOURLY /MO 5 /TR "E:\proyectos\examen\scripts\daily.cmd"
 ```
 
-Ya está registrada en esta máquina. El registro queda en `.runs/daily.log`; para quitarla:
-`schtasks /Delete /TN "banco-admision" /F`.
+Está registrada en esta máquina pero deshabilitada desde el 14 dic 2026 (el banco llegó a sus metas).
+Para reactivarla: `schtasks /Change /TN "banco-admision" /ENABLE`. El registro queda en `.runs/daily.log`;
+para quitarla: `schtasks /Delete /TN "banco-admision" /F`.
 
 Si Gemini no tiene cuota, la revisión de lo generado por Claude usa como respaldo **Copilot CLI**
 (`npm i -g @github/copilot` y una sesión iniciada; modelo `copilot:auto`, que descarta cualquier
@@ -131,9 +132,9 @@ Metas de `content/targets.yaml` cumplidas: 2,400 reactivos de Matemáticas, 150 
 Pendientes de calidad:
 - **Revisión a ciegas de ~1,050 preguntas generadas por Sonnet**: la hace Gemini en las corridas
   programadas en cuanto se reinicie su cuota semanal (17 dic); hasta entonces no se publican.
-- **Balance de la posición de la clave en Matemáticas**: B y C son la clave en 62 % de los reactivos de
-  opción múltiple (ideal 50 %), porque los distractores rodean a la clave al ordenarse. El prompt ya lo
-  corrige para lo nuevo; para lo existente falta reescribir distractores en ~220 reactivos.
+- **Posición de la clave en Matemáticas**: resuelto (15 dic). `pipeline/rebalance-keys.mjs` dejó A–D en
+  25 % cada una reordenando las opciones de 214 reactivos con expresiones (las numéricas conservan su orden
+  ascendente); enunciados, claves y distractores no cambiaron. El prompt ya lo corrige para lo nuevo.
 
 ## Pendiente del dueño
 

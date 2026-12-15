@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0064",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Un camión de carga recorre $12.6\\text{ km}$ por cada litro de diésel. Si en una ruta consume $8.5$ litros, ¿cuántos kilómetros recorrió?",
   "options": [
-    "$96.3$",
-    "$101.3$",
     "$107.1$",
+    "$101.3$",
+    "$96.3$",
     "$109.8$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: surge de multiplicar por separado las partes enteras ($12 \\times 8 = 96$) y las partes decimales ($0.6 \\times 0.5 = 0.3$) y sumar ambos resultados.",
-    "Incorrecta: se obtiene al multiplicar $12.6 \\times 8 = 100.8$ y sumar $0.5$ en lugar de calcular $12.6 \\times 0.5 = 6.3$.",
     "Correcta: el producto es $12.6 \\times 8.5 = 12.6 \\times 8 + 12.6 \\times 0.5 = 100.8 + 6.3 = 107.1\\text{ km}$.",
+    "Incorrecta: se obtiene al multiplicar $12.6 \\times 8 = 100.8$ y sumar $0.5$ en lugar de calcular $12.6 \\times 0.5 = 6.3$.",
+    "Incorrecta: surge de multiplicar por separado las partes enteras ($12 \\times 8 = 96$) y las partes decimales ($0.6 \\times 0.5 = 0.3$) y sumar ambos resultados.",
     "Incorrecta: aparece al descomponer $(12 + 0.6)(8 + 0.5)$ pero calcular $0.6 \\times 0.5 = 3$ en lugar de $0.3$, sumando $96 + 6 + 4.8 + 3 = 109.8$."
   ],
   "solution": "Multiplicamos el rendimiento por los litros consumidos:\n\n$$12.6 \\times 8.5 = 12.6 \\times (8 + 0.5) = 12.6 \\times 8 + 12.6 \\times 0.5$$\n\nCalculamos cada término:\n- $12.6 \\times 8 = 100.8$\n- $12.6 \\times 0.5 = 6.3$\n\nSumamos ambos resultados:\n\n$$100.8 + 6.3 = 107.1\\text{ km}$$",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(1071,10)",
     "options": [
-      "Rational(963,10)",
-      "Rational(1013,10)",
       "Rational(1071,10)",
+      "Rational(1013,10)",
+      "Rational(963,10)",
       "Rational(549,5)"
     ]
   }

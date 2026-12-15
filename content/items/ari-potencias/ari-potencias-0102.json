@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0102",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "Si $k \\neq 0$, ¿a qué expresión equivale $\\frac{k^8 \\cdot k^2}{k^4}$?",
   "options": [
     "$k^4$",
-    "$k^6$",
+    "$k^{14}$",
     "$k^{12}$",
-    "$k^{14}$"
+    "$k^6$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Se obtiene al multiplicar y dividir directamente los exponentes: $\\frac{8 \\cdot 2}{4} = 4$.",
-    "Correcta. Al multiplicar potencias de la misma base se suman los exponentes ($8 + 2 = 10$) y al dividir se resta el exponente del denominador ($10 - 4 = 6$), obteniendo $k^6$.",
+    "Incorrecta. Se obtiene al sumar todos los exponentes ($8 + 2 + 4 = 14$) en lugar de restar el exponente del denominador.",
     "Incorrecta. Se obtiene al multiplicar los exponentes del numerador ($8 \\cdot 2 = 16$) y luego restar $4$.",
-    "Incorrecta. Se obtiene al sumar todos los exponentes ($8 + 2 + 4 = 14$) en lugar de restar el exponente del denominador."
+    "Correcta. Al multiplicar potencias de la misma base se suman los exponentes ($8 + 2 = 10$) y al dividir se resta el exponente del denominador ($10 - 4 = 6$), obteniendo $k^6$."
   ],
   "solution": "Aplicamos primero la ley del producto de potencias con la misma base en el numerador:\n$$k^8 \\cdot k^2 = k^{8+2} = k^{10}$$\n\nDespués aplicamos la ley del cociente de potencias con la misma base:\n$$\\frac{k^{10}}{k^4} = k^{10-4} = k^6$$",
   "hint": "Cuando las potencias tienen la misma base, en la multiplicación los exponentes se suman y en la división se restan.",
@@ -35,9 +35,9 @@
     "answer": "k**6",
     "options": [
       "k**4",
-      "k**6",
+      "k**14",
       "k**12",
-      "k**14"
+      "k**6"
     ]
   }
 }

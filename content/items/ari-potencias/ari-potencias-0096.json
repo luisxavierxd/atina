@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0096",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$8\\sqrt{2}$",
     "$4\\sqrt{17}$",
-    "$16\\sqrt{2}$",
-    "$30$"
+    "$30$",
+    "$16\\sqrt{2}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta. Corresponde solo a la suma de un largo y un ancho ($5\\sqrt{2} + 3\\sqrt{2} = 8\\sqrt{2}$); falta multiplicar por $2$ para obtener el perímetro.",
     "Incorrecta. Proviene de sumar los radicandos dentro de una sola raíz: $2\\sqrt{50 + 18} = 2\\sqrt{68} = 4\\sqrt{17}$.",
-    "Correcta. Al simplificar, $\\sqrt{50} = 5\\sqrt{2}$ y $\\sqrt{18} = 3\\sqrt{2}$, por lo que el perímetro es $2(5\\sqrt{2} + 3\\sqrt{2}) = 16\\sqrt{2}$.",
-    "Incorrecta. Corresponde al área del jardín ($\\sqrt{50} \\cdot \\sqrt{18} = \\sqrt{900} = 30$) en lugar de su perímetro."
+    "Incorrecta. Corresponde al área del jardín ($\\sqrt{50} \\cdot \\sqrt{18} = \\sqrt{900} = 30$) en lugar de su perímetro.",
+    "Correcta. Al simplificar, $\\sqrt{50} = 5\\sqrt{2}$ y $\\sqrt{18} = 3\\sqrt{2}$, por lo que el perímetro es $2(5\\sqrt{2} + 3\\sqrt{2}) = 16\\sqrt{2}$."
   ],
   "solution": "Simplificamos primero las dimensiones del jardín extrayendo el mayor cuadrado perfecto de cada radicando:\n\n$$\\sqrt{50} = \\sqrt{25 \\cdot 2} = 5\\sqrt{2}, \\qquad \\sqrt{18} = \\sqrt{9 \\cdot 2} = 3\\sqrt{2}.$$\n\nCalculamos el perímetro del rectángulo:\n\n$$P = 2(\\text{largo} + \\text{ancho}) = 2(5\\sqrt{2} + 3\\sqrt{2}) = 2(8\\sqrt{2}) = 16\\sqrt{2}.$$",
   "hint": "Simplifica primero cada raíz cuadrada y luego aplica la fórmula del perímetro de un rectángulo.",
@@ -36,8 +36,8 @@
     "options": [
       "8*sqrt(2)",
       "4*sqrt(17)",
-      "16*sqrt(2)",
-      "30"
+      "30",
+      "16*sqrt(2)"
     ]
   }
 }

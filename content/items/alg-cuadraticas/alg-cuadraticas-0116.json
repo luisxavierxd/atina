@@ -1,6 +1,6 @@
 {
   "id": "alg-cuadraticas-0116",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "¿Cuál es la solución mayor de la ecuación $x^2-2x-2=0$?",
   "options": [
     "$-1+\\sqrt{3}$",
-    "$1+\\sqrt{3}$",
+    "$2+2\\sqrt{3}$",
     "$1+\\sqrt{12}$",
-    "$2+2\\sqrt{3}$"
+    "$1+\\sqrt{3}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Usa $-b$ con el signo equivocado.",
-    "Es correcta: $x=\\frac{2\\pm\\sqrt{12}}{2}=1\\pm\\sqrt{3}$.",
+    "Olvida dividir entre $2a$ la parte de la raíz y la de $-b$ al mismo tiempo.",
     "No divide entre $2a$ el radical.",
-    "Olvida dividir entre $2a$ la parte de la raíz y la de $-b$ al mismo tiempo."
+    "Es correcta: $x=\\frac{2\\pm\\sqrt{12}}{2}=1\\pm\\sqrt{3}$."
   ],
   "solution": "Con $a=1$, $b=-2$, $c=-2$: $x=\\dfrac{2\\pm\\sqrt{4+8}}{2}=\\dfrac{2\\pm 2\\sqrt{3}}{2}=1\\pm\\sqrt{3}$. La mayor es $1+\\sqrt{3}$.",
   "hint": "Aplica la fórmula general y simplifica $\\sqrt{12}$.",
@@ -35,9 +35,9 @@
     "answer": "1+sqrt(3)",
     "options": [
       "-1+sqrt(3)",
-      "1+sqrt(3)",
+      "2+2*sqrt(3)",
       "1+sqrt(12)",
-      "2+2*sqrt(3)"
+      "1+sqrt(3)"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "geo-triangulos-0080",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Una tarjeta rectangular $ABCD$ mide $4\\text{ cm}$ de ancho ($AB = 4\\text{ cm}$) y $6\\text{ cm}$ de largo ($BC = 6\\text{ cm}$). La tarjeta se dobla en línea recta de manera que el vértice $C$ coincida exactamente con el vértice opuesto $A$, formando un pliegue que corta al lado $BC$ en el punto $P$. ¿Cuál es la longitud del segmento $PC$?",
   "options": [
-    "$\\frac{5}{3}\\text{ cm}$",
-    "$3\\text{ cm}$",
     "$\\frac{13}{3}\\text{ cm}$",
+    "$3\\text{ cm}$",
+    "$\\frac{5}{3}\\text{ cm}$",
     "$5\\text{ cm}$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecto. Corresponde a la longitud del segmento restante $BP = 6 - \\frac{13}{3} = \\frac{5}{3}\\text{ cm}$ en lugar de $PC$.",
-    "Incorrecto. Surge de suponer erróneamente que el pliegue corta al lado $BC$ por su punto medio ($\\frac{6}{2} = 3\\text{ cm}$).",
     "Correcto. Al doblar $C$ sobre $A$ se cumple $PA = PC = y$ y $BP = 6 - y$; aplicando Pitágoras en $\\triangle ABP$ resulta $4^2 + (6 - y)^2 = y^2 \\implies 52 = 12y \\implies y = \\frac{13}{3}\\text{ cm}$.",
+    "Incorrecto. Surge de suponer erróneamente que el pliegue corta al lado $BC$ por su punto medio ($\\frac{6}{2} = 3\\text{ cm}$).",
+    "Incorrecto. Corresponde a la longitud del segmento restante $BP = 6 - \\frac{13}{3} = \\frac{5}{3}\\text{ cm}$ en lugar de $PC$.",
     "Incorrecto. Resulta de suponer que $P$ es el punto medio de $BC$ ($BP = 3\\text{ cm}$) y calcular luego $PA = \\sqrt{4^2 + 3^2} = 5\\text{ cm}$."
   ],
   "solution": "Al doblar la tarjeta de forma que el vértice $C$ coincida con $A$, el punto $P$ queda fijo sobre el pliegue y el segmento $PC$ se superpone exactamente sobre el segmento $PA$. Por lo tanto:\n$$PA = PC$$\n\nSea $y = PC$. Entonces $PA = y$ y, como $BC = 6\\text{ cm}$, se tiene:\n$$BP = 6 - y$$\n\nEn el triángulo rectángulo $ABP$ (con ángulo recto en $B$), aplicamos el teorema de Pitágoras:\n$$AB^2 + BP^2 = PA^2$$\n$$4^2 + (6 - y)^2 = y^2$$\n$$16 + 36 - 12y + y^2 = y^2$$\n$$52 - 12y = 0$$\n$$12y = 52 \\implies y = \\frac{52}{12} = \\frac{13}{3}\\text{ cm}$$",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "Rational(13,3)",
     "options": [
-      "Rational(5,3)",
-      "3",
       "Rational(13,3)",
+      "3",
+      "Rational(5,3)",
       "5"
     ]
   }

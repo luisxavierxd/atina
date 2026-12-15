@@ -1,6 +1,6 @@
 {
   "id": "dat-probabilidad-0055",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,16 +19,16 @@
   "stem": "En un estuche hay $7$ lápices de colores distintos, de los cuales $2$ son morados. Si se elige un lápiz al azar sin ver, ¿cuál es la probabilidad de que sea morado?",
   "options": [
     "$\\frac{1}{7}$",
-    "$\\frac{2}{7}$",
+    "$\\frac{5}{7}$",
     "$\\frac{2}{5}$",
-    "$\\frac{5}{7}$"
+    "$\\frac{2}{7}$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta: surge de suponer que solo hay $1$ caso favorable al elegir un lápiz, sin contar los $2$ lápices morados.",
-    "Correcta: hay $2$ lápices morados de un total de $7$ lápices posibles, así que la probabilidad es $\\frac{2}{7}$.",
+    "Incorrecta: corresponde a la probabilidad del evento complementario, es decir, elegir un lápiz que no sea morado ($\\frac{5}{7}$).",
     "Incorrecta: proviene de dividir los $2$ lápices morados entre los $5$ que no son morados en lugar de dividir entre el total de $7$.",
-    "Incorrecta: corresponde a la probabilidad del evento complementario, es decir, elegir un lápiz que no sea morado ($\\frac{5}{7}$)."
+    "Correcta: hay $2$ lápices morados de un total de $7$ lápices posibles, así que la probabilidad es $\\frac{2}{7}$."
   ],
   "solution": "Por la definición de probabilidad clásica, se divide el número de casos favorables entre el total de casos igualmente posibles:\n\n$$P(\\text{morado}) = \\frac{\\text{lápices morados}}{\\text{total de lápices}} = \\frac{2}{7}$$",
   "hint": "Divide la cantidad de lápices morados entre el número total de lápices en el estuche.",
@@ -36,9 +36,9 @@
     "answer": "Rational(2,7)",
     "options": [
       "Rational(1,7)",
-      "Rational(2,7)",
+      "Rational(5,7)",
       "Rational(2,5)",
-      "Rational(5,7)"
+      "Rational(2,7)"
     ]
   }
 }

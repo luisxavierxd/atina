@@ -1,6 +1,6 @@
 {
   "id": "ari-fracciones-0067",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -18,16 +18,16 @@
   "stem": "En una ferretería se miden los diámetros, en pulgadas, de cuatro tubos de cobre: $\\frac{4}{5}$, $0.78$, $\\frac{3}{4}$ y $0.72$. ¿Cuál es la diferencia, en pulgadas, entre el diámetro del tubo más grueso y el del más delgado?",
   "options": [
     "$0.06$",
-    "$0.08$",
+    "$0.33$",
     "$0.12$",
-    "$0.33$"
+    "$0.08$"
   ],
-  "answer": 1,
+  "answer": 3,
   "explanations": [
     "Incorrecta: se obtiene al comparar únicamente las medidas dadas en forma decimal y calcular $0.78 - 0.72 = 0.06$.",
-    "Correcta: al expresar todo en decimales ($0.80$, $0.78$, $0.75$ y $0.72$), el mayor es $0.80$ y el menor es $0.72$, por lo que la diferencia es $0.80 - 0.72 = 0.08$.",
+    "Incorrecta: resulta de convertir erróneamente $\\frac{4}{5}$ en $0.45$ y restarlo de $0.78$ ($0.78 - 0.45 = 0.33$).",
     "Incorrecta: proviene de restar en cada columna sin reagrupar al efectuar $0.80 - 0.72$, tomando $2 - 0 = 2$ y $8 - 7 = 1$.",
-    "Incorrecta: resulta de convertir erróneamente $\\frac{4}{5}$ en $0.45$ y restarlo de $0.78$ ($0.78 - 0.45 = 0.33$)."
+    "Correcta: al expresar todo en decimales ($0.80$, $0.78$, $0.75$ y $0.72$), el mayor es $0.80$ y el menor es $0.72$, por lo que la diferencia es $0.80 - 0.72 = 0.08$."
   ],
   "solution": "1. Convertimos las fracciones a números decimales para comparar las cuatro medidas:\n- $\\frac{4}{5} = 0.80$\n- $0.78$\n- $\\frac{3}{4} = 0.75$\n- $0.72$\n\n2. Ordenamos los valores de menor a mayor:\n\n$$0.72 < 0.75 < 0.78 < 0.80$$\n\n3. Restamos el diámetro menor del mayor:\n\n$$0.80 - 0.72 = 0.08$$",
   "hint": "Convierte las dos fracciones a decimales para identificar con certeza cuál tubo es el más grueso y cuál es el más delgado.",
@@ -35,9 +35,9 @@
     "answer": "Rational(2,25)",
     "options": [
       "Rational(3,50)",
-      "Rational(2,25)",
+      "Rational(33,100)",
       "Rational(3,25)",
-      "Rational(33,100)"
+      "Rational(2,25)"
     ]
   }
 }

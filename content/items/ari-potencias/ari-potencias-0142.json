@@ -1,6 +1,6 @@
 {
   "id": "ari-potencias-0142",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,16 +17,16 @@
   },
   "stem": "Si $x=\\sqrt{7+4\\sqrt{3}}$, ¿cuál es el valor de $x+\\dfrac{1}{x}$?",
   "options": [
-    "$2$",
-    "$2\\sqrt{3}$",
     "$4$",
+    "$2\\sqrt{3}$",
+    "$2$",
     "$7$"
   ],
-  "answer": 2,
+  "answer": 0,
   "explanations": [
-    "Incorrecta: toma sólo la parte entera $2$ de $2+\\sqrt3$.",
-    "Incorrecta: calcula $x-\\frac1x$ en lugar de $x+\\frac1x$.",
     "Correcta: $x=2+\\sqrt3$, $\\frac1x=2-\\sqrt3$ y la suma es $4$.",
+    "Incorrecta: calcula $x-\\frac1x$ en lugar de $x+\\frac1x$.",
+    "Incorrecta: toma sólo la parte entera $2$ de $2+\\sqrt3$.",
     "Incorrecta: usa el radicando $7$."
   ],
   "solution": "1. $(2+\\sqrt3)^2=7+4\\sqrt3$, así que $x=2+\\sqrt3$.\n2. $\\frac1x=\\frac{1}{2+\\sqrt3}=2-\\sqrt3$.\n3. $x+\\frac1x=4$.",
@@ -34,9 +34,9 @@
   "check": {
     "answer": "4",
     "options": [
-      "2",
-      "2*sqrt(3)",
       "4",
+      "2*sqrt(3)",
+      "2",
       "7"
     ]
   }

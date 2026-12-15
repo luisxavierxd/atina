@@ -1,6 +1,6 @@
 {
   "id": "dat-estadistica-0095",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -17,15 +17,15 @@
   },
   "stem": "En una fábrica de calzado en León se inspeccionó un lote de cajas y se anotó cuántos pares defectuosos contenía cada una:\n\n| Pares defectuosos por caja | Número de cajas |\n| :---: | :---: |\n| $0$ | $4$ |\n| $1$ | $6$ |\n| $2$ | $5$ |\n| $3$ | $4$ |\n| $4$ | $1$ |\n\n¿Cuál es la media de pares defectuosos por caja en este lote?",
   "options": [
-    "$1$",
     "$1.6$",
+    "$1$",
     "$2$",
     "$4$"
   ],
-  "answer": 1,
+  "answer": 0,
   "explanations": [
-    "Incorrecto: $1$ corresponde a la moda (el valor que aparece en más cajas, $6$), no a la media.",
     "Correcto: en total hay $0(4) + 1(6) + 2(5) + 3(4) + 4(1) = 32$ pares defectuosos repartidos en $4 + 6 + 5 + 4 + 1 = 20$ cajas, por lo que la media es $\\frac{32}{20} = 1.6$.",
+    "Incorrecto: $1$ corresponde a la moda (el valor que aparece en más cajas, $6$), no a la media.",
     "Incorrecto: $2$ se obtiene al promediar solo los valores $0, 1, 2, 3, 4$ sin ponderar por el número de cajas ($\\frac{10}{5} = 2$), o bien al omitir del total las $4$ cajas con $0$ pares defectuosos ($\\frac{32}{16} = 2$).",
     "Incorrecto: $4$ resulta de promediar la columna del número de cajas ($\\frac{20}{5} = 4$) en lugar de calcular el promedio de pares defectuosos por caja."
   ],
@@ -34,8 +34,8 @@
   "check": {
     "answer": "Rational(8,5)",
     "options": [
-      "1",
       "Rational(8,5)",
+      "1",
       "2",
       "4"
     ]

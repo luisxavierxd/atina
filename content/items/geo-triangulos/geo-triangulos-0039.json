@@ -1,6 +1,6 @@
 {
   "id": "geo-triangulos-0039",
-  "version": 1,
+  "version": 2,
   "type": "mc",
   "skills": [
     {
@@ -19,15 +19,15 @@
   "options": [
     "$8$",
     "$4 + 4\\sqrt{2}$",
-    "$4 + 4\\sqrt{3}$",
-    "$8\\sqrt{3}$"
+    "$8\\sqrt{3}$",
+    "$4 + 4\\sqrt{3}$"
   ],
-  "answer": 2,
+  "answer": 3,
   "explanations": [
     "Incorrecta: resulta de tomar ambos segmentos de la base iguales a $4\\text{ cm}$ ($4 + 4 = 8$), olvidando el factor $\\sqrt{3}$ en el triángulo de $30^\\circ$-$60^\\circ$-$90^\\circ$.",
     "Incorrecta: usa erróneamente la razón $\\sqrt{2}$ en lugar de $\\sqrt{3}$ para el cateto adyacente al ángulo de $30^\\circ$.",
-    "Correcta: al trazar la altura desde $B$ hacia $AC$ se obtienen un triángulo $30^\\circ$-$60^\\circ$-$90^\\circ$ (con base $4\\sqrt{3}$ y altura $4$) y un triángulo $45^\\circ$-$45^\\circ$-$90^\\circ$ (con base $4$), por lo que $AC = 4 + 4\\sqrt{3}$.",
-    "Incorrecta: proviene de sumar incorrectamente $4 + 4\\sqrt{3}$ como si fueran términos semejantes para obtener $8\\sqrt{3}$."
+    "Incorrecta: proviene de sumar incorrectamente $4 + 4\\sqrt{3}$ como si fueran términos semejantes para obtener $8\\sqrt{3}$.",
+    "Correcta: al trazar la altura desde $B$ hacia $AC$ se obtienen un triángulo $30^\\circ$-$60^\\circ$-$90^\\circ$ (con base $4\\sqrt{3}$ y altura $4$) y un triángulo $45^\\circ$-$45^\\circ$-$90^\\circ$ (con base $4$), por lo que $AC = 4 + 4\\sqrt{3}$."
   ],
   "solution": "Trazamos la altura $BD$ perpendicular al lado $AC$. Como $\\angle A = 30^\\circ$ y $\\angle C = 45^\\circ$ son ángulos agudos, el punto $D$ queda dentro del segmento $AC$ y divide al triángulo $ABC$ en dos triángulos rectángulos notables:\n\n1. En el triángulo rectángulo $ABD$ ($30^\\circ$-$60^\\circ$-$90^\\circ$) con hipotenusa $AB = 8$:\n- Altura (opuesta a $30^\\circ$): $BD = \\frac{8}{2} = 4$\n- Segmento $AD$ (opuesto a $60^\\circ$): $AD = 4\\sqrt{3}$\n\n2. En el triángulo rectángulo $CBD$ ($45^\\circ$-$45^\\circ$-$90^\\circ$), los catetos son iguales:\n- $DC = BD = 4$\n\n3. Sumamos ambos segmentos para hallar $AC$:\n$$AC = AD + DC = 4\\sqrt{3} + 4 = 4 + 4\\sqrt{3}$$",
   "hint": "Traza la altura desde el vértice $B$ hasta el lado $AC$ para dividir el triángulo en dos triángulos rectángulos notables.",
@@ -36,8 +36,8 @@
     "options": [
       "8",
       "4 + 4*sqrt(2)",
-      "4 + 4*sqrt(3)",
-      "8*sqrt(3)"
+      "8*sqrt(3)",
+      "4 + 4*sqrt(3)"
     ]
   }
 }
