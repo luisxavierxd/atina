@@ -26,7 +26,7 @@ export function examView(root: HTMLElement, r: Route) {
   const c = store.content;
   const preview = (sections?: string[], scale = 1) => buildExamForm(c.profile, c.units, c.subscoreOf, Math.random, { sections, scale });
   const fullForm = preview();
-  const note = (form: FormPart[]) => (form.some((p) => p.reduced) ? `<br><small class="down">El banco aún no alcanza: forma reducida (${form.map((p) => `${p.questions}/${p.target}`).join(' · ')}).</small>` : '');
+  const note = (form: FormPart[]) => (form.some((p) => p.reduced) ? `<br><small>Versión un poco más corta: hoy hay ${form.map((p) => `${p.questions} de ${p.target}`).join(' y ')} preguntas disponibles.</small>` : '');
   const opt = (label: string, desc: string, href: string, form: FormPart[]) =>
     `<a class="card stack" style="text-decoration:none;color:inherit" href="${href}"><b style="font:800 1.1rem var(--font-display)">${label}</b><span class="small muted">${desc}${note(form)}</span></a>`;
   root.innerHTML = `${topbar({ back: '#/', title: 'Inicio' })}
@@ -93,7 +93,7 @@ function runExam(root: HTMLElement, r: Route) {
     const sec = c.profile.sections.find((s) => s.id === p.sectionId)!;
     stage.innerHTML = `<p class="eyebrow" style="margin:0">Parte ${partIdx + 1} de ${form.length}</p><h1>${esc(sec.name)}</h1>
       <p class="lead">${p.questions} preguntas · ${p.minutes} minutos.</p>
-      ${p.reduced ? `<p class="notice">El banco aún no alcanza para la forma completa (${p.questions} de ${p.target} preguntas); el puntaje se estima igual, con un intervalo más amplio.</p>` : ''}
+      ${p.reduced ? `<p class="notice">Hoy hay ${p.questions} de las ${p.target} preguntas de la versión completa; el puntaje se estima igual, con un intervalo un poco más amplio.</p>` : ''}
       <ul class="small"><li>No verás si aciertas hasta el final.</li><li>Puedes moverte entre preguntas y marcar con bandera las que quieras revisar.</li><li>Sin penalización por error: responde todas.</li>${c.profile.calculator ? '' : '<li>Sin calculadora.</li>'}</ul>`;
     prevBtn.hidden = true;
     nextBtn.textContent = 'Empezar';

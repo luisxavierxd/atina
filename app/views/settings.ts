@@ -29,7 +29,7 @@ export function settingsView(root: HTMLElement) {
   <main id="contenido" class="shell stack" style="max-width:640px">
     <h1>Ajustes</h1>
     <section class="panel stack">
-      <h2 style="margin:0">Examen</h2>
+      <h2 style="margin:0">Tu examen</h2>
       <div class="field"><label for="exam">Examen</label><select id="exam">${store.content.bank.exams.map((e) => `<option value="${e.id}" ${e.id === s.examId ? 'selected' : ''}>${esc(e.name)}</option>`).join('')}</select></div>
       <div class="field"><label for="date">Fecha del examen</label><input type="date" id="date" value="${esc(s.examDate ?? '')}"></div>
       <div class="field"><label for="goal">Meta semanal (reactivos)</label><input type="text" inputmode="numeric" id="goal" placeholder="Sugerida: ${store.derived.weeklyGoal}" value="${s.weeklyGoal ?? ''}"><small class="muted">Vacío = sugerida a partir de la fecha del examen.</small></div>
@@ -48,7 +48,7 @@ export function settingsView(root: HTMLElement) {
       <div class="row"><button type="button" class="btn btn--ghost" data-export>Exportar progreso</button>
       <label class="btn btn--ghost">Importar progreso<input type="file" accept="application/json,.json" data-import hidden></label></div>
       <p class="small" data-msg role="status"></p>
-      <details><summary class="small">Borrar todo</summary><p class="small">Borra tu progreso y tus ajustes de este navegador. No se puede deshacer.</p><button type="button" class="btn btn--ghost" data-reset style="border-color:var(--bad);color:var(--bad)">Borrar todo mi progreso</button></details>
+      <details><summary class="small">Borrar todo mi progreso…</summary><p class="small">Borra tu progreso y tus ajustes de este navegador. No se puede deshacer.</p><button type="button" class="btn btn--ghost" data-reset style="border-color:var(--bad);color:var(--bad)">Borrar todo mi progreso</button></details>
     </section>
     <section class="panel stack">
       <h2 style="margin:0">IA en el navegador</h2>

@@ -1,3 +1,4 @@
+import { APP } from './brand';
 // Enrutador por hash (sitio estático sin servidor).
 export interface Route { path: string; params: URLSearchParams }
 export type View = (root: HTMLElement, route: Route) => void | (() => void) | Promise<void | (() => void)>;
@@ -54,7 +55,7 @@ async function render() {
   window.scrollTo(0, 0);
   cleanup = await view(root, r);
   const h1 = root.querySelector('h1');
-  if (h1) document.title = `${h1.textContent} · Práctica de admisión`;
+  if (h1) document.title = `${h1.textContent} · ${APP.name}`;
   (root.querySelector('[autofocus]') as HTMLElement | null)?.focus();
 }
 

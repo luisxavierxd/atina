@@ -1,4 +1,4 @@
-# Práctica de admisión (nombre provisional)
+# Atina
 
 Plataforma web estática de práctica adaptativa para exámenes de admisión universitaria. La v1
 cubre la **PAA del Tec de Monterrey** (Lectura y Redacción + Matemáticas, escala 400–1600).
@@ -128,7 +128,7 @@ Pendientes de calidad:
 
 ## Pendiente del dueño
 
-- Nombre del proyecto (`app/brand.ts`), dominio y hosting.
+- Dominio propio (hoy: GitHub Pages).
 - Muestra humana de los lotes antes de publicar (`npx vite-node pipeline/publish.ts -- batches`).
 - Validar el aviso de privacidad con la escuela.
 - Cuenta de Cloudflare: `wrangler d1 create`, `database_id` y `ALLOWED_ORIGIN` en `worker/wrangler.toml`.

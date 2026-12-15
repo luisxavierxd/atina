@@ -32,6 +32,7 @@ export function progressView(root: HTMLElement) {
   root.innerHTML = `${topbar({ back: '#/', title: 'Inicio' })}
   <main id="contenido" class="shell stack">
     <h1>Progreso</h1>
+    ${d.student.answers === 0 ? `<div class="notice notice--info stack"><b>Aún no hay nada que mostrar</b><span>Estos números son el punto de partida. Se vuelven útiles después de tu primera sesión.</span><div><a class="btn btn--primary btn--small" href="#/sesion?modo=hoy">Hacer la sesión de hoy</a></div></div>` : ''}
     <section class="panel stack">${bandHtml(d.estimate.total, c.profile.total, 'Puntaje estimado actual')}</section>
     <section class="panel stack"><h2 style="margin:0">Evolución del puntaje estimado</h2>
       <p class="small muted" style="margin:0">Línea: punto medio al cierre de cada sesión. Banda: intervalo de 90 %.</p>

@@ -24,7 +24,8 @@ async function run(name, viewport, theme) {
   await shot('01-onboarding');
   await page.fill('#date', '2027-03-15');
   await page.click('[data-next]');
-  await page.click('[data-next]'); // saltar diagnóstico
+  await shot('01b-diagnostico');
+  await page.click('[data-diag="0"]'); // saltar diagnóstico: debe llevar al paso de telemetría, no al diagnóstico
   await shot('02-telemetria');
   await page.click('[data-finish="home"]');
   await page.waitForSelector('.score__big');

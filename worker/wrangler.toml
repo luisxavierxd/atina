@@ -11,10 +11,10 @@ workers_dev = true
 enabled = false
 
 [vars]
-ALLOWED_ORIGIN = "https://CAMBIAR.github.io"
+ALLOWED_ORIGIN = "https://luisxavierxd.github.io"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "admision-telemetria"
-database_id = "CAMBIAR"
+database_id = "4d0dc3c3-cd00-498a-b111-ff751ef9b33e"
 migrations_dir = "migrations"

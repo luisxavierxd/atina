@@ -30,13 +30,17 @@ export function homeView(root: HTMLElement) {
   const weekPct = Math.min(100, Math.round((d.weekAnswers / d.weeklyGoal) * 100));
   const diagDone = store.events.some((e) => e.kind === 'session' && e.mode === 'diagnostic' && e.phase === 'end');
 
+  const firstTime = answered === 0 && !diagDone;
   root.innerHTML = `${topbar()}
   <main id="contenido" class="shell stack">
     <h1 class="visually-hidden">Inicio</h1>
+    ${firstTime ? `<section class="panel stack welcome" aria-labelledby="h-welcome"><h2 id="h-welcome" style="margin:0">Así empiezas</h2>
+      <ol class="welcome__steps"><li><b>Diagnóstico (opcional, ≈20 min).</b> Recorre todas las habilidades y calcula tu primer puntaje estimado.</li><li><b>Sesión de hoy (≈25 min).</b> Práctica adaptada a tu nivel; con 10 reactivos al día ya cuenta tu racha.</li></ol>
+      <div><a class="btn btn--ghost" href="#/sesion?modo=hoy">Prefiero empezar con la sesión de hoy</a></div></section>` : ''}
     <section class="panel stack" aria-labelledby="h-score">
       <div class="spread"><h2 id="h-score" style="margin:0">Puntaje estimado</h2>
         ${days !== null ? `<span class="chip">${days > 0 ? `Faltan ${days} días` : days === 0 ? 'Hoy es el examen' : 'Examen pasado'}</span>` : `<a class="chip" href="#/ajustes">Agrega la fecha del examen</a>`}</div>
-      ${answered === 0 ? `<p class="muted">Aún no hay datos: el puntaje aparece con su intervalo en cuanto respondas. ${diagDone ? '' : 'El diagnóstico de ~20 min da la primera estimación.'}</p>` : ''}
+      ${answered === 0 ? `<p class="muted">Todavía no hay datos: 1000 es sólo el punto medio de la escala. Tu puntaje estimado aparece, con su intervalo, en cuanto respondas.</p>` : ''}
       ${bandHtml(d.estimate.total, p.total, `Total ${p.total[0]}–${p.total[1]} · estimación, no puntaje oficial`)}
       <div class="parts">${p.sections
         .map((s) => {
@@ -48,7 +52,7 @@ export function homeView(root: HTMLElement) {
       <p class="small muted" style="margin:0">La tabla oficial de equiparación no es pública: este número es una estimación a partir de tu nivel por habilidad. <a href="#/progreso">Ver evolución</a></p>
     </section>
 
-    ${!diagDone && answered < 10 ? `<section class="notice notice--info stack"><b>Empieza con el diagnóstico</b><span>Unos 20 minutos que recorren todas las habilidades para ajustar tu plan. Es opcional.</span><div><a class="btn btn--ghost btn--small" href="#/sesion?modo=diagnostico">Hacer diagnóstico</a></div></section>` : ''}
+    ${!diagDone && answered >= 1 && answered < 10 ? `<section class="notice notice--info stack"><b>Empieza con el diagnóstico</b><span>Unos 20 minutos que recorren todas las habilidades para ajustar tu plan. Es opcional.</span><div><a class="btn btn--ghost btn--small" href="#/sesion?modo=diagnostico">Hacer diagnóstico</a></div></section>` : ''}
 
     <section class="stack" aria-labelledby="h-dom">
       <div class="spread"><h2 id="h-dom" style="margin:0">Dominio por subparte</h2><a href="#/tema" class="small">Por tema ${ICON.chev.replace('<svg', '<svg style="width:14px;height:14px;vertical-align:-2px"')}</a></div>
@@ -75,5 +79,5 @@ export function homeView(root: HTMLElement) {
       <a class="btn btn--ghost" href="#/progreso">Progreso</a>
     </nav>
   </main>
-  <div class="thumb-bar"><div class="thumb-bar__in"><a class="btn btn--primary" href="#/sesion?modo=hoy" autofocus>Sesión de hoy · ≈25 min</a></div></div>`;
+  <div class="thumb-bar"><div class="thumb-bar__in">${firstTime ? `<a class="btn btn--primary" href="#/sesion?modo=diagnostico" autofocus>Hacer el diagnóstico · ≈20 min</a>` : `<a class="btn btn--primary" href="#/sesion?modo=hoy" autofocus>Sesión de hoy · ≈25 min</a>`}</div></div>`;
 }
