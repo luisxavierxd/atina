@@ -13,6 +13,8 @@ concurrency: { group: pages, cancel-in-progress: true }
 
 jobs:
   build:
+    # Se activa con la variable del repo PAGES_ENABLED=1 (después de habilitar Pages con "GitHub Actions").
+    if: ${{ vars.PAGES_ENABLED == '1' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
