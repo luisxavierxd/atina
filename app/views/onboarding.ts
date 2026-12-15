@@ -4,6 +4,7 @@ import { go } from '../router';
 import { esc } from '../md';
 import { ICON } from '../ui';
 import { APP } from '../brand';
+import { CONSENT_VERSION } from '../telemetry';
 
 export function onboardingView(root: HTMLElement) {
   let step = 0;
@@ -14,7 +15,7 @@ export function onboardingView(root: HTMLElement) {
   let wantDiagnostic = false;
 
   const finish = async (diagnostic: boolean) => {
-    await store.updateSettings({ examId, examDate: date || null, telemetry, onboarded: true });
+    await store.updateSettings({ examId, examDate: date || null, telemetry, telemetryConsent: telemetry ? CONSENT_VERSION : null, onboarded: true });
     go(diagnostic ? '#/sesion?modo=diagnostico' : '#/');
   };
 
@@ -47,7 +48,7 @@ export function onboardingView(root: HTMLElement) {
             : `<h1 tabindex="-1">Ayúdanos a calibrar las preguntas</h1>
         <p>Si lo activas, al terminar cada sesión se envía un paquete <b>anónimo</b>: qué reactivos respondiste, si acertaste, cuánto tardaste y tu nivel estimado. Sirve para ajustar la dificultad de cada pregunta.</p>
         <ul class="small"><li>Sin nombre, correo, cuenta ni identificador de tu dispositivo.</li><li>Sólo la fecha, nunca la hora. Nada de lo que escribes sale del navegador.</li><li>Puedes cambiarlo cuando quieras en Ajustes; la práctica funciona igual sin esto.</li></ul>
-        <label class="switch"><input type="checkbox" id="tel" ${telemetry ? 'checked' : ''}><span><b>Enviar telemetría anónima</b><br><small class="muted">Desactivado por defecto.</small></span></label>`
+        <label class="switch"><input type="checkbox" id="tel" ${telemetry ? 'checked' : ''}><span><b>Enviar telemetría anónima</b><br><small class="muted">Desactivado por defecto. Tengo 18 años o más, o mi madre, padre o tutor está de acuerdo. Leí el <a href="#/privacidad">aviso de privacidad</a>.</small></span></label>`
       }
       <div class="row onboard__nav">${nav}</div>
     </main>`;

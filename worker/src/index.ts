@@ -1,6 +1,8 @@
 // Cloudflare Worker de telemetría anónima. POST /v1/sessions: valida el esquema estricto,
 // rechaza > 200 respuestas, escribe una fila (JSON) por sesión en D1. No guarda IP ni
 // encabezados; los logs del Worker van desactivados en wrangler.toml.
+// DELETE /v1/sessions/<uuid>: borra esa sesión (derecho de cancelación). Sólo el navegador que la
+// envió conoce el UUID, así que funciona como llave sin identificar a nadie.
 import { telemetryPacket, MAX_RESPONSES } from '../../content-schema/telemetry';
 
 export interface Env {
@@ -19,7 +21,7 @@ function cors(env: Env, origin: string | null): Record<string, string> {
   const allowed = origin && origin === env.ALLOWED_ORIGIN ? origin : env.ALLOWED_ORIGIN;
   return {
     'access-control-allow-origin': allowed,
-    'access-control-allow-methods': 'POST, OPTIONS',
+    'access-control-allow-methods': 'POST, DELETE, OPTIONS',
     'access-control-allow-headers': 'content-type',
     'access-control-max-age': '86400',
     vary: 'origin',
@@ -34,9 +36,20 @@ export async function handle(req: Request, env: Env): Promise<Response> {
   const origin = req.headers.get('origin');
   const h = cors(env, origin);
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
+  if (origin && origin !== env.ALLOWED_ORIGIN) return json(403, { error: 'origin' }, h);
+  const del = /^\/v1\/sessions\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/i.exec(url.pathname);
+  if (del) {
+    if (req.method !== 'DELETE') return json(405, { error: 'method' }, h);
+    try {
+      await env.DB.prepare('DELETE FROM sessions WHERE s = ?1').bind(del[1].toLowerCase()).run();
+    } catch {
+      return json(503, { error: 'unavailable' }, { ...h, 'retry-after': '3600' });
+    }
+    // Mismo resultado exista o no: no revela qué UUID hay en la base.
+    return json(200, { ok: true }, h);
+  }
   if (url.pathname !== '/v1/sessions') return json(404, { error: 'not_found' }, h);
   if (req.method !== 'POST') return json(405, { error: 'method' }, h);
-  if (origin && origin !== env.ALLOWED_ORIGIN) return json(403, { error: 'origin' }, h);
 
   const len = Number(req.headers.get('content-length') ?? 0);
   if (len > MAX_BODY_BYTES) return json(413, { error: 'too_large' }, h);

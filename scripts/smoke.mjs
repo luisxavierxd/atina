@@ -73,6 +73,9 @@ async function run(name, viewport, theme) {
   await page.goto(URL + '#/ajustes');
   await page.waitForSelector('h1');
   await shot('11-ajustes');
+  await page.click('a[href="#/privacidad"]');
+  await page.waitForSelector('.privacy h1');
+  await shot('12-privacidad');
   await browser.close();
 }
 

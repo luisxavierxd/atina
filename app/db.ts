@@ -6,14 +6,19 @@ import type { EngineEvent } from '../engine/types';
 export interface StoredEvent { id?: number; ev: EngineEvent }
 export interface KV { key: string; value: unknown }
 export interface Outbox { id?: number; body: string; tries: number; createdAt: number }
+/** Copia local de cada paquete ya enviado: sólo este navegador la tiene. Permite ver lo enviado
+ *  (acceso) y pedir que se borre del servidor (cancelación) sin identificar al alumno. */
+export interface Sent { s: string; body: string; sentAt: number }
 
 class Db extends Dexie {
   events!: Table<StoredEvent, number>;
   kv!: Table<KV, string>;
   outbox!: Table<Outbox, number>;
+  sent!: Table<Sent, string>;
   constructor() {
     super('admision');
     this.version(1).stores({ events: '++id', kv: 'key', outbox: '++id' });
+    this.version(2).stores({ events: '++id', kv: 'key', outbox: '++id', sent: 's' });
   }
 }
 
@@ -24,6 +29,8 @@ export interface Settings {
   examDate: string | null;
   onboarded: boolean;
   telemetry: boolean;
+  /** Versión del aviso aceptada al activar la telemetría; si cambia lo que se envía, se pide de nuevo. */
+  telemetryConsent?: number | null;
   weeklyGoal: number | null;
   marked: string[];
 }
@@ -69,9 +76,10 @@ export async function importJson(text: string): Promise<number> {
 }
 
 export async function resetAll() {
-  await db.transaction('rw', db.events, db.kv, db.outbox, async () => {
+  await db.transaction('rw', db.events, db.kv, db.outbox, db.sent, async () => {
     await db.events.clear();
     await db.kv.clear();
     await db.outbox.clear();
+    await db.sent.clear();
   });
 }

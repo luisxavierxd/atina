@@ -54,6 +54,15 @@ describe('Worker de telemetría', () => {
     expect(res.status).toBe(204);
     expect(res.headers.get('access-control-allow-origin')).toBe(ORIGIN);
   });
+  it('borra una sesión por su UUID (cancelación) sin revelar si existía', async () => {
+    const { e, rows } = env();
+    const del = (path: string, origin = ORIGIN) => handle(new Request(`https://w.example${path}`, { method: 'DELETE', headers: { origin } }), e);
+    expect((await del(`/v1/sessions/${packet.s}`)).status).toBe(200);
+    expect(rows).toEqual([[packet.s]]);
+    expect((await del('/v1/sessions/no-es-uuid')).status).toBe(404);
+    expect((await del(`/v1/sessions/${packet.s}`, 'https://malo.example')).status).toBe(403);
+    expect(rows).toHaveLength(1);
+  });
   it('rechaza cuerpos enormes', async () => {
     const { e } = env();
     expect((await handle(post('x'.repeat(40_000)), e)).status).toBe(413);

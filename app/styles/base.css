@@ -243,3 +243,4 @@ html.site-menu-open, html.site-menu-open body { overflow: hidden; }
 .wip .sheet h2 { font-size: 1.3rem; margin-top: var(--space-3); }
 .wip .sheet ul { padding-left: 1.2rem; margin: 0 0 var(--space-2); }
 .wip .sheet li { margin-bottom: 4px; }
+[hidden] { display: none !important; }

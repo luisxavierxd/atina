@@ -3,7 +3,7 @@ import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 
 const URL = process.argv[2] ?? 'http://localhost:5179/';
-const routes = ['#/', '#/tema', '#/tema?h=alg-lineales', '#/sesion?modo=hoy', '#/sesion?modo=tema&h=inf-evidencia&n=10', '#/simulacro', '#/progreso', '#/ajustes'];
+const routes = ['#/', '#/tema', '#/tema?h=alg-lineales', '#/sesion?modo=hoy', '#/sesion?modo=tema&h=inf-evidencia&n=10', '#/simulacro', '#/progreso', '#/ajustes', '#/privacidad'];
 let total = 0;
 for (const theme of ['light', 'dark']) {
   const browser = await chromium.launch();

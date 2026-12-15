@@ -115,6 +115,15 @@ alumno, ninguna petición sale del navegador. El Worker (`worker/`) valida el es
 guarda IP ni encabezados y escribe una fila por sesión en D1; `.github/workflows/calibrate.yml`
 recalibra cada noche (y de forma conjunta cada mes).
 
+**Privacidad (LFPDPPP 2025, derechos ARCO):** el aviso integral está en `#/privacidad` (`app/views/privacy.ts`;
+el responsable y su contacto se configuran en `app/brand.ts`). Activar la telemetría exige confirmar mayoría de
+edad o permiso de madre, padre o tutor; el consentimiento lleva versión (`CONSENT_VERSION` en
+`app/telemetry.ts`): si cambia lo que se envía, súbela y la telemetría se apaga hasta que el alumno acepte de
+nuevo. El navegador conserva una copia de cada paquete enviado, así el alumno puede verlo y descargarlo
+(acceso) y pedir su borrado con `DELETE /v1/sessions/<uuid>` (cancelación); el UUID funciona como llave sin
+identificar a nadie y el servidor no puede ligar sesiones entre sí. Borrar todo el progreso pide primero
+borrar lo enviado.
+
 ## Estado del banco (14 dic 2026)
 
 Metas de `content/targets.yaml` cumplidas: 2,400 reactivos de Matemáticas, 150 lecturas, 100 segmentos y

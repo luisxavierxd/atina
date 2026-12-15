@@ -7,9 +7,11 @@ import { uuid } from './ui';
 
 const ENDPOINT: string | undefined = import.meta.env.VITE_TELEMETRY_URL;
 const MAX_AGE = 14 * 86_400_000;
+/** Súbela si cambia lo que contiene el paquete: la telemetría se apaga hasta que el alumno acepte otra vez. */
+export const CONSENT_VERSION = 1;
 
 export function telemetryEnabled() {
-  return !!ENDPOINT && store.settings?.telemetry === true;
+  return !!ENDPOINT && store.settings?.telemetry === true && store.settings.telemetryConsent === CONSENT_VERSION;
 }
 
 // Sólo sesiones que terminan en esta visita: importar un respaldo nunca sube sesiones viejas.
@@ -20,7 +22,8 @@ store.onRecord((ev) => {
 async function enqueue(sessionId: string) {
   if (!telemetryEnabled()) return;
   const c = store.content;
-  // El UUID del paquete es nuevo y no se guarda en ningún otro lado.
+  // El UUID del paquete es nuevo por sesión; sólo este navegador lo conserva (tabla `sent`) para
+  // poder mostrar y borrar lo enviado. El servidor no puede ligar sesiones entre sí.
   const packet = buildPacket(store.events, sessionId, c.bank.version, c.skills.map((s) => s.id), uuid(), c.bOf);
   if (!packet) return;
   await db.outbox.add({ body: JSON.stringify(packet), tries: 0, createdAt: Date.now() });
@@ -40,7 +43,12 @@ export async function flushOutbox() {
     }
     try {
       const res = await fetch(`${ENDPOINT}/v1/sessions`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: row.body, credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true });
-      if (res.ok || res.status === 400) await db.outbox.delete(row.id!); // 400 = paquete inválido: no reintentar
+      if (res.ok) {
+        await db.transaction('rw', db.outbox, db.sent, async () => {
+          await db.sent.put({ s: JSON.parse(row.body).s, body: row.body, sentAt: Date.now() });
+          await db.outbox.delete(row.id!);
+        });
+      } else if (res.status === 400) await db.outbox.delete(row.id!); // paquete inválido: no reintentar
       else await db.outbox.update(row.id!, { tries: row.tries + 1 });
     } catch {
       await db.outbox.update(row.id!, { tries: row.tries + 1 });
@@ -49,3 +57,31 @@ export async function flushOutbox() {
 }
 
 window.addEventListener('online', () => void flushOutbox());
+
+/** ¿Hay servidor configurado? Sin él, nada sale del navegador. */
+export const telemetryConfigured = () => !!ENDPOINT;
+
+/** Derecho de acceso: lo que se envió desde este navegador, tal cual. */
+export async function sentPackets() {
+  return (await db.sent.orderBy('s').toArray()).sort((a, b) => a.sentAt - b.sentAt);
+}
+
+/**
+ * Derecho de cancelación: pide al servidor borrar cada sesión enviada desde este navegador y descarta
+ * lo pendiente. Devuelve cuántas quedaron sin borrar (sin conexión o servidor no disponible).
+ */
+export async function deleteSent(): Promise<number> {
+  await db.outbox.clear();
+  if (!ENDPOINT) return (await db.sent.count());
+  let failed = 0;
+  for (const p of await db.sent.toArray()) {
+    try {
+      const res = await fetch(`${ENDPOINT}/v1/sessions/${p.s}`, { method: 'DELETE', credentials: 'omit', referrerPolicy: 'no-referrer' });
+      if (res.ok) await db.sent.delete(p.s);
+      else failed++;
+    } catch {
+      failed++;
+    }
+  }
+  return failed;
+}
