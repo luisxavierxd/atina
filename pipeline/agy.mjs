@@ -29,6 +29,41 @@ export function runAgy(prompt, model) {
   });
 }
 
+/** Copilot CLI (`npm i -g @github/copilot`, con sesión iniciada). `copilot:auto` deja que Copilot elija
+ *  el modelo; se lee el que respondió de verdad y nunca se acepta uno de la familia Claude, para que la
+ *  revisión a ciegas de lo generado por Sonnet siga siendo de otra familia. */
+export function runCopilot(prompt, model) {
+  return new Promise((resolve, reject) => {
+    const cwd = join(tmpdir(), 'agy-gen');
+    mkdirSync(cwd, { recursive: true });
+    const root = process.platform === 'win32' ? join(process.env.APPDATA ?? '', 'npm/node_modules') : '/usr/local/lib/node_modules';
+    const entry = join(root, '@github/copilot/npm-loader.js');
+    const cmd = existsSync(entry) ? process.execPath : 'copilot';
+    const args = [
+      ...(existsSync(entry) ? [entry] : []),
+      '-p', prompt, '--model', model.replace(/^copilot:/, '') || 'auto',
+      '--available-tools', '', '--no-custom-instructions', '--no-auto-update', '--output-format', 'json',
+    ];
+    const p = spawn(cmd, args, { cwd });
+    let out = '', err = '';
+    p.stdout.on('data', (d) => (out += d));
+    p.stderr.on('data', (d) => (err += d));
+    p.on('close', (code) => {
+      let msg;
+      for (const line of out.split('\n')) {
+        try {
+          const ev = JSON.parse(line);
+          if (ev.type === 'assistant.message' && ev.data?.content) msg = ev.data;
+        } catch {}
+      }
+      if (!msg) return reject(new Error(`copilot salió con ${code} sin respuesta: ${(err || out).slice(-400)}`));
+      if (/claude/i.test(msg.model)) return reject(new Error(`copilot respondió con ${msg.model} (familia Claude): no sirve para revisar a Sonnet`));
+      resolve(msg.content);
+    });
+    p.stdin.end();
+  });
+}
+
 /** Extrae el primer valor JSON (objeto o arreglo) de la salida del modelo. */
 export function extractJson(text, open = '[') {
   const close = open === '[' ? ']' : '}';
@@ -42,7 +77,8 @@ export function extractJson(text, open = '[') {
 export async function askJson(prompt, model, open = '[', attempts = 3) {
   for (let a = 1; ; a++) {
     try {
-      return extractJson(await runAgy(prompt, model), open);
+      const run = model.startsWith('copilot') ? runCopilot : runAgy;
+      return extractJson(await run(prompt, model), open);
     } catch (e) {
       if (a >= attempts) throw e;
       console.warn(`  reintento ${a}: ${e.message}`);

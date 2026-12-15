@@ -24,6 +24,8 @@ const MAX_TASKS = Number(args['max-tasks'] ?? 60);
 const MODEL = args.model ?? 'gemini-4-neon-high';
 const REVIEWER = args.reviewer ?? 'claude-sonnet-5-5-medium';
 const GEMINI_REVIEWER = args['gemini-reviewer'] ?? 'gemini-4-hydrogen-medium';
+/** Respaldo de la revisión de lo de Claude cuando Gemini no tiene cuota (Copilot CLI; --copilot-reviewer none lo apaga). */
+const COPILOT_REVIEWER = args['copilot-reviewer'] === 'none' ? null : (args['copilot-reviewer'] ?? 'copilot:auto');
 const CONC = Number(args.concurrency ?? 3);
 const RUNS = join(ROOT, '.runs');
 mkdirSync(RUNS, { recursive: true });
@@ -130,6 +132,9 @@ const gm = usage('Gemini Models');
 if (gm.five > REVIEW_RESERVE && gm.week > REVIEW_RESERVE) {
   log(`revisión de lo generado por Claude con ${GEMINI_REVIEWER} (Gemini ${gm.five} %)`);
   review('claude', GEMINI_REVIEWER);
+} else if (COPILOT_REVIEWER) {
+  log(`Gemini sin cuota (${gm.five} % / ${gm.week} %): revisión de lo generado por Claude con ${COPILOT_REVIEWER}`);
+  review('claude', COPILOT_REVIEWER);
 } else log(`revisión de lo generado por Claude pospuesta: Gemini ${gm.five} % (5 h), ${gm.week} % (semana)`);
 
 // --- 4. Banco y reporte.
@@ -141,8 +146,9 @@ writeFileSync(join(RUNS, 'last.json'), JSON.stringify(report, null, 2));
 log(`listo: +${generated} generados en el lote ${batch}; avance ${after} / ${total} (${Math.round((100 * after) / total)} %)`);
 
 // --- 5. Commit opcional (sólo a nombre del dueño, sin atribución a agentes: regla P1).
-if (args.commit && generated > 0) {
+if (args.commit) {
   run('git', ['add', 'content']);
-  const r = spawnSync('git', ['commit', '-q', '-m', `contenido: lote ${batch} (+${generated} reactivos en draft/review)`], { cwd: ROOT, encoding: 'utf8' });
+  const msg = generated > 0 ? `contenido: lote ${batch} (+${generated} reactivos en draft/review)` : `contenido: revisión a ciegas (${batch})`;
+  const r = spawnSync('git', ['commit', '-q', '-m', msg], { cwd: ROOT, encoding: 'utf8' });
   log(r.status === 0 ? 'commit hecho' : `sin commit: ${(r.stderr || r.stdout).trim().slice(0, 120)}`);
 }

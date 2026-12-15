@@ -97,6 +97,12 @@ schtasks /Create /TN "banco-admision" /SC HOURLY /MO 5 /TR "E:\proyectos\examen\
 Ya está registrada en esta máquina. El registro queda en `.runs/daily.log`; para quitarla:
 `schtasks /Delete /TN "banco-admision" /F`.
 
+Si Gemini no tiene cuota, la revisión de lo generado por Claude usa como respaldo **Copilot CLI**
+(`npm i -g @github/copilot` y una sesión iniciada; modelo `copilot:auto`, que descarta cualquier
+respuesta de un modelo Claude). Cada llamada gasta una *premium request*; `--copilot-reviewer none`
+lo apaga. Para probar un revisor sin tocar el banco:
+`npx vite-node pipeline/review-trial.ts -- --model copilot:auto --family claude --n 20`.
+
 `node pipeline/plan.mjs` muestra el avance contra las metas. El generador recibe una muestra de los
 enunciados existentes para no repetirlos, y la verificación marca los casi duplicados.
 
