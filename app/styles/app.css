@@ -249,7 +249,7 @@ details.distractors summary { cursor: pointer; font-weight: 700; min-height: 44p
 .tree__sub { border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--panel); overflow: hidden; }
 .tree__sub > summary { display: flex; align-items: center; gap: 12px; padding: 12px 14px; cursor: pointer; list-style: none; min-height: 56px; font-weight: 700; border-left: 4px solid var(--sec); }
 .tree__sub > summary::-webkit-details-marker { display: none; }
-.tree__sub > summary:hover { background: var(--sec-soft); }
+.tree__sub > summary:hover { background: color-mix(in srgb, var(--sec-soft) 45%, var(--panel)); }
 .tree__sub > summary small { font-weight: 400; }
 .tree__sub > summary .chev { margin-left: auto; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line-strong); color: var(--text-muted); transition: transform .15s; }
 .tree__sub > summary .chev svg { width: 18px; height: 18px; transform: rotate(90deg); }
