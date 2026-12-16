@@ -16,6 +16,7 @@ export function privacyView(root: HTMLElement) {
       <li>Tu progreso se guarda <b>sólo en tu navegador</b>. No lo vemos ni lo recibimos.</li>
       <li>La telemetría está <b>apagada</b> a menos que tú la actives. Si la activas, se envían datos anónimos de tus respuestas para calibrar las preguntas.</li>
       <li>Puedes ver lo que se envió, borrarlo del servidor y apagar la telemetría desde Ajustes, cuando quieras.</li>
+      <li>Si reportas una pregunta, sólo se envía cuál pregunta es y el motivo que elegiste.</li>
     </ul>
 
     <h2>Quién es responsable</h2>
@@ -29,10 +30,11 @@ export function privacyView(root: HTMLElement) {
       <li>la fecha (sin hora) y la versión del banco de preguntas;</li>
       <li>por cada pregunta: cuál fue, si acertaste, cuántos segundos tardaste, si viste la solución y tu nivel estimado en esa habilidad.</li>
     </ul>
+    <p><b>Si reportas una pregunta</b> (botón “Reportar un problema con esta pregunta”), se envía sólo el identificador de la pregunta, su versión, la versión del banco, el motivo que elegiste de una lista y la fecha (sin hora). No hay texto libre ni identificador tuyo, así que un reporte no puede ligarse a ti ni a tus sesiones; por lo mismo, una vez enviado no es posible localizarlo para borrarlo.</p>
     <p>No se envían nombre, correo, ubicación, dirección IP, datos de tu dispositivo ni nada que escribas. El servidor descarta la dirección IP y los encabezados de la conexión y no guarda registros de acceso. No tratamos datos personales sensibles.</p>
 
     <h2>Para qué se usan</h2>
-    <p>Única finalidad: estimar qué tan difícil es cada pregunta y detectar preguntas defectuosas, para que la práctica se adapte mejor a todos. No se usan para publicidad, perfiles, evaluaciones individuales ni se venden.</p>
+    <p>Única finalidad: estimar qué tan difícil es cada pregunta y detectar y corregir preguntas defectuosas, para que la práctica se adapte mejor a todos. No se usan para publicidad, perfiles, evaluaciones individuales ni se venden.</p>
 
     <h2>Tu consentimiento</h2>
     <p>La telemetría sólo se activa si marcas la casilla correspondiente. Si eres menor de 18 años, actívala sólo con el permiso de tu madre, padre o tutor. Puedes revocar tu consentimiento en cualquier momento apagándola en Ajustes; la práctica funciona igual sin ella.</p>

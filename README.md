@@ -125,6 +125,11 @@ nuevo. El navegador conserva una copia de cada paquete enviado, así el alumno p
 identificar a nadie y el servidor no puede ligar sesiones entre sí. Borrar todo el progreso pide primero
 borrar lo enviado.
 
+**Reportar una pregunta:** tras responder en práctica, “Reportar un problema con esta pregunta” manda al Worker
+(`POST /v1/reports`) sólo el id de la pregunta, su versión, la del banco y un motivo de una lista cerrada (sin texto
+libre); no depende de la telemetría. `node pipeline/reports.mjs [--days 30]` lista las más reportadas. Sin
+`VITE_TELEMETRY_URL`, el enlace abre un correo al contacto de `app/brand.ts`.
+
 ## Estado del banco (14 dic 2026)
 
 Metas de `content/targets.yaml` cumplidas: 2,400 reactivos de Matemáticas, 150 lecturas, 100 segmentos y
@@ -141,7 +146,6 @@ Pendientes de calidad:
 - Dominio propio (hoy: GitHub Pages).
 - Muestra humana de los lotes antes de publicar (`npx vite-node pipeline/publish.ts -- batches`).
 - Validar el aviso de privacidad con la escuela.
-- Cuenta de Cloudflare: `wrangler d1 create`, `database_id` y `ALLOWED_ORIGIN` en `worker/wrangler.toml`.
 - Conteo oficial vigente de reactivos por parte (70 / 55 viene de fuentes secundarias).
 
 ## Licencia

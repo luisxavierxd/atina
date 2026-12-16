@@ -63,6 +63,19 @@ describe('Worker de telemetría', () => {
     expect((await del(`/v1/sessions/${packet.s}`, 'https://malo.example')).status).toBe(403);
     expect(rows).toHaveLength(1);
   });
+  it('guarda un reporte válido con fecha y sin texto libre', async () => {
+    const { e, rows } = env();
+    const rep = (body: unknown, origin = ORIGIN) => handle(new Request('https://w.example/v1/reports', { method: 'POST', body: JSON.stringify(body), headers: { origin, 'content-type': 'application/json' } }), e);
+    const ok = { i: 'lectura-0012:q3', iv: 2, v: 'content@2026-12-15+2772', why: 'clave' };
+    expect((await rep(ok)).status).toBe(202);
+    expect(rows[0].slice(0, 4)).toEqual(['lectura-0012:q3', 2, 'content@2026-12-15+2772', 'clave']);
+    expect(rows[0][4]).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect((await rep({ ...ok, why: 'me cae mal' })).status).toBe(400);
+    expect((await rep({ ...ok, nota: 'Soy Ana' })).status).toBe(400);
+    expect((await rep({ ...ok, i: 'x; DROP TABLE' })).status).toBe(400);
+    expect((await rep(ok, 'https://otro.example')).status).toBe(403);
+    expect(rows).toHaveLength(1);
+  });
   it('rechaza cuerpos enormes', async () => {
     const { e } = env();
     expect((await handle(post('x'.repeat(40_000)), e)).status).toBe(413);

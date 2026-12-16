@@ -85,3 +85,48 @@ export async function deleteSent(): Promise<number> {
   }
   return failed;
 }
+
+export const REPORT_REASONS = [
+  ['clave', 'La respuesta marcada como correcta está mal'],
+  ['varias', 'Hay más de una respuesta correcta'],
+  ['confusa', 'La pregunta no se entiende o le falta información'],
+  ['dibujo', 'Algo se ve mal (fórmula, tabla, texto)'],
+  ['otro', 'Otro problema'],
+] as const;
+export type ReportReason = (typeof REPORT_REASONS)[number][0];
+
+const REPORTED = 'reportadas';
+export function alreadyReported(id: string): boolean {
+  try {
+    return (JSON.parse(localStorage.getItem(REPORTED) ?? '[]') as string[]).includes(id);
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Reporte de una pregunta: es una acción explícita del alumno, así que no depende de la telemetría.
+ * Sólo viaja el id de la pregunta, su versión, la del banco y un motivo de la lista; nada de texto libre.
+ */
+export async function reportQuestion(id: string, itemVersion: number, why: ReportReason): Promise<boolean> {
+  if (!ENDPOINT) return false;
+  try {
+    const res = await fetch(`${ENDPOINT}/v1/reports`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ i: id, iv: itemVersion, v: store.content.bank.version, why }),
+      credentials: 'omit',
+      referrerPolicy: 'no-referrer',
+    });
+    if (!res.ok) return false;
+    try {
+      const list = JSON.parse(localStorage.getItem(REPORTED) ?? '[]') as string[];
+      localStorage.setItem(REPORTED, JSON.stringify([...list, id].slice(-500)));
+    } catch {
+      /* sin almacenamiento: sólo se pierde el aviso de “ya reportada” */
+    }
+    return true;
+  } catch {
+    return false;
+  }
+}

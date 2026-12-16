@@ -45,7 +45,10 @@ async function run(name, viewport, theme) {
     }
     await page.click('[data-main]');
     await page.waitForSelector('.feedback');
-    if (i === 0) await shot('05-retro');
+    if (i === 0) {
+      await shot('05-retro');
+      if (!(await page.$('.report, .fb-slot a[href^="mailto"], .report-done'))) throw new Error('falta “Reportar un problema” en la retroalimentación');
+    }
     await page.click('[data-main]');
     await page.waitForTimeout(150);
   }

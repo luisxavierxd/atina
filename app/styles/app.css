@@ -166,6 +166,13 @@ a.bubble-card:hover { border-color: var(--sec, var(--accent)); }
 .solution p:last-child { margin-bottom: 0; }
 .hint { padding: 10px 14px; border-radius: var(--radius); background: var(--accent-soft); border-left: 3px solid var(--accent); }
 details.distractors summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.report { margin-top: 10px; }
+.report summary, .report-done, .fb-slot a[href^="mailto"] { color: var(--text-muted); font-size: 0.85rem; }
+.report summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; gap: 6px; }
+.report svg, .fb-slot a[href^="mailto"] svg { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; }
+.report fieldset { border: 0; padding: 0; margin: 0; }
+.report__opt { display: flex; gap: 10px; align-items: center; min-height: 44px; }
+.report__opt input { width: 20px; height: 20px; flex: none; }
 
 /* ===== Rejilla de respuesta abierta ===== */
 .grid-entry { display: grid; gap: 12px; justify-items: start; }

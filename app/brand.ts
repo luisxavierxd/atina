@@ -6,6 +6,6 @@ export const APP = {
   /** Responsable del tratamiento para el aviso de privacidad (LFPDPPP). */
   owner: 'Luis Xavier García Pimentel Ascencio',
   contact: 'luisxaviergpa@proton.me',
-  privacyUpdated: '2026-12-14',
+  privacyUpdated: '2026-12-16',
   description: 'Práctica adaptativa para exámenes de admisión: estima tu nivel por habilidad y tu puntaje con intervalo. Sin cuentas ni datos personales.',
 };

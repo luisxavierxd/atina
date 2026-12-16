@@ -5,6 +5,8 @@ import { checkGrid, isValidGridEntry } from '../../engine/grid';
 import type { Question } from '../content';
 import { md, esc } from '../md';
 import { ICON, LETTERS, announce } from '../ui';
+import { APP } from '../brand';
+import { REPORT_REASONS, alreadyReported, reportQuestion, telemetryConfigured, type ReportReason } from '../telemetry';
 import { gridInput, type GridInput } from './grid-input';
 
 export interface AnswerResult { correct: boolean; usedSolution: boolean; hintUsed: boolean; response: string; ms: number }
@@ -125,10 +127,42 @@ export function renderItem(container: HTMLElement, o: ItemViewOptions) {
       ${keyLine}
       <div class="solution">${md(q.solution)}</div>
       ${others ? `<details class="distractors"><summary>¿Por qué fallan las demás opciones?</summary><ul>${others}</ul></details>` : ''}
-    </div>`;
+    </div>
+    ${reportHtml()}`;
+    wireReport();
     announce(`${title}.`);
     fbSlot.focus({ preventScroll: true });
     fbSlot.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+
+  const reportHtml = () => {
+    const id = o.question.id;
+    if (alreadyReported(id)) return '<p class="small muted report-done">Ya reportaste esta pregunta. Gracias.</p>';
+    if (!telemetryConfigured())
+      return `<p class="small"><a href="mailto:${esc(APP.contact)}?subject=${encodeURIComponent(`Reporte de pregunta ${id}`)}">${ICON.flag}Reportar un problema con esta pregunta</a></p>`;
+    return `<details class="report"><summary>${ICON.flag}Reportar un problema con esta pregunta</summary>
+      <form class="stack report__form"><fieldset><legend class="small">¿Qué está mal?</legend>
+        ${REPORT_REASONS.map(([k, label]) => `<label class="report__opt"><input type="radio" name="why" value="${k}" required> ${label}</label>`).join('')}
+      </fieldset>
+      <p class="small muted">Sólo se envía cuál pregunta es y el motivo; nada sobre ti.</p>
+      <button type="submit" class="btn btn--small">Enviar reporte</button><p class="small report__msg" role="status"></p></form></details>`;
+  };
+  const wireReport = () => {
+    const form = fbSlot.querySelector<HTMLFormElement>('.report__form');
+    form?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const why = new FormData(form).get('why') as ReportReason | null;
+      if (!why) return;
+      const btn = form.querySelector<HTMLButtonElement>('button')!;
+      btn.disabled = true;
+      const sent = await reportQuestion(o.question.id, o.question.item.version, why);
+      const msg = form.querySelector<HTMLElement>('.report__msg')!;
+      if (sent) form.closest('details')!.outerHTML = '<p class="small muted report-done" role="status">Gracias, lo revisaremos.</p>';
+      else {
+        msg.textContent = 'No se pudo enviar. Revisa tu conexión e inténtalo otra vez.';
+        btn.disabled = false;
+      }
+    });
   };
 
   if (isGrid) {
