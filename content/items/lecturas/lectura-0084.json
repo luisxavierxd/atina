@@ -1,6 +1,6 @@
 {
   "id": "lectura-0084",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0084",
   "questions": [
@@ -26,7 +27,7 @@
         }
       ],
       "b": -1.4,
-      "stem": "En el primer párrafo, la expresión “caminaba como si cada paso fuera una pregunta” sugiere que Canela",
+      "stem": "En el primer párrafo, la comparación “caminaba como si cada paso fuera una pregunta” sugiere que Canela",
       "options": [
         "avanzaba despacio y con cautela, como tanteando el terreno.",
         "corría con alegría por los caminos del rancho.",

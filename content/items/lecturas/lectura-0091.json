@@ -1,6 +1,6 @@
 {
   "id": "lectura-0091",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0091",
   "questions": [
@@ -105,7 +106,7 @@
         }
       ],
       "b": -0.4,
-      "stem": "En el último párrafo, al llamar al zapato viejo “una biografía sin palabras” (línea 33), el autor emplea",
+      "stem": "En el último párrafo, ¿qué recurso literario emplea el autor al llamar al zapato viejo “una biografía sin palabras” (línea 33)?",
       "options": [
         "una comparación que usa la palabra “como” para unir dos ideas.",
         "una metáfora que presenta las huellas del uso como una historia de vida.",

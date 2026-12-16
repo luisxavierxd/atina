@@ -1,6 +1,6 @@
 {
   "id": "lectura-0092",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0092",
   "questions": [
@@ -26,7 +27,7 @@
         }
       ],
       "b": 0.9,
-      "stem": "En el segundo párrafo, ¿qué significa que las casas fueron {{tasadas}}?",
+      "stem": "En el segundo párrafo, ¿qué significa que las casas fueron “tasadas” (línea 13)?",
       "options": [
         "Valoradas para fijar su precio.",
         "Reconstruidas con mejores materiales.",
@@ -131,7 +132,7 @@
         }
       ],
       "b": 1.5,
-      "stem": "La frase de don Eusebio sobre que el agua {{tiene derecho a llegar tarde}} sugiere que",
+      "stem": "La frase de don Eusebio sobre que el agua “tiene derecho a llegar tarde” (línea 24) sugiere que",
       "options": [
         "los vecinos esperaban más lluvia.",
         "la obra se impuso con prisa y sin considerar lo que se perdería con ella.",

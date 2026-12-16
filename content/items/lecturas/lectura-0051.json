@@ -1,6 +1,6 @@
 {
   "id": "lectura-0051",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jwge-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0051",
   "questions": [
@@ -105,7 +106,7 @@
         }
       ],
       "b": -1.1,
-      "stem": "En el cuento, el narrador conoce lo que piensa don Ramiro (“Pensaba que el muchacho tenía buenas manos pero poca calma”). ¿Qué efecto produce esto en el lector?",
+      "stem": "El cuento se narra desde el punto de vista de un narrador omnisciente que conoce lo que piensa don Ramiro (“Pensaba que el muchacho tenía buenas manos pero poca calma”). ¿Qué efecto produce esto en el lector?",
       "options": [
         "Hace creer al lector que don Ramiro está molesto con Tobías.",
         "Impide saber qué siente Tobías ante la masa.",

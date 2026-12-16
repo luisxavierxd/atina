@@ -1,6 +1,6 @@
 {
   "id": "lectura-0059",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0059",
   "questions": [
@@ -52,7 +53,7 @@
         }
       ],
       "b": 0.8,
-      "stem": "En el tercer párrafo, ¿qué efecto produce la frase del capitán “El metal asciende de oficio” (línea 27) en relación con la postura del narrador?",
+      "stem": "En el tercer párrafo, ¿qué efecto produce la personificación del metal en la frase del capitán “El metal asciende de oficio” (línea 27), en relación con la postura del narrador?",
       "options": [
         "Revela que el oficial admira el trabajo artesanal que implicó fundir la campana.",
         "Pone de relieve la ironía de presentar la destrucción de un símbolo comunitario como una mejora.",

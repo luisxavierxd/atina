@@ -1,6 +1,6 @@
 {
   "id": "lectura-0101",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0101",
   "questions": [
@@ -52,7 +53,7 @@
         }
       ],
       "b": 0,
-      "stem": "En el tercer párrafo, la frase {{hizo el trabajo de una lupa}} significa que la espera",
+      "stem": "En el tercer párrafo, la frase “hizo el trabajo de una lupa” (línea 21) significa que la espera",
       "options": [
         "volvió más pequeño el deseo.",
         "causó daño en la vista.",

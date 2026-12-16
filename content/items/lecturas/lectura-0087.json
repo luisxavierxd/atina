@@ -1,6 +1,6 @@
 {
   "id": "lectura-0087",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0087",
   "questions": [
@@ -52,7 +53,7 @@
         }
       ],
       "b": 0,
-      "stem": "En el tercer párrafo, “de esos que parecen haber nacido ya con corbata” es un recurso que sirve para",
+      "stem": "En el tercer párrafo, la expresión figurada “de esos que parecen haber nacido ya con corbata” es un recurso literario que sirve para",
       "options": [
         "indicar que el hombre era muy joven.",
         "exagerar con humor lo formal y serio que parecía el cliente.",

@@ -58,6 +58,7 @@ for (const it of c.items) {
     const tag = 'qid' in q ? `${q.qid}: ` : '';
     if (new Set(q.options.map((o) => o.trim().toLowerCase())).size !== 4) probs.push(`${tag}opciones repetidas`);
     if (/línea \?|Líneas \?/.test([q.stem, ...q.options].join(' '))) probs.push(`${tag}referencia de línea sin resolver`);
+    if (/\{\{/.test([q.stem, ...q.options, ...(q.explanations ?? []), q.solution ?? '', q.hint ?? ''].join(' '))) probs.push(`${tag}marcador {{…}} sin resolver`);
     if (/[«»]/.test([q.stem, ...q.options, ...(q.explanations ?? []), q.solution ?? ''].join(' '))) probs.push(`${tag}comillas angulares (usa “ ” y ‘ ’)`);
   }
   if (it.type === 'passage-set') {

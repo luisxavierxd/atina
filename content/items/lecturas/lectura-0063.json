@@ -1,6 +1,6 @@
 {
   "id": "lectura-0063",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-tnsn-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q3: nota: Formato de cita defectuoso: anida comillas latinas (“”) e inserta “(línea 18)” dentro de la frase citada."
+    "notes": "llm: q3: nota: Formato de cita defectuoso: anida comillas latinas (“”) e inserta “(línea 18)” dentro de la frase citada. | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0063",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": -1.3,
-      "stem": "¿Qué efecto producen en el cuento los refranes con los que responde Chispa?",
+      "stem": "¿Qué efecto produce en el cuento el recurso de que Chispa responda casi todo con refranes?",
       "options": [
         "Aumentan el misterio, porque revelan que Chispa oculta información sobre las plantas.",
         "Enseñan a Mariana, paso a paso, cómo cuidar la albahaca.",

@@ -1,6 +1,6 @@
 {
   "id": "lectura-0014",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q3: nota: La opción D es débil, pero no defendible. La opción A es la única que enlaza con el problema previo, que era la distorsión de los relatos de boca en boca (líneas 5-6). | llm: q4: nota: La pregunta depende de la anterior (\"la pregunta anterior\"), lo que hace que el reactivo no sea independiente. La clave D se apoya en que nadie discutió sobre las fechas ni las medidas, es decir, en que la información fue exacta. Las opciones A, B y C describen la situación o la logística, pero no m"
+    "notes": "llm: q3: nota: La opción D es débil, pero no defendible. La opción A es la única que enlaza con el problema previo, que era la distorsión de los relatos de boca en boca (líneas 5-6). | llm: q4: nota: La pregunta depende de la anterior (\"la pregunta anterior\"), lo que hace que el reactivo no sea independiente. La clave D se apoya en que nadie discutió sobre las fechas ni las medidas, es decir, en que la información fue exacta. Las opciones A, B y C describen la situación o la logística, pero no m | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0014",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": -1.1,
-      "stem": "En la línea 6, la comparación sirve para destacar que las noticias",
+      "stem": "En la línea 6, la comparación “como agua que se derrama al pasar de un cántaro a otro” sirve para destacar que las noticias",
       "options": [
         "se perdían o se alteraban al transmitirse de persona en persona.",
         "llegaban con abundancia gracias al trabajo de los arrieros.",

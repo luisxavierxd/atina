@@ -1,6 +1,6 @@
 {
   "id": "lectura-0033",
-  "version": 1,
+  "version": 3,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16 | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0033",
   "questions": [
@@ -78,7 +79,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "La comparación {{como se levanta a un animal dormido}} sugiere que el boticario tomó el auricular con",
+      "stem": "La comparación “como se levanta a un animal dormido” sugiere que el boticario tomó el auricular con",
       "options": [
         "violencia y enojo.",
         "cuidado y cierto temor.",
@@ -157,7 +158,7 @@
         }
       ],
       "b": 0.8,
-      "stem": "La conclusión del cronista, {{no acortó las distancias: las volvió audibles}}, quiere decir que el teléfono",
+      "stem": "La conclusión del cronista, “no acortó las distancias: las volvió audibles” (líneas 36–37), quiere decir que el teléfono",
       "options": [
         "permitió que los pueblos quedaran más cerca unos de otros en poco tiempo.",
         "no eliminó la lejanía, pero hizo que se pudiera percibir y sentir a través de la voz.",

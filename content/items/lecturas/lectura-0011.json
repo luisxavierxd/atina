@@ -1,6 +1,6 @@
 {
   "id": "lectura-0011",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q1: nota: Sin problemas graves. En el contexto (renglones subrayados, anotaciones) 'intervenido' significa 'con marcas o modificaciones de lectores'. Los distractores son plausibles pero claramente distintos. | llm: q3: nota: La clave es consistente con las líneas 32-34. Notación: la pregunta dice 'se puede inferir', pero la idea está dicha casi literalmente en el texto, por lo que es más una comprensión directa que una inferencia. | llm: q4: nota: La clave coincide con la opinión explícita"
+    "notes": "llm: q1: nota: Sin problemas graves. En el contexto (renglones subrayados, anotaciones) 'intervenido' significa 'con marcas o modificaciones de lectores'. Los distractores son plausibles pero claramente distintos. | llm: q3: nota: La clave es consistente con las líneas 32-34. Notación: la pregunta dice 'se puede inferir', pero la idea está dicha casi literalmente en el texto, por lo que es más una comprensión directa que una inferencia. | llm: q4: nota: La clave coincide con la opinión explícita | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0011",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "En la línea 28, la metáfora del \"puente silencioso\" sirve principalmente para",
+      "stem": "En la línea 28, la metáfora del “puente silencioso” sirve principalmente para",
       "options": [
         "destacar la calma que reinaba en el taller cerrado del abuelo.",
         "describir una construcción antigua que aparece en el libro del valle.",
@@ -67,7 +67,7 @@
         "Correcta. La narradora compara los márgenes anotados con un puente porque enlazan testimonios de la bisabuela, el abuelo y otras manos de épocas diversas.",
         "Incorrecta. El adjetivo \"silencioso\" alude a que la comunicación ocurre por escrito sobre el papel, no a una falta de diálogo entre familiares."
       ],
-      "solution": "En el cuarto párrafo, Emilia descubre apuntes de su bisabuela, su abuelo y otras manos en el mismo libro y describe los márgenes como un \"puente silencioso que unía distintas épocas\", destacando la conexión intergeneracional.",
+      "solution": "En el cuarto párrafo, Emilia descubre apuntes de su bisabuela, su abuelo y otras manos en el mismo libro y describe los márgenes como un “puente silencioso que unía distintas épocas”, destacando la conexión intergeneracional.",
       "hint": "Observa qué elementos se enumeran justo antes de la expresión y qué verbo sigue a \"puente silencioso\"."
     },
     {

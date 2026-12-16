@@ -81,7 +81,7 @@ const lineRef = ({ from, to }) => (from === to ? `línea ${from}` : `líneas ${f
  * significa”), se conserva el texto: “fragmento” (línea N). Comillas alrededor del marcador se absorben.
  */
 export function resolveRefs(text, parts, problems) {
-  return text.replace(/([«“‘"]?)\{\{L:([^}]+)\}\}([»”’"]?)/g, (_m, _open, frag, _close, offset, whole) => {
+  return text.replace(/([«“‘"]?)\{\{(?:L:)?([^}]+)\}\}([»”’"]?)/g, (_m, _open, frag, _close, offset, whole) => {
     const r = locate(parts, frag);
     if (!r) {
       problems.push(`referencia no encontrada: «${frag}»`);

@@ -1,6 +1,6 @@
 {
   "id": "lectura-0099",
-  "version": 1,
+  "version": 3,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16 | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0099",
   "questions": [
@@ -26,7 +27,7 @@
         }
       ],
       "b": -0.2,
-      "stem": "En el primer párrafo, la lluvia se describe como si {{llamara}} con timidez al techo. Este recurso se llama",
+      "stem": "En el primer párrafo, ¿qué recurso literario se emplea al describir el tamborileo de la lluvia como de “dedos que no se atreven a llamar”?",
       "options": [
         "ironía, porque dice lo contrario de lo que piensa.",
         "onomatopeya, porque imita directamente un sonido.",
@@ -52,7 +53,7 @@
         }
       ],
       "b": 0,
-      "stem": "En el segundo párrafo, ¿qué significa {{alero}}?",
+      "stem": "En el segundo párrafo, ¿qué significa “alero” (línea 7)?",
       "options": [
         "El hueco de una escalera.",
         "Una parte del techo que sobresale de la pared.",

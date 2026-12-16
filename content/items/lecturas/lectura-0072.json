@@ -1,6 +1,6 @@
 {
   "id": "lectura-0072",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0072",
   "questions": [
@@ -52,7 +53,7 @@
         }
       ],
       "b": 0.4,
-      "stem": "En el segundo párrafo, ¿qué efecto busca el narrador al decir que una ventana entreabierta “le prestaba aire” (línea 15) a un magistrado rígido?",
+      "stem": "En el segundo párrafo, ¿qué efecto busca el narrador con la metáfora de la ventana entreabierta que “le prestaba aire” (línea 15) a un magistrado rígido?",
       "options": [
         "Sugerir que el taller carecía de buena ventilación durante las sesiones.",
         "Criticar la falta de naturalidad con que don Ignacio pintaba los rostros.",

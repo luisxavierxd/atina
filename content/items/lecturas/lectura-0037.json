@@ -1,6 +1,6 @@
 {
   "id": "lectura-0037",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0037",
   "questions": [
@@ -52,7 +53,7 @@
         }
       ],
       "b": 0.8,
-      "stem": "En el Texto A, la frase {{El argumento confunde el registro con el homenaje}} significa que",
+      "stem": "En el Texto A, la frase “El argumento confunde el registro con el homenaje” (líneas 9–10) significa que",
       "options": [
         "conservar la historia en archivos es distinto de honrar a alguien con un nombre en la calle.",
         "los archivos y los homenajes públicos son lo mismo.",
@@ -131,7 +132,7 @@
         }
       ],
       "b": 0.5,
-      "stem": "En {{sin amputar el paisaje}}, el verbo “amputar” se usa para decir que",
+      "stem": "En “sin amputar el paisaje” (líneas 41–42), el verbo “amputar” se usa para decir que",
       "options": [
         "se dañaría el aspecto de la avenida con obras de construcción.",
         "se cambiaría el nombre de otra calle.",

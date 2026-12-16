@@ -1,6 +1,6 @@
 {
   "id": "lectura-0102",
-  "version": 1,
+  "version": 3,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16 | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0102",
   "questions": [
@@ -26,7 +27,7 @@
         }
       ],
       "b": 0.9,
-      "stem": "En el primer párrafo, la comparación con {{un cirujano que olvidó coser}} tiene como efecto principal",
+      "stem": "En el primer párrafo, la comparación con “un cirujano que olvidó coser” tiene como efecto principal",
       "options": [
         "probar que los finales abiertos son un error médico.",
         "demostrar que los autores carecen de formación técnica.",
@@ -78,7 +79,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En el tercer párrafo, ¿qué significa que el final abierto no debe ser {{coartada}}?",
+      "stem": "En el tercer párrafo, ¿qué significa que el final abierto no debe ser “coartada” (línea 20)?",
       "options": [
         "Una conclusión previsible.",
         "Un recurso elegante.",

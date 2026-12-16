@@ -1,6 +1,6 @@
 {
   "id": "lectura-0093",
-  "version": 1,
+  "version": 3,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
     "reviewer": "copilot:auto",
-    "notes": "revisor copilot marcó; verificado por Claude Code: la clave es correcta"
+    "notes": "revisor copilot marcó; verificado por Claude Code: la clave es correcta | enunciado de lit-recursos reescrito 2026-12-16 | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0093",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": 0.8,
-      "stem": "En la acotación inicial, el detalle de que Tomás {{lava una taza con exceso de cuidado}} sirve para sugerir que",
+      "stem": "En la acotación inicial, el detalle de que Tomás “lava una taza con exceso de cuidado” sirve para sugerir que",
       "options": [
         "la taza es muy valiosa.",
         "Tomás quiere quedarse con la taza.",
@@ -53,7 +53,7 @@
         }
       ],
       "b": 0.9,
-      "stem": "Cuando la acotación indica que Inés responde {{(Seca.)}}, se entiende que lo hace",
+      "stem": "Cuando la acotación indica que Inés responde “(Seca.)” (línea 12), se entiende que lo hace",
       "options": [
         "con la voz cansada.",
         "de manera cortante y sin calidez.",
@@ -132,7 +132,7 @@
         }
       ],
       "b": 1.5,
-      "stem": "Cuando Inés dice que el reloj {{siempre fue más grande de lo que parecía}}, la frase puede entenderse además como una referencia a",
+      "stem": "Cuando Inés dice que el reloj “siempre fue más grande de lo que parecía” (líneas 26–27), la frase puede entenderse además como una referencia a",
       "options": [
         "la falta de espacio en la cocina.",
         "la importancia emocional del padre en la familia.",

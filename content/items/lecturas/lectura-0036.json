@@ -1,6 +1,6 @@
 {
   "id": "lectura-0036",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q2: nota: La lectura presenta una leve imprecisión en la línea 1 al decir “Cada domingo”, aunque la línea 3 aclara que es “el único día del mes” y la línea 15 indica “doce domingos gratuitos”. | llm: q4: nota: La razón es exactamente 24 (18 000/12 = 1 500 frente a 18 000/288 = 62.5), por lo que “Alrededor de” es innecesario."
+    "notes": "llm: q2: nota: La lectura presenta una leve imprecisión en la línea 1 al decir “Cada domingo”, aunque la línea 3 aclara que es “el único día del mes” y la línea 15 indica “doce domingos gratuitos”. | llm: q4: nota: La razón es exactamente 24 (18 000/12 = 1 500 frente a 18 000/288 = 62.5), por lo que “Alrededor de” es innecesario. | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0036",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": 0.5,
-      "stem": "Al decir que ve la fila de los domingos como {{Yo la veo como una confesión}}, el autor da a entender que",
+      "stem": "Al decir sobre la fila de los domingos “Yo la veo como una confesión” (líneas 5–6), el autor da a entender que",
       "options": [
         "el museo reconoce haber cometido un error en su administración.",
         "el museo recibe más visitantes extranjeros que locales.",
@@ -132,7 +132,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "En {{el boleto se conserve para el visitante foráneo}}, la palabra “foráneo” se refiere al visitante",
+      "stem": "En “el boleto se conserve para el visitante foráneo” (líneas 27–28), la palabra “foráneo” se refiere al visitante",
       "options": [
         "que acude con frecuencia.",
         "que no paga entrada.",

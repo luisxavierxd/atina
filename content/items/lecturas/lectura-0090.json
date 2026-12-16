@@ -1,6 +1,6 @@
 {
   "id": "lectura-0090",
-  "version": 2,
+  "version": 3,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
     "reviewer": "copilot:auto",
-    "notes": "revisor copilot: q5: opción A contradecía el texto (escalones mojados); corregida (Claude Code)"
+    "notes": "revisor copilot: q5: opción A contradecía el texto (escalones mojados); corregida (Claude Code) | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0090",
   "questions": [
@@ -158,7 +158,7 @@
         }
       ],
       "b": 0.9,
-      "stem": "Cuando el inspector dice “Debe de ser un ladrón muy limpio”, emplea",
+      "stem": "¿Qué recurso expresivo emplea el inspector cuando dice “Debe de ser un ladrón muy limpio”?",
       "options": [
         "una ironía para señalar que la versión del administrador no es creíble.",
         "un elogio sincero al ladrón.",

@@ -1,6 +1,6 @@
 {
   "id": "lectura-0040",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0040",
   "questions": [
@@ -105,7 +106,7 @@
         }
       ],
       "b": -0.9,
-      "stem": "En la línea 29, ¿con qué propósito compara el maestro Nicolás a la banda con un telar?",
+      "stem": "En la línea 29, ¿con qué propósito emplea el maestro Nicolás la metáfora de la banda como un telar?",
       "options": [
         "Para sugerir que ensayar en grupo requiere tantas horas de trabajo como tejer una prenda.",
         "Para indicar que los músicos mayores deben cubrir los errores de los integrantes más jóvenes.",

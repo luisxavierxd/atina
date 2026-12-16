@@ -1,6 +1,6 @@
 {
   "id": "lectura-0100",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0100",
   "questions": [
@@ -26,7 +27,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "En el primer párrafo, ¿qué significa que los alumnos entraban {{en tropel}}?",
+      "stem": "En el primer párrafo, ¿qué significa que los alumnos entraban “en tropel” (línea 4)?",
       "options": [
         "De manera ordenada y silenciosa.",
         "Uno por uno y despacio.",

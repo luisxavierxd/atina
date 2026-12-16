@@ -1,6 +1,6 @@
 {
   "id": "lectura-0094",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0094",
   "questions": [
@@ -52,7 +53,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En la entrada del 19 de octubre, ¿qué sugiere la comparación de la ciudad de quienes no abrieron con {{una sombra en una fotografía}}?",
+      "stem": "En la entrada del 19 de octubre, ¿qué sugiere la comparación de la ciudad de quienes no abrieron con “una sombra en una fotografía” (línea 17)?",
       "options": [
         "Que el padrón fue alterado con fotografías.",
         "Que los censistas eran poco profesionales.",
@@ -131,7 +132,7 @@
         }
       ],
       "b": 1,
-      "stem": "En la última entrada, ¿qué significa que al archivero le pareció {{indecente}} guardar las cartas con un número?",
+      "stem": "En la última entrada, ¿qué significa que al archivero le pareció “indecente” (línea 30) guardar las cartas con un número?",
       "options": [
         "Que le parecía sucio hacerlo.",
         "Que lo consideraba impropio e irrespetuoso con la intimidad de las cartas.",

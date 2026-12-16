@@ -1,6 +1,6 @@
 {
   "id": "lectura-0034",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q5: nota: Notación inconsistente: se usa {{con cierta alevosía}} en lugar de comillas (“con cierta alevosía”)."
+    "notes": "llm: q5: nota: Notación inconsistente: se usa {{con cierta alevosía}} en lugar de comillas (“con cierta alevosía”). | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0034",
   "questions": [
@@ -132,7 +132,7 @@
         }
       ],
       "b": 1.4,
-      "stem": "En el último párrafo, la expresión {{con cierta alevosía}} y la frase “no me disculpo” transmiten un tono",
+      "stem": "En el último párrafo, la expresión “con cierta alevosía” (línea 34) y la frase “no me disculpo” transmiten un tono",
       "options": [
         "de arrepentimiento sincero por haber aburrido al lector.",
         "de enojo hacia los lectores impacientes.",

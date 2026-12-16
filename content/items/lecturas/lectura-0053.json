@@ -1,6 +1,6 @@
 {
   "id": "lectura-0053",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jwge-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0053",
   "questions": [
@@ -26,7 +27,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En la oración “Aquí el cielo se ha ido a vivir al suelo, y el suelo, por cortesía, le devuelve su reflejo” (líneas 4–5), el autor emplea principalmente",
+      "stem": "¿Qué recurso literario emplea principalmente el autor en la oración “Aquí el cielo se ha ido a vivir al suelo, y el suelo, por cortesía, le devuelve su reflejo” (líneas 4–5)?",
       "options": [
         "personificación, para describir cómo los estanques reflejan el cielo como si ambos se trataran con cortesía",
         "hipérbole, para exagerar el calor de las salinas",

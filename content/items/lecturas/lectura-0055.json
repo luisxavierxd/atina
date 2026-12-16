@@ -1,6 +1,6 @@
 {
   "id": "lectura-0055",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q3: nota: Error de notación: la cita del enunciado está delimitada con llaves dobles {{...}} en lugar de comillas (“...”)."
+    "notes": "llm: q3: nota: Error de notación: la cita del enunciado está delimitada con llaves dobles {{...}} en lugar de comillas (“...”). | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0055",
   "questions": [
@@ -79,7 +79,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En el Texto A, la frase {{Una oficina llena el viernes por la tarde no es necesariamente una oficina productiva}} se usa para",
+      "stem": "En el Texto A, la frase “Una oficina llena el viernes por la tarde no es necesariamente una oficina productiva” (líneas 10–11) se usa para",
       "options": [
         "apoyar la idea de que quienes se quedan más tiempo trabajan mejor",
         "mostrar que los empleados deberían trabajar los viernes",

@@ -1,6 +1,6 @@
 {
   "id": "lectura-0083",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0083",
   "questions": [
@@ -157,7 +158,7 @@
         }
       ],
       "b": -0.6,
-      "stem": "¿Qué efecto produce que el cuento termine repitiendo el saludo con un movimiento de cabeza?",
+      "stem": "¿Qué efecto produce la estructura circular del cuento, que termina repitiendo el saludo con un movimiento de cabeza?",
       "options": [
         "Muestra que nada cambió después del apagón.",
         "Hace ver que el gesto es igual, pero ahora guarda un sentido distinto.",

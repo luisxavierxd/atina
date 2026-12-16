@@ -1,6 +1,6 @@
 {
   "id": "lectura-0004",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0004",
   "questions": [
@@ -52,7 +53,7 @@
         }
       ],
       "b": -1,
-      "stem": "En la línea 16, la descripción del río como “un gigante furioso de lodo y ramas” que “devoró” la pasarela sirve principalmente para",
+      "stem": "En la línea 16, la metáfora que convierte al río en “un gigante furioso de lodo y ramas” que “devoró” la pasarela sirve principalmente para",
       "options": [
         "resaltar la fuerza destructiva y violenta de la inundación.",
         "explicar el origen legendario del nombre de Santa Clara del Río.",

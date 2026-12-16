@@ -1,6 +1,6 @@
 {
   "id": "lectura-0098",
-  "version": 1,
+  "version": 3,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16 | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0098",
   "questions": [
@@ -26,7 +27,7 @@
         }
       ],
       "b": -0.2,
-      "stem": "En el texto, la acotación {{Pausa. Mira el boleto.}} sirve para",
+      "stem": "En el texto, la acotación “Pausa. Mira el boleto.” sirve para",
       "options": [
         "señalar que el autobús está por llegar.",
         "anunciar que Anselmo va a dormirse otra vez.",
@@ -52,7 +53,7 @@
         }
       ],
       "b": 0,
-      "stem": "Cuando Anselmo dice que decir “no vuelvo” {{es una forma de irse que no cuesta pasaje}}, quiere decir que",
+      "stem": "Cuando Anselmo dice que decir “no vuelvo” “es una forma de irse que no cuesta pasaje” (líneas 14–15), quiere decir que",
       "options": [
         "quien afirma que se va a ir, aunque no se vaya, ya se separa en espíritu sin gastar nada.",
         "Marta no tiene dinero para el boleto.",
@@ -131,7 +132,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "¿Qué idea sugiere el desenlace, cuando Marta guarda el boleto {{despacio, como si el papel pesara más que antes}}?",
+      "stem": "¿Qué idea sugiere el desenlace, cuando Marta guarda el boleto “despacio, como si el papel pesara más que antes” (líneas 41–42)?",
       "options": [
         "Que Marta teme perder el autobús.",
         "Que la conversación hizo más pesada y compleja su decisión de partir.",

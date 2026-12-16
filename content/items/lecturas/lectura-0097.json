@@ -1,6 +1,6 @@
 {
   "id": "lectura-0097",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0097",
   "questions": [
@@ -131,7 +132,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "En “las palomas no pagaban renta”, el recuerdo de la pregunta de Sofía niña sirve sobre todo para",
+      "stem": "En el texto, la anécdota de Sofía niña, que preguntaba por qué “las palomas no pagaban renta”, es un recurso que sirve sobre todo para",
       "options": [
         "explicar por qué hay palomas en la plaza.",
         "dar un toque cálido y humorístico que humaniza el recuerdo.",

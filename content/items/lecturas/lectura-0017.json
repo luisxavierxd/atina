@@ -1,6 +1,6 @@
 {
   "id": "lectura-0017",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q4: nota: La opción B también podría tener cierto apoyo, pero D es la que muestra directamente que actuó sin esperar pago. La pregunta 4 depende de la 3 (referencia “pregunta anterior”), lo cual es aceptable en este formato."
+    "notes": "llm: q4: nota: La opción B también podría tener cierto apoyo, pero D es la que muestra directamente que actuó sin esperar pago. La pregunta 4 depende de la 3 (referencia “pregunta anterior”), lo cual es aceptable en este formato. | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0017",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": -1.1,
-      "stem": "En la línea 24, el narrador describe el aviso impreso como “una puerta cerrada sin llave” principalmente para resaltar que",
+      "stem": "En la línea 24, la metáfora que presenta el aviso impreso como “una puerta cerrada sin llave” sirve principalmente para resaltar que",
       "options": [
         "las autoridades habían prohibido a los vecinos acercarse a los portales de la plaza.",
         "la información del pliego resultaba inaccesible para quienes no sabían leer.",

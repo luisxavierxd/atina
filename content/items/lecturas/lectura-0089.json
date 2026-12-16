@@ -1,6 +1,6 @@
 {
   "id": "lectura-0089",
-  "version": 1,
+  "version": 2,
   "type": "passage-set",
   "skills": [
     {
@@ -13,7 +13,8 @@
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto",
+    "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0089",
   "questions": [
@@ -26,7 +27,7 @@
         }
       ],
       "b": -0.2,
-      "stem": "En el primer párrafo, “el silencio apuntaba hacia él como un dedo” expresa que",
+      "stem": "En el primer párrafo, la personificación del silencio, que “apuntaba hacia él como un dedo”, expresa que",
       "options": [
         "Tomás había levantado la mano para hablar.",
         "los presentes sospechaban de Tomás aunque nadie lo dijera.",
