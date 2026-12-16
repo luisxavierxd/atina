@@ -62,7 +62,7 @@ function runExam(root: HTMLElement, r: Route) {
   void store.record({ kind: 'session', t: Date.now(), sessionId, mode: 'exam', phase: 'start' });
   const qList = (p: FormPart) => p.units.flatMap((u) => u.items.map((it) => ({ it, unit: u })));
 
-  root.innerHTML = `${topbar({ back: '#/', title: 'Salir' })}<main id="contenido" class="shell shell--wide stack" data-stage></main>
+  root.innerHTML = `${topbar({ back: '#/', title: 'Salir', focus: true })}<main id="contenido" class="shell shell--wide stack" data-stage></main>
     <div class="thumb-bar"><div class="thumb-bar__in"><button type="button" class="btn btn--ghost" data-prev>Anterior</button><button type="button" class="btn btn--primary" data-next>Siguiente</button></div></div>`;
   const stage = root.querySelector<HTMLElement>('[data-stage]')!;
   const prevBtn = root.querySelector<HTMLButtonElement>('[data-prev]')!;

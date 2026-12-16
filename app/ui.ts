@@ -1,5 +1,6 @@
 // Utilidades de interfaz: íconos, sección/color, burbujas y formato.
 import { MASTERY_LABEL, type Mastery } from '../engine/mastery';
+import { STREAK_RULE } from '../engine/gamification';
 import { esc } from './md';
 import { store } from './store';
 import { APP } from './brand';
@@ -63,9 +64,36 @@ export function daysUntil(date: string | null): number | null {
   return Math.round((d.getTime() - today.getTime()) / 86_400_000);
 }
 
-export function topbar(opts: { back?: string; title?: string } = {}) {
+/**
+ * Racha en la barra: anillo con lo de hoy (10 reactivos o 10 min) y días seguidos. Gris mientras hoy no
+ * cuenta. Sólo informa: nada de avisos que presionen.
+ */
+export function streakChip(): string {
+  const s = store.derived?.streak;
+  if (!s) return '';
+  const r = 13, len = 2 * Math.PI * r;
+  const left = Math.max(0, STREAK_RULE.answers - s.today.answers);
+  const label = `Racha: ${plural(s.current, 'día', 'días')}. ${s.todayDone ? 'Hoy ya cuenta.' : `Hoy: ${s.today.answers} de ${STREAK_RULE.answers} reactivos.`}`;
+  return `<a class="streak-chip${s.todayDone ? ' is-done' : ''}" href="#/" data-streak aria-label="${label}" title="${s.todayDone ? 'Hoy ya cuenta' : `Te faltan ${left} reactivos (o ${STREAK_RULE.minutes} min) para que hoy cuente`}">
+    <span class="streak-chip__ring" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="${r}" class="bg"/><circle cx="16" cy="16" r="${r}" class="fg" stroke-dasharray="${len.toFixed(1)}" stroke-dashoffset="${(len * (1 - s.todayProgress)).toFixed(1)}"/></svg>${ICON.fire}</span>
+    <b aria-hidden="true">${s.current}</b></a>`;
+}
+
+// En Inicio, el chip lleva al detalle de constancia en lugar de recargar la misma pantalla.
+document.addEventListener('click', (e) => {
+  const a = (e.target as HTMLElement).closest?.('[data-streak]');
+  const stats = document.getElementById('constancia');
+  if (a && stats) {
+    e.preventDefault();
+    stats.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+/** `focus`: práctica y simulacro en curso, sin racha en la barra para no distraer. */
+export function topbar(opts: { back?: string; title?: string; focus?: boolean } = {}) {
   return `<header class="topbar"><div class="topbar__in">
     ${opts.back ? `<a class="back" href="${opts.back}">${ICON.back}<span>${esc(opts.title ?? 'Volver')}</span></a><span style="margin-right:auto"></span>` : `<a class="topbar__brand" href="#/">${ICON.logo}<span>${esc(APP.name)}<small>${esc(store.content.profile.name)} · no oficial</small></span></a>`}
+    ${opts.focus ? '' : streakChip()}
     <a class="icon-btn" href="#/ajustes" aria-label="Ajustes">${ICON.gear}</a>
   </div></header>`;
 }

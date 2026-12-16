@@ -335,3 +335,15 @@ details > summary.small { min-height: 44px; display: flex; align-items: center; 
 .btn--danger:hover { filter: brightness(1.08); }
 .btn--danger svg { width: 18px; height: 18px; }
 :root[data-theme="dark"] .btn--danger { color: #1a0d0c; }
+
+/* ===== Racha en la barra ===== */
+.streak-chip { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 10px 0 4px; border-radius: 999px; border: 1px solid var(--line-strong); color: var(--text-muted); text-decoration: none; font: 800 1rem/1 var(--font-display); }
+.streak-chip:hover { border-color: var(--warn); }
+.streak-chip__ring { position: relative; display: inline-flex; width: 34px; height: 34px; align-items: center; justify-content: center; }
+.streak-chip__ring > svg:first-child { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.streak-chip__ring circle { fill: none; stroke-width: 3; }
+.streak-chip__ring .bg { stroke: var(--line); }
+.streak-chip__ring .fg { stroke: var(--warn); stroke-linecap: round; transition: stroke-dashoffset .6s ease; }
+.streak-chip__ring > svg:last-child { width: 17px; height: 17px; }
+.streak-chip.is-done { color: var(--text); border-color: color-mix(in srgb, var(--warn) 60%, transparent); background: var(--warn-bg); }
+.streak-chip.is-done .streak-chip__ring > svg:last-child { color: var(--warn); fill: color-mix(in srgb, var(--warn) 35%, transparent); }

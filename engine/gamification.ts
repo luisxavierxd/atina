@@ -51,6 +51,9 @@ export interface Streak {
   /** Días cubiertos por comodín en la racha actual. */
   freezesUsed: string[];
   freezeAvailableThisWeek: boolean;
+  /** Lo hecho hoy y qué tanto falta para que cuente (0–1). */
+  today: DayActivity;
+  todayProgress: number;
 }
 
 /**
@@ -60,7 +63,9 @@ export interface Streak {
 export function streak(events: readonly EngineEvent[], now: number): Streak {
   const act = activityByDay(events);
   const days = [...act.keys()].filter((k) => qualifies(act.get(k))).sort();
-  const todayDone = qualifies(act.get(dayKey(now)));
+  const today = act.get(dayKey(now)) ?? { answers: 0, ms: 0 };
+  const todayDone = qualifies(today);
+  const todayProgress = Math.min(1, Math.max(today.answers / STREAK_RULE.answers, today.ms / (STREAK_RULE.minutes * 60_000)));
 
   // Camina hacia atrás; un comodín sólo se confirma si más atrás hay otro día con racha.
   const walk = (from: number) => {
@@ -95,6 +100,8 @@ export function streak(events: readonly EngineEvent[], now: number): Streak {
     todayDone,
     freezesUsed: cur.freezes,
     freezeAvailableThisWeek: !cur.freezes.some((f) => weekKey(new Date(f + 'T12:00').getTime()) === thisWeek),
+    today,
+    todayProgress,
   };
 }
 

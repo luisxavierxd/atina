@@ -55,7 +55,7 @@ export function sessionView(root: HTMLElement, r: Route) {
     return { units: c.units, state: d.student.skills, review: d.review, skillWeight: c.skillWeight, now: Date.now(), rng: Math.random, used, allowed: plan.allowed };
   }
 
-  root.innerHTML = `${topbar({ back: '#/', title: 'Salir' })}
+  root.innerHTML = `${topbar({ back: '#/', title: 'Salir', focus: true })}
     <main id="contenido" class="shell shell--wide stack">
       <div class="spread"><h1 style="margin:0">${esc(plan.title)}</h1>
         <div class="row"><span class="q-progress mono" data-progress></span><span class="q-progress mono" data-clock></span>

@@ -65,8 +65,8 @@ export function homeView(root: HTMLElement) {
         .join('')}</ul>
     </section>
 
-    <section class="stats" aria-label="Constancia">
-      <div class="stat"><small>${ICON.fire.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px"')} Racha</small><b>${d.streak.current} ${d.streak.current === 1 ? 'día' : 'días'}</b><small>${d.streak.todayDone ? 'Hoy ya cuenta' : 'Hoy: 10 reactivos o 10 min'}${d.streak.freezeAvailableThisWeek ? ' · comodín disponible' : ' · comodín usado'}</small></div>
+    <section class="stats" id="constancia" aria-label="Constancia">
+      <div class="stat"><small>${ICON.fire.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px"')} Racha</small><b>${d.streak.current} ${d.streak.current === 1 ? 'día' : 'días'}</b><small>${d.streak.todayDone ? 'Hoy ya cuenta' : `Hoy llevas ${d.streak.today.answers} de 10 reactivos (o 10 min)`} · mejor: ${d.streak.best} · ${d.streak.freezeAvailableThisWeek ? 'comodín disponible' : 'comodín usado'}</small></div>
       <div class="stat"><small>Meta semanal</small><b>${d.weekAnswers} / ${d.weeklyGoal}</b><div class="meter"><span style="width:${weekPct}%"></span></div></div>
       <div class="stat"><small>Reactivos respondidos</small><b>${answered}</b><small>${d.badges.length} ${d.badges.length === 1 ? 'insignia' : 'insignias'}</small></div>
     </section>
