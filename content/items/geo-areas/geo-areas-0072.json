@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un mosaico de talavera tiene forma de paralelogramo con una base de $9\\text{ cm}$ y una altura de $4\\text{ cm}$. ¿Cuál es el área del mosaico, en centímetros cuadrados?",
   "options": [

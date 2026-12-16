@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dos rectas paralelas son cortadas por una secante. Dos ángulos colaterales internos miden $(3x+10)^\\circ$ y $(2x+30)^\\circ$. ¿Cuál es el valor de $x$?",
   "answer": "28",

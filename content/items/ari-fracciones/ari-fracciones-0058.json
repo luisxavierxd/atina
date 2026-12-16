@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El medidor de gasolina de una camioneta marca $\\frac{1}{3}$ de tanque. Después de cargar $30$ litros, el medidor marca $\\frac{3}{4}$ de tanque. ¿Cuál es la capacidad total, en litros, del tanque de la camioneta?",
   "options": [

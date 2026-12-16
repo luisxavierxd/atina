@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un torneo estatal de robótica en León, un conjunto de $5$ puntajes enteros positivos tiene una media aritmética de $16$, una mediana de $14$ y una moda única de $11$. ¿Cuál es el mayor valor posible para el puntaje más alto?",
   "options": [

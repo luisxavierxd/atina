@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un triángulo isósceles tiene un perímetro de $42\\text{ cm}$. Si la longitud de su base es $6\\text{ cm}$ menos que el doble de la longitud de uno de sus lados iguales, ¿cuánto mide la base, en centímetros?",
   "options": [

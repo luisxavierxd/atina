@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un congreso de ingeniería en San Luis Potosí se presentarán de manera consecutiva $4$ ponentes nacionales y $3$ ponentes extranjeros, todos distintos. Para equilibrar el programa, no puede haber dos ponentes extranjeros seguidos. ¿De cuántas maneras distintas puede ordenarse el programa de las $7$ conferencias?",
   "options": [

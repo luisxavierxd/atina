@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $x$ y $y$ son números reales tales que $x - y = 4$ y $x^2 + y^2 = 22$, ¿cuál es el valor de $x^3 - y^3$?",
   "options": [

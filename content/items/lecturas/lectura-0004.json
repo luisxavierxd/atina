@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0004",

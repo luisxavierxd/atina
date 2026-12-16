@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: Equivale a 1.6. Conviene indicar el formato de respuesta (fracción o decimal)."
   },
   "stem": "¿Cuál es el valor de $\\frac{2}{5} \\div 0.25$?",

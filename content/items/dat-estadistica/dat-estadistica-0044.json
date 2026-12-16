@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una escuela secundaria pública de San Luis Potosí se preguntó a $12$ alumnos cuántos hermanos tienen. Los resultados se muestran en la siguiente tabla:\n\n| Número de hermanos | Cantidad de alumnos |\n| :---: | :---: |\n| $0$ | $2$ |\n| $1$ | $3$ |\n| $2$ | $4$ |\n| $3$ | $2$ |\n| $4$ | $1$ |\n\n¿Cuál es la media aritmética del número de hermanos de estos $12$ alumnos?",
   "answer": "1.75",

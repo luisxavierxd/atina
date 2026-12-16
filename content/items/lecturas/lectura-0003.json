@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q2: nota: Menor: “casi cuatro de cada diez” se refiere a los casos con retiro de elementos (68% de los proyectos), no a los 140 inmuebles. Esto refuerza que A es incorrecta, pero D mezcla dos datos de subconjuntos distintos; sigue siendo la mejor sustentada. | llm: q4: nota: Depende de la respuesta de q3 (“pregunta anterior”). B es un distractor plausible, porque describe la causa comercial y no el efecto cultural."
   },
   "passageId": "lectura-0003",

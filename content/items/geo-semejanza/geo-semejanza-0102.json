@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Dos triángulos son semejantes. Un lado de $4\\text{ cm}$ del triángulo pequeño corresponde a un lado de $12\\text{ cm}$ del grande. Otro lado del pequeño mide $5\\text{ cm}$. ¿Cuánto mide su correspondiente en el grande?",
   "options": [

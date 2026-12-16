@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un terreno triangular $ABC$ tiene lados $AB=13\\text{ m}$, $BC=14\\text{ m}$ y $AC=15\\text{ m}$. ¿Cuál es la altura trazada desde $A$ sobre el lado $BC$?",
   "options": [

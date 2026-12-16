@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una pieza de cerámica tiene forma de triángulo rectángulo isósceles (con ángulos de $45^\\circ$, $45^\\circ$ y $90^\\circ$) cuya hipotenusa mide $9\\text{ cm}$. ¿Cuántos centímetros mide la altura trazada desde el vértice del ángulo recto hacia la hipotenusa?",
   "answer": "4.5",

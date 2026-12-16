@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un banderín de tela tiene forma de triángulo isósceles. Si cada uno de los dos ángulos interiores iguales mide $72^\\circ$, ¿cuánto mide el tercer ángulo interior?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El costo diario $C(x)$ (en miles de pesos) de operar una empacadora de aguacate en Michoacán en función de las $x$ toneladas procesadas se modela mediante $C(x) = x^2 - 6x + 14$. ¿Cuál es el costo diario mínimo, en miles de pesos?",
   "options": [

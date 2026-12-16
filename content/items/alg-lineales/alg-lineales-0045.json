@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $5x - 7 = 2x + 11$, ¿cuál es el valor de $x$?",
   "answer": "6",

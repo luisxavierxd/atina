@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El área de un terreno rectangular en un ejido está dada, en metros cuadrados, por la expresión $x^2 - 3x - 28$, con $x > 7$. ¿Cuál de las siguientes factorizaciones representa el área como el producto de su largo por su ancho?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una oficina de paquetería se pesan cajas de dos tamaños: medianas y grandes. Tres cajas medianas y una grande pesan $17$ kilogramos en total, mientras que una caja mediana y una grande pesan $9$ kilogramos en total. ¿Cuántos kilogramos pesa cada caja grande?",
   "options": [

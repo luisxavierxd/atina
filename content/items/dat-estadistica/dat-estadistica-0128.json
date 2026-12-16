@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En una gráfica circular de $480$ turistas que visitaron Bacalar, los sectores miden $120^\\circ$ (lancha), $90^\\circ$ (kayak), $75^\\circ$ (snorkel) y $75^\\circ$ (senderismo). ¿Cuántos turistas más eligieron la actividad más popular que la menos popular?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo rectángulo $ABC$ con ángulo recto en $B$, el ángulo $\\angle A$ mide $30^\\circ$ y la hipotenusa $AC$ mide $12\\text{ cm}$. Sobre el cateto $AB$ se ubica un punto $D$ tal que $CD = AD$. ¿Cuál es la longitud, en centímetros, del segmento $BD$?",
   "options": [

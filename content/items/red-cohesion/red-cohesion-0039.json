@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-sue0-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Ordena los enunciados.\n1. En síntesis, subrayar es útil solo cuando se hace con criterio.\n2. Subrayar ayuda a identificar las ideas centrales de un texto.\n3. Sin embargo, subrayar todo el párrafo anula esa ventaja.\n4. Solo debe marcarse lo esencial.",
   "options": [

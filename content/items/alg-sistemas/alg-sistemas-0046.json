@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un examen de $40$ preguntas, se otorgan $4$ puntos por cada respuesta correcta y se restan $2$ puntos por cada respuesta incorrecta. Si Sofía contestó todas las preguntas y obtuvo $106$ puntos en total, ¿cuántas preguntas contestó correctamente?",
   "answer": "31",

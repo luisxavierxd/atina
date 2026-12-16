@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una planta potabilizadora de Hermosillo el agua pasa por dos filtros independientes en serie. La probabilidad de que el primer filtro retenga una impureza es de $\\frac{3}{4}$. Si la probabilidad de que una impureza no sea retenida por ninguno de los dos filtros es de $\\frac{1}{20}$, ¿cuál es la probabilidad de que el segundo filtro retenga la impureza?",
   "options": [

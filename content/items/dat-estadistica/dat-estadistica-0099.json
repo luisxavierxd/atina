@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una papelería de Pachuca se registró en la siguiente tabla cuántos paquetes de hojas compraron los clientes durante una tarde, pero falta el número de clientes $k$ que compró $3$ paquetes:\n\n| Paquetes comprados | Número de clientes |\n| :---: | :---: |\n| $1$ | $4$ |\n| $2$ | $6$ |\n| $3$ | $k$ |\n| $4$ | $2$ |\n\nSi el promedio de paquetes comprados por cliente fue exactamente $2.5$, ¿cuál es el valor de $k$?",
   "options": [

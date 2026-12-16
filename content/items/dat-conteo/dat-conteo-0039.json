@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un examen de historia hay $2$ secciones: en la primera el estudiante debe elegir $2$ preguntas de $4$ disponibles, y en la segunda debe elegir $1$ pregunta de $3$ disponibles. ¿De cuántas maneras distintas puede seleccionar las preguntas que contestará?",
   "options": [

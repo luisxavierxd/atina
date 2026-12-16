@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un edificio de oficinas en Guadalajara, la planta baja corresponde al nivel $0$ y los sótanos se numeran con enteros negativos. Si un elevador parte del nivel $-3$ y sube $8$ niveles, ¿en qué nivel se detiene?",
   "options": [

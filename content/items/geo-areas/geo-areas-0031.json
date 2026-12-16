@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una escuela primaria de Oaxaca se va a pintar un mural con forma de cuadrado cuyo lado mide $7\\text{ m}$. ¿Cuál es el perímetro, en metros, del mural?",
   "answer": "28",

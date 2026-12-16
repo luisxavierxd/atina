@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: Con dígitos {0,2,4,6,8}, la primera cifra no puede ser 0: 4·4·3 = 48."
   },
   "stem": "¿Cuántos números enteros de $3$ cifras distintas se pueden formar usando únicamente los dígitos del conjunto $\\{0, 2, 4, 6, 8\\}$?",

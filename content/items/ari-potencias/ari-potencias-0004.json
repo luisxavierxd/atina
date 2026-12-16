@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una planta de ensamble electrónico en Tijuana se utiliza una lámina metálica con un espesor de $0.000075$ metros. ¿Cómo se expresa esta medida en notación científica?",
   "options": [

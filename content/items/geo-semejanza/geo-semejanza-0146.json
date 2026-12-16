@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dos triángulos semejantes tienen áreas de $20\\text{ cm}^2$ y $45\\text{ cm}^2$. Un lado del menor mide $6\\text{ cm}$. ¿Cuántos cm mide el lado correspondiente del mayor?",
   "answer": "9",

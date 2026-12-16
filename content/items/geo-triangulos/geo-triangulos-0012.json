@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium + claude-code",
+    "reviewer": "claude-sonnet-5-5-medium + claude-code + dueño",
     "notes": "claude-code: clave correcta; redacción aceptable."
   },
   "stem": "Dos avenidas paralelas en una ciudad son cruzadas por una calle recta transversal. Si uno de los ángulos agudos formados en la primera intersección mide $52^\\circ$, ¿cuánto mide cada ángulo obtuso formado en la segunda intersección?",

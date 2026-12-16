@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Al desarrollar y simplificar la expresión $(2x + 5)^2 - (2x - 3)(2x + 3)$, se obtiene un binomio de la forma $ax + b$. ¿Cuál es el valor de $b$?",
   "answer": "34",

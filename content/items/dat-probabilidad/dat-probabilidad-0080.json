@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Para ingresar a un laboratorio universitario en Veracruz se emplean dos cerraduras electrónicas que operan de manera independiente: una de tarjeta y otra de huella digital. En un intento, la probabilidad de que falle la cerradura de tarjeta es $0.2$. Si la probabilidad de que falle **al menos una** de las dos cerraduras es $0.44$, ¿cuál es la probabilidad de que falle la cerradura de huella digital?",
   "options": [

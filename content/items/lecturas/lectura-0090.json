@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.33,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto",
+    "reviewer": "copilot:auto + dueño",
     "notes": "revisor copilot: q5: opción A contradecía el texto (escalones mojados); corregida (Claude Code) | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0090",

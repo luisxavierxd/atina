@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un tinaco contiene $120$ litros de agua. Por la mañana se utiliza $\\frac{1}{4}$ del agua para lavar y por la tarde se ocupa $\\frac{2}{5}$ del agua que quedaba para regar el jardín. ¿Cuántos litros de agua quedan en el tinaco al final del día?",
   "options": [

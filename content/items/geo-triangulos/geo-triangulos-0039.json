@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo $ABC$, el lado $AB$ mide $8\\text{ cm}$, el ángulo $\\angle A$ mide $30^\\circ$ y el ángulo $\\angle C$ mide $45^\\circ$. ¿Cuál es la longitud, en centímetros, del lado $AC$?",
   "options": [

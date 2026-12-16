@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una fonda se ofrece un menú del día que consiste en elegir exactamente $1$ guisado y $1$ agua fresca. Si hoy hay $3$ guisados distintos y $4$ sabores diferentes de agua fresca, ¿cuántos menús distintos se pueden armar? Escribe el número.",
   "answer": "12",

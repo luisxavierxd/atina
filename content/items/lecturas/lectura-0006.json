@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q2: nota: Los datos son coherentes: 310 + 190 + 140 = 640. La opción A es la más frecuente con 310 cartas. | llm: q4: nota: Las líneas 28–30 citadas coinciden con el texto. La cita sigue hasta la línea 30 (“participan con mucha mayor confianza”), lo cual es correcto."
   },
   "passageId": "lectura-0006",

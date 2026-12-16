@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano cartesiano, una recta pasa por el punto $(2, 6)$ y es paralela a la recta $3x + 2y - 7 = 0$. ¿Cuál es el área, en unidades cuadradas, del triángulo formado por esta recta y los ejes coordenados?",
   "options": [

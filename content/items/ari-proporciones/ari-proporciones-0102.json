@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Para preparar agua de jamaica en una fonda, se mezclan $3$ tazas de concentrado por cada $4$ litros de agua. Si se van a utilizar $12$ litros de agua manteniendo la misma proporción, ¿cuántas tazas de concentrado se necesitan?",
   "options": [

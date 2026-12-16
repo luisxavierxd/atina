@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un carpintero en Saltillo tiene una pieza de madera con forma de triángulo rectángulo cuyos catetos miden $12\\text{ cm}$ y $20\\text{ cm}$. Quiere recortar un cuadrado de modo que dos de sus lados queden sobre los catetos del triángulo y el vértice opuesto al ángulo recto toque la hipotenusa. ¿Cuánto mide el lado de ese cuadrado?",
   "options": [

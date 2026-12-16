@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano cartesiano del mapa de un cultivo en Sonora, un dron vuela en línea recta desde el punto $A(-2, 5)$ hasta el punto $B(6, 1)$. ¿Cuál es el valor de la ordenada al origen de la recta que describe su trayectoria?",
   "answer": "4",

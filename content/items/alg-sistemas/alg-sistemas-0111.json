@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un puesto del mercado de Mérida, un kilo de mango cuesta el triple que un kilo de limón. Entre un kilo de mango y uno de limón se pagan $64$ pesos. ¿Cuánto cuesta el kilo de mango?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una empacadora de café, $6$ máquinas iguales trabajando al mismo ritmo envasan $900$ bolsas en $5$ horas. ¿Cuántas horas tardarán $8$ de esas mismas máquinas en envasar $1\\,500$ bolsas?",
   "answer": "6.25",

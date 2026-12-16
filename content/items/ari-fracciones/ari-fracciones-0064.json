@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un camión de carga recorre $12.6\\text{ km}$ por cada litro de diésel. Si en una ruta consume $8.5$ litros, ¿cuántos kilómetros recorrió?",
   "options": [

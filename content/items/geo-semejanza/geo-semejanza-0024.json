@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una escalera recta apoyada sobre un muro vertical alcanza una altura de $12\\text{ m}$ desde el piso horizontal, y su base se encuentra a $5\\text{ m}$ del muro. Si $\\alpha$ es el ángulo agudo que forma la escalera con el piso, ¿cuál es el valor de $\\cos \\alpha$?",
   "answer": "5/13",

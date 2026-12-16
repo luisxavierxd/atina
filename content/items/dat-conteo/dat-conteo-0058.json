@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un museo de historia natural en Monterrey se restauraron $7$ fósiles distintos y se seleccionarán $3$ de ellos para llevarlos a una exposición itinerante. ¿Cuántos grupos distintos de $3$ fósiles se pueden formar?",
   "options": [

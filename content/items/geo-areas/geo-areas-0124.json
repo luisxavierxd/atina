@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La sección lateral de una rampa de patinetas tiene forma de trapecio con bases de $12\\text{ dm}$ y $8\\text{ dm}$ y altura de $5\\text{ dm}$. ¿Cuál es su área, en $\\text{dm}^2$?",
   "options": [

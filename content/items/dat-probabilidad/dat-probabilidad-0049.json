@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el proceso de admisión de un conservatorio de música, un aspirante presenta de manera independiente una evaluación teórica y una práctica. La probabilidad de aprobar la evaluación teórica es de $\\frac{3}{4}$ y la de aprobar la evaluación práctica es de $\\frac{2}{3}$. ¿Cuál es la probabilidad de que apruebe ambas evaluaciones?",
   "options": [

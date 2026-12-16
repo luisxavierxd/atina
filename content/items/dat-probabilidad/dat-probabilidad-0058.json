@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para integrar un comité cultural en una universidad de Veracruz se elige al azar e independientemente a un estudiante del grupo de danza y a uno del grupo de teatro. En danza hay $4$ mujeres y $6$ hombres; en teatro hay $3$ mujeres y $5$ hombres. ¿Cuál es la probabilidad de que ambos estudiantes elegidos sean mujeres?",
   "options": [

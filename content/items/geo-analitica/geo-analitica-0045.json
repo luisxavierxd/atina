@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de cerámica en Puebla, el costo total $y$ (en pesos) de producir $x$ tazas artesanales sigue una relación lineal. Producir $20$ tazas cuesta $650$ pesos y producir $50$ tazas cuesta $1250$ pesos. Al representar esta relación como una recta en el plano cartesiano, ¿cuál es el valor de su ordenada al origen?",
   "answer": "250",

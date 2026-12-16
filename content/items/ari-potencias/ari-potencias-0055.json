@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de cerámica en Tlaquepaque se empacan piezas en cajas de madera con forma de cubo cuyo volumen es de $216\\text{ cm}^3$. ¿Cuál es el área, en centímetros cuadrados, de una de las caras de la caja?",
   "options": [

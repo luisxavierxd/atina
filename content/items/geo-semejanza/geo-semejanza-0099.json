@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una hoja rectangular de cartulina $ABCD$ mide $10\\text{ cm}$ de ancho ($AB = 10\\text{ cm}$) y $24\\text{ cm}$ de largo ($BC = 24\\text{ cm}$). Se dobla la hoja en línea recta de manera que el vértice $A$ coincida exactamente con el vértice opuesto $C$. ¿Cuál es la longitud del segmento de doblez que queda sobre la hoja?",
   "options": [

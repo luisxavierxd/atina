@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un polígono convexo tiene $9$ vértices. Si una diagonal es un segmento que une dos vértices no consecutivos, ¿cuántas diagonales tiene en total este polígono?",
   "options": [

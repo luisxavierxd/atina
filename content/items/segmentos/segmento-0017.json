@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
+    "reviewer": "gemini-4-hydrogen-medium + dueño",
     "notes": "llm: q4: nota: La opción D es una tautología absurda (“Un mercado es un lugar donde hay un mercado”), distractor demasiado débil."
   },
   "segmentId": "segmento-0017",

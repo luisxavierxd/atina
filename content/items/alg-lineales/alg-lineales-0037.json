@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una feria artesanal de Oaxaca, el precio de un alebrije mediano es $35$ pesos mayor que el doble del precio de un alebrije pequeño. Si por dos alebrijes pequeños y uno mediano se pagan $415$ pesos, ¿cuál de las siguientes ecuaciones permite calcular el precio $x$, en pesos, de un alebrije pequeño?",
   "options": [

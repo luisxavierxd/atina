@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de alfarería de Tlaquepaque, $6$ artesanos pintaron las siguientes cantidades de platos en una jornada: $12, 7, 15, 9, 18, 10$. ¿Cuál es la mediana del número de platos pintados por artesano?",
   "answer": "11",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.55,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dado el sistema $2x+3y=7$ y $4x-3y=2$, ¿cuál es el valor de $x$?",
   "options": [

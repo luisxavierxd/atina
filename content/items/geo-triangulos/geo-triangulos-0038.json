@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo $ABC$, se traza un segmento $DE$ paralelo al lado $BC$, de modo que el punto $D$ está sobre el lado $AB$ y el punto $E$ está sobre el lado $AC$. Si $AD = DE$ y el ángulo $\\angle BDE$ mide $124^\\circ$, ¿cuánto mide el ángulo $\\angle ACB$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un tinaco contiene $850$ litros de agua y comienza a vaciarse a razón constante por una fuga. Si después de $5$ horas quedan $600$ litros, ¿cuál es la pendiente de la recta que modela la cantidad de agua (en litros) en función del tiempo transcurrido (en horas)?",
   "options": [

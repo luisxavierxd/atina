@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una escalera de $8\\text{ m}$ se apoya en una pared formando un ángulo de $60^\\circ$ con el suelo. Sabiendo que $\\cos60^\\circ=\\tfrac12$, ¿a qué distancia de la pared está el pie de la escalera?",
   "options": [

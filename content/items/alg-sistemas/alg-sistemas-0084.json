@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Considera el siguiente sistema de ecuaciones:\n\n$3x + 4y = 31$\n$3x + y = 19$\n\n¿Cuál es el valor de $y$?",
   "answer": "4",

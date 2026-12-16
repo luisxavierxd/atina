@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El dominio de la función $h(x) = \\frac{x + 5}{2x - 7}$ está formado por todos los números reales excepto un único valor $a$. ¿Cuál es el valor de $a$?",
   "answer": "7/2",

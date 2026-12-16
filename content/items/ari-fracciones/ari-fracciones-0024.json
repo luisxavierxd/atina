@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un listón mide $\\frac{5}{6}$ de metro. Si se corta un tramo de $\\frac{1}{4}$ de metro para hacer un adorno, ¿cuántos metros de listón quedan?",
   "options": [

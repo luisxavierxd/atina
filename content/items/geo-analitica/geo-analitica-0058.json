@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano de una zona rural en Sonora, donde cada unidad representa $1\\text{ km}$, una carretera recta sigue la ecuación $x + y = 5$. Se instalará un puesto de auxilio en un punto $P$ sobre la carretera que quede a la misma distancia de dos poblados ubicados en $A(3, 2)$ y $B(7, 4)$. ¿A cuántos kilómetros del poblado $A$ quedará el puesto de auxilio?",
   "options": [

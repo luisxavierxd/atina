@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un taller de cerámica en Tlaquepaque elaboró $115$ tazas y las empaca en cajas con capacidad exacta para $8$ piezas cada una. Si se desea que todas las cajas queden llenas y no sobre ninguna taza, ¿cuál es la menor cantidad de tazas adicionales que debe elaborar el taller?",
   "answer": "5",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un sistema de riego en un rancho de Aguascalientes cuenta con dos bombas de agua que funcionan de manera independiente. Durante una jornada, la probabilidad de que falle la bomba $A$ es de $\\frac{1}{3}$ y la probabilidad de que falle la bomba $B$ es de $\\frac{1}{4}$. ¿Cuál es la probabilidad de que durante una jornada falle exactamente una de las dos bombas?",
   "options": [

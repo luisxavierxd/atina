@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para una función de teatro comunitario en Guanajuato se vendieron $41$ boletos en total, entre boletos de entrada general a $75$ pesos y boletos para estudiante a $50$ pesos. Si la recaudación total fue de $2500$ pesos, ¿cuántos boletos de entrada general se vendieron?",
   "options": [

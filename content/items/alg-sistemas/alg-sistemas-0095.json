@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un examen de $40$ preguntas, cada respuesta correcta vale $4$ puntos y por cada respuesta incorrecta se resta $1$ punto. Si Mariana contestó todas las preguntas y obtuvo $100$ puntos, ¿cuántas preguntas contestó correctamente?",
   "options": [

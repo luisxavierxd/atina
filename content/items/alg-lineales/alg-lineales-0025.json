@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una papelería, todos los marcadores tienen el mismo precio. Diego compró $5$ marcadores y una carpeta de $30$ pesos; Lucía compró $1$ marcador y una caja de colores de $90$ pesos. Si ambos pagaron exactamente la misma cantidad, ¿cuántos pesos cuesta cada marcador?",
   "options": [

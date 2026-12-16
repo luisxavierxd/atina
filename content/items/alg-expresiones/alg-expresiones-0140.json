@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto",
+    "reviewer": "copilot:auto + dueño",
     "notes": "llm: nota: Al simplificar se debe conservar el dominio original: x ≠ −4, −3, 3, 4."
   },
   "stem": "¿Cuál es la forma simplificada de $\\dfrac{x^2 - x - 12}{x^2 - 9} \\cdot \\dfrac{x^2 + 3x}{x^2 - 16}$, con los valores de $x$ para los que está definida?",

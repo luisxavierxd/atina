@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Dos enteros positivos $a$ y $b$ cumplen que $\\text{mcd}(a, b) = 15$ y $\\text{mcm}(a, b) = 180$. Si ninguno de los dos números es múltiplo del otro, ¿cuál es el valor de $a + b$?",
   "options": [

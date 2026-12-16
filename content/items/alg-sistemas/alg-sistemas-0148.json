@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En el cine de un pueblo de Hidalgo, $3$ boletos de adulto y $2$ de niño cuestan $260$ pesos, y $2$ de adulto con $3$ de niño cuestan $240$ pesos. ¿Cuántos pesos cuestan juntos un boleto de adulto y uno de niño?",
   "answer": "100",

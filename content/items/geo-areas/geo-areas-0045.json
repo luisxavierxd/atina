@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una pizzería de Guadalajara se hornea una pizza circular de $10\\text{ cm}$ de radio y se divide en $8$ rebanadas iguales. Si el área de una rebanada se expresa como $k\\pi\\text{ cm}^2$, ¿cuál es el valor de $k$?",
   "answer": "12.5",

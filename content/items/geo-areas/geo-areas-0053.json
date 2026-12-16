@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un salón de danza rectangular tiene un área de $72\\text{ m}^2$ y mide $8\\text{ m}$ de ancho. ¿Cuál es el perímetro del salón, en metros?",
   "options": [

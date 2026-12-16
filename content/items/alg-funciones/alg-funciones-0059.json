@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Sea $f(x) = mx + b$ una función lineal cuya gráfica tiene pendiente positiva. Si se cumple que $f(f(x)) = 4x + 12$ para todo número real $x$, ¿cuál es el valor de $f(3)$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un señalamiento vial de alto tiene forma de octágono regular. Si se coloca cinta reflejante a lo largo de todo su contorno y cada uno de sus lados mide $14\\text{ cm}$, ¿cuántos centímetros de cinta reflejante se requieren en total?",
   "answer": "112",

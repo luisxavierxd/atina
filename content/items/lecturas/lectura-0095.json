@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.78,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto",
+    "reviewer": "copilot:auto + dueño",
     "notes": "llm: q4: nota: El fragmento respalda que el empleado lamentaba el cambio, pero no que carecía de autoridad; esa evidencia aparece en las líneas 18–19, que no están entre las opciones."
   },
   "passageId": "lectura-0095",

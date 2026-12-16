@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un tostador de café en Veracruz mezcla granos de altura, que cuestan $210$ pesos por kilogramo, con granos de mezcla estándar, que cuestan $120$ pesos por kilogramo. Si desea preparar $30\\text{ kg}$ de una mezcla cuyo costo promedio sea de $174$ pesos por kilogramo, ¿cuántos kilogramos de café de altura debe utilizar?",
   "options": [

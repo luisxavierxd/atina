@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "¿Cuántos enteros del $1$ al $50$ no son divisibles entre $2$ ni entre $3$? Escribe la cantidad.",
   "answer": "17",

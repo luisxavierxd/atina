@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una pieza metálica tiene forma de triángulo rectángulo con un ángulo de $30^\\circ$ y una hipotenusa de $20\\text{ cm}$. ¿Cuál es su perímetro?",
   "options": [

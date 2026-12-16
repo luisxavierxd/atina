@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una artesana de textiles en Chiapas anotó las horas que dedicó a tejer cada una de seis prendas: $21, 16, 4, 14, 7, 16$. ¿Cuál es la mediana del tiempo dedicado por prenda, en horas?",
   "options": [

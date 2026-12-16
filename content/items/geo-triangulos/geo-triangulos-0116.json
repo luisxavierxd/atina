@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Dos postes verticales de $3\\text{ m}$ y $8\\text{ m}$ de altura están separados $12\\text{ m}$ sobre un terreno plano. ¿Cuál es la longitud de un cable recto que une sus puntas?",
   "options": [

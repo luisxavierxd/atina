@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un cubo de hielo de arista $5\\text{ cm}$ se sustituye por otro de arista $10\\text{ cm}$. ¿Cuántos $\\text{cm}^3$ más de volumen tiene el segundo?",
   "options": [

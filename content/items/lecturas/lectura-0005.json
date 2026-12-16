@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q2: nota: Ninguno relevante. La opción D es un distractor plausible porque el texto habla del gasto energético por transmisión, no del consumo eléctrico total. La opción C confunde el 64 % del tráfico con la detección de fallas. | llm: q3: nota: Ninguno relevante. Las opciones A, B y C se descartan con claridad con base en el texto. | llm: q4: nota: La opción C también habla de riesgos, pero solo menciona la seguridad, no el impacto ambiental. Por eso B es la que respalda por completo la re"
   },
   "passageId": "lectura-0005",

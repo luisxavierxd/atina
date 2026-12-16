@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q1: nota: Sin problemas. “Allanar” en el sentido de allanar dificultades o aplanar es coherente con el contexto, porque Mendizábal busca eliminar los “recuerdos ásperos”. La opción A corresponde al sentido de “allanar” una morada, que es un distractor plausible pero erróneo. | llm: q2: nota: Sin problemas. Las demás opciones contradicen el texto: el texto no habla de descuido estético, las notas no se presentan como rumores infundados y no se dice que Alcázar redactara el expediente. | llm: | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0002",

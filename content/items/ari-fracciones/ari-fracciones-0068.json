@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En la recta numérica, el punto $M$ se encuentra exactamente a la mitad entre los números $A$ y $B$. Si $A = 0.45$ y $M = \\frac{5}{6}$, ¿cuál es el valor de $B$ expresado como fracción irreducible?",
   "options": [

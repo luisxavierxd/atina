@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "A la medianoche en Toluca, la temperatura era de $-4^\\circ\\text{C}$. Antes del amanecer descendió $3^\\circ\\text{C}$ y hacia el mediodía subió $11^\\circ\\text{C}$. ¿Cuál fue la temperatura, en grados Celsius ($^\\circ\\text{C}$), al mediodía?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una embotelladora, $6$ máquinas idénticas llenan un pedido en $10$ horas trabajando juntas al mismo ritmo. Después de trabajar las $6$ máquinas durante $4$ horas, se detienen $2$ máquinas por mantenimiento y las restantes terminan el pedido. ¿Cuántas horas en total se tardó en llenar el pedido?",
   "options": [

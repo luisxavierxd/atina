@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Cada uno de $6$ libros distintos se regala a Ana o a Beto (cada libro a una sola persona). ¿De cuántas formas distintas puede hacerse el reparto?",
   "options": [

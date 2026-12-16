@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "En una feria escolar se recorta un banderín triangular cuyos ángulos interiores miden $50^\\circ$ y $70^\\circ$. ¿Cuánto mide el tercer ángulo?",
   "options": [

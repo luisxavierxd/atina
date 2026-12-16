@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Las ventas mensuales de una cafetería de Oaxaca durante los primeros tres meses promediaron $48$ mil pesos. Con las ventas del cuarto mes, el promedio de los cuatro meses subió a $50$ mil. ¿Cuántos miles de pesos se vendieron en el cuarto mes?",
   "options": [

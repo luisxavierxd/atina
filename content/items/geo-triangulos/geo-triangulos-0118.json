@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Un triángulo rectángulo tiene catetos de $9\\text{ cm}$ y $12\\text{ cm}$. ¿Qué distancia hay entre el pie de la altura trazada a la hipotenusa y el punto medio de la hipotenusa?",
   "options": [

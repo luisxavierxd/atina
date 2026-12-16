@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una clínica veterinaria de Mérida se registró el peso, en kilogramos, de $8$ perros atendidos durante la mañana: $27, 12, 15, 7, 8, 10, 11, 6$. ¿Cuál es la mediana de estos pesos, en kilogramos?",
   "options": [

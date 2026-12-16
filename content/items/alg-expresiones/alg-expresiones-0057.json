@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "¿Cuál de las siguientes expresiones es la factorización de $2x^2 + 7x - 15$?",
   "options": [

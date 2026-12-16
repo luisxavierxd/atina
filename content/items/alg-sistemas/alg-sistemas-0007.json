@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un museo, el boleto de adulto cuesta $90$ pesos y el de estudiante cuesta $50$ pesos. Durante una mañana se vendieron $40$ boletos en total y se recaudaron $3{,}080$ pesos. ¿Cuántos boletos de adulto se vendieron?",
   "options": [

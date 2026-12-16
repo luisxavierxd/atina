@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "De $8$ personas se forma un equipo de $4$. Dos de ellas, Marta y Omar, no pueden estar juntas en el mismo equipo. ¿Cuántos equipos distintos hay? Escribe el número.",
   "answer": "55",

@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un letrero decorativo para la entrada de una biblioteca tiene forma de pentágono regular y cada uno de sus lados mide $7\\text{ cm}$. ¿Cuál es el perímetro del letrero, en centímetros?",
   "options": [

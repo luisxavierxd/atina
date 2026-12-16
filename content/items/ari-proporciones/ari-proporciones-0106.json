@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un autobús foráneo tarda $6$ horas en recorrer una carretera a una velocidad constante de $90\\text{ km/h}$. Si en otro viaje realiza el mismo recorrido a una velocidad constante de $60\\text{ km/h}$, ¿cuántas horas tardará?",
   "options": [

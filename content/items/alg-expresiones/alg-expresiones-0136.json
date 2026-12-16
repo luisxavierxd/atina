@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Si $x + y = 7$ y $xy = 10$, ¿cuál es el valor de $x^2 + y^2$?",
   "options": [

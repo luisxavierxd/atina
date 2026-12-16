@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una panadería hay dos costales de harina: el costal menor contiene $\\frac{3}{7}$ de la masa del costal mayor. Si se pasan $5.4\\text{ kg}$ de harina del costal mayor al menor, ambos quedan con la misma masa. ¿Cuántos kilogramos de harina contenía inicialmente el costal mayor?",
   "options": [

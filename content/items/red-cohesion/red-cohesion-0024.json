@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-sue0-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Ordena los enunciados.\n1. Luego lo cortó en cubos y lo puso a hervir.\n2. Para hacer el caldo, Elena compró un trozo de carne.\n3. Al final, añadió verduras y sal al gusto.",
   "options": [

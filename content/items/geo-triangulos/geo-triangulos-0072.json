@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Dos rieles paralelos de una vía de tren son cruzados en línea recta por una carretera. Si uno de los ángulos obtusos que se forma entre la carretera y el primer riel mide $118^\\circ$, ¿cuánto mide cualquiera de los ángulos agudos que se forman entre la carretera y el segundo riel?",
   "options": [

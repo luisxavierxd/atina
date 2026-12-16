@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En la vitrina de una relojería en Pachuca se colocan dos discos metálicos circulares de $36\\text{ cm}$ y $9\\text{ cm}$ de radio, apoyados verticalmente sobre una misma repisa horizontal y tocándose exteriormente por sus bordes. En el espacio que queda entre ambos discos y la repisa se coloca un tercer disco circular más pequeño, tangente a la repisa y a los otros dos discos. Si el área de este tercer disco se expresa como $k\\pi\\text{ cm}^2$, ¿cuál es el valor de $k$?",
   "answer": "16",

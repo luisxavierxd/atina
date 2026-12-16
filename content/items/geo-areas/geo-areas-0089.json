@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de torno industrial en Saltillo se diseña un empaque circular plano limitado por dos circunferencias concéntricas. Un segmento recto de $5\\text{ cm}$ de longitud une dos puntos de la circunferencia exterior y es tangente a la circunferencia interior. Si el área de la superficie del empaque (la corona circular entre ambas circunferencias) se expresa como $k\\pi\\text{ cm}^2$, ¿cuál es el valor de $k$?",
   "answer": "25/4",

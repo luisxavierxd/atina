@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo rectángulo, la hipotenusa mide $13\\text{ cm}$ y uno de sus catetos mide $12\\text{ cm}$. Si $\\theta$ es el ángulo agudo opuesto al cateto de $12\\text{ cm}$, ¿cuál es el valor de $\\cos\\theta$?",
   "options": [

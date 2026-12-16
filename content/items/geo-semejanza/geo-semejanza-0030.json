@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo rectángulo $ABC$, el ángulo recto está en $C$, el cateto $AC$ mide $8\\text{ cm}$ y el cateto $BC$ mide $6\\text{ cm}$. Sea $M$ el punto medio del cateto $AC$. Desde $M$ se traza un segmento perpendicular a la hipotenusa $AB$ que la interseca en el punto $P$. ¿Cuál es el valor de $\\tan(\\angle MBP)$?",
   "answer": "6/17",

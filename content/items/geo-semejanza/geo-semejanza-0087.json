@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Desde un punto de observación en lo alto de un acantilado vertical sobre el nivel del mar, se observan dos boyas alineadas con la base del acantilado y ubicadas del mismo lado de este, separadas entre sí por $35\\text{ m}$. Los ángulos de depresión desde el punto de observación hacia la boya más cercana y hacia la más lejana son $\\alpha$ y $\\beta$, respectivamente, con $\\tan \\alpha = \\frac{3}{4}$ y $\\tan \\beta = \\frac{1}{3}$. ¿A cuántos metros de altura sobre el nivel del mar se encuentra el punto de observación?",
   "answer": "21",

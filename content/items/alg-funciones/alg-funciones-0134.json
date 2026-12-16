@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "¿Cuál es el área del triángulo formado por la recta $3x+4y=24$ y los dos ejes coordenados?",
   "options": [

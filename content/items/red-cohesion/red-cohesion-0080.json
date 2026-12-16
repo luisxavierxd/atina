@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jwge-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Elige la palabra correcta: “El conductor ___ el reglamento de tránsito y fue multado”.",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un artesano corta una loseta cuadrada de talavera de $10\\text{ cm}$ de lado a lo largo de una de sus diagonales para obtener dos piezas triangulares iguales. ¿Cuál es el perímetro de cada pieza triangular?",
   "options": [

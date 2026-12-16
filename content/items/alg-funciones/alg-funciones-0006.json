@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un depósito de agua en Monterrey se llena a razón constante de $6$ litros por minuto. Si el volumen de agua $V(t)$ (en litros) se modela mediante una función lineal respecto al tiempo $t$ (en minutos) y a los $5$ minutos contiene $78$ litros, ¿cuál es la ordenada al origen de la gráfica de $V(t)$?",
   "options": [

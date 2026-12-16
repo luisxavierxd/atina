@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un portavasos de corcho tiene forma de hexágono regular y cada uno de sus lados mide $5\\text{ cm}$. ¿Cuál es el perímetro del portavasos, en centímetros?",
   "options": [

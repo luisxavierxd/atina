@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dos números están en la razón $2:3$. Si a cada uno se le restan $5$, la razón de los nuevos números es $3:5$. ¿Cuál es el número mayor original?",
   "answer": "30",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un restaurante en Oaxaca tiene $22$ mesas en total, algunas con capacidad para $4$ personas y otras para $6$ personas. Cuando todas las mesas están ocupadas a su máxima capacidad, caben exactamente $116$ comensales. ¿Cuántas mesas para $4$ personas tiene el restaurante?",
   "options": [

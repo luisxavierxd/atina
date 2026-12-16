@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En la barra de una taquería en Tijuana hay vasos de agua fresca listos para servirse: $5$ de jamaica, $4$ de horchata, $2$ de tamarindo y $1$ de limón. Si un cliente elige un vaso al azar, ¿cuál es la probabilidad de que no sea de jamaica?",
   "options": [

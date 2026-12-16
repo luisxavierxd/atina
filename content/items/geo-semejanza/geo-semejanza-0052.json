@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un carpintero corta una ménsula de madera con forma de triángulo rectángulo para sostener una repisa. Sus catetos miden $8\\text{ cm}$ (vertical) y $15\\text{ cm}$ (horizontal), y su hipotenusa mide $17\\text{ cm}$. Si $\\theta$ es el ángulo agudo formado entre la hipotenusa y el cateto horizontal, ¿cuál es el valor de $\\sin\\theta$?",
   "options": [

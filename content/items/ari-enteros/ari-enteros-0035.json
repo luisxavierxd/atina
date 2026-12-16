@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una terminal de autobuses en Puebla, la ruta A sale cada $12$ minutos y la ruta B sale cada $18$ minutos. Si ambas rutas salieron juntas a las 8:00 a. m., ¿en cuántos minutos volverán a salir juntas por primera vez?",
   "options": [

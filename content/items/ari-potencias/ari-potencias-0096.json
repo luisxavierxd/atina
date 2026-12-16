@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un jardín rectangular en Oaxaca mide $\\sqrt{50}$ metros de largo y $\\sqrt{18}$ metros de ancho. ¿Cuál es el perímetro del jardín, en metros?",
   "options": [

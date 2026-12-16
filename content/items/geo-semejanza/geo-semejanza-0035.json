@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo $\\triangle PQR$, se traza un segmento $ST$ paralelo al lado $QR$, con $S$ sobre $PQ$ y $T$ sobre $PR$. Si $PS = 12\\text{ cm}$, $SQ = 8\\text{ cm}$ y $QR = 30\\text{ cm}$, ¿cuánto mide el segmento $ST$?",
   "options": [

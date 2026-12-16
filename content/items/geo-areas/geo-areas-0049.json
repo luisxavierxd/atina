@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de cartonería en Celaya se recorta una lámina con forma de sector circular de $10\\text{ cm}$ de radio y ángulo central de $216^\\circ$. Al unir los dos radios del borde recto sin traslapes se forma la superficie lateral de un cono circular recto. Si el volumen de este cono se expresa como $k\\pi\\text{ cm}^3$, ¿cuál es el valor de $k$?",
   "answer": "96",

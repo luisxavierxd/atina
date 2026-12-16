@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: Equivale a 5.4. La frase 'de la tela que sobra' es clara. No se detectan problemas."
   },
   "stem": "En un taller de costura hay un rollo con $12$ metros de tela. Primero se utiliza $\\frac{1}{4}$ del rollo para hacer manteles y, de la tela que sobra, se corta $\\frac{2}{5}$ para confeccionar cojines. ¿Cuántos metros de tela quedan sin usar?",

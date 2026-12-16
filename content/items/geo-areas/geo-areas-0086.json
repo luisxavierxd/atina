@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de platería en Taxco se funde un lingote cilíndrico macizo de plata de $4\\text{ cm}$ de radio y $12\\text{ cm}$ de altura para fabricar cuentas esféricas macizas de $2\\text{ cm}$ de radio, sin desperdiciar material. ¿Cuántas cuentas esféricas se pueden fabricar en total?",
   "answer": "18",

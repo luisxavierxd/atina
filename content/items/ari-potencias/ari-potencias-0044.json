@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un tanque de agua en una escuela de Querétaro almacena $4.5 \\times 10^2$ litros. ¿Cuál es la capacidad del tanque en litros?",
   "answer": "450",

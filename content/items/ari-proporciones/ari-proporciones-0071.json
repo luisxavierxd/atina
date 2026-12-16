@@ -9,11 +9,11 @@
     }
   ],
   "b": -3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un grupo de secundaria hay $40$ estudiantes. Si el $25\\%$ de ellos participa en el coro escolar, ¿cuántos estudiantes participan en el coro?",
   "options": [

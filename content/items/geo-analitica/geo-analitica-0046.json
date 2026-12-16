@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano, los puntos $P(-2, 1)$, $Q(1, 6)$ y $R(k, 9)$ son colineales (pertenecen a la misma recta). ¿Cuál es el valor de $k$?",
   "answer": "14/5",

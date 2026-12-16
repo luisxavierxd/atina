@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una recta $L_2$ es perpendicular a la recta $L_1$ cuya ecuación es $2x + 3y - 6 = 0$, y además pasa por el punto $(2, 6)$. ¿Cuál es la abscisa al origen (intersección con el eje $x$) de la recta $L_2$?",
   "options": [

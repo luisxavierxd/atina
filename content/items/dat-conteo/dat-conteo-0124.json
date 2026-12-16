@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En una reunión hay $10$ personas y cada una saluda de mano exactamente una vez a cada una de las otras. ¿Cuántos saludos hay en total?",
   "options": [

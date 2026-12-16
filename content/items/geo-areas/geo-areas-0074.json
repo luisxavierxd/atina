@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La cubierta de una mesa en un taller de carpintería tiene forma de trapecio. Sus bases paralelas miden $10\\text{ dm}$ y $6\\text{ dm}$, y la altura entre ellas es de $5\\text{ dm}$. ¿Cuál es el área de la cubierta, en decímetros cuadrados?",
   "options": [

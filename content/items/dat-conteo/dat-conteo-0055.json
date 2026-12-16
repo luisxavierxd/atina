@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un puesto de desayunos en Toluca venden $4$ tipos de tamal y $5$ sabores de atole. Si Sofía compra exactamente un tamal y un atole, ¿de cuántas maneras distintas puede elegir su desayuno?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de herrería en Querétaro se corta una placa metálica rectangular cuya área está dada por $6m^2 - m - 2$ centímetros cuadrados, con $m > 1$. Si uno de sus lados mide $(2m + 1)$ centímetros, ¿qué expresión representa el perímetro de la placa, en centímetros?",
   "options": [

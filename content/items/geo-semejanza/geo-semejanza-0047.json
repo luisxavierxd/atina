@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una cámara de vigilancia instalada en la fachada vertical de un edificio, a $14\\text{ m}$ sobre una calle horizontal, apunta a la parte más alta de un poste vertical ubicado a $20\\text{ m}$ de distancia horizontal de esa fachada. La línea de visión desde la cámara hasta la punta del poste forma un ángulo de depresión $\\theta$ con la horizontal, tal que $\\tan \\theta = \\frac{2}{5}$. ¿Cuál es la altura total del poste, en metros?",
   "answer": "6",

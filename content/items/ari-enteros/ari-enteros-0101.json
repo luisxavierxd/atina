@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una panadería de Puebla se hornearon $75$ conchas y se acomodan en charolas con capacidad exacta para $8$ piezas cada una. Si se llena la mayor cantidad posible de charolas, ¿cuántas conchas quedan sin charola?",
   "options": [

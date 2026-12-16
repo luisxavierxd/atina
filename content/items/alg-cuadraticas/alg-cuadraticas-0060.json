@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: El distractor A (-7) sale de la ecuación en k pero no cumple la condición de raíces reales (discriminante negativo)."
   },
   "stem": "La ecuación cuadrática $x^2 + kx - (5k + 17) = 0$ tiene dos soluciones reales $r_1$ y $r_2$ que satisfacen $r_1^2 + r_2^2 = 13$. ¿Cuál es el valor de $k$?",

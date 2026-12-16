@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Al desarrollar el producto $(z + 2)(z + 9)$, se obtiene la expresión $z^2 + bz + 18$. ¿Cuál es el valor de $b$?",
   "answer": "11",

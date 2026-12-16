@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un salón de clases hay $12$ mujeres y $18$ hombres. ¿Cuál es la razón entre el número de mujeres y el total de estudiantes del salón?",
   "options": [

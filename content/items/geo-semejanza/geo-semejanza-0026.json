@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un cable tensor recto de $25\\text{ m}$ se sujeta desde la punta de una antena vertical hasta un anclaje en el suelo horizontal, formando con el suelo un ángulo agudo $\\theta$. Si $\\operatorname{sen} \\theta = \\frac{3}{5}$, ¿a cuántos metros de la base de la antena se encuentra el anclaje?",
   "answer": "20",

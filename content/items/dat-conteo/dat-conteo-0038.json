@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una heladería de Morelia ofrece $5$ sabores de nieve artesanal. Si un cliente pide un vaso con $3$ sabores distintos, sin importar el orden en que se sirvan, ¿cuántas combinaciones distintas puede elegir?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.37,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una máquina empacadora llena 9 cajas de galletas en $405$ minutos. Con el mismo ritmo, ¿cuántos minutos tarda en llenar 20 cajas?",
   "answer": "900",

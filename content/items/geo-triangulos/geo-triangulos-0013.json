@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para sujetar un poste vertical en un parque, se tiende un cable recto desde un punto en el suelo ubicado a $6\\text{ m}$ de la base del poste hasta un punto situado a $8\\text{ m}$ de altura sobre el poste. Si el suelo es horizontal y perpendicular al poste, ¿cuál es la longitud del cable?",
   "options": [

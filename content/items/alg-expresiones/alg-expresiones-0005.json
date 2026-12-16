@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El área de un terreno rectangular en Morelos está dada por $x^2 - 5x - 24$ metros cuadrados, con $x > 8$. ¿Cuál de las siguientes factorizaciones representa el producto de su largo por su ancho?",
   "options": [

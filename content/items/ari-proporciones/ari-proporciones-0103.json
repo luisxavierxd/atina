@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una biblioteca pública se prestaron $50$ libros el sábado, de los cuales $18$ fueron novelas. ¿Qué porcentaje de los libros prestados fueron novelas?",
   "options": [

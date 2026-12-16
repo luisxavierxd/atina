@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "El número de visitantes diarios a una galería de Taxco en cinco días fue $12, 13, 14, 15$ y $56$. ¿Cuál es la diferencia entre la media y la mediana?",
   "options": [

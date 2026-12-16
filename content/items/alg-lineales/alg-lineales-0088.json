@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La cisterna A tiene $490$ litros de agua y se vacía a razón constante de $15$ litros por minuto. Al mismo tiempo, la cisterna B tiene $100$ litros de agua y se llena a razón constante de $10$ litros por minuto. ¿Cuál es el menor número entero de minutos que deben transcurrir para que la cisterna B tenga más del doble de agua que la cisterna A?",
   "answer": "23",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un depósito para agua con forma de cono circular recto, colocado con el vértice hacia abajo, tiene una altura total de $9\\text{ m}$ y un radio superior de $6\\text{ m}$. Si actualmente contiene agua hasta una altura de $6\\text{ m}$ medida desde el vértice, ¿qué volumen de agua en $\\text{m}^3$ falta para llenarlo por completo?",
   "options": [

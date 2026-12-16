@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un grupo de estudiantes universitarios en Xalapa rentó una camioneta por $2\\,400$ pesos en total para una práctica de campo, dividiendo el gasto en partes iguales. Antes de salir se integraron $4$ estudiantes más, lo que redujo la cuota por persona en $30$ pesos. ¿Cuántos pesos pagó finalmente cada estudiante?",
   "options": [

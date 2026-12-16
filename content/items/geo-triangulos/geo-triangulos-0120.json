@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dos calles rectas se cruzan en una glorieta. Uno de los cuatro ángulos que forman al cruzarse mide $65^\\circ$. ¿Cuánto mide el ángulo opuesto por el vértice a ese ángulo?",
   "options": [

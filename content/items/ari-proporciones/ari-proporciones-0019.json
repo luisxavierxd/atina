@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una mochila escolar tiene un precio regular de $480$ pesos. Por inicio de clases se aplica un descuento del $15\\%$. ¿Cuánto se paga por la mochila con el descuento?",
   "options": [

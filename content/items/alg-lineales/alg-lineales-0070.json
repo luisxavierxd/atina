@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Considera la ecuación $\\frac{3x - k}{2} - \\frac{x + k}{4} = 5$, donde $k$ es una constante entera. ¿Cuál es la suma de todos los valores enteros de $k$ para los cuales la solución real $x$ de esta ecuación satisface simultáneamente $x > 1$ y $5 - 2x \\ge -7$?",
   "options": [

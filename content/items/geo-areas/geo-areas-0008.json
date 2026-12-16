@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un terreno agrícola tiene forma de trapecio isósceles cuyas bases paralelas miden $10\\text{ m}$ y $22\\text{ m}$. Si cada uno de los dos lados no paralelos mide $10\\text{ m}$, ¿cuál es el área del terreno en $\\text{m}^2$?",
   "options": [

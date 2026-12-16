@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "¿Cuál es la abscisa del punto medio entre $P(3,-2)$ y $Q(8,5)$? Escribe el valor.",
   "answer": "11/2",

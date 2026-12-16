@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de cerámica, el costo promedio en pesos por taza producida al elaborar $x$ docenas de tazas al día está modelado por la función $C(x) = x^2 - 14x + 85$. ¿Cuál es el costo promedio mínimo, en pesos, por taza?",
   "answer": "36",

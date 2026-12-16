@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "La gráfica de una función cuadrática $f$ tiene su vértice en $V(3, -8)$ y corta al eje $y$ en el punto $(0, 10)$. Si una recta $L$ pasa por el vértice $V$ y por la intersección de $f$ con el eje $x$ que tiene mayor abscisa, ¿cuál es la ordenada al origen de la recta $L$?",
   "options": [

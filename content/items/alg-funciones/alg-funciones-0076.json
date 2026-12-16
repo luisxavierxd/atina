@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La gráfica de una función lineal $f$ es paralela a la recta $y = -2x + 9$ y pasa por el punto $(3, 5)$. ¿Cuál es el valor de $f(7)$?",
   "options": [

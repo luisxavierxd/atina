@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "¿Cuántos números enteros positivos satisfacen la inecuación $2(9 - x) > x + 3$?",
   "options": [

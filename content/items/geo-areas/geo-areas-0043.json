@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un mosaico decorativo tiene forma de rombo cuyas diagonales miden $10\\text{ cm}$ y $6\\text{ cm}$. ¿Cuál es el área del mosaico, en centímetros cuadrados?",
   "answer": "30",

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un vivero de Xochimilco, cada maceta de cempasúchil cuesta $15$ pesos. Si Mateo pagó exactamente $135$ pesos por varias de estas macetas, ¿cuántas macetas compró?",
   "answer": "9",

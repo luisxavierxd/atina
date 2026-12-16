@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $x$ y $y$ son números reales distintos de cero tales que $\\frac{x}{y} + \\frac{y}{x} = 7$, ¿cuál es el valor de $\\frac{(x + y)^2}{(x - y)^2}$?",
   "options": [

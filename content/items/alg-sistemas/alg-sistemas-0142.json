@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Si $\\dfrac{x+y}{3}+\\dfrac{x-y}{2}=6$ y $\\dfrac{x+y}{2}-\\dfrac{x-y}{4}=5$, ¿cuál es el valor de $x$?",
   "options": [

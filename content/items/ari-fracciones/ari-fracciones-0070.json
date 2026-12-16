@@ -9,11 +9,11 @@
     }
   ],
   "b": 3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "¿Cuántos números enteros $n$ cumplen que la fracción $\\frac{n}{144}$ se encuentra estrictamente entre $\\frac{1}{6}$ y $\\frac{5}{8}$ y, al convertirla a decimal, tiene una expresión decimal finita (exacta)?",
   "options": [

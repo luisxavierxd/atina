@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Las estaturas de un grupo de basquetbol en Durango tienen un rango de $15$ cm. Cada estatura se multiplica por $3$ y luego se suma $2$ para un modelo de escala. ¿Cuál es el rango de los nuevos valores?",
   "options": [

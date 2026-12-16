@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El siguiente pictograma muestra la cantidad de visitantes registrados en un museo comunitario de Zacatecas durante $5$ días. Cada símbolo $\\bullet$ representa $8$ visitantes.\n\n| Día | Visitantes (cada $\\bullet = 8$ personas) |\n| :--- | :--- |\n| Lunes | $\\bullet\\;\\bullet$ |\n| Martes | $\\bullet\\;\\bullet\\;\\bullet\\;\\bullet\\;\\bullet$ |\n| Miércoles | $\\bullet$ |\n| Jueves | $\\bullet\\;\\bullet\\;\\bullet\\;\\bullet\\;\\bullet$ |\n| Viernes | $\\bullet\\;\\bullet$ |\n\n¿Cuál es el valor de la media diaria de visitantes durante esos $5$ días?",
   "answer": "24",

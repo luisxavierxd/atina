@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium + claude-code",
+    "reviewer": "claude-sonnet-5-5-medium + claude-code + dueño",
     "notes": "claude-code: se aclara m ≠ 3 (con m = 3 la ecuación es lineal y también tiene una solución)."
   },
   "stem": "La ecuación cuadrática $(m - 3)x^2 - 2mx + (m + 5) = 0$, con $m \\neq 3$, tiene exactamente una solución real. ¿Cuál es el valor de esa solución?",

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-sue0-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Ordena los enunciados.\n1. Por último, se despidió de todos y subió al camión.\n2. Luis llegó a la central de autobuses con su maleta.\n3. Compró su boleto y esperó en la sala.",
   "options": [

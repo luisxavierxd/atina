@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Para estimar la altura de la fachada vertical de una biblioteca, Elena coloca un espejo plano sobre la banqueta horizontal a $10\\text{ m}$ de la base de la fachada. Después se coloca de pie a $2\\text{ m}$ del espejo, alineada con la fachada y con el espejo entre ambas, y logra ver reflejado el borde superior de la fachada. Si los ojos de Elena están a $1.5\\text{ m}$ del suelo y el rayo de luz forma ángulos iguales con el suelo al llegar y reflejarse en el espejo, ¿cuántos metros mide de altura la fachada?",
   "answer": "7.5",

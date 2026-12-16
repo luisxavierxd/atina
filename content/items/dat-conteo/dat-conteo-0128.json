@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Ocho invitados se sientan alrededor de una mesa redonda. Dos acomodos que sólo difieren por una rotación se consideran el mismo. ¿Cuántos acomodos distintos hay?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En una papelería de Querétaro, $5$ lápices y $3$ plumas cuestan $41$ pesos, y $3$ lápices con $5$ plumas cuestan $39$ pesos. ¿Cuántos pesos cuesta una pluma? (Escribe el resultado como decimal o fracción.)",
   "answer": "9/2",

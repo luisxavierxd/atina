@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El siguiente sistema de ecuaciones en las variables $x$ y $y$ no tiene solución, donde $k$ es una constante:\n\n$(k - 1)x - 14 = -6y$\n$4x + 9y = 15$\n\n¿Cuál es el valor de $k$?",
   "answer": "11/3",

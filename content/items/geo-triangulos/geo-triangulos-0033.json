@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un patio escolar rectangular mide $8\\text{ m}$ de largo y $6\\text{ m}$ de ancho. Si se pinta una línea recta a lo largo de una de sus diagonales, ¿cuál es la longitud, en metros, de esa línea?",
   "options": [

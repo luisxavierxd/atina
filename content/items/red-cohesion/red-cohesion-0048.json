@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "¿Cuál es el orden lógico de los siguientes enunciados para conformar un párrafo cohesionado?\n1. Esta diferencia térmica se debe, en gran parte, a que el asfalto y el concreto absorben la radiación solar durante el día y la liberan lentamente por la noche.\n2. En muchas metrópolis, la temperatura del centro suele ser varios grados más alta que la de las zonas rurales cercanas.\n3. Como respuesta a este problema, diversas ciudades han impulsado la creación de azoteas verdes y corredores arbolados.\n4. Dichas estrategias vegetales no solo refrescan el aire mediante la sombra y la evaporación, sino que también reducen el consumo eléctrico en climatización.",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller textil en Aguascalientes se guardan botones de madera en dos cajones. El primer cajón contiene $3$ botones oscuros y $5$ claros, mientras que el segundo cajón contiene únicamente botones oscuros y claros, con $4$ botones oscuros más que claros. Si se extrae al azar un botón de cada cajón de manera independiente y la probabilidad de que ambos sean del mismo tono es $\\frac{19}{40}$, ¿cuántos botones hay en total en el segundo cajón?",
   "answer": "20",

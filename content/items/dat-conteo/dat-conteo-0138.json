@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Se reparten $8$ dulces idénticos entre $3$ niños de modo que cada uno reciba al menos un dulce. ¿De cuántas formas puede hacerse?",
   "options": [

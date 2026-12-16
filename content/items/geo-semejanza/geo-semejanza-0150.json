@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dos conos semejantes tienen alturas de $6\\text{ cm}$ y $9\\text{ cm}$. ¿Cuál es la razón entre el volumen del menor y el del mayor? Escríbela como fracción.",
   "answer": "8/27",

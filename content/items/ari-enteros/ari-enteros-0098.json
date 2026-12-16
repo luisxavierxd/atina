@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La suma de dos números enteros positivos es $60$ y su máximo común divisor es $6$. ¿Cuál es el mayor valor posible para el producto de estos dos números?",
   "options": [

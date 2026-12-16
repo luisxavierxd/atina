@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En una noche de invierno en la sierra de Chihuahua, la temperatura mínima fue de $-4\\,^\\circ\\text{C}$ y la máxima del día siguiente de $17\\,^\\circ\\text{C}$. ¿Cuál es el rango de temperaturas?",
   "options": [

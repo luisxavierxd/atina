@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: Hay que comparar fracciones y decimales (0.65 es la intermedia, no la extrema). Es un reactivo válido."
   },
   "stem": "En una ferretería se miden cuatro brocas cuyos diámetros, en pulgadas, son $\\frac{5}{8}$, $0.65$, $\\frac{2}{3}$ y $\\frac{7}{12}$. ¿Cuál es la diferencia, expresada como fracción, entre el diámetro de la broca más gruesa y el de la más delgada?",

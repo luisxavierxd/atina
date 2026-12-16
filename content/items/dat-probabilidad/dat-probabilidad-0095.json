@@ -9,11 +9,11 @@
     }
   ],
   "b": -2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una caja de una papelería en Oaxaca hay $3$ lápices azules y $7$ lápices rojos. Si se toma un lápiz al azar, ¿cuál es la probabilidad de que sea azul?",
   "options": [

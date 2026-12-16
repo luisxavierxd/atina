@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una biblioteca municipal de Mérida se registró el número de libros prestados diariamente durante $7$ días:\n\n$$14,\\; 9,\\; 18,\\; 12,\\; 21,\\; 15,\\; 10$$\n\n¿Cuál es el valor de la mediana de libros prestados por día?",
   "answer": "14",

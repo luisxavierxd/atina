@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un vivero de Xochimilco se cercó un invernadero rectangular cuyo largo mide $6$ metros más que su ancho. Si se utilizaron exactamente $52$ metros de malla para rodear todo el perímetro, ¿cuántos metros mide el ancho del invernadero?",
   "options": [

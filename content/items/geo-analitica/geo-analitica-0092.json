@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano cartesiano de una zona de pruebas para drones en Jalisco, donde cada unidad equivale a $1\\text{ m}$, la base de control se ubica en el origen $(0, 0)$ y un dron aterriza en el punto $(-6, 8)$. ¿A qué distancia en línea recta, en metros, quedó el dron de la base de control?",
   "options": [

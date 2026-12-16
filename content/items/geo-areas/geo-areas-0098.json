@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un silo agrícola tiene la forma de un cilindro circular recto rematado en su parte superior por una semiesfera del mismo radio. Si el radio es de $6\\text{ m}$ y la altura total del silo (desde el piso hasta el punto más alto de la cúpula) es de $14\\text{ m}$, ¿cuál es el volumen total del silo, en $\\text{m}^3$?",
   "options": [

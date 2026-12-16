@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una tienda de ropa, el precio original de una chamarra y un pantalón juntos es de $1180$ pesos. Durante una promoción, la chamarra tiene un $20\\%$ de descuento y el pantalón un $10\\%$ de descuento, por lo que al comprar ambas prendas se pagan $990$ pesos en total. ¿Cuál es el precio original, en pesos, de la chamarra?",
   "answer": "720",

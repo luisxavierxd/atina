@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una empresa de paquetería en Guadalajara ofrece dos planes mensuales para comercios. El Plan Básico cobra una cuota fija de $250$ pesos más $25$ pesos por cada envío. El Plan Comercial cobra una cuota fija de $470$ pesos, que incluye los primeros $4$ envíos del mes, y $15$ pesos por cada envío adicional. ¿Cuál es la cantidad mínima de envíos mensuales que debe realizar un comercio para que el Plan Comercial resulte estrictamente más barato que el Plan Básico?",
   "options": [

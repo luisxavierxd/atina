@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de carpintería en Guadalajara se fabrican dos escuadras triangulares semejantes. Cada lado de la escuadra grande mide el triple que el lado correspondiente de la escuadra pequeña. Si el lado más corto de la escuadra pequeña mide $4\\text{ cm}$, ¿cuánto mide el lado correspondiente de la escuadra grande?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La siguiente tabla muestra el número de cajas de limones recolectadas en una huerta de Colima durante cinco días:\n\n| Día | Cajas recolectadas |\n| :--- | :---: |\n| Lunes | $14$ |\n| Martes | $19$ |\n| Miércoles | $11$ |\n| Jueves | $23$ |\n| Viernes | $18$ |\n\n¿Cuál es el rango de la cantidad de cajas recolectadas en esos cinco días?",
   "options": [

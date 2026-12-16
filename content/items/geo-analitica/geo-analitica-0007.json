@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una recta $\\ell$ es perpendicular a la recta $2x + 3y = 12$ y pasa por el punto $(4, 1)$. ¿Cuál es la ordenada al origen de la recta $\\ell$?",
   "options": [

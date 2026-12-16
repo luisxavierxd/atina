@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Una rampa para silla de ruedas es la hipotenusa de un triángulo rectángulo y mide $17\\text{ m}$. Si la base horizontal mide $8\\text{ m}$, ¿cuál es la altura que alcanza la rampa?",
   "options": [

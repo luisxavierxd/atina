@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una panadería artesanal de Morelia se registró la cantidad de roscas vendidas durante $5$ días de una semana:\n\n| Día | Roscas vendidas |\n| :--- | :---: |\n| Lunes | $14$ |\n| Martes | $23$ |\n| Miércoles | $18$ |\n| Jueves | $31$ |\n| Viernes | $19$ |\n\n¿Cuál es el rango del número de roscas vendidas en esos $5$ días?",
   "answer": "17",

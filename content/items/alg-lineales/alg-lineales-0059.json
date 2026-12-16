@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Las ecuaciones $3(2x - 1) - 4 = 2(x - 5) + 1$ y $7 - 6kx = 4x - 2$, donde $k$ es una constante, tienen exactamente la misma solución para $x$. ¿Cuál es el valor de $k$?",
   "options": [

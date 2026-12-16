@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Sean $a=2^3\\cdot3^2$ y $b=2^2\\cdot3\\cdot5$. ¿Cuál es su mínimo común múltiplo?",
   "options": [

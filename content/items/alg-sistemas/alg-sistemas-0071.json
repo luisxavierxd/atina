@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Considera el siguiente sistema de ecuaciones:\n$$2p = 14$$\n$$p + q = 10$$\n¿Cuál es el valor de $q$?",
   "options": [

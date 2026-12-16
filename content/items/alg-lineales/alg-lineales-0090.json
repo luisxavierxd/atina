@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un agricultor de Sinaloa empaca su cosecha de mangos en cajas iguales. Si coloca $8$ kilogramos en cada caja, llena todas las cajas y le sobran $30$ kilogramos de mango. Si en cambio coloca $11$ kilogramos por caja, llena todas las cajas menos la última, la cual no queda vacía y contiene menos de $5$ kilogramos. ¿Cuántos kilogramos de mango cosechó en total?",
   "answer": "134",

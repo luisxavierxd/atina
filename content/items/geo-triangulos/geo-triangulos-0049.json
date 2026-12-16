@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una tarjeta rectangular $ABCD$ tiene lados $AB = 6\\text{ cm}$ y $BC = 8\\text{ cm}$. La tarjeta se dobla en línea recta de manera que el vértice $A$ coincide exactamente con el vértice opuesto $C$, y el doblez corta al lado $BC$ en un punto $E$. ¿Cuántos centímetros mide el segmento $EC$?",
   "answer": "25/4",

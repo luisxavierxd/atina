@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano arquitectónico de una vivienda trazado a escala $1:150$, un patio rectangular mide $2\\text{ cm}$ de ancho por $3\\text{ cm}$ de largo. ¿Cuál es el área real del patio en metros cuadrados?",
   "answer": "13.5",

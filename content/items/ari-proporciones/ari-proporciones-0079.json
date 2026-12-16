@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un campamento de $24$ brigadistas forestales cuenta con provisiones suficientes para $18$ días consumiendo raciones diarias normales. Después de $6$ días, se incorporan $12$ brigadistas más al campamento y se decide reducir la ración diaria de cada persona en un $20\\%$. ¿Cuántos días adicionales, a partir de la llegada de los nuevos brigadistas, durarán las provisiones restantes?",
   "options": [

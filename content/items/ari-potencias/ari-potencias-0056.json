@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $a \\neq 0$ y $b \\neq 0$, ¿a qué expresión equivale $\\frac{(2a^3b^{-1})^2}{8a^2b}$?",
   "options": [

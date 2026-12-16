@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Después de un aumento del $15\\%$ sobre su precio original, una bicicleta se vende actualmente en $920$ pesos. Si una clienta utiliza un cupón que descuenta el $10\\%$ sobre el precio actual, ¿cuántos pesos más pagará respecto al precio original antes del aumento?",
   "answer": "28",

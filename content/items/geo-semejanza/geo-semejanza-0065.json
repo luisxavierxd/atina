@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Para calcular la altura de un árbol en un parque de Mérida, Sofía coloca un espejo plano sobre el suelo horizontal a $10\\text{ m}$ de la base del árbol. Después camina en línea recta alejándose del árbol hasta situarse a $2\\text{ m}$ del espejo, desde donde ve reflejada la copa del árbol en el centro del espejo. Si los ojos de Sofía están a $1.6\\text{ m}$ del suelo y los rayos de luz forman ángulos iguales con el suelo, ¿cuál es la altura del árbol?",
   "options": [

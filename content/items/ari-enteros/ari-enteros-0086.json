@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Dos faros en la costa de Veracruz emiten destellos de manera periódica: el primero cada $18$ segundos y el segundo cada $24$ segundos. Si ambos destellan simultáneamente a las 8:00 p. m., ¿cuántas veces volverán a coincidir después de las 8:00 p. m. y antes de las 8:05 p. m.?",
   "answer": "4",

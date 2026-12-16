@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Con las tarjetas $1$, $2$ y $3$ se forma un número de tres cifras colocándolas en fila al azar, sin repetir. ¿Cuál es la probabilidad de que el número formado sea par?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La suma de tres números primos distintos es $50$. ¿Cuál es el mayor valor posible para el más grande de estos tres números?",
   "options": [

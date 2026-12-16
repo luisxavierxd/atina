@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un trapecio tiene bases de $6\\text{ cm}$ y $10\\text{ cm}$ y altura de $4\\text{ cm}$. Al prolongar sus lados no paralelos se forma un triángulo con vértice sobre la base menor. ¿A qué distancia, en cm, está ese vértice de la base mayor?",
   "answer": "10",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de cerámica en Dolores Hidalgo se vendieron durante el fin de semana los siguientes jarrones de barro, clasificados por precio:\n\n| Precio por jarrón (pesos) | Cantidad vendida |\n| :---: | :---: |\n| $120$ | $5$ |\n| $180$ | $3$ |\n| $240$ | $2$ |\n\n¿Cuál fue el precio promedio, en pesos, por jarrón vendido?",
   "options": [

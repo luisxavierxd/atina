@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una gráfica de barras se registró la cantidad de piezas de pan dulce vendidas por tarde en una panadería de Oaxaca durante cinco días. Las alturas de las barras fueron: lunes $16$, martes $30$, miércoles $12$, jueves $24$ y viernes $18$. ¿Cuál es el promedio diario de piezas vendidas?",
   "options": [

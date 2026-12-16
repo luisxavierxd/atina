@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una ciclovía recreativa de Saltillo se registró el número de vueltas completas que dieron $24$ ciclistas un domingo por la mañana:\n\n| Número de vueltas | Número de ciclistas |\n| :---: | :---: |\n| $2$ | $3$ |\n| $3$ | $5$ |\n| $4$ | $4$ |\n| $5$ | $7$ |\n| $6$ | $5$ |\n\n¿Cuál es la mediana del número de vueltas completas que dieron los $24$ ciclistas?",
   "answer": "4.5",

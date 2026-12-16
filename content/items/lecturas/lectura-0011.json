@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q1: nota: Sin problemas graves. En el contexto (renglones subrayados, anotaciones) 'intervenido' significa 'con marcas o modificaciones de lectores'. Los distractores son plausibles pero claramente distintos. | llm: q3: nota: La clave es consistente con las líneas 32-34. Notación: la pregunta dice 'se puede inferir', pero la idea está dicha casi literalmente en el texto, por lo que es más una comprensión directa que una inferencia. | llm: q4: nota: La clave coincide con la opinión explícita | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0011",

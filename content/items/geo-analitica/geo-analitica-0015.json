@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano, el punto $M(5, 4)$ es el punto medio del segmento $PQ$. Si el extremo $P$ tiene coordenadas $(2, -3)$ y el extremo $Q$ tiene coordenadas $(x, y)$, ¿cuál es el valor de $y$?",
   "answer": "11",

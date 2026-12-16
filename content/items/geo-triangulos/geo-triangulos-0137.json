@@ -9,11 +9,11 @@
     }
   ],
   "b": 1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una ventana tiene forma de rombo cuyas diagonales miden $16\\text{ dm}$ y $30\\text{ dm}$. ¿Cuál es su perímetro?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En la vitrina de una escuela en Chihuahua se acomodarán en fila $6$ trofeos distintos: uno de basquetbol, uno de ajedrez y $4$ de atletismo ganados en distintos torneos. Si el trofeo de basquetbol y el de ajedrez deben colocarse en los dos extremos de la fila (uno en cada extremo), ¿de cuántas maneras diferentes pueden ordenarse los $6$ trofeos?",
   "options": [

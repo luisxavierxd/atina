@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.25,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Si $a - b = 4$ y $a + b = 9$, ¿cuál es el valor de $a^2 - b^2$?",
   "options": [

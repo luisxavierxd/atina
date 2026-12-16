@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: El distractor 24 corresponde al número de cajas, lo cual es intencional y válido."
   },
   "stem": "Un artesano en Oaxaca tiene $48$ alebrijes y $72$ vasijas de barro negro. Quiere armar el mayor número posible de cajas iguales, de modo que todas tengan la misma cantidad de alebrijes y la misma cantidad de vasijas, sin que sobre ninguna pieza. ¿Cuántas piezas en total contendrá cada caja?",

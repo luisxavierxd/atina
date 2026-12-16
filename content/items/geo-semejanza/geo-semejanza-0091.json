@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un azulejo decorativo con forma de triángulo rectángulo tiene lados de $5\\text{ cm}$, $12\\text{ cm}$ y $13\\text{ cm}$. Si $\\alpha$ es el ángulo agudo opuesto al cateto de $12\\text{ cm}$, ¿cuál es el valor de $\\tan\\alpha$?",
   "options": [

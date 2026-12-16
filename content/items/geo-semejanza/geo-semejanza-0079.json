@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un cuadrado $ABCD$ de lado $12\\text{ cm}$, se elige un punto $M$ sobre el lado $CD$ tal que $DM = 5\\text{ cm}$ y un punto $N$ sobre el lado $BC$ tal que $BN = 9\\text{ cm}$. ¿Cuál es el valor de $\\sin(\\angle MAN)$?",
   "options": [

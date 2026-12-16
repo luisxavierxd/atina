@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una tortería ofrece $6$ tipos de torta y $4$ bebidas. Si un cliente pide una torta y una bebida, ¿cuántas combinaciones distintas puede elegir? Escribe el número.",
   "answer": "24",

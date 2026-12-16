@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Un terreno con forma de trapecio tiene bases de $10\\text{ m}$ y $16\\text{ m}$ y altura de $7\\text{ m}$. ¿Cuál es su área?",
   "options": [

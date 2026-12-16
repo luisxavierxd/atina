@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.26,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Con 4 bombas iguales se vacía una alberca en 9 horas. ¿Cuántas horas tardarían 9 bombas del mismo tipo?",
   "options": [

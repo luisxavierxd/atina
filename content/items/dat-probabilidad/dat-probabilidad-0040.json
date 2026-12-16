@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un botiquín escolar contiene $6$ curitas y varias vendas. Si al tomar un artículo al azar la probabilidad de sacar una curita es $\\frac{1}{4}$, ¿cuántas vendas hay en el botiquín?",
   "answer": "18",

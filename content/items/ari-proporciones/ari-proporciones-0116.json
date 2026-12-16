@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una receta de salsa roja para 4 personas lleva 9 jitomates. ¿Cuántos jitomates se necesitan para 24 personas con la misma receta?",
   "options": [

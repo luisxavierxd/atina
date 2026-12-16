@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Ordena los enunciados para formar un párrafo coherente. 1. Después, localizó el pequeño orificio sumergiendo la cámara en una cubeta con agua. 2. Por último, volvió a colocar la llanta en su lugar y verificó que mantuviera el aire. 3. Al notar que la llanta de su bicicleta estaba ponchada, Mateo desmontó la rueda trasera. 4. Una vez seca la zona afectada, pegó un parche y esperó unos minutos a que se adhiriera bien.",
   "options": [

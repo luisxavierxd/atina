@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Al mover el punto decimal de un número positivo $x$ un lugar hacia la izquierda, el número disminuye en $21.15$. ¿Cuál es el valor de $\\frac{2}{5}$ de $x$?",
   "answer": "9.4",

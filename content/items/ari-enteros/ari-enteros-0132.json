@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.45,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "¿Cuál es el menor entero positivo por el que hay que multiplicar $18$ para obtener un múltiplo de $12$?",
   "options": [

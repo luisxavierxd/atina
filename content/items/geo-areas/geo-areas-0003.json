@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una caja de madera con forma de prisma rectangular mide $8\\text{ cm}$ de largo, $5\\text{ cm}$ de ancho y $4\\text{ cm}$ de alto. ¿Cuál es su volumen en $\\text{cm}^3$?",
   "options": [

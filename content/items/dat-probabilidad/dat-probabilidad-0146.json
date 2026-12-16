@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un tablero rectangular de $9$ cm por $8$ cm tiene pintado un triángulo de base $6$ cm y altura $4$ cm. Si un dardo cae en un punto al azar del tablero, escribe la probabilidad de que caiga en el triángulo.",
   "answer": "1/6",

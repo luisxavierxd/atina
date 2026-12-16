@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un mapa estatal elaborado a escala $1:300\\,000$, la distancia en línea recta entre dos comunidades es de $6\\text{ cm}$. ¿Cuál es la distancia real, en kilómetros, entre las dos comunidades?",
   "options": [

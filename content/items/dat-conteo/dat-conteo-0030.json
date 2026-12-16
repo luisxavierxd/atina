@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para viajar de Puebla a Mérida en autobús hay dos opciones de escala: pasar por Veracruz o pasar por Oaxaca. Hay $3$ líneas distintas de Puebla a Veracruz y $5$ de Veracruz a Mérida; por otro lado, hay $2$ líneas distintas de Puebla a Oaxaca y $4$ de Oaxaca a Mérida. ¿Cuántos recorridos diferentes de ida se pueden elegir para ir de Puebla a Mérida usando alguna de estas dos escalas? Escribe el número.",
   "answer": "23",

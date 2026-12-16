@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La siguiente tabla da las bolsas de pan dulce vendidas por día en una panadería de Oaxaca:\n\n| Día | Lun | Mar | Mié | Jue | Vie |\n|---|---|---|---|---|---|\n| Bolsas | $12$ | $18$ | $9$ | $15$ | $21$ |\n\n¿Cuántas bolsas más se vendieron el mejor día que el peor día?",
   "options": [

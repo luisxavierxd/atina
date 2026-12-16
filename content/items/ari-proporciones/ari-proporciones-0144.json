@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.72,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En una tienda de abarrotes, 5 kilogramos de arroz cuestan $60$ pesos. ¿Cuánto cuestan $2.5$ kilogramos del mismo arroz, en pesos?",
   "answer": "30",

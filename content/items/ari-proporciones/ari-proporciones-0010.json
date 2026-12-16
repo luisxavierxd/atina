@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un mapa con escala $1:400{,}000$, la distancia real en línea recta entre dos ciudades es de $28$ kilómetros. ¿Cuántos centímetros separan a estas ciudades en el mapa?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un vivero en Xochimilco hay dos camas de cultivo que tienen el mismo perímetro: una tiene forma cuadrada y la otra tiene forma rectangular de $19\\text{ m}$ de largo por $11\\text{ m}$ de ancho. ¿En cuántos metros cuadrados supera el área de la cama cuadrada al área de la cama rectangular?",
   "answer": "16",

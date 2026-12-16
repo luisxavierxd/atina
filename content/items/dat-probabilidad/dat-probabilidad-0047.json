@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "La probabilidad de que un autobús llegue puntual a una estación en Guadalajara es de $0.84$. ¿Cuál es la probabilidad de que el autobús no llegue puntual?",
   "options": [

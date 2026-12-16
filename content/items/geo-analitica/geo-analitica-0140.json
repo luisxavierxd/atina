@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "El punto $P(0,y)$ del eje $y$ equidista de $A(4,2)$ y $B(-2,6)$. ¿Cuánto vale $y$?",
   "options": [

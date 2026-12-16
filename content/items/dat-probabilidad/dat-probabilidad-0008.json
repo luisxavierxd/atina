@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-medium",
     "batch": "2026-12-12-g64y",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una bolsa contiene $9$ canicas verdes y $x$ canicas rojas. Si se extraen dos canicas al azar **con reposición**, la probabilidad de que ambas sean verdes es $\\frac{9}{16}$. ¿Cuál es el valor de $x$?",
   "options": [

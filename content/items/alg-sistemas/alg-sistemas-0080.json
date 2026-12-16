@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Si $x$ y $y$ son números distintos de cero que satisfacen el siguiente sistema de ecuaciones:\n$$\\frac{3}{x} - \\frac{4}{y} = 17$$\n$$\\frac{2}{x} + \\frac{5}{y} = -4$$\n¿Cuál es el valor de $x + y$?",
   "options": [

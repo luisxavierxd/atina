@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.75,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un laboratorio prepara $30$ litros de una solución al $20\\%$ de ácido mezclando una solución al $10\\%$ con otra al $40\\%$. ¿Cuántos litros de la solución al $40\\%$ debe usar?",
   "options": [

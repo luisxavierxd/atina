@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Se sabe que $x(x-3)=0$ y que $x\\neq 0$. ¿Cuál es el valor de $x$?",
   "options": [

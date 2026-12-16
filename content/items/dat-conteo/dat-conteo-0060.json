@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: Con el anfitrión fijo en el primer turno quedan 5! = 120 órdenes. El distractor 720 es el total sin restricción."
   },
   "stem": "En un festival escolar de música en Pachuca se presentarán $6$ solistas, uno tras otro. Si el solista anfitrión debe abrir el evento en el primer turno, ¿de cuántas maneras distintas puede organizarse el orden de presentación de los $6$ participantes?",

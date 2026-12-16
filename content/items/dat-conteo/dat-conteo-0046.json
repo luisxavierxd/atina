@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una banda juvenil de Veracruz grabará un disco corto con $4$ canciones distintas. ¿De cuántas maneras diferentes se puede elegir el orden en que aparecerán las $4$ canciones en el disco?",
   "options": [

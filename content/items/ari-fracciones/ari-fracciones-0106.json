@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Para pintar un mural escolar se compraron $3.6$ litros de pintura azul. El primer día se utilizó $\\frac{1}{3}$ de la pintura y el segundo día se usaron $0.9$ litros más. ¿Cuántos litros de pintura quedaron sin usar?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para todo $a > 0$, ¿qué valor de $k$ hace válida la igualdad $\\sqrt{a \\cdot \\sqrt[3]{a^2}} = a^k$?",
   "options": [

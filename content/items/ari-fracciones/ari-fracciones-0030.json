@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una bodega de granos de Jalisco se vendió el lunes $\\frac{2}{5}$ del maíz almacenado, el martes se vendió $\\frac{1}{4}$ de lo que quedaba y el miércoles se vendieron $18$ toneladas más. Si al terminar el miércoles aún quedaba en la bodega $0.3$ de la cantidad inicial de maíz, ¿cuántas toneladas de maíz había al principio?",
   "options": [

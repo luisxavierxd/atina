@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Si $x$ es un número real distinto de cero tal que $x - \\frac{1}{x} = 3$, ¿cuál es el valor de $x^4 + \\frac{1}{x^4}$?",
   "options": [

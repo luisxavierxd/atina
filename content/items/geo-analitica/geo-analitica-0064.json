@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano cartesiano de una pista de ciclismo recta, el punto de salida está en $A(-5, 2)$ y la meta en $B(-1, 10)$. Si se instala un puesto de hidratación exactamente en el punto medio del recorrido, ¿cuál es la coordenada $y$ de ese puesto?",
   "options": [

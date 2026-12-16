@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un faro del puerto de Mazatlán hay tres luces de señalización: la blanca parpadea cada $4$ segundos, la verde cada $6$ segundos y la roja cada $15$ segundos. Si las tres parpadean juntas en un instante dado, ¿cuántos segundos deben transcurrir para que vuelvan a coincidir las tres al mismo tiempo por primera vez?",
   "options": [

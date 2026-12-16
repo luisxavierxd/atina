@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-medium",
     "batch": "2026-12-12-g64y",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una preparatoria de Monterrey se encuestó a $40$ estudiantes sobre su taller favorito: $14$ eligieron música, $11$ pintura, $9$ teatro y el resto fotografía. Si se selecciona a un estudiante al azar, ¿cuál es la probabilidad de que su taller favorito sea fotografía o teatro?",
   "options": [

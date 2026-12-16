@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un comerciante compra balones de futbol a $240$ pesos cada uno. Quiere fijar un precio de lista de manera que, aun después de ofrecer un descuento del $20\\%$, obtenga una ganancia del $25\\%$ sobre el costo de compra. ¿Cuál debe ser el precio de lista de cada balón?",
   "options": [

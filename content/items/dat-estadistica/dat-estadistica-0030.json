@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un conjunto de $5$ números enteros positivos tiene una media aritmética de $15$, una mediana de $12$ y una única moda igual a $9$. ¿Cuál es el mayor valor posible del número más grande del conjunto?",
   "options": [

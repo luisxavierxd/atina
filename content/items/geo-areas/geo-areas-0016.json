@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un vaso cónico de papel para agua tiene un diámetro de $6$ cm en la boca y una altura de $10$ cm. ¿Cuál es su volumen, en $\\text{cm}^3$?",
   "options": [

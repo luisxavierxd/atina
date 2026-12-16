@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "La gráfica de la función lineal $p(x) = 3x - 18$ interseca al eje $x$ en el punto $(a, 0)$. ¿Cuál es el valor de $a$?",
   "answer": "6",

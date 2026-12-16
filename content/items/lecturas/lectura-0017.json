@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q4: nota: La opción B también podría tener cierto apoyo, pero D es la que muestra directamente que actuó sin esperar pago. La pregunta 4 depende de la 3 (referencia “pregunta anterior”), lo cual es aceptable en este formato. | enunciado de lit-recursos reescrito 2026-12-16"
   },
   "passageId": "lectura-0017",

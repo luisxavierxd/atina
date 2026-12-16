@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una bodega, la razón entre las cajas de manzanas y las cajas de peras es de $3:5$. Después de recibir $20$ cajas de manzanas y vender $20$ cajas de peras, la razón pasa a ser de $7:5$. ¿Cuántas cajas de fruta había en total en la bodega al principio?",
   "options": [

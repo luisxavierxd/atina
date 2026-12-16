@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Se pintará un mural escolar dividido en $4$ franjas verticales consecutivas (de izquierda a derecha). Cada franja se pinta de un solo color elegido entre $4$ disponibles: rojo, azul, amarillo y verde. Se permite repetir colores en franjas no vecinas, pero dos franjas contiguas no pueden tener el mismo color. ¿De cuántas maneras distintas se puede pintar el mural? Escribe el número.",
   "answer": "108",

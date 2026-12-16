@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: El distractor B (6) resulta de contar la salida de las 6:00; el enunciado la excluye con 'entre las 6:01'."
   },
   "stem": "En una terminal de autobuses en Puebla, la ruta A sale cada $12$ minutos y la ruta B cada $18$ minutos. Si ambas rutas salieron juntas a las $6{:}00$ a.m., ¿cuántas veces volverán a salir al mismo tiempo entre las $6{:}01$ a.m. y las $9{:}30$ a.m.?",

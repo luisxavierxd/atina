@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un vivero hay $84$ macetas en total, distribuidas entre suculentas y cactus a razón de $5:2$, respectivamente. ¿Cuántas macetas de suculentas hay en el vivero?",
   "answer": "60",

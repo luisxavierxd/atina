@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "El largo de un rectángulo es $6$ cm mayor que su ancho y su perímetro es $52$ cm. ¿Cuánto mide el ancho?",
   "options": [

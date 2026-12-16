@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una competencia escolar de salto de longitud, cuatro estudiantes registraron las siguientes distancias (en metros): $\\frac{13}{4}$, $3.18$, $\\frac{17}{5}$ y $3.32$. ¿Cuál es la diferencia, en metros, entre el salto más largo y el más corto?",
   "options": [

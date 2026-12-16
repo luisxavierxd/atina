@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de fotografía en Puebla participan $8$ estudiantes y la instructora desea dividirlos en $4$ parejas de trabajo. Si no importa el orden de las personas dentro de cada pareja ni el orden en que se formen las $4$ parejas, ¿de cuántas maneras distintas se puede dividir al grupo?",
   "options": [

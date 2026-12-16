@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una cafetería mezcla dos tipos de grano de café: uno de $180$ pesos por kilogramo y otro de $260$ pesos por kilogramo. Si se desean preparar $20$ kg de mezcla con un costo de $212$ pesos por kilogramo, ¿cuántos kilogramos del café de $260$ pesos se deben utilizar?",
   "answer": "8",

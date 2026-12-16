@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una jornada de reforestación en Puebla se plantaron $9 \\times 10^4$ árboles en total, repartidos en partes iguales entre $3 \\times 10^2$ brigadas escolares. Si $n$ representa la cantidad de árboles que plantó cada brigada, ¿cuál es el valor de $n$?",
   "answer": "300",

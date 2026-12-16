@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.25,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La ecuación $3x + k = 2x + 9$ tiene como solución $x = 4$. ¿Cuál es el valor de $k$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: El distractor A (20) es la suma de 8 y 12. Está bien planteado."
   },
   "stem": "En una panadería venden paquetes con $8$ conchas y bolsas con $12$ bolillos. Sofía quiere llevar exactamente la misma cantidad de conchas que de bolillos, comprando la menor cantidad posible de piezas sin abrir los empaques. ¿Cuántas piezas de pan comprará en total?",

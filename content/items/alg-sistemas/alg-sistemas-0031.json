@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Dado el siguiente sistema de ecuaciones:\n$$y = 3$$\n$$x + 2y = 10$$\n¿Cuál es el valor de $x$?",
   "options": [

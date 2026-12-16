@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una loseta artesanal tiene forma de trapecio con base mayor de $10\\text{ cm}$, base menor de $6\\text{ cm}$ y altura de $5\\text{ cm}$. ¿Cuál es el área de la loseta, en $\\text{cm}^2$?",
   "options": [

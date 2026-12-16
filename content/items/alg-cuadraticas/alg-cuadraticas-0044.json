@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Al lanzar una pelota verticalmente hacia arriba desde la azotea de un edificio en Monterrey, su altura $h$, en metros, a los $t$ segundos está dada por $h = -5t^2 + 7t + 12$. ¿Cuántos segundos después del lanzamiento la pelota toca el suelo ($h = 0$)?",
   "answer": "2.4",

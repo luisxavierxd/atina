@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una taquería de Monterrey registró cuántos pedidos recibió cada hora durante siete horas: $3, 5, 5, 7, 8, 8, 9$. El conjunto tiene dos modas. ¿Cuánto suman ambas modas?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Existe un único número real $k$ tal que, para todo número real $x$, la expresión $(x + 1)(x + 4)(x + 7)(x + 10) + k$ es igual al cuadrado de un polinomio cuadrático con coeficientes enteros. ¿Cuál es el valor de $k$?",
   "options": [

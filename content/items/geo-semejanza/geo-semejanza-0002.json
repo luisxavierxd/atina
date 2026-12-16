@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para decorar el patio de una escuela se recortan dos banderines triangulares semejantes. Los lados del banderín pequeño miden $3\\text{ cm}$, $5\\text{ cm}$ y $7\\text{ cm}$. Si el lado más corto del banderín grande mide $12\\text{ cm}$, ¿cuánto mide su lado más largo?",
   "options": [

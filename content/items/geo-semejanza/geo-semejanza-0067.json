@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un estudio de vitrales en Aguascalientes se cortan dos piezas triangulares de vidrio semejantes. La base de la pieza pequeña mide $6\\text{ cm}$ y la base correspondiente de la pieza grande mide $15\\text{ cm}$. Si el área de la pieza pequeña es de $16\\text{ cm}^2$, ¿cuál es el área de la pieza grande?",
   "options": [

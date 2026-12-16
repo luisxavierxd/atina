@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para instalar los paneles solares de una comunidad, $12$ ingenieros proyectan terminar la obra en $15$ días trabajando todos al mismo ritmo. Al concluir el quinto día, $4$ ingenieros son reasignados a otro proyecto, pero quienes permanecen aumentan su rendimiento diario en un $25\\%$. ¿Cuántos días en total tardaron en completar la instalación?",
   "options": [

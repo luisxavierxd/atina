@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una casa de cultura en Toluca ofrece $6$ talleres vespertinos distintos: pintura, teatro, guitarra, cerámica, fotografía y danza. Si un estudiante decide inscribirse a $1$ o a $2$ talleres diferentes este semestre, ¿de cuántas maneras distintas puede elegir su inscripción?",
   "options": [

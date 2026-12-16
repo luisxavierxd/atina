@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En la final de una competencia estatal de natación en Aguascalientes participan $7$ nadadores. Si no hay empates, ¿de cuántas maneras distintas pueden asignarse el primer y el segundo lugar?",
   "options": [

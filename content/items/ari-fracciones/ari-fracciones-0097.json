@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un artesano de Tlaquepaque tiene $12.5\\text{ kg}$ de barro. Utiliza $\\frac{2}{5}$ del total para moldear macetas grandes y con el barro restante elabora figuras pequeñas que requieren $0.25\\text{ kg}$ cada una. ¿Cuántas figuras pequeñas puede elaborar?",
   "options": [

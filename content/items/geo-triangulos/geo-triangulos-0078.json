@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un terreno con forma de cuadrilátero $ABCD$ se divide mediante la diagonal $BD$ en dos triángulos rectángulos. El triángulo $ABD$ tiene ángulo recto en $A$, con $\\angle ABD = 60^\\circ$ y $AB = 4\\text{ m}$. El triángulo $BCD$ tiene ángulo recto en $B$ y $BC = 4\\text{ m}$. ¿Cuál es la longitud del lado $CD$?",
   "options": [

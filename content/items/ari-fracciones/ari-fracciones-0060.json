@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Dos jarras tienen distinta capacidad: la jarra $A$ tiene capacidad de $2.4$ litros y contiene agua hasta $\\frac{5}{6}$ de su capacidad; la jarra $B$ tiene capacidad de $3.6$ litros y contiene agua hasta $\\frac{1}{3}$ de su capacidad. Si se pasa agua de la jarra $A$ a la jarra $B$ hasta que ambas tengan la misma cantidad de litros, ¿qué fracción de la capacidad de la jarra $B$ quedará ocupada?",
   "options": [

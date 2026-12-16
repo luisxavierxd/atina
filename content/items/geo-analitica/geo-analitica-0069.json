@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano coordenado de un corredor industrial en Nuevo León, donde cada unidad representa $1\\text{ km}$, dos centros de distribución se ubican en $A(-4, 1)$ y $B(2, 9)$, y una estación de monitoreo está en $C(3, 2)$. Si se construye una oficina exactamente en el punto medio entre ambos centros de distribución, ¿a cuántos kilómetros quedará de la estación de monitoreo?",
   "options": [

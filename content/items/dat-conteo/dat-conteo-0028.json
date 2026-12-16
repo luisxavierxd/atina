@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de lectura participan $5$ estudiantes. La profesora elegirá una pareja de $2$ estudiantes para que expongan juntos una reseña, sin asignar cargos distintos entre ellos. ¿Cuántas parejas diferentes se pueden formar? Escribe el número.",
   "answer": "10",

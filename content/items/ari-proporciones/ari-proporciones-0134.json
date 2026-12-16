@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.33,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un congreso hay $800$ asistentes. El $25\\%$ son extranjeros y, de ellos, el $40\\%$ habla español. ¿Cuántos asistentes extranjeros hablan español?",
   "options": [

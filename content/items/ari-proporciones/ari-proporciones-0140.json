@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.68,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "El precio sin IVA de un ventilador es de $600$ pesos. Si el IVA es del $16\\%$, ¿cuánto se paga en total, en pesos?",
   "options": [

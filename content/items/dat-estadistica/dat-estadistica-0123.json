@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Cinco cuentas del agua (en cientos de pesos) de una familia de Campeche son $4, 7, x, 10$ y $14$, y su media es $9$. ¿Cuál es la mediana de las cinco cuentas?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.23,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un sofá cuesta $800$ pesos. En una venta nocturna tiene $50\\%$ de descuento y, al pagar con tarjeta de la tienda, otro $20\\%$ sobre el precio ya rebajado. ¿Cuánto se paga finalmente, en pesos?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un comerciante fija el precio de lista de una lámpara aumentándole un $40\\%$ sobre su costo de compra. Al venderla, ofrece un descuento sobre el precio de lista y aun así obtiene una ganancia neta del $12\\%$ sobre el costo de compra. ¿Qué porcentaje de descuento ofreció sobre el precio de lista?",
   "options": [

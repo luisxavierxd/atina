@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En el triángulo $A(1,1)$, $B(3,5)$, $C(k,4)$ el ángulo en $B$ es recto. ¿Cuánto vale $k$?",
   "options": [

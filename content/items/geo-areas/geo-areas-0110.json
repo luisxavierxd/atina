@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Un cuadrado está inscrito en un círculo de radio $5\\text{ cm}$ (sus vértices tocan el círculo). ¿Cuál es el área del cuadrado?",
   "options": [

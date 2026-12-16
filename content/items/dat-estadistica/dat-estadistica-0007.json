@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un curso de biología, Sofía obtuvo las siguientes calificaciones en sus primeros cuatro exámenes parciales: $76, 84, 82$ y $78$. Si desea que su promedio final de los cinco exámenes sea exactamente $83$, ¿qué calificación debe obtener en el quinto examen?",
   "options": [

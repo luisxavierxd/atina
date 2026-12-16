@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Una placa de bicicleta lleva dos letras distintas elegidas de $\\{A,B,C,D,E\\}$ (en orden) seguidas de un dígito del $0$ al $9$. ¿Cuántas placas distintas hay?",
   "options": [

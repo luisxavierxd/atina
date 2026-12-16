@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "La gráfica de la función cuadrática $f(x) = x^2 - 6x + 11$ es una parábola que abre hacia arriba. ¿Cuál es el valor mínimo de $f(x)$?",
   "options": [

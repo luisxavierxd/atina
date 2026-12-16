@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un terreno rectangular destinado a un huerto comunitario tiene un perímetro de $48\\text{ m}$. Si el largo mide el doble que el ancho, ¿cuál es el área del terreno, en $\\text{m}^2$?",
   "options": [

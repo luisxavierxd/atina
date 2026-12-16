@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una jugadora de baloncesto encesta cada tiro libre con probabilidad $0.8$, de forma independiente. Si lanza dos tiros, ¿cuál es la probabilidad de que enceste exactamente uno?",
   "options": [

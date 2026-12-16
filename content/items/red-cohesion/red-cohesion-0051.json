@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Elige la opción que completa correctamente el enunciado: “Los estudiantes presentaron una propuesta ___ para ahorrar agua en la escuela”.",
   "options": [

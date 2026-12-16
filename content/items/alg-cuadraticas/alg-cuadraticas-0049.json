@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "¿Cuál es el producto de todas las soluciones reales de la ecuación $(6x - x^2)^2 - 18(6x - x^2) + 77 = 0$?",
   "answer": "7",

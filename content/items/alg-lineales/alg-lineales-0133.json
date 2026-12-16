@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una función de teatro en Guadalajara vendió $32$ boletos: los de adulto a $\\$45$ y los de niño a $\\$25$. Se recaudaron $\\$1200$ en total. ¿Cuántos boletos de adulto se vendieron?",
   "options": [

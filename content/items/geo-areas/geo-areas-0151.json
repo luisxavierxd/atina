@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un cono de radio $6\\text{ cm}$ y altura $10\\text{ cm}$ se llena de arena, y toda la arena se vierte en un cilindro de radio $5\\text{ cm}$. ¿Qué altura, en cm, alcanza la arena? (Escríbela como decimal o fracción.)",
   "answer": "4.8",

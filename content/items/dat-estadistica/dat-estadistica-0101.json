@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una vendedora de tamales en Mérida anotó cuántas docenas vendió en cinco días: $7, 12, 9, 15, 12$. ¿Cuál es el promedio diario de docenas vendidas?",
   "options": [

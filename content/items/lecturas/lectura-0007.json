@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q2: nota: Es la consecuencia directa que describe el texto (lluvias, lodo, azolve, menor profundidad). Los demás distractores no tienen apoyo en el texto. | llm: q4: nota: Pregunta de inferencia que depende de la causa dada en las líneas 40-42 del Texto B. Un lector podría dudar entre C y una lectura más amplia (que no se hubieran perdido los comerciantes), pero C es la única opción apoyada directamente por el texto. | llm: q5: nota: La pregunta depende de la anterior (q4). Conviene indicar"
   },
   "passageId": "lectura-0007",

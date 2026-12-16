@@ -9,11 +9,11 @@
     }
   ],
   "b": -2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "De $4$ vecinos se eligen $2$ para ir juntos a la junta del condominio (no importa el orden). ¿Cuántas parejas distintas pueden formarse?",
   "options": [

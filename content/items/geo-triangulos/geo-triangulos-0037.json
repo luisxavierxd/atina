@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Sobre un terreno plano se instalan dos postes verticales de telecomunicaciones separados $12\\text{ m}$ entre sí. Uno mide $5\\text{ m}$ de altura y el otro mide $14\\text{ m}$. Si se tiende un cable recto desde la punta de un poste hasta la punta del otro, ¿cuál es la longitud del cable, en metros?",
   "options": [

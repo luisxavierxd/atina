@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una función lineal $f(x)=ax+b$ con $a>0$ cumple $f(f(x))=4x+9$ para todo $x$. ¿Cuánto vale $f(5)$?",
   "options": [

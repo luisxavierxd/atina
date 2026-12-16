@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "De una baraja española de $40$ cartas (cuatro palos de $10$ cartas, con $3$ figuras por palo) se saca una carta. ¿Cuál es la probabilidad de que sea de oros o sea una figura?",
   "options": [

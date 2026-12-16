@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Al simplificar la fracción algebraica $\\frac{8x^3 + 27}{4x^2 - 6x + 9}$ para cualquier número real $x$, se obtiene un binomio de la forma $ax + b$. ¿Cuál es el valor de $\\frac{b}{a}$?",
   "answer": "3/2",

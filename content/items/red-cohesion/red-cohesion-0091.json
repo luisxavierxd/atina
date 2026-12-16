@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jwge-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Elige el conector adecuado: “Se aprobó el reglamento ___ nadie lo hubiera leído completo”.",
   "options": [

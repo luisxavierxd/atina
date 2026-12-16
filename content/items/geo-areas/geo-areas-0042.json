@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de vitrales en Puebla se corta una pieza de vidrio con forma de paralelogramo cuya base mide $9\\text{ cm}$ y su altura mide $5\\text{ cm}$. ¿Cuál es el área de la pieza, en centímetros cuadrados?",
   "answer": "45",

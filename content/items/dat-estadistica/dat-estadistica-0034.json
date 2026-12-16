@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Sofía midió el tiempo, en minutos, que tardó en caminar de su casa a la preparatoria en Oaxaca durante $5$ mañanas:\n\n$$19,\\; 26,\\; 14,\\; 24,\\; 17$$\n\n¿Cuál es el valor de la media aritmética de sus tiempos de traslado, en minutos?",
   "answer": "20",

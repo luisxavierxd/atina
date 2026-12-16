@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un laboratorio de biotecnología en Nuevo León se cultivan dos cepas de bacterias al mismo tiempo. La cepa A inicia con $6.4 \\times 10^5$ bacterias y su población se duplica cada $6$ horas; la cepa B inicia con $2.5 \\times 10^3$ bacterias y su población se cuadruplica cada $4$ horas. ¿Después de cuántas horas tendrán ambas cepas exactamente la misma cantidad de bacterias?",
   "answer": "24",

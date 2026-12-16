@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $x \\neq 0$ y $y \\neq 0$, ¿a qué expresión equivale $\\left(\\frac{2x^{-1}y^3}{4x^2y^{-1}}\\right)^{-2}$?",
   "options": [

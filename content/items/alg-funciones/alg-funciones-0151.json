@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La parábola $f(x)=-x^2+8x-7$ corta al eje $x$ en $A$ y $B$ y tiene vértice $V$. ¿Cuál es el área del triángulo $ABV$?",
   "answer": "27",

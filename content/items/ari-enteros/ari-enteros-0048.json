@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una ferretería de Monterrey, los tornillos se venden en bolsas de $28$ piezas y las tuercas en bolsas de $40$ piezas. Un técnico necesita comprar bolsas de ambos productos para tener exactamente la misma cantidad de tornillos que de tuercas, usando la menor cantidad posible de bolsas. ¿Cuántas bolsas debe comprar en total?",
   "answer": "17",

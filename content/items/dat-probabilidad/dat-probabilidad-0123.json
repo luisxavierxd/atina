@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.15,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En una fábrica de Monterrey, la probabilidad de que una pieza salga defectuosa es $\\frac{3}{50}$. En un lote de $2000$ piezas, ¿cuántas se espera que sean defectuosas?",
   "options": [

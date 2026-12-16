@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un carpintero en Oaxaca tiene dos listones de madera que miden $36$ cm y $48$ cm de largo. Desea cortarlos en tramos iguales de la mayor longitud posible, sin que sobre madera. ¿Cuánto debe medir cada tramo?",
   "options": [

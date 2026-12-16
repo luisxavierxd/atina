@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En la caja de una cafetería hay $30$ billetes en total, todos de $50$ pesos y de $200$ pesos. Si el monto total es de $3\\,300$ pesos, ¿cuántos billetes de $200$ pesos hay en la caja?",
   "options": [

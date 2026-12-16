@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.45,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-tnsn-cc",
-    "reviewer": "gemini-4-hydrogen-medium + claude-code",
+    "reviewer": "gemini-4-hydrogen-medium + claude-code + dueño",
     "notes": "claude-code: se retira q3: su clave dependía de un dato (el vigilante) ausente del segmento."
   },
   "segmentId": "segmento-0058",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Desde la azotea de un faro de $60\\text{ m}$ de altura se ve un barco con ángulo de depresión de $30^\\circ$. Sabiendo que $\\tan30^\\circ=\\tfrac{\\sqrt3}{3}$, ¿a qué distancia horizontal del faro está el barco, en metros?",
   "options": [

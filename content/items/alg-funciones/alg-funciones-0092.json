@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un puesto de aguas frescas en un mercado de Guadalajara inicia el día con $45$ litros de agua de horchata y vende $6$ litros cada hora. La cantidad de litros restantes después de $t$ horas está dada por $L(t) = 45 - 6t$. ¿Cuántos litros quedan después de $5$ horas?",
   "options": [

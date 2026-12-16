@@ -9,11 +9,11 @@
     }
   ],
   "b": -2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dos triángulos son semejantes. En el primero, un lado mide $4\\text{ cm}$ y otro $10\\text{ cm}$. En el segundo, el lado correspondiente al de $4\\text{ cm}$ mide $6\\text{ cm}$. ¿Cuántos cm mide el lado correspondiente al de $10\\text{ cm}$?",
   "answer": "15",

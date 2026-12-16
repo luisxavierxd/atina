@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Dos avenidas paralelas en Hermosillo son cruzadas por una calle recta transversal. En la primera intersección, uno de los ángulos obtusos mide $124^\\circ$. Si en la segunda intersección uno de los ángulos agudos mide $(2x + 10)^\\circ$, ¿cuál es el valor de $x$?",
   "answer": "23",

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.55,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un terreno rectangular de un ejido mide $(3x + 2)$ m de largo y $(x + 5)$ m de ancho. ¿Qué expresión representa su perímetro, en metros?",
   "options": [

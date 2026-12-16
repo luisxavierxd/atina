@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En el triángulo $ABC$ se sabe que $\\angle B=2\\angle A$ y que el ángulo exterior en $C$ mide $111^\\circ$. ¿Cuánto mide $\\angle B$?",
   "options": [

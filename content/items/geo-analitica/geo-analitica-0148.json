@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una recta pasa por $(1,2)$ con pendiente $-\\frac34$. ¿En qué valor de $x$ corta el eje $x$?",
   "answer": "11/3",

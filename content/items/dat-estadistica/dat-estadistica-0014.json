@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una cafetería de Oaxaca se registró el número de tazas de café vendidas por hora durante ocho horas seguidas: $8, 17, 9, 15, 19, 11, 14, 11$. ¿Cuál es la mediana de estos datos?",
   "options": [

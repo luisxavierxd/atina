@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el triángulo rectángulo $\\triangle ABC$, el ángulo recto está en el vértice $C$. Si el cateto $AC$ mide $5\\text{ cm}$ y la hipotenusa $AB$ mide $13\\text{ cm}$, ¿cuál es el valor de $\\tan(A)$?",
   "options": [

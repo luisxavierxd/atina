@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una contraseña numérica tiene $4$ dígitos (del $0$ al $9$), puede repetir cifras y no puede comenzar con $0$. ¿Cuántas contraseñas hay?",
   "options": [

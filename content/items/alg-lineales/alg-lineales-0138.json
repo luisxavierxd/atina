@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "¿Cuál es el valor de $x$ en la ecuación $\\dfrac{2}{3}(x - 6) = \\dfrac{1}{2}(x + 2)$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un observatorio astronómico en Baja California se registró la distancia mínima a la Tierra de dos asteroides: el primero pasó a $4.5 \\times 10^7\\text{ km}$ y el segundo a $3 \\times 10^6\\text{ km}$. ¿Cuál es la diferencia, en kilómetros, entre ambas distancias expresada en notación científica?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una rampa de $10\\text{ m}$ de longitud llega a una plataforma que está a $6\\text{ m}$ de altura. ¿A qué distancia horizontal de la plataforma comienza la rampa?",
   "options": [

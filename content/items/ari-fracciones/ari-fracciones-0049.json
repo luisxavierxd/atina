@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una cubeta metálica llena de pintura hasta $\\frac{4}{5}$ de su capacidad pesa $3.95$ kilogramos. Cuando está llena hasta $\\frac{1}{5}$ de su capacidad, pesa $1.55$ kilogramos. ¿Cuántos kilogramos pesa la cubeta vacía?",
   "answer": "0.75",

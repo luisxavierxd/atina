@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.37,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "passageId": "lectura-0112",
   "questions": [

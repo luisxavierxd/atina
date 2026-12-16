@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una función $f(x)=ax^2+bx+c$ cumple $f(1)=4$, $f(-1)=6$ y $f(2)=9$. ¿Cuánto vale $f(3)$?",
   "options": [

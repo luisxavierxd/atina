@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una cafetería escolar en Querétaro vendió las siguientes cantidades de jugos naturales de lunes a viernes: $19, 11, 24, 12$ y $14$. ¿Cuál fue el promedio diario de jugos vendidos durante esos cinco días?",
   "options": [

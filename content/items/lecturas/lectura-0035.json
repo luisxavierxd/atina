@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
+    "reviewer": "gemini-4-hydrogen-medium + dueño",
     "notes": "llm: q1: nota: Pequeña imprecisión: la escena de la terminal contextualiza la llegada de Chole (el camión de la fotografía), mientras que el origen de la llave y las tapas lo explica la madre después (líneas 24-29); aun así, C es la única opción correcta. | enunciado de lit-recursos reescrito 2026-12-16 | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0035",

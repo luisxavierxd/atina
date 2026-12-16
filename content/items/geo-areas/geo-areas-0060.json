@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de empaques se toma una lámina cuadrada de cartón, se recorta un cuadrado de $4\\text{ cm}$ de lado en cada una de sus cuatro esquinas y se doblan las pestañas hacia arriba para formar una caja abierta con un volumen de $324\\text{ cm}^3$. ¿Cuál era el área original de la lámina de cartón antes de los cortes, en $\\text{cm}^2$?",
   "options": [

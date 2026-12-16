@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un juego se tienen dos cajas, cada una con $5$ fichas numeradas del $1$ al $5$. Se extrae al azar una ficha de cada caja y se multiplican los dos números obtenidos. ¿Cuál es la probabilidad de que el producto sea par?",
   "options": [

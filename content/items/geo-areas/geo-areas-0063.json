@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un dado didáctico de madera con forma de cubo tiene aristas que miden $3\\text{ cm}$ cada una. ¿Cuál es el volumen del dado, en $\\text{cm}^3$?",
   "options": [

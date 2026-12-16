@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano de un terreno triangular, donde cada unidad equivale a $1\\text{ metro}$, los vértices se ubican en $A(0, -7)$, $B(2, 1)$ y $C(8, 9)$. Si se tiende un cable recto desde el vértice $A$ hasta el punto medio del lado $BC$, ¿cuál es la longitud del cable, en metros?",
   "answer": "13",

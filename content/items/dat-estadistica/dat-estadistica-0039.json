@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un club de lectura escolar de Monterrey, $6$ estudiantes registraron cuántos libros leyeron durante un año. Cada estudiante leyó un número entero positivo de libros (al menos $1$). Se sabe que la media de los $6$ datos es $12$, la mediana es $11$ y la moda es única e igual a $9$. ¿Cuál es el mayor número de libros que pudo haber leído el estudiante que más leyó?",
   "answer": "26",

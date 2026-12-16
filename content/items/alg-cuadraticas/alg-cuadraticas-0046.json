@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de carpintería en Morelia se elabora un marco de madera de ancho uniforme $x$ centímetros alrededor de una fotografía rectangular de $10$ centímetros de ancho por $14$ centímetros de largo. Si el área total del conjunto (fotografía y marco) es de $320$ centímetros cuadrados, ¿cuál es el valor de $x$?",
   "answer": "3",

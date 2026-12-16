@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una tienda en Toluca vende un artículo a $p$ pesos y su ingreso es $I(p)=p(100-2p)$. ¿Cuál es el ingreso máximo posible?",
   "options": [

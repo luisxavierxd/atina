@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un entrenamiento de fin de semana, Andrés trotó $3.45\\text{ km}$ el sábado y $2.8\\text{ km}$ el domingo. ¿Cuántos kilómetros trotó en total?",
   "options": [

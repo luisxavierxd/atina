@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un vivero de Aguascalientes, cada maceta de barro cuesta $(3n + 10)$ pesos y cada bolsa de composta cuesta $(n - 4)$ pesos, con $n > 4$. Si una clienta compra $4$ macetas y $3$ bolsas de composta, y recibe un descuento total de $(2n + 5)$ pesos, ¿qué expresión representa la cantidad que debe pagar, en pesos?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el armazón en forma de X de una mesa plegable, dos barras rectas $AC$ y $BD$ se cruzan en un punto $O$, de modo que el segmento superior $AB$ es paralelo a la base horizontal $CD$. Si $AO = 24\\text{ cm}$, $OC = 36\\text{ cm}$ y $AB = 30\\text{ cm}$, ¿cuánto mide la base $CD$?",
   "options": [

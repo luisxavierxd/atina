@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Sobre un terreno plano, un dron vuela $5\\text{ km}$ hacia el norte y después $12\\text{ km}$ hacia el este. ¿A qué distancia en línea recta se encuentra el dron de su punto de partida?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una estación biológica en Chiapas se estudia una colonia de levaduras cuya población se triplica cada $4$ horas. Si al inicio hay $200$ levaduras y después de $t$ horas la población alcanza $16\\,200$ levaduras, ¿cuál es el valor de $t$?",
   "options": [

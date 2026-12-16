@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Desde un punto $A$ en un terreno horizontal en Oaxaca, una topógrafa observa el extremo superior de una antena vertical con un ángulo de elevación de $30^\\circ$. Luego camina $20\\text{ m}$ en línea recta hacia la base de la antena hasta un punto $B$, desde donde el ángulo de elevación es de $60^\\circ$. Despreciando la estatura de la topógrafa, ¿cuál es la altura de la antena?",
   "options": [

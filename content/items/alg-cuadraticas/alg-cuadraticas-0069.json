@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "¿Cuál es la suma de todos los valores reales de $k$ para los cuales la ecuación $\\frac{x^2 + 6x + k}{x - 1} = 0$ tiene exactamente una solución real?",
   "options": [

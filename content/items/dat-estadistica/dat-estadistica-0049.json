@@ -9,11 +9,11 @@
     }
   ],
   "b": 1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un laboratorio de física de Tampico se midió la masa, en gramos, de $5$ piezas metálicas y todos los resultados fueron números enteros positivos. Se sabe que la moda única es $18$, la mediana es $21$, el rango es $14$ y la media aritmética es $23$. Si las $5$ masas se ordenan de menor a mayor, ¿cuál es la masa, en gramos, de la cuarta pieza?",
   "answer": "26",

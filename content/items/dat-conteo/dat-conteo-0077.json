@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una panadería de Puebla hornean $6$ variedades distintas de pan dulce. Si Mariana desea elegir $2$ variedades diferentes para llevar en una caja, ¿de cuántas maneras distintas puede hacer su elección?",
   "options": [

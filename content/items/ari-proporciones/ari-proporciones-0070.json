@@ -9,11 +9,11 @@
     }
   ],
   "b": 3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una empacadora se procesa un lote de $240\\text{ kg}$ de jitomate fresco, cuyo peso corresponde en un $85\\%$ a agua y el resto a pulpa seca. Durante el secado solo se evapora agua, hasta que esta representa el $40\\%$ del peso final del producto. ¿Cuántos kilogramos de agua se evaporaron en el proceso?",
   "options": [

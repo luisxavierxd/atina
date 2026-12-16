@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para diseñar el uniforme de un equipo escolar de voleibol se debe elegir $1$ color de playera entre $2$ opciones, $1$ modelo de short entre $3$ opciones y $1$ color de calcetas entre $3$ opciones. ¿Cuántos uniformes distintos se pueden formar? Escribe el número.",
   "answer": "18",

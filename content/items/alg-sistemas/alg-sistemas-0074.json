@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un puesto del mercado, la suma de los precios de un kilogramo de manzana y un kilogramo de pera es de $74$ pesos. Si el kilogramo de manzana cuesta $12$ pesos más que el de pera, ¿cuál es el precio, en pesos, de un kilogramo de manzana?",
   "options": [

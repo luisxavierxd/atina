@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de electrónica en Guadalajara se corta una lámina cuadrada de silicio con un área de $8.1 \\times 10^{-5}$ metros cuadrados. ¿Cuál es la longitud de cada lado de la lámina en milímetros? (Considera que $1$ metro equivale a $10^3$ milímetros.)",
   "answer": "9",

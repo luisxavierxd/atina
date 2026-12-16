@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una cooperativa de artesanos en Oaxaca gasta $320$ pesos en materiales base para fabricar tazas de cerámica y vende cada taza en $80$ pesos. Si desean obtener una ganancia neta de al menos $900$ pesos después de recuperar el gasto inicial, ¿cuál es el menor número entero de tazas que deben vender?",
   "options": [

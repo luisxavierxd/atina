@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo $ABC$, el ángulo en $A$ mide $30^\\circ$, el ángulo en $B$ mide $135^\\circ$ y el lado $BC$ mide $4\\sqrt{2}\\text{ cm}$. ¿Cuál es la longitud del lado $AB$?",
   "options": [

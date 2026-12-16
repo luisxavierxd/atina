@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una caja contiene $12$ focos, de los cuales $3$ están fundidos. Se toman tres focos al azar, sin reemplazo. ¿Cuál es la probabilidad de que ninguno esté fundido?",
   "options": [

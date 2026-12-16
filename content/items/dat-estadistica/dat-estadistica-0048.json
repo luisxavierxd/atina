@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un cineclub universitario de Guanajuato se registró cuántas películas vio cada asistente durante un festival de cuatro días. Los resultados se muestran en la tabla, donde $k$ representa el número de asistentes que vieron $4$ películas:\n\n| Películas vistas | Número de asistentes |\n| :---: | :---: |\n| $1$ | $5$ |\n| $2$ | $7$ |\n| $3$ | $4$ |\n| $4$ | $k$ |\n\nSi el promedio de películas vistas por todos los asistentes fue exactamente $2.5$, ¿cuál es el valor de $k$?",
   "answer": "6",

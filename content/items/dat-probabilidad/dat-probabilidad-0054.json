@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un vivero de Morelos se siembran una semilla de chile y una semilla de jitomate que germinan de manera independiente. La probabilidad de que germine la semilla de chile es $p$, y la probabilidad de que germine la semilla de jitomate es $3p$. Si la probabilidad de que al menos una de las dos semillas germine es de $\\frac{17}{25}$, ¿cuál es la probabilidad de que ambas germinen?",
   "options": [

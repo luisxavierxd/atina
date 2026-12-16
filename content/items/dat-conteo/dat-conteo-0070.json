@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una panadería se preparan cajas de regalo que contienen exactamente $2$ tipos distintos de pan dulce, elegidos entre $6$ variedades disponibles, y $2$ sabores distintos de galleta, elegidos entre $4$ sabores disponibles. ¿Cuántas cajas diferentes se pueden armar?",
   "answer": "90",

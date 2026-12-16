@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $r$ y $s$ son las dos soluciones de la ecuación $2x^2 - 7x + 4 = 0$, ¿cuál es el valor de $r^2 + s^2$?",
   "answer": "33/4",

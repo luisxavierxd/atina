@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller textil de Oaxaca, Sofía y Diego elaboran tapetes. Durante un mes, Sofía tejió $4$ tapetes menos que el doble de los que tejió Diego. Si entre los dos tejieron $38$ tapetes en total, ¿cuántos tapetes tejió Sofía?",
   "answer": "24",

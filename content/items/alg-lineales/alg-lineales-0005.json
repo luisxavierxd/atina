@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una papelería, Valeria compró un cuaderno de $38$ pesos y $4$ plumas del mismo precio. Si en total pagó $94$ pesos, ¿cuál es el precio, en pesos, de cada pluma?",
   "answer": "14",

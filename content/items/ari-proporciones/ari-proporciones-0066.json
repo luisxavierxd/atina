@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una preparatoria hay $120$ estudiantes en el turno matutino y $80$ en el turno vespertino. Si el $60\\%$ del turno matutino y el $30\\%$ del turno vespertino participan en talleres deportivos, ¿qué porcentaje del total de estudiantes de la preparatoria participa en talleres deportivos?",
   "options": [

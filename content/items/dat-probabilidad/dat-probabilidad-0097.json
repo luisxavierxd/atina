@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una caja de una tienda de artesanías en Puebla hay $5$ llaveros de madera, $4$ de barro, $6$ de metal y $5$ de tela. Si se elige un llavero al azar, ¿cuál es la probabilidad de que no sea de barro?",
   "options": [

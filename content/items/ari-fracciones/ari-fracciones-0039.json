@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una panadería se preparó una cantidad de masa para pan. En la mañana se utilizó $\\frac{1}{4}$ de la masa total; por la tarde se utilizó $\\frac{2}{5}$ de la masa que quedaba, y al final sobraron $6.3\\text{ kg}$. ¿Cuántos kilogramos de masa había inicialmente?",
   "options": [

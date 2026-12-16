@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un taller de herrería en San Luis Potosí fabrica dos placas triangulares semejantes. La base de la placa pequeña mide $8\\text{ cm}$ y su área es de $20\\text{ cm}^2$. Si la base correspondiente de la placa grande mide $12\\text{ cm}$, ¿cuál es el área de la placa grande?",
   "options": [

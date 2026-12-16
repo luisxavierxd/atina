@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una clínica comunitaria de Morelia trabajan $5$ médicos y $6$ enfermeras. Para una campaña de salud se formará un equipo de $2$ médicos y $2$ enfermeras, sin cargos distintos. ¿Cuántos equipos diferentes se pueden integrar?",
   "options": [

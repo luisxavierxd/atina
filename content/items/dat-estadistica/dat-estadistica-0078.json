@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un laboratorio de control de calidad en Tijuana se midió el tiempo de carga, en minutos, de un lote de $n$ baterías y se calculó su media aritmética. Si al lote original se añade una batería que tarda $62$ minutos, la media aumenta en $3$ minutos; en cambio, si al lote original se añade una batería que tarda $14$ minutos, la media disminuye en $1$ minuto. ¿Cuántas baterías tenía el lote original?",
   "options": [

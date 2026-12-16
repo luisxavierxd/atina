@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una huerta de aguacates de Uruapan se cosecharon $7$ cajas cuyos pesos, en kilogramos, son números enteros positivos todos distintos entre sí. El promedio del peso de las $7$ cajas es de $24\\text{ kg}$ y la mediana es de $22\\text{ kg}$. Si la caja más liviana pesa $15\\text{ kg}$, ¿cuál es el mayor peso posible, en kilogramos, de la caja más pesada?",
   "answer": "51",

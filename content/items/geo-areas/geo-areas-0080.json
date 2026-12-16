@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un pedestal sólido de madera tiene forma de tronco de pirámide recta de base cuadrada (las dos bases cuadradas son paralelas y sus centros están alineados verticalmente). La base inferior mide $14\\text{ cm}$ de lado, la base superior mide $6\\text{ cm}$ de lado y la altura perpendicular entre ambas bases es de $3\\text{ cm}$. ¿Cuál es el área superficial total del pedestal, en centímetros cuadrados?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Se elige al azar un número del $1$ al $30$. ¿Cuál es la probabilidad de que sea múltiplo de $3$ o de $5$?",
   "options": [

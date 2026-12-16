@@ -9,11 +9,11 @@
     }
   ],
   "b": 1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de fotografía en Veracruz presentaron una evaluación $20$ mujeres y $10$ hombres. El promedio general de los $30$ participantes fue de $78$ puntos, y el promedio de las mujeres fue de $84$ puntos. ¿Cuál fue el promedio de los hombres?",
   "options": [

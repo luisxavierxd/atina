@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo rectángulo $ABC$, con ángulo recto en $C$, se traza la altura $CD$ desde el vértice $C$ hasta la hipotenusa $AB$. Si el cateto $AC$ mide $15\\text{ cm}$ y la altura $CD$ mide $12\\text{ cm}$, ¿cuál es el área del triángulo $ABC$?",
   "options": [

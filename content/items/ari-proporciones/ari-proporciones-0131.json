@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.09,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Luis, Marta y Nora ponen dinero para un negocio en la razón $3:4:5$ y ganan en total $960$ pesos, que se reparten en proporción a lo que aportaron. ¿Cuántos pesos le tocan a Nora?",
   "options": [

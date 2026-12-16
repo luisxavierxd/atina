@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una cooperativa cafetalera de Veracruz se registró el número de sacos de café entregados en una semana por $24$ productores:\n\n| Sacos de café | Número de productores |\n| :---: | :---: |\n| $2$ | $7$ |\n| $3$ | $5$ |\n| $4$ | $4$ |\n| $5$ | $6$ |\n| $6$ | $2$ |\n\n¿Cuál es el valor de la mediana del número de sacos de café entregados por productor?",
   "answer": "3.5",

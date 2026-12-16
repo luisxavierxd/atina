@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.22,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto",
+    "reviewer": "copilot:auto + dueño",
     "notes": "revisor copilot: q5: distractor B también servía de evidencia; reemplazado (Claude Code)"
   },
   "passageId": "lectura-0123",

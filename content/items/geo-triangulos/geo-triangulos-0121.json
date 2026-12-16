@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una señal de precaución tiene forma de triángulo equilátero. ¿Cuánto mide cada uno de sus ángulos interiores?",
   "options": [

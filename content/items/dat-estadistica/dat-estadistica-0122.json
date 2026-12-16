@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un laboratorio de Guanajuato agrupó el tiempo de reacción de $20$ voluntarios:\n\n| Tiempo (s) | $0$–$10$ | $10$–$20$ | $20$–$30$ |\n|---|---|---|---|\n| Voluntarios | $4$ | $6$ | $10$ |\n\nUsando el punto medio de cada intervalo, ¿cuál es la media estimada del tiempo, en segundos?",
   "options": [

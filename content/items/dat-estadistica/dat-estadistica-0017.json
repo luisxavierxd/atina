@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una preparatoria de Mérida, dos grupos presentaron el mismo examen de Matemáticas. El grupo A tiene $25$ estudiantes y obtuvo un promedio de $74$ puntos, mientras que el grupo B tiene $15$ estudiantes y obtuvo un promedio de $82$ puntos. ¿Cuál es el promedio general de los $40$ estudiantes?",
   "options": [

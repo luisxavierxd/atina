@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.45,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "De una bolsa con seis papelitos numerados del $1$ al $6$ se sacan dos al mismo tiempo. ¿Cuál es la probabilidad de que sus números sumen $7$?",
   "options": [

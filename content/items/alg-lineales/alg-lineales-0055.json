@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un mercado de Morelia, Sofía compró $4$ kilogramos de manzanas y $2$ kilogramos de peras. Cada kilogramo de peras cuesta $12$ pesos más que cada kilogramo de manzanas. Si pagó $252$ pesos en total, ¿cuántos pesos cuesta un kilogramo de manzanas?",
   "options": [

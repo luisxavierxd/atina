@@ -9,11 +9,11 @@
     }
   ],
   "b": 3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un trapecio rectángulo $ABCD$, las bases paralelas $AB$ y $CD$ son perpendiculares al lado $AD$, y sus longitudes son $AB = 4\\text{ cm}$ y $CD = 9\\text{ cm}$. Si las diagonales $AC$ y $BD$ se intersecan perpendicularmente en un punto $P$, ¿cuál es el área del triángulo $\\triangle APD$?",
   "options": [

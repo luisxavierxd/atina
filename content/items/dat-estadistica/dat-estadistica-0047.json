@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una cooperativa apícola de Campeche, las primeras $6$ entregas semanales de miel tuvieron un promedio de $35\\text{ kg}$ por entrega. Después se corrigió el registro de una de esas entregas —que se había anotado como $29\\text{ kg}$ cuando en realidad fue de $41\\text{ kg}$— y se añadió una séptima entrega de $51\\text{ kg}$. ¿Cuál es el nuevo promedio, en kilogramos, de las $7$ entregas?",
   "answer": "39",

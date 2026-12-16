@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-medium",
     "batch": "2026-12-12-g64y",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Se lanzan dos dados comunes de $6$ caras. ¿Cuál es la probabilidad de que la suma de los puntos obtenidos sea menor o igual que $9$?",
   "options": [

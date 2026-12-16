@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una caja de cartón mide $6\\text{ cm}$ de ancho, $8\\text{ cm}$ de profundidad y $24\\text{ cm}$ de alto. ¿Cuál es la longitud de la varilla más larga que cabe dentro de ella, de una esquina a la esquina opuesta?",
   "options": [

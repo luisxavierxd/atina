@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un recorrido ciclista en San Luis Potosí se registró la distancia que completaron los participantes, pero faltó anotar la cantidad $k$ de ciclistas que recorrieron $20\\text{ km}$:\n\n| Distancia ($\\text{km}$) | Número de ciclistas |\n| :---: | :---: |\n| $10$ | $5$ |\n| $15$ | $4$ |\n| $20$ | $k$ |\n| $25$ | $1$ |\n\nSi la media aritmética de las distancias recorridas por todos los ciclistas fue de $15\\text{ km}$, ¿cuál es el valor de $k$?",
   "options": [

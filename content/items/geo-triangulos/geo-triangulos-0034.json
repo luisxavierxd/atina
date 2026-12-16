@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: El distractor 44° es el ángulo dado y el 92° sale de 136 − 44; son distractores plausibles, no hay problema."
   },
   "stem": "En un triángulo isósceles, el ángulo desigual (opuesto a la base) mide $44^\\circ$. ¿Cuánto mide cada uno de los dos ángulos iguales?",

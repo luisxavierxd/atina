@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un almacén de frutas, el número de cajas de manzanas y el número de cajas de peras están en razón de $7:3$. Después de vender $22$ cajas de manzanas y recibir $15$ cajas de peras, la nueva razón entre cajas de manzanas y cajas de peras es de $4:3$. ¿Cuántas cajas de manzanas había originalmente en el almacén?",
   "answer": "98",

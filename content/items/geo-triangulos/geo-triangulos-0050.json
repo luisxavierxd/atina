@@ -9,11 +9,11 @@
     }
   ],
   "b": 3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un trapecio $ABCD$ con bases paralelas $AB$ y $CD$, se sabe que $AB = 12\\text{ cm}$, $CD = 3\\text{ cm}$, $\\angle DAB = 60^\\circ$ y $\\angle CBA = 30^\\circ$. ¿Cuántos centímetros mide la diagonal $BD$?",
   "answer": "21/2",

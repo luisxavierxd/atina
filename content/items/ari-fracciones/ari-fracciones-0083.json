@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una papelería, cada cuaderno cuesta $18.50$ pesos y cada pluma cuesta $6.25$ pesos. Si Valeria compra $2$ cuadernos y $4$ plumas, ¿cuántos pesos paga en total?",
   "answer": "62",

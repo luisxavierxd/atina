@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un taller mecánico de Aguascalientes trabajan $8$ técnicos con un sueldo quincenal de $\\$6\\,000$ cada uno y $2$ supervisores con $\\$12\\,000$ cada uno. ¿Cuál es el sueldo quincenal promedio de los $10$ trabajadores?",
   "options": [

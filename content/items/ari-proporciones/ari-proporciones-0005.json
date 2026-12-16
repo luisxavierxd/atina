@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-w2mx",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller comunitario de artes, la razón entre el número de mujeres y el número de hombres es de $3:2$. Al mes siguiente, el número de mujeres aumenta en un $20\\%$ y el número de hombres disminuye en un $10\\%$, con lo que resulta haber $27$ mujeres más que hombres. ¿Cuántas personas había en total en el taller originalmente?",
   "options": [

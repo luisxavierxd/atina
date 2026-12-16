@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Para estimar la altura de una estatua vertical en una plaza de Guanajuato, Sofía coloca un pequeño espejo plano sobre el piso horizontal a $6\\text{ m}$ de la base de la estatua. Luego camina $2\\text{ m}$ más allá del espejo, manteniéndose alineada con la estatua y el espejo, hasta ver reflejada en él la parte más alta de la estatua. Si los ojos de Sofía están a $1.5\\text{ m}$ del piso y las líneas de visión forman ángulos iguales con el espejo, ¿cuál es la altura de la estatua?",
   "options": [

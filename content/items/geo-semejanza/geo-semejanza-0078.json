@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un triángulo rectángulo cuyos catetos miden $6\\text{ cm}$ y $8\\text{ cm}$, se inscribe un cuadrado de tal manera que uno de sus lados descansa sobre la hipotenusa y los otros dos vértices se ubican sobre los catetos (uno en cada cateto). ¿Cuánto mide el lado del cuadrado?",
   "options": [

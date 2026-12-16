@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una campaña escolar de reciclaje en Aguascalientes se registró cuántas bolsas de latas de aluminio reunió cada uno de los $16$ equipos participantes:\n\n| Bolsas de latas | Número de equipos |\n| :---: | :---: |\n| $2$ | $3$ |\n| $3$ | $5$ |\n| $4$ | $4$ |\n| $5$ | $2$ |\n| $6$ | $2$ |\n\n¿Cuál es la mediana del número de bolsas reunidas por equipo?",
   "answer": "3.5",

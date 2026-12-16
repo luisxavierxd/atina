@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Dos números enteros positivos tienen un máximo común divisor igual a $8$ y un mínimo común múltiplo igual a $120$. Si uno de los números es $24$, ¿cuál es el otro número?",
   "options": [

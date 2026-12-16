@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un ventanal rectangular en una hacienda de Guanajuato está dividido por marcos rectos en una cuadrícula de $3$ filas por $4$ columnas de vidrios rectangulares iguales. ¿Cuántos rectángulos de cualquier tamaño (formados por uno o más vidrios completos) se pueden identificar usando los marcos del ventanal?",
   "options": [

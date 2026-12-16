@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: La notación del periodo 0.\\overline{45} puede leerse como periodo solo en el 5, pero con la barra sobre 45 la clave es B."
   },
   "stem": "¿Cuál es el resultado, como fracción simplificada, de la operación $1.\\overline{3} - 0.\\overline{45}$?",

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un terreno de Aguascalientes se construye un jardín triangular cuyos lados miden $(2x + 1)\\text{ m}$, $(3x + 4)\\text{ m}$ y $(x + 7)\\text{ m}$, donde $x > 0$. Si el perímetro del jardín se expresa en la forma $(ax + b)\\text{ m}$, ¿cuál es el valor de $a + b$?",
   "answer": "18",

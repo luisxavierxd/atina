@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Se escoge al azar una letra de la palabra GUADALAJARA. ¿Cuál es la probabilidad de que sea la letra A?",
   "options": [

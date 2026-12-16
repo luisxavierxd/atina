@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un trapecio isósceles tiene bases de $20\\text{ cm}$ y $8\\text{ cm}$, y sus lados no paralelos miden $10\\text{ cm}$ cada uno. ¿Cuál es su área, en $\\text{cm}^2$?",
   "options": [

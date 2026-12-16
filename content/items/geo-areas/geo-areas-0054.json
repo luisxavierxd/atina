@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una caja para empacar dulces tradicionales tiene forma de prisma triangular recto. Su base es un triángulo de $10\\text{ cm}$ de base y $6\\text{ cm}$ de altura, y la longitud de la caja es de $15\\text{ cm}$. ¿Cuál es el volumen de la caja, en $\\text{cm}^3$?",
   "options": [

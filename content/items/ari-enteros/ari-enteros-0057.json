@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un vivero en Xochimilco tiene un terreno rectangular de $54\\text{ m}$ de largo por $36\\text{ m}$ de ancho y lo divide en parcelas cuadradas iguales del mayor tamaño posible, sin que sobre terreno. ¿Cuántas parcelas cuadradas se obtienen en total?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un juego de mesa se gana si, al lanzar dos dados comunes, la suma de los puntos es $7$ u $11$. ¿Cuál es la probabilidad de ganar en un solo lanzamiento?",
   "options": [

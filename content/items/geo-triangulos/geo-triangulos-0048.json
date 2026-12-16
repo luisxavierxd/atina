@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un triángulo $ABC$, se ubica un punto $D$ sobre el lado $BC$ de modo que $AB = AD = DC$. Si el ángulo interior $\\angle BAC$ mide $111^\\circ$, ¿cuántos grados mide el ángulo interior $\\angle C$?",
   "answer": "23",

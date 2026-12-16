@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En una colonia, el $60\\%$ de las casas tiene internet fijo, el $35\\%$ tiene televisión de paga y el $20\\%$ tiene ambos servicios. Si se elige una casa al azar, ¿cuál es la probabilidad de que no tenga ninguno de los dos?",
   "options": [

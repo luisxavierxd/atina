@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano de un parque urbano, una fuente se ubica en $A(3, 2)$ y un quiosco en $B(11, 8)$. Si se coloca una banca exactamente en el punto medio del segmento que une ambos lugares, ¿cuál es la abscisa (coordenada $x$) de la banca?",
   "options": [

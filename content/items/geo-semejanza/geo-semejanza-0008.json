@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una estructura metálica, las vigas horizontales $AB$ y $DE$ son paralelas y miden $6\\text{ m}$ y $9\\text{ m}$, respectivamente. Las barras diagonales $AE$ y $BD$ se cruzan en un punto $C$ situado entre ambas vigas. Si la longitud total de la barra $BD$ es de $30\\text{ m}$, ¿cuánto mide el segmento $CD$?",
   "options": [

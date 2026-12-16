@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano cartesiano, los extremos de un segmento son los puntos $P(3, 4)$ y $Q(7, 12)$. ¿Cuál es la coordenada $y$ de su punto medio?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Para ir de su casa al parque, Mateo puede tomar $2$ rutas distintas hasta la plaza y, desde la plaza, $4$ caminos diferentes hasta el parque. ¿De cuántas maneras distintas puede llegar Mateo de su casa al parque pasando por la plaza?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si la barra sobre una o más cifras indica que se repiten indefinidamente (por ejemplo, $0.\\overline{3} = 0.333\\ldots$), ¿cuál es el valor exacto de $\\frac{0.\\overline{3} + 0.1\\overline{6}}{0.\\overline{45} - 0.\\overline{18}}$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para una excursión escolar a Teotihuacán se compraron $4$ boletos de entrada del mismo precio. Por tarifa de estudiante, cada boleto tuvo un descuento de $12$ pesos y en total se pagaron $272$ pesos. ¿Cuál era el precio original, en pesos, de cada boleto?",
   "options": [

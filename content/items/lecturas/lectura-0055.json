@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jwge-cc",
-    "reviewer": "gemini-4-hydrogen-medium",
+    "reviewer": "gemini-4-hydrogen-medium + dueño",
     "notes": "llm: q3: nota: Error de notación: la cita del enunciado está delimitada con llaves dobles {{...}} en lugar de comillas (“...”). | citas {{…}} resueltas 2026-12-16"
   },
   "passageId": "lectura-0055",

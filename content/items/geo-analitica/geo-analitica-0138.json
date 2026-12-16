@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una recta pasa por $(4,2)$ y corta los ejes en puntos positivos que están a la misma distancia del origen. ¿En qué valor corta el eje $y$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Dos rectas paralelas $L_1$ y $L_2$ son cortadas por una secante que interseca a $L_1$ en el punto $A$ y a $L_2$ en el punto $B$, formando un ángulo agudo de $42^\\circ$ con $L_1$. Sobre la recta $L_2$ se marca un punto $C$, del lado donde el ángulo $\\angle ABC$ es agudo, de tal manera que $AB = BC$. ¿Cuánto mide el ángulo $\\angle BAC$?",
   "options": [

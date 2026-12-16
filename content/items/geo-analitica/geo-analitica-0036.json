@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una ruta de transporte colectivo en León, el costo $y$ (en pesos) varía linealmente con la distancia recorrida $x$ (en kilómetros). La recta que modela esta relación en el plano cartesiano pasa por los puntos $(2, 14)$ y $(6, 26)$. ¿Qué expresión en términos de $x$ corresponde a $y$?",
   "options": [

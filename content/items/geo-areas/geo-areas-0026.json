@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el interior de un patio rectangular de $12\\text{ m}$ de largo por $8\\text{ m}$ de ancho hay una jardinera rectangular de $5\\text{ m}$ de largo por $4\\text{ m}$ de ancho. Si se va a colocar adoquín en todo el patio excepto en la jardinera, ¿cuántos metros cuadrados se cubrirán con adoquín?",
   "options": [

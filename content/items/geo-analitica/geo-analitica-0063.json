@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano coordenado de una bahía en Veracruz, donde cada unidad equivale a $1\\text{ km}$, un faro se ubica en el origen $(0, 0)$ y una boya en el punto $(6, 8)$. ¿A cuántos kilómetros se encuentra la boya del faro?",
   "options": [

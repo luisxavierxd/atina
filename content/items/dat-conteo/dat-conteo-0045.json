@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un taller de cerámica en Dolores Hidalgo fabrica macetas en $2$ tipos de acabado distintos (mate o brillante) y en $5$ colores diferentes. Si cada maceta lleva un solo acabado y un solo color, ¿cuántos modelos distintos de maceta puede fabricar el taller?",
   "options": [

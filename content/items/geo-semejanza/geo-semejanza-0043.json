@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una empacadora de fruta, una banda transportadora recta mide $9\\text{ m}$ de largo y está inclinada $30^\\circ$ respecto al piso horizontal. Si el extremo inferior de la banda parte al nivel del piso, ¿a cuántos metros de altura sobre el piso se encuentra su extremo superior?",
   "answer": "4.5",

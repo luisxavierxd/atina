@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una tómbola comunitaria hay $6$ boletos premiados y varios boletos sin premio. Un participante saca un boleto al azar, lo devuelve a la tómbola, revuelve y vuelve a sacar un boleto al azar. Si la probabilidad de obtener al menos un boleto premiado en esos dos intentos es $\\frac{9}{25}$, ¿cuántos boletos sin premio hay en la tómbola?",
   "answer": "24",

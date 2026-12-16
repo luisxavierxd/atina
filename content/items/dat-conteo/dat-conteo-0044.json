@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para un festival cultural se dispone de $5$ músicos de cuerda y $4$ músicos de viento. Se formará un trío integrado por $2$ músicos de cuerda y $1$ de viento, y luego se asignará a cada uno de los $3$ elegidos un turno distinto para su solo (primero, segundo o tercero), con la condición de que el músico de viento no puede tocar en el primer turno. ¿De cuántas maneras distintas puede organizarse la presentación?",
   "options": [

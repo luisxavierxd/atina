@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una papelería de Villahermosa se registró la cantidad de cuadernos que compró cada cliente durante una mañana:\n\n| Cuadernos comprados | Número de clientes |\n| :---: | :---: |\n| $1$ | $5$ |\n| $2$ | $x$ |\n| $3$ | $7$ |\n| $4$ | $3$ |\n\nSi la media aritmética fue de $2.25$ cuadernos por cliente, ¿cuál es el valor de $x$?",
   "answer": "17",

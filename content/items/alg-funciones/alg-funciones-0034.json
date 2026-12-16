@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un camión de carga circula a velocidad constante por una carretera federal que sale de Puebla. La gráfica del kilómetro $d$ en el que se encuentra respecto al tiempo $t$ (en horas) es una recta que pasa por los puntos $(2, 160)$ y $(5, 340)$. ¿Cuál es la pendiente de esta recta?",
   "options": [

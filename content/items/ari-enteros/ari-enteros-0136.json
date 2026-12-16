@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un número entre $100$ y $150$ deja residuo $3$ al dividirse entre $4$ y entre $6$, y además es múltiplo de $5$. ¿Cuál es?",
   "options": [

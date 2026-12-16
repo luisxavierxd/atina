@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "El siguiente diagrama de tallo y hoja muestra las edades de $9$ visitantes a un museo en Tuxtla Gutiérrez.\n\n| Tallo | Hojas |\n|---|---|\n| $2$ | $1\\ 4\\ 8$ |\n| $3$ | $0\\ 5\\ 7\\ 9$ |\n| $4$ | $2\\ 6$ |\n\n¿Cuál es la mediana de las edades?",
   "options": [

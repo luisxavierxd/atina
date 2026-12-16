@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo $ABC$, los lados miden $AB = 5\\text{ cm}$, $BC = 6\\text{ cm}$ y $AC = 7\\text{ cm}$. Se traza la altura $BD$ perpendicular al lado $AC$, con $D$ sobre el segmento $AC$. ¿Cuántos centímetros mide el segmento $AD$? (Expresa el resultado como fracción).",
   "answer": "19/7",

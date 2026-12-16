@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $x$ y $y$ satisfacen el siguiente sistema de ecuaciones:\n\n$y = 3x + 4$\n\n$y = x + 10$\n\n¿Cuál es el valor de $x$?",
   "options": [

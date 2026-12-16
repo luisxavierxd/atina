@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una llave llena una cisterna en $12$ horas y otra llave la llena en $3$ horas. Si ambas se abren al mismo tiempo, ¿en cuántas horas se llena la cisterna?",
   "options": [

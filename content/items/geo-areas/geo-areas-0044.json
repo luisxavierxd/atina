@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un pisapapeles de vidrio tiene forma de prisma recto cuya base es un triángulo rectángulo con catetos de $6\\text{ cm}$ y $8\\text{ cm}$. Si la altura del prisma es de $10\\text{ cm}$, ¿cuál es su volumen, en centímetros cúbicos?",
   "answer": "240",

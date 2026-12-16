@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una estudiante de preparatoria en Mérida anotó los minutos que tardó en llegar a la escuela durante $7$ días: $30, 14, 36, 24, 28, 14$ y $29$. ¿Cuál es la mediana de estos tiempos, en minutos?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para todo número real $x$, se cumple la identidad $(2x + k)^2 - (x + 3)^2 = 3x^2 + mx + 40$, donde $k$ y $m$ son constantes reales y $k < 0$. ¿Cuál es el valor de $m$?",
   "options": [

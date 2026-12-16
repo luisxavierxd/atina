@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un curso de historia, Elena obtuvo calificaciones de $78$, $84$ y $81$ en sus primeros tres exámenes parciales. Si necesita un promedio de al menos $85$ en los cuatro parciales para exentar el examen final, ¿cuál es la calificación mínima que debe obtener en el cuarto parcial?",
   "answer": "97",

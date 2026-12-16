@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una artista pinta en un mural dos velas triangulares semejantes. La vela menor tiene una base de $10\\text{ cm}$ y una altura correspondiente de $14\\text{ cm}$. Si la base correspondiente de la vela mayor mide $15\\text{ cm}$, ¿cuántos centímetros mide su altura correspondiente?",
   "answer": "21",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el triángulo rectángulo $PQR$, el ángulo recto está en $Q$ y se traza la altura $QH$ hacia la hipotenusa $PR$, de manera que el punto $H$ queda sobre $PR$. Si $PQ = 10\\text{ cm}$ y $PH = 6\\text{ cm}$, ¿cuál es la longitud, en centímetros, del segmento $HR$?",
   "answer": "32/3",

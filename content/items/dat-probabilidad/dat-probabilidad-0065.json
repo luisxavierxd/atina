@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un puesto de aguas frescas en un mercado de Oaxaca ofrece $8$ sabores distintos, de los cuales $2$ son de cítricos y el resto de otras frutas. Si un cliente elige un sabor al azar, ¿cuál es la probabilidad de que sea un sabor de cítricos?",
   "answer": "1/4",

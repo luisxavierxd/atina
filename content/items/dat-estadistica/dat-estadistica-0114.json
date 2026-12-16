@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La tabla muestra las edades de $9$ participantes de un taller de teatro en Puebla:\n\n| Edad | $18$ | $19$ | $20$ | $21$ |\n|---|---|---|---|---|\n| Participantes | $3$ | $2$ | $2$ | $2$ |\n\n¿Cuál es la mediana de las edades?",
   "options": [

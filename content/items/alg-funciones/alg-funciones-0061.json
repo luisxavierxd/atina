@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "La gráfica de la función lineal $h(x) = 9 - 4x$ corta al eje $y$ en el punto $(0, k)$. ¿Cuál es el valor de $k$?",
   "options": [

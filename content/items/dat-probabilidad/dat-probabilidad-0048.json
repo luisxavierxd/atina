@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un puesto de frutas en Morelia hay una canasta con $6$ mangos, $3$ guayabas y $6$ tunas. Si se elige una fruta al azar, ¿cuál es la probabilidad de que no sea una guayaba?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Al iniciar un viaje por carretera, un automóvil tiene $48$ litros de gasolina en el tanque. Después de recorrer $d$ kilómetros a velocidad constante, la cantidad de gasolina restante en litros está dada por la función $G(d) = 48 - 0.08d$. ¿Cuántos kilómetros ha recorrido el automóvil cuando le quedan $30$ litros de gasolina?",
   "answer": "225",

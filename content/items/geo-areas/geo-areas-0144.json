@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un rombo de papel picado tiene diagonales de $14\\text{ cm}$ y $9\\text{ cm}$. ¿Cuántos $\\text{cm}^2$ mide su área?",
   "answer": "63",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de óptica en León se aplica a unos lentes un recubrimiento de $6 \\times 10^{-7}\\text{ m}$ de grosor por capa. Si se colocan $50$ capas idénticas una sobre otra, ¿cuál es el grosor total, en metros, expresado en notación científica?",
   "options": [

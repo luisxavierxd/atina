@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: Ninguno. Solución x=5, y=4, k=17/5=3.4. El resultado no es entero, pero es válido en respuesta abierta."
   },
   "stem": "Considera el siguiente sistema de ecuaciones en las variables $x$ y $y$, donde $k$ es una constante:\n\n$4x - 3y = 8$\n$kx + 5y = 37$\n\nSi la solución $(x, y)$ del sistema también satisface la ecuación $x + 2y = 13$, ¿cuál es el valor de $k$?",

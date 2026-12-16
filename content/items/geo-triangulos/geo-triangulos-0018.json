@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un triángulo $ABC$, los lados $AB$ y $AC$ tienen la misma longitud. Si se prolonga el lado $BC$ más allá de $C$ hasta un punto $D$ de modo que el ángulo exterior $\\angle ACD$ mide $136^\\circ$, ¿cuánto mide el ángulo interior $\\angle BAC$?",
   "options": [

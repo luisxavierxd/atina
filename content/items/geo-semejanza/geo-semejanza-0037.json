@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una paisajista en Monterrey diseña dos jardineras triangulares semejantes para una plaza pública. El lado más largo de la jardinera pequeña mide $6\\text{ m}$ y su área es de $16\\text{ m}^2$. Si el lado correspondiente de la jardinera grande mide $9\\text{ m}$, ¿cuál es el área de la jardinera grande?",
   "options": [

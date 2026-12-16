@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una universidad de Toluca, un estudiante debe agendar $3$ asesorías individuales en días distintos de lunes a viernes: una de Cálculo, una de Física y una de Química. Si la asesoría de Cálculo debe realizarse en algún día anterior al de la asesoría de Física (sin necesidad de que sean consecutivos), ¿de cuántas maneras diferentes puede programar sus $3$ asesorías?",
   "options": [

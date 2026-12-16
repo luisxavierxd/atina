@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Actualmente, la suma de las edades de Lucía y su hermano Mateo es de $38$ años. Dentro de $5$ años, la edad de Lucía será el doble de la edad que tendrá Mateo. ¿Cuál es la edad actual de Lucía, en años?",
   "answer": "27",

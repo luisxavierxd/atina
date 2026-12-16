@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un estante de una biblioteca municipal tiene $15$ libros en total, de los cuales $6$ son novelas y el resto son libros de divulgación científica. Si se toma un libro al azar, ¿cuál es la probabilidad de que no sea una novela? Escribe tu respuesta como fracción o decimal.",
   "answer": "3/5",

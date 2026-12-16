@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una terminal de autobuses en León, las unidades de la ruta A salen cada $16$ minutos y las de la ruta B cada $24$ minutos. Si ambas rutas acaban de salir al mismo tiempo, ¿dentro de cuántos minutos volverán a coincidir en su salida por primera vez?",
   "options": [

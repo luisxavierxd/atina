@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una kermés escolar en Mérida se utiliza una ruleta dividida en $8$ sectores iguales numerados del $1$ al $8$. Si se gira la ruleta una vez, ¿cuál es la probabilidad de que la flecha señale un número mayor que $5$?",
   "options": [

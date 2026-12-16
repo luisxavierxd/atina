@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un escritorio de madera cuesta $2\\,500$ pesos antes de impuestos. Si al precio se le agrega el $16\\%$ de IVA, ¿cuál es el precio final del escritorio?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un huerto escolar rectangular mide $7$ m de largo y $4$ m de ancho. ¿Cuántos metros de malla se necesitan para cercar todo su contorno?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un curso de $40$ estudiantes de Tijuana, el promedio de los hombres fue $70$ y el de las mujeres $80$; el promedio de todo el grupo fue $76$. ¿Cuántas mujeres hay en el grupo?",
   "options": [

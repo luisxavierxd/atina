@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una cafetería de Xalapa se ofrece una bebida sorpresa eligiendo al azar e independientemente $1$ de $3$ tipos de café (americano, expreso o capuchino) y $1$ de $4$ tamaños (chico, mediano, grande o extra grande). ¿Cuál es la probabilidad de recibir una bebida que no sea expreso y que no sea de tamaño chico?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.69,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un tianguis, Mario paga $43.06$ pesos por frutas y $12.16$ pesos por verduras. ¿Cuánto pagó en total, en pesos?",
   "options": [

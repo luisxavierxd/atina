@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Las dos soluciones reales y positivas de la ecuación $2x^2 - 20x + k = 0$ corresponden a las longitudes, en centímetros, de los catetos de un triángulo rectángulo cuya hipotenusa mide $8\\text{ cm}$. ¿Cuál es el valor de $k$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La suma de dos números es $10$ y su diferencia es $4$. ¿Cuál es el número mayor?",
   "answer": "7",

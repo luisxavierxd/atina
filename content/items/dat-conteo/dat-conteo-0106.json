@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Cuatro primos se toman una foto formando una fila de izquierda a derecha. ¿De cuántas maneras distintas pueden acomodarse los $4$?",
   "options": [

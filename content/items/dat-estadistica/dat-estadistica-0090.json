@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una jornada de reforestación en Tepic, $7$ brigadas registraron el número de árboles que plantó cada una. La media aritmética de los $7$ registros fue de $32$ árboles, la mediana fue de $26$ árboles y la única moda fue de $20$ árboles. ¿Cuál es el menor número posible de árboles que pudo haber plantado la brigada con el mayor registro?",
   "answer": "46",

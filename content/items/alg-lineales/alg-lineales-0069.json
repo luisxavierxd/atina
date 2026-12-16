@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una jornada de reforestación en Michoacán, tres brigadas plantaron un total de $196$ pinos. La segunda brigada plantó $16$ pinos más que la primera, y la tercera plantó el doble de pinos que la primera. ¿Cuántos pinos plantó la segunda brigada?",
   "options": [

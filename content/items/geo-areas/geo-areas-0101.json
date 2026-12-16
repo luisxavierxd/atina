@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Un terreno rectangular mide $9\\text{ m}$ de largo y $4\\text{ m}$ de ancho. ¿Cuál es su área?",
   "options": [

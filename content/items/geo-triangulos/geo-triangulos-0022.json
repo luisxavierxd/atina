@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: Se supone que la rampa es la hipotenusa; el enunciado no lo dice de forma explícita."
   },
   "stem": "En una estación de transporte de Guadalajara se construye una rampa recta de acceso con forma de triángulo rectángulo. Su base horizontal mide $8\\text{ m}$ y su altura vertical es de $6\\text{ m}$. ¿Cuántos metros mide la longitud de la rampa?",

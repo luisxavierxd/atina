@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Un jardín rectangular de $10\\text{ m}\\times 6\\text{ m}$ tiene al centro una fuente circular de radio $2\\text{ m}$. ¿Cuál es el área del jardín sin contar la fuente?",
   "options": [

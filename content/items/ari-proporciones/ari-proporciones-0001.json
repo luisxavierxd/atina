@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-w2mx",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una encuesta aplicada a $200$ estudiantes de preparatoria, el $15\\%$ indicó que llega a la escuela en bicicleta. ¿Cuántos estudiantes llegan en bicicleta?",
   "options": [

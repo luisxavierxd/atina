@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.27,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "El precio de un kilogramo de frijol pasó de $200$ a $250$ pesos. ¿De qué porcentaje fue el aumento?",
   "options": [

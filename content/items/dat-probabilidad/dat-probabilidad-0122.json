@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un grupo de $30$ estudiantes hay $18$ mujeres, y de ellas $12$ usan lentes. Si se elige al azar a una de las mujeres, ¿cuál es la probabilidad de que use lentes?",
   "options": [

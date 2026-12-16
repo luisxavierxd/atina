@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una jarra contenía $0.8$ litros de leche. Si se utilizó $\\frac{1}{4}$ de litro para preparar una receta, ¿qué fracción de litro de leche quedó en la jarra?",
   "options": [

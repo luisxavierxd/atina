@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano de un sistema de riego agrícola en Sinaloa, dos válvulas se localizan en los puntos $A(-1, 2)$ y $B(5, 6)$. Se traza un canal recto a lo largo de la mediatriz del segmento $AB$ (la recta perpendicular a $AB$ que pasa por su punto medio). ¿En qué valor de $x$ corta este canal al eje horizontal?",
   "options": [

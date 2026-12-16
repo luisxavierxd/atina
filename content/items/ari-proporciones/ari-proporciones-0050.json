@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una fábrica de calzado, la producción mensual de botas y la de tenis están en razón de $3:4$. Para el siguiente mes, la fábrica aumenta la producción de botas en $40\\%$ y reduce la de tenis en $5\\%$. ¿Qué porcentaje de la producción total del nuevo mes corresponderá a las botas? (Escribe únicamente el valor numérico del porcentaje, sin el símbolo $\\%$.)",
   "answer": "52.5",

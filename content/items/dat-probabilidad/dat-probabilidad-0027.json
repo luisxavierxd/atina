@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Tres personas eligen cada una, al azar e independientemente, un día de la semana (siete días). ¿Cuál es la probabilidad de que al menos dos coincidan en el mismo día?",
   "options": [

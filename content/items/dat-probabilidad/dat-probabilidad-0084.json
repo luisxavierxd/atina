@@ -9,11 +9,11 @@
     }
   ],
   "b": 3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una competencia escolar de matemáticas en Campeche hay una bolsa con $9$ fichas numeradas del $1$ al $9$. Si se extraen **simultáneamente** dos fichas al azar, ¿cuál es la probabilidad de que el producto de los dos números obtenidos sea múltiplo de $6$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una rifa comunitaria en Morelia se colocan en una urna boletos numerados consecutivamente del $11$ al $30$. Si se extrae un boleto al azar, ¿cuál es la probabilidad de que su número sea múltiplo de $3$?",
   "options": [

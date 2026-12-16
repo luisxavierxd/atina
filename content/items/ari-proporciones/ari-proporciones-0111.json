@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.13,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Luis y Marta ponen dinero para un negocio en la razón $1:4$ y ganan en total $1250$ pesos, que se reparten en proporción a lo que aportaron. ¿Cuántos pesos le tocan a Marta?",
   "options": [

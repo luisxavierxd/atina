@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un cartel rectangular para una feria del libro tiene un perímetro de $34\\text{ dm}$. Si su base mide $11\\text{ dm}$, ¿cuántos decímetros mide su altura?",
   "options": [

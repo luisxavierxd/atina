@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un triángulo $ABC$, se ubica un punto $D$ sobre el lado $AC$ de manera que los segmentos $AB$, $BD$ y $DC$ tienen la misma longitud. Si el ángulo $\\angle BCD$ mide $26^\\circ$, ¿cuánto mide el ángulo $\\angle ABD$?",
   "options": [

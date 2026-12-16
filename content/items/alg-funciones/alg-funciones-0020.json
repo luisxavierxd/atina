@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "¿Cuál es el menor valor entero de $k$ para el cual el dominio de la función real $f(x) = \\frac{1}{\\sqrt{2x^2 - 8x + k}}$ es el conjunto de todos los números reales?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano, la recta $L_2$ es paralela a la recta $L_1$ dada por $3x + 2y = 12$ y pasa por el punto $(2, 6)$. ¿Cuál es el valor de la abscisa al origen (coordenada $x$ de la intersección con el eje $x$) de la recta $L_2$?",
   "answer": "6",

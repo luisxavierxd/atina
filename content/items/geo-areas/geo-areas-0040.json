@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un silo agrícola está formado por un cilindro circular recto coronado en su parte superior por una semiesfera del mismo radio $r$ (sin pared entre el cilindro y la semiesfera) y apoyado sobre una base circular plana. Si la altura de la parte cilíndrica es el doble del radio ($h = 2r$), el área superficial exterior total del silo (incluyendo la base plana) es de $252\\pi\\text{ m}^2$ y su volumen total es de $k\\pi\\text{ m}^3$, ¿cuál es el valor de $k$?",
   "answer": "576",

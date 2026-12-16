@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-nchl",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q2: nota: La opción A es incorrecta porque el texto dice que las cosechas se mantuvieron estables. La opción B no está respaldada, porque solo se habla de un aumento porcentual de los pases de carga. La opción C contradice las fechas, ya que el ferrocarril llegó en 1858. El enunciado dice “datos fiscales”, au | llm: q3: nota: La clave A es una inferencia razonable, porque las casas mercantiles ya habían tejido redes de crédito y posadas de relevo. La opción C es imposible, ya que el ferroca"
   },
   "passageId": "lectura-0001",

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.55,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Las soluciones de $(x+3)(x-5)=0$ son dos números. ¿Cuánto vale su producto?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una escuela preparatoria de León, los alumnos de dos grupos, A y B, presentaron un examen de diagnóstico con calificaciones de $0$ a $100$. El promedio del grupo A fue $60$, el del grupo B fue $75$ y el promedio de todos los alumnos juntos fue $69$. Después, un alumno del grupo B que obtuvo $95$ puntos fue reasignado al grupo A, con lo cual el promedio del grupo A subió a $65$. ¿Cuál es el nuevo promedio del grupo B después de la reasignación?",
   "answer": "72.5",

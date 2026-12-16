@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.35,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un comité de dos personas se elige al azar entre $6$ aspirantes: $4$ mujeres y $2$ hombres. ¿Cuál es la probabilidad de que el comité esté formado sólo por mujeres?",
   "options": [

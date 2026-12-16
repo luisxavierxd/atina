@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $x$ y $y$ son números distintos de cero que satisfacen el siguiente sistema de ecuaciones:\n\n$3y + 4x = 4xy$\n\n$6y - 2x = 3xy$\n\n¿Cuál es el valor de $3x + y$?",
   "options": [

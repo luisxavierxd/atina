@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano, el punto $M(2, 1)$ es el punto medio del segmento $AB$. Si las coordenadas del extremo $A$ son $(5, 4)$, ¿cuál es la coordenada $y$ del punto $B$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Por la noche, una luminaria encendida en lo alto de un poste vertical a $6\\text{ m}$ sobre una calle horizontal ilumina un señalamiento vial vertical de $1.5\\text{ m}$ de altura, ubicado a $9\\text{ m}$ de la base del poste. El rayo de luz que roza la parte superior del señalamiento proyecta su sombra sobre la calle, en sentido opuesto al poste. ¿Cuántos metros mide la sombra del señalamiento?",
   "answer": "3",

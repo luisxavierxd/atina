@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: La respuesta es una fracción no entera (≈17.33); es válida, pero conviene indicar el formato esperado."
   },
   "stem": "En el plano cartesiano, la recta $L_1$ pasa por el punto $P(5, 10)$ y es perpendicular a la recta $L_2$ dada por la ecuación $2x - 3y = 6$. ¿Cuál es el área del triángulo formado por las rectas $L_1$, $L_2$ y el eje $x$?",

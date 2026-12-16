@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: La respuesta es fraccionaria (2.75); el enunciado no indica el formato esperado."
   },
   "stem": "Resuelve el siguiente sistema de ecuaciones:\n\n$3x + 5y = 16$\n$5x + 7y = 23$\n\n¿Cuál es el valor de $y$?",

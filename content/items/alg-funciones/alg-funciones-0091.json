@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La gráfica de la función lineal $f(x) = -4x + 7$ corta al eje $y$ en el punto $(0, b)$. ¿Cuál es el valor de $b$?",
   "options": [

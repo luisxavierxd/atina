@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para una presentación cívica en una preparatoria de Mérida participan $40$ estudiantes de primer semestre y $56$ de segundo semestre. Se desea formar filas con la misma cantidad de estudiantes, sin mezclar semestres y sin que sobre nadie. Si cada fila debe tener la mayor cantidad posible de estudiantes, ¿cuántas filas se formarán en total?",
   "options": [

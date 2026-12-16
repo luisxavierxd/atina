@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.43,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una tienda de la ciudad de Puebla vende una bicicleta en $1500$ pesos y ofrece un descuento del $20\\%$. ¿Cuántos pesos se pagan con el descuento?",
   "options": [

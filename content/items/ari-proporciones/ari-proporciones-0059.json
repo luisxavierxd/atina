@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una jornada de reforestación se plantaron pinos, encinos y oyameles en la razón $5:3:2$, respectivamente. Si se plantaron $120$ pinos más que encinos, ¿cuántos árboles se plantaron en total?",
   "options": [

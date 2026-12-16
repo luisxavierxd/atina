@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-sue0-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Ordena los enunciados para formar un texto coherente.\n1. Por eso salió sin paraguas.\n2. Mario olvidó revisar el pronóstico del clima.\n3. Al mediodía comenzó a llover y se mojó por completo.",
   "options": [

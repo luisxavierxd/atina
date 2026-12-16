@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Los triángulos $\\triangle ABC$ y $\\triangle DEF$ son semejantes, donde los lados $AB$ y $DE$ son correspondientes, así como $BC$ y $EF$. Si $AB = 4\\text{ cm}$, $DE = 8\\text{ cm}$ y $BC = 6\\text{ cm}$, ¿cuál es la longitud del lado $EF$?",
   "options": [

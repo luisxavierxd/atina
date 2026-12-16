@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un autobús recorre la ruta de Querétaro a Guadalajara. En la primera hora avanza $\\frac{1}{4}$ del trayecto total, en la segunda hora avanza $\\frac{2}{5}$ del trayecto total y todavía le faltan $126$ kilómetros para llegar. ¿De cuántos kilómetros es el trayecto total?",
   "answer": "360",

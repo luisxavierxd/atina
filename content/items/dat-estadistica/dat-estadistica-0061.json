@@ -9,11 +9,11 @@
     }
   ],
   "b": -2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un puesto de aguas frescas en Morelia se registró la cantidad de litros de agua de jamaica vendidos cada día durante una semana: $8, 12, 9, 12, 10, 12, 7$. ¿Cuál es la moda de estos datos?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una banda transportadora recta en una empacadora de Toluca sube cajas desde el piso hasta una plataforma, formando un ángulo de $30^\\circ$ con la horizontal. Si la banda mide $14\\text{ m}$ de largo, ¿a qué altura sobre el piso se encuentra la plataforma?",
   "options": [

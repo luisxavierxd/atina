@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Tres grupos de una escuela de Chihuahua presentaron un examen: el grupo A, con $10$ alumnos, obtuvo promedio $6$; el grupo B, con $20$ alumnos, promedio $7$; y el grupo C, con $10$ alumnos, promedio $9$. ¿Cuál es el promedio de los $40$ alumnos? Escribe el resultado como decimal.",
   "answer": "7.25",

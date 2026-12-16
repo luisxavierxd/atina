@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Sofía vuela un papalote en un parque y mantiene el hilo completamente tenso en línea recta. El tramo de hilo desplegado mide $17\\text{ m}$ y el papalote se encuentra justo encima de un árbol ubicado a $8\\text{ m}$ de distancia horizontal respecto a las manos de Sofía. ¿A qué altura sobre las manos de Sofía se encuentra el papalote?",
   "options": [

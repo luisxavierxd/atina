@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un parque público se construirán dos jardines triangulares semejantes cuyas bases miden $6\\text{ m}$ y $10\\text{ m}$, respectivamente. Si el área del jardín grande es de $75\\text{ m}^2$, ¿cuál es el área del jardín pequeño?",
   "options": [

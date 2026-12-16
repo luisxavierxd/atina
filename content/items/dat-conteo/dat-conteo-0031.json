@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una florería se preparan arreglos eligiendo exactamente $2$ tipos distintos de flores entre $6$ disponibles y exactamente $2$ colores distintos de listón entre $4$ disponibles. ¿Cuántos arreglos diferentes se pueden formar? Escribe el número.",
   "answer": "90",

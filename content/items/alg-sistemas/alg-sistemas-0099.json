@@ -9,11 +9,11 @@
     }
   ],
   "b": 3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La solución $(x, y)$ del siguiente sistema de ecuaciones pertenece a la recta $y = 2 - x$:\n$5x + 2y = 3k - 4$\n$2x + 5y = k + 1$\n¿Cuál es el valor de $k$?",
   "options": [

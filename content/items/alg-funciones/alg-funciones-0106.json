@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.55,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La gráfica de $f(x)=(x-2)^2-7$ es una parábola. ¿Cuál es la suma de las coordenadas de su vértice?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una panadería de Guadalajara, una charola rectangular mide $(4x + 5)\\text{ cm}$ de largo y $(3x + 2)\\text{ cm}$ de ancho, con $x > 0$. Al acomodar las galletas, se deja libre un margen uniforme de $1\\text{ cm}$ de ancho junto a cada uno de los cuatro bordes. Si el área del margen libre (en $\\text{cm}^2$) se expresa como $px + q$, ¿cuál es el valor de $p + q$?",
   "answer": "24",

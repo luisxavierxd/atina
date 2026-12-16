@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un taller de serigrafía en Guadalajara ofrece dos esquemas de pago para estampar playeras. En el esquema A se cobra una cuota fija de $360$ pesos más $43$ pesos por cada playera; en el esquema B se cobra una cuota fija de $120$ pesos más $55$ pesos por cada playera. ¿Cuál es el número mínimo de playeras que debe pedir un cliente para que el esquema A resulte estrictamente más barato que el esquema B?",
   "options": [

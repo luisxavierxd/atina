@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un centro deportivo de Mérida se construirá una alberca rectangular de $(2x + 1)$ metros de largo por $(x + 4)$ metros de ancho, rodeada por un andador de $2$ metros de ancho uniforme en sus cuatro lados, con $x > 0$. ¿Cuál expresión representa el área del andador en metros cuadrados?",
   "options": [

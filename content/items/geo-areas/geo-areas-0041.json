@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El piso de un kiosco en un parque de Aguascalientes tiene forma de hexágono regular. Si cada lado del piso mide $4\\text{ m}$, ¿cuál es el perímetro del piso, en metros?",
   "answer": "24",

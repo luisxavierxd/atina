@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una frutería en Morelia registró en la siguiente tabla cuántas bolsas de aguacate compraron $10$ clientes durante una mañana:\n\n| Bolsas compradas | Número de clientes |\n| :---: | :---: |\n| $1$ | $4$ |\n| $2$ | $2$ |\n| $3$ | $1$ |\n| $4$ | $3$ |\n\n¿Cuál es la media aritmética de bolsas de aguacate compradas por cliente?",
   "options": [

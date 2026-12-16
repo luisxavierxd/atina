@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: Hay dos números válidos (65412 y 61416), pero ambos dan a+b=7, así que no hay ambigüedad en la respuesta."
   },
   "stem": "El número de cinco dígitos $6a41b$ (donde $a$ y $b$ representan dígitos del $0$ al $9$) es divisible entre $36$. ¿Cuál es el valor de $a + b$?",

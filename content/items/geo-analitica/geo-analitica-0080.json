@@ -9,11 +9,11 @@
     }
   ],
   "b": 3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano cartesiano, uno de los lados de un cuadrado está contenido en la recta $2x - y + 4 = 0$, y el lado opuesto pasa por el punto $P(7, 3)$. ¿Cuál es el área del cuadrado?",
   "options": [

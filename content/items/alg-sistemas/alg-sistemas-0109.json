@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una lancha recorre un tramo recto de $60$ kilómetros en un río. Al avanzar a favor de la corriente tarda $3$ horas, mientras que al regresar en contra de la corriente tarda $5$ horas. ¿Cuál es la velocidad de la corriente del río, en kilómetros por hora?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una papelería de Guadalajara, un paquete escolar cuesta $(2a + 5)$ pesos y una caja de colores cuesta $(a - 2)$ pesos. Si Sofía compra $3$ paquetes escolares y $1$ caja de colores, ¿qué expresión representa el total que paga en pesos?",
   "options": [

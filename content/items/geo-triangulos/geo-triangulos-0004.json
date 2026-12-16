@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un banderín decorativo para una feria escolar tiene forma de triángulo isósceles. Si cada uno de los dos ángulos iguales mide $38^\\circ$, ¿cuánto mide el tercer ángulo del banderín?",
   "options": [

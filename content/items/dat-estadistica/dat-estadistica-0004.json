@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Los tiempos, en minutos, que tardaron seis estudiantes en llegar en transporte público a su preparatoria fueron: $34, 16, 26, 12, 32$ y $30$. ¿Cuál es la mediana de estos tiempos?",
   "options": [

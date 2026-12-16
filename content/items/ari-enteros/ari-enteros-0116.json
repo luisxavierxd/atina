@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un buzo de Cozumel se encuentra a $18$ m bajo el nivel del mar (posición $-18$). Sube $7$ m y luego desciende $12$ m. ¿En qué posición queda?",
   "options": [

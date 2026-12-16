@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para una exposición de arquitectura se construye la maqueta de una torre de $45$ metros de altura a una escala de $1:150$. ¿Cuántos centímetros mide la torre en la maqueta?",
   "options": [

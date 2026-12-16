@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una tienda de bicicletas un cliente puede armar su bicicleta eligiendo $1$ tipo de cuadro entre $3$ disponibles, $1$ tamaño de rodada entre $3$ opciones y $1$ estilo de asiento entre $2$ modelos. ¿Cuántas configuraciones distintas de bicicleta se pueden formar?",
   "answer": "18",

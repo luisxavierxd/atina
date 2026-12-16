@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un terreno rectangular en Oaxaca mide $72\\text{ m}$ de largo y $45\\text{ m}$ de ancho. Se colocarán postes alrededor de todo su perímetro, incluyendo uno en cada esquina, de manera que la distancia entre postes consecutivos sea siempre la misma y la mayor posible. ¿Cuál es el número total de postes que se necesitan?",
   "answer": "26",

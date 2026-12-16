@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un terreno con forma de trapecio tiene una base menor de $14$ m, una altura de $10$ m y una base mayor que mide $8$ m más que la base menor. ¿Cuál es el área del terreno, en $\\text{m}^2$?",
   "options": [

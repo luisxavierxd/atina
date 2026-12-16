@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un carpintero vendió dos sillas de madera al mismo precio de $630$ pesos cada una. En la venta de la primera silla obtuvo una ganancia del $40\\%$ sobre su costo de fabricación, mientras que en la venta de la segunda tuvo una pérdida del $30\\%$ sobre su costo de fabricación. Considerando ambas ventas en conjunto, ¿de cuántos pesos fue la pérdida neta del carpintero?",
   "answer": "90",

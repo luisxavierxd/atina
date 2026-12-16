@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una bolsa contiene $3.6$ kilogramos de frijol que se reparten en partes iguales en $8$ paquetes. ¿Cuántos kilogramos de frijol contiene cada paquete?",
   "answer": "0.45",

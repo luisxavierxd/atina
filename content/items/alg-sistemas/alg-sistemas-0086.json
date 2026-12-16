@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Resuelve el siguiente sistema de ecuaciones:\n\n$2x + 3y = 31$\n$x - 2y = 5$\n\n¿Cuál es el valor de $x$?",
   "answer": "11",

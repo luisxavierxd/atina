@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de cerámica se fabricaron $400$ tazas en marzo. En abril, la producción aumentó un $15\\%$ respecto a marzo, pero el $10\\%$ de las tazas fabricadas en abril resultaron defectuosas. ¿Cuántas tazas sin defecto se fabricaron en abril?",
   "options": [

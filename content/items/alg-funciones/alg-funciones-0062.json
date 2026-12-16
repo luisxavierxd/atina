@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El volumen de agua $V(t)$, en litros, que contiene un tinaco después de $t$ minutos de abrir una llave de llenado está dado por la función $V(t) = 120 + 15t$. ¿Cuántos litros de agua tendrá el tinaco al cabo de $6$ minutos?",
   "options": [

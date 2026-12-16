@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una imprenta de Saltillo fabrican etiquetas escolares en $3$ formas distintas, $2$ colores de fondo y $5$ estilos de letra. ¿Cuántos diseños distintos de etiqueta se pueden crear eligiendo una forma, un color de fondo y un estilo de letra?",
   "options": [

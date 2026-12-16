@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para un recital en un centro cultural de Morelia se acomodaron $180$ sillas en filas con la misma cantidad de asientos en cada una. Si el número de sillas por fila es $3$ más que el número de filas, ¿cuántas sillas hay en cada fila?",
   "options": [

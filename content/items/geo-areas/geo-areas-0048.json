@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de diseño en Mérida se elabora un banderín con forma de triángulo cuya área total es de $75\\text{ cm}^2$. Para pintarlo en dos tonos, se traza una línea recta paralela a su base que divide la altura en dos segmentos: el segmento superior, medido desde el vértice opuesto a la base, mide $4\\text{ cm}$ y el segmento inferior mide $6\\text{ cm}$. ¿Cuál es el área, en centímetros cuadrados, de la región inferior del banderín?",
   "answer": "63",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un terreno en San Luis Potosí tiene forma de trapecio $ABCD$ con bases paralelas $AB = 12\\text{ m}$ y $CD = 20\\text{ m}$, y una altura de $16\\text{ m}$ entre sus bases. Sus diagonales $AC$ y $BD$ se intersecan en el punto $O$, dividiendo el terreno en cuatro regiones triangulares. ¿Cuál es el área del triángulo $\\triangle AOB$?",
   "options": [

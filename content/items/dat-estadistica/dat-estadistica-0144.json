@@ -9,11 +9,11 @@
     }
   ],
   "b": -2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Seis familias de una colonia de Torreón registraron cuántos minutos esperaron el camión de basura: $12, 9, 15, 8, 11$ y $13$. ¿Cuál es el promedio de espera, en minutos? Escribe la respuesta como fracción o decimal.",
   "answer": "34/3",

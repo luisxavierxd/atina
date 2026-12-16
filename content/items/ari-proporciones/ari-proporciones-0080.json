@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un laboratorio se tienen $60$ litros de una mezcla de alcohol y agua al $60\\%$ de alcohol. Se extraen $10$ litros de la mezcla y se reemplazan por $10$ litros de agua pura. Posteriormente, se agrega cierta cantidad de alcohol puro hasta que la mezcla vuelve a tener exactamente $60\\%$ de alcohol. ¿Cuántos litros de alcohol puro se agregaron?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un horno de microondas tiene un precio de lista de $1{,}500$ pesos. Durante una venta nocturna se le aplica un $20\\%$ de descuento, y sobre el precio ya rebajado se otorga un $15\\%$ de descuento adicional por pagar en efectivo. ¿Cuál es el precio final del horno de microondas al pagar en efectivo?",
   "options": [

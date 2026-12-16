@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un diseñador en Tuxtla Gutiérrez pintará un logotipo cuadrado dividido en $4$ cuadrantes iguales (dos arriba y dos abajo) usando una paleta de $4$ colores distintos. Se pueden repetir colores, pero dos cuadrantes que compartan un lado no pueden tener el mismo color (los que solo se tocan en el centro sí pueden repetir color). ¿De cuántas maneras diferentes puede pintar el logotipo?",
   "options": [

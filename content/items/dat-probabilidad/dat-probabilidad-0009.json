@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-medium",
     "batch": "2026-12-12-g64y",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de cerámica en Oaxaca, una máquina pinta tazas de manera independiente y tiene una probabilidad de $\\frac{1}{4}$ de producir una taza con defecto. Si se revisan $3$ tazas, ¿cuál es la probabilidad de que **al menos dos** tazas salgan sin defecto?",
   "options": [

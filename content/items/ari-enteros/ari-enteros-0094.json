@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una huerta de aguacate en Michoacán se cosecharon $420$ kilogramos de fruto y se empacarán en cajas con capacidad exacta de $18$ kilogramos cada una. Si se llenan todas las cajas posibles por completo y el resto se coloca en una última caja, ¿cuántos kilogramos de aguacate faltan para completar esa última caja?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La gráfica de la función cuadrática $f(x) = a(x - 3)^2 + 1$ pasa por el punto $(5, 7)$. ¿Cuál es el valor de $f(4)$?",
   "answer": "5/2",

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una cooperativa de apicultores en Campeche registró la cantidad de frascos de miel producidos en una semana por $10$ colmenas:\n\n| Frascos de miel | Número de colmenas |\n| :---: | :---: |\n| $6$ | $1$ |\n| $8$ | $2$ |\n| $10$ | $3$ |\n| $14$ | $4$ |\n\n¿Cuál es la media aritmética de frascos de miel producidos por colmena?",
   "options": [

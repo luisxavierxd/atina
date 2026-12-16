@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una lancha recorre $60\\text{ km}$ a favor de la corriente de un río en $3$ horas. El viaje de regreso, recorriendo la misma distancia en contra de la corriente, le toma $5$ horas. Suponiendo que la rapidez de la lancha en aguas tranquilas y la rapidez de la corriente son constantes, ¿cuál es la rapidez de la corriente, en $\\text{km/h}$?",
   "options": [

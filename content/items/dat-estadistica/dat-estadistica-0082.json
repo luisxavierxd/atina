@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La siguiente tabla muestra la cantidad de bicicletas reparadas de lunes a viernes en un taller de Pachuca:\n\n| Día | Bicicletas reparadas |\n| :--- | :---: |\n| Lunes | $14$ |\n| Martes | $9$ |\n| Miércoles | $17$ |\n| Jueves | $11$ |\n| Viernes | $23$ |\n\n¿Cuál es el rango de la cantidad de bicicletas reparadas durante esos cinco días?",
   "answer": "14",

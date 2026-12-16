@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "El costado de una rampa de acceso para sillas de ruedas tiene forma de triángulo rectángulo. Si uno de sus ángulos agudos mide $38^\\circ$, ¿cuánto mide el otro ángulo agudo?",
   "options": [

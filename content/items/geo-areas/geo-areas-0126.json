@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un jardín rectangular de $20\\text{ m}\\times12\\text{ m}$ tiene un andador de $1\\text{ m}$ de ancho que recorre todo el borde por dentro. ¿Cuál es el área, en $\\text{m}^2$, de la parte con pasto (sin el andador)?",
   "options": [

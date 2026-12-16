@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una persona deposita $6000$ pesos en una cuenta que paga $8\\%$ de interés simple anual. ¿Cuántos pesos tendrá en total después de $18$ meses?",
   "options": [

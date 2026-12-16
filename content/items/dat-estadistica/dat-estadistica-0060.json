@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un laboratorio de agronomía en Colima se midió la altura de $10$ plantas de maíz y se obtuvo una media aritmética de $74\\text{ cm}$. Al retirar únicamente la planta más alta y la más baja para analizar el grupo central, la media de las $8$ plantas restantes resultó de $72\\text{ cm}$. Si el rango de las $10$ alturas originales era de $28\\text{ cm}$, ¿cuál era la altura, en centímetros, de la planta más alta?",
   "options": [

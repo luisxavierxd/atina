@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La parábola $y=x^2-6x+5$ se refleja respecto al eje $x$ y luego se sube 4 unidades. ¿Cuál es el valor máximo de la función resultante?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una pieza decorativa de obsidiana tiene forma de pirámide recta de base cuadrada, donde cada arista de la base mide $6\\text{ cm}$. Si el área lateral de la pirámide (la suma de las áreas de sus cuatro caras triangulares) es de $60\\text{ cm}^2$, ¿cuál es el volumen de la pieza, en $\\text{cm}^3$?",
   "options": [

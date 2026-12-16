@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dos enteros positivos tienen máximo común divisor $6$ y mínimo común múltiplo $180$. Uno de ellos es $36$. ¿Cuál es el otro?",
   "options": [

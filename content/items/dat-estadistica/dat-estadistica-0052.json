@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En la siguiente tabla se muestra la altura, en centímetros, de seis macetas de cempasúchil en un vivero de Xochimilco:\n\n| Maceta | $A$ | $B$ | $C$ | $D$ | $E$ | $F$ |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Altura (cm) | $19$ | $25$ | $16$ | $28$ | $17$ | $21$ |\n\n¿Cuál es el rango de las alturas, en centímetros?",
   "options": [

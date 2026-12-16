@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una estación meteorológica de Querétaro se registraron las siguientes temperaturas máximas, en grados Celsius, durante $5$ días:\n\n$$24,\\; 29,\\; 21,\\; 27,\\; 25$$\n\n¿Cuál es el valor del rango de estas temperaturas, en grados Celsius?",
   "answer": "8",

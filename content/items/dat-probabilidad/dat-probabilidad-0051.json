@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una estación ambiental de Saltillo hay dos sensores que operan de manera independiente. La probabilidad de que el sensor $1$ registre una medición correcta es de $0.9$, y la probabilidad de que el sensor $2$ registre una medición correcta es de $0.8$. ¿Cuál es la probabilidad de que el sensor $1$ no registre una medición correcta y el sensor $2$ sí lo haga?",
   "options": [

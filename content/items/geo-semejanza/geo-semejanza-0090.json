@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un triángulo rectángulo $KLM$, el ángulo recto está en $L$ y el ángulo agudo en $K$ satisface que $\\tan K = \\frac{4}{3}$. Sea $N$ el punto medio de la hipotenusa $KM$. La recta perpendicular a $KM$ que pasa por $N$ corta al cateto $LM$ en el punto $P$. ¿Cuál es el valor de $\\sin(\\angle PKL)$?",
   "answer": "7/25",

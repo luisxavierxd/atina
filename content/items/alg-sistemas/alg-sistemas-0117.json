@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En su alcancía, Marisol tiene $18$ monedas, todas de $5$ pesos o de $10$ pesos, y en total suman $130$ pesos. ¿Cuántas monedas de $10$ pesos tiene?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano, la gráfica de una función lineal $f$ con pendiente negativa pasa por el punto $(2, 6)$ y corta al eje $y$ en el punto $(0, q)$. Si el triángulo formado por esta gráfica y los ejes coordenados tiene un área de $25$ unidades cuadradas, ¿cuál es el mayor valor posible de $q$?",
   "answer": "15",

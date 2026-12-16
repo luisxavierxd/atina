@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "¿Cuántos números enteros pertenecen al dominio de la función real $f(x) = \\frac{1}{\\sqrt{5 - \\sqrt{3x + 1}} - 1}$?",
   "options": [

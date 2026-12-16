@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "En una fonda el menú del día incluye una sopa (3 opciones), un guisado (4 opciones) y, opcionalmente, un postre (2 opciones; puede no pedirse). ¿Cuántos menús distintos se pueden armar?",
   "options": [

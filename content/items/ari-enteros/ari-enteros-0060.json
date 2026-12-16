@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Sea $n$ el menor entero positivo tal que el producto $540n$ es un cubo perfecto, y sea $m$ el menor entero positivo tal que el producto $540m$ es un cuadrado perfecto. ¿Cuál es el valor de $n + m$?",
   "options": [

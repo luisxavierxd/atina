@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un herrero corta una placa metálica con forma de triángulo rectángulo cuya hipotenusa mide $12\\text{ cm}$ y uno de sus ángulos agudos mide $30^\\circ$. ¿Cuál es el área de la placa metálica?",
   "options": [

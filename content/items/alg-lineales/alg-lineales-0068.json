@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un elevador de carga en una bodega de Monterrey tiene una capacidad máxima de $700$ kilogramos. Un operador que pesa $75$ kilogramos debe subir en él junto con cajas idénticas de $30$ kilogramos cada una. ¿Cuál es el mayor número de cajas que puede transportar en un solo viaje?",
   "options": [

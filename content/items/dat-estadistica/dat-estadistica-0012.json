@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "La siguiente tabla muestra las temperaturas máximas registradas durante cinco días en Monterrey:\n\n| Día | Temperatura máxima ($^\\circ\\text{C}$) |\n|---|---|\n| Lunes | $28$ |\n| Martes | $34$ |\n| Miércoles | $26$ |\n| Jueves | $31$ |\n| Viernes | $36$ |\n\n¿Cuál es el rango, en grados Celsius, de las temperaturas máximas registradas?",
   "options": [

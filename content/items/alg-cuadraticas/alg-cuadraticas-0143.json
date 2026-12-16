@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Si $a$ y $b$ son las soluciones de $x^2-4x+1=0$, ¿cuánto vale $a^3+b^3$?",
   "options": [

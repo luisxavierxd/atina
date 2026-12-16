@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un puente peatonal que mide $72$ metros de largo se representa en una maqueta construida a escala $1:500$. ¿Cuántos centímetros mide el puente en la maqueta?",
   "answer": "14.4",

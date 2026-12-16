@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una tela rectangular para confeccionar un mantel mide $6\\text{ dm}$ de ancho y su largo es el triple de su ancho. Si de una esquina se recorta una pieza cuadrada de $5\\text{ dm}$ de lado, ¿cuál es el área de la tela restante, en $\\text{dm}^2$?",
   "options": [

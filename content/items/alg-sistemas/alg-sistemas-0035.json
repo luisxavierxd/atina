@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una papelería, Sofía compró $3$ cuadernos y $2$ plumas por $95$ pesos. Ese mismo día, Mateo compró $1$ cuaderno y $2$ plumas iguales por $45$ pesos. ¿Cuál es el precio, en pesos, de un cuaderno?",
   "options": [

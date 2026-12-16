@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un club de $40$ socios, $18$ practican ciclismo, $15$ practican natación y $6$ practican ambos deportes. Si se elige un socio al azar, ¿cuál es la probabilidad de que practique al menos uno de los dos deportes?",
   "options": [

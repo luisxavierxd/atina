@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un parque de Aguascalientes, una ciclovía recta recorre $6\\text{ km}$ hacia el este y luego gira $90^\\circ$ para continuar $8\\text{ km}$ hacia el norte. ¿Cuántos kilómetros mide la distancia en línea recta entre el punto de partida y el punto final?",
   "answer": "10",

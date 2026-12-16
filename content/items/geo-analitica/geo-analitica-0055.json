@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano, la recta que pasa por los puntos $A(-1, 5)$ y $B(5, k)$ es paralela a la recta $y = -\\frac{3}{2}x + 4$. ¿Cuál es el valor de $k$?",
   "options": [

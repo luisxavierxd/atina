@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de vitrales se corta un disco circular de vidrio del que se extrae un rectángulo inscrito cuyos cuatro vértices tocan el borde del disco. Si el rectángulo tiene un ancho de $10\\text{ cm}$ y un perímetro de $68\\text{ cm}$, ¿cuál es el área total de las piezas de vidrio que sobran alrededor del rectángulo, en centímetros cuadrados?",
   "options": [

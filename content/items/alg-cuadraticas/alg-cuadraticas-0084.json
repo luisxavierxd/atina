@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Si $x = 3$ es una solución de la ecuación $x^2 + 4x - c = 0$, ¿cuál es el valor de $c$?",
   "answer": "21",

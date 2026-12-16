@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una taquería en Mérida vende cada orden de cochinita en $60$ pesos y atiende en promedio a $80$ clientes al día. El dueño calcula que, por cada aumento de $5$ pesos en el precio de la orden, perderá $4$ clientes diarios. Si busca obtener un ingreso diario exacto de $5040$ pesos cobrando el mayor precio posible que logre esa meta, ¿cuál debe ser el precio, en pesos, de cada orden?",
   "answer": "90",

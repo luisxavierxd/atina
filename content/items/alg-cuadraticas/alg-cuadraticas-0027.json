@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una escuela de Puebla se construirá un huerto rectangular con un área de $154$ metros cuadrados. Si el largo mide $3$ metros más que el ancho, ¿cuántos metros mide el ancho del huerto?",
   "answer": "11",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una clínica dental en San Luis Potosí se envían dos recordatorios independientes a cada paciente: un mensaje de texto y una llamada telefónica. La probabilidad de que un paciente lea el mensaje es $\\frac{2}{5}$ y la probabilidad de que conteste la llamada es $\\frac{1}{2}$. ¿Cuál es la probabilidad de que un paciente reciba al menos uno de los dos recordatorios?",
   "options": [

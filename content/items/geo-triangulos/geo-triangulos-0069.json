@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una tarjeta rectangular de cartulina $ABCD$ mide $8\\text{ cm}$ de alto ($AB = 8\\text{ cm}$) y $12\\text{ cm}$ de base ($BC = 12\\text{ cm}$). Se dobla la tarjeta a lo largo de una línea recta de modo que el vértice $C$ coincide exactamente con el vértice opuesto $A$. Si el doblez corta al lado $BC$ en el punto $E$, ¿cuánto mide el segmento $CE$?",
   "options": [

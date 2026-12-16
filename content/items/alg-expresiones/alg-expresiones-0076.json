@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Al desarrollar y simplificar el producto $(3x - 2)(2x + 5)$ se obtiene una expresión de la forma $Ax^2 + Bx + C$. ¿Cuál es el valor de $A + B + C$?",
   "options": [

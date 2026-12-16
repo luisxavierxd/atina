@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una escuadra de dibujo técnico tiene forma de triángulo rectángulo cuyos ángulos agudos miden $30^\\circ$ y $60^\\circ$. Si el cateto más corto mide $7\\text{ cm}$, ¿cuánto mide el cateto más largo?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un taller de fotografía en Saltillo asisten participantes en dos turnos: en el turno matutino hay $5$ mujeres y $7$ hombres, y en el turno vespertino hay $9$ mujeres y $3$ hombres. Si se sortea una cámara entre todos los participantes, ¿cuál es la probabilidad de que la gane una mujer?",
   "options": [

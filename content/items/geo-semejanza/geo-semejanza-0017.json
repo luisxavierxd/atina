@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un parque comunitario se diseñaron dos jardineras triangulares semejantes. La jardinera menor tiene un área de $16\\text{ m}^2$ y uno de sus lados mide $8\\text{ m}$. Si el área de la jardinera mayor es de $36\\text{ m}^2$, ¿cuánto mide el lado correspondiente en la jardinera mayor?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En una vaporera hay $7$ tamales envueltos iguales: $3$ de rajas y $4$ de dulce. Una persona toma dos al azar, uno después del otro y sin devolverlos. ¿Cuál es la probabilidad de que ambos sean de dulce?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-nchl",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q2: nota: La opción C también integra los enunciados, pero repite “notificaciones” y omite “que los alumnos mantengan”, así que es menos fluida. La opción B usa “pero”, que es un conector adversativo incorrecto. La opción D cambia el sentido."
   },
   "segmentId": "segmento-0001",

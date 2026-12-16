@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una planta purificadora de agua en León, un tanque inicia la jornada con $960$ litros y se vacía a ritmo constante para llenar garrafones. Al cabo de $4$ horas quedan $640$ litros en el tanque. Si el vaciado continúa al mismo ritmo, ¿después de cuántas horas desde el inicio de la jornada quedará completamente vacío el tanque?",
   "options": [

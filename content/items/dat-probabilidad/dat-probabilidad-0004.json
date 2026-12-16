@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-medium",
     "batch": "2026-12-12-g64y",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un juego de mesa se lanza una moneda justa y un dado común de $6$ caras. ¿Cuál es la probabilidad de obtener sol en la moneda y un número menor que $5$ en el dado?",
   "options": [

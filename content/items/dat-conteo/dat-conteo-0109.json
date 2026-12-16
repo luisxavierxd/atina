@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Para ir a una fiesta, Emilio elige una de sus $3$ playeras, uno de sus $4$ pantalones y uno de sus $2$ pares de tenis. ¿Cuántos atuendos distintos puede formar?",
   "options": [

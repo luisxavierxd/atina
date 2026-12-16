@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "En un triángulo $ABC$ los ángulos en $A$ y $B$ miden $50^\\circ$ y $60^\\circ$. Las bisectrices de $A$ y $B$ se cortan en $I$. ¿Cuánto mide el ángulo $\\angle AIB$?",
   "options": [

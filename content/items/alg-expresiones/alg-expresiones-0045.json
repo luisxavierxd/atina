@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Al factorizar completamente la expresión $5x^2 - 80$, se obtiene el producto $a(x - b)(x + b)$, donde $a$ y $b$ son números enteros positivos. ¿Cuál es el valor de $a + b$?",
   "answer": "9",

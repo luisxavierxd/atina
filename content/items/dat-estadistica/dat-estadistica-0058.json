@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: El enunciado dice 'cuatrimestre', pero enero–abril son cuatro meses; el término correcto es 'cuatrimestre' (válido), aunque podría confundirse con 'trimestre'."
   },
   "stem": "En una gráfica de barras se muestra el consumo mensual de energía eléctrica, en kilowatts-hora ($\\text{kWh}$), de un taller de carpintería en Saltillo durante los primeros tres meses del año: la barra de enero marca $320$, la de febrero $290$ y la de marzo $350$. Para lograr un consumo promedio de $300\\text{ kWh}$ mensuales en el cuatrimestre de enero a abril, ¿cuántos $\\text{kWh}$ debe consumir el taller en abril?",

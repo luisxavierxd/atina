@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Diez estudiantes de una preparatoria en Chiapas obtuvieron en un simulacro un promedio de $12$ aciertos. Tras revisar el examen, a $4$ estudiantes se les sumaron $5$ aciertos cada uno y a $3$ se les restaron $2$ cada uno; los otros $3$ no cambiaron. ¿Cuál es el nuevo promedio?",
   "options": [

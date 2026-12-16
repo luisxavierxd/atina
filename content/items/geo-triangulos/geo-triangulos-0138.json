@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "La fachada de una bodega es un triángulo isósceles de base $16\\text{ m}$ y lados iguales de $17\\text{ m}$. ¿Cuál es el área de la fachada?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.4,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una ferretería de Aguascalientes se registró el número de cubetas de pintura vendidas de lunes a viernes:\n\n| Día | Cubetas vendidas |\n| :--- | :---: |\n| Lunes | $11$ |\n| Martes | $7$ |\n| Miércoles | $23$ |\n| Jueves | $14$ |\n| Viernes | $20$ |\n\n¿Cuál es el rango de las ventas diarias?",
   "options": [

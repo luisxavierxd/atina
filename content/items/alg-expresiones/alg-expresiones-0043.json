@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Al simplificar la expresión $\\frac{12t^3 + 20t^2}{4t^2}$ para $t \\neq 0$, se obtiene un binomio de la forma $at + b$. ¿Cuál es el valor de $a + b$?",
   "answer": "8",

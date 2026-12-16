@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "¿Cuál es el cociente $\\dfrac{6x^2 + x - 12}{2x + 3}$, para $x \\neq -\\frac{3}{2}$?",
   "options": [

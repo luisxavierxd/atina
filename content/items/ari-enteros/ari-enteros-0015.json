@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una panadería en Puebla preparó $36$ conchas y $48$ cuernitos para armar bolsas idénticas, de modo que todas tengan la misma cantidad de conchas y la misma cantidad de cuernitos, sin que sobre ningún pan. ¿Cuál es el mayor número de bolsas que se pueden armar?",
   "answer": "12",

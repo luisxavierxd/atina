@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para cierta constante $k$, la solución $x$ de la ecuación $3(2x + k) - 5 = 41 + x - k$ satisface la inecuación $5 - 2x \\le -9$. ¿Cuál es el mayor valor posible de $k$?",
   "answer": "11/4",

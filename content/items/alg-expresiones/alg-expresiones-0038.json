@@ -9,11 +9,11 @@
     }
   ],
   "b": 1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Si $m$ y $n$ son números reales tales que $m - n = 5$ y $mn = 3$, ¿cuál es el valor de $(m + n)^2$?",
   "answer": "37",

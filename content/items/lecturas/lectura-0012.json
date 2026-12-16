@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: q4: nota: La opción D es débil, pero el texto menciona 'sin alterar un solo bloque antiguo', lo que respalda A. La opción B contradice el texto, que propone maquetas y recorridos virtuales."
   },
   "passageId": "lectura-0012",

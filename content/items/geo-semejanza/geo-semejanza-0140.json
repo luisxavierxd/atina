@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un triángulo rectángulo la hipotenusa mide $25\\text{ cm}$ y la altura sobre ella la divide en dos segmentos; el segmento adyacente al cateto menor mide $9\\text{ cm}$. ¿Cuánto mide el cateto menor, en cm?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una caja de madera vacía pesa $0.6\\text{ kg}$. Cuando se colocan dentro $6$ frascos idénticos de miel, el peso total es de $5.1\\text{ kg}$. ¿Cuántos kilogramos pesa cada frasco de miel?",
   "options": [

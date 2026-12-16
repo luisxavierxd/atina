@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Determina la secuencia lógica de los siguientes enunciados para integrar un párrafo cohesionado. 1. Para contrarrestar este problema, diversos gobiernos locales han promovido la instalación de azoteas verdes y corredores arbolados. 2. Sin embargo, esa energía térmica no se disipa de inmediato al anochecer, sino que se libera lentamente durante la madrugada. 3. En las grandes metrópolis, el asfalto y el concreto acumulan una gran cantidad de calor solar a lo largo del día. 4. Tales medidas no solo moderan el microclima urbano, sino que también reducen el consumo eléctrico destinado al aire acondicionado. 5. Como resultado de esa liberación gradual, las zonas céntricas registran temperaturas nocturnas varios grados superiores a las de las áreas rurales vecinas, fenómeno conocido como isla de calor urbana.",
   "options": [

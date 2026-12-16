@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una pantalla de proyección rectangular mide $9\\text{ dm}$ de ancho y $12\\text{ dm}$ de alto. ¿Cuánto mide su diagonal?",
   "options": [

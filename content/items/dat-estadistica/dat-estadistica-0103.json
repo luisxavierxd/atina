@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "El precio por kilo de tortilla en cinco tortillerías de Toluca fue $18, 22, 19, 25$ y $21$ pesos. ¿Cuál es el rango de los precios?",
   "options": [

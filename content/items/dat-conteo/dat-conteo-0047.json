@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un torneo escolar de voleibol en Saltillo participan $8$ equipos. En la primera fase, cada equipo debe jugar exactamente un partido contra cada uno de los demás equipos. ¿Cuántos partidos se disputarán en total en esa fase?",
   "options": [

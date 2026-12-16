@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una cooperativa cafetalera de Veracruz hay $84$ paquetes de café de altura, $126$ de café descafeinado y $168$ de café orgánico. Se quieren armar cajas idénticas usando todos los paquetes, de modo que cada caja contenga la misma cantidad de cada tipo y se obtenga el mayor número posible de cajas. ¿Cuántos paquetes en total tendrá cada caja?",
   "options": [

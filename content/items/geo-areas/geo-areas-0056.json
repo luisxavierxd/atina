@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un ventanal de un centro cultural está formado por un rectángulo de $4\\text{ m}$ de ancho por $3\\text{ m}$ de alto, coronado en su parte superior por un semicírculo cuyo diámetro coincide con el ancho del rectángulo. ¿Cuál es el área total del ventanal, en $\\text{m}^2$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Raúl pagó $\\$236$ por $4$ boletos para un concierto, incluyendo un cargo único de $\\$20$ por el servicio. ¿Cuánto cuesta cada boleto, en pesos?",
   "answer": "54",

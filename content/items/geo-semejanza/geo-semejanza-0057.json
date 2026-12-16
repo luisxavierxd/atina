@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un terreno con forma de triángulo rectángulo en Hermosillo tiene un área de $336\\text{ m}^2$. Si uno de sus ángulos agudos $\\alpha$ cumple que $\\sin\\alpha = \\frac{7}{25}$, ¿cuánto mide el lado más largo del terreno?",
   "options": [

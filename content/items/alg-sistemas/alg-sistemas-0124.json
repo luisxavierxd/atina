@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.25,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Dado el sistema $5x-2y=5$ y $3x+y=14$, ¿cuál es el valor de $y$?",
   "options": [

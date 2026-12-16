@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una ruleta de una feria de Zacatecas tiene $8$ sectores iguales: $3$ verdes, $2$ rojos, $1$ azul y $2$ blancos. ¿Cuál es la probabilidad de que la flecha se detenga en un sector que no sea verde ni rojo?",
   "options": [

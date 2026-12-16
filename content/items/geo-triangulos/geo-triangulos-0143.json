@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En el triángulo $ABC$, $\\angle A=50^\\circ$ y $\\angle B=60^\\circ$. Desde $C$ se trazan la altura $CH$ y la bisectriz $CD$, con $H$ y $D$ sobre el lado $AB$. ¿Cuánto mide $\\angle HCD$?",
   "options": [

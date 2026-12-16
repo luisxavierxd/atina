@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un plano coordenado de topografía en Oaxaca, un dron vuela en línea recta desde el punto $P(1, -4)$ hasta el punto $Q(7, 10)$. Si toma una fotografía exactamente en el punto medio del trayecto, ¿cuál es la coordenada $y$ de ese punto?",
   "options": [

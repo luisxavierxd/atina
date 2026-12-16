@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "A cierta hora de la tarde, un poste de alumbrado de $9\\text{ m}$ de altura proyecta una sombra de $6\\text{ m}$ sobre una calle horizontal. En ese mismo instante, una caseta de vigilancia de $3\\text{ m}$ de altura proyecta una sombra sobre la misma calle. ¿Cuál es la longitud de la sombra de la caseta?",
   "options": [

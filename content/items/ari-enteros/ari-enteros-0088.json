@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "¿Cuál es el mayor número entero positivo $k$ tal que $6^k$ divide exactamente al producto de los primeros $20$ números enteros positivos, es decir, a $1 \\times 2 \\times 3 \\times \\dots \\times 20$?",
   "answer": "8",

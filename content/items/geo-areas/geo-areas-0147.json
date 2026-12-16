@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un cono tiene radio de base $3\\text{ cm}$. Si se construye otro cono con la misma altura pero radio de base $9\\text{ cm}$, ¿por qué número se multiplica el volumen?",
   "answer": "9",

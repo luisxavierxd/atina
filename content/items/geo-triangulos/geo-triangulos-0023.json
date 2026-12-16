@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Dos rectas paralelas son cortadas por una recta transversal. Dos ángulos colaterales internos (ubicados entre las paralelas y del mismo lado de la transversal) miden $x^\\circ$ y $(2x + 30)^\\circ$. ¿Cuál es el valor de $x$?",
   "answer": "50",

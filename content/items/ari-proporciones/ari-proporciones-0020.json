@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una brigada de $6$ pintores termina de pintar las bardas de una escuela en $12$ horas. Si se incorporan $3$ pintores más y todos trabajan al mismo ritmo, ¿en cuántas horas terminarán el mismo trabajo?",
   "options": [

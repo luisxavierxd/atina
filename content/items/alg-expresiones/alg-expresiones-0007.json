@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para $x \\neq \\frac{1}{2}$ y $x \\neq -\\frac{1}{2}$, ¿cuál es la forma simplificada de la expresión $\\frac{2x^2 - 5x - 3}{4x^2 - 1}$?",
   "options": [

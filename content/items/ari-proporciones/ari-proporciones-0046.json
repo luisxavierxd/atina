@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una tienda de electrodomésticos, una licuadora tiene un precio de lista de $800$ pesos. Por temporada tiene un $25\\%$ de descuento y, al pagar en efectivo, se aplica un $10\\%$ de descuento adicional sobre el precio ya rebajado. ¿Cuántos pesos paga un cliente que compra la licuadora en efectivo?",
   "answer": "540",

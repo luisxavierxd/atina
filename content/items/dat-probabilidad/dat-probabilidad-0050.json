@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un club universitario de robótica hay $18$ mujeres y $12$ hombres. En el equipo de programación participan $6$ de esas mujeres y $3$ de esos hombres. Si se elige al azar a una persona del club, ¿cuál es la probabilidad de que no pertenezca al equipo de programación?",
   "options": [

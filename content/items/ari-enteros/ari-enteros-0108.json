@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Al dividir un entero positivo $a$ entre $9$, el residuo es $4$; al dividir otro entero positivo $b$ entre $9$, el residuo es $7$. ¿Cuál es el residuo que se obtiene al dividir el producto $a \\times b$ entre $9$?",
   "options": [

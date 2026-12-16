@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un disco decorativo de cerámica tiene un radio exterior de $5\\text{ cm}$ y una perforación circular concéntrica de $3\\text{ cm}$ de radio. ¿Cuál es el área de la superficie de cerámica de una de sus caras, en $\\text{cm}^2$?",
   "options": [

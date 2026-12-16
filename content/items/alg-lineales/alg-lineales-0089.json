@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La ecuación en $x$, $a(3x - 2) - 2(x - 3b) = 5(x + a) + 2b - 11$, donde $a$ y $b$ son constantes reales, tiene infinitas soluciones. ¿Cuál es el valor de $b$?",
   "answer": "4/3",

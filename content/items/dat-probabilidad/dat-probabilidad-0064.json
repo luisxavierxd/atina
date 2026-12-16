@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Sean $A$ y $B$ dos eventos independientes tales que $P(A) = 2\\,P(B)$. Si la probabilidad de que ocurra al menos uno de los dos eventos es de $\\frac{7}{9}$, ¿cuál es la probabilidad de que ocurra exactamente uno de ellos?",
   "options": [

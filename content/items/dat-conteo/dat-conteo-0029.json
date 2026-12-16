@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para abrir un casillero escolar se asigna una clave formada por $1$ vocal (elegida entre A, E, I, O, U) seguida de $2$ dígitos distintos elegidos del conjunto $\\{1, 2, 3, 4\\}$. ¿Cuántas claves diferentes se pueden crear? Escribe el número.",
   "answer": "60",

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un refugio de animales tiene suficiente alimento para $15$ perros durante $12$ días, dando la misma ración diaria a cada uno. Si llegan $5$ perros más y se mantiene la misma ración diaria por perro, ¿para cuántos días alcanzará el alimento?",
   "options": [

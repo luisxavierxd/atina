@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.45,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "¿Cuál es la solución mayor de la ecuación $x^2-2x-2=0$?",
   "options": [

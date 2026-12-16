@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una escalera eléctrica de un centro comercial sube en línea recta formando un ángulo de $30^\\circ$ con el piso horizontal y cubre una distancia horizontal de $6\\sqrt{3}\\text{ m}$. ¿Cuál es la longitud inclinada de la escalera eléctrica?",
   "options": [

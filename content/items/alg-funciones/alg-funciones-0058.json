@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "La gráfica de una función cuadrática $f$ es una parábola con vértice en el punto $(3, 14)$ que pasa por el punto $(1, 2)$. ¿En qué valor corta la gráfica de $f$ al eje $y$?",
   "options": [

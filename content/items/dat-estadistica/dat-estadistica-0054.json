@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un cine comunitario de San Luis Potosí se registró el número de asistentes durante siete funciones: $20, 18, 26, 12, 19, 21, 10$. ¿Cuál es la mediana de asistentes por función?",
   "options": [

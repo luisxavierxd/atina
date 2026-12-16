@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Sobre un plano se trazan dos rectas paralelas. En la primera recta se marcan $4$ puntos distintos y en la segunda se marcan $5$ puntos distintos. ¿Cuántos triángulos diferentes se pueden formar usando tres de esos $9$ puntos como vértices?",
   "options": [

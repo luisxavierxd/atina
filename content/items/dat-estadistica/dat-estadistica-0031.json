@@ -9,11 +9,11 @@
     }
   ],
   "b": -2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un equipo estudiantil de futbol en Toluca anotó las siguientes cantidades de goles en $7$ partidos de un torneo local:\n\n$$3,\\; 5,\\; 2,\\; 5,\\; 4,\\; 5,\\; 1$$\n\n¿Cuál es el valor de la moda del número de goles anotados por partido?",
   "answer": "5",

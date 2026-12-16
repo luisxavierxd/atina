@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.55,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un cohete de feria en Tlaquepaque sube y su altura en metros es $h(t)=-4t^2+24t+10$ a los $t$ segundos. ¿Cuál es la altura máxima que alcanza?",
   "options": [

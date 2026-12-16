@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una caja de madera para empaquetar dulces típicos tiene forma de prisma rectangular y mide $8\\text{ cm}$ de largo, $5\\text{ cm}$ de ancho y $6\\text{ cm}$ de alto. ¿Cuál es el volumen, en centímetros cúbicos, de la caja?",
   "answer": "240",

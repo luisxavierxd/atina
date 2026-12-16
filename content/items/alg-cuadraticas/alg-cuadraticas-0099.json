@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un grupo de amigos en Puebla planeaba rentar una camioneta por $2{,}400$ pesos, repartiendo el costo en partes iguales. Antes de salir, $2$ amigos cancelaron el viaje, por lo que cada uno de los que sí asistieron tuvo que pagar $60$ pesos más de lo planeado. ¿Cuántos amigos realizaron finalmente el viaje?",
   "options": [

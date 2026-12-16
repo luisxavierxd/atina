@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una gráfica de barras se registraron los kilogramos de plástico reciclable reunidos por un comité vecinal en Durango durante $5$ meses. Las barras de los primeros $4$ meses corresponden a $38$, $45$, $52$ y $41$ kilogramos, pero la quinta barra se borró. Si el promedio mensual de los $5$ meses fue de $46$ kilogramos, ¿cuántos kilogramos corresponden a la quinta barra?",
   "options": [

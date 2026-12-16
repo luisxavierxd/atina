@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "¿Cuál es el valor de $\\frac{27^{\\frac{2}{3}} \\cdot 16^{-\\frac{1}{4}}}{9^{-\\frac{1}{2}}}$?",
   "answer": "27/2",

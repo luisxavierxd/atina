@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En el plano cartesiano, la recta $L$ es perpendicular al segmento que une los puntos $A(-1, 3)$ y $B(5, 7)$, y pasa por el punto medio de dicho segmento. ¿Cuál es el valor de la coordenada $x$ del punto donde la recta $L$ cruza el eje $x$?",
   "answer": "16/3",

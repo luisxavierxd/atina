@@ -9,11 +9,11 @@
     }
   ],
   "b": 0,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un consultorio médico en León se utilizan vasos desechables con forma de cono circular recto que miden $6\\text{ cm}$ de diámetro en la boca y $10\\text{ cm}$ de altura. Si la capacidad de un vaso se expresa como $k\\pi\\text{ cm}^3$, ¿cuál es el valor de $k$?",
   "answer": "30",

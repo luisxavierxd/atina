@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Una rampa doble de concreto está formada por dos triángulos rectángulos, $\\triangle ADB$ y $\\triangle CDB$, unidos por su cateto vertical común $BD$, con los puntos $A$, $D$ y $C$ alineados sobre el suelo horizontal (con $D$ entre $A$ y $C$). El tramo inclinado $BC$ mide $6\\sqrt{2}\\text{ m}$ y forma un ángulo de $45^\\circ$ con el suelo, mientras que el tramo inclinado $AB$ forma un ángulo de $30^\\circ$ con el suelo. ¿Cuál es la longitud total de la base $AC$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una panadería de Puebla, el costo de elaborar una charola de conchas es $(4n + 15)$ pesos y el de una charola de bolillos es $(2n - 7)$ pesos, con $n > 4$. ¿Cuál expresión representa cuántos pesos más cuesta elaborar la charola de conchas que la de bolillos?",
   "options": [

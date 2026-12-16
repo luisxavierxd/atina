@@ -9,11 +9,11 @@
     }
   ],
   "b": 2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un taller de vitrales en San Luis Potosí se elaboran dos placas cuadradas de vidrio cuyos lados miden $a$ y $b$ centímetros, con $a > b$. Si la diferencia de sus áreas es $126$ centímetros cuadrados y la suma de sus perímetros es $72$ centímetros, ¿cuál es la diferencia, en centímetros, entre los perímetros de ambas placas?",
   "options": [

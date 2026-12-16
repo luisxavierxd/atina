@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el plano de una casa dibujado a escala $1:150$, el frente del patio mide $6\\text{ cm}$. ¿Cuántos metros mide en la realidad el frente del patio?",
   "options": [

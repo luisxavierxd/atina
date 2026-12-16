@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-medium",
     "batch": "2026-12-12-g64y",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Dos semáforos consecutivos en una avenida funcionan de manera independiente. La probabilidad de que un automóvil encuentre el primer semáforo en rojo es $\\frac{2}{5}$. Si la probabilidad de que encuentre **al menos uno** de los dos semáforos en rojo es $\\frac{7}{10}$, ¿cuál es la probabilidad de que encuentre **ambos** semáforos en rojo?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un festival cultural en Colima se realizan dos sorteos independientes, uno de libros y otro de discos. La probabilidad de que Sofía gane en el sorteo de libros es $\\frac{1}{4}$ y la probabilidad de que gane en el sorteo de discos es $\\frac{2}{5}$. ¿Cuál es la probabilidad de que gane en al menos uno de los dos sorteos?",
   "options": [

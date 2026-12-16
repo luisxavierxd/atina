@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "El chorro de agua de una fuente en un parque describe una parábola cuya altura en metros está dada por $h(x) = -\\frac{1}{2}x^2 + 3x + 2$, donde $x$ es la distancia horizontal en metros desde la boquilla. ¿Cuál es la altura máxima, en metros, que alcanza el chorro de agua?",
   "answer": "13/2",

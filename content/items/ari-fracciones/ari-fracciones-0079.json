@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.6,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "¿Para cuántos números enteros $n$, con $1 \\le n \\le 120$, la fracción $\\frac{n}{180}$ equivale a un número decimal finito (exacto)?",
   "options": [

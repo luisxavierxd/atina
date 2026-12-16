@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "La siguiente tabla muestra la cantidad de libros que leyeron durante el semestre los $10$ integrantes de un club de lectura escolar:\n\n| Libros leídos | Estudiantes |\n| :---: | :---: |\n| $1$ | $2$ |\n| $2$ | $4$ |\n| $3$ | $3$ |\n| $5$ | $1$ |\n\n¿Cuál es la media aritmética de libros leídos por estudiante?",
   "options": [

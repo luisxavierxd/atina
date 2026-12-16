@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un laboratorio escolar se vierte toda el agua de un recipiente cilíndrico lleno, de $6\\text{ cm}$ de radio interior y $10\\text{ cm}$ de altura, hacia otro recipiente cilíndrico vacío de $4\\text{ cm}$ de radio interior y suficiente altura para que no se derrame. ¿Qué altura, en centímetros, alcanza el agua en el segundo recipiente?",
   "answer": "22.5",

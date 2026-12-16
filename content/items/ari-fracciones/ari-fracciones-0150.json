@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.27,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "En un negocio se compraron $\\frac{1}{3}$ kg de maíz para pozole el lunes y $\\frac{1}{4}$ kg el martes. ¿Cuántos kilogramos se compraron en total?",
   "answer": "7/12",

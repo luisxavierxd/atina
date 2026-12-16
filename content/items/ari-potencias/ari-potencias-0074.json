@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un monitoreo ambiental en Monterrey se detectaron partículas suspendidas con un diámetro de $0.00038\\text{ cm}$. ¿Cómo se expresa esta medida, en centímetros, en notación científica?",
   "options": [

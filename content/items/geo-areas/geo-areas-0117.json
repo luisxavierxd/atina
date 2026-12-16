@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.8,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-xqe5-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Un cono recto tiene radio de base $5\\text{ cm}$ y altura $12\\text{ cm}$. ¿Cuál es su área total (base más superficie lateral)? (Área lateral: $\\pi r g$, con $g$ la generatriz)",
   "options": [

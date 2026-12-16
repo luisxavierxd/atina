@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una feria comunitaria en Durango hay dos juegos independientes: lanzar aros y derribar latas. La probabilidad de que Raúl gane en el juego de aros es $\\frac{1}{3}$ y la probabilidad de que gane en el juego de latas es $\\frac{2}{5}$. ¿Cuál es la probabilidad de que gane en ambos juegos?",
   "options": [

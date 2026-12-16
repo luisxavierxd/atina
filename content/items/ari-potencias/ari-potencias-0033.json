@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En un vivero de Xochimilco se construye una jardinera de forma cuadrada con un área de $196\\text{ m}^2$. ¿Cuánto mide, en metros, cada lado de la jardinera?",
   "options": [

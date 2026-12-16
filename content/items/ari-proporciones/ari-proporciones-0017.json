@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "En una panadería, $3$ piezas de pan dulce cuestan $24$ pesos. Si todas las piezas tienen el mismo precio, ¿cuánto cuestan $5$ piezas?",
   "options": [

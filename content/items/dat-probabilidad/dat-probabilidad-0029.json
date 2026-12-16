@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Una bolsa contiene $2$ canicas rojas, $3$ verdes y $5$ amarillas. Si se saca una al azar, ¿cuál es la probabilidad de que sea roja? Escribe la respuesta como fracción o decimal.",
   "answer": "1/5",

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: El distractor D (k=3) da infinitas soluciones (rectas coincidentes), no ausencia de solución. Es un distractor válido y no hay problema con la clave."
   },
   "stem": "¿Para qué valor de $k$ el siguiente sistema de ecuaciones no tiene solución?\n\n$(k - 1)x + 3y = 6$\n\n$4x + (k + 3)y = 12$",

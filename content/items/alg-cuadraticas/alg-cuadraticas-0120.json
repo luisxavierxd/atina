@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.05,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "El largo de un terreno en Culiacán es $1$ metro menos que el doble de su ancho, y su área es $45\\text{ m}^2$. ¿Cuánto mide el ancho?",
   "options": [

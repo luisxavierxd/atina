@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Dos cisternas, A y B, contienen cierta cantidad de agua. Si se pasan $150$ litros de la cisterna A a la cisterna B, ambas quedan con la misma cantidad de agua. En cambio, si se pasan $50$ litros de la cisterna B a la cisterna A, la cisterna A tendría el triple de agua que la cisterna B. ¿Cuántos litros de agua contiene inicialmente la cisterna A?",
   "options": [

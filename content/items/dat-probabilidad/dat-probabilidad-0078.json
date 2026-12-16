@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En el estacionamiento de un mercado en San Luis Potosí hay $24$ cajones numerados del $1$ al $24$. Si se asigna un cajón al azar a un automóvil, ¿cuál es la probabilidad de que el número asignado sea **par y mayor que $10$**?",
   "options": [

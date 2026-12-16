@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium",
+    "reviewer": "claude-sonnet-5-5-medium + dueño",
     "notes": "llm: nota: El valor máximo no es entero (19.4). Es válido, pero conviene indicar el formato de respuesta."
   },
   "stem": "Sea $f$ una función cuadrática tal que $f(1) = f(7) = 5$ y $f(2) = 13$. ¿Cuál es el valor máximo que alcanza $f(x)$?",

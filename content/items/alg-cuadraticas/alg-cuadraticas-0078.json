@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.3,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code",
+    "reviewer": "claude-sonnet-5-5-code + dueño",
     "notes": "claude-code: redacción aclarada (viento paralelo a la ruta); clave verificada v=180."
   },
   "stem": "Una avioneta recorre $350\\text{ km}$ entre dos aeródromos en Sonora con el viento en contra y regresa los mismos $350\\text{ km}$ con el viento a favor, completando el vuelo redondo en $4$ horas. Si el viento sopla a una rapidez constante de $30\\text{ km/h}$ paralelo a la ruta, ¿cuál es la rapidez de la avioneta en aire en calma, en $\\text{km/h}$?",

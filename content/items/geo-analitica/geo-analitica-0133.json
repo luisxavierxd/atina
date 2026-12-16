@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Un taxi cobra con tarifa lineal: $2$ km cuestan $\\$38$ y $7$ km cuestan $\\$78$. ¿Cuánto cuesta un viaje de $10$ km?",
   "options": [

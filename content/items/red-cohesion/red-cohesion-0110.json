@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-6bgk-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Ordena los enunciados para formar un párrafo coherente.\n1. Gracias a ello, los alimentos salados podían almacenarse durante meses sin descomponerse.\n2. Antes de la refrigeración, conservar los alimentos representaba un desafío para cualquier comunidad.\n3. Hoy el procedimiento persiste, aunque más por tradición culinaria que por necesidad.\n4. Esta sustancia extrae el agua de los tejidos, de modo que las bacterias no encuentran el medio húmedo que necesitan.\n5. Una de las soluciones más antiguas fue la salazón, que consiste en cubrir la carne o el pescado con sal.",
   "options": [

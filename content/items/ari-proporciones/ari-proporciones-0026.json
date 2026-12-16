@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Para preparar $2$ litros de agua de jamaica en una fonda se utilizan $3$ cucharadas de azúcar. Si se conserva la misma proporción, ¿cuántas cucharadas de azúcar se necesitan para preparar $8$ litros de agua de jamaica?",
   "answer": "12",

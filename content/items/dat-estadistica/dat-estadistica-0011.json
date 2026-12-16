@@ -9,11 +9,11 @@
     }
   ],
   "b": -1.9,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-eti2",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Un grupo de estudiantes de una preparatoria en Puebla registró cuántos libros leyó cada uno durante el semestre: $4, 7, 5, 4, 6, 4, 5$. ¿Cuál es la moda de estos datos?",
   "options": [

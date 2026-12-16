@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "¿Para cuántos valores enteros de $k$ el dominio de la función real $f(x) = \\sqrt{2x^2 + kx + 18}$ es el conjunto de todos los números reales?",
   "options": [

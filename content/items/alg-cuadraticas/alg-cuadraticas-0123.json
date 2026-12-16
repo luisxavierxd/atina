@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una pelota lanzada hacia arriba desde el suelo tiene una altura $h=30t-5t^2$ metros a los $t$ segundos. Pasa por los $25$ metros dos veces. ¿En qué instante lo hace por segunda vez?",
   "options": [

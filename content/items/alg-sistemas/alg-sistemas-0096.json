@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.5,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una práctica de ciclismo, Elena y Diego recorrieron $60$ kilómetros en total. Si Elena recorrió $12$ kilómetros menos que el triple de lo que recorrió Diego, ¿cuántos kilómetros recorrió Diego?",
   "options": [

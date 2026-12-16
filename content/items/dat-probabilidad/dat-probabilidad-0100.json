@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una pista de atletismo en Zacatecas, la probabilidad de que Sofía mejore su marca en velocidad es $0.7$ y la probabilidad de que mejore su marca en salto de longitud es $0.2$. Si el desempeño en ambas pruebas es independiente, ¿cuál es la probabilidad de que Sofía mejore su marca en velocidad, pero no en salto de longitud?",
   "options": [

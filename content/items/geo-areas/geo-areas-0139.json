@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.45,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
-    "reviewer": "copilot:auto"
+    "reviewer": "copilot:auto + dueño"
   },
   "stem": "Una alfombra circular de radio $13\\text{ m}$ tiene al centro una zona circular de radio $12\\text{ m}$ en otro color; el resto es una franja exterior. ¿Cuál es el área de la franja, en $\\text{m}^2$?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": 1.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-13-q8yq",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "La gráfica de una función cuadrática $f$ tiene su vértice en el punto $(2, 1)$ y pasa por el punto $(5, 19)$. ¿Cuál es el valor de la ordenada al origen de $f$?",
   "options": [

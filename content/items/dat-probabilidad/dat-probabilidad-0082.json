@@ -9,11 +9,11 @@
     }
   ],
   "b": 2.7,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En un club de ajedrez en Xalapa se preparan dos cajas con peones para un sorteo. La primera caja contiene $n$ peones blancos y $3$ peones negros; la segunda contiene $n + 1$ peones blancos y $4$ peones negros. Se extrae al azar un peón de cada caja. Si la probabilidad de que ambos peones sean negros es $\\frac{1}{10}$, ¿cuál es la probabilidad de que ambos peones sean blancos?",
   "options": [

@@ -9,11 +9,11 @@
     }
   ],
   "b": -1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "Un guía turístico en Campeche diseñará un recorrido a pie para visitar exactamente una vez $5$ edificios históricos distintos del centro. ¿En cuántos órdenes diferentes puede programar las visitas?",
   "options": [

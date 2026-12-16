@@ -9,11 +9,11 @@
     }
   ],
   "b": 0.1,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
-    "reviewer": "gemini-4-hydrogen-medium"
+    "reviewer": "gemini-4-hydrogen-medium + dueño"
   },
   "stem": "Una caja tiene $3$ pelotas rojas y $2$ azules. Se sacan dos al azar, una tras otra y sin reemplazo. ¿Cuál es la probabilidad de que las dos sean del mismo color? Escribe la respuesta como fracción o decimal.",
   "answer": "2/5",

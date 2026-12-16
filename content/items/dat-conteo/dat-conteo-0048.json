@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-at5a",
-    "reviewer": "claude-sonnet-5-5-medium"
+    "reviewer": "claude-sonnet-5-5-medium + dueño"
   },
   "stem": "Una encuesta sobre servicios municipales en León consta de $3$ preguntas de respuesta “sí” o “no” y $2$ preguntas en las que se elige entre $3$ calificaciones (bajo, medio o alto). Si se deben responder todas las preguntas, ¿de cuántas maneras distintas puede quedar contestada la encuesta?",
   "options": [

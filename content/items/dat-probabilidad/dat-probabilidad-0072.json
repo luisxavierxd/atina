@@ -9,11 +9,11 @@
     }
   ],
   "b": -0.2,
-  "status": "review",
+  "status": "published",
   "source": {
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-ixbb",
-    "reviewer": "claude-sonnet-5-5-code"
+    "reviewer": "claude-sonnet-5-5-code + dueño"
   },
   "stem": "En una encuesta aplicada a $40$ estudiantes de bachillerato en Mérida, cada estudiante eligió un solo taller artístico entre música, pintura, teatro y danza. Se sabe que $14$ eligieron música y $10$ eligieron pintura. Si al seleccionar un estudiante al azar la probabilidad de que haya elegido teatro es $\\frac{1}{4}$, ¿cuántos estudiantes eligieron danza?",
   "answer": "6",
