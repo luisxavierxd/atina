@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "¿En qué oración la locución «a nivel de» está empleada con su sentido propio (altura)?",
+  "stem": "¿En qué oración la locución “a nivel de” está empleada con su sentido propio (altura)?",
   "options": [
     "A nivel de matemáticas, es excelente alumno.",
     "El problema se analizará a nivel de educación.",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Sustituye indebidamente «en».",
-    "Uso vago por «en el ámbito de».",
-    "Uso vago por «en materia de».",
+    "Sustituye indebidamente “en”.",
+    "Uso vago por “en el ámbito de”.",
+    "Uso vago por “en materia de”.",
     "Indica altura real."
   ],
-  "solution": "«A nivel de» es propio cuando equivale a «a la altura de»; como muletilla de ámbito es censurable.",
+  "solution": "“A nivel de” es propio cuando equivale a “a la altura de”; como muletilla de ámbito es censurable.",
   "hint": "Busca el uso físico, no el figurado."
 }

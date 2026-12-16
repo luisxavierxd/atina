@@ -37,10 +37,10 @@
       "explanations": [
         "Incorrecta: el autor señala que casi nunca incluye lo más valioso.",
         "Incorrecta: no habla de daño a otros lectores.",
-        "Correcta: la compara con una «aritmética» o «contabilidad» que omite el valor de releer.",
+        "Correcta: la compara con una “aritmética” o “contabilidad” que omite el valor de releer.",
         "Incorrecta: no dice que sea reciente ni que vaya a desaparecer."
       ],
-      "solution": "Dice que esa aritmética «casi nunca incluye» una operación que «vale más que cualquier suma».",
+      "solution": "Dice que esa aritmética “casi nunca incluye” una operación que “vale más que cualquier suma”.",
       "hint": "Atiende al lenguaje contable que emplea en el primer párrafo."
     },
     {
@@ -54,19 +54,19 @@
       "b": 0,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 4–6: «Sostengo que volver a un libro conocido no es perder el tiempo, sino la manera más segura de descubrir cuánto hemos cambiado.»",
-        "Líneas 2–4: «Esa aritmética de la lectura tiene algo de contabilidad, y casi nunca incluye una operación que, a mi juicio, vale más que cualquier suma»",
-        "Líneas 7–8: «El argumento más común contra la relectura es práctico: hay demasiados libros y una sola vida.»",
-        "Líneas 36–37: «Por eso, la próxima vez que alguien presuma de cuántos libros ha leído, conviene preguntarle cuántos ha vuelto a leer.»"
+        "Líneas 4–6: “Sostengo que volver a un libro conocido no es perder el tiempo, sino la manera más segura de descubrir cuánto hemos cambiado.”",
+        "Líneas 2–4: “Esa aritmética de la lectura tiene algo de contabilidad, y casi nunca incluye una operación que, a mi juicio, vale más que cualquier suma”",
+        "Líneas 7–8: “El argumento más común contra la relectura es práctico: hay demasiados libros y una sola vida.”",
+        "Líneas 36–37: “Por eso, la próxima vez que alguien presuma de cuántos libros ha leído, conviene preguntarle cuántos ha vuelto a leer.”"
       ],
       "answer": 1,
       "explanations": [
         "Incorrecta: formula la tesis sobre la relectura, pero no valora la costumbre de presumir cantidades.",
-        "Correcta: critica la «aritmética» de la lectura por omitir la relectura.",
+        "Correcta: critica la “aritmética” de la lectura por omitir la relectura.",
         "Incorrecta: expone el argumento contrario a la relectura, no la actitud del autor hacia la cantidad.",
         "Incorrecta: es una recomendación final; no explica por qué la cantidad es una medida limitada."
       ],
-      "solution": "La frase califica la cuenta de libros de «contabilidad» que ignora algo de más valor.",
+      "solution": "La frase califica la cuenta de libros de “contabilidad” que ignora algo de más valor.",
       "hint": "Busca dónde el autor califica la forma de medir las lecturas.",
       "evidenceFor": "q1"
     },
@@ -88,12 +88,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: el autor concluye que sería «como leer otro libro» sin que cambie el texto.",
+        "Correcta: el autor concluye que sería “como leer otro libro” sin que cambie el texto.",
         "Incorrecta: el género o tema no es el punto; es un ejemplo de lector cambiante.",
         "Incorrecta: no se compara la capacidad de comprensión, sino la perspectiva.",
         "Incorrecta: no se habla de la edad ideal para empezar a leer."
       ],
-      "solution": "El ejemplo respalda la premisa de que «lo que significa depende también de quien lo recibe».",
+      "solution": "El ejemplo respalda la premisa de que “lo que significa depende también de quien lo recibe”.",
       "hint": "Ubica la idea que el ejemplo viene a ilustrar."
     },
     {
@@ -131,7 +131,7 @@
         }
       ],
       "b": 0,
-      "stem": "En la oración «Conviene, sin embargo, una salvedad.» (línea 22), «salvedad» significa",
+      "stem": "En la oración “Conviene, sin embargo, una salvedad.” (línea 22), “salvedad” significa",
       "options": [
         "una conclusión que resume todo el texto",
         "una aclaración que limita o matiza lo dicho",
@@ -171,7 +171,7 @@
         "Incorrecta: el texto no formula ninguna recomendación a los clubes.",
         "Incorrecta: el texto sostiene lo contrario."
       ],
-      "solution": "El autor defiende la relectura como medida de cambio personal y admite que sólo funciona con libros «con capas».",
+      "solution": "El autor defiende la relectura como medida de cambio personal y admite que sólo funciona con libros “con capas”.",
       "hint": "Une la tesis del primer párrafo con la salvedad del cuarto."
     }
   ]

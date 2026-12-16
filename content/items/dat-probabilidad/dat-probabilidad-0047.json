@@ -29,7 +29,7 @@
     "Resulta de dividir $0.84$ entre $2$ en lugar de restarlo de $1$.",
     "Corresponde a la probabilidad original de que sí llegue puntual, sin calcular el complemento."
   ],
-  "solution": "Los eventos «llegar puntual» y «no llegar puntual» son complementarios, por lo que sus probabilidades suman $1$:\n$$P(\\text{no puntual}) = 1 - P(\\text{puntual}) = 1 - 0.84 = 0.16$$",
+  "solution": "Los eventos “llegar puntual” y “no llegar puntual” son complementarios, por lo que sus probabilidades suman $1$:\n$$P(\\text{no puntual}) = 1 - P(\\text{puntual}) = 1 - 0.84 = 0.16$$",
   "hint": "Recuerda que la probabilidad de un evento y la de su complemento siempre suman $1$.",
   "check": {
     "answer": "Rational(4,25)",

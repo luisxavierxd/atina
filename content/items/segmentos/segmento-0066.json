@@ -63,7 +63,7 @@
       "answer": 0,
       "explanations": [
         "Relaciona la duración con el horario mediante un relativo y conserva todos los datos.",
-        "«Por lo que» presenta el horario como consecuencia de la duración, relación que no existe.",
+        "“Por lo que” presenta el horario como consecuencia de la duración, relación que no existe.",
         "El complemento de horario queda mal ubicado: parece que la campaña dura de nueve a cinco.",
         "Carece de verbo en la primera parte, por lo que la construcción es incorrecta."
       ],
@@ -80,7 +80,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "¿Cuál reescritura de (4) concreta «sustancias tóxicas» sin alterar el resto del enunciado?",
+      "stem": "¿Cuál reescritura de (4) concreta “sustancias tóxicas” sin alterar el resto del enunciado?",
       "options": [
         "(4): Los aparatos desechados contienen diversos materiales que dañan el ambiente si se tiran en la basura común.",
         "(4): Los aparatos desechados contienen plástico, cables y vidrio, que dañan el ambiente si se tiran en la basura común.",
@@ -92,7 +92,7 @@
         "Generaliza en vez de concretar y pierde el carácter tóxico.",
         "Particulariza con elementos que no son tóxicos y alteran el argumento.",
         "Nombra los metales concretos y mantiene la condición de la última cláusula.",
-        "Elimina la condición «si se tiran en la basura común», con lo cual cambia el sentido."
+        "Elimina la condición “si se tiran en la basura común”, con lo cual cambia el sentido."
       ],
       "solution": "La clave sustituye el término general por ejemplos precisos sin alterar las condiciones del enunciado.",
       "hint": "Revisa que el cambio no modifique la condición de la oración.",
@@ -117,7 +117,7 @@
       "answer": 1,
       "explanations": [
         "Deja solo uno de los materiales.",
-        "«Materiales recuperables» abarca cobre, aluminio y vidrio y conserva la idea de reutilización.",
+        "“Materiales recuperables” abarca cobre, aluminio y vidrio y conserva la idea de reutilización.",
         "Cambia el sentido al hablar de reutilizar como basura, lo que es contradictorio.",
         "Introduce una incertidumbre que el texto no contiene."
       ],

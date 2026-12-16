@@ -35,8 +35,8 @@ eran estudiantes y 15 %, personas jubiladas.
 
 La encargada interpreta estos datos con cautela. Sostiene que la
 noche no le quitó lectores al día, sino que sumó otros que antes no
-tenían forma de venir. «Mucha gente me decía que le encantaría
-pasar, pero que salía de su trabajo a las seis», comentó. Por eso
+tenían forma de venir. “Mucha gente me decía que le encantaría
+pasar, pero que salía de su trabajo a las seis”, comentó. Por eso
 propone mantener el horario ampliado y destinar la nueva franja a
 servicios que antes no cabían: asesoría para trámites, préstamo de
 computadoras y un club de lectura.

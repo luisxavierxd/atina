@@ -62,12 +62,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Resume la lista en «diversas frutas».",
+        "Resume la lista en “diversas frutas”.",
         "Reduce la lista a un ejemplo.",
         "Amplía la lista y agrega ingredientes.",
         "Pierde que se trata de pulques curados con fruta."
       ],
-      "solution": "Generalizar con «diversas frutas» conserva el sentido sin enumerar.",
+      "solution": "Generalizar con “diversas frutas” conserva el sentido sin enumerar.",
       "hint": "Busca la palabra que abarca guayaba, fresa, tuna y mango.",
       "operation": "generalización"
     },

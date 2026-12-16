@@ -43,7 +43,7 @@ puede equivocarse.
 Los lingüistas observan que ninguna lengua se detiene. Muchas formas
 que hoy se consideran correctas fueron en su día errores de
 hablantes que simplificaron o cambiaron algún sonido. Quien corrige
-a otro por decir «haiga» o «dijistes» lo juzga como si existiera un
+a otro por decir “haiga” o “dijistes” lo juzga como si existiera un
 original puro del idioma, cuando en realidad la lengua siempre ha
 sido una corriente en movimiento. Hace siglos, quienes hablaban
 latín en distintas regiones fueron pronunciando de otro modo las

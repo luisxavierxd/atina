@@ -26,7 +26,7 @@
         }
       ],
       "b": 0.8,
-      "stem": "¿Qué enunciado debe eliminarse porque interrumpe la progresión de ideas y deja sin antecedente claro a «Sus efectos»?",
+      "stem": "¿Qué enunciado debe eliminarse porque interrumpe la progresión de ideas y deja sin antecedente claro a “Sus efectos”?",
       "options": [
         "Eliminar el enunciado (7)",
         "Eliminar el enunciado (3)",
@@ -37,11 +37,11 @@
       "explanations": [
         "Aporta un efecto en los seres humanos, pertinente al tema.",
         "Introduce la serie de efectos; es necesario.",
-        "Es una queja local sobre una luminaria que rompe el vínculo entre la definición y «Sus efectos».",
+        "Es una queja local sobre una luminaria que rompe el vínculo entre la definición y “Sus efectos”.",
         "Cierra con el resultado de las medidas mencionadas."
       ],
       "solution": "El enunciado (2) es una anécdota ajena al tema que separa la definición de la serie de efectos; eliminarlo restablece la cohesión.",
-      "hint": "Revisa a qué se refiere «Sus efectos» y qué enunciado interrumpe esa relación.",
+      "hint": "Revisa a qué se refiere “Sus efectos” y qué enunciado interrumpe esa relación.",
       "operation": "elisión"
     },
     {
@@ -63,7 +63,7 @@
       "answer": 1,
       "explanations": [
         "Omite a los insectos y no generaliza: solo reduce la lista.",
-        "Agrupa los casos en «especies animales», incluye la desorientación y mantiene el efecto sobre la polinización.",
+        "Agrupa los casos en “especies animales”, incluye la desorientación y mantiene el efecto sobre la polinización.",
         "Es tan general que pierde el tipo de daño y los efectos descritos.",
         "Agrega a los murciélagos, que el texto no menciona, y sigue enumerando."
       ],
@@ -89,13 +89,13 @@
       ],
       "answer": 0,
       "explanations": [
-        "La aposición «medidas que…» recoge la información de (8) y expresa sus efectos sin ambigüedad.",
-        "«Aunque» introduce una oposición inexistente.",
+        "La aposición “medidas que…” recoge la información de (8) y expresa sus efectos sin ambigüedad.",
+        "“Aunque” introduce una oposición inexistente.",
         "Invierte la relación: presenta los efectos como causa de adoptar las luminarias.",
-        "«Pero» plantea un contraste que no existe."
+        "“Pero” plantea un contraste que no existe."
       ],
       "solution": "La clave convierte (9) en una aposición que sintetiza (8) y atribuye los efectos a las medidas.",
-      "hint": "Identifica a qué se refiere «Estas medidas» y qué relación lógica hay.",
+      "hint": "Identifica a qué se refiere “Estas medidas” y qué relación lógica hay.",
       "operation": "integración"
     },
     {
@@ -122,7 +122,7 @@
         "Funciona como transición: cierra los efectos y anticipa las medidas de (8)."
       ],
       "solution": "La clave opera como puente lógico entre los daños de la luz nocturna y las medidas adoptadas.",
-      "hint": "Busca el enunciado que conecte «efectos» con «medidas».",
+      "hint": "Busca el enunciado que conecte “efectos” con “medidas”.",
       "operation": "adición"
     }
   ]

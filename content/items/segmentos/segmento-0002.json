@@ -62,12 +62,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "El conector «por lo tanto» establece una relación de consecuencia que no existe entre ambas ideas.",
+        "El conector “por lo tanto” establece una relación de consecuencia que no existe entre ambas ideas.",
         "Une dos oraciones con una coma (comas en cadena) y repite información innecesariamente.",
-        "Elimina el sujeto «algunas familias», por lo que «otras» queda sin referente claro y se pierde precisión sobre la bebida.",
+        "Elimina el sujeto “algunas familias”, por lo que “otras” queda sin referente claro y se pierde precisión sobre la bebida.",
         "Une ambas ideas, evita repeticiones con la elipsis del verbo y conserva toda la información."
       ],
-      "solution": "La opción correcta fusiona los dos enunciados con «y», elide el verbo repetido y mantiene el contraste entre «algunas» y «otras».",
+      "solution": "La opción correcta fusiona los dos enunciados con “y”, elide el verbo repetido y mantiene el contraste entre “algunas” y “otras”.",
       "hint": "Revisa que el conector sea coherente y que no se repitan palabras sin necesidad.",
       "operation": "integración"
     },
@@ -94,7 +94,7 @@
         "Sigue siendo vaga: no particulariza.",
         "Introduce un dato sobre precios que no tiene relación con el tema ni respaldo."
       ],
-      "solution": "Particularizar es sustituir lo vago («varios elementos») por ejemplos concretos; la clave lo hace sin repetir lo dicho en (3).",
+      "solution": "Particularizar es sustituir lo vago (“varios elementos”) por ejemplos concretos; la clave lo hace sin repetir lo dicho en (3).",
       "hint": "Fíjate en qué elementos ya se mencionan en otros enunciados.",
       "operation": "particularización"
     },

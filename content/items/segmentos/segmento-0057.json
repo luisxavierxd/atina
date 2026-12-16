@@ -63,11 +63,11 @@
       "answer": 0,
       "explanations": [
         "Une las acciones en una secuencia clara y conserva toda la información.",
-        "El conector «por lo tanto» sugiere una consecuencia que no existe entre las acciones.",
-        "«Sin embargo» introduce un contraste inexistente y omite que no esperan a las crías.",
+        "El conector “por lo tanto” sugiere una consecuencia que no existe entre las acciones.",
+        "“Sin embargo” introduce un contraste inexistente y omite que no esperan a las crías.",
         "Pierde información clave: los huevos y que no esperan a las crías."
       ],
-      "solution": "Las acciones forman una secuencia; la clave las reúne con comas y «y» sin conectores falsos ni pérdida de datos.",
+      "solution": "Las acciones forman una secuencia; la clave las reúne con comas y “y” sin conectores falsos ni pérdida de datos.",
       "hint": "Revisa que el conector respete la relación entre las acciones.",
       "operation": "integración"
     },
@@ -80,7 +80,7 @@
         }
       ],
       "b": -1.2,
-      "stem": "¿Cuál reescritura de (6) sustituye «hoteles y casas» por una expresión más general?",
+      "stem": "¿Cuál reescritura de (6) sustituye “hoteles y casas” por una expresión más general?",
       "options": [
         "(6): Las luces de los hoteles las desorientan, de modo que muchas crías se pierden.",
         "(6): Las luces las desorientan, de modo que muchas crías se pierden.",
@@ -91,10 +91,10 @@
       "explanations": [
         "Reduce los casos a uno solo; particulariza en lugar de generalizar.",
         "Quita toda referencia al origen de las luces; pierde información necesaria.",
-        "«Construcciones cercanas a la playa» abarca hoteles y casas sin perder el sentido.",
+        "“Construcciones cercanas a la playa” abarca hoteles y casas sin perder el sentido.",
         "Alarga la lista de ejemplos en vez de generalizar."
       ],
-      "solution": "Generalizar es usar un término que abarque los casos; «construcciones cercanas a la playa» incluye hoteles y casas.",
+      "solution": "Generalizar es usar un término que abarque los casos; “construcciones cercanas a la playa” incluye hoteles y casas.",
       "hint": "El término general debe incluir los casos originales.",
       "operation": "generalización"
     },
@@ -117,11 +117,11 @@
       "answer": 1,
       "explanations": [
         "Es un periodo incorrecto: la incubación no dura un día.",
-        "Sustituye «unas semanas» por una cifra aproximada pertinente.",
+        "Sustituye “unas semanas” por una cifra aproximada pertinente.",
         "Es aún más vaga que el original.",
         "Contradice (3), pues la hembra no espera a las crías."
       ],
-      "solution": "Particularizar reemplaza «unas semanas» por un plazo aproximado más concreto sin contradecir el resto.",
+      "solution": "Particularizar reemplaza “unas semanas” por un plazo aproximado más concreto sin contradecir el resto.",
       "hint": "Descarta las opciones vagas o que contradicen otro enunciado.",
       "operation": "particularización"
     }

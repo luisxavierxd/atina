@@ -37,10 +37,10 @@
       "explanations": [
         "Incorrecta: el enunciado (1) presenta el contexto general y el tema del párrafo; eliminarlo dejaría el texto sin introducción.",
         "Correcta: el enunciado (4) introduce una anécdota sobre las pipas de gas que no aporta al tema de la energía solar en casa e interrumpe la relación entre (3) y (5).",
-        "Incorrecta: el enunciado (5) presenta los paneles fotovoltaicos y la electricidad que generan; sin él, la referencia «esa electricidad» en (6) quedaría sin antecedente.",
+        "Incorrecta: el enunciado (5) presenta los paneles fotovoltaicos y la electricidad que generan; sin él, la referencia “esa electricidad” en (6) quedaría sin antecedente.",
         "Incorrecta: el enunciado (8) funciona como cierre al sintetizar los beneficios económicos y ambientales del uso doméstico de la energía solar."
       ],
-      "solution": "Eliminar el enunciado (4) suprime una digresión sobre la venta de gas en las colonias y permite que la mención a los calentadores solares en (2) y (3) enlace directamente con la transición «Además de calentar agua» del enunciado (5).",
+      "solution": "Eliminar el enunciado (4) suprime una digresión sobre la venta de gas en las colonias y permite que la mención a los calentadores solares en (2) y (3) enlace directamente con la transición “Además de calentar agua” del enunciado (5).",
       "hint": "Busca el enunciado que comparte solo una palabra superficial con el resto del párrafo, pero trata un asunto ajeno al aprovechamiento de la energía solar en casa.",
       "operation": "elisión"
     },
@@ -62,12 +62,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecta: el conector «aunque» expresa contraste u oposición, lo cual vuelve ilógica la relación entre instalar calentadores y reducir el gasto de gas.",
+        "Incorrecta: el conector “aunque” expresa contraste u oposición, lo cual vuelve ilógica la relación entre instalar calentadores y reducir el gasto de gas.",
         "Incorrecta: omite información esencial sobre los calentadores solares de agua y atribuye erróneamente el ahorro de gas al simple hecho de tener azotea.",
-        "Correcta: elimina la repetición de «calentadores solares», conserva intacta toda la información original y une ambas ideas con naturalidad mediante una oración subordinada.",
+        "Correcta: elimina la repetición de “calentadores solares”, conserva intacta toda la información original y une ambas ideas con naturalidad mediante una oración subordinada.",
         "Incorrecta: altera el sentido original al afirmar que se sustituye por completo el gas durante todo el año, cuando (3) solo indica una reducción notable del gasto mensual."
       ],
-      "solution": "Al subordinar la segunda idea con «que reducen de forma notable el gasto mensual de gas», se evita repetir «calentadores solares» y se mantiene con precisión el significado de ambos enunciados en una sola oración fluida.",
+      "solution": "Al subordinar la segunda idea con “que reducen de forma notable el gasto mensual de gas”, se evita repetir “calentadores solares” y se mantiene con precisión el significado de ambos enunciados en una sola oración fluida.",
       "hint": "Revisa qué opción elimina la frase repetida sin omitir datos importantes, sin usar un conector contrario al sentido ni exagerar lo que dice el texto original.",
       "operation": "integración"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: «diversos electrodomésticos» engloba con exactitud todos los aparatos enumerados y conserva intacta la idea de reducir la dependencia de la red pública.",
-        "Incorrecta: «aparatos de cocina» es demasiado restrictivo, pues deja fuera la lavadora y la plancha mencionadas en el enunciado original.",
-        "Incorrecta: aunque emplea un término general adecuado, cambia el sentido al sustituir «sin depender totalmente» por «dejar de usar por completo».",
-        "Incorrecta: «dispositivos digitales» no corresponde a equipos como la licuadora, la plancha o la lavadora."
+        "Correcta: “diversos electrodomésticos” engloba con exactitud todos los aparatos enumerados y conserva intacta la idea de reducir la dependencia de la red pública.",
+        "Incorrecta: “aparatos de cocina” es demasiado restrictivo, pues deja fuera la lavadora y la plancha mencionadas en el enunciado original.",
+        "Incorrecta: aunque emplea un término general adecuado, cambia el sentido al sustituir “sin depender totalmente” por “dejar de usar por completo”.",
+        "Incorrecta: “dispositivos digitales” no corresponde a equipos como la licuadora, la plancha o la lavadora."
       ],
-      "solution": "Reemplazar la lista de cinco aparatos por «diversos electrodomésticos» vuelve más conciso y claro el enunciado (6), ya que agrupa con precisión todos los ejemplos sin perder ni distorsionar el matiz final sobre la red pública.",
+      "solution": "Reemplazar la lista de cinco aparatos por “diversos electrodomésticos” vuelve más conciso y claro el enunciado (6), ya que agrupa con precisión todos los ejemplos sin perder ni distorsionar el matiz final sobre la red pública.",
       "hint": "Verifica que el término general incluya absolutamente todos los ejemplos de (6) y que el resto de la oración conserve el mismo alcance que el borrador.",
       "operation": "generalización"
     },
@@ -121,8 +121,8 @@
         "Incorrecta: repite información ya expuesta en (5) y (6) en lugar de aclarar las condiciones físicas aludidas en (7).",
         "Correcta: especifica con dos ejemplos pertinentes y concretos —resistencia estructural y ausencia de sombras— a qué condiciones físicas se refiere (7), y prepara de manera natural el cierre de (8)."
       ],
-      "solution": "Agregar ejemplos concretos sobre la resistencia de la losa y la ausencia de sombras resuelve la vaguedad de «ciertas condiciones físicas de la azotea» en (7) y da sustento directo a la mención de una buena planeación en (8).",
-      "hint": "Fíjate en la expresión general «ciertas condiciones físicas de la azotea» en (7) y elige la opción que la ejemplifique de forma pertinente sin repetir ni contradecir el resto del texto.",
+      "solution": "Agregar ejemplos concretos sobre la resistencia de la losa y la ausencia de sombras resuelve la vaguedad de “ciertas condiciones físicas de la azotea” en (7) y da sustento directo a la mención de una buena planeación en (8).",
+      "hint": "Fíjate en la expresión general “ciertas condiciones físicas de la azotea” en (7) y elige la opción que la ejemplifique de forma pertinente sin repetir ni contradecir el resto del texto.",
       "operation": "adición"
     }
   ]

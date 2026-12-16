@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «___ el tráfico estaba terrible, llegamos puntuales a la cita».",
+  "stem": "Elige el conector adecuado: “___ el tráfico estaba terrible, llegamos puntuales a la cita”.",
   "options": [
     "Aunque",
     "Debido a que",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta: «aunque» expresa concesión: el tráfico era un obstáculo pero llegamos a tiempo.",
-    "Incorrecta: «debido a que» expresa causa.",
-    "Incorrecta: «por lo tanto» marca consecuencia, y llegar puntual no es efecto del tráfico.",
-    "Incorrecta: «así que» también marca consecuencia y no concuerda con el sentido."
+    "Correcta: “aunque” expresa concesión: el tráfico era un obstáculo pero llegamos a tiempo.",
+    "Incorrecta: “debido a que” expresa causa.",
+    "Incorrecta: “por lo tanto” marca consecuencia, y llegar puntual no es efecto del tráfico.",
+    "Incorrecta: “así que” también marca consecuencia y no concuerda con el sentido."
   ],
-  "solution": "El tráfico era un obstáculo que no impidió llegar a tiempo, por lo que se usa un nexo concesivo: «aunque».",
+  "solution": "El tráfico era un obstáculo que no impidió llegar a tiempo, por lo que se usa un nexo concesivo: “aunque”.",
   "hint": "Comprueba si el tráfico ayudó o dificultó, y qué ocurrió pese a ello."
 }

@@ -64,10 +64,10 @@
       "explanations": [
         "Reduce la lista a dos lagos: pierde información.",
         "Omite el dato de aguas dulces y saladas, necesario para entender (4).",
-        "Añade «y otros» y contradice «cinco lagos» de (1).",
-        "Resume la lista con «esos cinco lagos», dato ya dado en (1), y conserva el sentido."
+        "Añade “y otros” y contradice “cinco lagos” de (1).",
+        "Resume la lista con “esos cinco lagos”, dato ya dado en (1), y conserva el sentido."
       ],
-      "solution": "Generalizar sin perder datos clave: «esos cinco lagos» sustituye la lista y mantiene el contraste dulce/salado que usa (4).",
+      "solution": "Generalizar sin perder datos clave: “esos cinco lagos” sustituye la lista y mantiene el contraste dulce/salado que usa (4).",
       "hint": "Revisa qué información de (2) se necesita después.",
       "operation": "generalización"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "«Ya que» invierte la lógica y se pierde información.",
+        "“Ya que” invierte la lógica y se pierde información.",
         "Mantiene la información, pero une dos oraciones con una coma.",
         "Encadena las tres acciones de los mexicas sin repetir el sujeto.",
-        "«Aunque» crea una oposición inexistente y omite datos."
+        "“Aunque” crea una oposición inexistente y omite datos."
       ],
-      "solution": "La clave coordina las acciones con comas y «y» y conserva todos los datos.",
+      "solution": "La clave coordina las acciones con comas y “y” y conserva todos los datos.",
       "hint": "Cuida que no queden comas entre cláusulas independientes.",
       "operation": "integración"
     },

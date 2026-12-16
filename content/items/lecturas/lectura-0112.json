@@ -78,7 +78,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "En el último párrafo del Texto B, ¿qué significa «acotada» (línea 46)?",
+      "stem": "En el último párrafo del Texto B, ¿qué significa “acotada” (línea 46)?",
       "options": [
         "muy costosa",
         "ya terminada",
@@ -118,7 +118,7 @@
         "Pide una prueba pequeña, no una ampliación inmediata.",
         "No se propone eso."
       ],
-      "solution": "B dice «no lo negamos» y a la vez pide cautela.",
+      "solution": "B dice “no lo negamos” y a la vez pide cautela.",
       "hint": "Revisa lo que B acepta y lo que pide."
     },
     {
@@ -132,10 +132,10 @@
       "b": 0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 28–29: «Pero ampliar el proyecto a todo el cauce sin revisar los riesgos sería precipitado»",
-        "Líneas 35–36: «Además, los castores derriban árboles, entre ellos los sauces jóvenes que sostienen las orillas»",
-        "Líneas 37–38: «El estudio, por último, abarcó solo tres años y un solo arroyo»",
-        "Líneas 45–47: «Proponemos empezar con una prueba acotada de dos presas, vigilada durante tres años, con un fondo que cubra los daños a los vecinos»"
+        "Líneas 28–29: “Pero ampliar el proyecto a todo el cauce sin revisar los riesgos sería precipitado”",
+        "Líneas 35–36: “Además, los castores derriban árboles, entre ellos los sauces jóvenes que sostienen las orillas”",
+        "Líneas 37–38: “El estudio, por último, abarcó solo tres años y un solo arroyo”",
+        "Líneas 45–47: “Proponemos empezar con una prueba acotada de dos presas, vigilada durante tres años, con un fondo que cubra los daños a los vecinos”"
       ],
       "answer": 3,
       "explanations": [
@@ -171,7 +171,7 @@
         "Ese resultado es de A y apoya su postura.",
         "Esa comparación es de A y no limita su conclusión."
       ],
-      "solution": "El riesgo de rotura e inundación no aparece en A y pone en duda que los beneficios «bastan».",
+      "solution": "El riesgo de rotura e inundación no aparece en A y pone en duda que los beneficios “bastan”.",
       "hint": "Busca el dato de B que muestra un problema real."
     }
   ]

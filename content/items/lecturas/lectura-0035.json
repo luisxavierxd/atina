@@ -41,7 +41,7 @@
         "Correcta: es un retroceso que da sentido a la lata, la llave y las tapas.",
         "Incorrecta: se trata del viaje de la abuela, no de Inés."
       ],
-      "solution": "La escena ocurre «sesenta años antes» y alterna con la conversación del presente para explicar los objetos de la lata.",
+      "solution": "La escena ocurre “sesenta años antes” y alterna con la conversación del presente para explicar los objetos de la lata.",
       "hint": "Fíjate en la frase con la que empieza el cuarto párrafo."
     },
     {
@@ -93,7 +93,7 @@
         "Incorrecta: no se asocia con su pueblo.",
         "Incorrecta: tenían una función práctica, no decorativa."
       ],
-      "solution": "La madre explica que las tapas eran su «contabilidad»: cada una, un día de renta pagada sin deudas.",
+      "solution": "La madre explica que las tapas eran su “contabilidad”: cada una, un día de renta pagada sin deudas.",
       "hint": "Atiende a lo que dice la madre de Inés al responder por las tapas."
     },
     {
@@ -107,10 +107,10 @@
       "b": 0.8,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 4–5: «Dentro había un puñado de tapas de refresco aplanadas, una llave sin cerradura y una fotografía de un camión»",
-        "Líneas 25–26: «Tenía un solo foco, y la familia de al lado pagaba la mitad de la luz»",
-        "Línea 6: «Todo olía a algo entre el óxido y el anís.»",
-        "Líneas 28–29: «Cada tapa era un día que había logrado pagar la renta sin pedir prestado.»"
+        "Líneas 4–5: “Dentro había un puñado de tapas de refresco aplanadas, una llave sin cerradura y una fotografía de un camión”",
+        "Líneas 25–26: “Tenía un solo foco, y la familia de al lado pagaba la mitad de la luz”",
+        "Línea 6: “Todo olía a algo entre el óxido y el anís.”",
+        "Líneas 28–29: “Cada tapa era un día que había logrado pagar la renta sin pedir prestado.”"
       ],
       "answer": 3,
       "explanations": [
@@ -146,7 +146,7 @@
         "Incorrecta: no critica la capital.",
         "Incorrecta: nada sugiere riqueza; el relato muestra penurias."
       ],
-      "solution": "Chole «nunca contó esa historia»; la frase suave le sirve para esquivar el tema.",
+      "solution": "Chole “nunca contó esa historia”; la frase suave le sirve para esquivar el tema.",
       "hint": "Fíjate en lo que hace Chole inmediatamente después de decir la frase."
     },
     {
@@ -172,7 +172,7 @@
         "Incorrecta: Chole nunca los contó y el relato no lo reprocha.",
         "Incorrecta: Inés entiende justamente lo contrario."
       ],
-      "solution": "La conclusión («guardaba pruebas de que había llegado») unifica los objetos y el esfuerzo de la migrante.",
+      "solution": "La conclusión (“guardaba pruebas de que había llegado”) unifica los objetos y el esfuerzo de la migrante.",
       "hint": "Piensa en lo que Inés entiende al final."
     }
   ]

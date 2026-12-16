@@ -81,10 +81,10 @@
       "b": 0.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 10–11: «El señor Galindo le dio la lista de sospechosos con evidente prisa»",
-        "Líneas 8–9: «Estaba abierta, con el seguro doblado hacia fuera»",
-        "Líneas 18–19: «Ella estaba segura de que había visto a Ismael salir a las once y media»",
-        "Líneas 23–25: «Los escalones de metal estaban mojados, cubiertos de hojas pegadas por la lluvia»"
+        "Líneas 10–11: “El señor Galindo le dio la lista de sospechosos con evidente prisa”",
+        "Líneas 8–9: “Estaba abierta, con el seguro doblado hacia fuera”",
+        "Líneas 18–19: “Ella estaba segura de que había visto a Ismael salir a las once y media”",
+        "Líneas 23–25: “Los escalones de metal estaban mojados, cubiertos de hojas pegadas por la lluvia”"
       ],
       "answer": 0,
       "explanations": [
@@ -106,7 +106,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "¿Qué es el «alféizar» (línea 25) mencionado en el cuarto párrafo?",
+      "stem": "¿Qué es el “alféizar” (línea 25) mencionado en el cuarto párrafo?",
       "options": [
         "Una escalera de metal",
         "El borde inferior de una ventana",
@@ -158,7 +158,7 @@
         }
       ],
       "b": 0.9,
-      "stem": "Cuando el inspector dice «Debe de ser un ladrón muy limpio», emplea",
+      "stem": "Cuando el inspector dice “Debe de ser un ladrón muy limpio”, emplea",
       "options": [
         "una ironía para señalar que la versión del administrador no es creíble.",
         "un elogio sincero al ladrón.",

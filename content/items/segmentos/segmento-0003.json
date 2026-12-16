@@ -36,8 +36,8 @@
       "answer": 1,
       "explanations": [
         "Repite y coma en cadena.",
-        "Une causa y consecuencia con «así».",
-        "«Pero» marca oposición falsa.",
+        "Une causa y consecuencia con “así”.",
+        "“Pero” marca oposición falsa.",
         "Invierte el sentido."
       ],
       "solution": "Relación causa-consecuencia con un solo sujeto.",
@@ -121,7 +121,7 @@
         "Reúne servicios físicos y campañas.",
         "Cambia el sentido."
       ],
-      "solution": "«Infraestructura y educación vial» engloba la lista.",
+      "solution": "“Infraestructura y educación vial” engloba la lista.",
       "hint": "Debe abarcar lo físico y lo cultural.",
       "operation": "generalización"
     }

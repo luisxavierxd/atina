@@ -15,8 +15,8 @@ Hay decisiones que uno toma con plena conciencia de sus
 consecuencias, como casarse o comprar un perro, y otras que se toman
 por el simple hecho de que la mayoría se distrajo. Así fue como, un
 martes cualquiera, yo, que presumo de no ser aficionado a los grupos
-de mensajería, fui nombrado administrador del grupo familiar «Los
-Esparza Unidos (oficial)», con cuarenta y siete integrantes y
+de mensajería, fui nombrado administrador del grupo familiar “Los
+Esparza Unidos (oficial)”, con cuarenta y siete integrantes y
 ninguna instrucción de uso.
 
 El cargo viene sin sueldo, pero con una jurisdicción inmensa. Mis
@@ -28,7 +28,7 @@ en que a ella sí le funcionó: dice que reenvió la cadena y a los
 tres días le llegó el recibo de la luz más barato del año. Nadie se
 atrevió a recordarle que había estado de viaje.
 
-La diplomacia es la mitad del oficio. El mensaje de «buenos días» de
+La diplomacia es la mitad del oficio. El mensaje de “buenos días” de
 las 5:40 a.m. no puede prohibirse sin provocar una crisis, porque es
 el único contacto que mi tío Nacho tiene con el género humano antes
 del desayuno. La imagen de un ramo de rosas con brillos, que
@@ -43,13 +43,13 @@ de la Reunión. Propuse un sábado. Veintidós votaron por el sábado,
 quince por el domingo y diez compartieron la fotografía de un gato.
 Cuando pedí que quienes eligieran el domingo explicaran sus razones,
 mi prima Lupita escribió, con la solemnidad de quien declara ante un
-tribunal: «Es que los domingos sí se puede». Nadie supo explicar qué
+tribunal: “Es que los domingos sí se puede”. Nadie supo explicar qué
 se podía, pero el argumento ganó por aclamación.
 
 Hoy, tras seis meses de gestión, puedo ofrecer un balance prudente:
 he perdido la ilusión de controlar el idioma, la fe en la lógica de
 las cadenas y una buena parte del sueño. Conservo, en cambio, una
-certeza. Cuando mi abuela, que sólo domina el «ok», lo manda a las
+certeza. Cuando mi abuela, que sólo domina el “ok”, lo manda a las
 tres de la madrugada, todos los demás sabemos que, entre tanto
 ruido, la familia sigue siendo exactamente eso: un lugar donde, por
 más que se discuta, siempre hay alguien despierto esperando saber

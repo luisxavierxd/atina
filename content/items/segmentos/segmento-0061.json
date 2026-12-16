@@ -63,8 +63,8 @@
       "answer": 0,
       "explanations": [
         "Encadena las acciones con el mismo sujeto y conserva toda la información.",
-        "El conector «por eso» establece una causalidad que el texto no sustenta.",
-        "Omite que ella contó su viaje y usa «pero» sin contraste real.",
+        "El conector “por eso” establece una causalidad que el texto no sustenta.",
+        "Omite que ella contó su viaje y usa “pero” sin contraste real.",
         "Repite innecesariamente el sujeto."
       ],
       "solution": "Las tres acciones comparten sujeto y siguen un orden temporal; la clave las encadena sin repeticiones.",
@@ -91,10 +91,10 @@
       "explanations": [
         "Agrega otro olor más; amplía la enumeración.",
         "Conserva solo uno de los olores; particulariza.",
-        "«El olor característico de los viajes largos» abarca ambos olores y mantiene el sentido.",
+        "“El olor característico de los viajes largos” abarca ambos olores y mantiene el sentido.",
         "Es tan vaga que se pierde la sensación evocada."
       ],
-      "solution": "Generalizar es sustituir los casos por una expresión que los abarque, como «el olor característico de los viajes largos».",
+      "solution": "Generalizar es sustituir los casos por una expresión que los abarque, como “el olor característico de los viajes largos”.",
       "hint": "El término general debe incluir los casos y no vaciar el sentido.",
       "operation": "generalización"
     },

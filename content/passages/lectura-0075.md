@@ -45,8 +45,8 @@ Querida Rosario:
 
 Hoy rompí un cristal azul que había tardado dos días en cortar.
 Sentí que me ardían las orejas. El maestro Felipe, que casi no
-habla, se acercó, recogió los pedazos y me los puso en la mano. «Con
-los que sobran se hacen los ojos de los pájaros», me dijo. Y se fue.
+habla, se acercó, recogió los pedazos y me los puso en la mano. “Con
+los que sobran se hacen los ojos de los pájaros”, me dijo. Y se fue.
 
 Me quedé pensando que llevo semanas queriendo que todo salga entero
 a la primera, y que tal vez por eso me cuesta tanto dormir. En el

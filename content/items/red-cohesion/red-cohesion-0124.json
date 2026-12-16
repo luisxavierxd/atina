@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Son las ocho y ___ no llega el autobús».",
+  "stem": "Elige la opción correcta: “Son las ocho y ___ no llega el autobús”.",
   "options": [
     "aun",
     "aún",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Sin tilde significa «incluso» y no cabe aquí.",
-    "Correcta. «Aún» equivale a «todavía» y lleva tilde.",
-    "«Aúm» no existe.",
-    "«A un» es preposición más artículo."
+    "Sin tilde significa “incluso” y no cabe aquí.",
+    "Correcta. “Aún” equivale a “todavía” y lleva tilde.",
+    "“Aúm” no existe.",
+    "“A un” es preposición más artículo."
   ],
-  "solution": "«Aún» (todavía) lleva tilde; «aun» (incluso) no.",
-  "hint": "¿Podrías sustituirlo por «todavía»?"
+  "solution": "“Aún” (todavía) lleva tilde; “aun” (incluso) no.",
+  "hint": "¿Podrías sustituirlo por “todavía”?"
 }

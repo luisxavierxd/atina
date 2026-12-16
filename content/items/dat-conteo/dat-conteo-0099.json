@@ -30,7 +30,7 @@
     "Este valor corresponde a $2^5 = 32$, pero incluye la opción de no elegir ningún complemento, lo cual incumple la condición de agregar al menos $1$."
   ],
   "solution": "Para cada uno de los $5$ complementos el cliente toma una decisión independiente con $2$ posibilidades: agregarlo o no agregarlo.\n\n1. El número total de selecciones posibles (incluyendo no poner nada) es:\n$$2 \\times 2 \\times 2 \\times 2 \\times 2 = 2^5 = 32$$\n2. Como el cliente debe elegir al menos $1$ complemento, se descarta la única opción en la que no se incluye ninguno:\n$$32 - 1 = 31$$\n\nTambién se puede verificar sumando por cantidad de complementos: $\\binom{5}{1} + \\binom{5}{2} + \\binom{5}{3} + \\binom{5}{4} + \\binom{5}{5} = 5 + 10 + 10 + 5 + 1 = 31$.\n\nExisten **$31$** maneras diferentes de elegir los complementos.",
-  "hint": "Piensa en cada complemento por separado como una decisión de «sí» o «no», y al final revisa si algún caso incumple la condición del enunciado.",
+  "hint": "Piensa en cada complemento por separado como una decisión de “sí” o “no”, y al final revisa si algún caso incumple la condición del enunciado.",
   "check": {
     "answer": "31",
     "options": [

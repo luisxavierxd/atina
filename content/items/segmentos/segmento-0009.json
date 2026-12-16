@@ -64,7 +64,7 @@
       "explanations": [
         "Es demasiado vago.",
         "Recorta la lista.",
-        "«Aparatos eléctricos básicos» engloba focos, ventiladores, computadoras y proyectores.",
+        "“Aparatos eléctricos básicos” engloba focos, ventiladores, computadoras y proyectores.",
         "Exagera la capacidad de un panel."
       ],
       "solution": "El término general abarca los elementos sin exagerar.",
@@ -94,7 +94,7 @@
         "Dato absurdo.",
         "Afirmación sin respaldo."
       ],
-      "solution": "Particularizar es sustituir «muchos beneficios» por beneficios concretos.",
+      "solution": "Particularizar es sustituir “muchos beneficios” por beneficios concretos.",
       "hint": "Elige ejemplos verosímiles y relacionados.",
       "operation": "particularización"
     },
@@ -116,8 +116,8 @@
       ],
       "answer": 0,
       "explanations": [
-        "Condensa ambas características con «ni».",
-        "Repite «además» y usa coma entre cláusulas.",
+        "Condensa ambas características con “ni”.",
+        "Repite “además” y usa coma entre cláusulas.",
         "Puntuación y construcción incorrectas.",
         "Contradice el sentido."
       ],

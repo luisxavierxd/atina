@@ -52,7 +52,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "En el fragmento «la merma era enorme» (línea 12), la palabra «merma» significa:",
+      "stem": "En el fragmento “la merma era enorme” (línea 12), la palabra “merma” significa:",
       "options": [
         "la pérdida de una parte de lo que se tenía.",
         "el aumento del precio de un producto.",
@@ -118,7 +118,7 @@
         "No hay evidencia de que los hospitales dejaran de usarlo.",
         "Eliminaban la dependencia del clima y de las pérdidas en el trayecto."
       ],
-      "solution": "El texto señala que «producían hielo en cualquier lugar y en cualquier estación».",
+      "solution": "El texto señala que “producían hielo en cualquier lugar y en cualquier estación”.",
       "hint": "Piensa en los problemas del hielo natural y en lo que resolvían las máquinas."
     },
     {
@@ -132,10 +132,10 @@
       "b": 0.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 27–28: «producían hielo en cualquier lugar y en cualquier estación, sin necesidad de buscarlo en lagos lejanos ni de perderlo en el camino»",
-        "Líneas 8–9: «Las bodegas se construían con paredes gruesas de madera y se rellenaban los huecos con aserrín»",
-        "Líneas 14–15: «Las carnicerías, las cervecerías y los hospitales pagaban por el hielo»",
-        "Línea 26: «Al principio eran caras y ruidosas»"
+        "Líneas 27–28: “producían hielo en cualquier lugar y en cualquier estación, sin necesidad de buscarlo en lagos lejanos ni de perderlo en el camino”",
+        "Líneas 8–9: “Las bodegas se construían con paredes gruesas de madera y se rellenaban los huecos con aserrín”",
+        "Líneas 14–15: “Las carnicerías, las cervecerías y los hospitales pagaban por el hielo”",
+        "Línea 26: “Al principio eran caras y ruidosas”"
       ],
       "answer": 0,
       "explanations": [
@@ -145,7 +145,7 @@
         "Menciona un inconveniente de las máquinas, no la razón de su éxito."
       ],
       "solution": "El fragmento correcto señala que las máquinas producían hielo sin importar lugar ni estación.",
-      "hint": "Busca la «ventaja decisiva» de las máquinas.",
+      "hint": "Busca la “ventaja decisiva” de las máquinas.",
       "evidenceFor": "q4"
     },
     {
@@ -172,7 +172,7 @@
         "Dice que los clientes ya dependían del frío y que se adoptó con rapidez."
       ],
       "solution": "El texto afirma que preparó las costumbres y la infraestructura que permitieron la rápida adopción.",
-      "hint": "Fíjate en la frase que empieza «El comercio de hielo no solo fue…»."
+      "hint": "Fíjate en la frase que empieza “El comercio de hielo no solo fue…”."
     }
   ]
 }

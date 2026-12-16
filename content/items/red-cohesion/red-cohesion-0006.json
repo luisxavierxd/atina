@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma correcta: «Ayer ___ varios accidentes en la carretera».",
+  "stem": "Elige la forma correcta: “Ayer ___ varios accidentes en la carretera”.",
   "options": [
     "hubo",
     "hubieron",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta: «haber» impersonal es invariable y va en singular: «hubo».",
-    "Incorrecta: «hubieron» pluraliza el impersonal «haber».",
-    "Incorrecta: «habían» pluraliza el verbo y no es el tiempo adecuado para «ayer».",
-    "Incorrecta: «han habido» pluraliza el impersonal y es un pretérito perfecto incompatible con «ayer»."
+    "Correcta: “haber” impersonal es invariable y va en singular: “hubo”.",
+    "Incorrecta: “hubieron” pluraliza el impersonal “haber”.",
+    "Incorrecta: “habían” pluraliza el verbo y no es el tiempo adecuado para “ayer”.",
+    "Incorrecta: “han habido” pluraliza el impersonal y es un pretérito perfecto incompatible con “ayer”."
   ],
-  "solution": "Cuando «haber» significa «existir» es impersonal y se conjuga solo en tercera persona del singular: «hubo».",
-  "hint": "Recuerda que «haber» con sentido de existir no se pluraliza."
+  "solution": "Cuando “haber” significa “existir” es impersonal y se conjuga solo en tercera persona del singular: “hubo”.",
+  "hint": "Recuerda que “haber” con sentido de existir no se pluraliza."
 }

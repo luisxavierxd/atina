@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-tnsn-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q5: nota: El enunciado dice «En el cuarto párrafo», pero la línea 25 pertenece al quinto párrafo (el cuarto abarca las líneas 20-24)."
+    "notes": "llm: q5: nota: El enunciado dice “En el cuarto párrafo”, pero la línea 25 pertenece al quinto párrafo (el cuarto abarca las líneas 20-24)."
   },
   "passageId": "lectura-0069",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": 0,
-      "stem": "Según el texto, ¿por qué la alhóndiga funcionaba como un «freno» a los precios?",
+      "stem": "Según el texto, ¿por qué la alhóndiga funcionaba como un “freno” a los precios?",
       "options": [
         "Porque prohibía a los campesinos vender su maíz a los comerciantes.",
         "Porque quemaba el grano que sobraba para evitar que bajara el precio.",
@@ -107,10 +107,10 @@
       "b": 0.2,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 17–19: «durante la sequía de 1771 el precio del maíz en los pueblos vecinos se triplicó, mientras que en Santa María sólo subió una cuarta parte»",
-        "Líneas 15–16: «Su alhóndiga, terminada en 1752, podía guardar el equivalente a ocho meses de consumo de la ciudad»",
-        "Líneas 26–27: «se conservan quejas por granos mezclados con tierra, por pesas alteradas»",
-        "Líneas 36–37: «Quienes defienden la segunda recuerdan que las autoridades decidían quién compraba, cuánto y cuándo.»"
+        "Líneas 17–19: “durante la sequía de 1771 el precio del maíz en los pueblos vecinos se triplicó, mientras que en Santa María sólo subió una cuarta parte”",
+        "Líneas 15–16: “Su alhóndiga, terminada en 1752, podía guardar el equivalente a ocho meses de consumo de la ciudad”",
+        "Líneas 26–27: “se conservan quejas por granos mezclados con tierra, por pesas alteradas”",
+        "Líneas 36–37: “Quienes defienden la segunda recuerdan que las autoridades decidían quién compraba, cuánto y cuándo.”"
       ],
       "answer": 0,
       "explanations": [
@@ -132,7 +132,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "En el cuarto párrafo, ¿qué significa «honradez» (línea 25)?",
+      "stem": "En el cuarto párrafo, ¿qué significa “honradez” (línea 25)?",
       "options": [
         "Rapidez para tomar decisiones.",
         "Conocimiento de los precios del mercado.",
@@ -172,7 +172,7 @@
         "No hay una narración individual.",
         "No describe la construcción del edificio."
       ],
-      "solution": "El párrafo contrasta dos posturas y termina con «Quizá ambas ideas sean ciertas a la vez».",
+      "solution": "El párrafo contrasta dos posturas y termina con “Quizá ambas ideas sean ciertas a la vez”.",
       "hint": "Observa cómo termina el párrafo."
     }
   ]

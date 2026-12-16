@@ -62,10 +62,10 @@
       ],
       "answer": 1,
       "explanations": [
-        "El conector «por lo tanto» crea una consecuencia inexistente y se pierden datos.",
-        "Une las dos ideas con «y» sin alterar el sentido ni perder información.",
+        "El conector “por lo tanto” crea una consecuencia inexistente y se pierden datos.",
+        "Une las dos ideas con “y” sin alterar el sentido ni perder información.",
         "Une con una coma dos oraciones independientes (coma entre cláusulas).",
-        "«Pero otras especies no» contradice la información original."
+        "“Pero otras especies no” contradice la información original."
       ],
       "solution": "La opción correcta fusiona ambos enunciados con una conjunción adecuada y conserva todos los datos.",
       "hint": "Revisa que el conector respete la relación entre las ideas.",
@@ -89,12 +89,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Agrupa la lista en «insectos» y conserva la cantidad y el tiempo.",
+        "Agrupa la lista en “insectos” y conserva la cantidad y el tiempo.",
         "Sigue enumerando: no generaliza.",
-        "Es demasiado vaga: «cosas» ya no indica qué comen.",
+        "Es demasiado vaga: “cosas” ya no indica qué comen.",
         "Reduce la lista a un solo caso; eso es particularizar, no generalizar."
       ],
-      "solution": "Generalizar es reunir los casos de una lista bajo un término que los abarque; «insectos» lo hace con precisión.",
+      "solution": "Generalizar es reunir los casos de una lista bajo un término que los abarque; “insectos” lo hace con precisión.",
       "hint": "Busca el término que incluya mosquitos, polillas, escarabajos y chinches.",
       "operation": "generalización"
     },

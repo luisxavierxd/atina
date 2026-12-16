@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q1: nota: Comillas angulares duplicadas en el enunciado: ««mis huéspedes»»."
+    "notes": "llm: q1: nota: Comillas angulares duplicadas en el enunciado: “mis huéspedes”."
   },
   "passageId": "lectura-0020",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": -0.6,
-      "stem": "En el primer párrafo, ¿qué sugiere la expresión ««mis huéspedes»» (línea 5) sobre la relación de doña Eulalia con las prendas?",
+      "stem": "En el primer párrafo, ¿qué sugiere la expresión “mis huéspedes” (línea 5) sobre la relación de doña Eulalia con las prendas?",
       "options": [
         "Que las considera visitantes molestos que ocupan su local",
         "Que las trata como seres a quienes cuida y espera",
@@ -37,11 +37,11 @@
       "answer": 1,
       "explanations": [
         "Nada en el texto indica fastidio; ella plancha y cuida las prendas.",
-        "Correcta: llama «huéspedes» a las prendas porque las atiende y las aguarda con cariño, como a personas.",
+        "Correcta: llama “huéspedes” a las prendas porque las atiende y las aguarda con cariño, como a personas.",
         "El texto no habla de alquiler de ropa.",
         "No se menciona ninguna obligación legal; la actitud de ella es afectiva."
       ],
-      "solution": "Doña Eulalia plancha el vestido cada primavera y dice que «aprendió a esperar»: trata la ropa como a huéspedes queridos.",
+      "solution": "Doña Eulalia plancha el vestido cada primavera y dice que “aprendió a esperar”: trata la ropa como a huéspedes queridos.",
       "hint": "Piensa en cómo se suele tratar a un huésped y en lo que ella hace con el vestido de novia."
     },
     {
@@ -64,10 +64,10 @@
       "explanations": [
         "Contradice el texto: la bufanda recuperó con fuerza su color rojo.",
         "No hay indicio de que minimice su trabajo; ella da otra razón.",
-        "Correcta: pide que le traiga mañana lo que se manche porque un negocio sin clientes que regresen es «un cuarto con ganchos».",
+        "Correcta: pide que le traiga mañana lo que se manche porque un negocio sin clientes que regresen es “un cuarto con ganchos”.",
         "La edad del niño no se menciona como motivo; ella da otra razón."
       ],
-      "solution": "Su explicación («Un negocio sin huéspedes es sólo un cuarto con ganchos») muestra que busca que el niño regrese.",
+      "solution": "Su explicación (“Un negocio sin huéspedes es sólo un cuarto con ganchos”) muestra que busca que el niño regrese.",
       "hint": "Fíjate en la razón que ella misma da al rechazar las monedas."
     },
     {
@@ -81,10 +81,10 @@
       "b": 0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 15–16: «Había esperado una máquina, un olor químico, una explicación con cifras»",
-        "Líneas 22–23: «Entonces el vestido habrá aprendido a esperar, que no es poca cosa»",
-        "Líneas 25–26: «Quiso pagar con las monedas que traía en el bolsillo»",
-        "Línea 28: «Un negocio sin huéspedes es sólo un cuarto con ganchos»"
+        "Líneas 15–16: “Había esperado una máquina, un olor químico, una explicación con cifras”",
+        "Líneas 22–23: “Entonces el vestido habrá aprendido a esperar, que no es poca cosa”",
+        "Líneas 25–26: “Quiso pagar con las monedas que traía en el bolsillo”",
+        "Línea 28: “Un negocio sin huéspedes es sólo un cuarto con ganchos”"
       ],
       "answer": 3,
       "explanations": [
@@ -106,21 +106,21 @@
         }
       ],
       "b": 0.4,
-      "stem": "En «sólo estaba cansado de cargar con todo» (línea 13), ¿qué recurso literario predomina?",
+      "stem": "En “sólo estaba cansado de cargar con todo” (línea 13), ¿qué recurso literario predomina?",
       "options": [
         "Hipérbole, porque exagera la cantidad de suciedad",
         "Ironía, porque dice lo contrario de lo que piensa",
-        "Comparación, porque usa «como» para relacionar dos cosas",
+        "Comparación, porque usa “como” para relacionar dos cosas",
         "Personificación, porque atribuye al color un cansancio humano"
       ],
       "answer": 3,
       "explanations": [
         "No exagera de forma desmedida; explica la mugre acumulada.",
         "No hay contradicción entre lo dicho y lo pensado.",
-        "En esa frase no aparece «como» ni otro nexo comparativo.",
+        "En esa frase no aparece “como” ni otro nexo comparativo.",
         "Correcta: se dice que el rojo se cansa, un rasgo propio de personas."
       ],
-      "solution": "El color «cansado de cargar» recibe una cualidad humana: personificación.",
+      "solution": "El color “cansado de cargar” recibe una cualidad humana: personificación.",
       "hint": "Pregúntate si un color puede, de verdad, cansarse."
     },
     {
@@ -132,7 +132,7 @@
         }
       ],
       "b": 1,
-      "stem": "En el último párrafo, ¿qué sugiere que el letrero parezca «la cosa más limpia de todo el barrio»?",
+      "stem": "En el último párrafo, ¿qué sugiere que el letrero parezca “la cosa más limpia de todo el barrio”?",
       "options": [
         "Que doña Eulalia pintó el letrero esa misma tarde",
         "Que el niño ahora ve el valor del lugar y de lo que ahí ocurre",
@@ -142,7 +142,7 @@
       "answer": 1,
       "explanations": [
         "El texto dice que el letrero está descolorido.",
-        "Correcta: la valoración del niño cambió; lo «limpio» es figurado y alude a lo que vivió ahí.",
+        "Correcta: la valoración del niño cambió; lo “limpio” es figurado y alude a lo que vivió ahí.",
         "El barrio no se describe como sucio; y el letrero es descolorido, no nuevo.",
         "El niño se vuelve a mirar el local con admiración; el motivo no es únicamente la bufanda."
       ],

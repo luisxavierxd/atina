@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «Salió de la sala sin que nadie lo ___».",
+  "stem": "Elige la forma verbal correcta: “Salió de la sala sin que nadie lo ___”.",
   "options": [
     "notó",
     "notara",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "El indicativo no se usa tras «sin que».",
-    "Correcta. «Sin que» exige subjuntivo.",
-    "El presente de indicativo no va tras «sin que».",
-    "El condicional no se usa tras «sin que»."
+    "El indicativo no se usa tras “sin que”.",
+    "Correcta. “Sin que” exige subjuntivo.",
+    "El presente de indicativo no va tras “sin que”.",
+    "El condicional no se usa tras “sin que”."
   ],
-  "solution": "La locución «sin que» exige verbo en subjuntivo.",
-  "hint": "¿Qué modo exige «sin que»?"
+  "solution": "La locución “sin que” exige verbo en subjuntivo.",
+  "hint": "¿Qué modo exige “sin que”?"
 }

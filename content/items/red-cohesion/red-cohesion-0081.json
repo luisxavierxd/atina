@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «La asistencia al taller fue alta; ___, pocos participantes entregaron el trabajo final».",
+  "stem": "Elige el conector adecuado: “La asistencia al taller fue alta; ___, pocos participantes entregaron el trabajo final”.",
   "options": [
     "no obstante",
     "por ende",
@@ -29,6 +29,6 @@
     "Introduce una reformulación, no un contraste.",
     "Es consecutivo; no hay relación causa-efecto."
   ],
-  "solution": "Las dos ideas se oponen parcialmente; se necesita un conector adversativo («no obstante»).",
+  "solution": "Las dos ideas se oponen parcialmente; se necesita un conector adversativo (“no obstante”).",
   "hint": "Compara lo que se esperaba con lo que ocurrió."
 }

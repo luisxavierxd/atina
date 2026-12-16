@@ -78,7 +78,7 @@
         }
       ],
       "b": -0.9,
-      "stem": "En el tercer párrafo, ¿qué significa «inversión» (línea 22)?",
+      "stem": "En el tercer párrafo, ¿qué significa “inversión” (línea 22)?",
       "options": [
         "dinero que se gasta en algo con la expectativa de recuperarlo o ganar con ello",
         "dinero que se pierde sin posibilidad de recuperarlo",
@@ -87,7 +87,7 @@
       ],
       "answer": 0,
       "explanations": [
-        "El texto dice que los $19 000 «se recuperó» en poco más de un año.",
+        "El texto dice que los $19 000 “se recuperó” en poco más de un año.",
         "El texto dice que se recupera.",
         "No se habla de préstamos.",
         "No se trata de mover las lámparas."
@@ -132,10 +132,10 @@
       "b": 0,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 4–5: «Los estudiantes reunieron los datos de cada una y los resumieron en una tabla.»",
-        "Líneas 20–22: «Una lámpara LED cuesta casi el doble que una fluorescente, de modo que reemplazar las 200 piezas requería una inversión de $19 000.»",
-        "Líneas 27–28: «El ahorro de energía no depende de lo que cueste el kilowatt-hora, sino de cuánta potencia se deja de usar»",
-        "Líneas 30–32: «Los alumnos, además, propusieron un siguiente paso: apagar las luces de las aulas vacías durante el recreo»"
+        "Líneas 4–5: “Los estudiantes reunieron los datos de cada una y los resumieron en una tabla.”",
+        "Líneas 20–22: “Una lámpara LED cuesta casi el doble que una fluorescente, de modo que reemplazar las 200 piezas requería una inversión de $19 000.”",
+        "Líneas 27–28: “El ahorro de energía no depende de lo que cueste el kilowatt-hora, sino de cuánta potencia se deja de usar”",
+        "Líneas 30–32: “Los alumnos, además, propusieron un siguiente paso: apagar las luces de las aulas vacías durante el recreo”"
       ],
       "answer": 2,
       "explanations": [

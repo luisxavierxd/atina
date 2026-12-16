@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «No me gusta el café; ___, lo tomo cuando necesito desvelarme».",
+  "stem": "Elige el conector adecuado: “No me gusta el café; ___, lo tomo cuando necesito desvelarme”.",
   "options": [
     "por eso",
     "además",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: «por eso» presentaría el disgusto como causa de tomarlo.",
-    "Incorrecta: «además» suma, no contrasta.",
-    "Incorrecta: «es decir» reformula, y aquí no hay reformulación.",
-    "Correcta: «sin embargo» expresa el contraste entre el disgusto y el consumo."
+    "Incorrecta: “por eso” presentaría el disgusto como causa de tomarlo.",
+    "Incorrecta: “además” suma, no contrasta.",
+    "Incorrecta: “es decir” reformula, y aquí no hay reformulación.",
+    "Correcta: “sin embargo” expresa el contraste entre el disgusto y el consumo."
   ],
-  "solution": "Hay una oposición entre no gustar y tomar el café, por lo que se usa «sin embargo».",
+  "solution": "Hay una oposición entre no gustar y tomar el café, por lo que se usa “sin embargo”.",
   "hint": "Piensa si las dos ideas se oponen."
 }

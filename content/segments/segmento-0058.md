@@ -1,11 +1,11 @@
 ---
 id: segmento-0058
-title: Reseña de «La ciudad de los relojes»
+title: Reseña de “La ciudad de los relojes”
 source:
   model: claude-sonnet-5-5
   batch: 2026-12-12-tnsn-cc
 ---
-(1) «La ciudad de los relojes» es una novela juvenil de aventuras que transcurre en un puerto donde el tiempo se detiene cada medianoche.
+(1) “La ciudad de los relojes” es una novela juvenil de aventuras que transcurre en un puerto donde el tiempo se detiene cada medianoche.
 (2) La protagonista, Inés, es una aprendiz de relojera que descubre un mecanismo capaz de reanudar las horas.
 (3) La historia avanza con un ritmo ágil que mantiene al lector atento.
 (4) Los capítulos son breves y terminan con preguntas que invitan a seguir leyendo.

@@ -36,7 +36,7 @@ formatos antiguos a otros abiertos, cuyas reglas están publicadas, y
 mantienen varias copias en lugares distintos.
 
 La regla más repetida entre quienes trabajan en el tema se conoce
-como «3-2-1»: tres copias de cada archivo, en dos tipos de soporte
+como “3-2-1”: tres copias de cada archivo, en dos tipos de soporte
 distintos, y una de ellas fuera del lugar donde se guardan las
 demás. Parece excesivo, hasta el día en que una inundación se lleva
 el cuarto donde estaban todos los discos.

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «La maestra y el director ___ muy amables».",
+  "stem": "Elige la forma verbal correcta: “La maestra y el director ___ muy amables”.",
   "options": [
     "es",
     "son",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Incorrecta: «es» es singular.",
-    "Correcta: dos sujetos coordinados con «y» exigen verbo plural: «son».",
-    "Incorrecta: «soy» es primera persona.",
-    "Incorrecta: «eres» es segunda persona."
+    "Incorrecta: “es” es singular.",
+    "Correcta: dos sujetos coordinados con “y” exigen verbo plural: “son”.",
+    "Incorrecta: “soy” es primera persona.",
+    "Incorrecta: “eres” es segunda persona."
   ],
-  "solution": "Dos sujetos unidos por «y» exigen verbo en tercera persona del plural.",
+  "solution": "Dos sujetos unidos por “y” exigen verbo en tercera persona del plural.",
   "hint": "Cuenta cuántas personas forman el sujeto."
 }

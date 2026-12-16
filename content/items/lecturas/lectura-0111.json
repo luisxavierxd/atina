@@ -53,7 +53,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "En el tercer párrafo, ¿qué significa «porosa» (línea 13)?",
+      "stem": "En el tercer párrafo, ¿qué significa “porosa” (línea 13)?",
       "options": [
         "dura e impenetrable",
         "con pequeños huecos que no sellan la superficie",
@@ -107,10 +107,10 @@
       "b": 0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 6–8: «el hierro se combina con el oxígeno del aire y, de forma indispensable, con agua»",
-        "Líneas 13–15: «cada capa que se cae deja al descubierto hierro nuevo, que vuelve a oxidarse, hasta que la pieza se debilita por completo»",
-        "Líneas 23–25: «si la capa se raya, el zinc se oxida primero, pues reacciona con más facilidad que el hierro, y protege a este mientras dure»",
-        "Líneas 30–32: «Al abrir el empaque y dejar entrar el aire, el hierro empieza a oxidarse rápidamente y la reacción libera calor»"
+        "Líneas 6–8: “el hierro se combina con el oxígeno del aire y, de forma indispensable, con agua”",
+        "Líneas 13–15: “cada capa que se cae deja al descubierto hierro nuevo, que vuelve a oxidarse, hasta que la pieza se debilita por completo”",
+        "Líneas 23–25: “si la capa se raya, el zinc se oxida primero, pues reacciona con más facilidad que el hierro, y protege a este mientras dure”",
+        "Líneas 30–32: “Al abrir el empaque y dejar entrar el aire, el hierro empieza a oxidarse rápidamente y la reacción libera calor”"
       ],
       "answer": 1,
       "explanations": [
@@ -146,8 +146,8 @@
         "La definición aparece al inicio.",
         "El texto no advierte contra su uso."
       ],
-      "solution": "El párrafo comienza con «Lo curioso es que...» y presenta una aplicación útil.",
-      "hint": "Fíjate en la palabra «curioso» con que arranca el párrafo."
+      "solution": "El párrafo comienza con “Lo curioso es que...” y presenta una aplicación útil.",
+      "hint": "Fíjate en la palabra “curioso” con que arranca el párrafo."
     }
   ]
 }

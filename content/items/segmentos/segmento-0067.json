@@ -40,7 +40,7 @@
         "Expone un beneficio del enfoque que no aparece en otro lugar.",
         "Presenta la propuesta central en contraste con (1)."
       ],
-      "solution": "El enunciado (7) reformula «hábitos de consumo» ya mencionado en (6).",
+      "solution": "El enunciado (7) reformula “hábitos de consumo” ya mencionado en (6).",
       "hint": "Busca una idea que aparezca dos veces.",
       "operation": "elisión"
     },
@@ -64,7 +64,7 @@
       "explanations": [
         "Conserva solo un servicio.",
         "Pierde la idea de servicio y de prolongar la vida útil.",
-        "«Servicios que prolonguen la vida de sus productos» agrupa mantenimiento, renta y recolección.",
+        "“Servicios que prolonguen la vida de sus productos” agrupa mantenimiento, renta y recolección.",
         "Invierte el sentido: acortar la vida contradice la economía circular."
       ],
       "solution": "La clave sustituye los tres servicios por una categoría que respeta la lógica del modelo.",
@@ -89,12 +89,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "«Aunque» introduce una oposición donde existe una relación de medio a fin.",
+        "“Aunque” introduce una oposición donde existe una relación de medio a fin.",
         "Une con coma dos oraciones independientes y omite información.",
-        "Desplaza «en cambio» y pierde el contraste con (1).",
-        "«Para lo cual» expresa el medio para lograr el fin y conserva todos los datos."
+        "Desplaza “en cambio” y pierde el contraste con (1).",
+        "“Para lo cual” expresa el medio para lograr el fin y conserva todos los datos."
       ],
-      "solution": "La clave relaciona el objetivo con el medio mediante «para lo cual» y mantiene el contraste.",
+      "solution": "La clave relaciona el objetivo con el medio mediante “para lo cual” y mantiene el contraste.",
       "hint": "Identifica la relación objetivo-medio entre los enunciados.",
       "operation": "integración"
     },
@@ -107,7 +107,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "¿Cuál reescritura de (5) concreta «impacto ambiental»?",
+      "stem": "¿Cuál reescritura de (5) concreta “impacto ambiental”?",
       "options": [
         "(5): Este enfoque reduce algunos efectos negativos en distintos aspectos.",
         "(5): Este enfoque reduce la extracción de materias primas y la cantidad de residuos que llegan a los rellenos sanitarios.",

@@ -26,9 +26,9 @@
   "explanations": [
     "Correcta: sigue el orden cronológico y cohesivo: primero se presenta el problema y se desmonta la rueda (3), después se busca el orificio en agua (1), una vez seca se parcha (4) y por último se reinstala (2).",
     "Incorrecta: coloca el secado y el parche (4) antes de sumergir la cámara en agua para localizar el orificio (1).",
-    "Incorrecta: inicia con «Después» y habla de «la cámara» sin haber presentado antes a Mateo ni la llanta ponchada (3).",
-    "Incorrecta: coloca el cierre («Por último», 2) antes de pegar el parche en la cámara (4)."
+    "Incorrecta: inicia con “Después” y habla de “la cámara” sin haber presentado antes a Mateo ni la llanta ponchada (3).",
+    "Incorrecta: coloca el cierre (“Por último”, 2) antes de pegar el parche en la cámara (4)."
   ],
-  "solution": "El orden lógico se reconstruye mediante los marcadores temporales («Al notar», «Después», «Una vez seca», «Por último») y la secuencia causal de las acciones: 3, 1, 4, 2.",
-  "hint": "Busca qué enunciado presenta el problema inicial y observa a qué acción previa se refiere la expresión «Una vez seca»."
+  "solution": "El orden lógico se reconstruye mediante los marcadores temporales (“Al notar”, “Después”, “Una vez seca”, “Por último”) y la secuencia causal de las acciones: 3, 1, 4, 2.",
+  "hint": "Busca qué enunciado presenta el problema inicial y observa a qué acción previa se refiere la expresión “Una vez seca”."
 }

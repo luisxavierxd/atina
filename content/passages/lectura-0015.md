@@ -32,13 +32,13 @@ se negaba a salir con las manos vacías. Su nieta Sofía lo encontró
 atando paquetes de documentos con cordeles de cáñamo, mientras
 la humedad ya trepaba en silencio por los viejos muros de adobe.
 
-«Abuelo, debemos irnos antes de que el camino se cierre», le rogó
+“Abuelo, debemos irnos antes de que el camino se cierre”, le rogó
 Sofía al tomar una caja de madera. Don Mateo alzó la vista y le
 mostró un mapa dibujado cien años atrás por los primeros colonos
 del valle. En sus márgenes se señalaban las antiguas acequias y
 las tierras que el río siempre inundaba en las grandes tormentas.
-«Si estas hojas se pierden», dijo con voz serena, «nadie recordará
-dónde conviene sembrar ni qué suelos deben dejarse libres para el agua».
+“Si estas hojas se pierden”, dijo con voz serena, “nadie recordará
+dónde conviene sembrar ni qué suelos deben dejarse libres para el agua”.
 
 Al escuchar esas palabras, Sofía entendió que aquellos papeles no
 hablaban solo de un pasado lejano, sino del porvenir de todas las

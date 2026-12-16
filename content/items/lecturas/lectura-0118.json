@@ -52,7 +52,7 @@
         }
       ],
       "b": -1.2,
-      "stem": "En el segundo párrafo, ¿qué significa «sensato» (línea 10)?",
+      "stem": "En el segundo párrafo, ¿qué significa “sensato” (línea 10)?",
       "options": [
         "razonable y prudente",
         "veloz y resistente",
@@ -66,7 +66,7 @@
         "No se trata de afición, sino de buen juicio.",
         "Nada se dice del ruido."
       ],
-      "solution": "Un ciclista «sensato» no elegiría un trayecto con riesgos y desvíos.",
+      "solution": "Un ciclista “sensato” no elegiría un trayecto con riesgos y desvíos.",
       "hint": "Piensa en qué clase de persona rechazaría ese trayecto."
     },
     {
@@ -78,7 +78,7 @@
         }
       ],
       "b": -0.9,
-      "stem": "¿Para qué menciona el autor el puente que cruza «sólo la mitad de un río»?",
+      "stem": "¿Para qué menciona el autor el puente que cruza “sólo la mitad de un río”?",
       "options": [
         "Para proponer que se construyan más puentes en la ciudad.",
         "Para explicar cómo se miden los ríos que cruzan una avenida.",
@@ -92,7 +92,7 @@
         "La comparación hace evidente que una vía sólo es útil si permite llegar a un destino.",
         "No se compara la utilidad de ambos."
       ],
-      "solution": "La imagen del puente ilustra la idea del tercer párrafo: «sirve cuando lleva a alguna parte».",
+      "solution": "La imagen del puente ilustra la idea del tercer párrafo: “sirve cuando lleva a alguna parte”.",
       "hint": "Relaciona el puente con la frase que lo precede."
     },
     {
@@ -119,7 +119,7 @@
         "El texto aclara que el gusto no cambió: los usuarios pudieron llegar seguros y sin desvíos."
       ],
       "solution": "La causa del aumento de uso fue la conexión de las rutas.",
-      "hint": "Fíjate en la oración que empieza con «No porque…»."
+      "hint": "Fíjate en la oración que empieza con “No porque…”."
     },
     {
       "qid": "q5",
@@ -132,10 +132,10 @@
       "b": -0.2,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 26–27: «No porque a los vecinos les hubiera cambiado el gusto, sino porque por primera vez podían llegar seguros y sin desvíos.»",
-        "Líneas 2–3: «Es un argumento cómodo, pero revisa mal la evidencia.»",
-        "Líneas 31–33: «Esa mala fama perjudica a las siguientes obras: cada ciclovía abandonada se convierte en un argumento para no construir otra.»",
-        "Líneas 8–9: «Quien pedalea por ella tiene que decidir, en cada extremo, entre bajarse a cargar la bicicleta o mezclarse con los autobuses.»"
+        "Líneas 26–27: “No porque a los vecinos les hubiera cambiado el gusto, sino porque por primera vez podían llegar seguros y sin desvíos.”",
+        "Líneas 2–3: “Es un argumento cómodo, pero revisa mal la evidencia.”",
+        "Líneas 31–33: “Esa mala fama perjudica a las siguientes obras: cada ciclovía abandonada se convierte en un argumento para no construir otra.”",
+        "Líneas 8–9: “Quien pedalea por ella tiene que decidir, en cada extremo, entre bajarse a cargar la bicicleta o mezclarse con los autobuses.”"
       ],
       "answer": 0,
       "explanations": [

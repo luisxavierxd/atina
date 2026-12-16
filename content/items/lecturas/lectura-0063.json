@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-tnsn-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q3: nota: Formato de cita defectuoso: anida comillas latinas («») e inserta «(línea 18)» dentro de la frase citada."
+    "notes": "llm: q3: nota: Formato de cita defectuoso: anida comillas latinas (“”) e inserta “(línea 18)” dentro de la frase citada."
   },
   "passageId": "lectura-0063",
   "questions": [
@@ -67,7 +67,7 @@
         "Correcto: la respuesta fuera de lugar provoca la primera risa de Mariana en semanas.",
         "El texto no sugiere que Chispa esté descompuesto, sino que tiene una manía simpática."
       ],
-      "solution": "Mariana dice «Eso no tiene nada que ver» y suelta una risa; el humor surge del desajuste entre pregunta y respuesta.",
+      "solution": "Mariana dice “Eso no tiene nada que ver” y suelta una risa; el humor surge del desajuste entre pregunta y respuesta.",
       "hint": "Fíjate en la reacción de Mariana ante la primera respuesta de Chispa."
     },
     {
@@ -79,7 +79,7 @@
         }
       ],
       "b": -1.2,
-      "stem": "En la frase «¿por qué se «marchitó» (línea 18) mi albahaca?», ¿qué significa la palabra marchitó?",
+      "stem": "En la frase “¿por qué se ‘marchitó’ (línea 18) mi albahaca?”, ¿qué significa la palabra marchitó?",
       "options": [
         "Perdió frescura y firmeza.",
         "Creció más de lo esperado.",
@@ -93,7 +93,7 @@
         "Nada indica que haya sido movida de lugar.",
         "No se menciona ninguna plaga."
       ],
-      "solution": "El contexto habla de «una hojita caída», señal de que la planta perdió vigor.",
+      "solution": "El contexto habla de “una hojita caída”, señal de que la planta perdió vigor.",
       "hint": "Observa lo que Mariana sostiene en la mano."
     },
     {
@@ -105,7 +105,7 @@
         }
       ],
       "b": -0.8,
-      "stem": "¿Qué representa en el cuento el hecho de que la albahaca «levantó las hojas como quien despierta de una siesta larga»?",
+      "stem": "¿Qué representa en el cuento el hecho de que la albahaca “levantó las hojas como quien despierta de una siesta larga”?",
       "options": [
         "El paso de la noche al día en la plataforma.",
         "El cansancio del abuelo después de trabajar.",
@@ -145,7 +145,7 @@
         "Si lo hubiera olvidado, no le pondría su nombre a una planta.",
         "Planta una hilera nueva y le da nombres: está comprometida, no aburrida."
       ],
-      "solution": "Al llamar Canelo a la planta y notar que la brisa «le movía la cola», mezcla el recuerdo con un consuelo nuevo.",
+      "solution": "Al llamar Canelo a la planta y notar que la brisa “le movía la cola”, mezcla el recuerdo con un consuelo nuevo.",
       "hint": "Piensa por qué escoge precisamente ese nombre."
     },
     {
@@ -159,10 +159,10 @@
       "b": -0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 38–39: «No era lo mismo, claro, pero cuando la brisa movía las hojas, casi parecía que alguien le movía la cola.»",
-        "Líneas 3–4: «Extrañaba el patio de tierra de su antigua casa, el olor de la lluvia en el polvo»",
-        "Líneas 26–27: «Lo arregló sola. Al día siguiente, la albahaca levantó las hojas»",
-        "Líneas 31–32: «El abuelo, desde lejos, fingió no haber escuchado nada, pero sonreía bajo el sombrero.»"
+        "Líneas 38–39: “No era lo mismo, claro, pero cuando la brisa movía las hojas, casi parecía que alguien le movía la cola.”",
+        "Líneas 3–4: “Extrañaba el patio de tierra de su antigua casa, el olor de la lluvia en el polvo”",
+        "Líneas 26–27: “Lo arregló sola. Al día siguiente, la albahaca levantó las hojas”",
+        "Líneas 31–32: “El abuelo, desde lejos, fingió no haber escuchado nada, pero sonreía bajo el sombrero.”"
       ],
       "answer": 0,
       "explanations": [
@@ -171,7 +171,7 @@
         "Muestra el logro de Mariana, no su aceptación del nuevo hogar.",
         "Se refiere a la actitud del abuelo, no al ánimo de Mariana."
       ],
-      "solution": "La frase final combina la conciencia de la pérdida («no era lo mismo») con el consuelo («casi parecía»).",
+      "solution": "La frase final combina la conciencia de la pérdida (“no era lo mismo”) con el consuelo (“casi parecía”).",
       "hint": "Busca la oración donde Mariana compara la planta con su perro.",
       "evidenceFor": "q5"
     }

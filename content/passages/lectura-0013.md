@@ -28,7 +28,7 @@ certeza se resquebrajara. Al cruzar la vía del ferrocarril comenzaba
 El Arenal, una colonia levantada durante la última década por
 familias que abandonaron parcelas agotadas de la sierra. En el plano
 del catastro municipal, aquel territorio todavía figuraba como una
-mancha pálida rotulada «terreno baldío». Sin embargo, Mateo encontró
+mancha pálida rotulada “terreno baldío”. Sin embargo, Mateo encontró
 callejones de tierra barridos a escoba, una panadería cooperativa y
 un grupo de vecinos reunidos en tequio para reparar una tubería
 comunitaria. El barrio latía con reglas propias, visibles en cada

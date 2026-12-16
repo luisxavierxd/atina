@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «La caja de lápices que compré ayer ___ en la mochila».",
+  "stem": "Elige la forma verbal correcta: “La caja de lápices que compré ayer ___ en la mochila”.",
   "options": [
     "están",
     "estás",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: «están» concuerda con «lápices», que no es el núcleo.",
-    "Incorrecta: «estás» es segunda persona.",
-    "Incorrecta: «estamos» es primera persona del plural.",
-    "Correcta: el núcleo es «caja», singular."
+    "Incorrecta: “están” concuerda con “lápices”, que no es el núcleo.",
+    "Incorrecta: “estás” es segunda persona.",
+    "Incorrecta: “estamos” es primera persona del plural.",
+    "Correcta: el núcleo es “caja”, singular."
   ],
-  "solution": "El verbo concuerda con el núcleo del sujeto, «la caja».",
+  "solution": "El verbo concuerda con el núcleo del sujeto, “la caja”.",
   "hint": "No concuerdes con el sustantivo más cercano al verbo."
 }

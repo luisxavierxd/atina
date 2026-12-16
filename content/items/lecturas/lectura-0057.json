@@ -26,7 +26,7 @@
         }
       ],
       "b": -0.8,
-      "stem": "En el primer párrafo, ¿qué significa la palabra «fiel» (línea 4)?",
+      "stem": "En el primer párrafo, ¿qué significa la palabra “fiel” (línea 4)?",
       "options": [
         "Leal",
         "Devota",
@@ -35,12 +35,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecta. Aunque «fiel» suele significar leal en el trato entre personas, aquí califica la manera de reproducir un rostro.",
+        "Incorrecta. Aunque “fiel” suele significar leal en el trato entre personas, aquí califica la manera de reproducir un rostro.",
         "Incorrecta. El contexto no alude a creencias ni a devoción religiosa, sino a la copia técnica de las proporciones.",
-        "Correcta. El texto explica enseguida que Sebastián buscaba «ambos lados exactos como en un espejo», por lo que «fiel» equivale a exacta o apegada al modelo.",
-        "Incorrecta. «Duradera» se refiere a la resistencia en el tiempo, idea que no aparece en esa oración."
+        "Correcta. El texto explica enseguida que Sebastián buscaba “ambos lados exactos como en un espejo”, por lo que “fiel” equivale a exacta o apegada al modelo.",
+        "Incorrecta. “Duradera” se refiere a la resistencia en el tiempo, idea que no aparece en esa oración."
       ],
-      "solution": "En el primer párrafo, el narrador aclara que Sebastián creía que tallar consistía en reproducir un rostro «con ambos lados exactos como en un espejo»; por ello, «fiel» significa exacta.",
+      "solution": "En el primer párrafo, el narrador aclara que Sebastián creía que tallar consistía en reproducir un rostro “con ambos lados exactos como en un espejo”; por ello, “fiel” significa exacta.",
       "hint": "Relee la segunda oración del primer párrafo y fíjate en la explicación que aparece después de la coma."
     },
     {
@@ -52,7 +52,7 @@
         }
       ],
       "b": -0.5,
-      "stem": "En el tercer párrafo, ¿con qué propósito compara don Isidro un rostro simétrico con «una figura de cera tras una vitrina» (línea 20)?",
+      "stem": "En el tercer párrafo, ¿con qué propósito compara don Isidro un rostro simétrico con “una figura de cera tras una vitrina” (línea 20)?",
       "options": [
         "Para advertir que la madera de cedro es más difícil de conservar que otros materiales.",
         "Para ilustrar que la simetría rigurosa resta vida y expresividad a una máscara.",
@@ -62,11 +62,11 @@
       "answer": 1,
       "explanations": [
         "Incorrecta. La comparación no trata sobre la conservación ni sobre la durabilidad de la madera frente a la cera.",
-        "Correcta. Don Isidro asocia la simetría absoluta con algo «dormido» e inmóvil tras una vitrina, en contraste con los pequeños desniveles que dan vida a los rostros reales.",
+        "Correcta. Don Isidro asocia la simetría absoluta con algo “dormido” e inmóvil tras una vitrina, en contraste con los pequeños desniveles que dan vida a los rostros reales.",
         "Incorrecta. Las piezas del taller están hechas para usarse en las fiestas de otoño; la mención de la vitrina tiene un sentido crítico, no una recomendación.",
         "Incorrecta. Aunque al final del párrafo habla de la encarnación, la comparación con la figura de cera se refiere a la simetría, no al momento de pintar."
       ],
-      "solution": "Al decir que un rostro por completo simétrico «parece dormido, igual que una figura de cera tras una vitrina», don Isidro muestra que la regularidad rígida produce una apariencia sin vida, a diferencia de las pequeñas asimetrías humanas.",
+      "solution": "Al decir que un rostro por completo simétrico “parece dormido, igual que una figura de cera tras una vitrina”, don Isidro muestra que la regularidad rígida produce una apariencia sin vida, a diferencia de las pequeñas asimetrías humanas.",
       "hint": "Lee la primera y la segunda oración del tercer párrafo para ver con qué contrasta don Isidro esa imagen."
     },
     {
@@ -88,7 +88,7 @@
       "answer": 0,
       "explanations": [
         "Correcta. Al pedir volver para lijar piezas y ver el taller bajo otra luz, Sebastián muestra que quiere aprender desde el trabajo manual y la observación directa.",
-        "Incorrecta. El texto indica expresamente que cerró su cuaderno «sin rastro de desaliento», lo que contradice la idea de frustración.",
+        "Incorrecta. El texto indica expresamente que cerró su cuaderno “sin rastro de desaliento”, lo que contradice la idea de frustración.",
         "Incorrecta. Aunque su visión se amplía, en ningún momento descalifica ni rechaza todo lo aprendido en su escuela.",
         "Incorrecta. Sebastián pide regresar para lijar las piezas nuevas y observar la luz, no para encargarse de la pintura."
       ],
@@ -106,10 +106,10 @@
       "b": -0.1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 1–2: «Sebastián llegó al taller de don Isidro un sábado por la tarde con su cuaderno de dibujo bajo el brazo.»",
-        "Líneas 11–12: «Sebastián observó con extrañeza que el maestro no tenía cerca ninguna regla ni un compás»",
-        "Líneas 28–29: «Sebastián tomó de la mesa una pieza sin pintar y la acercó a la claridad de la ventana»",
-        "Líneas 38–40: «Le preguntó a don Isidro si podía regresar al mediodía siguiente para lijar las piezas nuevas y observar el taller bajo otra luz.»"
+        "Líneas 1–2: “Sebastián llegó al taller de don Isidro un sábado por la tarde con su cuaderno de dibujo bajo el brazo.”",
+        "Líneas 11–12: “Sebastián observó con extrañeza que el maestro no tenía cerca ninguna regla ni un compás”",
+        "Líneas 28–29: “Sebastián tomó de la mesa una pieza sin pintar y la acercó a la claridad de la ventana”",
+        "Líneas 38–40: “Le preguntó a don Isidro si podía regresar al mediodía siguiente para lijar las piezas nuevas y observar el taller bajo otra luz.”"
       ],
       "answer": 3,
       "explanations": [

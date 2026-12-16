@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Elige la opción que completa correctamente el enunciado conforme a las reglas de concordancia: «Durante la ceremonia de clausura, se ___ a los ganadores del certamen y se ___ entregaron sus diplomas».",
+  "stem": "Elige la opción que completa correctamente el enunciado conforme a las reglas de concordancia: “Durante la ceremonia de clausura, se ___ a los ganadores del certamen y se ___ entregaron sus diplomas”.",
   "options": [
     "felicitaron / les",
     "felicitó / le",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "Incorrecta: en «se felicitó a los ganadores» la oración es impersonal refleja con complemento directo introducido por «a», por lo que el verbo no debe ir en plural.",
-    "Incorrecta: aunque «felicitó» es correcto, el pronombre «le» no concuerda en número con el complemento indirecto plural «los ganadores».",
-    "Correcta: «se felicitó» permanece en singular por ser impersonal refleja con complemento directo precedido de «a», y «les» concuerda en plural con «los ganadores».",
-    "Incorrecta: combina ambos errores de concordancia: pluraliza el verbo de una impersonal refleja y emplea el clítico singular «le» para un referente plural."
+    "Incorrecta: en “se felicitó a los ganadores” la oración es impersonal refleja con complemento directo introducido por “a”, por lo que el verbo no debe ir en plural.",
+    "Incorrecta: aunque “felicitó” es correcto, el pronombre “le” no concuerda en número con el complemento indirecto plural “los ganadores”.",
+    "Correcta: “se felicitó” permanece en singular por ser impersonal refleja con complemento directo precedido de “a”, y “les” concuerda en plural con “los ganadores”.",
+    "Incorrecta: combina ambos errores de concordancia: pluraliza el verbo de una impersonal refleja y emplea el clítico singular “le” para un referente plural."
   ],
-  "solution": "En las oraciones impersonales reflejas cuyo complemento directo de persona lleva la preposición «a», el verbo debe ir siempre en tercera persona del singular («se felicitó a los ganadores»). Además, el pronombre átono de complemento indirecto debe concordar en número con su referente plural («les» por «los ganadores»).",
-  "hint": "Verifica primero si un complemento introducido por la preposición «a» puede ser sujeto del verbo, y luego revisa si el destinatario de los diplomas es singular o plural."
+  "solution": "En las oraciones impersonales reflejas cuyo complemento directo de persona lleva la preposición “a”, el verbo debe ir siempre en tercera persona del singular (“se felicitó a los ganadores”). Además, el pronombre átono de complemento indirecto debe concordar en número con su referente plural (“les” por “los ganadores”).",
+  "hint": "Verifica primero si un complemento introducido por la preposición “a” puede ser sujeto del verbo, y luego revisa si el destinatario de los diplomas es singular o plural."
 }

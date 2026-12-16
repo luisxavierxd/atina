@@ -52,7 +52,7 @@
         }
       ],
       "b": -1.3,
-      "stem": "En el primer párrafo, ¿qué sentido tiene la palabra «huéspedes» (línea 4)?",
+      "stem": "En el primer párrafo, ¿qué sentido tiene la palabra “huéspedes” (línea 4)?",
       "options": [
         "Personas que se hospedan en una casa por poco tiempo.",
         "Viajeros que cruzan el mar en barco.",
@@ -63,7 +63,7 @@
       "explanations": [
         "Se refiere a palabras, no a personas alojadas.",
         "Los viajeros no son el tema, sino las palabras.",
-        "Los comerciantes no son los «huéspedes» del enunciado.",
+        "Los comerciantes no son los “huéspedes” del enunciado.",
         "Es un uso figurado: las palabras prestadas son visitantes que se quedan."
       ],
       "solution": "El enunciado dice que las palabras deciden quedarse y enumera ejemplos.",
@@ -106,10 +106,10 @@
       "b": -0.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 16–18: «Pierden sonidos que resultan difíciles para los hablantes, se acomodan a las terminaciones habituales»",
-        "Líneas 9–10: «Un préstamo casi nunca ocurre por capricho. Lo normal es que llegue junto con una cosa nueva.»",
-        "Líneas 19–20: «Quienes las usan olvidan su origen y las sienten propias.»",
-        "Líneas 34–36: «Detrás de una palabra cotidiana puede haber un viaje de siglos, una ruta comercial»"
+        "Líneas 16–18: “Pierden sonidos que resultan difíciles para los hablantes, se acomodan a las terminaciones habituales”",
+        "Líneas 9–10: “Un préstamo casi nunca ocurre por capricho. Lo normal es que llegue junto con una cosa nueva.”",
+        "Líneas 19–20: “Quienes las usan olvidan su origen y las sienten propias.”",
+        "Líneas 34–36: “Detrás de una palabra cotidiana puede haber un viaje de siglos, una ruta comercial”"
       ],
       "answer": 2,
       "explanations": [
@@ -131,7 +131,7 @@
         }
       ],
       "b": -0.6,
-      "stem": "¿Qué postura defiende el texto sobre quienes temen que los préstamos «contaminen» la lengua?",
+      "stem": "¿Qué postura defiende el texto sobre quienes temen que los préstamos “contaminen” la lengua?",
       "options": [
         "Que tienen razón y deben prohibirse los préstamos nuevos.",
         "Que ese temor está mal enfocado, pues el verdadero riesgo es dejar de hablar la lengua en casa y en la calle.",

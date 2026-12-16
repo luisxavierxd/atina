@@ -30,7 +30,7 @@
     "Llegó a $3n = 27$ y no dividió entre $3$."
   ],
   "solution": "$3n - 5 = 22 \\Rightarrow 3n = 27 \\Rightarrow n = 9$.",
-  "hint": "Traduce: «el triple» es $3n$ y «disminuido en $5$» es $-5$.",
+  "hint": "Traduce: “el triple” es $3n$ y “disminuido en $5$” es $-5$.",
   "check": {
     "answer": "9",
     "options": [

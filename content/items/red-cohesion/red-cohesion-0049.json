@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Elige la opción que completa correctamente el enunciado según la concordancia de género: «Se rehabilitó ___ el área ___ del centro histórico tras las lluvias».",
+  "stem": "Elige la opción que completa correctamente el enunciado según la concordancia de género: “Se rehabilitó ___ el área ___ del centro histórico tras las lluvias”.",
   "options": [
     "todo / afectado",
     "toda / afectada",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Usa masculino en ambos espacios por falsa atracción del artículo «el», olvidando que «área» es un sustantivo femenino.",
-    "Mantiene la concordancia femenina tanto en el indefinido «toda» como en el participio adjetival «afectada», conforme al género femenino de «área».",
-    "Acierta en «afectada», pero emplea el masculino «todo» ante «el área», un error frecuente causado por la presencia del artículo «el».",
-    "Acierta en «toda», pero rompe la concordancia al usar el adjetivo en masculino («afectado») para un sustantivo femenino."
+    "Usa masculino en ambos espacios por falsa atracción del artículo “el”, olvidando que “área” es un sustantivo femenino.",
+    "Mantiene la concordancia femenina tanto en el indefinido “toda” como en el participio adjetival “afectada”, conforme al género femenino de “área”.",
+    "Acierta en “afectada”, pero emplea el masculino “todo” ante “el área”, un error frecuente causado por la presencia del artículo “el”.",
+    "Acierta en “toda”, pero rompe la concordancia al usar el adjetivo en masculino (“afectado”) para un sustantivo femenino."
   ],
-  "solution": "Los sustantivos femeninos que inician con /a/ tónica («área», «agua», «aula») toman el artículo «el» inmediatamente delante por razones fonéticas, pero siguen siendo femeninos; por ello, el resto de sus determinantes y adjetivos deben ir en femenino: «toda el área afectada».",
-  "hint": "El artículo «el» delante de «área» responde a una regla fonética por empezar con /a/ tónica, pero no cambia el género gramatical del sustantivo."
+  "solution": "Los sustantivos femeninos que inician con /a/ tónica (“área”, “agua”, “aula”) toman el artículo “el” inmediatamente delante por razones fonéticas, pero siguen siendo femeninos; por ello, el resto de sus determinantes y adjetivos deben ir en femenino: “toda el área afectada”.",
+  "hint": "El artículo “el” delante de “área” responde a una regla fonética por empezar con /a/ tónica, pero no cambia el género gramatical del sustantivo."
 }

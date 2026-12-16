@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Se trata ___ un asunto muy delicado».",
+  "stem": "Elige la opción correcta: “Se trata ___ un asunto muy delicado”.",
   "options": [
     "de que",
     "que",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Con un sustantivo no se emplea «de que».",
-    "«Que» sobra y deja la preposición sin escribir.",
-    "«Tratarse» no rige «en».",
-    "Correcta. «Tratarse de» + sustantivo."
+    "Con un sustantivo no se emplea “de que”.",
+    "“Que” sobra y deja la preposición sin escribir.",
+    "“Tratarse” no rige “en”.",
+    "Correcta. “Tratarse de” + sustantivo."
   ],
-  "solution": "El verbo pronominal «tratarse» rige la preposición «de»; ante sustantivo se escribe «de» sin «que».",
-  "hint": "¿Qué preposición pide «tratarse»?"
+  "solution": "El verbo pronominal “tratarse” rige la preposición “de”; ante sustantivo se escribe “de” sin “que”.",
+  "hint": "¿Qué preposición pide “tratarse”?"
 }

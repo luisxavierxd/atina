@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la palabra precisa: «Su ___ para las matemáticas sorprendió a los maestros».",
+  "stem": "Elige la palabra precisa: “Su ___ para las matemáticas sorprendió a los maestros”.",
   "options": [
     "aptitud",
     "actitud",
@@ -29,6 +29,6 @@
     "Aspecto externo.",
     "Altura."
   ],
-  "solution": "«Aptitud» es capacidad; «actitud» es disposición.",
+  "solution": "“Aptitud” es capacidad; “actitud” es disposición.",
   "hint": "Piensa en capacidad."
 }

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción que completa el enunciado con las preposiciones correctas: «Me alegro ___ que hayas aprobado y confío ___ que continuarás así».",
+  "stem": "Elige la opción que completa el enunciado con las preposiciones correctas: “Me alegro ___ que hayas aprobado y confío ___ que continuarás así”.",
   "options": [
     "de ... de",
     "de ... en",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Confiar» rige «en», no «de».",
-    "Correcta. «Alegrarse de» y «confiar en».",
-    "«Alegrarse» rige «de», no «en».",
-    "«Alegrarse por» es posible con sustantivo, pero «confiar de» no lo es."
+    "“Confiar” rige “en”, no “de”.",
+    "Correcta. “Alegrarse de” y “confiar en”.",
+    "“Alegrarse” rige “de”, no “en”.",
+    "“Alegrarse por” es posible con sustantivo, pero “confiar de” no lo es."
   ],
-  "solution": "«Alegrarse de que» y «confiar en que»: cada verbo exige su propia preposición.",
+  "solution": "“Alegrarse de que” y “confiar en que”: cada verbo exige su propia preposición.",
   "hint": "Cada verbo rige su preposición."
 }

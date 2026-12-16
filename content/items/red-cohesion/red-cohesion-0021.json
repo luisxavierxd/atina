@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «Me duele la cabeza, ___ voy a tomar una pastilla».",
+  "stem": "Elige el conector adecuado: “Me duele la cabeza, ___ voy a tomar una pastilla”.",
   "options": [
     "pero",
     "sino",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: «pero» opone, y aquí hay consecuencia.",
-    "Incorrecta: «sino» exige una negación previa.",
-    "Incorrecta: «aunque» expresa concesión.",
-    "Correcta: «por eso» introduce la consecuencia del dolor."
+    "Incorrecta: “pero” opone, y aquí hay consecuencia.",
+    "Incorrecta: “sino” exige una negación previa.",
+    "Incorrecta: “aunque” expresa concesión.",
+    "Correcta: “por eso” introduce la consecuencia del dolor."
   ],
-  "solution": "Tomar la pastilla es consecuencia del dolor de cabeza; el conector es «por eso».",
+  "solution": "Tomar la pastilla es consecuencia del dolor de cabeza; el conector es “por eso”.",
   "hint": "Busca la causa y el efecto."
 }

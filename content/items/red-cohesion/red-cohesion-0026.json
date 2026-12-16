@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma correcta: «En esta colonia se ___ casas a precios accesibles».",
+  "stem": "Elige la forma correcta: “En esta colonia se ___ casas a precios accesibles”.",
   "options": [
     "vende",
     "vendió",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: en la pasiva refleja el verbo concuerda con «casas», plural.",
-    "Incorrecta: «vendió» es singular.",
-    "Incorrecta: «ha vendido» es singular.",
-    "Correcta: el sujeto paciente es «casas», así que el verbo va en plural."
+    "Incorrecta: en la pasiva refleja el verbo concuerda con “casas”, plural.",
+    "Incorrecta: “vendió” es singular.",
+    "Incorrecta: “ha vendido” es singular.",
+    "Correcta: el sujeto paciente es “casas”, así que el verbo va en plural."
   ],
-  "solution": "En la pasiva refleja el verbo concuerda con el sujeto paciente: «se venden casas».",
+  "solution": "En la pasiva refleja el verbo concuerda con el sujeto paciente: “se venden casas”.",
   "hint": "Pregúntate qué es lo que se vende y si es singular o plural."
 }

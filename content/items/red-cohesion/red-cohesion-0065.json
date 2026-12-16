@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Me dijeron ___ el evento se pospuso».",
+  "stem": "Elige la opción correcta: “Me dijeron ___ el evento se pospuso”.",
   "options": [
     "de que",
     "que",
@@ -25,10 +25,10 @@
   "answer": 1,
   "explanations": [
     "Dequeísmo.",
-    "«Decir» introduce la subordinada sin preposición.",
+    "“Decir” introduce la subordinada sin preposición.",
     "Preposición no exigida.",
     "Preposición no exigida."
   ],
-  "solution": "«Decir» no rige preposición; usar «de que» es dequeísmo.",
-  "hint": "¿«Decir algo» necesita preposición?"
+  "solution": "“Decir” no rige preposición; usar “de que” es dequeísmo.",
+  "hint": "¿“Decir algo” necesita preposición?"
 }

@@ -18,8 +18,8 @@ cartón, una libreta y la firme intención de no abrir nada que no
 estuviera marcado con precio.
 
 Los cajones, sin embargo, tenían etiquetas escritas con la letra
-cuadrada de su padre. «Bisagras». «Clavos de media». «Para cuando se
-ofrezca». Este último la detuvo: contenía una cinta métrica rota,
+cuadrada de su padre. “Bisagras”. “Clavos de media”. “Para cuando se
+ofrezca”. Este último la detuvo: contenía una cinta métrica rota,
 tres llaves sin cerradura y un pedazo de lija envuelto en periódico.
 Nada que se fuera a ofrecer nunca, pensó, y lo tiró a la caja con un
 golpe que sonó más fuerte de lo que quería.
@@ -28,12 +28,12 @@ Al llegar al cajón de abajo, el más hondo y el más atorado, tuvo que
 jalarlo con las dos manos. Cedió con un quejido de madera. Adentro
 había frascos de vidrio, decenas, alineados con una disciplina casi
 militar. En cada uno, tornillos sueltos: ninguno igual a otro,
-ninguno con su tuerca. La etiqueta decía solamente «Sobrantes».
+ninguno con su tuerca. La etiqueta decía solamente “Sobrantes”.
 
 Lucía destapó uno. Pegada en el fondo con cinta amarilla ya reseca,
-había una tira de papel: «Mesa de la cocina, 1994. Sobró este».
-Destapó otro: «Cuna del niño de Pilar. Sobró este». Y otro más:
-«Bicicleta de Lucía. Sobró este». Se acordó entonces de aquel
+había una tira de papel: “Mesa de la cocina, 1994. Sobró este”.
+Destapó otro: “Cuna del niño de Pilar. Sobró este”. Y otro más:
+“Bicicleta de Lucía. Sobró este”. Se acordó entonces de aquel
 domingo: su padre, de rodillas en el patio, rodeado de piezas, y
 ella gritándole desde la ventana que se apurara, que ya nadie quería
 esa bicicleta.

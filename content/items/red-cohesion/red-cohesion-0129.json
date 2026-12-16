@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la palabra correcta: «El tribunal le ___ una multa ejemplar a la empresa».",
+  "stem": "Elige la palabra correcta: “El tribunal le ___ una multa ejemplar a la empresa”.",
   "options": [
     "infringió",
     "infligió",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Infringir» es quebrantar una ley o norma.",
-    "Correcta. «Infligir» es imponer un castigo.",
-    "«Inferir» es deducir una consecuencia.",
-    "«Infingió» no existe."
+    "“Infringir” es quebrantar una ley o norma.",
+    "Correcta. “Infligir” es imponer un castigo.",
+    "“Inferir” es deducir una consecuencia.",
+    "“Infingió” no existe."
   ],
-  "solution": "«Infligir» (imponer un castigo o daño) y «infringir» (quebrantar una norma) son parónimos.",
+  "solution": "“Infligir” (imponer un castigo o daño) y “infringir” (quebrantar una norma) son parónimos.",
   "hint": "¿Se impone o se quebranta?"
 }

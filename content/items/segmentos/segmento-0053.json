@@ -36,7 +36,7 @@
       "answer": 0,
       "explanations": [
         "Repite la necesidad de supervisión de (5) sin su precisión (decidir un tratamiento).",
-        "Enlaza con (4) mediante «Por ello» y es más precisa que (6).",
+        "Enlaza con (4) mediante “Por ello” y es más precisa que (6).",
         "Es la razón por la que se necesita la revisión; sin él (5) carece de sustento.",
         "Es la conclusión del párrafo y aporta una idea de síntesis."
       ],
@@ -62,12 +62,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "«Aunque» presenta la supervisión como una concesión y no como consecuencia del error.",
-        "«Ya que» invierte la causalidad: la revisión no explica los errores.",
-        "«Por lo que» expresa correctamente que la revisión es consecuencia de los posibles errores.",
-        "«Pero» introduce una oposición que no existe entre el error y la revisión."
+        "“Aunque” presenta la supervisión como una concesión y no como consecuencia del error.",
+        "“Ya que” invierte la causalidad: la revisión no explica los errores.",
+        "“Por lo que” expresa correctamente que la revisión es consecuencia de los posibles errores.",
+        "“Pero” introduce una oposición que no existe entre el error y la revisión."
       ],
-      "solution": "La revisión médica es consecuencia de la posibilidad de error; «por lo que» expresa esa relación.",
+      "solution": "La revisión médica es consecuencia de la posibilidad de error; “por lo que” expresa esa relación.",
       "hint": "Identifica cuál enunciado es causa y cuál consecuencia.",
       "operation": "integración"
     },
@@ -90,11 +90,11 @@
       "answer": 1,
       "explanations": [
         "Deja solo una de las técnicas; particulariza.",
-        "«Imágenes médicas» abarca radiografías, tomografías y resonancias con precisión.",
-        "Es vaga: «cosas» no conserva el tipo de estudio.",
+        "“Imágenes médicas” abarca radiografías, tomografías y resonancias con precisión.",
+        "Es vaga: “cosas” no conserva el tipo de estudio.",
         "Sobregeneraliza: los programas descritos analizan imágenes, no cualquier dato."
       ],
-      "solution": "La clave usa «imágenes médicas», categoría que abarca los tres tipos de estudio.",
+      "solution": "La clave usa “imágenes médicas”, categoría que abarca los tres tipos de estudio.",
       "hint": "La categoría general debe incluir los casos sin exceder el texto.",
       "operation": "generalización"
     },

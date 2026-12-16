@@ -65,7 +65,7 @@
         "Deja un solo alimento; omite los demás en vez de generalizar.",
         "Agrega otro elemento a la enumeración, incluso contradictorio con lo equilibrado.",
         "Cambia el sentido: ya no habla de equilibrio.",
-        "«Alimentos de distintos grupos nutricionales» abarca cereales, fruta y proteína."
+        "“Alimentos de distintos grupos nutricionales” abarca cereales, fruta y proteína."
       ],
       "solution": "La clave sustituye los tres alimentos por la categoría que los incluye sin alterar la idea de equilibrio.",
       "hint": "Busca el término que abarque cereales, fruta y proteína.",
@@ -80,7 +80,7 @@
         }
       ],
       "b": 0.2,
-      "stem": "¿Cuál reescritura de (6) concreta mejor «resentirlo durante la mañana»?",
+      "stem": "¿Cuál reescritura de (6) concreta mejor “resentirlo durante la mañana”?",
       "options": [
         "(6): Quienes no desayunan suelen sentirse cansados y les cuesta concentrarse en clase.",
         "(6): Quienes no desayunan suelen sentirse mal de alguna manera.",

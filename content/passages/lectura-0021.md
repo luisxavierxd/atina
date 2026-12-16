@@ -16,7 +16,7 @@ bautizamos con una palabra modesta, sobremesa, como si fuera un sobrante,
 un añadido sin importancia. Sin embargo, quien ha vivido una buena
 sobremesa sabe que lo importante de una comida sucede después de comer.
 
-La palabra misma guarda una pista. «Sobre la mesa» es lo que queda cuando
+La palabra misma guarda una pista. “Sobre la mesa” es lo que queda cuando
 lo necesario ya fue servido; lo que queda, entonces, es lo que de verdad se
 ofrece sin que nadie lo exija: atención, memoria, risa. Así, lo que parecía
 residuo resulta ser el plato fuerte.

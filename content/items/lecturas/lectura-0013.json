@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q3: nota: Menor: la pregunta dice «cuarto párrafo», pero el pasaje de don Anselmo y las calles sin alumbrado y drenaje (líneas 28-36) es el cuarto bloque. Es correcto, pero conviene verificar que el formato de párrafos sea claro. | llm: q4: nota: Las líneas 32-35 citadas incluyen la frase de don Anselmo y la nota tachada sobre los patios compartidos, pero la mención de alumbrado y drenaje está en las líneas 35-36. La cita es adecuada como evidencia, aunque el rango podría ampliarse hasta la"
+    "notes": "llm: q3: nota: Menor: la pregunta dice “cuarto párrafo”, pero el pasaje de don Anselmo y las calles sin alumbrado y drenaje (líneas 28-36) es el cuarto bloque. Es correcto, pero conviene verificar que el formato de párrafos sea claro. | llm: q4: nota: Las líneas 32-35 citadas incluyen la frase de don Anselmo y la nota tachada sobre los patios compartidos, pero la mención de alumbrado y drenaje está en las líneas 35-36. La cita es adecuada como evidencia, aunque el rango podría ampliarse hasta la"
   },
   "passageId": "lectura-0013",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": 0,
-      "stem": "En la línea 4, la palabra «asentar» se emplea con el sentido de",
+      "stem": "En la línea 4, la palabra “asentar” se emplea con el sentido de",
       "options": [
         "establecer de forma definitiva a los pobladores en un terreno.",
         "confirmar mediante pruebas la veracidad de una información.",
@@ -36,12 +36,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecta. Aunque «asentar» puede significar fijar residencia, aquí el complemento directo son «los datos de cada vivienda», no los habitantes.",
+        "Incorrecta. Aunque “asentar” puede significar fijar residencia, aquí el complemento directo son “los datos de cada vivienda”, no los habitantes.",
         "Incorrecta. El texto indica que Mateo debía recabar e inscribir información para el padrón, no auditar la veracidad de registros previos.",
-        "Correcta. En el contexto de las cédulas censales y la actualización del padrón municipal, «asentar» significa anotar o registrar oficialmente por escrito.",
+        "Correcta. En el contexto de las cédulas censales y la actualización del padrón municipal, “asentar” significa anotar o registrar oficialmente por escrito.",
         "Incorrecta. Ese sentido figurado se aplica a ideas o bases de un razonamiento, no al llenado de cédulas censales."
       ],
-      "solution": "En el primer párrafo se señala que Mateo llevaba cédulas censales para actualizar el padrón municipal; por ello, «asentar los datos» significa registrarlos por escrito en un documento oficial.",
+      "solution": "En el primer párrafo se señala que Mateo llevaba cédulas censales para actualizar el padrón municipal; por ello, “asentar los datos” significa registrarlos por escrito en un documento oficial.",
       "hint": "Observa qué documentos lleva Mateo consigo y con qué propósito municipal debe trabajar los datos de cada vivienda en el primer párrafo."
     },
     {
@@ -63,11 +63,11 @@
       "answer": 0,
       "explanations": [
         "Correcta. El testimonio de doña Remedios —migración temporal, oficios múltiples y medidor compartido— ejemplifica de manera concreta por qué la vida del barrio no cabe en una sola casilla censal.",
-        "Incorrecta. Contradice el relato, pues se precisa que doña Remedios «sonrió sin aspereza» y respondió con franqueza a las preguntas de Mateo.",
+        "Incorrecta. Contradice el relato, pues se precisa que doña Remedios “sonrió sin aspereza” y respondió con franqueza a las preguntas de Mateo.",
         "Incorrecta. El abandono de las parcelas agotadas se menciona en el segundo párrafo, pero doña Remedios describe la organización actual de su hogar, no su salida de la sierra.",
         "Incorrecta. Exagera y contradice un detalle del texto: su hijo trabaja en campos agrícolas del norte y envía dinero cada quincena."
       ],
-      "solution": "El tercer párrafo introduce a doña Remedios para mostrar con un caso concreto —migración estacional, pluriempleo y servicios compartidos— que preguntas como «jefe de familia» y «único oficio principal» simplifican en exceso la realidad social.",
+      "solution": "El tercer párrafo introduce a doña Remedios para mostrar con un caso concreto —migración estacional, pluriempleo y servicios compartidos— que preguntas como “jefe de familia” y “único oficio principal” simplifican en exceso la realidad social.",
       "hint": "Relee el tercer párrafo y compara lo que Mateo intenta anotar con la variedad de actividades y arreglos familiares que describe doña Remedios."
     },
     {
@@ -88,7 +88,7 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta. El narrador aclara expresamente que don Anselmo «no hablaba por desprecio», sino guiado por su apego a las estadísticas uniformes.",
+        "Incorrecta. El narrador aclara expresamente que don Anselmo “no hablaba por desprecio”, sino guiado por su apego a las estadísticas uniformes.",
         "Correcta. La advertencia de don Anselmo sobre las casillas y el presupuesto, seguida del pensamiento silencioso de Mateo sobre las calles sin servicios, permite inferir que la rigidez del registro contribuye a dejar fuera a la colonia.",
         "Incorrecta. Confunde una estrategia comunitaria con una preferencia: que los vecinos se organicen en tequio para reparar una tubería no implica que rechacen el alumbrado ni el drenaje.",
         "Incorrecta. Precisamente porque el sistema estatal exige uniformidad y descarta las anotaciones al margen, la captura oficial no garantiza que se reconozcan las necesidades del barrio."
@@ -107,10 +107,10 @@
       "b": 0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 12–13: «El Arenal, una colonia levantada durante la última década por familias que abandonaron parcelas agotadas de la sierra.»",
-        "Líneas 26–27: «—Si apunta un solo renglón por techo —dijo—, dejará a medio barrio sin historia.»",
-        "Líneas 29–30: «No hablaba por desprecio, sino con el rigor obstinado de treinta años dedicados a comparar estadísticas anuales.»",
-        "Líneas 32–35: «—Entienda, joven: si no entra en una casilla, para el presupuesto simplemente no existe —sentenció mientras tachaba una nota sobre los patios compartidos.»"
+        "Líneas 12–13: “El Arenal, una colonia levantada durante la última década por familias que abandonaron parcelas agotadas de la sierra.”",
+        "Líneas 26–27: “—Si apunta un solo renglón por techo —dijo—, dejará a medio barrio sin historia.”",
+        "Líneas 29–30: “No hablaba por desprecio, sino con el rigor obstinado de treinta años dedicados a comparar estadísticas anuales.”",
+        "Líneas 32–35: “—Entienda, joven: si no entra en una casilla, para el presupuesto simplemente no existe —sentenció mientras tachaba una nota sobre los patios compartidos.”"
       ],
       "answer": 3,
       "explanations": [
@@ -146,7 +146,7 @@
         "Incorrecta. El contraste metafórico no trata sobre mezclar estadísticas con literatura, sino sobre el carácter selectivo de los instrumentos de medición social.",
         "Incorrecta. La limitación que señala la metáfora reside en el diseño de los registros y categorías, no en declaraciones cambiantes de los habitantes."
       ],
-      "solution": "La oposición entre «espejo transparente» y «marco» contrapone la ilusión de un reflejo neutral con la realidad de un encuadre selectivo que decide «qué vidas quedan a la luz y cuáles permanecen en la penumbra».",
+      "solution": "La oposición entre “espejo transparente” y “marco” contrapone la ilusión de un reflejo neutral con la realidad de un encuadre selectivo que decide “qué vidas quedan a la luz y cuáles permanecen en la penumbra”.",
       "hint": "Piensa en la diferencia entre lo que hace un espejo y lo que hace un marco, y relaciona esa imagen con la frase que cierra el último párrafo."
     }
   ]

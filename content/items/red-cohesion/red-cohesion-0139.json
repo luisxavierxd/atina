@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «No solo mejoró su promedio, ___ obtuvo una beca».",
+  "stem": "Elige la opción correcta: “No solo mejoró su promedio, ___ obtuvo una beca”.",
   "options": [
     "si no",
     "sino",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "«Si no» es condicional negativa.",
-    "«Sino» solo, antes de verbo conjugado, requiere «que».",
-    "«Pero» no se combina con «no solo».",
-    "Correcta. «Sino que» introduce un verbo conjugado."
+    "“Si no” es condicional negativa.",
+    "“Sino” solo, antes de verbo conjugado, requiere “que”.",
+    "“Pero” no se combina con “no solo”.",
+    "Correcta. “Sino que” introduce un verbo conjugado."
   ],
-  "solution": "Cuando lo que sigue a «sino» es una oración con verbo conjugado, se usa «sino que».",
+  "solution": "Cuando lo que sigue a “sino” es una oración con verbo conjugado, se usa “sino que”.",
   "hint": "Después viene un verbo conjugado."
 }

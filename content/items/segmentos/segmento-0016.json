@@ -67,7 +67,7 @@
         "Conserva el orden y los dos pasos.",
         "Pierde información: ¿dónde se coloca cada cosa?"
       ],
-      "solution": "La clave respeta la secuencia («primero… después») y conserva los datos de ubicación.",
+      "solution": "La clave respeta la secuencia (“primero… después”) y conserva los datos de ubicación.",
       "hint": "En un instructivo importa el orden de los pasos.",
       "operation": "integración"
     },
@@ -116,12 +116,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "Contradice el «solo necesitas».",
+        "Contradice el “solo necesitas”.",
         "Reduce la lista; no generaliza.",
         "Mantiene la lista y añade más; no la resume.",
         "Resume la lista conservando su idea de sencillez."
       ],
-      "solution": "Generalizar es reemplazar la enumeración por un término que la abarque, como «materiales sencillos».",
+      "solution": "Generalizar es reemplazar la enumeración por un término que la abarque, como “materiales sencillos”.",
       "hint": "Compara si el término general conserva el sentido original.",
       "operation": "generalización"
     }

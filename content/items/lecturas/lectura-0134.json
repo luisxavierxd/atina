@@ -52,7 +52,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "En el segundo párrafo, ¿qué significa «nítidos» (línea 8) en «Los resultados fueron nítidos en un punto»?",
+      "stem": "En el segundo párrafo, ¿qué significa “nítidos” (línea 8) en “Los resultados fueron nítidos en un punto”?",
       "options": [
         "Confusos",
         "Sorprendentes",
@@ -78,7 +78,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "¿Qué quiere decir Alcocer con «El clic es una moneda barata»?",
+      "stem": "¿Qué quiere decir Alcocer con “El clic es una moneda barata”?",
       "options": [
         "Que los clics cuestan mucho dinero.",
         "Que los clics no existen en las noticias locales.",
@@ -119,7 +119,7 @@
         "Los titulares se mostraron al azar."
       ],
       "solution": "El cuarto párrafo enumera los límites.",
-      "hint": "Busca el párrafo que empieza con «El experimento tiene límites»."
+      "hint": "Busca el párrafo que empieza con “El experimento tiene límites”."
     },
     {
       "qid": "q5",
@@ -158,10 +158,10 @@
       "b": 0.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Línea 10: «quienes entraban por él permanecían menos tiempo en la página»",
-        "Líneas 26–28: «Los anunciantes pagan por visitas, de modo que el titular emocional genera ingresos inmediatos»",
-        "Líneas 16–17: «Los que llegaron por títulos descriptivos dijeron con más frecuencia que volverían al sitio»",
-        "Líneas 33–34: «Se puede ser atractivo sin ser tramposo»"
+        "Línea 10: “quienes entraban por él permanecían menos tiempo en la página”",
+        "Líneas 26–28: “Los anunciantes pagan por visitas, de modo que el titular emocional genera ingresos inmediatos”",
+        "Líneas 16–17: “Los que llegaron por títulos descriptivos dijeron con más frecuencia que volverían al sitio”",
+        "Líneas 33–34: “Se puede ser atractivo sin ser tramposo”"
       ],
       "answer": 1,
       "explanations": [

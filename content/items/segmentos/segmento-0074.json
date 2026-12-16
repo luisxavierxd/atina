@@ -36,7 +36,7 @@
       "answer": 2,
       "explanations": [
         "Agrega un juicio sobre la música que el texto no sustenta.",
-        "Generaliza en vez de precisar: «casi todo» es aún más vago.",
+        "Generaliza en vez de precisar: “casi todo” es aún más vago.",
         "Concreta en qué consiste la calidad de la animación sin salirse del tema.",
         "Contradice la valoración positiva que sostiene el resto de la reseña."
       ],
@@ -62,7 +62,7 @@
       ],
       "answer": 0,
       "explanations": [
-        "«Todos los elementos del paisaje marino» abarca olas, acantilados y nubes.",
+        "“Todos los elementos del paisaje marino” abarca olas, acantilados y nubes.",
         "Deja un solo elemento; omite en vez de generalizar.",
         "Agrega otro elemento a la enumeración.",
         "Cambia el dato: ya no se pintó a mano."
@@ -89,12 +89,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "«Pero» introduce una oposición que no existe y repite «mitad».",
+        "“Pero” introduce una oposición que no existe y repite “mitad”.",
         "Une con coma dos oraciones independientes y repite la referencia a la mitad.",
-        "«Aunque» contradice la lógica: la lentitud sí es consecuencia de las escenas largas.",
+        "“Aunque” contradice la lógica: la lentitud sí es consecuencia de las escenas largas.",
         "Expresa la relación causal entre las escenas largas y la lentitud, sin repetir."
       ],
-      "solution": "La clave presenta la causa de la lentitud y evita la repetición de «mitad».",
+      "solution": "La clave presenta la causa de la lentitud y evita la repetición de “mitad”.",
       "hint": "Identifica la relación lógica entre ambos enunciados.",
       "operation": "integración"
     },

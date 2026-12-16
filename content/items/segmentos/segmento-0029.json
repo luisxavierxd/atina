@@ -62,13 +62,13 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecto. Sustituye «estrategias eficaces» por «diversos mecanismos biológicos altamente desarrollados», una expresión igual de abstracta que no concreta ni ejemplifica.",
-        "Correcto. Concreta las «estrategias eficaces» con dos mecanismos reales y precisos —morder con las mandíbulas y usar resinas pegajosas— sin contradecir el resto del párrafo.",
+        "Incorrecto. Sustituye “estrategias eficaces” por “diversos mecanismos biológicos altamente desarrollados”, una expresión igual de abstracta que no concreta ni ejemplifica.",
+        "Correcto. Concreta las “estrategias eficaces” con dos mecanismos reales y precisos —morder con las mandíbulas y usar resinas pegajosas— sin contradecir el resto del párrafo.",
         "Incorrecto. Aunque aporta detalles concretos, cambia el foco hacia la arquitectura del panal y el almacenamiento de polen, dejando fuera la defensa del nido.",
         "Incorrecto. Contradice directamente el enunciado (1), que establece que los meliponinos carecen de un aguijón funcional."
       ],
-      "solution": "La opción correcta aplica la particularización al reemplazar la frase general «estrategias eficaces» por dos conductas defensivas específicas y coherentes con la ausencia de aguijón mencionada en (1).",
-      "hint": "Busca la opción que sustituya la expresión general «estrategias eficaces» por ejemplos concretos de defensa sin contradecir el enunciado (1).",
+      "solution": "La opción correcta aplica la particularización al reemplazar la frase general “estrategias eficaces” por dos conductas defensivas específicas y coherentes con la ausencia de aguijón mencionada en (1).",
+      "hint": "Busca la opción que sustituya la expresión general “estrategias eficaces” por ejemplos concretos de defensa sin contradecir el enunciado (1).",
       "operation": "particularización"
     },
     {
@@ -89,12 +89,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "Incorrecto. El conector causal «Debido a que» altera el sentido, pues sugiere que producir menos miel es la causa de que la crianza persista.",
-        "Incorrecto. El conector consecutivo «por consiguiente» presenta la vigencia de la crianza como resultado lógico de una baja producción de miel, lo cual contradice la relación original.",
-        "Incorrecto. Cambia el valor causal de «por el valor medicinal» por el concesivo «a pesar del valor medicinal», distorsionando la razón por la que continúa la crianza.",
-        "Correcto. El conector concesivo «Aunque» articula con precisión el contraste entre la menor producción de miel y la permanencia de la crianza gracias al valor medicinal del producto."
+        "Incorrecto. El conector causal “Debido a que” altera el sentido, pues sugiere que producir menos miel es la causa de que la crianza persista.",
+        "Incorrecto. El conector consecutivo “por consiguiente” presenta la vigencia de la crianza como resultado lógico de una baja producción de miel, lo cual contradice la relación original.",
+        "Incorrecto. Cambia el valor causal de “por el valor medicinal” por el concesivo “a pesar del valor medicinal”, distorsionando la razón por la que continúa la crianza.",
+        "Correcto. El conector concesivo “Aunque” articula con precisión el contraste entre la menor producción de miel y la permanencia de la crianza gracias al valor medicinal del producto."
       ],
-      "solution": "Unir (3) y (4) con el conector concesivo «Aunque» elimina la fragmentación entre dos oraciones breves y hace explícito que la menor cantidad de miel no impide la continuidad de su crianza tradicional.",
+      "solution": "Unir (3) y (4) con el conector concesivo “Aunque” elimina la fragmentación entre dos oraciones breves y hace explícito que la menor cantidad de miel no impide la continuidad de su crianza tradicional.",
       "hint": "Analiza si la menor producción de miel es causa, consecuencia o un obstáculo que se supera frente a la permanencia de la crianza tradicional.",
       "operation": "integración"
     },
@@ -116,12 +116,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcto. La expresión «diversos cultivos agrícolas» engloba con exactitud todas las especies enumeradas —tanto herbáceas como arbóreas— sin exagerar su alcance y mantiene el vínculo con el enunciado (8).",
+        "Correcto. La expresión “diversos cultivos agrícolas” engloba con exactitud todas las especies enumeradas —tanto herbáceas como arbóreas— sin exagerar su alcance y mantiene el vínculo con el enunciado (8).",
         "Incorrecto. Deja fuera plantas herbáceas como la calabaza, el chile y el jitomate, además de que el café no es un árbol frutal nativo de México.",
-        "Incorrecto. Sobregeneraliza al afirmar «casi toda» y cambia plantas cultivadas por «flora silvestre», alterando el sentido original.",
+        "Incorrecto. Sobregeneraliza al afirmar “casi toda” y cambia plantas cultivadas por “flora silvestre”, alterando el sentido original.",
         "Incorrecto. Solo abarca una parte de la lista y excluye especies perennes o arbóreas mencionadas, como el café, el achiote y el aguacate."
       ],
-      "solution": "Sustituir la lista de seis especies por «diversos cultivos agrícolas» sintetiza la información mediante un hiperónimo exacto que incluye todos los casos citados sin distorsionar ni exagerar el alcance de la afirmación.",
+      "solution": "Sustituir la lista de seis especies por “diversos cultivos agrícolas” sintetiza la información mediante un hiperónimo exacto que incluye todos los casos citados sin distorsionar ni exagerar el alcance de la afirmación.",
       "hint": "Verifica que la expresión elegida incluya a las seis plantas mencionadas en (7) sin dejar fuera ningún tipo ni exagerar el alcance de la afirmación.",
       "operation": "generalización"
     }

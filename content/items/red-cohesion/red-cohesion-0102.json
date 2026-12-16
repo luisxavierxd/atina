@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «No sé ___ se marchó sin despedirse».",
+  "stem": "Elige la opción correcta: “No sé ___ se marchó sin despedirse”.",
   "options": [
     "porque",
     "porqué",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "«Porque» es causal y no introduce una interrogativa indirecta.",
-    "«Porqué» es sustantivo y requiere determinante («el porqué»).",
-    "«Por que» (preposición más relativo) no tiene valor interrogativo.",
-    "Correcta. «Por qué» introduce una interrogativa indirecta y es tónico, por eso lleva tilde."
+    "“Porque” es causal y no introduce una interrogativa indirecta.",
+    "“Porqué” es sustantivo y requiere determinante (“el porqué”).",
+    "“Por que” (preposición más relativo) no tiene valor interrogativo.",
+    "Correcta. “Por qué” introduce una interrogativa indirecta y es tónico, por eso lleva tilde."
   ],
-  "solution": "Las interrogativas indirectas con verbos como «saber» llevan «por qué», en dos palabras y con tilde.",
+  "solution": "Las interrogativas indirectas con verbos como “saber” llevan “por qué”, en dos palabras y con tilde.",
   "hint": "Piensa en lo que quien habla desconoce: una causa."
 }

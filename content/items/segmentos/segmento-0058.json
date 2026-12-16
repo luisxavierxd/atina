@@ -36,12 +36,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "«Aunque» introduce una oposición inexistente: la brevedad favorece el ritmo.",
+        "“Aunque” introduce una oposición inexistente: la brevedad favorece el ritmo.",
         "Une dos oraciones con una coma, sin nexo, y deja implícita la relación.",
         "Elimina la información sobre las preguntas finales.",
-        "Explica la causa del ritmo con «pues» y conserva toda la información."
+        "Explica la causa del ritmo con “pues” y conserva toda la información."
       ],
-      "solution": "La brevedad de los capítulos explica el ritmo ágil, por lo que «pues» expresa la relación correcta.",
+      "solution": "La brevedad de los capítulos explica el ritmo ágil, por lo que “pues” expresa la relación correcta.",
       "hint": "Identifica si entre ambas ideas hay causa, oposición o simple suma.",
       "operation": "integración"
     },
@@ -63,12 +63,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "«Los espacios de la historia» abarca el taller y las calles y conserva el efecto de credibilidad.",
+        "“Los espacios de la historia” abarca el taller y las calles y conserva el efecto de credibilidad.",
         "Es tan vaga que se pierde la idea de escenario y de credibilidad.",
         "Reduce la lista a un solo elemento; particulariza.",
         "Amplía la enumeración en lugar de generalizarla."
       ],
-      "solution": "La clave engloba taller y calles en «espacios de la historia» sin perder la consecuencia.",
+      "solution": "La clave engloba taller y calles en “espacios de la historia” sin perder la consecuencia.",
       "hint": "Un término general debe abarcar los elementos sin vaciar el sentido.",
       "operation": "generalización"
     },

@@ -64,9 +64,9 @@
         "La pereza que señala es la del autor, no la de los lectores.",
         "Correcto: tras defender el final abierto, advierte que puede ser una excusa del autor.",
         "La conclusión aparece en el último párrafo.",
-        "No repite: añade una reserva («Sería simplista, con todo…»)."
+        "No repite: añade una reserva (“Sería simplista, con todo…”)."
       ],
-      "solution": "«Con todo» señala contraste con lo dicho antes.",
+      "solution": "“Con todo” señala contraste con lo dicho antes.",
       "hint": "Atiende a las primeras palabras del párrafo."
     },
     {
@@ -90,10 +90,10 @@
         "No se habla de previsibilidad.",
         "Contradice el sentido crítico de la frase.",
         "El texto pone en duda la originalidad en ese caso.",
-        "Correcto: se alude a la pereza que se «disfraza» de audacia."
+        "Correcto: se alude a la pereza que se “disfraza” de audacia."
       ],
       "solution": "El párrafo habla de una pereza disfrazada de audacia.",
-      "hint": "Relaciona la palabra con «disfraza»."
+      "hint": "Relaciona la palabra con “disfraza”."
     },
     {
       "qid": "q4",
@@ -119,7 +119,7 @@
         "La extensión no determina nada."
       ],
       "solution": "El texto contrasta una imposibilidad construida con un simple malentendido.",
-      "hint": "Compara los dos supuestos con «si»."
+      "hint": "Compara los dos supuestos con “si”."
     },
     {
       "qid": "q5",
@@ -132,10 +132,10 @@
       "b": 1.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Línea 36: «Lo que decepciona no es la incertidumbre»",
-        "Líneas 29–31: «el lector tendría derecho a esperar la reconciliación que el autor decidió escatimarle»",
-        "Líneas 11–12: «Las historias reales no concluyen; se interrumpen, se diluyen»",
-        "Líneas 25–27: «Si el libro ha construido durante trescientas páginas la dificultad de esa llamada»"
+        "Línea 36: “Lo que decepciona no es la incertidumbre”",
+        "Líneas 29–31: “el lector tendría derecho a esperar la reconciliación que el autor decidió escatimarle”",
+        "Líneas 11–12: “Las historias reales no concluyen; se interrumpen, se diluyen”",
+        "Líneas 25–27: “Si el libro ha construido durante trescientas páginas la dificultad de esa llamada”"
       ],
       "answer": 1,
       "explanations": [
@@ -166,7 +166,7 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcto: «fidelidad entre lo que el libro prometió y lo que cumple».",
+        "Correcto: “fidelidad entre lo que el libro prometió y lo que cumple”.",
         "No propone libertad interpretativa como criterio.",
         "También advierte que lo abierto puede ser comodidad.",
         "El autor dice que no se mide por los cabos atados."

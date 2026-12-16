@@ -62,12 +62,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "«Pero» introduce una oposición que no existe y omite el muestreo en humedales.",
-        "Altera la sintaxis: parece que el promedio y el laboratorio son lo mismo, y pierde el verbo «participado».",
+        "“Pero” introduce una oposición que no existe y omite el muestreo en humedales.",
+        "Altera la sintaxis: parece que el promedio y el laboratorio son lo mismo, y pierde el verbo “participado”.",
         "Suma datos distintos con un nexo coherente.",
         "Omite el semestre, el promedio y el laboratorio."
       ],
-      "solution": "La clave suma ambos datos con «y» y conserva el sujeto y el verbo de cada uno.",
+      "solution": "La clave suma ambos datos con “y” y conserva el sujeto y el verbo de cada uno.",
       "hint": "Verifica que cada verbo conserve su complemento.",
       "operation": "integración"
     },
@@ -80,7 +80,7 @@
         }
       ],
       "b": 1.1,
-      "stem": "¿Cuál reescritura de (6) concreta la forma de «compartir lo aprendido»?",
+      "stem": "¿Cuál reescritura de (6) concreta la forma de “compartir lo aprendido”?",
       "options": [
         "(6): Me comprometo a compartir con mi comunidad universitaria lo aprendido durante el semestre mediante una charla abierta y un informe escrito para mi facultad.",
         "(6): Me comprometo a compartir con mi comunidad universitaria lo aprendido durante el semestre de la mejor manera posible.",

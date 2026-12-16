@@ -63,11 +63,11 @@
       "answer": 1,
       "explanations": [
         "Deja solo un caso de la lista; no generaliza, elimina.",
-        "Usa «alimentos» y «bebidas», que agrupan los casos de la enumeración.",
+        "Usa “alimentos” y “bebidas”, que agrupan los casos de la enumeración.",
         "Añade otro elemento a la lista; alarga la enumeración en vez de generalizarla.",
         "Cambia el sentido: sugiere que comieron lo que encontraron en el bosque."
       ],
-      "solution": "Generalizar es reemplazar una lista de casos por una palabra que los abarque; «alimentos y bebidas» lo logra sin cambiar el hecho narrado.",
+      "solution": "Generalizar es reemplazar una lista de casos por una palabra que los abarque; “alimentos y bebidas” lo logra sin cambiar el hecho narrado.",
       "hint": "Piensa qué palabra agrupa tortas, fruta y agua de jamaica.",
       "operation": "generalización"
     },
@@ -89,7 +89,7 @@
       ],
       "answer": 3,
       "explanations": [
-        "«Pero» introduce una oposición que no existe entre limpiar y divertirse.",
+        "“Pero” introduce una oposición que no existe entre limpiar y divertirse.",
         "Junta dos oraciones sin nexo ni puntuación; queda una construcción incorrecta.",
         "Pierde la idea de que aprendieron a cuidar el lugar y cambia la causa de la diversión.",
         "Une ambas ideas con un nexo adecuado y conserva toda la información."
@@ -107,7 +107,7 @@
         }
       ],
       "b": -1.6,
-      "stem": "¿Cuál reescritura de (2) concreta mejor «repartimos las tareas entre todos»?",
+      "stem": "¿Cuál reescritura de (2) concreta mejor “repartimos las tareas entre todos”?",
       "options": [
         "(2): Llegamos a las nueve de la mañana y nos organizamos en equipos: unos prepararon el almuerzo, otros armaron los juegos y otros señalaron el sendero.",
         "(2): Llegamos a las nueve de la mañana y todos hicimos varias cosas.",
@@ -117,7 +117,7 @@
       "answer": 0,
       "explanations": [
         "Detalla qué hizo cada equipo, lo que vuelve concreta la idea de repartir tareas.",
-        "Sigue siendo vaga: «varias cosas» no precisa nada.",
+        "Sigue siendo vaga: “varias cosas” no precisa nada.",
         "Contradice el enunciado original: ya no se reparten tareas entre todos.",
         "Niega la idea original en lugar de precisarla."
       ],

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el pronombre correcto: «A Elena ___ regalé un libro de poemas».",
+  "stem": "Elige el pronombre correcto: “A Elena ___ regalé un libro de poemas”.",
   "options": [
     "la",
     "lo",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "«La» es pronombre de objeto directo; aquí es indirecto (laísmo).",
-    "«Lo» es acusativo y no corresponde al complemento indirecto.",
-    "«Les» es plural y concuerda con otro número.",
-    "Correcta. «Le» es pronombre de complemento indirecto singular."
+    "“La” es pronombre de objeto directo; aquí es indirecto (laísmo).",
+    "“Lo” es acusativo y no corresponde al complemento indirecto.",
+    "“Les” es plural y concuerda con otro número.",
+    "Correcta. “Le” es pronombre de complemento indirecto singular."
   ],
-  "solution": "El complemento indirecto de tercera persona singular es «le», sin distinción de género.",
+  "solution": "El complemento indirecto de tercera persona singular es “le”, sin distinción de género.",
   "hint": "¿Qué se regala y a quién?"
 }

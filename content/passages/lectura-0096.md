@@ -11,7 +11,7 @@ source:
   batch: 2026-12-14-vyre-cc
 ---
 Martes, 8 de marzo. Hoy empaqué la sala. Es curioso: lo que parecía un
-mueble enorme cabe, desarmado, en tres cajas medianas. Escribí «SALA»
+mueble enorme cabe, desarmado, en tres cajas medianas. Escribí “SALA”
 con plumón negro en cada una y sentí una especie de vértigo, como si
 hubiera guardado una conversación que aún no terminaba.
 
@@ -22,10 +22,10 @@ pusiéramos ya en un llavero nuevo; me miró como si hubiera propuesto
 vender al perro. Dejé la repisa en paz.
 
 Jueves, 10. Encontré detrás del ropero una libreta de mi hermano, de
-cuando tenía nueve años. Estaba llena de listas: «cosas que haré
-cuando sea grande», «insectos que he visto», «cosas que le prometo a
-Tomás». Tomás es su perro. En la última página, con letra torcida,
-decía: «No dejaré que se muera nunca». El perro murió hace cuatro
+cuando tenía nueve años. Estaba llena de listas: “cosas que haré
+cuando sea grande”, “insectos que he visto”, “cosas que le prometo a
+Tomás”. Tomás es su perro. En la última página, con letra torcida,
+decía: “No dejaré que se muera nunca”. El perro murió hace cuatro
 años. Mi hermano ni se acuerda de la libreta. La guardé en mi mochila,
 no en una caja. No sé por qué lo hice.
 
@@ -41,7 +41,7 @@ pasillo.
 Sábado, 12. Primera noche en la casa nueva. Todo huele a pintura y a
 cartón. Mamá colgó las llaves en un gancho de la cocina; no hay repisa
 en la entrada. Se quedó mirando el gancho un rato largo y luego dijo,
-sin dirigirse a nadie: «Bueno, esto también sirve». Entendí que estaba
+sin dirigirse a nadie: “Bueno, esto también sirve”. Entendí que estaba
 aprendiendo algo, y que no era fácil para ella. Mi hermano preguntó si
 podía escoger el cuarto de la ventana; mamá dijo que sí antes de que
 terminara la pregunta, y supe que había ensayado esa respuesta.

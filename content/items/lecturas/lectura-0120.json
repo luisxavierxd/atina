@@ -52,7 +52,7 @@
         }
       ],
       "b": -0.2,
-      "stem": "En el cuarto párrafo, ¿qué significa que las cápsulas «encarecen» (línea 21) la mezcla?",
+      "stem": "En el cuarto párrafo, ¿qué significa que las cápsulas “encarecen” (línea 21) la mezcla?",
       "options": [
         "la hacen más resistente",
         "la vuelven más espesa",
@@ -66,7 +66,7 @@
         "No se menciona el transporte.",
         "Se habla enseguida del costo: el metro cúbico costaría entre 20 y 30 por ciento más."
       ],
-      "solution": "El sentido de «encarecer» se confirma por el aumento porcentual del costo.",
+      "solution": "El sentido de “encarecer” se confirma por el aumento porcentual del costo.",
       "hint": "Observa la cifra que aparece en la misma oración."
     },
     {
@@ -93,7 +93,7 @@
         "La afirmación es exagerada: sólo se habla de grietas pequeñas."
       ],
       "solution": "El argumento se presenta en el quinto párrafo.",
-      "hint": "Relee el párrafo que empieza con «Aun así»."
+      "hint": "Relee el párrafo que empieza con “Aun así”."
     },
     {
       "qid": "q4",
@@ -132,10 +132,10 @@
       "b": 0.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 20–22: «Las cápsulas encarecen la mezcla; los primeros cálculos indican que el metro cúbico costaría entre un 20 y un 30 por ciento más.»",
-        "Líneas 28–30: «Si el material prolonga la vida de una obra y reduce el número de reparaciones, el costo total a lo largo de cincuenta años podría resultar menor.»",
-        "Líneas 18–19: «En pruebas de laboratorio, fisuras de hasta 0.8 milímetros quedaron selladas en unas tres semanas.»",
-        "Líneas 4–6: «Reparar un puente o un túnel afectado exige cerrar el paso, y su costo puede ser varias veces el de haberlo atendido a tiempo.»"
+        "Líneas 20–22: “Las cápsulas encarecen la mezcla; los primeros cálculos indican que el metro cúbico costaría entre un 20 y un 30 por ciento más.”",
+        "Líneas 28–30: “Si el material prolonga la vida de una obra y reduce el número de reparaciones, el costo total a lo largo de cincuenta años podría resultar menor.”",
+        "Líneas 18–19: “En pruebas de laboratorio, fisuras de hasta 0.8 milímetros quedaron selladas en unas tres semanas.”",
+        "Líneas 4–6: “Reparar un puente o un túnel afectado exige cerrar el paso, y su costo puede ser varias veces el de haberlo atendido a tiempo.”"
       ],
       "answer": 1,
       "explanations": [
@@ -145,7 +145,7 @@
         "Describe el costo de una reparación tardía, pero no justifica el material."
       ],
       "solution": "La evidencia debe vincular menos reparaciones con costo total.",
-      "hint": "Busca la oración con «cincuenta años».",
+      "hint": "Busca la oración con “cincuenta años”.",
       "evidenceFor": "q4"
     },
     {
@@ -167,7 +167,7 @@
       "answer": 1,
       "explanations": [
         "Eso se explica en el primer párrafo.",
-        "Empieza con «conviene no entusiasmarse de más» y enumera costo, grietas anchas y pruebas limitadas.",
+        "Empieza con “conviene no entusiasmarse de más” y enumera costo, grietas anchas y pruebas limitadas.",
         "El funcionamiento se describe en el segundo y el tercero.",
         "El texto no concluye que deba abandonarse."
       ],

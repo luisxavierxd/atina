@@ -26,7 +26,7 @@
         }
       ],
       "b": -1.5,
-      "stem": "En el primer párrafo del Texto A, la palabra «arrasó» (línea 7) significa",
+      "stem": "En el primer párrafo del Texto A, la palabra “arrasó” (línea 7) significa",
       "options": [
         "rodeó con rapidez.",
         "destruyó por completo.",
@@ -36,11 +36,11 @@
       "answer": 1,
       "explanations": [
         "Incorrecta: el texto no señala que el fuego solo cercara las manzanas, sino que produjo una pérdida severa.",
-        "Correcta: en el contexto del siniestro de 1887 y la «pérdida» mencionada enseguida, «arrasó» equivale a «destruyó por completo».",
+        "Correcta: en el contexto del siniestro de 1887 y la “pérdida” mencionada enseguida, “arrasó” equivale a “destruyó por completo”.",
         "Incorrecta: aunque el fuego produce luz, la oración describe el daño material que sufrió el pueblo.",
         "Incorrecta: las cubetas de agua se mencionan después como respuesta al incendio, no como sentido de esa palabra."
       ],
-      "solution": "El primer párrafo del Texto A señala que el siniestro de 1887 causó una «pérdida» en tres manzanas cercanas a la plaza principal, por lo que «arrasó» significa «destruyó por completo».",
+      "solution": "El primer párrafo del Texto A señala que el siniestro de 1887 causó una “pérdida” en tres manzanas cercanas a la plaza principal, por lo que “arrasó” significa “destruyó por completo”.",
       "hint": "Revisa la oración donde aparece la palabra y la frase inmediata siguiente del Texto A para notar el daño que causó el incendio de 1887."
     },
     {
@@ -66,7 +66,7 @@
         "Incorrecta: la destrucción de tres manzanas ocurrió en octubre de 1887, antes de fundarse el cuerpo de bomberos.",
         "Incorrecta: los domingos se hacían los entrenamientos, mientras que la rifa pública sirvió para comprar el equipo inicial."
       ],
-      "solution": "En el tercer párrafo del Texto A se indica que entre 1890 y 1900 «se registraron catorce conatos de incendio en talleres y cocinas, pero ninguno se propagó más allá de un solo inmueble».",
+      "solution": "En el tercer párrafo del Texto A se indica que entre 1890 y 1900 “se registraron catorce conatos de incendio en talleres y cocinas, pero ninguno se propagó más allá de un solo inmueble”.",
       "hint": "Busca los años 1890 y 1900 en el último párrafo del Texto A y verifica cuál fue el alcance de esos incendios."
     },
     {
@@ -106,10 +106,10 @@
       "b": -1.1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 28–30: «apagar el fuego a tiempo importó menos que impedir que las llamas saltaran de una casa a otra»",
-        "Línea 33: «Las nuevas techumbres debían llevar teja de barro en lugar de tejamanil»",
-        "Líneas 35–36: «Para 1895, más de la mitad del centro ya cumplía con estas medidas»",
-        "Líneas 40–41: «mientras las pesadas bombas de ruedas tardaban en subir por los callejones estrechos y empinados»"
+        "Líneas 28–30: “apagar el fuego a tiempo importó menos que impedir que las llamas saltaran de una casa a otra”",
+        "Línea 33: “Las nuevas techumbres debían llevar teja de barro en lugar de tejamanil”",
+        "Líneas 35–36: “Para 1895, más de la mitad del centro ya cumplía con estas medidas”",
+        "Líneas 40–41: “mientras las pesadas bombas de ruedas tardaban en subir por los callejones estrechos y empinados”"
       ],
       "answer": 3,
       "explanations": [
@@ -118,7 +118,7 @@
         "Incorrecta: este fragmento indica el grado de cumplimiento de la ordenanza en 1895, sin referirse a las calles.",
         "Correcta: relaciona de forma directa el peso de las bombas y los callejones estrechos y empinados con la tardanza del equipo."
       ],
-      "solution": "El fragmento «mientras las pesadas bombas de ruedas tardaban en subir por los callejones estrechos y empinados» respalda directamente que la forma y la pendiente de las calles retrasaban la llegada del equipo de los bomberos.",
+      "solution": "El fragmento “mientras las pesadas bombas de ruedas tardaban en subir por los callejones estrechos y empinados” respalda directamente que la forma y la pendiente de las calles retrasaban la llegada del equipo de los bomberos.",
       "hint": "Busca en el tercer párrafo del Texto B la frase que relaciona las bombas de ruedas con los callejones del pueblo.",
       "evidenceFor": "q3"
     },

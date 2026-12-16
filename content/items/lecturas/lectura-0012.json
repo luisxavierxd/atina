@@ -27,7 +27,7 @@
         }
       ],
       "b": -0.6,
-      "stem": "En la línea 8 del Texto A, la palabra «legibilidad» se refiere a",
+      "stem": "En la línea 8 del Texto A, la palabra “legibilidad” se refiere a",
       "options": [
         "la claridad para comprender cómo era y funcionaba un espacio histórico.",
         "la facilidad para leer en voz alta las inscripciones grabadas en piedra.",
@@ -36,12 +36,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta. En el primer párrafo se señala que las piedras dispersas causan perplejidad y dificultan imaginar el espacio; devolver «legibilidad» significa hacerlo claro y comprensible para el visitante.",
+        "Correcta. En el primer párrafo se señala que las piedras dispersas causan perplejidad y dificultan imaginar el espacio; devolver “legibilidad” significa hacerlo claro y comprensible para el visitante.",
         "Incorrecta. Toma el término en un sentido literal relacionado con leer textos escritos, pero el párrafo habla de comprender columnas, estucos y usos del espacio, no inscripciones.",
-        "Incorrecta. Confunde «legibilidad» con «legalidad»; el texto no aborda permisos ni trámites administrativos en ese fragmento.",
-        "Incorrecta. Aunque se mencione reconstruir, «legibilidad» alude a la posibilidad de interpretar el lugar, no a la resistencia física de los materiales."
+        "Incorrecta. Confunde “legibilidad” con “legalidad”; el texto no aborda permisos ni trámites administrativos en ese fragmento.",
+        "Incorrecta. Aunque se mencione reconstruir, “legibilidad” alude a la posibilidad de interpretar el lugar, no a la resistencia física de los materiales."
       ],
-      "solution": "El párrafo contrapone la perplejidad ante piedras dispersas con las reconstrucciones que permiten comprender el espacio; por ello, «legibilidad» equivale a claridad interpretativa.",
+      "solution": "El párrafo contrapone la perplejidad ante piedras dispersas con las reconstrucciones que permiten comprender el espacio; por ello, “legibilidad” equivale a claridad interpretativa.",
       "hint": "Observa qué problema enfrenta el visitante al inicio del Texto A y qué buscan resolver las reconstrucciones integrales."
     },
     {
@@ -90,7 +90,7 @@
       "explanations": [
         "Incorrecta. El autor del Texto B valora positivamente los recorridos virtuales en el párrafo final y no afirma que las excavaciones los vuelvan innecesarios.",
         "Incorrecta. El informe no compara costos económicos entre conservar y reconstruir.",
-        "Correcta. El informe se introduce justo después de señalar «la fragilidad de nuestras suposiciones» para mostrar con cifras que la mayoría de los proyectos revisados debieron corregirse al surgir nueva evidencia.",
+        "Correcta. El informe se introduce justo después de señalar “la fragilidad de nuestras suposiciones” para mostrar con cifras que la mayoría de los proyectos revisados debieron corregirse al surgir nueva evidencia.",
         "Incorrecta. Aunque menciona tejados, vanos y colores, no busca oponer técnicas constructivas de distintas épocas, sino evidenciar errores en las hipótesis reconstructoras."
       ],
       "solution": "El segundo párrafo del Texto B abre afirmando que el peligro radica en la fragilidad de las suposiciones y cita de inmediato el informe de Miravalle para sustentar esa idea con hechos.",
@@ -133,17 +133,17 @@
       "b": 0.1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 32–33: «En la práctica, el monumento se convierte en una escenografía que promete claridad, pero pierde rigor.»",
-        "Líneas 39–42: «Además, toda arquitectura antigua funciona como un palimpsesto: conserva en sus grietas, añadidos y derrumbes la huella de incendios, abandonos y usos cambiantes.»",
-        "Líneas 42–43: «Borrar esas cicatrices para devolver el edificio a un supuesto estado original suprime siglos enteros de historia viva.»",
-        "Líneas 45–47: «Hoy existen maquetas táctiles, recorridos virtuales portátiles y salas de interpretación anexas que permiten imaginar el volumen perdido sin alterar un solo bloque antiguo.»"
+        "Líneas 32–33: “En la práctica, el monumento se convierte en una escenografía que promete claridad, pero pierde rigor.”",
+        "Líneas 39–42: “Además, toda arquitectura antigua funciona como un palimpsesto: conserva en sus grietas, añadidos y derrumbes la huella de incendios, abandonos y usos cambiantes.”",
+        "Líneas 42–43: “Borrar esas cicatrices para devolver el edificio a un supuesto estado original suprime siglos enteros de historia viva.”",
+        "Líneas 45–47: “Hoy existen maquetas táctiles, recorridos virtuales portátiles y salas de interpretación anexas que permiten imaginar el volumen perdido sin alterar un solo bloque antiguo.”"
       ],
       "answer": 3,
       "explanations": [
         "Incorrecta. Este fragmento critica el efecto de las reconstrucciones sobre el rigor histórico, pero no muestra cómo acercar el patrimonio sin modificar el original.",
         "Incorrecta. Describe el valor histórico de las huellas acumuladas en un edificio antiguo, sin mencionar alternativas para acercarlo al público.",
         "Incorrecta. Explica lo que se pierde al eliminar las marcas del paso del tiempo, pero no indica cómo ayudar al visitante a comprender la ruina sin intervenirla.",
-        "Correcta. Enumera recursos concretos que permiten al público imaginar el edificio original «sin alterar un solo bloque antiguo», lo que sustenta directamente la inferencia anterior."
+        "Correcta. Enumera recursos concretos que permiten al público imaginar el edificio original “sin alterar un solo bloque antiguo”, lo que sustenta directamente la inferencia anterior."
       ],
       "solution": "La cuarta cita demuestra que el autor propone medios alternativos (maquetas, recorridos virtuales y salas anexas) para acercar el patrimonio sin tocar la estructura original.",
       "hint": "Elige la cita del Texto B que muestre cómo ayudar al público a imaginar el edificio sin tocar los restos antiguos.",

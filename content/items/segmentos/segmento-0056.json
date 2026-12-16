@@ -62,12 +62,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "El conector «por lo tanto» indica consecuencia, pero ambas ideas son efectos del mismo hecho.",
+        "El conector “por lo tanto” indica consecuencia, pero ambas ideas son efectos del mismo hecho.",
         "Es una enumeración con comas sin nexos que vuelve confusa la oración.",
-        "Fusiona ambas ideas con «además de» sin repetir el sujeto y conserva toda la información.",
+        "Fusiona ambas ideas con “además de” sin repetir el sujeto y conserva toda la información.",
         "Omite los efectos sobre la concentración y la memoria."
       ],
-      "solution": "La clave une los dos efectos con «además de», evita repetir «Dormir poco» y no pierde información.",
+      "solution": "La clave une los dos efectos con “además de”, evita repetir “Dormir poco” y no pierde información.",
       "hint": "Revisa que el conector no cambie la relación y que no se pierda información.",
       "operation": "integración"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 1,
       "explanations": [
-        "Es demasiado vaga; «cosas» no conserva la idea de aparatos con pantalla.",
-        "«Pantallas» abarca el celular, la tableta y la computadora sin perder precisión.",
+        "Es demasiado vaga; “cosas” no conserva la idea de aparatos con pantalla.",
+        "“Pantallas” abarca el celular, la tableta y la computadora sin perder precisión.",
         "Solo conserva uno de los casos, por lo que reduce información en lugar de generalizar.",
         "Añade un caso más; amplía la enumeración en vez de generalizarla."
       ],
-      "solution": "Generalizar es reemplazar una lista por un término que la abarque; «pantallas» lo logra y además enlaza con (6).",
+      "solution": "Generalizar es reemplazar una lista por un término que la abarque; “pantallas” lo logra y además enlaza con (6).",
       "hint": "Busca la palabra que englobe todos los aparatos mencionados.",
       "operation": "generalización"
     },
@@ -121,7 +121,7 @@
         "Cambia el propósito por uno ajeno al tema.",
         "Concreta dos funciones del sueño relacionadas con el aprendizaje y la recuperación."
       ],
-      "solution": "Particularizar sustituye la expresión «funcionar bien» por funciones concretas del sueño.",
+      "solution": "Particularizar sustituye la expresión “funcionar bien” por funciones concretas del sueño.",
       "hint": "Descarta las opciones que inventan datos o se alejan del tema.",
       "operation": "particularización"
     }

@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
     "reviewer": "copilot:auto",
-    "notes": "llm: q1: nota: En las líneas 12–13, «actúa como aislante, y por ello su hielo se funde» expresa una relación causal confusa. | llm: q2: nota: En las líneas 12–13, «actúa como aislante, y por ello su hielo se funde» expresa una relación causal confusa. | llm: q3: nota: En las líneas 12–13, «actúa como aislante, y por ello su hielo se funde» expresa una relación causal confusa."
+    "notes": "llm: q1: nota: En las líneas 12–13, “actúa como aislante, y por ello su hielo se funde” expresa una relación causal confusa. | llm: q2: nota: En las líneas 12–13, “actúa como aislante, y por ello su hielo se funde” expresa una relación causal confusa. | llm: q3: nota: En las líneas 12–13, “actúa como aislante, y por ello su hielo se funde” expresa una relación causal confusa."
   },
   "passageId": "lectura-0105",
   "questions": [
@@ -42,7 +42,7 @@
         "Resume la hipótesis atractiva y las dudas sobre ella."
       ],
       "solution": "El texto plantea una hipótesis y la contrasta con la evidencia disponible.",
-      "hint": "Piensa en el contraste entre «lo observado» y «lo deseado»."
+      "hint": "Piensa en el contraste entre “lo observado” y “lo deseado”."
     },
     {
       "qid": "q2",
@@ -81,10 +81,10 @@
       "b": 1.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 21–23: «Se ha medido el caudal en pocos manantiales, y casi nunca durante más de dos o tres temporadas»",
-        "Líneas 27–29: «la propia capa de roca que protege el hielo podría dejar de hacerlo si el calentamiento alcanza el suelo en profundidad»",
-        "Líneas 12–13: «está cubierto por una capa de bloques de uno o dos metros que actúa como aislante, y por ello su hielo se funde»",
-        "Líneas 17–19: «en ciertos arroyos de montaña, el caudal de finales del verano proviene en buena medida de manantiales que brotan al pie de estas masas»"
+        "Líneas 21–23: “Se ha medido el caudal en pocos manantiales, y casi nunca durante más de dos o tres temporadas”",
+        "Líneas 27–29: “la propia capa de roca que protege el hielo podría dejar de hacerlo si el calentamiento alcanza el suelo en profundidad”",
+        "Líneas 12–13: “está cubierto por una capa de bloques de uno o dos metros que actúa como aislante, y por ello su hielo se funde”",
+        "Líneas 17–19: “en ciertos arroyos de montaña, el caudal de finales del verano proviene en buena medida de manantiales que brotan al pie de estas masas”"
       ],
       "answer": 1,
       "explanations": [
@@ -120,8 +120,8 @@
         "Después de presentar la hipótesis, enumera por qué aún no puede darse por segura.",
         "No propone ninguna solución técnica."
       ],
-      "solution": "El cuarto párrafo comienza con «Conviene, sin embargo, separar lo observado de lo deseado».",
-      "hint": "Fíjate en el conector «sin embargo»."
+      "solution": "El cuarto párrafo comienza con “Conviene, sin embargo, separar lo observado de lo deseado”.",
+      "hint": "Fíjate en el conector “sin embargo”."
     },
     {
       "qid": "q5",
@@ -132,7 +132,7 @@
         }
       ],
       "b": 1.3,
-      "stem": "En el quinto párrafo, ¿qué significa «apostara» (línea 32) en «Una comunidad que apostara su agua a un glaciar de roca»?",
+      "stem": "En el quinto párrafo, ¿qué significa “apostara” (línea 32) en “Una comunidad que apostara su agua a un glaciar de roca”?",
       "options": [
         "compitiera con él por el agua",
         "arriesgara su suministro confiando en él",
@@ -146,7 +146,7 @@
         "No se habla de ahorro de agua.",
         "No se menciona ningún pago."
       ],
-      "solution": "La frase sigue con «correría el riesgo de construir sobre una promesa».",
+      "solution": "La frase sigue con “correría el riesgo de construir sobre una promesa”.",
       "hint": "Fíjate en la idea de riesgo que aparece después."
     },
     {

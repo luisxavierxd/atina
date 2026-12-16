@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Completa el enunciado respetando la concordancia verbal de la norma culta: «Durante la asamblea ___ a los representantes estatales y ___ las reformas al reglamento interno».",
+  "stem": "Completa el enunciado respetando la concordancia verbal de la norma culta: “Durante la asamblea ___ a los representantes estatales y ___ las reformas al reglamento interno”.",
   "options": [
     "se convocaron / se aprobaron",
     "se convocó / se aprobó",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "Pluraliza erróneamente «se convocaron»: al existir un complemento directo de persona precedido de «a» («a los representantes»), la oración es impersonal y exige verbo en singular.",
-    "Acierta en la impersonal refleja («se convocó»), pero deja en singular la pasiva refleja («se aprobó»), incumpliendo la concordancia con su sujeto plural «las reformas».",
-    "Distingue correctamente ambos esquemas: usa singular en la oración impersonal con complemento directo preposicional («se convocó a los representantes») y plural en la pasiva refleja con sujeto paciente plural («se aprobaron las reformas»).",
+    "Pluraliza erróneamente “se convocaron”: al existir un complemento directo de persona precedido de “a” (“a los representantes”), la oración es impersonal y exige verbo en singular.",
+    "Acierta en la impersonal refleja (“se convocó”), pero deja en singular la pasiva refleja (“se aprobó”), incumpliendo la concordancia con su sujeto plural “las reformas”.",
+    "Distingue correctamente ambos esquemas: usa singular en la oración impersonal con complemento directo preposicional (“se convocó a los representantes”) y plural en la pasiva refleja con sujeto paciente plural (“se aprobaron las reformas”).",
     "Invierte ambas reglas normativas: pluraliza la construcción impersonal e inmoviliza en singular la pasiva refleja."
   ],
-  "solution": "En las oraciones impersonales con «se» que llevan un complemento directo de persona introducido por «a», el verbo va siempre en singular («se convocó a los representantes»). En cambio, en las pasivas reflejas, el verbo debe concordar en número con su sujeto paciente («se aprobaron las reformas»).",
-  "hint": "Distingue entre una construcción impersonal con «se» (cuando hay un complemento directo de persona precedido de «a») y una pasiva refleja (cuyo verbo sí concuerda con el sujeto paciente)."
+  "solution": "En las oraciones impersonales con “se” que llevan un complemento directo de persona introducido por “a”, el verbo va siempre en singular (“se convocó a los representantes”). En cambio, en las pasivas reflejas, el verbo debe concordar en número con su sujeto paciente (“se aprobaron las reformas”).",
+  "hint": "Distingue entre una construcción impersonal con “se” (cuando hay un complemento directo de persona precedido de “a”) y una pasiva refleja (cuyo verbo sí concuerda con el sujeto paciente)."
 }

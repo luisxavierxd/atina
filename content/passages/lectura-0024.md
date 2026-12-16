@@ -21,8 +21,8 @@ nadie necesitaba comparar.
 El ferrocarril cambió eso. En la región de Valleclaro, la primera línea
 férrea se inauguró en 1884 y unió seis poblaciones en un trayecto de apenas
 tres horas. Los horarios impresos en los carteles de la estación de cada
-pueblo eran distintos entre sí, de modo que un pasajero que salía «a las
-ocho» de un extremo podía descubrir, al llegar, que el reloj local marcaba
+pueblo eran distintos entre sí, de modo que un pasajero que salía “a las
+ocho” de un extremo podía descubrir, al llegar, que el reloj local marcaba
 una hora que no coincidía con su cuenta. Los cronistas de la época
 registraron más de un viajero que perdió su conexión por confiar en el
 reloj equivocado.
@@ -32,7 +32,7 @@ estaciones se regirían por el reloj de la estación central, que se ajustaba
 cada mañana mediante una señal enviada por telégrafo. Las campanas de las
 iglesias tardaron más en someterse. Según los registros municipales, el
 cabildo de Santa Inés rechazó durante cuatro años cambiar su toque, con el
-argumento de que «la hora del cielo no se negocia en un despacho».
+argumento de que “la hora del cielo no se negocia en un despacho”.
 
 No todos vieron en la medida un abuso. Los comerciantes la recibieron con
 alivio, pues podían coordinar entregas y cobros con mayor precisión. Los

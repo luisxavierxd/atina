@@ -36,9 +36,9 @@
       "answer": 2,
       "explanations": [
         "Presenta el abandono del sistema como consecuencia de que cada ciudad fijaba su hora, lo cual altera la causa real (el ferrocarril) y omite las diferencias de minutos.",
-        "«De modo que» presenta el ferrocarril como efecto de las diferencias de minutos; la relación causal está invertida.",
-        "«Pero» marca el contraste entre el sistema que funcionaba y la llegada del ferrocarril, y «porque» da la razón del abandono sin perder datos.",
-        "Reubica «con diferencias de minutos» junto al ferrocarril, lo que cambia el sentido y omite información."
+        "“De modo que” presenta el ferrocarril como efecto de las diferencias de minutos; la relación causal está invertida.",
+        "“Pero” marca el contraste entre el sistema que funcionaba y la llegada del ferrocarril, y “porque” da la razón del abandono sin perder datos.",
+        "Reubica “con diferencias de minutos” junto al ferrocarril, lo que cambia el sentido y omite información."
       ],
       "solution": "La clave conserva todos los datos y expresa el contraste (sistema funcional frente a ferrocarril) y la causa del abandono.",
       "hint": "Distingue qué es el contraste y qué es la causa del abandono.",
@@ -122,7 +122,7 @@
         "Es un dato administrativo que no desarrolla el valor señalado."
       ],
       "solution": "La adición debe reforzar y concretar lo dicho en (10); la clave ilustra el beneficio con un caso cotidiano.",
-      "hint": "Busca el enunciado que desarrolle el valor de la «convención».",
+      "hint": "Busca el enunciado que desarrolle el valor de la “convención”.",
       "operation": "adición"
     }
   ]

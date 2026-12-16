@@ -62,12 +62,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "«Sin embargo» indica oposición, pero ambas acciones se suman; además hay coma en lugar de punto o punto y coma.",
-        "«Por lo tanto» presenta la segunda acción como consecuencia de la primera, relación inexistente.",
-        "Coordina dos acciones complementarias dependientes de «conviene» y conserva todos los datos.",
-        "Elimina detalles esenciales («activamente», «propia postura», «antes de leer»)."
+        "“Sin embargo” indica oposición, pero ambas acciones se suman; además hay coma en lugar de punto o punto y coma.",
+        "“Por lo tanto” presenta la segunda acción como consecuencia de la primera, relación inexistente.",
+        "Coordina dos acciones complementarias dependientes de “conviene” y conserva todos los datos.",
+        "Elimina detalles esenciales (“activamente”, “propia postura”, “antes de leer”)."
       ],
-      "solution": "Ambas estrategias son complementarias y se coordinan con «y» bajo un mismo verbo principal.",
+      "solution": "Ambas estrategias son complementarias y se coordinan con “y” bajo un mismo verbo principal.",
       "hint": "Revisa si la relación es de oposición, de consecuencia o de suma.",
       "operation": "integración"
     },
@@ -116,13 +116,13 @@
       ],
       "answer": 0,
       "explanations": [
-        "«Preferencias» agrupa gustos, ideas políticas y amistades y conserva la idea de afinidad.",
+        "“Preferencias” agrupa gustos, ideas políticas y amistades y conserva la idea de afinidad.",
         "Elimina la afinidad, que es la clave del fenómeno.",
         "Alarga la enumeración en vez de generalizarla.",
         "Cambia lo que hacen los algoritmos: de mostrar a ocultar."
       ],
       "solution": "Generalizar es sustituir la lista por una categoría que la abarque sin alterar el mecanismo descrito.",
-      "hint": "Busca una palabra que englobe gustos, ideas y amistades y mantenga «afines».",
+      "hint": "Busca una palabra que englobe gustos, ideas y amistades y mantenga “afines”.",
       "operation": "generalización"
     }
   ]

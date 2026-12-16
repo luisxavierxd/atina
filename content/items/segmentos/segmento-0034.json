@@ -35,13 +35,13 @@
       ],
       "answer": 1,
       "explanations": [
-        "«Aunque» presenta como oposición lo que es suma de ventajas y omite datos.",
+        "“Aunque” presenta como oposición lo que es suma de ventajas y omite datos.",
         "Reúne ambos argumentos de los defensores sin repetir el sujeto.",
-        "«Por lo tanto» establece una consecuencia injustificada.",
+        "“Por lo tanto” establece una consecuencia injustificada.",
         "Mezcla la postura de los críticos y deja comas entre cláusulas."
       ],
-      "solution": "La clave suma ambos argumentos con «y que» y conserva todos los datos.",
-      "hint": "Revisa que se mantenga el sujeto («sus defensores») y no se mezclen posturas.",
+      "solution": "La clave suma ambos argumentos con “y que” y conserva todos los datos.",
+      "hint": "Revisa que se mantenga el sujeto (“sus defensores”) y no se mezclen posturas.",
       "operation": "integración"
     },
     {
@@ -62,7 +62,7 @@
       ],
       "answer": 0,
       "explanations": [
-        "Resume las actividades en «asuntos personales y familiares».",
+        "Resume las actividades en “asuntos personales y familiares”.",
         "Sobregeneraliza y cambia el sentido.",
         "Mantiene la enumeración.",
         "Particulariza con un caso ajeno al original."
@@ -80,7 +80,7 @@
         }
       ],
       "b": 1.9,
-      "stem": "¿Cuál reescritura de (6) concreta el «modelo intermedio» de forma coherente con el resto?",
+      "stem": "¿Cuál reescritura de (6) concreta el “modelo intermedio” de forma coherente con el resto?",
       "options": [
         "(6): Quizá lo que más conviene es un modelo mixto, con todos los días presenciales para coordinar al equipo.",
         "(6): Quizá lo que más conviene es un modelo mixto, que aproveche las ventajas de ambas modalidades.",

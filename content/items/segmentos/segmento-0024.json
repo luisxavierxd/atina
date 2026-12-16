@@ -62,12 +62,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecto. El conector «por lo tanto» expresa una relación de consecuencia, no de contraste entre la función anterior y la oferta actual.",
-        "Incorrecto. Al sustituir «también» por «ya solo», se altera el sentido original y se afirma falsamente que ya no prestan libros impresos.",
-        "Correcto. El conector concesivo «Aunque» enlaza con fluidez el pasado y el presente, conserva intacta la información de ambos enunciados y mantiene la idea de ampliación de servicios.",
-        "Incorrecto. El conector causal «porque» produce una relación ilógica, pues la situación actual no puede ser la causa de lo que ocurría antes."
+        "Incorrecto. El conector “por lo tanto” expresa una relación de consecuencia, no de contraste entre la función anterior y la oferta actual.",
+        "Incorrecto. Al sustituir “también” por “ya solo”, se altera el sentido original y se afirma falsamente que ya no prestan libros impresos.",
+        "Correcto. El conector concesivo “Aunque” enlaza con fluidez el pasado y el presente, conserva intacta la información de ambos enunciados y mantiene la idea de ampliación de servicios.",
+        "Incorrecto. El conector causal “porque” produce una relación ilógica, pues la situación actual no puede ser la causa de lo que ocurría antes."
       ],
-      "solution": "Unir (2) y (3) mediante el conector concesivo «Aunque» elimina la fragmentación entre dos oraciones breves y hace explícito el contraste entre la función tradicional y los servicios digitales actuales sin alterar el sentido.",
+      "solution": "Unir (2) y (3) mediante el conector concesivo “Aunque” elimina la fragmentación entre dos oraciones breves y hace explícito el contraste entre la función tradicional y los servicios digitales actuales sin alterar el sentido.",
       "hint": "Fíjate en la relación lógica entre (2) y (3) —un contraste en el tiempo sin que lo nuevo elimine lo anterior— y comprueba qué conector la expresa sin cambiar el significado.",
       "operation": "integración"
     },
@@ -89,7 +89,7 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcto. La expresión «diversas actividades culturales y de capacitación práctica» engloba con precisión tanto las propuestas recreativas y artísticas como los talleres y asesorías mencionadas originalmente.",
+        "Correcto. La expresión “diversas actividades culturales y de capacitación práctica” engloba con precisión tanto las propuestas recreativas y artísticas como los talleres y asesorías mencionadas originalmente.",
         "Incorrecto. Reduce indebidamente el alcance de la enumeración, pues excluye el cine, los talleres de cómputo y las asesorías en línea, y restringe el público a los niños.",
         "Incorrecto. Distorsiona el sentido del enunciado al atribuir a las bibliotecas programas académicos formales que no corresponden a los ejemplos listados.",
         "Incorrecto. Elimina el enlace cohesivo con el enunciado previo y recurre a una formulación vaga y coloquial que empobrece la precisión informativa del texto."
@@ -107,7 +107,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "El enunciado (6) señala de manera muy general que las bibliotecas enfrentan «carencias importantes». ¿Qué reescritura particulariza mejor esta idea con ejemplos concretos y pertinentes?",
+      "stem": "El enunciado (6) señala de manera muy general que las bibliotecas enfrentan “carencias importantes”. ¿Qué reescritura particulariza mejor esta idea con ejemplos concretos y pertinentes?",
       "options": [
         "(6): Sin embargo, muchos de estos recintos en México enfrentan diversas dificultades relevantes y problemas significativos que limitan el alcance y la calidad de su labor cotidiana.",
         "(6): Sin embargo, muchos de estos recintos en México carecen de cafeterías de especialidad y estacionamientos subterráneos, lo que limita el alcance y la calidad de su labor cotidiana.",
@@ -116,13 +116,13 @@
       ],
       "answer": 3,
       "explanations": [
-        "Incorrecto. Solo sustituye «carencias importantes» por sinónimos igualmente abstractos («dificultades relevantes y problemas significativos»), por lo que no particulariza la idea.",
+        "Incorrecto. Solo sustituye “carencias importantes” por sinónimos igualmente abstractos (“dificultades relevantes y problemas significativos”), por lo que no particulariza la idea.",
         "Incorrecto. Introduce ejemplos irrelevantes que no corresponden a las necesidades esenciales ni a la función social de una biblioteca pública.",
-        "Incorrecto. Contradice el sentido adversativo de «Sin embargo» y rompe la coherencia con el enunciado (7), que pide fortalecer su financiamiento.",
+        "Incorrecto. Contradice el sentido adversativo de “Sin embargo” y rompe la coherencia con el enunciado (7), que pide fortalecer su financiamiento.",
         "Correcto. Aporta ejemplos específicos, verosímiles y directamente ligados a los servicios descritos antes y a la necesidad de financiamiento planteada en (7)."
       ],
       "solution": "Especificar las carencias mediante ejemplos concretos como presupuesto insuficiente, acervos desactualizados y fallas en la conexión a internet da sustento preciso al diagnóstico y enlaza de forma natural con la conclusión del enunciado (7).",
-      "hint": "Busca la opción que reemplace la idea abstracta «carencias importantes» con ejemplos concretos acordes con la función de las bibliotecas públicas y con la conclusión en (7).",
+      "hint": "Busca la opción que reemplace la idea abstracta “carencias importantes” con ejemplos concretos acordes con la función de las bibliotecas públicas y con la conclusión en (7).",
       "operation": "particularización"
     }
   ]

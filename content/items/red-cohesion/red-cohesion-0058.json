@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta: el enunciado 3 introduce el calor acumulado; el 2 lo retoma con «esa energía térmica» y menciona su liberación lenta; el 5 enlaza con «esa liberación gradual» y define el fenómeno; el 1 plantea soluciones ante «este problema», y el 4 evalúa los beneficios de «Tales medidas».",
-    "Incorrecta: coloca el 5 antes del 2, dejando sin antecedente la expresión anafórica «esa liberación gradual».",
-    "Incorrecta: intercala las soluciones y sus beneficios (1 y 4) antes de nombrar el problema (5) y rompe la conexión inmediata con «esa liberación gradual».",
-    "Incorrecta: comienza con el enunciado 5, que remite a «esa liberación gradual» sin que haya sido mencionada previamente."
+    "Correcta: el enunciado 3 introduce el calor acumulado; el 2 lo retoma con “esa energía térmica” y menciona su liberación lenta; el 5 enlaza con “esa liberación gradual” y define el fenómeno; el 1 plantea soluciones ante “este problema”, y el 4 evalúa los beneficios de “Tales medidas”.",
+    "Incorrecta: coloca el 5 antes del 2, dejando sin antecedente la expresión anafórica “esa liberación gradual”.",
+    "Incorrecta: intercala las soluciones y sus beneficios (1 y 4) antes de nombrar el problema (5) y rompe la conexión inmediata con “esa liberación gradual”.",
+    "Incorrecta: comienza con el enunciado 5, que remite a “esa liberación gradual” sin que haya sido mencionada previamente."
   ],
-  "solution": "La cohesión del párrafo depende de las referencias anafóricas encadenadas: «calor solar» (3) → «esa energía térmica / se libera lentamente» (2) → «esa liberación gradual / fenómeno» (5) → «este problema / azoteas verdes y corredores arbolados» (1) → «Tales medidas» (4).",
-  "hint": "Rastrea a qué antecedente exacto apunta cada demostrativo («esa energía», «esa liberación», «este problema», «Tales medidas»)."
+  "solution": "La cohesión del párrafo depende de las referencias anafóricas encadenadas: “calor solar” (3) → “esa energía térmica / se libera lentamente” (2) → “esa liberación gradual / fenómeno” (5) → “este problema / azoteas verdes y corredores arbolados” (1) → “Tales medidas” (4).",
+  "hint": "Rastrea a qué antecedente exacto apunta cada demostrativo (“esa energía”, “esa liberación”, “este problema”, “Tales medidas”)."
 }

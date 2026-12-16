@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Desconozco el ___ de su renuncia repentina».",
+  "stem": "Elige la opción correcta: “Desconozco el ___ de su renuncia repentina”.",
   "options": [
     "por qué",
     "porqué",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Por qué» es interrogativo y no va tras artículo.",
-    "Correcta. «Porqué» es sustantivo que significa «motivo».",
-    "«Porque» es conjunción causal.",
-    "«Por que» es preposición más relativo."
+    "“Por qué” es interrogativo y no va tras artículo.",
+    "Correcta. “Porqué” es sustantivo que significa “motivo”.",
+    "“Porque” es conjunción causal.",
+    "“Por que” es preposición más relativo."
   ],
-  "solution": "«Porqué» es sustantivo (el porqué = la causa) y se escribe en una palabra con tilde.",
+  "solution": "“Porqué” es sustantivo (el porqué = la causa) y se escribe en una palabra con tilde.",
   "hint": "Antes del hueco hay un artículo."
 }

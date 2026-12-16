@@ -32,7 +32,7 @@ cuarenta intervenciones ejecutadas entre 1995 y 2022 en templos,
 plazas y casonas de tres regiones históricas. En el 68% de los
 proyectos revisados se retiraron elementos añadidos durante los siglos
 XIX y XX —como herrerías, contrafuertes o aplanados con pigmentos
-locales— bajo el argumento de restituir la «unidad estilística»
+locales— bajo el argumento de restituir la “unidad estilística”
 fundacional. No obstante, en casi cuatro de cada diez de esos casos
 los planos originales estaban incompletos, por lo que los restauradores
 recurrieron a conjeturas basadas en edificios vecinos. El informe

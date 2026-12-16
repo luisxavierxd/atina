@@ -106,10 +106,10 @@
       "b": 0.9,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 10–12: «una batería típica conserva alrededor de 80 % de su capacidad original después de 500 ciclos»",
-        "Líneas 16–18: «mantener la carga al 100 % durante horas, o dejar que llegue a cero con frecuencia, somete a los materiales a una tensión mayor»",
-        "Líneas 23–24: «Cargar el teléfono toda la noche no lo hace explotar»",
-        "Líneas 30–31: «reemplazar la batería suele ser más barato y menos contaminante que comprar un teléfono nuevo»"
+        "Líneas 10–12: “una batería típica conserva alrededor de 80 % de su capacidad original después de 500 ciclos”",
+        "Líneas 16–18: “mantener la carga al 100 % durante horas, o dejar que llegue a cero con frecuencia, somete a los materiales a una tensión mayor”",
+        "Líneas 23–24: “Cargar el teléfono toda la noche no lo hace explotar”",
+        "Líneas 30–31: “reemplazar la batería suele ser más barato y menos contaminante que comprar un teléfono nuevo”"
       ],
       "answer": 1,
       "explanations": [
@@ -131,7 +131,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "¿Cuál es la función del quinto párrafo («Conviene desconfiar de ciertos mitos…»)?",
+      "stem": "¿Cuál es la función del quinto párrafo (“Conviene desconfiar de ciertos mitos…”)?",
       "options": [
         "Presentar datos de las pruebas de laboratorio",
         "Rebatir creencias comunes y destacar el factor más dañino",

@@ -28,7 +28,7 @@ Una creencia muy extendida es que la garantía sólo existe si el
 producto viene con una tarjeta sellada o si se pagó por una garantía
 extendida. En realidad, la garantía básica no se compra: la ley la
 reconoce a quien adquiere un bien nuevo. Lo que se vende como
-«extendida» es un servicio adicional que amplía el tiempo de
+“extendida” es un servicio adicional que amplía el tiempo de
 cobertura, y conviene leer con calma qué incluye antes de aceptarlo,
 porque a veces repite una protección que ya se tenía.
 

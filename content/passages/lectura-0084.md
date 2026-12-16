@@ -38,7 +38,7 @@ borra hasta las piedras. Cabalgaba en Canela, y al poco rato ya no
 veía ni las orejas de la yegua. Cualquier otro jinete habría
 apretado las riendas y se habría perdido entre los barrancos. Don
 Cipriano, en cambio, soltó las riendas, se acomodó en la montura y
-le dijo con voz tranquila: «Ándale, vieja, tú sabes».
+le dijo con voz tranquila: “Ándale, vieja, tú sabes”.
 
 Y ella sabía. Con su paso lento y seguro, evitó la zanja donde el
 año anterior se había caído un becerro, rodeó el árbol caído y cruzó

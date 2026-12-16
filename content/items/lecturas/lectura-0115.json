@@ -92,7 +92,7 @@
         "80 accidentes por millón de km es más de cuatro veces los 18 de los camiones con conductor.",
         "La tabla no distingue la gravedad."
       ],
-      "solution": "Se compara la columna «Por millón de km».",
+      "solution": "Se compara la columna “Por millón de km”.",
       "hint": "Compara 80.0 con 18.0."
     },
     {
@@ -104,7 +104,7 @@
         }
       ],
       "b": 1.4,
-      "stem": "¿Por qué el Texto B considera que la conclusión del Texto A es «apresurada»?",
+      "stem": "¿Por qué el Texto B considera que la conclusión del Texto A es “apresurada”?",
       "options": [
         "Porque los datos del Texto A son falsos.",
         "Porque el promedio total oculta que la mayoría de los accidentes ocurrió en condiciones adversas.",
@@ -132,10 +132,10 @@
       "b": 1.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 27–29: «Es verdad que los camiones autónomos tuvieron 18 accidentes en dos millones de kilómetros y los de conductor, 36.»",
-        "Líneas 40–41: «Con buen tiempo, los camiones autónomos fueron muy seguros: 3.2 accidentes por millón de kilómetros»",
-        "Línea 46: «No hay que rechazar la tecnología, sino aplicarla donde funciona»",
-        "Líneas 32–34: «sólo 150 000 de esos kilómetros autónomos se recorrieron con lluvia u obras en el camino, pero allí ocurrieron 12 de los 18 accidentes»"
+        "Líneas 27–29: “Es verdad que los camiones autónomos tuvieron 18 accidentes en dos millones de kilómetros y los de conductor, 36.”",
+        "Líneas 40–41: “Con buen tiempo, los camiones autónomos fueron muy seguros: 3.2 accidentes por millón de kilómetros”",
+        "Línea 46: “No hay que rechazar la tecnología, sino aplicarla donde funciona”",
+        "Líneas 32–34: “sólo 150 000 de esos kilómetros autónomos se recorrieron con lluvia u obras en el camino, pero allí ocurrieron 12 de los 18 accidentes”"
       ],
       "answer": 3,
       "explanations": [

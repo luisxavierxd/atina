@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q5: nota: Notación inconsistente: se usa {{con cierta alevosía}} en lugar de comillas («con cierta alevosía»)."
+    "notes": "llm: q5: nota: Notación inconsistente: se usa {{con cierta alevosía}} en lugar de comillas (“con cierta alevosía”)."
   },
   "passageId": "lectura-0034",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En «Los constructores modernos, que son gente expedita» (línea 14), el adjetivo «expedita» alude a personas",
+      "stem": "En “Los constructores modernos, que son gente expedita” (línea 14), el adjetivo “expedita” alude a personas",
       "options": [
         "que trabajan sin prisa y con mucho detalle.",
         "que resuelven con rapidez y sin trabas.",
@@ -63,11 +63,11 @@
       "answer": 1,
       "explanations": [
         "Incorrecta: es lo contrario; el texto critica su rapidez al suprimir el zaguán.",
-        "Correcta: «expedito» significa libre de estorbos y rápido; con ironía, el autor describe a quienes eliminan trámites y espacios.",
+        "Correcta: “expedito” significa libre de estorbos y rápido; con ironía, el autor describe a quienes eliminan trámites y espacios.",
         "Incorrecta: no se les acusa de desorden, sino de apresuramiento.",
         "Incorrecta: el adjetivo no cuestiona su pericia."
       ],
-      "solution": "El contexto: son quienes han suprimido el zaguán para pasar «de golpe del ruido a la intimidad»; «expedita» indica rapidez y eliminación de obstáculos, con tono irónico.",
+      "solution": "El contexto: son quienes han suprimido el zaguán para pasar “de golpe del ruido a la intimidad”; “expedita” indica rapidez y eliminación de obstáculos, con tono irónico.",
       "hint": "Relaciona la palabra con lo que hacen los constructores en la oración siguiente."
     },
     {
@@ -79,7 +79,7 @@
         }
       ],
       "b": 1,
-      "stem": "Cuando el autor afirma que «el siglo, tan afanoso, resulta tan poco habitado», lo que da a entender es que",
+      "stem": "Cuando el autor afirma que “el siglo, tan afanoso, resulta tan poco habitado”, lo que da a entender es que",
       "options": [
         "hay demasiadas viviendas vacías en las ciudades modernas.",
         "quienes viven con prisa pasan de un lugar a otro sin llegar a vivir de veras en ninguno.",
@@ -88,12 +88,12 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta: «habitado» se usa en sentido figurado, no como estadística de viviendas.",
+        "Incorrecta: “habitado” se usa en sentido figurado, no como estadística de viviendas.",
         "Correcta: la prisa impide estar de verdad en el presente o en un lugar; el siglo se mueve pero no se habita.",
         "Incorrecta: el texto no habla de la cantidad de casas construidas.",
         "Incorrecta: el autor no menciona miedo a la soledad."
       ],
-      "solution": "La oración anterior explica que quienes desprecian el umbral «pasan de un destino a otro con tal prisa que no tienen tiempo de estar en ninguno».",
+      "solution": "La oración anterior explica que quienes desprecian el umbral “pasan de un destino a otro con tal prisa que no tienen tiempo de estar en ninguno”.",
       "hint": "Lee la frase inmediatamente anterior a la conclusión del párrafo."
     },
     {
@@ -107,14 +107,14 @@
       "b": 1.1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 30–31: «pasan de un destino a otro con tal prisa que no tienen tiempo de estar en ninguno»",
-        "Línea 17: «Se me dirá que se gana espacio.»",
-        "Líneas 8–10: «Su única función consiste en no ser todavía la casa y en no ser ya la calle»",
-        "Líneas 24–25: «los adultos gritan con mayor energía cuando creen que no los escucha nadie»"
+        "Líneas 30–31: “pasan de un destino a otro con tal prisa que no tienen tiempo de estar en ninguno”",
+        "Línea 17: “Se me dirá que se gana espacio.”",
+        "Líneas 8–10: “Su única función consiste en no ser todavía la casa y en no ser ya la calle”",
+        "Líneas 24–25: “los adultos gritan con mayor energía cuando creen que no los escucha nadie”"
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: explica que la prisa impide estar de verdad en ningún destino, lo que vuelve «poco habitado» al siglo.",
+        "Correcta: explica que la prisa impide estar de verdad en ningún destino, lo que vuelve “poco habitado” al siglo.",
         "Incorrecta: es una objeción hipotética sobre el espacio en los departamentos.",
         "Incorrecta: define la función del zaguán, no la prisa de la época.",
         "Incorrecta: pertenece a la anécdota infantil y no trata de la vida moderna."
@@ -132,7 +132,7 @@
         }
       ],
       "b": 1.4,
-      "stem": "En el último párrafo, la expresión {{con cierta alevosía}} y la frase «no me disculpo» transmiten un tono",
+      "stem": "En el último párrafo, la expresión {{con cierta alevosía}} y la frase “no me disculpo” transmiten un tono",
       "options": [
         "de arrepentimiento sincero por haber aburrido al lector.",
         "de enojo hacia los lectores impacientes.",
@@ -141,12 +141,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecta: «no me disculpo» descarta el arrepentimiento.",
+        "Incorrecta: “no me disculpo” descarta el arrepentimiento.",
         "Incorrecta: no se ataca a los lectores; se les hace una broma.",
-        "Correcta: finge confesar una «alevosía» y la justifica, aplicando al ensayo su propio elogio de la espera.",
+        "Correcta: finge confesar una “alevosía” y la justifica, aplicando al ensayo su propio elogio de la espera.",
         "Incorrecta: no hay tristeza, sino humor."
       ],
-      "solution": "El autor se burla de sí mismo (el ensayo como zaguán) y defiende su demora: «Alguien tiene que tener la paciencia de dejar la puerta entornada».",
+      "solution": "El autor se burla de sí mismo (el ensayo como zaguán) y defiende su demora: “Alguien tiene que tener la paciencia de dejar la puerta entornada”.",
       "hint": "Piensa en si el autor habla en serio al decir que hizo esperar al lector."
     },
     {

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Selecciona el conector que vincula de manera lógica las dos ideas: «Los ajolotes son especies endémicas del valle de México; ___, solo habitan de forma natural en esa región».",
+  "stem": "Selecciona el conector que vincula de manera lógica las dos ideas: “Los ajolotes son especies endémicas del valle de México; ___, solo habitan de forma natural en esa región”.",
   "options": [
     "sin embargo",
     "en cambio",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "«Sin embargo» introduce una oposición o restricción, pero la segunda oración no contradice a la primera, sino que la explica.",
-    "«En cambio» establece un contraste entre dos referentes o situaciones distintas, relación inexistente en el enunciado.",
-    "«Es decir» es un conector explicativo o de reformulación que aclara el significado del término «endémicas».",
-    "«De lo contrario» expresa una consecuencia negativa ante el incumplimiento de una condición, sentido ajeno a esta definición."
+    "“Sin embargo” introduce una oposición o restricción, pero la segunda oración no contradice a la primera, sino que la explica.",
+    "“En cambio” establece un contraste entre dos referentes o situaciones distintas, relación inexistente en el enunciado.",
+    "“Es decir” es un conector explicativo o de reformulación que aclara el significado del término “endémicas”.",
+    "“De lo contrario” expresa una consecuencia negativa ante el incumplimiento de una condición, sentido ajeno a esta definición."
   ],
-  "solution": "Se utiliza el conector de reformulación «es decir» cuando el segundo segmento aclara o expresa con otras palabras lo afirmado en el primero.",
-  "hint": "Analiza la relación entre el término «endémicas» y la segunda parte del enunciado: ¿se contradicen o una explica a la otra?"
+  "solution": "Se utiliza el conector de reformulación “es decir” cuando el segundo segmento aclara o expresa con otras palabras lo afirmado en el primero.",
+  "hint": "Analiza la relación entre el término “endémicas” y la segunda parte del enunciado: ¿se contradicen o una explica a la otra?"
 }

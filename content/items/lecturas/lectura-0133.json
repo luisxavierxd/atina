@@ -80,10 +80,10 @@
       "b": 0.3,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 5–6: «Esa igualdad de condiciones permite comparar con justicia a un grupo de treinta alumnos, o a mil»",
-        "Líneas 16–18: «su evaluación depende mucho de factores externos: el equipo con el que a uno le tocó trabajar»",
-        "Líneas 14–15: «cuando se intenta recordar sin ayuda de los apuntes, la información se fija mejor»",
-        "Líneas 10–11: «Eso ocurre con los malos exámenes, no con el formato»"
+        "Líneas 5–6: “Esa igualdad de condiciones permite comparar con justicia a un grupo de treinta alumnos, o a mil”",
+        "Líneas 16–18: “su evaluación depende mucho de factores externos: el equipo con el que a uno le tocó trabajar”",
+        "Líneas 14–15: “cuando se intenta recordar sin ayuda de los apuntes, la información se fija mejor”",
+        "Líneas 10–11: “Eso ocurre con los malos exámenes, no con el formato”"
       ],
       "answer": 1,
       "explanations": [
@@ -131,7 +131,7 @@
         }
       ],
       "b": -0.2,
-      "stem": "En el último párrafo del Texto B, ¿qué significa «trámite» (línea 43) en «no un trámite que ocurre al final»?",
+      "stem": "En el último párrafo del Texto B, ¿qué significa “trámite” (línea 43) en “no un trámite que ocurre al final”?",
       "options": [
         "Una formalidad que se cumple sin gran sentido",
         "Un juego entre compañeros",
@@ -146,7 +146,7 @@
         "No se habla de premios."
       ],
       "solution": "Se opone evaluar como forma de enseñar a evaluar como mero requisito.",
-      "hint": "Piensa en lo opuesto a «una forma de enseñar»."
+      "hint": "Piensa en lo opuesto a “una forma de enseñar”."
     },
     {
       "qid": "q6",
@@ -171,7 +171,7 @@
         "B admite que algunos reciben más ayuda.",
         "Ninguno lo afirma."
       ],
-      "solution": "A quiere ver lo que sabe cada estudiante «por sí mismo»; B dice que la exposición cumple la verificación.",
+      "solution": "A quiere ver lo que sabe cada estudiante “por sí mismo”; B dice que la exposición cumple la verificación.",
       "hint": "Compara lo que cada autor quiere comprobar."
     }
   ]

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «Quiero ir al parque, ___ no tengo tiempo».",
+  "stem": "Elige el conector adecuado: “Quiero ir al parque, ___ no tengo tiempo”.",
   "options": [
     "también",
     "así que",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "Incorrecta: «también» suma.",
-    "Incorrecta: «así que» marca consecuencia y no encaja.",
-    "Correcta: «pero» expresa contraste entre el deseo y la falta de tiempo.",
-    "Incorrecta: «o» presenta alternativa."
+    "Incorrecta: “también” suma.",
+    "Incorrecta: “así que” marca consecuencia y no encaja.",
+    "Correcta: “pero” expresa contraste entre el deseo y la falta de tiempo.",
+    "Incorrecta: “o” presenta alternativa."
   ],
-  "solution": "Se oponen el deseo y el impedimento: «pero».",
+  "solution": "Se oponen el deseo y el impedimento: “pero”.",
   "hint": "Pregúntate si la segunda idea contradice la primera."
 }

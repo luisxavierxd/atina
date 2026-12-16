@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-2sn8-cc",
     "reviewer": "copilot:auto",
-    "notes": "llm: q3: nota: La referencia a «refacciones» está en la línea 15, no en la 16."
+    "notes": "llm: q3: nota: La referencia a “refacciones” está en la línea 15, no en la 16."
   },
   "passageId": "lectura-0149",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": -0.2,
-      "stem": "¿Qué sugiere la comparación «como un animal herido» (línea 11)?",
+      "stem": "¿Qué sugiere la comparación “como un animal herido” (línea 11)?",
       "options": [
         "Que la bicicleta se ha vuelto peligrosa para Rodrigo.",
         "Que Rodrigo ve la bicicleta como algo frágil y siente culpa por haberla dañado.",
@@ -79,7 +79,7 @@
         }
       ],
       "b": 0,
-      "stem": "En el tercer párrafo, ¿qué significa «refacciones» (línea 16)?",
+      "stem": "En el tercer párrafo, ¿qué significa “refacciones” (línea 16)?",
       "options": [
         "piezas de repuesto para reparar una máquina",
         "comidas ligeras entre las comidas principales",
@@ -133,10 +133,10 @@
       "b": 0.3,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 30–31: «tenía un parche viejo que nunca me gustó. Qué bueno que alguien la cambió.»",
-        "Líneas 7–9: «Esa mañana don Ismael se había ido temprano a la ferretería, y la puerta, como siempre, estaba sin llave.»",
-        "Líneas 28–29: «Rodrigo se detuvo. Durante un rato largo solo se oyeron los gorriones.»",
-        "Línea 13: «Durante tres días no se atrevió a tocar a la puerta de enfrente.»"
+        "Líneas 30–31: “tenía un parche viejo que nunca me gustó. Qué bueno que alguien la cambió.”",
+        "Líneas 7–9: “Esa mañana don Ismael se había ido temprano a la ferretería, y la puerta, como siempre, estaba sin llave.”",
+        "Líneas 28–29: “Rodrigo se detuvo. Durante un rato largo solo se oyeron los gorriones.”",
+        "Línea 13: “Durante tres días no se atrevió a tocar a la puerta de enfrente.”"
       ],
       "answer": 0,
       "explanations": [
@@ -158,7 +158,7 @@
         }
       ],
       "b": 0.5,
-      "stem": "¿Qué sugiere la expresión «comió despacio» (líneas 34–35) al final del cuento?",
+      "stem": "¿Qué sugiere la expresión “comió despacio” (líneas 34–35) al final del cuento?",
       "options": [
         "Que Rodrigo sigue con hambre por haber gastado su dinero.",
         "Que Rodrigo se siente aliviado y por fin puede disfrutar la comida.",

@@ -132,10 +132,10 @@
       "b": 0.3,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 19–21: «la red tendría que producir mucha más energía en el momento en que menos le sobra»",
-        "Líneas 22–23: «la carga nocturna aprovecha energía que, de otro modo, se desperdiciaría»",
-        "Líneas 26–27: «el 65 % de los conductores aceptó la opción»",
-        "Líneas 35–36: «quien necesita una carga rápida a mediodía no puede esperar»"
+        "Líneas 19–21: “la red tendría que producir mucha más energía en el momento en que menos le sobra”",
+        "Líneas 22–23: “la carga nocturna aprovecha energía que, de otro modo, se desperdiciaría”",
+        "Líneas 26–27: “el 65 % de los conductores aceptó la opción”",
+        "Líneas 35–36: “quien necesita una carga rápida a mediodía no puede esperar”"
       ],
       "answer": 0,
       "explanations": [
@@ -168,10 +168,10 @@
       "explanations": [
         "Los ahorros se explican en párrafos anteriores.",
         "Eso se menciona en el cuarto párrafo.",
-        "Correcto: «No todo son ventajas» introduce las desventajas.",
+        "Correcto: “No todo son ventajas” introduce las desventajas.",
         "Los resultados del piloto están en el quinto párrafo."
       ],
-      "solution": "Comienza con «No todo son ventajas» y habla de tiempo de conexión y de cargas rápidas.",
+      "solution": "Comienza con “No todo son ventajas” y habla de tiempo de conexión y de cargas rápidas.",
       "hint": "Fíjate en la oración con que comienza el párrafo."
     }
   ]

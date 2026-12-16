@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción que completa el enunciado: «¿Prefieres siete ___ ocho tamales?»",
+  "stem": "Elige la opción que completa el enunciado: “¿Prefieres siete ___ ocho tamales?”",
   "options": [
     "o",
     "u",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Ante una palabra que empieza por o- se usa «u» para evitar la repetición del sonido.",
-    "Correcta. «U» se usa ante «ocho».",
-    "«Y» expresa suma, no alternativa.",
-    "«E» sustituye a «y» ante i-, no a «o»."
+    "Ante una palabra que empieza por o- se usa “u” para evitar la repetición del sonido.",
+    "Correcta. “U” se usa ante “ocho”.",
+    "“Y” expresa suma, no alternativa.",
+    "“E” sustituye a “y” ante i-, no a “o”."
   ],
-  "solution": "La conjunción disyuntiva «o» se convierte en «u» ante palabras que empiezan por o- o por ho-.",
+  "solution": "La conjunción disyuntiva “o” se convierte en “u” ante palabras que empiezan por o- o por ho-.",
   "hint": "Mira cómo empieza la palabra siguiente."
 }

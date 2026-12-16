@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción que completa la oración: «___ haber estudiado poco, Daniela aprobó el examen».",
+  "stem": "Elige la opción que completa la oración: “___ haber estudiado poco, Daniela aprobó el examen”.",
   "options": [
     "Por",
     "Debido a",
@@ -29,6 +29,6 @@
     "Locución concesiva: expresa un obstáculo que no impidió el resultado.",
     "Atribuye un mérito; estudiar poco no es motivo de agradecimiento."
   ],
-  "solution": "El hecho de estudiar poco debería impedir aprobar, pero no lo hizo: relación concesiva («a pesar de»).",
+  "solution": "El hecho de estudiar poco debería impedir aprobar, pero no lo hizo: relación concesiva (“a pesar de”).",
   "hint": "Busca un conector que indique que algo ocurrió aunque se esperaba lo contrario."
 }

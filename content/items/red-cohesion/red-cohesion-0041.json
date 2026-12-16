@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Completa el enunciado con la palabra que establece una relación lógica adecuada: «Sofía ahorró durante todo el año ___ comprar una bicicleta nueva».",
+  "stem": "Completa el enunciado con la palabra que establece una relación lógica adecuada: “Sofía ahorró durante todo el año ___ comprar una bicicleta nueva”.",
   "options": [
     "pero",
     "aunque",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "«Pero» expresa oposición entre dos ideas y no se construye directamente ante un infinitivo con sentido de propósito.",
-    "«Aunque» introduce un obstáculo o concesión, lo cual no corresponde con el objetivo del ahorro ni encaja sintácticamente ante el infinitivo.",
-    "«Para» es la preposición que introduce finalidad o propósito, por lo que enlaza de forma natural la acción de ahorrar con su meta.",
-    "«Sino» exige una negación previa y expresa exclusión, por lo que resulta agramatical en este enunciado afirmativo."
+    "“Pero” expresa oposición entre dos ideas y no se construye directamente ante un infinitivo con sentido de propósito.",
+    "“Aunque” introduce un obstáculo o concesión, lo cual no corresponde con el objetivo del ahorro ni encaja sintácticamente ante el infinitivo.",
+    "“Para” es la preposición que introduce finalidad o propósito, por lo que enlaza de forma natural la acción de ahorrar con su meta.",
+    "“Sino” exige una negación previa y expresa exclusión, por lo que resulta agramatical en este enunciado afirmativo."
   ],
-  "solution": "Se emplea la preposición «para» ante un verbo en infinitivo cuando se expresa finalidad o propósito («ahorró para comprar»).",
+  "solution": "Se emplea la preposición “para” ante un verbo en infinitivo cuando se expresa finalidad o propósito (“ahorró para comprar”).",
   "hint": "Identifica si la segunda parte del enunciado señala un obstáculo o el propósito por el cual Sofía ahorró."
 }

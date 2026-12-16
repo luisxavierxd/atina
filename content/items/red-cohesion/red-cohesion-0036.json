@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «El examen se aplazó ___ el maestro enfermó».",
+  "stem": "Elige el conector adecuado: “El examen se aplazó ___ el maestro enfermó”.",
   "options": [
     "a pesar de que",
     "con tal de que",
@@ -29,6 +29,6 @@
     "Correcta: expresa la causa del aplazamiento.",
     "Incorrecta: introduce finalidad."
   ],
-  "solution": "La enfermedad explica el aplazamiento: «debido a que».",
+  "solution": "La enfermedad explica el aplazamiento: “debido a que”.",
   "hint": "Busca la causa."
 }

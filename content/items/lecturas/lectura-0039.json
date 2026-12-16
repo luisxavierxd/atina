@@ -52,7 +52,7 @@
         }
       ],
       "b": -0.7,
-      "stem": "En el Texto A, la palabra «cubría» (línea 12) significa",
+      "stem": "En el Texto A, la palabra “cubría” (línea 12) significa",
       "options": [
         "ocultaba.",
         "protegía.",
@@ -61,13 +61,13 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecta: aunque «cubrir» puede significar tapar u ocultar, aquí se refiere a realizar un trayecto en cierto tiempo.",
+        "Incorrecta: aunque “cubrir” puede significar tapar u ocultar, aquí se refiere a realizar un trayecto en cierto tiempo.",
         "Incorrecta: el contexto no trata sobre resguardar la ruta, sino sobre la duración del viaje del convoy.",
-        "Correcta: en la expresión «cubría el mismo recorrido en apenas nueve horas», el verbo equivale a completar o realizar una distancia.",
+        "Correcta: en la expresión “cubría el mismo recorrido en apenas nueve horas”, el verbo equivale a completar o realizar una distancia.",
         "Incorrecta: aunque el pasaje habla de costos de transporte, en esa oración el sujeto es el convoy y el objeto es el recorrido, no un gasto."
       ],
       "solution": "El Texto A contrasta los días que tardaban las mulas con las nueve horas en que un convoy de carga realizaba o completaba el mismo trayecto.",
-      "hint": "Lee la oración completa donde aparece «cubría» y observa qué hace el convoy con el recorrido."
+      "hint": "Lee la oración completa donde aparece “cubría” y observa qué hace el convoy con el recorrido."
     },
     {
       "qid": "q3",
@@ -132,10 +132,10 @@
       "b": -0.2,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 28–29: «Sin mulas que bajaran las cosechas a la estación, el tren habría salido medio vacío.»",
-        "Líneas 33–34: «Así, el tren y la recua no fueron rivales absolutos, sino piezas complementarias de una misma red comercial.»",
-        "Líneas 35–37: «los arrieros resolvían el tramo más difícil y repartían encargos pequeños que la compañía ferroviaria rechazaba por considerar poco rentable asignarles un vagón entero.»",
-        "Líneas 39–41: «El arriero conocía a cada productor por su nombre, adelantaba dinero para semillas y traía noticias o cartas junto con la mercancía.»"
+        "Líneas 28–29: “Sin mulas que bajaran las cosechas a la estación, el tren habría salido medio vacío.”",
+        "Líneas 33–34: “Así, el tren y la recua no fueron rivales absolutos, sino piezas complementarias de una misma red comercial.”",
+        "Líneas 35–37: “los arrieros resolvían el tramo más difícil y repartían encargos pequeños que la compañía ferroviaria rechazaba por considerar poco rentable asignarles un vagón entero.”",
+        "Líneas 39–41: “El arriero conocía a cada productor por su nombre, adelantaba dinero para semillas y traía noticias o cartas junto con la mercancía.”"
       ],
       "answer": 2,
       "explanations": [

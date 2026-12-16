@@ -62,8 +62,8 @@
       ],
       "answer": 2,
       "explanations": [
-        "«Por eso» sugiere una causa que el texto no plantea.",
-        "Repite «una maestra» como si fueran personas distintas y usa coma entre cláusulas.",
+        "“Por eso” sugiere una causa que el texto no plantea.",
+        "Repite “una maestra” como si fueran personas distintas y usa coma entre cláusulas.",
         "Enlaza las acciones en orden y evita repetir el sujeto.",
         "Elimina que preguntó su nombre y que el salón estaba en el segundo piso."
       ],
@@ -90,11 +90,11 @@
       "answer": 3,
       "explanations": [
         "Sigue siendo vaga.",
-        "Cambia el sentido: el consejo de «no preocuparse» se dirige a él, no a ella.",
+        "Cambia el sentido: el consejo de “no preocuparse” se dirige a él, no a ella.",
         "Añade información ajena y elimina el consejo.",
-        "Sustituye «algo» por un alimento concreto."
+        "Sustituye “algo” por un alimento concreto."
       ],
-      "solution": "Particularizar es concretar lo general; «algo» pasa a ser «un sándwich de frijoles».",
+      "solution": "Particularizar es concretar lo general; “algo” pasa a ser “un sándwich de frijoles”.",
       "hint": "Fíjate en la palabra más vaga del enunciado.",
       "operation": "particularización"
     },

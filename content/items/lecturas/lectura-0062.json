@@ -52,7 +52,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "En el tercer párrafo, ¿qué significa la palabra «sellaba» (línea 23)?",
+      "stem": "En el tercer párrafo, ¿qué significa la palabra “sellaba” (línea 23)?",
       "options": [
         "Confirmaba",
         "Ocultaba",
@@ -62,11 +62,11 @@
       "answer": 0,
       "explanations": [
         "Correcta: en el contexto del trato comercial, entregar ese puñado adicional confirmaba o daba muestra visible de la cortesía del mercader.",
-        "Incorrecta: «ocultaba» contradice el sentido del párrafo, que destaca que toda la medición ocurría a plena vista.",
-        "Incorrecta: «impedía» cambia por completo el sentido de la frase, pues el copete expresaba buena voluntad, no la bloqueaba.",
-        "Incorrecta: «evaluaba» se acerca más a la labor de revisión del fiel contraste que al gesto amistoso del vendedor."
+        "Incorrecta: “ocultaba” contradice el sentido del párrafo, que destaca que toda la medición ocurría a plena vista.",
+        "Incorrecta: “impedía” cambia por completo el sentido de la frase, pues el copete expresaba buena voluntad, no la bloqueaba.",
+        "Incorrecta: “evaluaba” se acerca más a la labor de revisión del fiel contraste que al gesto amistoso del vendedor."
       ],
-      "solution": "El copete era un puñado adicional de grano que el vendedor añadía como gesto de buena voluntad; por ello, «sellaba» significa que ese detalle confirmaba o remataba su cortesía.",
+      "solution": "El copete era un puñado adicional de grano que el vendedor añadía como gesto de buena voluntad; por ello, “sellaba” significa que ese detalle confirmaba o remataba su cortesía.",
       "hint": "Lee la oración completa del tercer párrafo donde se explica qué era el copete y qué relación tenía con la cortesía del mercader."
     },
     {
@@ -106,10 +106,10 @@
       "b": 0.2,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 3–5: «Las autoridades confiaban en que los múltiplos de diez simplificarían las cuentas públicas y evitarían engaños en las ventas.»",
-        "Líneas 23–25: «Para muchas familias de ingresos modestos, renunciar a esa costumbre significaba perder un margen pequeño pero constante en su despensa semanal.»",
-        "Líneas 26–27: «Por esa razón, los intentos de imponer el cambio mediante multas fracasaron una y otra vez.»",
-        "Líneas 33–35: «Para no quedar fuera de ese negocio, los bodegueros adoptaron las básculas y el nuevo uso descendió gradualmente hasta los puestos al menudeo.»"
+        "Líneas 3–5: “Las autoridades confiaban en que los múltiplos de diez simplificarían las cuentas públicas y evitarían engaños en las ventas.”",
+        "Líneas 23–25: “Para muchas familias de ingresos modestos, renunciar a esa costumbre significaba perder un margen pequeño pero constante en su despensa semanal.”",
+        "Líneas 26–27: “Por esa razón, los intentos de imponer el cambio mediante multas fracasaron una y otra vez.”",
+        "Líneas 33–35: “Para no quedar fuera de ese negocio, los bodegueros adoptaron las básculas y el nuevo uso descendió gradualmente hasta los puestos al menudeo.”"
       ],
       "answer": 3,
       "explanations": [

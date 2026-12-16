@@ -21,9 +21,9 @@ Aurelio Cancino, custodiaba con la solemnidad de quien carga un santo.
 Durante semanas se había discutido el asunto en la plaza. Los
 comerciantes, entusiasmados, calculaban cuántos viajes ahorrarían a la
 cabecera del distrito, a cuatro días de camino. Las ancianas, en cambio,
-desconfiaban de una voz que viajaba sin cuerpo. «Eso no puede ser cosa
+desconfiaban de una voz que viajaba sin cuerpo. “Eso no puede ser cosa
 buena —decía doña Matilde—. Cuando alguien habla, hay que verle la
-cara.»
+cara.”
 
 Los postes se alzaron en dos jornadas. Los niños los seguían por las
 calles y los tocaban con la palma, como si pudieran sentir la corriente
@@ -35,7 +35,7 @@ techo sin goteras.
 Hubo, según los testigos, un silencio largo. Luego sonó un timbre agudo,
 desproporcionado para una caja tan pequeña, y varias mujeres se
 persignaron. El boticario, Anselmo Rueda, levantó el auricular con dos
-dedos, como se levanta a un animal dormido, y dijo «¿bueno?» tres veces
+dedos, como se levanta a un animal dormido, y dijo “¿bueno?” tres veces
 antes de que alguien respondiera desde el otro extremo del distrito. Era
 el secretario municipal, que sólo quería comprobar si la línea
 funcionaba. No tenía nada que decir.
@@ -46,8 +46,8 @@ que les hablaran de lejos con tal de oír su nombre en medio de un
 zumbido. Doña Matilde fue la última de la fila. Preguntó si podía hablar
 con su hermano, que vivía en la cabecera y a quien no veía desde hacía
 once años. Hubo que mandar a un muchacho a buscarlo, y la conversación
-duró apenas cuatro minutos, de los cuales dos se fueron en repetir «no
-te oigo».
+duró apenas cuatro minutos, de los cuales dos se fueron en repetir “no
+te oigo”.
 
 Cuando salió de la botica, la anciana no dijo si la voz le había
 parecido buena o mala. Dijo solamente que su hermano había envejecido, y

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «Ricardo practica todos los días; ___, todavía no logra tocar la pieza completa».",
+  "stem": "Elige el conector adecuado: “Ricardo practica todos los días; ___, todavía no logra tocar la pieza completa”.",
   "options": [
     "por consiguiente",
     "asimismo",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "Incorrecta: «por consiguiente» marca consecuencia.",
-    "Incorrecta: «asimismo» añade una idea semejante.",
-    "Correcta: «sin embargo» contrasta el esfuerzo con el resultado.",
-    "Incorrecta: «en efecto» confirma lo anterior."
+    "Incorrecta: “por consiguiente” marca consecuencia.",
+    "Incorrecta: “asimismo” añade una idea semejante.",
+    "Correcta: “sin embargo” contrasta el esfuerzo con el resultado.",
+    "Incorrecta: “en efecto” confirma lo anterior."
   ],
-  "solution": "Se contrapone el esfuerzo diario con el resultado insuficiente: «sin embargo».",
+  "solution": "Se contrapone el esfuerzo diario con el resultado insuficiente: “sin embargo”.",
   "hint": "Verifica si el resultado era el esperado."
 }

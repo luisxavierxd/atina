@@ -64,7 +64,7 @@
       "explanations": [
         "Invierte la causalidad: el gasto no explica la distancia.",
         "Mantiene la causa y suma el gasto sin repetir información.",
-        "«Aunque» introduce una oposición inexistente y desordena la idea.",
+        "“Aunque” introduce una oposición inexistente y desordena la idea.",
         "Elimina los datos concretos de distancia y número de camiones."
       ],
       "solution": "La clave conserva la relación causa-efecto y agrega el gasto con una conjunción.",
@@ -94,7 +94,7 @@
         "Nombra los documentos concretos y conserva la referencia a la convocatoria.",
         "Sigue siendo vaga: no particulariza."
       ],
-      "solution": "Particularizar es sustituir «los documentos» por los que se piden realmente.",
+      "solution": "Particularizar es sustituir “los documentos” por los que se piden realmente.",
       "hint": "Busca la opción que nombre documentos pertinentes.",
       "operation": "particularización"
     },

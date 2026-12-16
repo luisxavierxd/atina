@@ -36,11 +36,11 @@
       "answer": 0,
       "explanations": [
         "Une las acciones con un mismo sujeto y respeta el orden causa-efecto.",
-        "«Aunque» marca una oposición que no existe entre ambas ideas.",
+        "“Aunque” marca una oposición que no existe entre ambas ideas.",
         "La segunda parte queda sin verbo conjugado; la oración es incorrecta.",
-        "Invierte el orden lógico y agrega una causa («porque») no presente en el original."
+        "Invierte el orden lógico y agrega una causa (“porque”) no presente en el original."
       ],
-      "solution": "La clave elimina el sujeto repetido y une acción y consecuencia con «y».",
+      "solution": "La clave elimina el sujeto repetido y une acción y consecuencia con “y”.",
       "hint": "Verifica el orden lógico y que no sobren sujetos repetidos.",
       "operation": "integración"
     },
@@ -91,10 +91,10 @@
       "explanations": [
         "Solo recorta la lista; no la generaliza.",
         "Cambia el sentido: no se trata de prohibir toda diversión, sino lo que distrae.",
-        "El término «distracción» abarca celular, televisión, videojuegos y conversaciones.",
-        "Introduce «lugares ruidosos», que no aparecía, y deja fuera las conversaciones."
+        "El término “distracción” abarca celular, televisión, videojuegos y conversaciones.",
+        "Introduce “lugares ruidosos”, que no aparecía, y deja fuera las conversaciones."
       ],
-      "solution": "«Cualquier distracción» agrupa todos los casos de la lista sin añadir ni quitar sentido.",
+      "solution": "“Cualquier distracción” agrupa todos los casos de la lista sin añadir ni quitar sentido.",
       "hint": "El término general debe abarcar todos los elementos enumerados.",
       "operation": "generalización"
     },

@@ -36,12 +36,12 @@
       "answer": 2,
       "explanations": [
         "Incorrecta: el enunciado (2) es necesario porque plantea los beneficios ambientales que forman parte de la convivencia con las zonas volcánicas, en contraste con los riesgos señalados enseguida.",
-        "Incorrecta: el enunciado (3) introduce los riesgos constantes para la población, idea indispensable que justifica el conector «Por esta razón» del enunciado (5).",
+        "Incorrecta: el enunciado (3) introduce los riesgos constantes para la población, idea indispensable que justifica el conector “Por esta razón” del enunciado (5).",
         "Correcta: el enunciado (4) desvía el foco hacia manifestaciones artísticas y folclóricas ajenas al eje central del texto (beneficios, riesgos y vigilancia científica) y, además, interrumpe el vínculo causal entre (3) y (5).",
         "Incorrecta: el enunciado (6) desarrolla y explica de manera concreta cómo se realiza la vigilancia científica presentada en el enunciado (5)."
       ],
       "solution": "Al eliminar el enunciado (4), se suprime una digresión cultural ajena al enfoque geológico y de prevención del párrafo, y se restablece la continuidad directa entre los riesgos planteados en (3) y la vigilancia descrita en (5).",
-      "hint": "Identifica el eje temático que comparten casi todos los enunciados y verifica qué oración interrumpe la referencia de «Por esta razón» en (5).",
+      "hint": "Identifica el eje temático que comparten casi todos los enunciados y verifica qué oración interrumpe la referencia de “Por esta razón” en (5).",
       "operation": "elisión"
     },
     {
@@ -62,12 +62,12 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta: el conector consecutivo «por lo que» establece una relación falsa de causa y efecto, como si la fertilidad del suelo y los acuíferos provocaran los peligros volcánicos.",
-        "Correcta: el conector concesivo «Aunque» articula con precisión el contraste entre los beneficios de las zonas volcánicas y sus riesgos, y mantiene el énfasis final en los peligros para enlazar con el resto del párrafo.",
-        "Incorrecta: el conector aditivo «además» suma ambas ideas como si tuvieran la misma orientación valorativa, ocultando la oposición entre ventajas y riesgos.",
-        "Incorrecta: la estructura condicional «Si..., entonces...» distorsiona el sentido original al presentar los riesgos volcánicos como dependientes de que existan suelos fértiles y acuíferos."
+        "Incorrecta: el conector consecutivo “por lo que” establece una relación falsa de causa y efecto, como si la fertilidad del suelo y los acuíferos provocaran los peligros volcánicos.",
+        "Correcta: el conector concesivo “Aunque” articula con precisión el contraste entre los beneficios de las zonas volcánicas y sus riesgos, y mantiene el énfasis final en los peligros para enlazar con el resto del párrafo.",
+        "Incorrecta: el conector aditivo “además” suma ambas ideas como si tuvieran la misma orientación valorativa, ocultando la oposición entre ventajas y riesgos.",
+        "Incorrecta: la estructura condicional “Si..., entonces...” distorsiona el sentido original al presentar los riesgos volcánicos como dependientes de que existan suelos fértiles y acuíferos."
       ],
-      "solution": "Integrar (2) y (3) mediante «Aunque» elimina la brevedad entrecortada, hace explícita la relación de contraste entre beneficios y peligros, y deja en la cláusula principal la idea de riesgo que motiva la vigilancia en (5).",
+      "solution": "Integrar (2) y (3) mediante “Aunque” elimina la brevedad entrecortada, hace explícita la relación de contraste entre beneficios y peligros, y deja en la cláusula principal la idea de riesgo que motiva la vigilancia en (5).",
       "hint": "Observa si los enunciados (2) y (3) expresan ideas que se refuerzan, se causan entre sí o se contraponen, y revisa qué conector refleja ese vínculo.",
       "operation": "integración"
     },
@@ -89,7 +89,7 @@
       ],
       "answer": 3,
       "explanations": [
-        "Incorrecta: no particulariza la idea, sino que la vuelve más vaga al sustituir «actividad reciente» por «fenómenos naturales diversos» y añadir un adjetivo genérico sin ejemplos concretos.",
+        "Incorrecta: no particulariza la idea, sino que la vuelve más vaga al sustituir “actividad reciente” por “fenómenos naturales diversos” y añadir un adjetivo genérico sin ejemplos concretos.",
         "Incorrecta: aunque incluye un ejemplo específico, añade datos etimológicos y culturales ajenos al tema de prevención y monitoreo científico, además de omitir la idea de vigilancia permanente.",
         "Incorrecta: modifica el sentido y el alcance del enunciado al desplazar el foco hacia registros históricos de todo el continente en lugar del monitoreo actual de volcanes mexicanos.",
         "Correcta: conserva el vínculo lógico y el sentido original, e incorpora ejemplos pertinentes de volcanes mexicanos activos junto con manifestaciones concretas de su actividad."
@@ -116,12 +116,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: «instrumentos especializados de monitoreo» engloba con exactitud y precisión técnica los cuatro dispositivos enumerados en el enunciado original sin excluir ninguno ni cambiar su función.",
+        "Correcta: “instrumentos especializados de monitoreo” engloba con exactitud y precisión técnica los cuatro dispositivos enumerados en el enunciado original sin excluir ninguno ni cambiar su función.",
         "Incorrecta: resulta demasiado restringida porque solo abarca los sismógrafos y deja fuera el registro térmico, la medición de gases y la deformación medida por los inclinómetros.",
-        "Incorrecta: es excesivamente vaga, pues «diversos objetos modernos» borra el carácter científico y la finalidad de vigilancia que tenían los aparatos enumerados.",
+        "Incorrecta: es excesivamente vaga, pues “diversos objetos modernos” borra el carácter científico y la finalidad de vigilancia que tenían los aparatos enumerados.",
         "Incorrecta: clasifica erróneamente el campo de estudio al referirse a la meteorología (fenómenos atmosféricos) en lugar del monitoreo geológico y volcánico."
       ],
-      "solution": "Sustituir la enumeración por «instrumentos especializados de monitoreo» sintetiza en un término abarcador y preciso todos los dispositivos citados, agilizando la redacción sin sacrificar rigor informativo.",
+      "solution": "Sustituir la enumeración por “instrumentos especializados de monitoreo” sintetiza en un término abarcador y preciso todos los dispositivos citados, agilizando la redacción sin sacrificar rigor informativo.",
       "hint": "Revisa todos los elementos de la enumeración en (6) y elige el término que los incluya a todos con exactitud, sin quedar demasiado estrecho, ambiguo o fuera de ámbito.",
       "operation": "generalización"
     }

@@ -52,7 +52,7 @@
         }
       ],
       "b": -1.1,
-      "stem": "En la línea 22 del Texto A, la palabra «consumía» se refiere principalmente a",
+      "stem": "En la línea 22 del Texto A, la palabra “consumía” se refiere principalmente a",
       "options": [
         "ingería",
         "destruía",
@@ -61,13 +61,13 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecta: «ingería» corresponde al sentido alimentario de consumir, que no aplica a un lapso de tiempo.",
-        "Incorrecta: «destruía» implica daño o aniquilación y no describe el uso del tiempo al esperar turno.",
-        "Correcta: llevar la masa y esperar turno en el horno vecinal «ocupaba» o requería una mañana completa cada semana.",
-        "Incorrecta: «encarecía» se relaciona con subir el precio, idea distinta al tiempo que invertían las familias."
+        "Incorrecta: “ingería” corresponde al sentido alimentario de consumir, que no aplica a un lapso de tiempo.",
+        "Incorrecta: “destruía” implica daño o aniquilación y no describe el uso del tiempo al esperar turno.",
+        "Correcta: llevar la masa y esperar turno en el horno vecinal “ocupaba” o requería una mañana completa cada semana.",
+        "Incorrecta: “encarecía” se relaciona con subir el precio, idea distinta al tiempo que invertían las familias."
       ],
-      "solution": "El contexto describe el esfuerzo y el tiempo que tomaba usar el horno vecinal («Llevar la masa... y esperar turno... consumía una mañana entera»), por lo que «consumía» significa «ocupaba».",
-      "hint": "Lee completa la oración donde aparece la palabra y observa a qué sustantivo se refiere: «una mañana entera»."
+      "solution": "El contexto describe el esfuerzo y el tiempo que tomaba usar el horno vecinal (“Llevar la masa... y esperar turno... consumía una mañana entera”), por lo que “consumía” significa “ocupaba”.",
+      "hint": "Lee completa la oración donde aparece la palabra y observa a qué sustantivo se refiere: “una mañana entera”."
     },
     {
       "qid": "q3",
@@ -87,13 +87,13 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: el autor concede que las panaderías abarataron el pan y redujeron el esfuerzo doméstico para luego introducir, con «Sin embargo», lo que los barrios perdieron.",
+        "Correcta: el autor concede que las panaderías abarataron el pan y redujeron el esfuerzo doméstico para luego introducir, con “Sin embargo”, lo que los barrios perdieron.",
         "Incorrecta: la afirmación dice justo lo contrario, pues señala que las panaderías mecánicas abarataron el pan.",
         "Incorrecta: el Texto B acepta que los hornos comunes se apagaron y analiza las consecuencias de ese hecho.",
         "Incorrecta: la descripción técnica de amasadoras y calderas aparece en el Texto A, no al inicio del Texto B."
       ],
-      "solution": "Al abrir con «Nadie niega que...» seguido de «Sin embargo...», el autor realiza una concesión inicial: acepta las ventajas prácticas de las panaderías mecánicas para matizar esa visión y exponer las pérdidas sociales y económicas.",
-      "hint": "Fíjate en la relación entre la primera oración del Texto B y el conector «Sin embargo» que le sigue."
+      "solution": "Al abrir con “Nadie niega que...” seguido de “Sin embargo...”, el autor realiza una concesión inicial: acepta las ventajas prácticas de las panaderías mecánicas para matizar esa visión y exponer las pérdidas sociales y económicas.",
+      "hint": "Fíjate en la relación entre la primera oración del Texto B y el conector “Sin embargo” que le sigue."
     },
     {
       "qid": "q4",
@@ -132,10 +132,10 @@
       "b": -0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 27–29: «Nadie niega que las panaderías mecánicas instaladas en Altavista durante los años veinte abarataron el pan y redujeron el esfuerzo doméstico.»",
-        "Líneas 35–36: «el horno vecinal era mucho más que una instalación para cocer masa.»",
-        "Líneas 44–46: «Cuando cada familia amasaba en casa, elegía la mezcla de granos y aprovechaba restos de maíz o avena en épocas de escasez.»",
-        "Líneas 47–48: «los vecinos quedaron expuestos a subidas repentinas de precio cada vez que escaseaba el carbón.»"
+        "Líneas 27–29: “Nadie niega que las panaderías mecánicas instaladas en Altavista durante los años veinte abarataron el pan y redujeron el esfuerzo doméstico.”",
+        "Líneas 35–36: “el horno vecinal era mucho más que una instalación para cocer masa.”",
+        "Líneas 44–46: “Cuando cada familia amasaba en casa, elegía la mezcla de granos y aprovechaba restos de maíz o avena en épocas de escasez.”",
+        "Líneas 47–48: “los vecinos quedaron expuestos a subidas repentinas de precio cada vez que escaseaba el carbón.”"
       ],
       "answer": 3,
       "explanations": [
@@ -144,7 +144,7 @@
         "Incorrecta: describe cómo las familias adaptaban los ingredientes al amasar en casa, sin referirse a los precios de las tahonas.",
         "Correcta: demuestra directamente que los precios bajos no estaban garantizados, porque subían de golpe cuando faltaba carbón."
       ],
-      "solution": "El fragmento «los vecinos quedaron expuestos a subidas repentinas de precio cada vez que escaseaba el carbón» respalda de forma directa la inferencia de que el precio bajo en las tahonas no era estable.",
+      "solution": "El fragmento “los vecinos quedaron expuestos a subidas repentinas de precio cada vez que escaseaba el carbón” respalda de forma directa la inferencia de que el precio bajo en las tahonas no era estable.",
       "hint": "Busca en el tercer párrafo del Texto B la frase que relaciona el precio del pan con la disponibilidad de carbón.",
       "evidenceFor": "q4"
     },

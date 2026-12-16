@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-tnsn-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q3: nota: El enunciado dice «En el tercer párrafo», pero la línea 20 se encuentra en el cuarto párrafo."
+    "notes": "llm: q3: nota: El enunciado dice “En el tercer párrafo”, pero la línea 20 se encuentra en el cuarto párrafo."
   },
   "passageId": "lectura-0066",
   "questions": [
@@ -79,7 +79,7 @@
         }
       ],
       "b": -1.3,
-      "stem": "En el tercer párrafo, ¿qué significa «aludes» (línea 20)?",
+      "stem": "En el tercer párrafo, ¿qué significa “aludes” (línea 20)?",
       "options": [
         "Deslizamientos repentinos de arena, nieve o tierra.",
         "Golpes de viento muy intensos.",
@@ -88,13 +88,13 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcto: la arena se desliza «hacia abajo» en la pendiente.",
+        "Correcto: la arena se desliza “hacia abajo” en la pendiente.",
         "No se trata de vientos, sino de arena que cae.",
         "La arena que se desliza no está endurecida.",
         "No se habla de giros, sino de caídas por la pendiente."
       ],
-      "solution": "La oración dice que la arena «se desliza hacia abajo en pequeños aludes».",
-      "hint": "Fíjate en la acción que describe el verbo «se desliza»."
+      "solution": "La oración dice que la arena “se desliza hacia abajo en pequeños aludes”.",
+      "hint": "Fíjate en la acción que describe el verbo “se desliza”."
     },
     {
       "qid": "q4",
@@ -133,10 +133,10 @@
       "b": -0.9,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 31–32: «sus raíces sujetan la arena y sus tallos disminuyen la velocidad del viento al ras del suelo»",
-        "Líneas 28–29: «la arena mojada pesa más y los granos se pegan entre sí»",
-        "Líneas 26–27: «Una duna pequeña se mueve más rápido que una grande»",
-        "Líneas 34–35: «Para evitarlo, las comunidades plantan cercas de ramas y pastos resistentes»"
+        "Líneas 31–32: “sus raíces sujetan la arena y sus tallos disminuyen la velocidad del viento al ras del suelo”",
+        "Líneas 28–29: “la arena mojada pesa más y los granos se pegan entre sí”",
+        "Líneas 26–27: “Una duna pequeña se mueve más rápido que una grande”",
+        "Líneas 34–35: “Para evitarlo, las comunidades plantan cercas de ramas y pastos resistentes”"
       ],
       "answer": 0,
       "explanations": [

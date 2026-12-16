@@ -79,7 +79,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "En el Texto B, ¿qué significa «rendimiento» (línea 39) según la definición que da el propio texto?",
+      "stem": "En el Texto B, ¿qué significa “rendimiento” (línea 39) según la definición que da el propio texto?",
       "options": [
         "número de paneles instalados en un terreno",
         "cantidad de hogares que viven en un barrio",
@@ -90,11 +90,11 @@
       "explanations": [
         "Los paneles son parte del sistema, no el rendimiento.",
         "Los hogares son el contexto del barrio.",
-        "El texto B lo define: «es decir, de energía obtenida por cada peso invertido».",
+        "El texto B lo define: “es decir, de energía obtenida por cada peso invertido”.",
         "El tiempo de obra no se menciona como rendimiento."
       ],
       "solution": "La definición está dentro de la misma oración.",
-      "hint": "Lee con atención la frase que sigue a «es decir»."
+      "hint": "Lee con atención la frase que sigue a “es decir”."
     },
     {
       "qid": "q4",
@@ -133,10 +133,10 @@
       "b": 0.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 25–26: «el 40 % no cumple esas condiciones: viven en departamentos, rentan, o tienen árboles o edificios que les dan sombra»",
-        "Líneas 38–39: «La producción es alrededor de 15 % mayor por hogar y el costo, 44 % menor»",
-        "Líneas 30–32: «Comprar en volumen abarata el equipo, y el terreno despejado hace que cada participación produzca más.»",
-        "Líneas 41–42: «Quien rentaba y antes no podía generar un solo watt ahora puede hacerlo.»"
+        "Líneas 25–26: “el 40 % no cumple esas condiciones: viven en departamentos, rentan, o tienen árboles o edificios que les dan sombra”",
+        "Líneas 38–39: “La producción es alrededor de 15 % mayor por hogar y el costo, 44 % menor”",
+        "Líneas 30–32: “Comprar en volumen abarata el equipo, y el terreno despejado hace que cada participación produzca más.”",
+        "Líneas 41–42: “Quien rentaba y antes no podía generar un solo watt ahora puede hacerlo.”"
       ],
       "answer": 0,
       "explanations": [

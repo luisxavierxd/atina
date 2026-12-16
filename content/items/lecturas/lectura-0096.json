@@ -80,10 +80,10 @@
       "b": -0.8,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 8–9: «me miró como si hubiera propuesto vender al perro»",
-        "Línea 9: «Dejé la repisa en paz»",
-        "Líneas 6–7: «Dice que ahí van las llaves y que, mientras las llaves estén en su lugar, esta casa sigue siendo la nuestra»",
-        "Línea 26: «Mamá colgó las llaves en un gancho de la cocina»"
+        "Líneas 8–9: “me miró como si hubiera propuesto vender al perro”",
+        "Línea 9: “Dejé la repisa en paz”",
+        "Líneas 6–7: “Dice que ahí van las llaves y que, mientras las llaves estén en su lugar, esta casa sigue siendo la nuestra”",
+        "Línea 26: “Mamá colgó las llaves en un gancho de la cocina”"
       ],
       "answer": 2,
       "explanations": [
@@ -93,7 +93,7 @@
         "Pertenece a la casa nueva."
       ],
       "solution": "Solo una opción incluye la explicación de la madre.",
-      "hint": "Busca la oración con «mientras».",
+      "hint": "Busca la oración con “mientras”.",
       "evidenceFor": "q2"
     },
     {
@@ -105,7 +105,7 @@
         }
       ],
       "b": -0.6,
-      "stem": "En la entrada del viernes, ¿qué significa que la mesa se veía «vulnerable» (línea 21)?",
+      "stem": "En la entrada del viernes, ¿qué significa que la mesa se veía “vulnerable” (línea 21)?",
       "options": [
         "Demasiado grande para el camión.",
         "Expuesta e indefensa, fuera de su lugar habitual.",
@@ -131,7 +131,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "Al final, la narradora dice que a veces uno guarda cosas ajenas porque «son la única prueba de que el pasado ocurrió de verdad». ¿Qué sugiere esta idea?",
+      "stem": "Al final, la narradora dice que a veces uno guarda cosas ajenas porque “son la única prueba de que el pasado ocurrió de verdad”. ¿Qué sugiere esta idea?",
       "options": [
         "Que los objetos pequeños pueden sostener la memoria cuando todo lo demás cambia.",
         "Que la libreta no tiene valor.",

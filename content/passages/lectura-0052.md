@@ -83,6 +83,6 @@ CANO: Es un trato.
 (CANO saca los billetes con cuidado. BEATRIZ retira la sábana y se la
 entrega doblada a IRENE, que la aprieta contra el pecho. Entre los dos
 levantan la máquina y salen despacio hacia la calle. Sola, IRENE regresa
-a la mesa y, sin ganas, corrige un letrero: donde decía «Todo a diez
-pesos» escribe «Todo, no».)
+a la mesa y, sin ganas, corrige un letrero: donde decía “Todo a diez
+pesos” escribe “Todo, no”.)
 

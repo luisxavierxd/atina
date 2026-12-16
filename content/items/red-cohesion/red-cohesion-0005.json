@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «El museo estará cerrado esta semana ___ se realizan trabajos de mantenimiento».",
+  "stem": "Elige el conector adecuado: “El museo estará cerrado esta semana ___ se realizan trabajos de mantenimiento”.",
   "options": [
     "aunque",
     "sin embargo",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: «aunque» expresa concesión y no indica la razón del cierre.",
-    "Incorrecta: «sin embargo» es adversativo y requiere pausa.",
-    "Incorrecta: «por lo tanto» invierte la relación: el mantenimiento es la causa, no la consecuencia.",
-    "Correcta: «porque» introduce la causa del cierre."
+    "Incorrecta: “aunque” expresa concesión y no indica la razón del cierre.",
+    "Incorrecta: “sin embargo” es adversativo y requiere pausa.",
+    "Incorrecta: “por lo tanto” invierte la relación: el mantenimiento es la causa, no la consecuencia.",
+    "Correcta: “porque” introduce la causa del cierre."
   ],
-  "solution": "El mantenimiento explica el cierre, por lo que se usa un conector causal: «porque».",
+  "solution": "El mantenimiento explica el cierre, por lo que se usa un conector causal: “porque”.",
   "hint": "Averigua si la segunda parte explica la primera."
 }

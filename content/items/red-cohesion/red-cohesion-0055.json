@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Elige el conector adecuado para completar el enunciado: «Las lluvias torrenciales dañaron varios tramos de la autopista; ___, las autoridades habilitaron rutas alternas para el transporte de carga».",
+  "stem": "Elige el conector adecuado para completar el enunciado: “Las lluvias torrenciales dañaron varios tramos de la autopista; ___, las autoridades habilitaron rutas alternas para el transporte de carga”.",
   "options": [
     "no obstante",
     "por consiguiente",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Incorrecta: «no obstante» es un conector adversativo que indica oposición o contraste, no una consecuencia.",
-    "Correcta: «por consiguiente» es un conector consecutivo que presenta la habilitación de rutas alternas como resultado directo de los daños en la autopista.",
-    "Incorrecta: «en cambio» establece una contraposición entre dos realidades distintas, lo cual no corresponde al sentido del enunciado.",
-    "Incorrecta: «es decir» introduce una reformulación o aclaración de lo ya dicho, no una medida tomada como efecto del daño."
+    "Incorrecta: “no obstante” es un conector adversativo que indica oposición o contraste, no una consecuencia.",
+    "Correcta: “por consiguiente” es un conector consecutivo que presenta la habilitación de rutas alternas como resultado directo de los daños en la autopista.",
+    "Incorrecta: “en cambio” establece una contraposición entre dos realidades distintas, lo cual no corresponde al sentido del enunciado.",
+    "Incorrecta: “es decir” introduce una reformulación o aclaración de lo ya dicho, no una medida tomada como efecto del daño."
   ],
-  "solution": "La segunda oración expresa una consecuencia directa de la primera (habilitar rutas alternas a raíz de los daños en la autopista), por lo que corresponde el conector consecutivo «por consiguiente».",
+  "solution": "La segunda oración expresa una consecuencia directa de la primera (habilitar rutas alternas a raíz de los daños en la autopista), por lo que corresponde el conector consecutivo “por consiguiente”.",
   "hint": "Analiza si la segunda oración contradice, aclara o resulta como consecuencia de la primera."
 }

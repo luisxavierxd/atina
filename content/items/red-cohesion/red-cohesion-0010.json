@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el pronombre correcto: «A mi abuela ___ visito cada domingo».",
+  "stem": "Elige el pronombre correcto: “A mi abuela ___ visito cada domingo”.",
   "options": [
     "le",
     "lo",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: «le» para complemento directo femenino es un leísmo no aceptado por la norma.",
-    "Incorrecta: «lo» es masculino y no concuerda con «abuela».",
-    "Incorrecta: «les» es plural.",
-    "Correcta: «la» es el pronombre de complemento directo femenino singular."
+    "Incorrecta: “le” para complemento directo femenino es un leísmo no aceptado por la norma.",
+    "Incorrecta: “lo” es masculino y no concuerda con “abuela”.",
+    "Incorrecta: “les” es plural.",
+    "Correcta: “la” es el pronombre de complemento directo femenino singular."
   ],
-  "solution": "«Visitar» lleva complemento directo y «abuela» es femenino singular: el pronombre es «la».",
+  "solution": "“Visitar” lleva complemento directo y “abuela” es femenino singular: el pronombre es “la”.",
   "hint": "Comprueba si el verbo pide complemento directo o indirecto y el género de la persona."
 }

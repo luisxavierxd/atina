@@ -44,8 +44,8 @@ una botella de agua. Mi mamá se reía sin taparse la boca.
 
 La luz volvió a las diez y cuarto. Fue un golpe: el foco, el
 refrigerador, el televisor del vecino a todo volumen. Nos quedamos
-parpadeando como animales sorprendidos. Alguien dijo «bueno» y
-alguien dijo «pues ya», y en menos de cinco minutos la sala volvió a
+parpadeando como animales sorprendidos. Alguien dijo “bueno” y
+alguien dijo “pues ya”, y en menos de cinco minutos la sala volvió a
 quedar vacía, con las migas de las galletas y el plato de la vela
 sobre la mesa. Mi mamá lo recogió todo en silencio.
 

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «Es el único de los candidatos que ___ experiencia en el cargo».",
+  "stem": "Elige la forma verbal correcta: “Es el único de los candidatos que ___ experiencia en el cargo”.",
   "options": [
     "tiene",
     "tienen",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Con «el único de los... que» el verbo va en singular: el antecedente es «el único».",
-    "Plural: concordaría con «candidatos», que no es el antecedente.",
+    "Con “el único de los... que” el verbo va en singular: el antecedente es “el único”.",
+    "Plural: concordaría con “candidatos”, que no es el antecedente.",
     "Subjuntivo plural: sin justificación.",
     "Plural y pretérito: incorrecto."
   ],
-  "solution": "A diferencia de «uno de los que», con «el único de los que» el relativo se refiere a un solo individuo y pide singular.",
-  "hint": "¿A quién se refiere «que»: a todos los candidatos o a uno solo?"
+  "solution": "A diferencia de “uno de los que”, con “el único de los que” el relativo se refiere a un solo individuo y pide singular.",
+  "hint": "¿A quién se refiere “que”: a todos los candidatos o a uno solo?"
 }

@@ -16,7 +16,7 @@
     "reviewer": "gemini-4-hydrogen-medium",
     "notes": "llm: nota: Las opciones inician con mayúscula aunque el conector va después de punto y coma y debe escribirse en minúscula."
   },
-  "stem": "Elige el conector que completa el enunciado: «Estudié toda la semana; ___, obtuve una buena calificación».",
+  "stem": "Elige el conector que completa el enunciado: “Estudié toda la semana; ___, obtuve una buena calificación”.",
   "options": [
     "Sin embargo",
     "Por lo tanto",
@@ -25,11 +25,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Incorrecta: «sin embargo» expresa oposición, pero aquí el estudio causa la buena calificación.",
-    "Correcta: «por lo tanto» introduce la consecuencia del esfuerzo.",
-    "Incorrecta: «a pesar de que» introduce una concesión y exige una oración subordinada, no sirve tras punto y coma.",
-    "Incorrecta: «en cambio» contrasta dos hechos, y aquí no hay contraste."
+    "Incorrecta: “sin embargo” expresa oposición, pero aquí el estudio causa la buena calificación.",
+    "Correcta: “por lo tanto” introduce la consecuencia del esfuerzo.",
+    "Incorrecta: “a pesar de que” introduce una concesión y exige una oración subordinada, no sirve tras punto y coma.",
+    "Incorrecta: “en cambio” contrasta dos hechos, y aquí no hay contraste."
   ],
-  "solution": "La segunda parte es consecuencia de la primera, por lo que se necesita un conector consecutivo: «por lo tanto».",
+  "solution": "La segunda parte es consecuencia de la primera, por lo que se necesita un conector consecutivo: “por lo tanto”.",
   "hint": "Pregúntate si lo segundo es resultado de lo primero o lo contradice."
 }

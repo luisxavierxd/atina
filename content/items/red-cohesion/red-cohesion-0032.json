@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «Mi mamá y yo ___ al mercado».",
+  "stem": "Elige la forma verbal correcta: “Mi mamá y yo ___ al mercado”.",
   "options": [
     "fuimos",
     "fui",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta: «mi mamá y yo» equivale a «nosotras».",
-    "Incorrecta: «fui» es singular.",
-    "Incorrecta: «fue» es tercera persona del singular.",
-    "Incorrecta: «fueron» omite al hablante."
+    "Correcta: “mi mamá y yo” equivale a “nosotras”.",
+    "Incorrecta: “fui” es singular.",
+    "Incorrecta: “fue” es tercera persona del singular.",
+    "Incorrecta: “fueron” omite al hablante."
   ],
-  "solution": "Si el sujeto incluye a quien habla, el verbo va en primera persona del plural: «fuimos».",
+  "solution": "Si el sujeto incluye a quien habla, el verbo va en primera persona del plural: “fuimos”.",
   "hint": "Revisa si el hablante forma parte del sujeto."
 }

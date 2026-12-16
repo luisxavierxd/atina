@@ -13,8 +13,8 @@ A las seis de la tarde, doña Refugio ya tenía la olla de tamales
 humeando junto al poste de la esquina, tal como lo hacía desde hacía
 veintiséis años. Ese día, sin embargo, mientras acomodaba las
 servilletas, vio acercarse a un joven de camisa planchada y
-portafolios, con un gafete colgado del cuello que decía «Inspección
-de Vía Pública». Doña Refugio lo reconoció a media cuadra, como
+portafolios, con un gafete colgado del cuello que decía “Inspección
+de Vía Pública”. Doña Refugio lo reconoció a media cuadra, como
 reconocen los marineros las tormentas.
 
 —Buenas tardes, señora —dijo el joven, y sacó una libreta—. Vengo a

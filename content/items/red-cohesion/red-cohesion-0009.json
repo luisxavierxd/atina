@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «El proyecto fue aprobado por unanimidad; ___, el presupuesto asignado resultó insuficiente para concluirlo».",
+  "stem": "Elige el conector adecuado: “El proyecto fue aprobado por unanimidad; ___, el presupuesto asignado resultó insuficiente para concluirlo”.",
   "options": [
     "no obstante",
     "en consecuencia",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta: «no obstante» introduce una oposición al logro anterior.",
-    "Incorrecta: «en consecuencia» presentaría el presupuesto insuficiente como efecto de la aprobación.",
-    "Incorrecta: «es decir» introduciría una reformulación.",
-    "Incorrecta: «por ejemplo» introduciría un caso ilustrativo."
+    "Correcta: “no obstante” introduce una oposición al logro anterior.",
+    "Incorrecta: “en consecuencia” presentaría el presupuesto insuficiente como efecto de la aprobación.",
+    "Incorrecta: “es decir” introduciría una reformulación.",
+    "Incorrecta: “por ejemplo” introduciría un caso ilustrativo."
   ],
-  "solution": "Se contrapone la aprobación unánime con la dificultad del presupuesto, de modo que corresponde un conector adversativo: «no obstante».",
+  "solution": "Se contrapone la aprobación unánime con la dificultad del presupuesto, de modo que corresponde un conector adversativo: “no obstante”.",
   "hint": "Pregúntate si la segunda parte confirma o contradice lo esperado tras la primera."
 }

@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-14-vyre-cc",
     "reviewer": "copilot:auto",
-    "notes": "llm: q3: nota: «Siempre exista» sugiere una garantía que el texto no afirma."
+    "notes": "llm: q3: nota: “Siempre exista” sugiere una garantía que el texto no afirma."
   },
   "passageId": "lectura-0116",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En el primer párrafo, ¿qué significa «inédita» (línea 5)?",
+      "stem": "En el primer párrafo, ¿qué significa “inédita” (línea 5)?",
       "options": [
         "muy antigua",
         "poco confiable",
@@ -68,7 +68,7 @@
         "Se refiere a una fragilidad que ninguna otra época había tenido."
       ],
       "solution": "El contexto contrasta la era digital con épocas anteriores.",
-      "hint": "Observa la comparación con «cualquier época anterior»."
+      "hint": "Observa la comparación con “cualquier época anterior”."
     },
     {
       "qid": "q3",
@@ -79,7 +79,7 @@
         }
       ],
       "b": 1.3,
-      "stem": "¿Qué se infiere de que las instituciones conviertan los formatos antiguos a «otros abiertos»?",
+      "stem": "¿Qué se infiere de que las instituciones conviertan los formatos antiguos a “otros abiertos”?",
       "options": [
         "Que los formatos antiguos eran de mala calidad.",
         "Que los archivos abiertos no se pueden copiar.",
@@ -94,7 +94,7 @@
         "El formato importa para cualquier archivo."
       ],
       "solution": "Los formatos abiertos tienen reglas públicas.",
-      "hint": "Relaciona «reglas publicadas» con el riesgo del formato."
+      "hint": "Relaciona “reglas publicadas” con el riesgo del formato."
     },
     {
       "qid": "q4",
@@ -107,10 +107,10 @@
       "b": 1.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 9–10: «los discos, las memorias y las cintas se degradan, y a los diez o quince años pueden fallar sin aviso»",
-        "Líneas 19–20: «convierten los formatos antiguos a otros abiertos, cuyas reglas están publicadas»",
-        "Líneas 11–13: «Un archivo es una secuencia de ceros y unos que sólo significa algo si existe un programa capaz de interpretarla»",
-        "Líneas 30–31: «Confiar en una sola copia, o en un solo proveedor, es apostar a que nada fallará durante décadas.»"
+        "Líneas 9–10: “los discos, las memorias y las cintas se degradan, y a los diez o quince años pueden fallar sin aviso”",
+        "Líneas 19–20: “convierten los formatos antiguos a otros abiertos, cuyas reglas están publicadas”",
+        "Líneas 11–13: “Un archivo es una secuencia de ceros y unos que sólo significa algo si existe un programa capaz de interpretarla”",
+        "Líneas 30–31: “Confiar en una sola copia, o en un solo proveedor, es apostar a que nada fallará durante décadas.”"
       ],
       "answer": 1,
       "explanations": [
@@ -120,7 +120,7 @@
         "Se refiere a los usuarios comunes."
       ],
       "solution": "La evidencia debe incluir la medida y su razón.",
-      "hint": "Busca la oración con «formatos abiertos».",
+      "hint": "Busca la oración con “formatos abiertos”.",
       "evidenceFor": "q3"
     },
     {

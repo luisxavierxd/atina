@@ -40,7 +40,7 @@
         "No se menciona un astillero real.",
         "El párrafo no critica a nadie, expone el dilema."
       ],
-      "solution": "El párrafo comienza con «El asunto se complica».",
+      "solution": "El párrafo comienza con “El asunto se complica”.",
       "hint": "Fíjate en qué cambia entre el primer y el segundo párrafo."
     },
     {
@@ -52,7 +52,7 @@
         }
       ],
       "b": 0.9,
-      "stem": "En el tercer párrafo, ¿qué significa «ocioso» (línea 16) en «un acertijo ocioso»?",
+      "stem": "En el tercer párrafo, ¿qué significa “ocioso” (línea 16) en “un acertijo ocioso”?",
       "options": [
         "Perezoso y lento.",
         "Muy antiguo.",
@@ -66,8 +66,8 @@
         "El texto afirma justo después que tiene consecuencias prácticas, lo que contradice la idea de inutilidad.",
         "El contraste es con la utilidad, no con la dificultad."
       ],
-      "solution": "La oración continúa con «tiene consecuencias prácticas».",
-      "hint": "Piensa en lo opuesto a «tiene consecuencias prácticas»."
+      "solution": "La oración continúa con “tiene consecuencias prácticas”.",
+      "hint": "Piensa en lo opuesto a “tiene consecuencias prácticas”."
     },
     {
       "qid": "q3",
@@ -106,10 +106,10 @@
       "b": 1.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 23–24: «aceptan reemplazos si se documentan, se conserva el uso y no se altera la forma»",
-        "Líneas 24–25: «la materia original guarda huellas del tiempo, como golpes, humo y desgaste»",
-        "Líneas 11–13: «una que conserva la forma y el servicio a lo largo del tiempo, y otra que conserva la materia»",
-        "Línea 19: «deciden de manera implícita qué cuenta como la misma cosa»"
+        "Líneas 23–24: “aceptan reemplazos si se documentan, se conserva el uso y no se altera la forma”",
+        "Líneas 24–25: “la materia original guarda huellas del tiempo, como golpes, humo y desgaste”",
+        "Líneas 11–13: “una que conserva la forma y el servicio a lo largo del tiempo, y otra que conserva la materia”",
+        "Línea 19: “deciden de manera implícita qué cuenta como la misma cosa”"
       ],
       "answer": 0,
       "explanations": [

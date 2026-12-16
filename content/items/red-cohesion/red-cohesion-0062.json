@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal que concuerda con el sujeto: «Mis primos y mis tíos ___ de vacaciones a Oaxaca».",
+  "stem": "Elige la forma verbal que concuerda con el sujeto: “Mis primos y mis tíos ___ de vacaciones a Oaxaca”.",
   "options": [
     "viajó",
     "viajaron",
@@ -29,6 +29,6 @@
     "Singular: no concuerda.",
     "Singular: no concuerda."
   ],
-  "solution": "Un sujeto formado por dos elementos coordinados con «y» exige verbo plural.",
+  "solution": "Un sujeto formado por dos elementos coordinados con “y” exige verbo plural.",
   "hint": "Cuenta cuántas personas forman el sujeto."
 }

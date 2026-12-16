@@ -80,10 +80,10 @@
       "b": 0.3,
       "stem": "¿Qué fragmento del Texto A ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 11–13: «Un cuenco expuesto en una sala lejana es un objeto bello; en su sitio es una respuesta a una pregunta.»",
-        "Líneas 16–17: «Se objeta que los museos pequeños carecen de seguridad y de especialistas.»",
-        "Líneas 13–15: «el museo local emplea a guías de la zona, vende artesanías y da a los vecinos una razón para cuidar el lugar»",
-        "Líneas 5–7: «En cambio, se levantó junto a las ruinas un museo modesto, y las consecuencias han sido visibles.»"
+        "Líneas 11–13: “Un cuenco expuesto en una sala lejana es un objeto bello; en su sitio es una respuesta a una pregunta.”",
+        "Líneas 16–17: “Se objeta que los museos pequeños carecen de seguridad y de especialistas.”",
+        "Líneas 13–15: “el museo local emplea a guías de la zona, vende artesanías y da a los vecinos una razón para cuidar el lugar”",
+        "Líneas 5–7: “En cambio, se levantó junto a las ruinas un museo modesto, y las consecuencias han sido visibles.”"
       ],
       "answer": 0,
       "explanations": [
@@ -105,7 +105,7 @@
         }
       ],
       "b": 0.2,
-      "stem": "En el Texto B, ¿qué significa «compensa» (línea 23) en «si esa ventaja compensa los riesgos»?",
+      "stem": "En el Texto B, ¿qué significa “compensa” (línea 23) en “si esa ventaja compensa los riesgos”?",
       "options": [
         "Paga con dinero los riesgos.",
         "Aumenta los riesgos.",

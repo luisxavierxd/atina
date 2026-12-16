@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la palabra correcta: «El conductor ___ el reglamento de tránsito y fue multado».",
+  "stem": "Elige la palabra correcta: “El conductor ___ el reglamento de tránsito y fue multado”.",
   "options": [
     "infligió",
     "infringió",
@@ -25,7 +25,7 @@
   "answer": 1,
   "explanations": [
     "Infligir: aplicar un castigo.",
-    "«Infringir» significa quebrantar una norma.",
+    "“Infringir” significa quebrantar una norma.",
     "Inferir: deducir.",
     "Infundir: causar un sentimiento."
   ],

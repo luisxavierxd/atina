@@ -11,7 +11,7 @@ source:
   model: claude-sonnet-5-5
   batch: 2026-12-14-vyre-cc
 ---
-En 2022, la secundaria «Los Tabachines» decidió revisar lo que
+En 2022, la secundaria “Los Tabachines” decidió revisar lo que
 gastaba en luz. El director pidió a un grupo de alumnos de tercer
 año que compararan las lámparas fluorescentes que usaba la escuela
 con las de tipo LED, que prometían ahorrar energía. Los estudiantes

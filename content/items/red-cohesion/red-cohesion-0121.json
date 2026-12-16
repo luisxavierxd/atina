@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Quiero ___ agua, por favor».",
+  "stem": "Elige la opción correcta: “Quiero ___ agua, por favor”.",
   "options": [
     "mas",
     "más",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Mas» sin tilde es conjunción adversativa («pero»).",
-    "Correcta. «Más» es adverbio de cantidad y lleva tilde.",
-    "«Mass» no es una palabra del español.",
-    "«Maz» no es una forma válida en este contexto."
+    "“Mas” sin tilde es conjunción adversativa (“pero”).",
+    "Correcta. “Más” es adverbio de cantidad y lleva tilde.",
+    "“Mass” no es una palabra del español.",
+    "“Maz” no es una forma válida en este contexto."
   ],
-  "solution": "«Más» (cantidad) lleva tilde; «mas» (equivalente a «pero») no la lleva.",
+  "solution": "“Más” (cantidad) lleva tilde; “mas” (equivalente a “pero”) no la lleva.",
   "hint": "Indica cantidad."
 }

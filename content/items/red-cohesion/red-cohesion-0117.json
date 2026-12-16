@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Estoy convencido ___ el plan funcionará».",
+  "stem": "Elige la opción correcta: “Estoy convencido ___ el plan funcionará”.",
   "options": [
     "que",
     "de que",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Falta la preposición que rige «convencido» (queísmo).",
-    "Correcta. Se dice «convencido de que».",
-    "«Convencido en que» no es la construcción normativa.",
-    "«Convencido con que» no es la construcción normativa."
+    "Falta la preposición que rige “convencido” (queísmo).",
+    "Correcta. Se dice “convencido de que”.",
+    "“Convencido en que” no es la construcción normativa.",
+    "“Convencido con que” no es la construcción normativa."
   ],
-  "solution": "«Convencido» rige la preposición «de»; ante subordinada se escribe «de que».",
+  "solution": "“Convencido” rige la preposición “de”; ante subordinada se escribe “de que”.",
   "hint": "Pregúntate de qué está convencido."
 }

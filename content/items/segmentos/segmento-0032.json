@@ -64,10 +64,10 @@
       "explanations": [
         "Introduce una falsa consecuencia y pierde información.",
         "Suma ambas peticiones, conserva los datos y la causa.",
-        "«Aunque» presenta como oposición lo que es un argumento a favor y omite la petición del alumbrado.",
+        "“Aunque” presenta como oposición lo que es un argumento a favor y omite la petición del alumbrado.",
         "Encadena tres cláusulas con comas sin conectores."
       ],
-      "solution": "La clave coordina las peticiones y mantiene el «pues» causal del alumbrado.",
+      "solution": "La clave coordina las peticiones y mantiene el “pues” causal del alumbrado.",
       "hint": "Verifica que se conserven ambas peticiones y la justificación.",
       "operation": "integración"
     },
@@ -94,7 +94,7 @@
         "Contradice el propósito de la reunión.",
         "Resta formalidad y precisión."
       ],
-      "solution": "Particularizar convierte «cuándo» en un día, momento y lugar posibles.",
+      "solution": "Particularizar convierte “cuándo” en un día, momento y lugar posibles.",
       "hint": "Busca la opción que añade datos útiles sin contradicciones.",
       "operation": "particularización"
     },

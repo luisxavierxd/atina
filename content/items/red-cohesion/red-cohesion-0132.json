@@ -14,9 +14,9 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium + claude-code",
-    "notes": "claude-code: se quita el «no» final que volvía agramatical la clave."
+    "notes": "claude-code: se quita el “no” final que volvía agramatical la clave."
   },
-  "stem": "Elige la opción correcta: «Ella no fue a la fiesta y yo ___».",
+  "stem": "Elige la opción correcta: “Ella no fue a la fiesta y yo ___”.",
   "options": [
     "tampoco",
     "también",
@@ -25,11 +25,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta. «Tampoco» añade una negación a otra negación previa.",
-    "«También» añade una afirmación.",
-    "«Tan poco» es cuantificador y no encaja.",
-    "«Tan bien» expresa modo."
+    "Correcta. “Tampoco” añade una negación a otra negación previa.",
+    "“También” añade una afirmación.",
+    "“Tan poco” es cuantificador y no encaja.",
+    "“Tan bien” expresa modo."
   ],
-  "solution": "«Tampoco» es el adverbio de negación que se suma a otra negación.",
+  "solution": "“Tampoco” es el adverbio de negación que se suma a otra negación.",
   "hint": "La oración anterior es negativa."
 }

@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q3: nota: Error de notación: la cita del enunciado está delimitada con llaves dobles {{...}} en lugar de comillas («...»)."
+    "notes": "llm: q3: nota: Error de notación: la cita del enunciado está delimitada con llaves dobles {{...}} en lugar de comillas (“...”)."
   },
   "passageId": "lectura-0055",
   "questions": [
@@ -53,7 +53,7 @@
         }
       ],
       "b": 0.9,
-      "stem": "En la oración «El tiempo, al escasear, se administra mejor.» (líneas 14–15), «escasear» significa",
+      "stem": "En la oración “El tiempo, al escasear, se administra mejor.” (líneas 14–15), “escasear” significa",
       "options": [
         "volverse insuficiente o poco abundante",
         "alargarse más de lo previsto",
@@ -65,7 +65,7 @@
         "Correcta: al disponer de menos días, el tiempo se vuelve limitado y se usa con más cuidado.",
         "Incorrecta: el contexto habla de acortar la semana, no de alargarla.",
         "Incorrecta: no se habla de dividir el tiempo en partes iguales.",
-        "Incorrecta: se administra «mejor», no más despacio."
+        "Incorrecta: se administra “mejor”, no más despacio."
       ],
       "solution": "Al acortarse la semana, hay menos tiempo disponible; por eso, dice el autor, se administra mejor.",
       "hint": "Piensa en qué ocurre con el tiempo cuando se acorta la semana."
@@ -93,7 +93,7 @@
         "Incorrecta: no relaciona la frase con las renuncias.",
         "Correcta: el autor contrapone presencia y rendimiento para rebatir a los críticos."
       ],
-      "solution": "La frase llega justo después de «esa idea confunde presencia con rendimiento».",
+      "solution": "La frase llega justo después de “esa idea confunde presencia con rendimiento”.",
       "hint": "Observa la oración anterior a la frase."
     },
     {
@@ -114,7 +114,7 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta: afirma lo contrario: «no significa que la idea deba descartarse».",
+        "Incorrecta: afirma lo contrario: “no significa que la idea deba descartarse”.",
         "Correcta: dice que la idea no debe descartarse y pide ampliar la muestra y los sectores.",
         "Incorrecta: sostiene que no se puede generalizar a otros sectores.",
         "Incorrecta: el salario no es un punto de discusión en el Texto B."
@@ -133,10 +133,10 @@
       "b": 1.3,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 26–28: «Nadie sabe qué ocurriría con una clínica, una fábrica de turnos continuos o una tienda de abarrotes»",
-        "Líneas 23–24: «Los resultados del piloto de Querétaro son alentadores, pero se ha cometido un error común al presentarlos como una prueba general.»",
-        "Líneas 37–38: «Esto no significa que la idea deba descartarse. Significa que una política pública no debe sostenerse en un solo piloto.»",
-        "Líneas 40–42: «Mientras eso no ocurra, hablar de «la semana de cuatro días» como si fuera una solución universal es vender una promesa»"
+        "Líneas 26–28: “Nadie sabe qué ocurriría con una clínica, una fábrica de turnos continuos o una tienda de abarrotes”",
+        "Líneas 23–24: “Los resultados del piloto de Querétaro son alentadores, pero se ha cometido un error común al presentarlos como una prueba general.”",
+        "Líneas 37–38: “Esto no significa que la idea deba descartarse. Significa que una política pública no debe sostenerse en un solo piloto.”",
+        "Líneas 40–42: “Mientras eso no ocurra, hablar de ‘la semana de cuatro días’ como si fuera una solución universal es vender una promesa”"
       ],
       "answer": 2,
       "explanations": [
@@ -168,7 +168,7 @@
       "answer": 3,
       "explanations": [
         "Incorrecta: B no niega el dato, lo acepta pero cuestiona lo que mide.",
-        "Incorrecta: B rechaza que sea prueba definitiva; incluso A sólo pide «probar» la idea.",
+        "Incorrecta: B rechaza que sea prueba definitiva; incluso A sólo pide “probar” la idea.",
         "Incorrecta: invierte las posturas: sólo B habla de jornadas largas.",
         "Correcta: A lo cita a favor; B lo reinterpreta con el argumento de las jornadas de diez horas."
       ],

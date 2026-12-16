@@ -106,10 +106,10 @@
       "b": 0.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 3–5: «El programa se calcula una sola vez, con conteos de tráfico hechos en un par de mañanas, y se queda así durante años»",
-        "Líneas 24–25: «el flujo es parejo durante todo el día, de modo que el programa fijo ya estaba bien ajustado y no había mucho que mejorar»",
-        "Líneas 28–29: «el tiempo de espera de los peatones subió de 38 a 49 segundos»",
-        "Líneas 26–27: «Para empezar, el promedio incluye solo a los conductores»"
+        "Líneas 3–5: “El programa se calcula una sola vez, con conteos de tráfico hechos en un par de mañanas, y se queda así durante años”",
+        "Líneas 24–25: “el flujo es parejo durante todo el día, de modo que el programa fijo ya estaba bien ajustado y no había mucho que mejorar”",
+        "Líneas 28–29: “el tiempo de espera de los peatones subió de 38 a 49 segundos”",
+        "Líneas 26–27: “Para empezar, el promedio incluye solo a los conductores”"
       ],
       "answer": 1,
       "explanations": [
@@ -131,7 +131,7 @@
         }
       ],
       "b": 0,
-      "stem": "En «no permiten descartar que la lluvia» (líneas 29–30), la palabra «descartar» significa:",
+      "stem": "En “no permiten descartar que la lluvia” (líneas 29–30), la palabra “descartar” significa:",
       "options": [
         "tirar algo a la basura.",
         "elegir una opción entre varias.",

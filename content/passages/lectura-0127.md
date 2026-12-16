@@ -49,7 +49,7 @@ Esto no significa que el anonimato urbano sea siempre benigno. Para
 quien vive solo o ha llegado hace poco, la falta de vínculos fuertes
 puede ser dolorosa, y ninguna cantidad de saludos de elevador la
 remedia. Lo que se sostiene aquí es más modesto: que el diagnóstico
-de «aislamiento» suele medir sólo lo íntimo y pasar por alto la red
+de “aislamiento” suele medir sólo lo íntimo y pasar por alto la red
 ligera que sostiene la vida en común. Antes de lamentar la ciudad
 fría, convendría contar también los saludos.
 

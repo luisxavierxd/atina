@@ -37,8 +37,8 @@ bajo la presión de un visitador enviado por la audiencia.
 Anselmo recordó la conversación de la semana anterior en el despacho
 de Mendizábal. El funcionario no le había ordenado destruir nada; con
 tono afable, sostuvo que un pueblo en vísperas de festejo necesitaba
-un espejo de concordia y no un catálogo de agravios añejos. «Remover
-linderos viejos solo siembra discordia», le dijo al despedirlo, sin
+un espejo de concordia y no un catálogo de agravios añejos. “Remover
+linderos viejos solo siembra discordia”, le dijo al despedirlo, sin
 mencionar que la acequia de mampostería que hoy riega la hacienda de
 sus suegros nace justamente en el recodo disputado en 1794.
 Anselmo asintió entonces en silencio, consciente de que aquella

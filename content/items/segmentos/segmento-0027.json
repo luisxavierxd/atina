@@ -62,12 +62,12 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta: el conector «aunque» expresa oposición, cuando en el texto original el segundo enunciado es consecuencia del primero.",
-        "Correcta: une ambas oraciones con «y así conservar», lo que preserva toda la información y la relación de finalidad y resultado.",
+        "Incorrecta: el conector “aunque” expresa oposición, cuando en el texto original el segundo enunciado es consecuencia del primero.",
+        "Correcta: une ambas oraciones con “y así conservar”, lo que preserva toda la información y la relación de finalidad y resultado.",
         "Incorrecta: altera el sentido original al afirmar que el clima y el suelo impiden guardar semillas.",
         "Incorrecta: contradice la idea original al decir que no importan el clima ni el suelo y omite la selección de las mejores mazorcas."
       ],
-      "solution": "La reescritura con «y así conservar» fusiona dos oraciones breves en una más fluida, evita la repetición innecesaria de estructura y conserva intacta la relación de consecuencia entre ambas acciones.",
+      "solution": "La reescritura con “y así conservar” fusiona dos oraciones breves en una más fluida, evita la repetición innecesaria de estructura y conserva intacta la relación de consecuencia entre ambas acciones.",
       "hint": "Fíjate en cómo se relacionan las acciones de (2) y (3) y verifica qué conector expresa resultado sin contradecir la idea original.",
       "operation": "integración"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: «condiciones climáticas adversas» engloba con precisión la sequía, las heladas, la lluvia intensa y los vientos fuertes.",
-        "Incorrecta: en lugar de generalizar, reduce la lista a un solo caso y agrega «únicamente», lo que restringe el sentido.",
+        "Correcta: “condiciones climáticas adversas” engloba con precisión la sequía, las heladas, la lluvia intensa y los vientos fuertes.",
+        "Incorrecta: en lugar de generalizar, reduce la lista a un solo caso y agrega “únicamente”, lo que restringe el sentido.",
         "Incorrecta: cambia por completo la información al hablar de plagas y enfermedades que no aparecen en la enumeración.",
         "Incorrecta: sustituye los fenómenos del clima por herramientas agrícolas, lo cual distorsiona el significado original."
       ],
-      "solution": "Reemplazar la lista por «condiciones climáticas adversas» sintetiza todos los elementos mencionados en una expresión precisa y hace más conciso el enunciado (4).",
+      "solution": "Reemplazar la lista por “condiciones climáticas adversas” sintetiza todos los elementos mencionados en una expresión precisa y hace más conciso el enunciado (4).",
       "hint": "Identifica qué tienen en común la sequía, las heladas, la lluvia intensa y los vientos fuertes.",
       "operation": "generalización"
     },
@@ -117,11 +117,11 @@
       "answer": 3,
       "explanations": [
         "Incorrecta: en vez de ejemplificar la variedad, la contradice al afirmar que todas las variedades son iguales.",
-        "Incorrecta: vuelve más general el enunciado al sustituir el maíz nativo por «muchos alimentos antiguos», sin dar ejemplos.",
+        "Incorrecta: vuelve más general el enunciado al sustituir el maíz nativo por “muchos alimentos antiguos”, sin dar ejemplos.",
         "Incorrecta: incluye ejemplos erróneos porque el café y el arroz son otros cultivos, no variedades de maíz nativo.",
-        "Correcta: incorpora ejemplos pertinentes de maíz nativo («el azul, el rojo y el morado») que concretan y enriquecen la idea inicial."
+        "Correcta: incorpora ejemplos pertinentes de maíz nativo (“el azul, el rojo y el morado”) que concretan y enriquecen la idea inicial."
       ],
-      "solution": "Añadir «como el azul, el rojo y el morado» concreta el concepto general de «decenas de variedades de maíz nativo» con ejemplos claros y adecuados al tema.",
+      "solution": "Añadir “como el azul, el rojo y el morado” concreta el concepto general de “decenas de variedades de maíz nativo” con ejemplos claros y adecuados al tema.",
       "hint": "Busca la opción que aporte casos reales de maíz nativo sin cambiar el tema ni contradecir la idea de diversidad.",
       "operation": "particularización"
     }

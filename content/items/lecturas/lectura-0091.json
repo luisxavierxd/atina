@@ -26,7 +26,7 @@
         }
       ],
       "b": -1.5,
-      "stem": "En el primer párrafo, ¿qué significa la expresión «reclaman su cuota» (línea 3)?",
+      "stem": "En el primer párrafo, ¿qué significa la expresión “reclaman su cuota” (línea 3)?",
       "options": [
         "Piden que se les pague más dinero.",
         "Se niegan a ser usados por nadie.",
@@ -36,9 +36,9 @@
       "answer": 3,
       "explanations": [
         "Se habla de molestias físicas, no de dinero.",
-        "El texto dice que el pie y el zapato «negocian», no que el zapato se niegue.",
+        "El texto dice que el pie y el zapato “negocian”, no que el zapato se niegue.",
         "El texto menciona molestias al tercer día, no que el zapato se rompa.",
-        "Correcto: la «cuota» es el precio en molestias (ampolla, roce) que el zapato nuevo cobra mientras se ajusta al pie."
+        "Correcto: la “cuota” es el precio en molestias (ampolla, roce) que el zapato nuevo cobra mientras se ajusta al pie."
       ],
       "solution": "Después de los dos puntos se enumeran la ampolla y el roce: son el costo de estrenar.",
       "hint": "Lee lo que aparece justo después de los dos puntos."
@@ -66,7 +66,7 @@
         "El texto nunca habla del precio.",
         "Los recibía con cortesía; no hay indicio de que quisiera destruirlos."
       ],
-      "solution": "El abuelo dice que sus botines «ya conocen el camino a la parcela»: prefiere lo que ya se adaptó a su vida.",
+      "solution": "El abuelo dice que sus botines “ya conocen el camino a la parcela”: prefiere lo que ya se adaptó a su vida.",
       "hint": "Fíjate en la única frase que dice el abuelo."
     },
     {
@@ -80,10 +80,10 @@
       "b": -0.9,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 19–21: «La familia, entre apenada y orgullosa, intentó regalarle otros en dos Navidades seguidas»",
-        "Línea 21: «Él los recibía con cortesía, los guardaba en su caja»",
-        "Línea 25: «nadie volvió a insistir»",
-        "Línea 24: «Estos ya conocen el camino a la parcela»"
+        "Líneas 19–21: “La familia, entre apenada y orgullosa, intentó regalarle otros en dos Navidades seguidas”",
+        "Línea 21: “Él los recibía con cortesía, los guardaba en su caja”",
+        "Línea 25: “nadie volvió a insistir”",
+        "Línea 24: “Estos ya conocen el camino a la parcela”"
       ],
       "answer": 3,
       "explanations": [
@@ -105,21 +105,21 @@
         }
       ],
       "b": -0.4,
-      "stem": "En el último párrafo, al llamar al zapato viejo «una biografía sin palabras» (línea 33), el autor emplea",
+      "stem": "En el último párrafo, al llamar al zapato viejo “una biografía sin palabras” (línea 33), el autor emplea",
       "options": [
-        "una comparación que usa la palabra «como» para unir dos ideas.",
+        "una comparación que usa la palabra “como” para unir dos ideas.",
         "una metáfora que presenta las huellas del uso como una historia de vida.",
         "una pregunta retórica sobre la vejez.",
         "una exageración sobre el precio de los zapatos."
       ],
       "answer": 1,
       "explanations": [
-        "La expresión no usa «como»; identifica directamente un objeto con otro.",
+        "La expresión no usa “como”; identifica directamente un objeto con otro.",
         "Correcto: identifica el zapato con una biografía; los pliegues y raspones cuentan una vida.",
         "No hay ninguna pregunta en la frase.",
         "No habla de precios en ese pasaje."
       ],
-      "solution": "Se afirma que el zapato «es» una biografía: eso es una metáfora.",
+      "solution": "Se afirma que el zapato “es” una biografía: eso es una metáfora.",
       "hint": "Observa si hay un nexo comparativo o una identificación directa."
     },
     {

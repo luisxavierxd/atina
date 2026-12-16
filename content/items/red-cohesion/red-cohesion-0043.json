@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Coloca el enunciado 4 («esa pulpa») antes del 3, que es donde se menciona por primera vez la obtención de la pulpa.",
-    "Comienza con «Después» y «los trozos» sin haber introducido antes el tema ni la acción de cortar el periódico.",
-    "Cierra con el paso intermedio («A continuación») después de «Finalmente», rompiendo el orden cronológico del proceso.",
-    "Sigue fielmente tanto los conectores temporales («primero», «Después», «A continuación», «Finalmente») como la continuidad referencial («trozos pequeños» -> «los trozos» -> «una pulpa» -> «esa pulpa»)."
+    "Coloca el enunciado 4 (“esa pulpa”) antes del 3, que es donde se menciona por primera vez la obtención de la pulpa.",
+    "Comienza con “Después” y “los trozos” sin haber introducido antes el tema ni la acción de cortar el periódico.",
+    "Cierra con el paso intermedio (“A continuación”) después de “Finalmente”, rompiendo el orden cronológico del proceso.",
+    "Sigue fielmente tanto los conectores temporales (“primero”, “Después”, “A continuación”, “Finalmente”) como la continuidad referencial (“trozos pequeños” -> “los trozos” -> “una pulpa” -> “esa pulpa”)."
   ],
-  "solution": "El orden lógico es 2, 3, 4, 1: el enunciado 2 introduce el propósito y el primer paso; el 3 retoma «los trozos» y genera «una pulpa»; el 4 alude a «esa pulpa»; y el 1 concluye el proceso con «Finalmente».",
+  "solution": "El orden lógico es 2, 3, 4, 1: el enunciado 2 introduce el propósito y el primer paso; el 3 retoma “los trozos” y genera “una pulpa”; el 4 alude a “esa pulpa”; y el 1 concluye el proceso con “Finalmente”.",
   "hint": "Busca el enunciado que presenta el tema y sigue tanto los marcadores de tiempo como las palabras que retoman el paso anterior."
 }

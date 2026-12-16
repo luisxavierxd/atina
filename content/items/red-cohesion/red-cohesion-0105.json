@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Vamos ___ qué resultado obtuvo el equipo en la competencia».",
+  "stem": "Elige la opción correcta: “Vamos ___ qué resultado obtuvo el equipo en la competencia”.",
   "options": [
     "a ver",
     "haber",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta. «A ver» es preposición más infinitivo del verbo «ver».",
-    "«Haber» es el verbo auxiliar o existencial; no corresponde.",
-    "«A haber» no tiene sentido en este contexto.",
-    "«Ha ver» no existe como forma válida."
+    "Correcta. “A ver” es preposición más infinitivo del verbo “ver”.",
+    "“Haber” es el verbo auxiliar o existencial; no corresponde.",
+    "“A haber” no tiene sentido en este contexto.",
+    "“Ha ver” no existe como forma válida."
   ],
-  "solution": "«A ver» (preposición + verbo ver) se usa para comprobar o expresar curiosidad; «haber» es verbo auxiliar o existencial.",
+  "solution": "“A ver” (preposición + verbo ver) se usa para comprobar o expresar curiosidad; “haber” es verbo auxiliar o existencial.",
   "hint": "Se trata de mirar y comprobar algo."
 }

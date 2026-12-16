@@ -42,9 +42,9 @@ un proveedor, la anciana giró hacia la mesa donde Mateo molía tierras
 verdes y le preguntó qué pensaba poner detrás de su figura.
 
 Mateo enumeró el repertorio habitual: un terciopelo carmesí, acaso
-un librero sobrio. Ella negó con una sonrisa breve. «Mi hijo quiere
-verme como señora de sala», murmuró, «pero yo casi nunca estuve
-quieta entre cuatro paredes». Le pidió entonces que, en lugar de
+un librero sobrio. Ella negó con una sonrisa breve. “Mi hijo quiere
+verme como señora de sala”, murmuró, “pero yo casi nunca estuve
+quieta entre cuatro paredes”. Le pidió entonces que, en lugar de
 cortinas, pintara la cerca de piedra de su patio y el camino de
 tierra que subía hacia el cerro, donde cada tarde esperaba el regreso
 de los jornaleros. Cuando don Ignacio volvió, Mateo guardó silencio

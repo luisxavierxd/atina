@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q2: nota: Falta punto o coma después de «(línea 30)»."
+    "notes": "llm: q2: nota: Falta punto o coma después de “(línea 30)”."
   },
   "passageId": "lectura-0052",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": -0.2,
-      "stem": "En la acotación «Se interpone.» (línea 15), el verbo «interponerse» significa",
+      "stem": "En la acotación “Se interpone.” (línea 15), el verbo “interponerse” significa",
       "options": [
         "colocarse en medio para impedir que algo ocurra",
         "acercarse para ayudar a otra persona",
@@ -41,7 +41,7 @@
         "Incorrecta: Beatriz se acerca, no se aleja.",
         "Incorrecta: el verbo describe un movimiento, no el volumen de la voz."
       ],
-      "solution": "Irene quiere vender la máquina y Beatriz responde «Ésa no», colocándose para impedirlo.",
+      "solution": "Irene quiere vender la máquina y Beatriz responde “Ésa no”, colocándose para impedirlo.",
       "hint": "Mira lo que Irene acaba de decir sobre la máquina."
     },
     {
@@ -53,7 +53,7 @@
         }
       ],
       "b": 0,
-      "stem": "En el texto aparece la acotación «Silencio. IRENE abre la boca; BEATRIZ la mira.» (línea 30) ¿Cuál es su función dentro del fragmento?",
+      "stem": "En el texto aparece la acotación “Silencio. IRENE abre la boca; BEATRIZ la mira.” (línea 30) ¿Cuál es su función dentro del fragmento?",
       "options": [
         "Indica que las hermanas se han quedado sin nada que decir al señor Cano.",
         "Muestra la duda de Irene y crea tensión antes de que cambie su decisión.",
@@ -79,7 +79,7 @@
         }
       ],
       "b": 0.2,
-      "stem": "Cuando Irene dice «Porque ya no hay quien la use», ¿qué se puede inferir de su actitud?",
+      "stem": "Cuando Irene dice “Porque ya no hay quien la use”, ¿qué se puede inferir de su actitud?",
       "options": [
         "Que le gusta regalar los objetos de su madre.",
         "Que ignora el valor de la máquina de coser.",
@@ -107,10 +107,10 @@
       "b": 0.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Línea 11: «Era de mamá. Ahora es de nadie, y la casa se entrega el lunes.»",
-        "Línea 22: «Es una Alba de pedal, funciona perfecto. Cuatrocientos.»",
-        "Líneas 40–41: «Me importa tanto que no quiero verla aquí, esperando a que alguien pregunte el precio.»",
-        "Líneas 37–38: «Mamá hacía las cortinas de toda la cuadra con ella. Cobraba lo que le dieran y a veces nada.»"
+        "Línea 11: “Era de mamá. Ahora es de nadie, y la casa se entrega el lunes.”",
+        "Línea 22: “Es una Alba de pedal, funciona perfecto. Cuatrocientos.”",
+        "Líneas 40–41: “Me importa tanto que no quiero verla aquí, esperando a que alguien pregunte el precio.”",
+        "Líneas 37–38: “Mamá hacía las cortinas de toda la cuadra con ella. Cobraba lo que le dieran y a veces nada.”"
       ],
       "answer": 2,
       "explanations": [
@@ -132,7 +132,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "Al final, Irene cambia el letrero «Todo a diez pesos» por «Todo, no». ¿Qué sentido tiene este gesto?",
+      "stem": "Al final, Irene cambia el letrero “Todo a diez pesos” por “Todo, no”. ¿Qué sentido tiene este gesto?",
       "options": [
         "Que pretende cobrar más por todos los objetos.",
         "Que acepta que algunas cosas de su madre no pueden reducirse a un precio.",

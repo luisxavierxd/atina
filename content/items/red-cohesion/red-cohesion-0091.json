@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «Se aprobó el reglamento ___ nadie lo hubiera leído completo».",
+  "stem": "Elige el conector adecuado: “Se aprobó el reglamento ___ nadie lo hubiera leído completo”.",
   "options": [
     "puesto que",
     "de modo que",
@@ -27,8 +27,8 @@
     "Es causal y exige indicativo; el sentido sería ilógico.",
     "Es consecutivo y no se usa con ese subjuntivo.",
     "Es causal y exige indicativo.",
-    "Es concesivo y rige subjuntivo («hubiera leído»)."
+    "Es concesivo y rige subjuntivo (“hubiera leído”)."
   ],
-  "solution": "El verbo en subjuntivo y el sentido de obstáculo superado piden un conector concesivo: «aun cuando».",
+  "solution": "El verbo en subjuntivo y el sentido de obstáculo superado piden un conector concesivo: “aun cuando”.",
   "hint": "Fíjate en el modo del verbo que sigue al hueco."
 }

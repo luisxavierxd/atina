@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Los empleados se ___ contra la reducción de sueldos».",
+  "stem": "Elige la opción correcta: “Los empleados se ___ contra la reducción de sueldos”.",
   "options": [
     "revelaron",
     "relevaron",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "«Revelar» es descubrir o manifestar algo oculto.",
-    "«Relevar» es sustituir a alguien o eximirlo de una obligación.",
-    "Correcta. «Rebelarse» es oponerse a una autoridad o a una medida.",
-    "«Reveraron» no es una forma válida."
+    "“Revelar” es descubrir o manifestar algo oculto.",
+    "“Relevar” es sustituir a alguien o eximirlo de una obligación.",
+    "Correcta. “Rebelarse” es oponerse a una autoridad o a una medida.",
+    "“Reveraron” no es una forma válida."
   ],
-  "solution": "No se confunda «rebelarse» (oponerse) con «revelar» (descubrir) ni con «relevar» (sustituir).",
+  "solution": "No se confunda “rebelarse” (oponerse) con “revelar” (descubrir) ni con “relevar” (sustituir).",
   "hint": "Piensa en una protesta."
 }

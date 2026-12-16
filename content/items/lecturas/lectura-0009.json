@@ -26,7 +26,7 @@
         }
       ],
       "b": -1,
-      "stem": "En la línea 4, la palabra «retratar» se emplea con el sentido de",
+      "stem": "En la línea 4, la palabra “retratar” se emplea con el sentido de",
       "options": [
         "fotografiar con fidelidad",
         "justificar públicamente",
@@ -40,8 +40,8 @@
         "Correcta: en el contexto del primer párrafo, los documentos oficiales describen o representan solo las acciones de las autoridades, ofreciendo una visión parcial.",
         "Incorrecta: no alude a copiar o reproducir una conducta, sino a dar cuenta por escrito de ciertos hechos."
       ],
-      "solution": "En el primer párrafo se explica que los documentos oficiales ofrecen una «mirada incompleta» porque muestran o describen solo las decisiones de unos cuantos; por ello, «retratar» significa «representar o describir».",
-      "hint": "Relee la oración completa en el primer párrafo y sustituye «retratar» por cada opción para ver cuál conserva el sentido sobre lo que muestran las fuentes oficiales."
+      "solution": "En el primer párrafo se explica que los documentos oficiales ofrecen una “mirada incompleta” porque muestran o describen solo las decisiones de unos cuantos; por ello, “retratar” significa “representar o describir”.",
+      "hint": "Relee la oración completa en el primer párrafo y sustituye “retratar” por cada opción para ver cuál conserva el sentido sobre lo que muestran las fuentes oficiales."
     },
     {
       "qid": "q2",
@@ -66,7 +66,7 @@
         "Incorrecta: el texto menciona esos documentos en el primer párrafo como ejemplos de fuentes oficiales, no como el contenido principal del archivo comunitario.",
         "Incorrecta: contradice el texto, pues los libros escolares del archivo sí contienen marginalia y además pertenecen a la parte minoritaria del conjunto."
       ],
-      "solution": "En el segundo párrafo se especifica que, de los cerca de mil cuatrocientos documentos reunidos, «alrededor del sesenta y cinco por ciento corresponde a cartas personales y libretas de cuentas domésticas».",
+      "solution": "En el segundo párrafo se especifica que, de los cerca de mil cuatrocientos documentos reunidos, “alrededor del sesenta y cinco por ciento corresponde a cartas personales y libretas de cuentas domésticas”.",
       "hint": "Busca en el segundo párrafo el porcentaje que describe cómo se distribuyen los documentos donados por las familias."
     },
     {
@@ -90,7 +90,7 @@
         "Incorrecta: contradice el cuarto párrafo, donde se afirma que los papeles húmedos o con tintas desvanecidas se someten a una limpieza cuidadosa antes de digitalizarse.",
         "Correcta: al acordar con las familias qué nombres deben reservarse antes de abrir las cartas al público, el equipo restringe ciertos datos personales pese a contar con la donación.",
         "Incorrecta: el texto señala que descifrar trazos y abreviaturas es parte de la labor especializada que requiere paleografía y paciencia, no un requisito impuesto a los donantes.",
-        "Incorrecta: el cuarto párrafo menciona explícitamente que las cartas se abren «a la consulta pública», no solo a especialistas."
+        "Incorrecta: el cuarto párrafo menciona explícitamente que las cartas se abren “a la consulta pública”, no solo a especialistas."
       ],
       "solution": "En el cuarto párrafo se explica que, por responsabilidad ética, el equipo acuerda con las familias qué nombres reservar antes de permitir la consulta pública de una carta, lo cual permite inferir que no se divulgan sin filtro todos los datos personales contenidos en las donaciones.",
       "hint": "Fíjate en la parte del texto donde se describen los retos técnicos y éticos de preparar los documentos donados para su consulta."
@@ -106,10 +106,10 @@
       "b": -0.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 12–13: «el proyecto reunió cerca de mil cuatrocientos documentos donados por familias de la región.»",
-        "Líneas 28–30: «Muchos papeles llegan doblados, húmedos o escritos con tintas desvanecidas que exigen una limpieza cuidadosa antes de su digitalización.»",
-        "Líneas 30–32: «descifrar trazos apresurados y abreviaturas caseras requiere conocimientos de paleografía y paciencia para comparar varias páginas de un mismo autor.»",
-        "Líneas 34–35: «el equipo acuerda con las familias qué nombres deben reservarse para proteger la intimidad de personas aún vivas.»"
+        "Líneas 12–13: “el proyecto reunió cerca de mil cuatrocientos documentos donados por familias de la región.”",
+        "Líneas 28–30: “Muchos papeles llegan doblados, húmedos o escritos con tintas desvanecidas que exigen una limpieza cuidadosa antes de su digitalización.”",
+        "Líneas 30–32: “descifrar trazos apresurados y abreviaturas caseras requiere conocimientos de paleografía y paciencia para comparar varias páginas de un mismo autor.”",
+        "Líneas 34–35: “el equipo acuerda con las familias qué nombres deben reservarse para proteger la intimidad de personas aún vivas.”"
       ],
       "answer": 3,
       "explanations": [

@@ -23,7 +23,7 @@
     ".70",
     "7/10"
   ],
-  "solution": "El evento «no llueva» es el complemento del evento «llueva». La suma de las probabilidades de dos eventos complementarios es $1$:\\n\\n$$P(\\text{no llueva}) = 1 - 0.3 = 0.7 = \\frac{7}{10}$$",
+  "solution": "El evento “no llueva” es el complemento del evento “llueva”. La suma de las probabilidades de dos eventos complementarios es $1$:\\n\\n$$P(\\text{no llueva}) = 1 - 0.3 = 0.7 = \\frac{7}{10}$$",
   "hint": "Recuerda que la probabilidad de un evento y la de su complemento siempre suman $1$.",
   "check": {
     "answer": "Rational(7,10)"

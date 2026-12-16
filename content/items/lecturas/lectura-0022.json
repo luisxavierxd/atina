@@ -52,7 +52,7 @@
         }
       ],
       "b": -0.4,
-      "stem": "En el cuarto párrafo, la expresión «se subestima el caudal» (línea 20) significa que el caudal",
+      "stem": "En el cuarto párrafo, la expresión “se subestima el caudal” (línea 20) significa que el caudal",
       "options": [
         "se calcula como menor de lo que realmente es",
         "se mide con aparatos muy precisos",
@@ -61,13 +61,13 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: «subestimar» es valorar algo por debajo de su valor real.",
+        "Correcta: “subestimar” es valorar algo por debajo de su valor real.",
         "Los pluviómetros comunes son justamente poco precisos para la niebla.",
         "El reparto entre arroyos no se discute.",
         "El desperdicio no es lo que expresa el verbo."
       ],
       "solution": "Si sólo se mide la lluvia, el resultado queda por debajo de la realidad.",
-      "hint": "Piensa en el prefijo «sub-»."
+      "hint": "Piensa en el prefijo “sub-”."
     },
     {
       "qid": "q3",
@@ -106,10 +106,10 @@
       "b": 0.7,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 21–22: «cuando la lluvia casi desaparece y la niebla sigue llegando cada tarde»",
-        "Líneas 5–6: «los pluviómetros comunes, que sólo miden lo que cae del cielo, no lo registran»",
-        "Líneas 27–28: «los manantiales de la parte baja redujeron su caudal en un 40 % en una década»",
-        "Líneas 30–31: «el estudio se realizó en un solo valle»"
+        "Líneas 21–22: “cuando la lluvia casi desaparece y la niebla sigue llegando cada tarde”",
+        "Líneas 5–6: “los pluviómetros comunes, que sólo miden lo que cae del cielo, no lo registran”",
+        "Líneas 27–28: “los manantiales de la parte baja redujeron su caudal en un 40 % en una década”",
+        "Líneas 30–31: “el estudio se realizó en un solo valle”"
       ],
       "answer": 0,
       "explanations": [

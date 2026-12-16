@@ -66,7 +66,7 @@
         "La explicación biológica está en el segundo.",
         "La propuesta de receta gratuita aparece en el cuarto."
       ],
-      "solution": "El párrafo parte de «Se suele responder...» y luego contesta.",
+      "solution": "El párrafo parte de “Se suele responder...” y luego contesta.",
       "hint": "Fíjate en cómo empieza el párrafo."
     },
     {
@@ -106,10 +106,10 @@
       "b": 1.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 21–22: «Otros alegan que prohibir la venta sin receta sería un abuso, pues muchas familias no pueden pagar una consulta»",
-        "Líneas 24–26: «que la receta sea gratuita en los centros de salud, que las farmacias registren cada venta y que los envases incluyan una advertencia clara»",
-        "Líneas 15–17: «Es cierto que el uso en granjas es considerable, pero esa observación no libera de responsabilidad a los pacientes»",
-        "Líneas 26–27: «Sin esas medidas, exigir receta castigaría sobre todo a quienes tienen menos recursos»"
+        "Líneas 21–22: “Otros alegan que prohibir la venta sin receta sería un abuso, pues muchas familias no pueden pagar una consulta”",
+        "Líneas 24–26: “que la receta sea gratuita en los centros de salud, que las farmacias registren cada venta y que los envases incluyan una advertencia clara”",
+        "Líneas 15–17: “Es cierto que el uso en granjas es considerable, pero esa observación no libera de responsabilidad a los pacientes”",
+        "Líneas 26–27: “Sin esas medidas, exigir receta castigaría sobre todo a quienes tienen menos recursos”"
       ],
       "answer": 3,
       "explanations": [
@@ -131,7 +131,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En el cuarto párrafo, ¿qué significa «modesto» (línea 24)?",
+      "stem": "En el cuarto párrafo, ¿qué significa “modesto” (línea 24)?",
       "options": [
         "menos drástico y de alcance más limitado",
         "humilde por su origen",
@@ -146,7 +146,7 @@
         "No se refiere a la manera de hablar del autor."
       ],
       "solution": "La propuesta se contrasta con prohibir, que sería una medida más fuerte.",
-      "hint": "Compara «prohibir» con lo que el autor propone."
+      "hint": "Compara “prohibir” con lo que el autor propone."
     },
     {
       "qid": "q6",
@@ -172,7 +172,7 @@
         "El texto relaciona la proporción de infecciones resistentes con el uso de antibióticos."
       ],
       "solution": "El autor advierte que el resultado es coherente, pero no una prueba.",
-      "hint": "Busca la frase con «no demuestran» en el quinto párrafo."
+      "hint": "Busca la frase con “no demuestran” en el quinto párrafo."
     }
   ]
 }

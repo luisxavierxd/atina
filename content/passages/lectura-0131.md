@@ -13,7 +13,7 @@ source:
 Una familia compra boletos para un concierto con dos meses de
 anticipación. La noche del evento llueve con fuerza, uno de los
 hijos tiene fiebre y la sala queda al otro lado de la ciudad. Aun
-así, el padre insiste en que deben ir, porque «ya se pagaron». Los
+así, el padre insiste en que deben ir, porque “ya se pagaron”. Los
 psicólogos que estudian la toma de decisiones llaman a este
 razonamiento falacia del costo hundido: dejar que un gasto que ya no
 se puede recuperar pese en una decisión que sólo debería depender de
@@ -38,10 +38,10 @@ creado expectativas ajenas.
 
 La diferencia, entonces, no está en si el pasado cuenta, sino en por
 qué cuenta. Un costo pasado es una mala razón cuando únicamente
-funciona como remordimiento anticipado: «si me voy, habré tirado el
-dinero». Es, en cambio, una razón legítima cuando señala
-consecuencias que todavía no ocurren: «si me voy, mis socios dejarán
-de creer en mí». Quien aprende a distinguir ambas formulaciones
+funciona como remordimiento anticipado: “si me voy, habré tirado el
+dinero”. Es, en cambio, una razón legítima cuando señala
+consecuencias que todavía no ocurren: “si me voy, mis socios dejarán
+de creer en mí”. Quien aprende a distinguir ambas formulaciones
 suele descubrir que muchas de sus obstinaciones pertenecen a la
 primera.
 

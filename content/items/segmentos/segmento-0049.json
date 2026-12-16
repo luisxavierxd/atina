@@ -62,12 +62,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecto. El conector «aunque» introduce una relación de contraste o concesión que altera el sentido original de secuencia temporal.",
+        "Incorrecto. El conector “aunque” introduce una relación de contraste o concesión que altera el sentido original de secuencia temporal.",
         "Incorrecto. Esta versión elimina un dato importante del proceso artesanal (el aplanado con una piedra volcánica) y suprime la marca temporal.",
-        "Correcto. Reúne ambos enunciados sin repetir «los artesanos» ni «fibras», mantiene el orden cronológico con «después» y conserva todos los datos del proceso.",
+        "Correcto. Reúne ambos enunciados sin repetir “los artesanos” ni “fibras”, mantiene el orden cronológico con “después” y conserva todos los datos del proceso.",
         "Incorrecto. Invierte el orden de los pasos del procedimiento y atribuye de forma confusa el uso de la piedra volcánica al hervido."
       ],
-      "solution": "La opción correcta integra (3) y (4) mediante punto y coma y el conector temporal «después», sustituye la repetición de «esas fibras» por el pronombre «las» y conserva intactos todos los pasos del proceso.",
+      "solution": "La opción correcta integra (3) y (4) mediante punto y coma y el conector temporal “después”, sustituye la repetición de “esas fibras” por el pronombre “las” y conserva intactos todos los pasos del proceso.",
       "hint": "Revisa que la integración elimine palabras repetidas, mantenga el orden de los pasos con un conector adecuado y no suprima ningún detalle técnico.",
       "operation": "integración"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcto. Sustituye la lista de cinco objetos concretos por una categoría general («diversos artículos utilitarios y decorativos») que los abarca a todos sin alterar el contexto.",
+        "Correcto. Sustituye la lista de cinco objetos concretos por una categoría general (“diversos artículos utilitarios y decorativos”) que los abarca a todos sin alterar el contexto.",
         "Incorrecto. Restringe indebidamente la variedad de productos al dejar fuera lámparas, cuadros decorativos y postales, que no son útiles escolares.",
         "Incorrecto. En lugar de generalizar, alarga la enumeración añadiendo ejemplos nuevos que no figuraban en el borrador.",
         "Incorrecto. Exagera la generalización hasta cambiar datos clave del enunciado, como el lugar, el tipo de producción y el material empleado."
       ],
-      "solution": "La expresión «diversos artículos utilitarios y decorativos» sintetiza fielmente los cinco productos enumerados en (6) y conserva intactos el ámbito geográfico, el carácter artesanal de los talleres y el uso del papel amate.",
+      "solution": "La expresión “diversos artículos utilitarios y decorativos” sintetiza fielmente los cinco productos enumerados en (6) y conserva intactos el ámbito geográfico, el carácter artesanal de los talleres y el uso del papel amate.",
       "hint": "Busca una opción que reemplace toda la lista de objetos por un término abarcador, sin excluir artículos ni cambiar los demás datos del enunciado.",
       "operation": "generalización"
     },
@@ -107,7 +107,7 @@
         }
       ],
       "b": -0.1,
-      "stem": "El enunciado (7) menciona «beneficios importantes» de forma muy general. ¿Cuál reescritura particulariza mejor esta idea de manera coherente con el texto?",
+      "stem": "El enunciado (7) menciona “beneficios importantes” de forma muy general. ¿Cuál reescritura particulariza mejor esta idea de manera coherente con el texto?",
       "options": [
         "(7): Además, este oficio resulta sumamente favorable y positivo para las localidades donde todavía se mantiene vigente su elaboración.",
         "(7): Además, este oficio permitió crear códices y mapas ceremoniales que conservaron la memoria de los antiguos pueblos mesoamericanos.",
@@ -116,12 +116,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "Incorrecto. Sustituye una expresión vaga por adjetivos igualmente generales («favorable y positivo»), sin aportar ejemplos ni detalles concretos.",
+        "Incorrecto. Sustituye una expresión vaga por adjetivos igualmente generales (“favorable y positivo”), sin aportar ejemplos ni detalles concretos.",
         "Incorrecto. Repite información histórica ya presentada en el enunciado (2) en lugar de especificar los beneficios actuales del oficio.",
         "Incorrecto. Distorsiona el sentido del borrador al presentar el oficio como una obligación perjudicial en vez de concretar sus beneficios.",
         "Correcto. Precisa en qué consisten los beneficios mediante dos aspectos concretos y coherentes con el texto: ingresos económicos por ventas y transmisión intergeneracional del saber artesanal."
       ],
-      "solution": "La reescritura correcta reemplaza la frase abstracta «beneficios importantes» por dos aportes específicos —ingresos familiares en ferias culturales y transmisión de la técnica a nuevas generaciones— que enlazan naturalmente con el cierre del enunciado (8).",
+      "solution": "La reescritura correcta reemplaza la frase abstracta “beneficios importantes” por dos aportes específicos —ingresos familiares en ferias culturales y transmisión de la técnica a nuevas generaciones— que enlazan naturalmente con el cierre del enunciado (8).",
       "hint": "Elige la opción que sustituya la idea vaga por ejemplos concretos de beneficios actuales, sin repetir datos previos ni cambiar el sentido positivo del enunciado.",
       "operation": "particularización"
     }

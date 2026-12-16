@@ -132,10 +132,10 @@
       "b": 0.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 36–37: «Jacinta ahora revisa cada trimestre no sólo cuánto vendió, sino también cuánto le quedó»",
-        "Líneas 14–16: «Los pedidos por mensaje, que casi no existían en 2023, aportan ahora una cuarta parte de lo que se vende»",
-        "Líneas 26–27: «Muchos de sus nuevos clientes no la habrían visitado nunca»",
-        "Líneas 19–21: «cada peso vendido a domicilio le deja sólo 12, porque debe pagar al joven que reparte»"
+        "Líneas 36–37: “Jacinta ahora revisa cada trimestre no sólo cuánto vendió, sino también cuánto le quedó”",
+        "Líneas 14–16: “Los pedidos por mensaje, que casi no existían en 2023, aportan ahora una cuarta parte de lo que se vende”",
+        "Líneas 26–27: “Muchos de sus nuevos clientes no la habrían visitado nunca”",
+        "Líneas 19–21: “cada peso vendido a domicilio le deja sólo 12, porque debe pagar al joven que reparte”"
       ],
       "answer": 3,
       "explanations": [
@@ -171,7 +171,7 @@
         "Las confirma.",
         "Eso se narra en el primer párrafo."
       ],
-      "solution": "Se dirige a «otros pequeños comerciantes».",
+      "solution": "Se dirige a “otros pequeños comerciantes”.",
       "hint": "Observa a quién se dirige el párrafo final."
     }
   ]

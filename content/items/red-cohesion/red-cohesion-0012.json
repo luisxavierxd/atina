@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «Las flores del jardín ___ muy bonitas».",
+  "stem": "Elige la forma verbal correcta: “Las flores del jardín ___ muy bonitas”.",
   "options": [
     "es",
     "está",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: «es» es singular.",
-    "Incorrecta: «está» es singular.",
-    "Incorrecta: «estaba» es singular.",
-    "Correcta: «están» concuerda con «las flores» (plural)."
+    "Incorrecta: “es” es singular.",
+    "Incorrecta: “está” es singular.",
+    "Incorrecta: “estaba” es singular.",
+    "Correcta: “están” concuerda con “las flores” (plural)."
   ],
-  "solution": "El núcleo del sujeto es «las flores», plural; el verbo debe ir en plural: «están».",
-  "hint": "No te dejes llevar por «jardín»; busca el núcleo del sujeto."
+  "solution": "El núcleo del sujeto es “las flores”, plural; el verbo debe ir en plural: “están”.",
+  "hint": "No te dejes llevar por “jardín”; busca el núcleo del sujeto."
 }

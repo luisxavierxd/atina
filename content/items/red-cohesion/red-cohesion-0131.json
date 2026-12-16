@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «___ está tu mochila, junto a la puerta».",
+  "stem": "Elige la opción correcta: “___ está tu mochila, junto a la puerta”.",
   "options": [
     "Hay",
     "Ahí",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Hay» es forma del verbo haber y no indica lugar.",
-    "Correcta. «Ahí» es adverbio de lugar.",
-    "«Ay» es una interjección.",
-    "«Ahy» no existe."
+    "“Hay” es forma del verbo haber y no indica lugar.",
+    "Correcta. “Ahí” es adverbio de lugar.",
+    "“Ay” es una interjección.",
+    "“Ahy” no existe."
   ],
-  "solution": "«Ahí» indica lugar; «hay» es del verbo haber; «ay» es una interjección.",
+  "solution": "“Ahí” indica lugar; “hay” es del verbo haber; “ay” es una interjección.",
   "hint": "La palabra indica lugar."
 }

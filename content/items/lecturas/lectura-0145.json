@@ -52,7 +52,7 @@
         }
       ],
       "b": 0,
-      "stem": "En el segundo párrafo del Texto A, ¿qué significa «código» (línea 15) en «el código que luego se les exige»?",
+      "stem": "En el segundo párrafo del Texto A, ¿qué significa “código” (línea 15) en “el código que luego se les exige”?",
       "options": [
         "Un número secreto para entrar a un sitio.",
         "Una ley penal.",
@@ -67,7 +67,7 @@
         "No se habla de ocultar mensajes."
       ],
       "solution": "El texto habla de trámites y exámenes.",
-      "hint": "Relaciona con «registro formal»."
+      "hint": "Relaciona con “registro formal”."
     },
     {
       "qid": "q3",
@@ -78,7 +78,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "En el Texto B, ¿qué se infiere de que quien es corregido a cada rato «opta por callar»?",
+      "stem": "En el Texto B, ¿qué se infiere de que quien es corregido a cada rato “opta por callar”?",
       "options": [
         "Que los estudiantes prefieren el silencio en toda circunstancia.",
         "Que la corrección excesiva puede quitarle confianza para participar.",
@@ -106,10 +106,10 @@
       "b": 0.4,
       "stem": "¿Qué fragmento del Texto B ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 33–35: «Por eso la lingüística moderna prefiere describir cómo se habla antes que decretar cómo debería hablarse; una lengua descrita con honestidad enseña más que una lengua imaginada.»",
-        "Líneas 24–26: «Muchas formas que hoy se consideran correctas fueron en su día errores de hablantes»",
-        "Líneas 43–44: «De ese modo el estudiante gana una opción más sin perder su identidad.»",
-        "Líneas 37–39: «Quien es corregido a cada rato aprende que su manera de hablar, la de su familia y su barrio, es defectuosa»"
+        "Líneas 33–35: “Por eso la lingüística moderna prefiere describir cómo se habla antes que decretar cómo debería hablarse; una lengua descrita con honestidad enseña más que una lengua imaginada.”",
+        "Líneas 24–26: “Muchas formas que hoy se consideran correctas fueron en su día errores de hablantes”",
+        "Líneas 43–44: “De ese modo el estudiante gana una opción más sin perder su identidad.”",
+        "Líneas 37–39: “Quien es corregido a cada rato aprende que su manera de hablar, la de su familia y su barrio, es defectuosa”"
       ],
       "answer": 3,
       "explanations": [
@@ -119,7 +119,7 @@
         "Explica el efecto de ser corregido constantemente."
       ],
       "solution": "Busca el efecto de la corrección constante.",
-      "hint": "Ubica la oración que sigue a «tiene un costo».",
+      "hint": "Ubica la oración que sigue a “tiene un costo”.",
       "evidenceFor": "q3"
     },
     {
@@ -131,7 +131,7 @@
         }
       ],
       "b": 0.6,
-      "stem": "En el Texto B, ¿para qué se usan los ejemplos «haiga» y «dijistes»?",
+      "stem": "En el Texto B, ¿para qué se usan los ejemplos “haiga” y “dijistes”?",
       "options": [
         "Para ilustrar que juzgar algo como error supone un modelo puro del idioma que nunca existió.",
         "Para demostrar que esas formas son las más correctas.",
@@ -146,7 +146,7 @@
         "No hay explicación de conjugaciones."
       ],
       "solution": "Mira la oración donde aparecen.",
-      "hint": "Observa lo que sigue a la expresión «como si»."
+      "hint": "Observa lo que sigue a la expresión “como si”."
     },
     {
       "qid": "q6",

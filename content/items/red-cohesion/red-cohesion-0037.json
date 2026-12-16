@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Me preocupa ___ no lleguen a tiempo».",
+  "stem": "Elige la opción correcta: “Me preocupa ___ no lleguen a tiempo”.",
   "options": [
     "de que",
     "que",
@@ -25,10 +25,10 @@
   "answer": 1,
   "explanations": [
     "Incorrecta: dequeísmo.",
-    "Correcta: «preocupar» no lleva preposición.",
-    "Incorrecta: «en que» no corresponde.",
-    "Incorrecta: «a que» no corresponde."
+    "Correcta: “preocupar” no lleva preposición.",
+    "Incorrecta: “en que” no corresponde.",
+    "Incorrecta: “a que” no corresponde."
   ],
-  "solution": "«Me preocupa algo» rige complemento sujeto, sin preposición.",
-  "hint": "Reemplaza la oración por «eso»."
+  "solution": "“Me preocupa algo” rige complemento sujeto, sin preposición.",
+  "hint": "Reemplaza la oración por “eso”."
 }

@@ -65,9 +65,9 @@
         "Conserva solo uno de los casos; omite información en lugar de generalizar.",
         "Alarga la lista agregando otra parte; no generaliza.",
         "Pierde la precisión del tiempo y del procedimiento.",
-        "Usa «todas las superficies de las manos», que agrupa los casos enumerados."
+        "Usa “todas las superficies de las manos”, que agrupa los casos enumerados."
       ],
-      "solution": "La expresión «todas las superficies de las manos» abarca palmas, dorso, dedos y uñas sin enumerarlos.",
+      "solution": "La expresión “todas las superficies de las manos” abarca palmas, dorso, dedos y uñas sin enumerarlos.",
       "hint": "Busca un término que englobe los elementos de la lista.",
       "operation": "generalización"
     },
@@ -116,9 +116,9 @@
       ],
       "answer": 2,
       "explanations": [
-        "«Porque» establece una causa que no existe entre los pasos.",
+        "“Porque” establece una causa que no existe entre los pasos.",
         "Elimina datos necesarios, como la toalla limpia o el papel desechable.",
-        "Une los dos pasos con «y» y conserva todos los detalles.",
+        "Une los dos pasos con “y” y conserva todos los detalles.",
         "Repite información y deja sin sentido el segundo paso."
       ],
       "solution": "La clave suma los dos pasos con un nexo copulativo sin perder detalles.",

@@ -26,17 +26,17 @@ envuelta en un pañuelo, una hoja de partitura con anotaciones a
 lápiz, un sándwich de jamón todavía en su papel de aluminio, un
 boleto de cine con fecha de la semana pasada y un cuaderno al que le
 habían arrancado la primera hoja, la que suele llevar el nombre.
-«Alguien no quiere que lo encuentren», dijo don Nacho, con aire de
-sospecha. Pilar lo miró con paciencia. «O alguien arrancó esa hoja
+“Alguien no quiere que lo encuentren”, dijo don Nacho, con aire de
+sospecha. Pilar lo miró con paciencia. “O alguien arrancó esa hoja
 para hacer una bolita de papel o un avión, tío. Los niños hacen eso
-todo el tiempo».
+todo el tiempo”.
 
 Después razonó en voz alta. El llavero de dinosaurio y el tamaño de
 la mochila indicaban que su dueño era joven. La boquilla y la
 partitura, que tocaba la trompeta. El sándwich sin morder, que había
 salido de casa con prisa y no había almorzado. Y en la partitura
-alguien había escrito con letra grande: «Viernes, 4:00, auditorio de
-la secundaria 14». Si mañana había ensayo, el muchacho necesitaría
+alguien había escrito con letra grande: “Viernes, 4:00, auditorio de
+la secundaria 14”. Si mañana había ensayo, el muchacho necesitaría
 su boquilla, y por eso estaría buscándola desde ya.
 
 Al día siguiente, a las tres y media, don Nacho y Pilar llegaron a

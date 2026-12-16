@@ -52,7 +52,7 @@
         }
       ],
       "b": 0.2,
-      "stem": "En el primer párrafo, ¿qué significa «proliferación» (línea 2)?",
+      "stem": "En el primer párrafo, ¿qué significa “proliferación” (línea 2)?",
       "options": [
         "desaparición gradual",
         "aumento rápido en cantidad",
@@ -62,12 +62,12 @@
       "answer": 1,
       "explanations": [
         "Es lo contrario: aparecen más claves.",
-        "Se refiere a que aparecieron muchas claves como «Perro2024!».",
+        "Se refiere a que aparecieron muchas claves como “Perro2024!”.",
         "El texto no habla de mejora, sino de que son fáciles de adivinar.",
         "No se menciona ninguna prohibición."
       ],
       "solution": "El texto habla de muchas claves de ese tipo.",
-      "hint": "Piensa en qué ocurrió con las claves tipo «Perro2024!»."
+      "hint": "Piensa en qué ocurrió con las claves tipo “Perro2024!”."
     },
     {
       "qid": "q3",
@@ -78,7 +78,7 @@
         }
       ],
       "b": 0.4,
-      "stem": "¿Qué se puede inferir sobre una clave como «Perro2024!»?",
+      "stem": "¿Qué se puede inferir sobre una clave como “Perro2024!”?",
       "options": [
         "Que es difícil de recordar para quien la crea.",
         "Que sólo funciona en cuentas de correo electrónico.",
@@ -93,7 +93,7 @@
         "El texto afirma que se adivina en segundos."
       ],
       "solution": "Se infiere a partir de la descripción de cómo trabajan los programas.",
-      "hint": "Relaciona la clave con las «variaciones habituales»."
+      "hint": "Relaciona la clave con las “variaciones habituales”."
     },
     {
       "qid": "q4",
@@ -106,10 +106,10 @@
       "b": 0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 12–14: «Cada carácter adicional obliga al programa a probar muchas más combinaciones.»",
-        "Líneas 26–27: «Es cierto, y por eso conviene reservarlas para lo importante»",
-        "Líneas 4–5: «Las reglas de complejidad no hicieron más seguras nuestras cuentas; hicieron más tediosas nuestras vidas.»",
-        "Líneas 7–8: «Usan programas que prueban primero las palabras comunes y sus variaciones habituales»"
+        "Líneas 12–14: “Cada carácter adicional obliga al programa a probar muchas más combinaciones.”",
+        "Líneas 26–27: “Es cierto, y por eso conviene reservarlas para lo importante”",
+        "Líneas 4–5: “Las reglas de complejidad no hicieron más seguras nuestras cuentas; hicieron más tediosas nuestras vidas.”",
+        "Líneas 7–8: “Usan programas que prueban primero las palabras comunes y sus variaciones habituales”"
       ],
       "answer": 3,
       "explanations": [
@@ -171,7 +171,7 @@
         "No cambia de tema.",
         "Agrega un argumento: la diferencia entre tipos de clave."
       ],
-      "solution": "El párrafo comienza con «Otra objeción…» y la contesta.",
+      "solution": "El párrafo comienza con “Otra objeción…” y la contesta.",
       "hint": "Fíjate en la primera frase del párrafo."
     }
   ]

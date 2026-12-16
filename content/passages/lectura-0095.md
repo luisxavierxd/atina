@@ -30,7 +30,7 @@ El empleado me dijo que los nuevos postes dan una luz blanca, pareja y
 barata. Lo dijo con una mezcla de orgullo técnico y disculpa, y
 entonces entendí que él también lo lamentaba un poco. Le pregunté si
 no sería posible dejar uno solo, el de la esquina, como recuerdo. Se
-rascó la nuca. «Eso no lo decido yo», respondió, y bajó la escalera.
+rascó la nuca. “Eso no lo decido yo”, respondió, y bajó la escalera.
 
 Desde mi esquina conté los faroles que quedaban encendidos hacia el
 sur: seis, siete, ocho, hasta perderse en la niebla baja del río.
@@ -46,7 +46,7 @@ detenerse. Todo se ve con claridad, y eso, descubrí, no invita a
 quedarse; invita a llegar.
 
 Doña Remedios barría su banqueta cuando pasé. No me saludó con la
-frase de siempre. «Ya no se ven las estrellas desde aquí», dijo,
+frase de siempre. “Ya no se ven las estrellas desde aquí”, dijo,
 aunque era de día y ninguna estrella habría sido visible de todos
 modos. No la contradije. Entendí que hablaba de otra cosa, de esa
 penumbra amable que la calle perdió sin que nadie hubiera votado por

@@ -52,7 +52,7 @@
         }
       ],
       "b": 0.2,
-      "stem": "En el contexto del quinto párrafo, «se marchita» (línea 23) significa que la sobremesa",
+      "stem": "En el contexto del quinto párrafo, “se marchita” (línea 23) significa que la sobremesa",
       "options": [
         "se vuelve más breve de lo planeado",
         "pierde su vitalidad y su naturalidad",
@@ -62,7 +62,7 @@
       "answer": 1,
       "explanations": [
         "No se habla de duración sino de pérdida de calidad.",
-        "Correcta: «marchitarse» es perder frescura; aquí, la espontaneidad que la hace valiosa.",
+        "Correcta: “marchitarse” es perder frescura; aquí, la espontaneidad que la hace valiosa.",
         "Lo formal se asocia con la junta, no con marchitarse.",
         "La frecuencia no se menciona en ese contexto."
       ],
@@ -89,11 +89,11 @@
       "explanations": [
         "El autor critica justamente medir los días en tareas cumplidas.",
         "El texto no habla de repartir el tiempo de manera igual.",
-        "Correcta: «sólo se demora quien cree que el otro merece su tiempo».",
+        "Correcta: “sólo se demora quien cree que el otro merece su tiempo”.",
         "Contradice la defensa de quedarse en la mesa."
       ],
       "solution": "El autor vincula demorarse con considerar valiosa a la otra persona.",
-      "hint": "Busca la frase en que relaciona «demorarse» con el otro."
+      "hint": "Busca la frase en que relaciona “demorarse” con el otro."
     },
     {
       "qid": "q4",
@@ -106,10 +106,10 @@
       "b": 1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 16–17: «Nuestra época, que mide los días en tareas cumplidas, mira con recelo cualquier rato que no produzca nada»",
-        "Línea 31: «sólo se demora quien cree que el otro merece su tiempo»",
-        "Líneas 24–25: «Su secreto es la ausencia de propósito»",
-        "Líneas 28–29: «Comen frente a pantallas, cada uno con su ración y su ventana luminosa»"
+        "Líneas 16–17: “Nuestra época, que mide los días en tareas cumplidas, mira con recelo cualquier rato que no produzca nada”",
+        "Línea 31: “sólo se demora quien cree que el otro merece su tiempo”",
+        "Líneas 24–25: “Su secreto es la ausencia de propósito”",
+        "Líneas 28–29: “Comen frente a pantallas, cada uno con su ración y su ventana luminosa”"
       ],
       "answer": 1,
       "explanations": [
@@ -142,10 +142,10 @@
       "explanations": [
         "No presenta datos; es un texto de reflexión.",
         "Mantiene y refuerza la postura del autor.",
-        "Correcta: propone «defender el sobrante» y no levantarse de la mesa.",
+        "Correcta: propone “defender el sobrante” y no levantarse de la mesa.",
         "No abre ningún problema nuevo, sino que cierra."
       ],
-      "solution": "El párrafo comienza con «Por eso propongo» y plantea qué hacer.",
+      "solution": "El párrafo comienza con “Por eso propongo” y plantea qué hacer.",
       "hint": "Observa el verbo con que inicia el párrafo final."
     }
   ]

@@ -26,7 +26,7 @@
         }
       ],
       "b": -1.2,
-      "stem": "En la línea 6, la palabra «desvaída» significa más aproximadamente",
+      "stem": "En la línea 6, la palabra “desvaída” significa más aproximadamente",
       "options": [
         "derramada",
         "desteñida",
@@ -35,12 +35,12 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta. «Derramada» alude a tinta que se regó o manchó el papel, no a una escritura debilitada por el paso de los años.",
-        "Correcta. El contexto señala que la tinta perdió intensidad «por el paso de las décadas» y que «apenas dejaban distinguir» la letra, lo que corresponde a algo desteñido o pálido.",
-        "Incorrecta. «Espesa» describe una sustancia densa o cargada, lo contrario de una tinta casi borrada por el tiempo.",
-        "Incorrecta. «Brillante» sugiere viveza e intensidad, lo cual contradice la idea de una caligrafía difícil de leer."
+        "Incorrecta. “Derramada” alude a tinta que se regó o manchó el papel, no a una escritura debilitada por el paso de los años.",
+        "Correcta. El contexto señala que la tinta perdió intensidad “por el paso de las décadas” y que “apenas dejaban distinguir” la letra, lo que corresponde a algo desteñido o pálido.",
+        "Incorrecta. “Espesa” describe una sustancia densa o cargada, lo contrario de una tinta casi borrada por el tiempo.",
+        "Incorrecta. “Brillante” sugiere viveza e intensidad, lo cual contradice la idea de una caligrafía difícil de leer."
       ],
-      "solution": "El texto indica que la tinta se debilitó «por el paso de las décadas» y que las hojas «apenas dejaban distinguir» la caligrafía; por ello, «desvaída» significa desteñida o apagada.",
+      "solution": "El texto indica que la tinta se debilitó “por el paso de las décadas” y que las hojas “apenas dejaban distinguir” la caligrafía; por ello, “desvaída” significa desteñida o apagada.",
       "hint": "Observa cómo describe la segunda parte de la oración el estado de la caligrafía después de varias décadas."
     },
     {
@@ -52,7 +52,7 @@
         }
       ],
       "b": -1,
-      "stem": "En la línea 16, la descripción del río como «un gigante furioso de lodo y ramas» que «devoró» la pasarela sirve principalmente para",
+      "stem": "En la línea 16, la descripción del río como “un gigante furioso de lodo y ramas” que “devoró” la pasarela sirve principalmente para",
       "options": [
         "resaltar la fuerza destructiva y violenta de la inundación.",
         "explicar el origen legendario del nombre de Santa Clara del Río.",
@@ -61,13 +61,13 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta. La metáfora del «gigante furioso» y el verbo «devoró» personifican la corriente para enfatizar su magnitud y la rapidez con que destruyó la pasarela.",
+        "Correcta. La metáfora del “gigante furioso” y el verbo “devoró” personifican la corriente para enfatizar su magnitud y la rapidez con que destruyó la pasarela.",
         "Incorrecta. El texto no relata ninguna leyenda sobre el origen del nombre del poblado, sino un episodio de inundación.",
         "Incorrecta. La destrucción de la pasarela se atribuye a la fuerza extraordinaria de la creciente tras tres días de lluvia, no al descuido de los vecinos.",
         "Incorrecta. La narración aclara que el cauce creció durante tres días y arrasó la pasarela en una sola noche, no durante todo el año."
       ],
-      "solution": "Comparar el río crecido con un «gigante furioso» capaz de «devorar» la pasarela en una sola noche transmite de manera expresiva la violencia y el poder destructivo de la inundación.",
-      "hint": "Piensa en la sensación que producen palabras como «gigante», «furioso» y «devoró» al describir la crecida del agua."
+      "solution": "Comparar el río crecido con un “gigante furioso” capaz de “devorar” la pasarela en una sola noche transmite de manera expresiva la violencia y el poder destructivo de la inundación.",
+      "hint": "Piensa en la sensación que producen palabras como “gigante”, “furioso” y “devoró” al describir la crecida del agua."
     },
     {
       "qid": "q3",
@@ -106,10 +106,10 @@
       "b": -0.9,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 8–9: «Para ella, la historia vivía solo en los libros escolares llenos de fechas, batallas y generales lejanos.»",
-        "Líneas 13–15: «Aquel verano de lluvias incesantes, el cauce creció durante tres días seguidos hasta desbordar las huertas cercanas.»",
-        "Líneas 31–32: «El escribano anotó la inauguración del puente en 1844, pero también las discusiones por el gasto y las semanas perdidas por la lluvia.»",
-        "Líneas 35–36: «Cuando Clara reconoció el nombre de su bisabuela entre las cocineras, levantó la vista con un asombro distinto.»"
+        "Líneas 8–9: “Para ella, la historia vivía solo en los libros escolares llenos de fechas, batallas y generales lejanos.”",
+        "Líneas 13–15: “Aquel verano de lluvias incesantes, el cauce creció durante tres días seguidos hasta desbordar las huertas cercanas.”",
+        "Líneas 31–32: “El escribano anotó la inauguración del puente en 1844, pero también las discusiones por el gasto y las semanas perdidas por la lluvia.”",
+        "Líneas 35–36: “Cuando Clara reconoció el nombre de su bisabuela entre las cocineras, levantó la vista con un asombro distinto.”"
       ],
       "answer": 2,
       "explanations": [

@@ -63,11 +63,11 @@
       "answer": 1,
       "explanations": [
         "Amplía la lista en lugar de generalizarla.",
-        "Reemplaza la lista por «hortalizas» y conserva el paso de cubrir las semillas.",
+        "Reemplaza la lista por “hortalizas” y conserva el paso de cubrir las semillas.",
         "Es demasiado vaga y pierde que se trata de semillas de hortalizas.",
         "Reduce la lista a un solo ejemplo (particulariza)."
       ],
-      "solution": "«Hortalizas» agrupa cilantro, rábano, lechuga y espinaca sin perder precisión.",
+      "solution": "“Hortalizas” agrupa cilantro, rábano, lechuga y espinaca sin perder precisión.",
       "hint": "Busca una palabra que abarque todas las plantas citadas.",
       "operation": "generalización"
     },
@@ -89,8 +89,8 @@
       ],
       "answer": 0,
       "explanations": [
-        "Une dos cuidados con «y» y conserva la finalidad del riego.",
-        "«Pero» sugiere oposición entre dos cuidados complementarios y omite «sin encharcarla».",
+        "Une dos cuidados con “y” y conserva la finalidad del riego.",
+        "“Pero” sugiere oposición entre dos cuidados complementarios y omite “sin encharcarla”.",
         "Establece una causa falsa y cambia a segunda persona.",
         "Encadena comas y añade una frase suelta."
       ],

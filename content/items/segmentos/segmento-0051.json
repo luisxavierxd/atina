@@ -36,9 +36,9 @@
       ],
       "answer": 0,
       "explanations": [
-        "Conserva la causa, el matiz «suele» y ambos efectos.",
-        "Pierde la causa, el matiz «suele» y el conector «además».",
-        "«Sin embargo» introduce un contraste inexistente entre dos ventajas.",
+        "Conserva la causa, el matiz “suele” y ambos efectos.",
+        "Pierde la causa, el matiz “suele” y el conector “además”.",
+        "“Sin embargo” introduce un contraste inexistente entre dos ventajas.",
         "Cambia el sentido: el ruido disminuye, no aumenta."
       ],
       "solution": "Las dos ventajas comparten causa; la clave la menciona una vez y suma ambos efectos.",
@@ -68,8 +68,8 @@
         "Es una afirmación absoluta que contradice el tono argumentativo.",
         "Introduce una propuesta distinta que no se desarrolla."
       ],
-      "solution": "Reconocer la preocupación legítima antes de refutarla fortalece la argumentación y enlaza con «Ese problema».",
-      "hint": "Fíjate en cómo (7) empieza: «Ese problema…».",
+      "solution": "Reconocer la preocupación legítima antes de refutarla fortalece la argumentación y enlaza con “Ese problema”.",
+      "hint": "Fíjate en cómo (7) empieza: “Ese problema…”.",
       "operation": "adición"
     },
     {
@@ -108,7 +108,7 @@
         }
       ],
       "b": 1.4,
-      "stem": "¿Cuál reescritura de (8) sustituye «seguridad, salud y actividad económica» por un término general?",
+      "stem": "¿Cuál reescritura de (8) sustituye “seguridad, salud y actividad económica” por un término general?",
       "options": [
         "(8): El centro, por lo tanto, ganaría seguridad si se priorizara a quienes lo recorren a pie.",
         "(8): El centro, por lo tanto, ganaría todo lo que una ciudad puede desear si se priorizara a quienes lo recorren a pie.",
@@ -120,7 +120,7 @@
         "Deja solo un caso; no generaliza.",
         "Es exagerada y poco precisa.",
         "Añade un caso más; no generaliza.",
-        "«Bienestar y dinamismo» abarcan los tres beneficios sin exagerar."
+        "“Bienestar y dinamismo” abarcan los tres beneficios sin exagerar."
       ],
       "solution": "Generalizar es abarcar los casos con términos más amplios, pero acotados al argumento.",
       "hint": "El término general debe cubrir los casos sin exagerar.",

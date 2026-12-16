@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «Tanto el gerente como los empleados ___ de acuerdo con la medida».",
+  "stem": "Elige la forma verbal correcta: “Tanto el gerente como los empleados ___ de acuerdo con la medida”.",
   "options": [
     "estuvo",
     "estaba",
@@ -27,8 +27,8 @@
     "Singular: no suma ambos sujetos.",
     "Singular: incorrecto.",
     "Singular: incorrecto.",
-    "«Tanto... como...» suma sujetos: plural."
+    "“Tanto... como...” suma sujetos: plural."
   ],
-  "solution": "La correlación «tanto... como...» tiene valor copulativo y exige verbo plural.",
+  "solution": "La correlación “tanto... como...” tiene valor copulativo y exige verbo plural.",
   "hint": "¿Cuántas personas aparecen sumadas en el sujeto?"
 }

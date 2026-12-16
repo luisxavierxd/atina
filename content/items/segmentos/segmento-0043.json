@@ -35,7 +35,7 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecto. Aunque retoma la frase «el montaje», aporta información relevante sobre la puntualidad con que inicia la atención al público.",
+        "Incorrecto. Aunque retoma la frase “el montaje”, aporta información relevante sobre la puntualidad con que inicia la atención al público.",
         "Incorrecto. Amplía la descripción de los mercados sobre ruedas al señalar que también brindan servicios prácticos para la comunidad.",
         "Correcto. Introduce un dato ajeno sobre el cobro automatizado en estacionamientos de centros comerciales, lo cual rompe la unidad temática del párrafo.",
         "Incorrecto. Ofrece el cierre lógico de la jornada al explicar cómo se desmontan los puestos y se deja limpia la calle hasta la semana siguiente."
@@ -62,12 +62,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcto. Suprime la repetición de «el montaje», conserva todos los datos importantes y vincula ambas ideas con el conector concesivo «aunque», acorde con el contraste entre el esfuerzo y la puntualidad.",
-        "Incorrecto. El conector causal «porque» invierte la lógica original, pues presenta concluir a tiempo como la causa de que el montaje exija un esfuerzo pesado.",
-        "Incorrecto. La relación condicional «si… entonces» convierte una labor habitual en una hipótesis y sugiere que lo pesado del trabajo garantiza terminar a tiempo.",
-        "Incorrecto. Omite información esencial sobre las estructuras pesadas y las lonas, además de añadir la afirmación inexacta de que «nunca presenta dificultades»."
+        "Correcto. Suprime la repetición de “el montaje”, conserva todos los datos importantes y vincula ambas ideas con el conector concesivo “aunque”, acorde con el contraste entre el esfuerzo y la puntualidad.",
+        "Incorrecto. El conector causal “porque” invierte la lógica original, pues presenta concluir a tiempo como la causa de que el montaje exija un esfuerzo pesado.",
+        "Incorrecto. La relación condicional “si… entonces” convierte una labor habitual en una hipótesis y sugiere que lo pesado del trabajo garantiza terminar a tiempo.",
+        "Incorrecto. Omite información esencial sobre las estructuras pesadas y las lonas, además de añadir la afirmación inexacta de que “nunca presenta dificultades”."
       ],
-      "solution": "Esta integración elimina la reiteración innecesaria del sujeto «el montaje» y emplea el conector concesivo «aunque» para expresar con precisión que, pese a la exigencia física de instalar cada puesto, la labor termina a tiempo para recibir a los primeros compradores.",
+      "solution": "Esta integración elimina la reiteración innecesaria del sujeto “el montaje” y emplea el conector concesivo “aunque” para expresar con precisión que, pese a la exigencia física de instalar cada puesto, la labor termina a tiempo para recibir a los primeros compradores.",
       "hint": "Analiza qué vínculo lógico existe entre lo trabajoso que es instalar un puesto y el hecho de concluir a tiempo para recibir a los vecinos.",
       "operation": "integración"
     },
@@ -90,11 +90,11 @@
       "answer": 3,
       "explanations": [
         "Incorrecto. Deja fuera las verduras mencionadas en el borrador (jitomates, cebollas y nopales) y añade la idea no expresada de que solo son de temporada.",
-        "Incorrecto. La expresión «diversas cosas» resulta demasiado vaga, por lo que pierde precisión y elimina la referencia a productos agrícolas.",
-        "Incorrecto. Sustituye productos frescos por mercancías procesadas, lo cual cambia el sentido original y resulta incoherente con «parcelas cercanas».",
-        "Correcto. El término «frutas y verduras» engloba con exactitud todos los elementos enumerados y vuelve más conciso el enunciado sin alterar su significado."
+        "Incorrecto. La expresión “diversas cosas” resulta demasiado vaga, por lo que pierde precisión y elimina la referencia a productos agrícolas.",
+        "Incorrecto. Sustituye productos frescos por mercancías procesadas, lo cual cambia el sentido original y resulta incoherente con “parcelas cercanas”.",
+        "Correcto. El término “frutas y verduras” engloba con exactitud todos los elementos enumerados y vuelve más conciso el enunciado sin alterar su significado."
       ],
-      "solution": "Reemplazar la lista por «frutas y verduras» realiza una generalización precisa, pues incluye tanto las hortalizas (jitomates, cebollas, nopales) como las frutas (guayabas, mangos, naranjas) y mantiene la coherencia con su procedencia.",
+      "solution": "Reemplazar la lista por “frutas y verduras” realiza una generalización precisa, pues incluye tanto las hortalizas (jitomates, cebollas, nopales) como las frutas (guayabas, mangos, naranjas) y mantiene la coherencia con su procedencia.",
       "hint": "Comprueba que el término general abarque todos los productos citados en (4) sin volverse ambiguo ni cambiar de categoría.",
       "operation": "generalización"
     },
@@ -117,9 +117,9 @@
       "answer": 1,
       "explanations": [
         "Incorrecto. Ropa deportiva, trastes de plástico y juguetes son artículos en venta, no ejemplos de los servicios prácticos referidos en el enunciado.",
-        "Correcto. Concreta la noción general de «servicios prácticos» mediante tres ejemplos claros y habituales en los mercados sobre ruedas.",
-        "Incorrecto. No introduce ejemplos concretos; solo repite la misma idea con otra fórmula igualmente abstracta («actividades útiles para muchas personas»).",
-        "Incorrecto. Ejemplifica la venta de alimentos («antojitos preparados y quesos frescos»), pero deja sin particularizar los servicios prácticos, que son el eje del enunciado."
+        "Correcto. Concreta la noción general de “servicios prácticos” mediante tres ejemplos claros y habituales en los mercados sobre ruedas.",
+        "Incorrecto. No introduce ejemplos concretos; solo repite la misma idea con otra fórmula igualmente abstracta (“actividades útiles para muchas personas”).",
+        "Incorrecto. Ejemplifica la venta de alimentos (“antojitos preparados y quesos frescos”), pero deja sin particularizar los servicios prácticos, que son el eje del enunciado."
       ],
       "solution": "Incluir casos concretos como la compostura de calzado, el afilado de cuchillos y la reparación de pequeños electrodomésticos particulariza con claridad la idea general de los servicios prácticos que atienden necesidades diarias del vecindario.",
       "hint": "Revisa que los ejemplos agregados correspondan específicamente a servicios concretos y no a mercancías, alimentos ni reformulaciones abstractas.",

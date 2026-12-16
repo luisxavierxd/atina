@@ -52,7 +52,7 @@
         }
       ],
       "b": 0.7,
-      "stem": "En el segundo párrafo, ¿qué significa «pertinente» (línea 11) en «La comparación pertinente es, por tanto, entre una noche incómoda…»?",
+      "stem": "En el segundo párrafo, ¿qué significa “pertinente” (línea 11) en “La comparación pertinente es, por tanto, entre una noche incómoda…”?",
       "options": [
         "Que resulta atractiva",
         "Que es relevante para la decisión",
@@ -88,11 +88,11 @@
       "answer": 1,
       "explanations": [
         "No retoma el ejemplo.",
-        "Correcta: la frase «Hasta aquí, la explicación habitual. Pero…» marca el matiz.",
+        "Correcta: la frase “Hasta aquí, la explicación habitual. Pero…” marca el matiz.",
         "No niega la falacia; la acota.",
         "El texto continúa después de él."
       ],
-      "solution": "El párrafo inicia con «Hasta aquí… Pero…».",
+      "solution": "El párrafo inicia con “Hasta aquí… Pero…”.",
       "hint": "Fíjate en las palabras que marcan un cambio de dirección."
     },
     {
@@ -104,7 +104,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "¿Qué opinaría probablemente el autor de alguien que sigue en una carrera que ya no le interesa sólo para «no perder los tres años que ya cursó»?",
+      "stem": "¿Qué opinaría probablemente el autor de alguien que sigue en una carrera que ya no le interesa sólo para “no perder los tres años que ya cursó”?",
       "options": [
         "Que debe abandonar la carrera de inmediato, sin importar su situación.",
         "Que su decisión es legítima, pues el pasado siempre debe pesar.",
@@ -115,11 +115,11 @@
       "explanations": [
         "El autor no da órdenes generales.",
         "El autor sólo acepta el pasado como razón si anticipa consecuencias.",
-        "Correcta: «habré tirado mis años» es remordimiento anticipado.",
+        "Correcta: “habré tirado mis años” es remordimiento anticipado.",
         "Aquí no hay expectativas de terceros."
       ],
       "solution": "El autor distingue razones de remordimiento de razones con consecuencias futuras.",
-      "hint": "Compara la frase del enunciado con el ejemplo de «si me voy, habré tirado el dinero»."
+      "hint": "Compara la frase del enunciado con el ejemplo de “si me voy, habré tirado el dinero”."
     },
     {
       "qid": "q5",
@@ -132,10 +132,10 @@
       "b": 1.3,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 19–21: «Quien abandona un proyecto a medias, aun por buenas razones, puede perder la confianza de otros»",
-        "Líneas 25–26: «Un costo pasado es una mala razón cuando únicamente funciona como remordimiento anticipado»",
-        "Líneas 11–13: «La comparación pertinente es, por tanto, entre una noche incómoda con fiebre y una noche tranquila en casa»",
-        "Líneas 21–23: «En esos casos, el pasado influye en la decisión no por nostalgia, sino porque ha creado expectativas ajenas»"
+        "Líneas 19–21: “Quien abandona un proyecto a medias, aun por buenas razones, puede perder la confianza de otros”",
+        "Líneas 25–26: “Un costo pasado es una mala razón cuando únicamente funciona como remordimiento anticipado”",
+        "Líneas 11–13: “La comparación pertinente es, por tanto, entre una noche incómoda con fiebre y una noche tranquila en casa”",
+        "Líneas 21–23: “En esos casos, el pasado influye en la decisión no por nostalgia, sino porque ha creado expectativas ajenas”"
       ],
       "answer": 1,
       "explanations": [
@@ -144,7 +144,7 @@
         "Se refiere al ejemplo inicial del concierto.",
         "Explica por qué el pasado a veces cuenta, no cuándo es mala razón."
       ],
-      "solution": "La definición de «mala razón» es lo que permite juzgar el caso.",
+      "solution": "La definición de “mala razón” es lo que permite juzgar el caso.",
       "hint": "Busca dónde el autor caracteriza una razón débil.",
       "evidenceFor": "q4"
     },

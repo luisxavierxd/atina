@@ -59,6 +59,6 @@ Esto no significa que la idea deba descartarse. Significa que una
 política pública no debe sostenerse en un solo piloto. Convendría
 ampliar la muestra, incluir sectores con atención al público y medir los
 efectos por separado en quienes cuidan a otras personas. Mientras eso no
-ocurra, hablar de «la semana de cuatro días» como si fuera una solución
+ocurra, hablar de “la semana de cuatro días” como si fuera una solución
 universal es vender una promesa que todavía no se ha comprobado.
 

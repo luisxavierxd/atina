@@ -13,21 +13,21 @@ source:
 ---
 Durante años nos dijeron que una buena contraseña debía incluir una
 mayúscula, un número y un símbolo. El resultado fue la proliferación
-de claves como «Perro2024!», que cumplen todos los requisitos y se
+de claves como “Perro2024!”, que cumplen todos los requisitos y se
 adivinan en segundos. Las reglas de complejidad no hicieron más
 seguras nuestras cuentas; hicieron más tediosas nuestras vidas.
 
 El problema es que quienes intentan averiguar una contraseña no
 escriben combinaciones al azar. Usan programas que prueban primero
-las palabras comunes y sus variaciones habituales: la «a» cambiada
-por un «4», el año de nacimiento al final, el signo de admiración.
+las palabras comunes y sus variaciones habituales: la “a” cambiada
+por un “4”, el año de nacimiento al final, el signo de admiración.
 Esas transformaciones, que a nosotros nos parecen ingeniosas, son
 justo las primeras que el programa ensaya.
 
 La longitud, en cambio, sí multiplica el trabajo del atacante. Cada
 carácter adicional obliga al programa a probar muchas más
 combinaciones. Una frase de cuatro palabras sin relación entre sí,
-como «mesa lluvia cobre jardín», es más larga, más fácil de recordar
+como “mesa lluvia cobre jardín”, es más larga, más fácil de recordar
 y mucho más difícil de adivinar que una clave de ocho caracteres
 llena de símbolos. Para un programa, ocho caracteres, aun mezclados,
 son un obstáculo pequeño; veintisiete, un muro.

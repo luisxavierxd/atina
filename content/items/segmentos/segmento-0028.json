@@ -62,10 +62,10 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: une ambos enunciados en una sola oración fluida con la conjunción «y», elimina la repetición de «esa persona» y conserva íntegra toda la información.",
-        "Incorrecta: el conector «aunque» introduce una oposición que contradice la relación de suma entre ambos beneficios.",
+        "Correcta: une ambos enunciados en una sola oración fluida con la conjunción “y”, elimina la repetición de “esa persona” y conserva íntegra toda la información.",
+        "Incorrecta: el conector “aunque” introduce una oposición que contradice la relación de suma entre ambos beneficios.",
         "Incorrecta: invierte la relación lógica original, pues en el borrador pronunciar cada palabra permite detectar errores, y no al revés.",
-        "Incorrecta: altera el sentido al cambiar «detecta con facilidad» por «evita escribir» y omite la referencia a las pausas mal colocadas."
+        "Incorrecta: altera el sentido al cambiar “detecta con facilidad” por “evita escribir” y omite la referencia a las pausas mal colocadas."
       ],
       "solution": "Esta integración elimina la repetición del sujeto entre (2) y (3), enlaza las dos acciones complementarias mediante un conector aditivo adecuado y mantiene intacto el significado original.",
       "hint": "Revisa que la oración combinada suprima la repetición del sujeto, conserve la relación de suma entre las ideas y no omita ni invierta información.",
@@ -94,7 +94,7 @@
         "Incorrecta: excluye a varios miembros de la enumeración original al limitarse únicamente a adultos mayores y niños.",
         "Correcta: condensa toda la lista de parentescos en una expresión precisa que abarca exactamente a los miembros mencionados."
       ],
-      "solution": "Reemplazar la enumeración por «los distintos integrantes de la familia» hace más ágil el enunciado (5) y agrupa de manera exacta a todos los parentescos citados sin recortar ni exceder el sentido.",
+      "solution": "Reemplazar la enumeración por “los distintos integrantes de la familia” hace más ágil el enunciado (5) y agrupa de manera exacta a todos los parentescos citados sin recortar ni exceder el sentido.",
       "hint": "Elige la expresión que englobe a todos los parentescos nombrados en (5) sin excluir a ninguno ni abarcar a personas ajenas a ese círculo.",
       "operation": "generalización"
     },
@@ -116,12 +116,12 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta: mantiene el mismo nivel de vaguedad mediante sinónimos generales («sumamente útil», «diversos contextos») sin ofrecer ejemplos concretos.",
-        "Correcta: precisa en qué consiste la ayuda («entonación y control de la respiración») y da ejemplos concretos de expresión oral ante un público («proyecto escolar», «debate»).",
+        "Incorrecta: mantiene el mismo nivel de vaguedad mediante sinónimos generales (“sumamente útil”, “diversos contextos”) sin ofrecer ejemplos concretos.",
+        "Correcta: precisa en qué consiste la ayuda (“entonación y control de la respiración”) y da ejemplos concretos de expresión oral ante un público (“proyecto escolar”, “debate”).",
         "Incorrecta: presenta ejemplos concretos, pero corresponden a escritura silenciosa y no a hablar frente a un público, por lo que cambian el sentido de (6).",
         "Incorrecta: sustituye la idea principal del enunciado por detalles irrelevantes sobre el espacio físico donde se habla en público."
       ],
-      "solution": "Esta reescritura sustituye expresiones imprecisas como «ayuda mucho» y «distintas situaciones» por habilidades orales específicas y situaciones concretas de exposición ante un público, lo que hace más informativo y convincente el cierre del párrafo.",
+      "solution": "Esta reescritura sustituye expresiones imprecisas como “ayuda mucho” y “distintas situaciones” por habilidades orales específicas y situaciones concretas de exposición ante un público, lo que hace más informativo y convincente el cierre del párrafo.",
       "hint": "Ubica las palabras demasiado amplias en (6) y selecciona la opción que las vuelva concretas sin desviarse del tema de hablar ante un público.",
       "operation": "particularización"
     }

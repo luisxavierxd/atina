@@ -1,8 +1,9 @@
 // Muestra humana de todos los lotes listos en una sola página para revisar en el navegador.
-//   vite-node pipeline/sample-page.ts -- [--n 20] [--batch <lote>]
+//   vite-node pipeline/sample-page.ts -- [--n 20] [--batch <lote>] [--reuse]
+// --reuse vuelve a dibujar la misma muestra (p. ej. tras corregir contenido) sin perder las marcas.
 // Guarda .muestras/<lote>.json (lo que usa publish.ts) y .muestras/revision.html. En la página se marcan los
 // reactivos con error (se recuerda en el navegador) y al final arma los comandos de publish por lote.
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { md, esc } from '../app/md';
@@ -14,6 +15,7 @@ const argv = process.argv.slice(2);
 const arg = (k: string, d?: string) => (argv.includes(`--${k}`) ? argv[argv.indexOf(`--${k}`) + 1] : d);
 const N = Number(arg('n', '20'));
 const only = arg('batch');
+const reuse = argv.includes('--reuse');
 
 type Json = Record<string, any>;
 const all: Json[] = [];
@@ -42,8 +44,13 @@ for (const it of all.filter(ready)) {
 const SAMPLES = join(ROOT, '.muestras');
 mkdirSync(SAMPLES, { recursive: true });
 const batches = [...byBatch].sort(([a], [b]) => a.localeCompare(b)).map(([batch, pool]) => {
+  const saved = join(SAMPLES, `${batch}.json`);
+  if (reuse && existsSync(saved)) {
+    const ids: string[] = JSON.parse(readFileSync(saved, 'utf8'));
+    return { batch, pool: pool.length, pick: ids.map((id) => pool.find((it) => it.id === id)).filter((x): x is Json => !!x) };
+  }
   const pick = shuffle(pool).slice(0, N);
-  writeFileSync(join(SAMPLES, `${batch}.json`), JSON.stringify(pick.map((it) => it.id)));
+  writeFileSync(saved, JSON.stringify(pick.map((it) => it.id)));
   return { batch, pool: pool.length, pick };
 });
 
@@ -78,10 +85,14 @@ const card = (it: Json, batch: string) => `
     <textarea class="note" rows="2" placeholder="Qué está mal (opcional)"></textarea>
   </article>`;
 
+// Al reusar, la página conserva su llave de almacenamiento para no perder las marcas.
+const PAGE = join(SAMPLES, 'revision.html');
+const prevKey = reuse && existsSync(PAGE) ? /const KEY='([^']+)'/.exec(readFileSync(PAGE, 'utf8'))?.[1] : undefined;
+const storeKey = prevKey ?? `muestra:${new Date().toISOString()}`;
 const total = batches.reduce((s, b) => s + b.pick.length, 0);
 const html = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Muestra humana</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../node_modules/katex/dist/katex.min.css">
 <style>
 :root{--bg:#fbfaf7;--card:#fff;--text:#1d1d1b;--muted:#6b6a65;--line:#e4e1d9;--ok:#1d7a46;--bad:#b3261e;--hl:#fff3c4}
 @media (prefers-color-scheme:dark){:root{--bg:#161614;--card:#1f1f1c;--text:#ecebe6;--muted:#a3a29b;--line:#34332e;--ok:#5cc98b;--bad:#f08a80;--hl:#4a4220}}
@@ -114,7 +125,7 @@ ${batches.map((b) => `<h2 id="${esc(b.batch)}">Lote ${esc(b.batch)} · ${b.pick.
 <pre id="cmds"></pre><button type="button" id="copy">Copiar</button>
 </main>
 <script>
-const KEY='muestra:${new Date().toISOString()}';
+const KEY='${storeKey}';
 const sizes=${JSON.stringify(Object.fromEntries(batches.map((b) => [b.batch, b.pick.length])))};
 let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
@@ -137,6 +148,6 @@ for(const el of items){const id=el.dataset.id,cb=el.querySelector('input'),ta=el
 document.getElementById('copy').addEventListener('click',()=>navigator.clipboard.writeText(document.getElementById('cmds').textContent));
 update();
 </script></body></html>`;
-writeFileSync(join(SAMPLES, 'revision.html'), html);
+writeFileSync(PAGE, html);
 console.log(`muestra: ${total} reactivos de ${batches.length} lotes → .muestras/revision.html`);
 for (const b of batches) console.log(`  ${b.batch}: ${b.pick.length} de ${b.pool}`);

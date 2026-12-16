@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q4: nota: La opción D es una tautología absurda («Un mercado es un lugar donde hay un mercado»), distractor demasiado débil."
+    "notes": "llm: q4: nota: La opción D es una tautología absurda (“Un mercado es un lugar donde hay un mercado”), distractor demasiado débil."
   },
   "segmentId": "segmento-0017",
   "questions": [
@@ -92,7 +92,7 @@
       "explanations": [
         "Omite las flores; no generaliza.",
         "Excluye las flores y cambia el sentido.",
-        "«Productos frescos» abarca frutas, verduras y flores.",
+        "“Productos frescos” abarca frutas, verduras y flores.",
         "Alarga la lista."
       ],
       "solution": "Un término general debe abarcar todos los elementos de la lista.",
@@ -118,7 +118,7 @@
       "answer": 1,
       "explanations": [
         "Dato personal que no ambienta el mercado.",
-        "Describe el ambiente y es coherente con «puestos sin abrir».",
+        "Describe el ambiente y es coherente con “puestos sin abrir”.",
         "Información ajena a la escena.",
         "Es circular y vacío."
       ],

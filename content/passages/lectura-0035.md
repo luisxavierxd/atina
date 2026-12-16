@@ -54,10 +54,10 @@ renta sin pedir prestado. Cuando juntó cien, se compró una máquina de
 coser.
 
 Chole nunca contó esa historia en voz alta. Cuando le preguntaban por el
-pueblo decía que allá «llovía bonito» y cambiaba de tema. Pero en la
+pueblo decía que allá “llovía bonito” y cambiaba de tema. Pero en la
 última Navidad, ya muy anciana, pidió que le sirvieran café y, con la
-taza entre las manos, dijo sin que nadie preguntara: «Me alcanzó para el
-pasaje. Eso es lo que hay que saber.»
+taza entre las manos, dijo sin que nadie preguntara: “Me alcanzó para el
+pasaje. Eso es lo que hay que saber.”
 
 Inés cerró la lata con cuidado y la apretó contra el pecho. Ahora
 entendía por qué su abuela jamás tiraba nada, ni siquiera lo que parecía

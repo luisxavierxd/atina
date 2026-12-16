@@ -64,10 +64,10 @@
       "explanations": [
         "Suma dos argumentos de la misma postura con un conector aditivo.",
         "Presenta una consecuencia que no existe.",
-        "«Pero» introduce una oposición falsa: ambos argumentos van en el mismo sentido.",
+        "“Pero” introduce una oposición falsa: ambos argumentos van en el mismo sentido.",
         "Atribuye al uniforme un efecto contrario al que se plantea."
       ],
-      "solution": "Ambos son argumentos contra el uniforme y se suman con «además».",
+      "solution": "Ambos son argumentos contra el uniforme y se suman con “además”.",
       "hint": "Identifica la relación lógica entre las dos ideas.",
       "operation": "integración"
     },

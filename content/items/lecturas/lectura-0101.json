@@ -40,7 +40,7 @@
         "No contradice la tesis; la apoya.",
         "Correcto: usa un caso cotidiano para mostrar la atención que genera la espera."
       ],
-      "solution": "El párrafo parte de «Pensemos en…», que anuncia un ejemplo.",
+      "solution": "El párrafo parte de “Pensemos en…”, que anuncia un ejemplo.",
       "hint": "Fíjate en cómo inicia."
     },
     {
@@ -78,7 +78,7 @@
         }
       ],
       "b": 0.2,
-      "stem": "¿Qué se puede inferir de la afirmación «nadie espera por lo que le da igual»?",
+      "stem": "¿Qué se puede inferir de la afirmación “nadie espera por lo que le da igual”?",
       "options": [
         "Que quien espera algo es porque lo valora.",
         "Que a todos les gusta esperar.",
@@ -92,7 +92,7 @@
         "El mismo párrafo reconoce esperas crueles.",
         "Contradice el planteamiento."
       ],
-      "solution": "La idea se sigue de «nos revela lo que de verdad nos importa».",
+      "solution": "La idea se sigue de “nos revela lo que de verdad nos importa”.",
       "hint": "Relaciona esperar con importar."
     },
     {
@@ -106,10 +106,10 @@
       "b": 0.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 24–25: «Hay esperas crueles, como la de quien aguarda un diagnóstico»",
-        "Líneas 21–22: «Lo que de inmediato se concede apenas se contempla»",
-        "Líneas 27–29: «nos revela lo que de verdad nos importa, porque nadie espera por lo que le da igual»",
-        "Líneas 2–3: «Todos la conocemos: en la fila del banco, en el consultorio»"
+        "Líneas 24–25: “Hay esperas crueles, como la de quien aguarda un diagnóstico”",
+        "Líneas 21–22: “Lo que de inmediato se concede apenas se contempla”",
+        "Líneas 27–29: “nos revela lo que de verdad nos importa, porque nadie espera por lo que le da igual”",
+        "Líneas 2–3: “Todos la conocemos: en la fila del banco, en el consultorio”"
       ],
       "answer": 2,
       "explanations": [
@@ -145,7 +145,7 @@
         "Correcto: resume el valor de la espera.",
         "El texto no afirma que la espera desaparezca."
       ],
-      "solution": "El último párrafo la retoma: «no es un tiempo muerto».",
+      "solution": "El último párrafo la retoma: “no es un tiempo muerto”.",
       "hint": "Relee la conclusión."
     }
   ]

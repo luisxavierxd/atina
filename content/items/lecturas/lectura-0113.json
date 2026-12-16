@@ -52,7 +52,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "En el quinto párrafo, ¿qué significa «sesgados» (línea 27)?",
+      "stem": "En el quinto párrafo, ¿qué significa “sesgados” (línea 27)?",
       "options": [
         "ordenados de menor a mayor",
         "completos y sin errores",
@@ -87,7 +87,7 @@
       ],
       "answer": 0,
       "explanations": [
-        "El texto dice que son «los más fáciles de ver», no que sean los más comunes.",
+        "El texto dice que son “los más fáciles de ver”, no que sean los más comunes.",
         "El texto no dice que no existan; solo que son difíciles de detectar.",
         "El texto no habla de su velocidad de formación.",
         "El método puede detectarlos, pero con una caída mucho menor."
@@ -106,10 +106,10 @@
       "b": 1.5,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 22–23: «la probabilidad de esa alineación para un planeta como la Tierra alrededor de una estrella como el Sol es de cerca de 0.5 %»",
-        "Líneas 9–10: «Un planeta del tamaño de Júpiter hace descender el brillo cerca de 1 %; uno del tamaño de la Tierra, apenas 0.008 %»",
-        "Líneas 27–29: «Los catálogos de exoplanetas están sesgados hacia planetas grandes y cercanos a sus estrellas, porque estos producen caídas más hondas y más frecuentes»",
-        "Líneas 33–35: «Una caída de brillo puede deberse también a una estrella compañera que pasa por delante, o a manchas en la propia estrella»"
+        "Líneas 22–23: “la probabilidad de esa alineación para un planeta como la Tierra alrededor de una estrella como el Sol es de cerca de 0.5 %”",
+        "Líneas 9–10: “Un planeta del tamaño de Júpiter hace descender el brillo cerca de 1 %; uno del tamaño de la Tierra, apenas 0.008 %”",
+        "Líneas 27–29: “Los catálogos de exoplanetas están sesgados hacia planetas grandes y cercanos a sus estrellas, porque estos producen caídas más hondas y más frecuentes”",
+        "Líneas 33–35: “Una caída de brillo puede deberse también a una estrella compañera que pasa por delante, o a manchas en la propia estrella”"
       ],
       "answer": 2,
       "explanations": [
@@ -145,7 +145,7 @@
         "Añade otro problema, no contradice el anterior.",
         "No compara con la fotografía directa."
       ],
-      "solution": "El párrafo empieza con «Un segundo problema» y cierra con la solución.",
+      "solution": "El párrafo empieza con “Un segundo problema” y cierra con la solución.",
       "hint": "Fíjate en las primeras palabras del párrafo."
     },
     {

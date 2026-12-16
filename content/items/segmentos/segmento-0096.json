@@ -35,12 +35,12 @@
       ],
       "answer": 1,
       "explanations": [
-        "«Cosas» es tan vago que no indica qué proteger del frío.",
-        "«Ropa abrigadora» abarca cobija, chamarra, guantes y bufanda.",
+        "“Cosas” es tan vago que no indica qué proteger del frío.",
+        "“Ropa abrigadora” abarca cobija, chamarra, guantes y bufanda.",
         "Solo omite elementos; no generaliza, reduce la lista.",
-        "«Todo lo necesario» es impreciso y no remite al frío."
+        "“Todo lo necesario” es impreciso y no remite al frío."
       ],
-      "solution": "Generalizar es sustituir la lista por una categoría que la englobe; «ropa abrigadora» conserva el sentido.",
+      "solution": "Generalizar es sustituir la lista por una categoría que la englobe; “ropa abrigadora” conserva el sentido.",
       "hint": "Busca la categoría que reúna todas las prendas.",
       "operation": "generalización"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "«Pues» introduce la razón de la recomendación y une bien las ideas.",
-        "«Aunque» plantea una oposición inexistente.",
+        "“Pues” introduce la razón de la recomendación y une bien las ideas.",
+        "“Aunque” plantea una oposición inexistente.",
         "Une dos oraciones con una coma sin conector.",
         "Cambia el sentido: parece que hay que alejarse de los meteoros."
       ],
-      "solution": "La clave relaciona recomendación y razón con «pues», conservando toda la información.",
+      "solution": "La clave relaciona recomendación y razón con “pues”, conservando toda la información.",
       "hint": "Identifica si el segundo enunciado explica o contradice al primero.",
       "operation": "integración"
     },

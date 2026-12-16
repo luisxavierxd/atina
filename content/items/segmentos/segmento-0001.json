@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-nchl",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q2: nota: La opción C también integra los enunciados, pero repite «notificaciones» y omite «que los alumnos mantengan», así que es menos fluida. La opción B usa «pero», que es un conector adversativo incorrecto. La opción D cambia el sentido."
+    "notes": "llm: q2: nota: La opción C también integra los enunciados, pero repite “notificaciones” y omite “que los alumnos mantengan”, así que es menos fluida. La opción B usa “pero”, que es un conector adversativo incorrecto. La opción D cambia el sentido."
   },
   "segmentId": "segmento-0001",
   "questions": [
@@ -63,12 +63,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: une ambos enunciados mediante el pronombre relativo «las cuales», elimina la repetición de «notificaciones» y conserva íntegro el sentido original.",
-        "Incorrecta: utiliza el conector adversativo «pero», que expresa oposición y rompe la relación lógica entre las dos ideas.",
-        "Incorrecta: mantiene la repetición innecesaria de «notificaciones» y acumula la conjunción «y», lo que resta fluidez al enunciado.",
+        "Correcta: une ambos enunciados mediante el pronombre relativo “las cuales”, elimina la repetición de “notificaciones” y conserva íntegro el sentido original.",
+        "Incorrecta: utiliza el conector adversativo “pero”, que expresa oposición y rompe la relación lógica entre las dos ideas.",
+        "Incorrecta: mantiene la repetición innecesaria de “notificaciones” y acumula la conjunción “y”, lo que resta fluidez al enunciado.",
         "Incorrecta: cambia por completo el sentido original al sugerir que las notificaciones tienen el propósito de ayudar a mantener la concentración."
       ],
-      "solution": "Sustituir «Estas notificaciones» por «las cuales» integra ambos enunciados en una sola oración fluida, evita repetir palabras y mantiene intacta la idea original.",
+      "solution": "Sustituir “Estas notificaciones” por “las cuales” integra ambos enunciados en una sola oración fluida, evita repetir palabras y mantiene intacta la idea original.",
       "hint": "Elige la opción que suprima la palabra repetida con un enlace adecuado sin alterar el significado de los enunciados.",
       "operation": "integración"
     },
@@ -91,11 +91,11 @@
       "answer": 1,
       "explanations": [
         "Incorrecta: en lugar de generalizar, limita la idea a un solo ejemplo y deja fuera los otros formatos mencionados.",
-        "Correcta: agrupa los videos cortos, fotos, historias y transmisiones en vivo bajo la expresión general «distintos contenidos digitales en redes sociales» sin perder precisión.",
+        "Correcta: agrupa los videos cortos, fotos, historias y transmisiones en vivo bajo la expresión general “distintos contenidos digitales en redes sociales” sin perder precisión.",
         "Incorrecta: sustituye la enumeración por materiales impresos que contradicen el tema del enunciado original.",
         "Incorrecta: es una generalización demasiado vaga, pues abarca actividades que no tienen relación con las redes sociales."
       ],
-      "solution": "Reemplazar la lista de formatos específicos por «distintos contenidos digitales en redes sociales» sintetiza la enumeración con un término abarcador y fiel al tema del párrafo.",
+      "solution": "Reemplazar la lista de formatos específicos por “distintos contenidos digitales en redes sociales” sintetiza la enumeración con un término abarcador y fiel al tema del párrafo.",
       "hint": "Busca una expresión que englobe todos los ejemplos del enunciado (5) sin volverse tan amplia que pierda relación con las redes sociales.",
       "operation": "generalización"
     },
@@ -117,12 +117,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "Incorrecta: cambia «estrategias sencillas» por otra expresión igual de general sin aportar ningún ejemplo concreto.",
+        "Incorrecta: cambia “estrategias sencillas” por otra expresión igual de general sin aportar ningún ejemplo concreto.",
         "Incorrecta: propone ejemplos concretos, pero ajenos al manejo de las distracciones provocadas por el celular y las redes sociales.",
         "Incorrecta: introduce una postura extrema que cambia el sentido original y contradice el cierre del enunciado (8).",
-        "Correcta: precisa a qué se refieren las «estrategias sencillas» mediante ejemplos concretos, útiles y coherentes con el resto del párrafo."
+        "Correcta: precisa a qué se refieren las “estrategias sencillas” mediante ejemplos concretos, útiles y coherentes con el resto del párrafo."
       ],
-      "solution": "Incluir ejemplos específicos como silenciar las notificaciones o dejar el celular en otra habitación concreta la idea de (6) y da sentido directo a la expresión «Estas prácticas» del enunciado (7).",
+      "solution": "Incluir ejemplos específicos como silenciar las notificaciones o dejar el celular en otra habitación concreta la idea de (6) y da sentido directo a la expresión “Estas prácticas” del enunciado (7).",
       "hint": "Identifica la opción que añade ejemplos concretos relacionados con el uso del celular y compatibles con el final del texto.",
       "operation": "particularización"
     }

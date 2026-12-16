@@ -54,8 +54,8 @@ El abuelo, desde lejos, fingió no haber escuchado nada, pero sonreía
 bajo el sombrero.
 
 Esa tarde, además, el abuelo le confesó que él también había
-extrañado su casa los primeros meses. «Uno no se acostumbra a los
-lugares —le dijo—; uno se acostumbra a las cosas que hace en ellos.»
+extrañado su casa los primeros meses. “Uno no se acostumbra a los
+lugares —le dijo—; uno se acostumbra a las cosas que hace en ellos.”
 
 Esa semana Mariana plantó una hilera de albahaca junto a la ventana
 de su cuarto y le puso a cada planta un nombre. A la primera la

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «___ la iniciativa es bienintencionada, sus resultados han sido contraproducentes».",
+  "stem": "Elige el conector adecuado: “___ la iniciativa es bienintencionada, sus resultados han sido contraproducentes”.",
   "options": [
     "Puesto que",
     "Por lo cual",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: «puesto que» es causal.",
-    "Incorrecta: «por lo cual» marca consecuencia.",
-    "Incorrecta: «de modo que» expresa consecuencia.",
-    "Correcta: «si bien» introduce una concesión."
+    "Incorrecta: “puesto que” es causal.",
+    "Incorrecta: “por lo cual” marca consecuencia.",
+    "Incorrecta: “de modo que” expresa consecuencia.",
+    "Correcta: “si bien” introduce una concesión."
   ],
-  "solution": "Se reconoce algo positivo para señalar un resultado contrario: concesión con «si bien».",
+  "solution": "Se reconoce algo positivo para señalar un resultado contrario: concesión con “si bien”.",
   "hint": "Observa si hay una contradicción entre intención y resultado."
 }

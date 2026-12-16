@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q2: nota: Los datos son coherentes: 310 + 190 + 140 = 640. La opción A es la más frecuente con 310 cartas. | llm: q4: nota: Las líneas 28–30 citadas coinciden con el texto. La cita sigue hasta la línea 30 («participan con mucha mayor confianza»), lo cual es correcto."
+    "notes": "llm: q2: nota: Los datos son coherentes: 310 + 190 + 140 = 640. La opción A es la más frecuente con 310 cartas. | llm: q4: nota: Las líneas 28–30 citadas coinciden con el texto. La cita sigue hasta la línea 30 (“participan con mucha mayor confianza”), lo cual es correcto."
   },
   "passageId": "lectura-0006",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": -1.3,
-      "stem": "En la línea 5, la palabra «recogen» se utiliza con el sentido más cercano a:",
+      "stem": "En la línea 5, la palabra “recogen” se utiliza con el sentido más cercano a:",
       "options": [
         "levantan del suelo",
         "registran y conservan",
@@ -41,8 +41,8 @@
         "Incorrecta: confunde el verbo con cobrar o reunir dinero, sentido que no corresponde a la descripción de hábitos y expresiones.",
         "Incorrecta: las cartas no reemplazan las crónicas oficiales, sino que aportan aspectos cotidianos que esas crónicas suelen omitir."
       ],
-      "solution": "El texto indica que esos documentos breves «recogen costumbres, precios de alimentos, preocupaciones del hogar y modos de hablar», por lo que el verbo equivale a registrar y conservar información.",
-      "hint": "Lee la oración completa del primer párrafo y observa qué elementos aparecen inmediatamente después del verbo «recogen»."
+      "solution": "El texto indica que esos documentos breves “recogen costumbres, precios de alimentos, preocupaciones del hogar y modos de hablar”, por lo que el verbo equivale a registrar y conservar información.",
+      "hint": "Lee la oración completa del primer párrafo y observa qué elementos aparecen inmediatamente después del verbo “recogen”."
     },
     {
       "qid": "q2",
@@ -107,10 +107,10 @@
       "b": -1.1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 15–16: «Gracias a esos datos, se logró reconstruir cómo crecieron varios barrios y qué oficios fueron perdiendo fuerza en aquella región.»",
-        "Líneas 20–22: «Aun así, el mayor riesgo no proviene del paso del tiempo, sino de la costumbre de desechar lo que parece común.»",
-        "Líneas 28–30: «Cuando las personas comprueban que no tendrán que desprenderse de sus recuerdos, participan con mucha mayor confianza.»",
-        "Líneas 35–37: «Por eso, proteger las cartas de generaciones anteriores no es un simple gesto de nostalgia por el papel y la pluma.»"
+        "Líneas 15–16: “Gracias a esos datos, se logró reconstruir cómo crecieron varios barrios y qué oficios fueron perdiendo fuerza en aquella región.”",
+        "Líneas 20–22: “Aun así, el mayor riesgo no proviene del paso del tiempo, sino de la costumbre de desechar lo que parece común.”",
+        "Líneas 28–30: “Cuando las personas comprueban que no tendrán que desprenderse de sus recuerdos, participan con mucha mayor confianza.”",
+        "Líneas 35–37: “Por eso, proteger las cartas de generaciones anteriores no es un simple gesto de nostalgia por el papel y la pluma.”"
       ],
       "answer": 2,
       "explanations": [
@@ -119,7 +119,7 @@
         "Correcta: demuestra directamente que la seguridad de conservar sus recuerdos personales aumenta la confianza de las personas para colaborar.",
         "Incorrecta: presenta la reflexión final del autor sobre el sentido de proteger las cartas, sin abordar la disposición de los propietarios ante un archivo."
       ],
-      "solution": "La oración «Cuando las personas comprueban que no tendrán que desprenderse de sus recuerdos, participan con mucha mayor confianza» respalda de forma directa la inferencia sobre el valor afectivo de los originales.",
+      "solution": "La oración “Cuando las personas comprueban que no tendrán que desprenderse de sus recuerdos, participan con mucha mayor confianza” respalda de forma directa la inferencia sobre el valor afectivo de los originales.",
       "hint": "Elige la cita que explique cómo reaccionan las personas cuando saben qué ocurrirá con sus cartas originales.",
       "evidenceFor": "q3"
     },

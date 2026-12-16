@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «Quiero un helado ___ hace mucho calor».",
+  "stem": "Elige el conector adecuado: “Quiero un helado ___ hace mucho calor”.",
   "options": [
     "sino",
     "pero",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "Incorrecta: «sino» exige una negación previa.",
-    "Incorrecta: «pero» opone, y aquí hay una razón.",
-    "Correcta: «porque» da la causa del deseo.",
-    "Incorrecta: «ni» es una conjunción negativa."
+    "Incorrecta: “sino” exige una negación previa.",
+    "Incorrecta: “pero” opone, y aquí hay una razón.",
+    "Correcta: “porque” da la causa del deseo.",
+    "Incorrecta: “ni” es una conjunción negativa."
   ],
-  "solution": "El calor explica el deseo del helado, por lo tanto se usa un nexo causal: «porque».",
+  "solution": "El calor explica el deseo del helado, por lo tanto se usa un nexo causal: “porque”.",
   "hint": "Busca la razón que explica la primera parte."
 }

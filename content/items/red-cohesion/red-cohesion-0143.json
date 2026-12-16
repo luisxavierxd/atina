@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «Entre el niño y su madre ___ una gran complicidad».",
+  "stem": "Elige la forma verbal correcta: “Entre el niño y su madre ___ una gran complicidad”.",
   "options": [
     "existen",
     "existe",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Plural; el sujeto («una gran complicidad») es singular.",
+    "Plural; el sujeto (“una gran complicidad”) es singular.",
     "Correcta. Concuerda con el sujeto singular pospuesto.",
     "Plural y en pasado imperfecto.",
     "Plural y en pretérito."
   ],
-  "solution": "El sujeto es «una gran complicidad»; «entre el niño y su madre» es un complemento.",
+  "solution": "El sujeto es “una gran complicidad”; “entre el niño y su madre” es un complemento.",
   "hint": "Busca el sujeto aunque vaya al final."
 }

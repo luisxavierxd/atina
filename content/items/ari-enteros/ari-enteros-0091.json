@@ -27,7 +27,7 @@
     "Correcto: restar $8$ a $-7$ equivale a sumar $-7 + (-8)$, por lo que se suman sus valores absolutos y se conserva el signo negativo, obteniendo $-15$.",
     "Incorrecto: este resultado surge de restar las magnitudes ($8 - 7 = 1$) y dejar el signo negativo, como si la operación fuera $7 - 8$.",
     "Incorrecto: este resultado se obtiene al calcular $8 - 7 = 1$ e ignorar ambos signos negativos.",
-    "Incorrecto: este resultado proviene de aplicar la ley de los signos de la multiplicación («menos por menos da más») en una resta y sumar $7 + 8 = 15$."
+    "Incorrecto: este resultado proviene de aplicar la ley de los signos de la multiplicación (“menos por menos da más”) en una resta y sumar $7 + 8 = 15$."
   ],
   "solution": "La resta $-7 - 8$ puede reescribirse como la suma de dos enteros negativos:\n\n$$-7 + (-8) = -(7 + 8) = -15$$\n\nPor lo tanto, el resultado es $-15$.",
   "hint": "Piensa en la recta numérica: partes desde $-7$ y te mueves $8$ unidades hacia la izquierda.",

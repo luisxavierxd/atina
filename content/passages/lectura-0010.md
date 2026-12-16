@@ -35,17 +35,17 @@ páginas noté que aquellos trazos no eran simples garabatos ni
 descuidos. Había frases subrayadas con pulso firme, signos de
 interrogación junto a ciertos argumentos y breves comentarios
 escritos con dos caligrafías distintas. En la esquina de un ensayo
-sobre la memoria, una mano había anotado en 1954: «Esto ya no
-sucede». Justo debajo, con una letra más redonda y fechada en 1982,
-alguien había respondido: «Sucede todavía; solo cambió de nombre».
+sobre la memoria, una mano había anotado en 1954: “Esto ya no
+sucede”. Justo debajo, con una letra más redonda y fechada en 1982,
+alguien había respondido: “Sucede todavía; solo cambió de nombre”.
 
 Antes de que yo apoyara la goma sobre el papel, mi abuelo posó su
 mano sobre la mía y me pidió que me detuviera. Sostuvo una hoja a
 contraluz para mostrarme la filigrana del molino y luego abrió el
 libro hasta el colofón, donde figuraban el impresor y el año de la
-edición. «Todo en un libro guarda la huella de quien lo hizo», dijo
-con voz pausada, «pero los márgenes guardan la huella de quien lo
-pensó». Me explicó que un volumen leído no es una estatua encerrada
+edición. “Todo en un libro guarda la huella de quien lo hizo”, dijo
+con voz pausada, “pero los márgenes guardan la huella de quien lo
+pensó”. Me explicó que un volumen leído no es una estatua encerrada
 en una vitrina, sino una plaza donde distintas épocas se cruzan y
 discuten en silencio. Si yo borraba el grafito sin preguntar antes,
 no estaría limpiando una mancha, sino apagando una conversación que

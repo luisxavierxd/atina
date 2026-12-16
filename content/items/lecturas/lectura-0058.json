@@ -52,7 +52,7 @@
         }
       ],
       "b": 0.1,
-      "stem": "En el segundo párrafo, la palabra «respaldo» (línea 18) significa más precisamente",
+      "stem": "En el segundo párrafo, la palabra “respaldo” (línea 18) significa más precisamente",
       "options": [
         "apoyo material inicial.",
         "autorización del gremio.",
@@ -66,7 +66,7 @@
         "Incorrecta: el texto no afirma que esas herramientas aseguraran un puesto estable; de hecho, luego señala las dificultades económicas de los egresados.",
         "Incorrecta: las herramientas se entregaban al terminar normalmente el periodo acordado, no como indemnización por un despido."
       ],
-      "solution": "En la oración se indica que el taller entregaba un juego básico de herramientas al concluir el plazo «como respaldo para la vida laboral», es decir, como un apoyo material para iniciar el trabajo.",
+      "solution": "En la oración se indica que el taller entregaba un juego básico de herramientas al concluir el plazo “como respaldo para la vida laboral”, es decir, como un apoyo material para iniciar el trabajo.",
       "hint": "Observa qué objeto entregaba el taller al finalizar el contrato y con qué finalidad se lo daba al joven."
     },
     {
@@ -132,10 +132,10 @@
       "b": 0.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 29–30: «Concluir los años pactados pocas veces aseguraba la independencia económica.»",
-        "Líneas 38–39: «El declive de estos contratos tras 1850 suele atribuirse a las escuelas públicas o a leyes contra el trabajo infantil.»",
-        "Líneas 42–43: «Bastaban semanas para adiestrar a un operario en una fase; sostener y formar durante años a un aprendiz dejó de ser rentable.»",
-        "Líneas 43–45: «Con el fin de aquellos tratos desaparecieron varias rigideces gremiales, pero también una red local de formación compartida.»"
+        "Líneas 29–30: “Concluir los años pactados pocas veces aseguraba la independencia económica.”",
+        "Líneas 38–39: “El declive de estos contratos tras 1850 suele atribuirse a las escuelas públicas o a leyes contra el trabajo infantil.”",
+        "Líneas 42–43: “Bastaban semanas para adiestrar a un operario en una fase; sostener y formar durante años a un aprendiz dejó de ser rentable.”",
+        "Líneas 43–45: “Con el fin de aquellos tratos desaparecieron varias rigideces gremiales, pero también una red local de formación compartida.”"
       ],
       "answer": 2,
       "explanations": [
@@ -144,7 +144,7 @@
         "Correcta: demuestra directamente que la capacitación pasó a tomar solo semanas y se concentró en una sola fase, a diferencia de la formación prolongada del aprendiz.",
         "Incorrecta: resume el balance institucional del fin de los contratos, sin aportar evidencia sobre la duración ni el alcance técnico del entrenamiento laboral."
       ],
-      "solution": "La cita «Bastaban semanas para adiestrar a un operario en una fase; sostener y formar durante años a un aprendiz dejó de ser rentable» sustenta de manera directa que la capacitación se volvió más rápida y limitada a una sola etapa.",
+      "solution": "La cita “Bastaban semanas para adiestrar a un operario en una fase; sostener y formar durante años a un aprendiz dejó de ser rentable” sustenta de manera directa que la capacitación se volvió más rápida y limitada a una sola etapa.",
       "hint": "Busca en el último párrafo la oración que contrasta el tiempo y el alcance de la capacitación del operario con los del antiguo aprendiz.",
       "evidenceFor": "q4"
     }

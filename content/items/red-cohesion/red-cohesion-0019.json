@@ -25,10 +25,10 @@
   "answer": 3,
   "explanations": [
     "Incorrecta: dos oraciones con comas internas se separan con punto y coma, no con coma.",
-    "Incorrecta: el segundo punto y coma separa de manera indebida la subordinada «cuando hay silencio».",
-    "Incorrecta: «en cambio» es un conector incidental y necesita comas.",
+    "Incorrecta: el segundo punto y coma separa de manera indebida la subordinada “cuando hay silencio”.",
+    "Incorrecta: “en cambio” es un conector incidental y necesita comas.",
     "Correcta: punto y coma entre las dos oraciones largas y comas para el conector incidental."
   ],
-  "solution": "El punto y coma separa oraciones largas ya con comas, y los conectores «en cambio» van entre comas.",
+  "solution": "El punto y coma separa oraciones largas ya con comas, y los conectores “en cambio” van entre comas.",
   "hint": "Cuando una oración ya tiene comas, se usa un signo más fuerte para dividirla."
 }

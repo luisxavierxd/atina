@@ -31,7 +31,7 @@ leer otro libro sin que ni una coma haya cambiado.
 Hay evidencia modesta, pero sugerente. En una consulta interna del club
 de lectura Los Cuatro Vientos, de Morelia, 78 de los 120 socios dijeron
 haber releído algún libro en los últimos cinco años, y 61 de ellos
-afirmaron que la segunda lectura les resultó «más reveladora» que la
+afirmaron que la segunda lectura les resultó “más reveladora” que la
 primera. Son cifras de un grupo pequeño y autoseleccionado, que no
 permiten generalizar; pero al menos desmienten la idea de que quien
 relee lo hace por falta de novedades.

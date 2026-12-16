@@ -39,7 +39,7 @@ detienen el envejecimiento, pero lo hacen más lento.
 
 Conviene desconfiar de ciertos mitos. Cargar el teléfono toda la noche no
 lo hace explotar, pues los circuitos cortan la corriente cuando la batería
-está llena; tampoco es necesario «acostumbrar» la batería con una primera
+está llena; tampoco es necesario “acostumbrar” la batería con una primera
 carga larga, una costumbre que venía de tecnologías anteriores. Lo que sí
 importa es el calor: dejar el teléfono al sol, en el tablero del auto o
 bajo la almohada mientras se carga es más dañino que cualquier otro

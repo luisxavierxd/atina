@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «La mayoría de los pasajeros ___».",
+  "stem": "Elige la opción correcta: “La mayoría de los pasajeros ___”.",
   "options": [
     "resultó ilesos",
     "resultaron ilesa",
@@ -26,9 +26,9 @@
   "explanations": [
     "Verbo singular con adjetivo plural: inconsistente.",
     "Verbo plural con adjetivo singular: inconsistente.",
-    "Concordancia ad sensum con «pasajeros»: verbo y adjetivo en plural masculino.",
+    "Concordancia ad sensum con “pasajeros”: verbo y adjetivo en plural masculino.",
     "Adjetivo femenino plural sin base en el sujeto."
   ],
-  "solution": "Con «la mayoría de + plural» el verbo puede ir en singular o plural, pero el adjetivo debe concordar de forma coherente con él; solo «resultaron ilesos» es coherente.",
+  "solution": "Con “la mayoría de + plural” el verbo puede ir en singular o plural, pero el adjetivo debe concordar de forma coherente con él; solo “resultaron ilesos” es coherente.",
   "hint": "Verbo y adjetivo deben seguir el mismo criterio de concordancia."
 }

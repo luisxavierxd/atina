@@ -30,7 +30,7 @@
     "Incorrecta: incluye los $4$ resultados cuya suma es exactamente $5$, obteniendo $\\frac{10}{36} = \\frac{5}{18}$."
   ],
   "solution": "1. Al lanzar dos dados comunes hay $6 \\times 6 = 36$ resultados igualmente probables.\n2. Contamos los pares ordenados cuya suma es menor que $5$ (es decir, $2$, $3$ o $4$):\n- Suma $2$: $(1, 1)$ ($1$ caso)\n- Suma $3$: $(1, 2), (2, 1)$ ($2$ casos)\n- Suma $4$: $(1, 3), (2, 2), (3, 1)$ ($3$ casos)\nTotal de casos favorables: $1 + 2 + 3 = 6$.\n3. Calculamos la probabilidad:\n$$P(\\text{suma} < 5) = \\frac{6}{36} = \\frac{1}{6}$$",
-  "hint": "Recuerda que hay $36$ pares ordenados posibles al lanzar dos dados y que «menor que $5$» no incluye al $5$.",
+  "hint": "Recuerda que hay $36$ pares ordenados posibles al lanzar dos dados y que “menor que $5$” no incluye al $5$.",
   "check": {
     "answer": "Rational(1,6)",
     "options": [

@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q1: nota: Sin problemas. «Allanar» en el sentido de allanar dificultades o aplanar es coherente con el contexto, porque Mendizábal busca eliminar los «recuerdos ásperos». La opción A corresponde al sentido de «allanar» una morada, que es un distractor plausible pero erróneo. | llm: q2: nota: Sin problemas. Las demás opciones contradicen el texto: el texto no habla de descuido estético, las notas no se presentan como rumores infundados y no se dice que Alcázar redactara el expediente. | llm:"
+    "notes": "llm: q1: nota: Sin problemas. “Allanar” en el sentido de allanar dificultades o aplanar es coherente con el contexto, porque Mendizábal busca eliminar los “recuerdos ásperos”. La opción A corresponde al sentido de “allanar” una morada, que es un distractor plausible pero erróneo. | llm: q2: nota: Sin problemas. Las demás opciones contradicen el texto: el texto no habla de descuido estético, las notas no se presentan como rumores infundados y no se dice que Alcázar redactara el expediente. | llm:"
   },
   "passageId": "lectura-0002",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": 0.7,
-      "stem": "En la línea 4, la palabra «allanar» significa",
+      "stem": "En la línea 4, la palabra “allanar” significa",
       "options": [
         "registrar sin autorización un archivo oficial.",
         "comprobar punto por punto la exactitud de un relato.",
@@ -38,10 +38,10 @@
       "explanations": [
         "Incorrecta: recupera el sentido jurídico de entrar por la fuerza en un recinto, incompatible con el encargo editorial que recibe Anselmo.",
         "Incorrecta: Mendizábal no pide verificar la exactitud histórica de la crónica, sino depurarla para los festejos.",
-        "Correcta: en sentido figurado, alisar o eliminar las asperezas del relato, lo cual concuerda con la idea de evitar «recuerdos ásperos».",
+        "Correcta: en sentido figurado, alisar o eliminar las asperezas del relato, lo cual concuerda con la idea de evitar “recuerdos ásperos”.",
         "Incorrecta: el encargo no busca brevedad sino ocultar conflictos antiguos que incomodan al poder local."
       ],
-      "solution": "El contexto inmediato aclara que Mendizábal deseaba presentar una villa sin «recuerdos ásperos»; por tanto, «allanar» equivale a pulir el relato eliminando sus aristas conflictivas.",
+      "solution": "El contexto inmediato aclara que Mendizábal deseaba presentar una villa sin “recuerdos ásperos”; por tanto, “allanar” equivale a pulir el relato eliminando sus aristas conflictivas.",
       "hint": "Observa la razón que da Mendizábal justo después de la palabra para justificar el encargo."
     },
     {
@@ -53,7 +53,7 @@
         }
       ],
       "b": 1,
-      "stem": "A partir de la línea 14, el contraste entre la caligrafía oficial que «marchaba en formación cerrada» y las notas que «murmuraban desde la orilla del folio» sirve para",
+      "stem": "A partir de la línea 14, el contraste entre la caligrafía oficial que “marchaba en formación cerrada” y las notas que “murmuraban desde la orilla del folio” sirve para",
       "options": [
         "contraponer la rigidez del relato autorizado con la persistencia silenciosa de testimonios desplazados.",
         "destacar el descuido estético con que los escribanos virreinales elaboraban los documentos legales.",
@@ -64,7 +64,7 @@
       "explanations": [
         "Correcta: la imagen militar de la escritura central frente al murmullo en los márgenes personifica la tensión entre el discurso dominante y las voces relegadas que siguen cuestionándolo.",
         "Incorrecta: el recurso no juzga la calidad caligráfica o estética de los escribanos, sino la relación de poder entre dos versiones de los hechos.",
-        "Incorrecta: el verbo «murmuraban» alude a su posición subordinada y discreta, no a falta de veracidad, pues el plano del agrimensor respalda el conflicto.",
+        "Incorrecta: el verbo “murmuraban” alude a su posición subordinada y discreta, no a falta de veracidad, pues el plano del agrimensor respalda el conflicto.",
         "Incorrecta: toma de manera literal la metáfora militar y atribuye sin base la redacción del expediente a Alcázar."
       ],
       "solution": "La metáfora y la personificación contraponen el orden rígido de la versión oficial en el centro de la página con las notas marginales que, aun desplazadas a la orilla, conservan la memoria del pleito.",
@@ -88,7 +88,7 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta: su comentario sobre «remover linderos viejos» demuestra que sabe perfectamente que existen antecedentes conflictivos sobre esas tierras.",
+        "Incorrecta: su comentario sobre “remover linderos viejos” demuestra que sabe perfectamente que existen antecedentes conflictivos sobre esas tierras.",
         "Correcta: detrás de su llamado a la concordia omite que la hacienda de sus suegros aprovecha el agua del mismo recodo disputado en 1794, por lo que reabrir el tema perjudicaría intereses familiares.",
         "Incorrecta: el texto no menciona descendientes de Alcázar ni una intención protectora; por el contrario, Anselmo percibe presión en la cortesía de Mendizábal.",
         "Incorrecta: el jefe político da por hecho que el festejo se celebrará y utiliza esa ocasión como pretexto para maquillar el pasado."
@@ -107,10 +107,10 @@
       "b": 0.8,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 5–6: «convencido de que una villa moderna no debía presentarse ante las autoridades con recuerdos ásperos.»",
-        "Líneas 20–21: «sostuvo que un pueblo en vísperas de festejo necesitaba un espejo de concordia y no un catálogo de agravios añejos.»",
-        "Líneas 22–24: «sin mencionar que la acequia de mampostería que hoy riega la hacienda de sus suegros nace justamente en el recodo disputado en 1794.»",
-        "Líneas 25–26: «Anselmo asintió entonces en silencio, consciente de que aquella cortesía del jefe político pesaba más que una amenaza explícita.»"
+        "Líneas 5–6: “convencido de que una villa moderna no debía presentarse ante las autoridades con recuerdos ásperos.”",
+        "Líneas 20–21: “sostuvo que un pueblo en vísperas de festejo necesitaba un espejo de concordia y no un catálogo de agravios añejos.”",
+        "Líneas 22–24: “sin mencionar que la acequia de mampostería que hoy riega la hacienda de sus suegros nace justamente en el recodo disputado en 1794.”",
+        "Líneas 25–26: “Anselmo asintió entonces en silencio, consciente de que aquella cortesía del jefe político pesaba más que una amenaza explícita.”"
       ],
       "answer": 2,
       "explanations": [
@@ -143,7 +143,7 @@
       "explanations": [
         "Incorrecta: aunque cumple formalmente con el encargo, no se resigna; deja una pista deliberada para desmontar la versión oficial en el futuro.",
         "Incorrecta: el quinto párrafo explica que evita el desafío abierto precisamente para no perder el puesto ni exponer el expediente original a extraviarse.",
-        "Incorrecta: Anselmo llama «la fábula» al relato oficial, lo que demuestra que no le otorga igual credibilidad que al expediente de 1794.",
+        "Incorrecta: Anselmo llama “la fábula” al relato oficial, lo que demuestra que no le otorga igual credibilidad que al expediente de 1794.",
         "Correcta: al obedecer en el centro de la página y sembrar la referencia en el margen, resguarda el archivo y permite que un futuro lector atento descubra la verdad."
       ],
       "solution": "Anselmo descarta enfrentarse abiertamente para proteger el legajo, pero usa el margen —al igual que las glosas virreinales— para dejar un rastro verificable capaz de deshacer la versión oficial.",

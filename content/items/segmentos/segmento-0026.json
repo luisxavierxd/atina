@@ -35,13 +35,13 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecta: el enunciado (2) describe la instalación física del mercado y aporta el referente de «Ese acomodo» en (3), por lo que suprimirlo rompería la cohesión.",
+        "Incorrecta: el enunciado (2) describe la instalación física del mercado y aporta el referente de “Ese acomodo” en (3), por lo que suprimirlo rompería la cohesión.",
         "Incorrecta: el enunciado (4) detalla el tipo de productos que se venden y establece el vínculo con las zonas agrícolas que prepara la idea de (6).",
         "Correcta: el enunciado (5) desvía la atención hacia la arquitectura y los murales de mercados municipales fijos, lo cual rompe la unidad temática centrada en los mercados sobre ruedas.",
         "Incorrecta: el enunciado (7) cumple la función de cierre al señalar las condiciones necesarias para la continuidad de esta práctica comercial."
       ],
       "solution": "Eliminar el enunciado (5) fortalece la unidad temática y restablece la continuidad directa entre el origen agrícola de los productos en (4) y el beneficio económico para los pequeños productores señalado en (6).",
-      "hint": "Revisa cuál enunciado comparte la palabra «mercados», pero trata un tema distinto al funcionamiento de los mercados sobre ruedas.",
+      "hint": "Revisa cuál enunciado comparte la palabra “mercados”, pero trata un tema distinto al funcionamiento de los mercados sobre ruedas.",
       "operation": "elisión"
     },
     {
@@ -62,12 +62,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: el conector concesivo «Aunque» articula con precisión el inconveniente vial planteado en (2) frente al beneficio de accesibilidad descrito en (3).",
-        "Incorrecta: «Dado que» establece una relación de causa que resulta ilógica, pues suspender el tránsito vehicular no es la causa de que se faciliten las compras.",
-        "Incorrecta: la estructura condicional «Si... suspendiera... facilitaría» transforma un hecho habitual en una hipótesis que altera el sentido original.",
-        "Incorrecta: además de introducir un conector consecutivo inadecuado («por lo que»), invierte el sentido de (3) al cambiar «facilita» por «dificulta»."
+        "Correcta: el conector concesivo “Aunque” articula con precisión el inconveniente vial planteado en (2) frente al beneficio de accesibilidad descrito en (3).",
+        "Incorrecta: “Dado que” establece una relación de causa que resulta ilógica, pues suspender el tránsito vehicular no es la causa de que se faciliten las compras.",
+        "Incorrecta: la estructura condicional “Si... suspendiera... facilitaría” transforma un hecho habitual en una hipótesis que altera el sentido original.",
+        "Incorrecta: además de introducir un conector consecutivo inadecuado (“por lo que”), invierte el sentido de (3) al cambiar “facilita” por “dificulta”."
       ],
-      "solution": "La integración con «Aunque» une ambos enunciados breves con fluidez y explicita la relación concesiva entre el cierre temporal de la calle y la ventaja de cercanía para los vecinos.",
+      "solution": "La integración con “Aunque” une ambos enunciados breves con fluidez y explicita la relación concesiva entre el cierre temporal de la calle y la ventaja de cercanía para los vecinos.",
       "hint": "Identifica si la relación entre la suspensión temporal del tránsito y la facilidad para comprar es de causa, condición, consecuencia o contraste concesivo.",
       "operation": "integración"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "Incorrecta: reduce indebidamente el alcance de la enumeración porque excluye las frutas mencionadas en el texto («guayabas» y «tunas»).",
-        "Incorrecta: distorsiona el sentido original al referirse a «alimentos procesados y conservas», cuando todos los ejemplos enumerados son alimentos sin procesar.",
-        "Incorrecta: generaliza en exceso con «mercancías diversas» y elimina información relevante sobre la naturaleza alimentaria y el origen agrícola cercano.",
-        "Correcta: «productos agrícolas frescos» engloba con exactitud las verduras, frutas y hierbas enumeradas mientras conserva el origen local indicado en el enunciado."
+        "Incorrecta: reduce indebidamente el alcance de la enumeración porque excluye las frutas mencionadas en el texto (“guayabas” y “tunas”).",
+        "Incorrecta: distorsiona el sentido original al referirse a “alimentos procesados y conservas”, cuando todos los ejemplos enumerados son alimentos sin procesar.",
+        "Incorrecta: generaliza en exceso con “mercancías diversas” y elimina información relevante sobre la naturaleza alimentaria y el origen agrícola cercano.",
+        "Correcta: “productos agrícolas frescos” engloba con exactitud las verduras, frutas y hierbas enumeradas mientras conserva el origen local indicado en el enunciado."
       ],
-      "solution": "Sustituir la lista por «productos agrícolas frescos» evita la enumeración extensa, abarca todos los elementos mencionados sin omisiones y mantiene la precisión sobre su procedencia.",
+      "solution": "Sustituir la lista por “productos agrícolas frescos” evita la enumeración extensa, abarca todos los elementos mencionados sin omisiones y mantiene la precisión sobre su procedencia.",
       "hint": "Comprueba que el término general abarque todos los elementos de la lista (verduras, frutas y hierbas) sin volverse tan amplio que borre el contexto agrícola.",
       "operation": "generalización"
     },

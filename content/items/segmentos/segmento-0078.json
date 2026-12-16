@@ -63,11 +63,11 @@
       "answer": 2,
       "explanations": [
         "Presenta como consecuencia lo que es una oposición.",
-        "Une con «y» dos ideas opuestas, lo que desdibuja el contraste.",
+        "Une con “y” dos ideas opuestas, lo que desdibuja el contraste.",
         "Concede la objeción y la refuta con una sola oración.",
         "Incluye errores gramaticales y omite palabras."
       ],
-      "solution": "La clave expresa la concesión con «aunque» y conserva la contraargumentación.",
+      "solution": "La clave expresa la concesión con “aunque” y conserva la contraargumentación.",
       "hint": "Busca el nexo que exprese oposición.",
       "operation": "integración"
     },
@@ -80,7 +80,7 @@
         }
       ],
       "b": 0.5,
-      "stem": "¿Cuál reescritura de (2) concreta «muchas empresas»?",
+      "stem": "¿Cuál reescritura de (2) concreta “muchas empresas”?",
       "options": [
         "(2): En primer lugar, amplía las oportunidades laborales, pues algunas empresas piden dominio de otra lengua.",
         "(2): En primer lugar, amplía las oportunidades laborales, pues empresas de turismo, tecnología y manufactura piden dominio de otra lengua.",
@@ -94,7 +94,7 @@
         "Exagera de manera absurda.",
         "Elimina la razón del enunciado."
       ],
-      "solution": "La clave sustituye «muchas empresas» por sectores concretos.",
+      "solution": "La clave sustituye “muchas empresas” por sectores concretos.",
       "hint": "Busca la opción que da ejemplos reales.",
       "operation": "particularización"
     },
@@ -107,7 +107,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "¿Cuál reescritura de (3) generaliza la enumeración «libros, estudios y cursos»?",
+      "stem": "¿Cuál reescritura de (3) generaliza la enumeración “libros, estudios y cursos”?",
       "options": [
         "(3): En segundo lugar, permite acceder solo a libros que no se han traducido.",
         "(3): En segundo lugar, permite acceder a libros, estudios, cursos y revistas que no se han traducido.",
@@ -119,7 +119,7 @@
         "Deja un solo caso.",
         "Alarga la enumeración.",
         "Exagera y pierde la referencia a lo no traducido.",
-        "«Materiales» engloba libros, estudios y cursos."
+        "“Materiales” engloba libros, estudios y cursos."
       ],
       "solution": "La clave sustituye la enumeración por un término general.",
       "hint": "Busca el sustantivo que agrupe los tres elementos.",

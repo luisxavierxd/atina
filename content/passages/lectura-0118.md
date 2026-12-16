@@ -10,7 +10,7 @@ source:
   batch: 2026-12-14-vyre-cc
 ---
 Cada vez que alguien critica una ciclovía vacía, la discusión se
-acaba rápido: «si nadie la usa, para qué la hicieron». Es un
+acaba rápido: “si nadie la usa, para qué la hicieron”. Es un
 argumento cómodo, pero revisa mal la evidencia. Una ciclovía vacía
 no demuestra que a la gente no le gusten las bicicletas; puede
 demostrar que la ciclovía está mal pensada.
@@ -49,7 +49,7 @@ convierte en un argumento para no construir otra.
 
 Antes de juzgar una ciclovía por el número de ciclistas que pasan
 frente a ella, conviene preguntar otra cosa: ¿de dónde sale y a
-dónde llega? Si la respuesta es «de ningún lado a ninguna parte», el
+dónde llega? Si la respuesta es “de ningún lado a ninguna parte”, el
 problema no está en quienes no pedalean, sino en quienes la
 trazaron.
 

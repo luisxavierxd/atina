@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q2: nota: La lectura presenta una leve imprecisión en la línea 1 al decir «Cada domingo», aunque la línea 3 aclara que es «el único día del mes» y la línea 15 indica «doce domingos gratuitos». | llm: q4: nota: La razón es exactamente 24 (18 000/12 = 1 500 frente a 18 000/288 = 62.5), por lo que «Alrededor de» es innecesario."
+    "notes": "llm: q2: nota: La lectura presenta una leve imprecisión en la línea 1 al decir “Cada domingo”, aunque la línea 3 aclara que es “el único día del mes” y la línea 15 indica “doce domingos gratuitos”. | llm: q4: nota: La razón es exactamente 24 (18 000/12 = 1 500 frente a 18 000/288 = 62.5), por lo que “Alrededor de” es innecesario."
   },
   "passageId": "lectura-0036",
   "questions": [
@@ -41,7 +41,7 @@
         "Incorrecta: las cifras aparecen en los párrafos tercero y cuarto.",
         "Incorrecta: no hay anécdota personal."
       ],
-      "solution": "Distingue «el precio de un servicio» y «el valor de un bien común», apoyado en los ejemplos de la biblioteca y la plaza.",
+      "solution": "Distingue “el precio de un servicio” y “el valor de un bien común”, apoyado en los ejemplos de la biblioteca y la plaza.",
       "hint": "Observa los ejemplos que usa al final del párrafo."
     },
     {
@@ -62,7 +62,7 @@
       ],
       "answer": 3,
       "explanations": [
-        "Incorrecta: la «confesión» es interpretación del autor y no una declaración del museo.",
+        "Incorrecta: la “confesión” es interpretación del autor y no una declaración del museo.",
         "Incorrecta: el texto dice expresamente que no es una fila de turistas.",
         "Incorrecta: no se menciona obsequio alguno; van porque la entrada es gratuita.",
         "Correcta: si tantas familias esperan el día gratuito, el cobro funciona como barrera el resto del tiempo."
@@ -81,10 +81,10 @@
       "b": 0.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 4–5: «Quienes defienden el cobro permanente de boleto suelen ver esa fila como un éxito de la política cultural.»",
-        "Líneas 11–12: «Nadie cobra por entrar a una biblioteca de barrio ni por cruzar una plaza»",
-        "Líneas 2–4: «No es una fila de turistas: son familias del barrio que esperan al único día del mes en que la entrada es gratuita.»",
-        "Líneas 21–22: «la taquilla aportó apenas 9 % de su presupuesto»"
+        "Líneas 4–5: “Quienes defienden el cobro permanente de boleto suelen ver esa fila como un éxito de la política cultural.”",
+        "Líneas 11–12: “Nadie cobra por entrar a una biblioteca de barrio ni por cruzar una plaza”",
+        "Líneas 2–4: “No es una fila de turistas: son familias del barrio que esperan al único día del mes en que la entrada es gratuita.”",
+        "Líneas 21–22: “la taquilla aportó apenas 9 % de su presupuesto”"
       ],
       "answer": 2,
       "explanations": [
@@ -132,7 +132,7 @@
         }
       ],
       "b": -0.3,
-      "stem": "En {{el boleto se conserve para el visitante foráneo}}, la palabra «foráneo» se refiere al visitante",
+      "stem": "En {{el boleto se conserve para el visitante foráneo}}, la palabra “foráneo” se refiere al visitante",
       "options": [
         "que acude con frecuencia.",
         "que no paga entrada.",
@@ -146,7 +146,7 @@
         "Correcta: se opone a quienes viven en el municipio.",
         "Incorrecta: nada indica que se trate de un conocedor."
       ],
-      "solution": "El contexto contrapone «quienes viven en el municipio» con el visitante foráneo, que paga.",
+      "solution": "El contexto contrapone “quienes viven en el municipio” con el visitante foráneo, que paga.",
       "hint": "Piensa en el grupo al que se opone en la misma oración."
     },
     {
@@ -173,7 +173,7 @@
         "Incorrecta: señala que el museo se sostiene sobre todo con subsidios municipales y no propone eliminarlos."
       ],
       "solution": "Propone entrada libre para residentes: la taquilla aporta apenas 9 % y el cobro aleja a los vecinos.",
-      "hint": "Relee el párrafo donde dice «Propongo»."
+      "hint": "Relee el párrafo donde dice “Propongo”."
     }
   ]
 }

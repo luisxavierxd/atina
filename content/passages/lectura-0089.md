@@ -23,11 +23,11 @@ y la lámpara pegada a la nariz. Las columnas estaban en orden, pero
 en las páginas de los años anteriores, escritas con la letra
 apretada de don Plácido, el tesorero fallecido en febrero, encontró
 algo que nunca había notado: cada pocos meses aparecía una salida
-pequeña con dos letras al lado, «p. a.». Y unos días antes de cada
+pequeña con dos letras al lado, “p. a.”. Y unos días antes de cada
 asamblea, la misma cantidad regresaba a la caja con las mismas dos
 letras.
 
-Tardó en comprender. «P. a.» quería decir «para Antonia». Antonia
+Tardó en comprender. “P. a.” quería decir “para Antonia”. Antonia
 Reyes, viuda y enferma, no pedía nada a nadie y había comprado sus
 medicinas durante años con un dinero que ella creía que venía de una
 beca del municipio. Don Plácido sacaba el dinero de la caja, se lo

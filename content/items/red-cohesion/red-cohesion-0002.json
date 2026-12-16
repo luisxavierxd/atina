@@ -15,7 +15,7 @@
     "batch": "2026-12-12-sue0-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal que concuerda con el sujeto: «Los niños ___ en el patio de la escuela».",
+  "stem": "Elige la forma verbal que concuerda con el sujeto: “Los niños ___ en el patio de la escuela”.",
   "options": [
     "juega",
     "jugaba",
@@ -25,10 +25,10 @@
   "answer": 3,
   "explanations": [
     "Incorrecta: está en singular y el sujeto es plural.",
-    "Incorrecta: está en singular («jugaba»).",
-    "Incorrecta: «ha jugado» es singular.",
-    "Correcta: «juegan» concuerda en número con «los niños»."
+    "Incorrecta: está en singular (“jugaba”).",
+    "Incorrecta: “ha jugado” es singular.",
+    "Correcta: “juegan” concuerda en número con “los niños”."
   ],
-  "solution": "El verbo concuerda en número y persona con el sujeto; «los niños» es tercera persona del plural: «juegan».",
+  "solution": "El verbo concuerda en número y persona con el sujeto; “los niños” es tercera persona del plural: “juegan”.",
   "hint": "Identifica quién realiza la acción y fíjate en si es uno o varios."
 }

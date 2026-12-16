@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción que completa el enunciado: «No quiero té, ___ café».",
+  "stem": "Elige la opción que completa el enunciado: “No quiero té, ___ café”.",
   "options": [
     "sino",
     "si no",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta. «Sino» contrapone un elemento al que se negó antes.",
-    "«Si no» es condicional negativa y no cabe aquí.",
-    "«Sí no» no es una secuencia válida en este contexto.",
-    "«Sin no» no existe."
+    "Correcta. “Sino” contrapone un elemento al que se negó antes.",
+    "“Si no” es condicional negativa y no cabe aquí.",
+    "“Sí no” no es una secuencia válida en este contexto.",
+    "“Sin no” no existe."
   ],
-  "solution": "«Sino» (una palabra) introduce un elemento que se contrapone a otro negado previamente.",
+  "solution": "“Sino” (una palabra) introduce un elemento que se contrapone a otro negado previamente.",
   "hint": "Hay una negación seguida de una corrección."
 }

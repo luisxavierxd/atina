@@ -24,10 +24,10 @@
   ],
   "answer": 1,
   "explanations": [
-    "Con solo comas se confunden los elementos de la lista con sus aclaraciones, y además hay coma antes de «y».",
+    "Con solo comas se confunden los elementos de la lista con sus aclaraciones, y además hay coma antes de “y”.",
     "Correcta. El punto y coma separa los elementos que ya contienen comas internas.",
     "Los puntos y comas separan mal las parejas ciudad-estado.",
-    "El punto y coma tras «Visitamos» separa el verbo de su complemento."
+    "El punto y coma tras “Visitamos” separa el verbo de su complemento."
   ],
   "solution": "Cuando los elementos de una enumeración llevan comas internas, se separan entre sí con punto y coma.",
   "hint": "Hay comas dentro de cada elemento de la lista."

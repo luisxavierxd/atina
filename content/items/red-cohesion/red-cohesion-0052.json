@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Elige el conector que completa adecuadamente el enunciado: «Sofía estudió toda la semana para el examen de física, ___ todavía tiene dudas sobre un tema».",
+  "stem": "Elige el conector que completa adecuadamente el enunciado: “Sofía estudió toda la semana para el examen de física, ___ todavía tiene dudas sobre un tema”.",
   "options": [
     "porque",
     "así que",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "Incorrecta: «porque» introduce una causa, pero tener dudas no es el motivo por el cual Sofía estudió toda la semana.",
-    "Incorrecta: «así que» expresa consecuencia, lo cual contradice la relación lógica entre estudiar mucho y seguir teniendo dudas.",
-    "Correcta: «pero» es un conector adversativo que expresa el contraste entre haber estudiado toda la semana y conservar aún dudas.",
-    "Incorrecta: «por lo tanto» introduce una consecuencia lógica, no una oposición entre las dos ideas."
+    "Incorrecta: “porque” introduce una causa, pero tener dudas no es el motivo por el cual Sofía estudió toda la semana.",
+    "Incorrecta: “así que” expresa consecuencia, lo cual contradice la relación lógica entre estudiar mucho y seguir teniendo dudas.",
+    "Correcta: “pero” es un conector adversativo que expresa el contraste entre haber estudiado toda la semana y conservar aún dudas.",
+    "Incorrecta: “por lo tanto” introduce una consecuencia lógica, no una oposición entre las dos ideas."
   ],
-  "solution": "Entre las dos oraciones existe una relación de contraste u oposición parcial, por lo que se requiere un conector adversativo como «pero».",
+  "solution": "Entre las dos oraciones existe una relación de contraste u oposición parcial, por lo que se requiere un conector adversativo como “pero”.",
   "hint": "Pregúntate si la segunda parte del enunciado es consecuencia, causa o contraste respecto a la primera."
 }

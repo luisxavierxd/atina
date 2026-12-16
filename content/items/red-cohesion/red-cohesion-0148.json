@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Nadie entiende ___ la reunión se canceló, ___ todos habían confirmado su asistencia».",
+  "stem": "Elige la opción correcta: “Nadie entiende ___ la reunión se canceló, ___ todos habían confirmado su asistencia”.",
   "options": [
     "por qué ... porque",
     "porque ... por qué",
@@ -26,9 +26,9 @@
   "explanations": [
     "Correcta. Interrogativa indirecta y conjunción causal.",
     "Se invierten ambos usos.",
-    "«Por que» y «porqué» no corresponden a esos contextos.",
-    "«Por que» no tiene valor causal."
+    "“Por que” y “porqué” no corresponden a esos contextos.",
+    "“Por que” no tiene valor causal."
   ],
-  "solution": "«Por qué» introduce la interrogativa indirecta; «porque» introduce una causa.",
+  "solution": "“Por qué” introduce la interrogativa indirecta; “porque” introduce una causa.",
   "hint": "El primer hueco pide el interrogativo."
 }

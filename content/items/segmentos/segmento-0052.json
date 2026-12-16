@@ -64,7 +64,7 @@
       "explanations": [
         "Es tan vaga que se pierde que se trata de datos sobre la elaboración y la autoría.",
         "Añade un dato más; no generaliza.",
-        "«Datos esenciales de su elaboración y su autoría» engloba la técnica, los materiales y la autora.",
+        "“Datos esenciales de su elaboración y su autoría” engloba la técnica, los materiales y la autora.",
         "Deja solo uno de los datos; particulariza."
       ],
       "solution": "La clave reúne los tres datos bajo una expresión que los abarca y que no pierde precisión.",
@@ -116,12 +116,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "«Como» expresa causa y vuelve ilógico que el defecto motive el elogio.",
-        "La coordinación con «y» hace que «la ausencia» sea el sujeto de «honra el trabajo», lo que es absurdo.",
+        "“Como” expresa causa y vuelve ilógico que el defecto motive el elogio.",
+        "La coordinación con “y” hace que “la ausencia” sea el sujeto de “honra el trabajo”, lo que es absurdo.",
         "Presenta la limitación como causa del elogio y omite que merece una visita.",
-        "«Aunque» conserva la concesión de «Aun así» y mantiene el sujeto correcto de la valoración final."
+        "“Aunque” conserva la concesión de “Aun así” y mantiene el sujeto correcto de la valoración final."
       ],
-      "solution": "La clave transforma «Aun así» en una oración concesiva con «aunque», sin cambiar sujetos ni perder información.",
+      "solution": "La clave transforma “Aun así” en una oración concesiva con “aunque”, sin cambiar sujetos ni perder información.",
       "hint": "Cuida que el sujeto de la segunda parte siga siendo la exposición.",
       "operation": "integración"
     }

@@ -40,7 +40,7 @@
         "Correcta: el enunciado (5) introduce una digresión sobre turismo en zonas arqueológicas tierra adentro que rompe el hilo temático del texto.",
         "Incorrecta: el enunciado (7) ofrece un cierre coherente al exponer las medidas de conservación frente al deterioro descrito en (6)."
       ],
-      "solution": "Eliminar el enunciado (5) devuelve unidad temática al párrafo y permite que el contraste introducido por «Sin embargo» en (6) enlace de forma directa con los beneficios ecológicos expuestos hasta (4).",
+      "solution": "Eliminar el enunciado (5) devuelve unidad temática al párrafo y permite que el contraste introducido por “Sin embargo” en (6) enlace de forma directa con los beneficios ecológicos expuestos hasta (4).",
       "hint": "Revisa qué oración habla de un asunto ajeno a la función ecológica, las amenazas o la conservación de los arrecifes.",
       "operation": "elisión"
     },
@@ -62,12 +62,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: une ambas ideas en una sola oración fluida, suprime la repetición de «los arrecifes» y conserva intacta la relación de causa y efecto.",
-        "Incorrecta: el conector concesivo «aunque» introduce una oposición inexistente y altera la relación lógica entre absorber el oleaje y evitar la erosión.",
+        "Correcta: une ambas ideas en una sola oración fluida, suprime la repetición de “los arrecifes” y conserva intacta la relación de causa y efecto.",
+        "Incorrecta: el conector concesivo “aunque” introduce una oposición inexistente y altera la relación lógica entre absorber el oleaje y evitar la erosión.",
         "Incorrecta: invierte los sujetos y atribuye a las playas la función protectora que en realidad desempeñan los arrecifes.",
         "Incorrecta: mezcla de forma ilógica los conceptos de erosión y oleaje, distorsionando por completo el sentido original."
       ],
-      "solution": "La primera opción elimina la redundancia entre (2) y (3) y mantiene mediante «y así» el vínculo causal entre la absorción del oleaje y la protección de las playas contra la erosión.",
+      "solution": "La primera opción elimina la redundancia entre (2) y (3) y mantiene mediante “y así” el vínculo causal entre la absorción del oleaje y la protección de las playas contra la erosión.",
       "hint": "Verifica qué reescritura elimina repeticiones sin invertir a los sujetos ni cambiar el nexo de causa y consecuencia.",
       "operation": "integración"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "Incorrecta: «todos los seres vivos del planeta» es una generalización excesiva que exagera e imprecisa el alcance real del arrecife.",
-        "Incorrecta: al limitarse a «especies de peces», deja fuera a las langostas, pulpos, tortugas marinas y erizos mencionados originalmente.",
+        "Incorrecta: “todos los seres vivos del planeta” es una generalización excesiva que exagera e imprecisa el alcance real del arrecife.",
+        "Incorrecta: al limitarse a “especies de peces”, deja fuera a las langostas, pulpos, tortugas marinas y erizos mencionados originalmente.",
         "Incorrecta: cambia el referente hacia animales terrestres y aves, lo cual contradice la enumeración de especies marinas del borrador.",
-        "Correcta: «una gran diversidad de fauna marina» engloba con precisión a peces, crustáceos, moluscos, reptiles y equinodermos marinos."
+        "Correcta: “una gran diversidad de fauna marina” engloba con precisión a peces, crustáceos, moluscos, reptiles y equinodermos marinos."
       ],
-      "solution": "Sustituir la lista por «una gran diversidad de fauna marina» sintetiza todos los ejemplos del enunciado (4) con exactitud conceptual, sin caer en exageraciones ni excluir grupos mencionados.",
+      "solution": "Sustituir la lista por “una gran diversidad de fauna marina” sintetiza todos los ejemplos del enunciado (4) con exactitud conceptual, sin caer en exageraciones ni excluir grupos mencionados.",
       "hint": "Busca una expresión incluyente que abarque a todos los animales mencionados en (4) sin exagerar su alcance ni excluir especies.",
       "operation": "generalización"
     },
@@ -119,7 +119,7 @@
         "Incorrecta: aporta un comentario vago y general sobre la preocupación social, pero no presenta ningún ejemplo específico del deterioro.",
         "Correcta: ilustra de manera directa y concreta cómo el aumento de la temperatura marina mencionado en (6) daña a los corales.",
         "Incorrecta: introduce un dato biológico sobre la formación del coral que desvía el enfoque en lugar de ejemplificar su deterioro.",
-        "Incorrecta: aunque usa el marcador «Por ejemplo», se refiere al crecimiento hotelero y no explica cómo se deterioran los arrecifes."
+        "Incorrecta: aunque usa el marcador “Por ejemplo”, se refiere al crecimiento hotelero y no explica cómo se deterioran los arrecifes."
       ],
       "solution": "La segunda opción desarrolla de forma específica la causa señalada en (6) mediante un ejemplo concreto —el blanqueamiento coralino—, lo que refuerza la claridad informativa antes de pasar a las soluciones en (7).",
       "hint": "Comprueba qué enunciado ofrece un caso específico y verificable que ilustre directamente el daño mencionado en (6).",

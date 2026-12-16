@@ -52,7 +52,7 @@
         }
       ],
       "b": 0.8,
-      "stem": "En «una «jurisdicción» (línea 8) inmensa», ¿qué significa la palabra jurisdicción?",
+      "stem": "En “una ‘jurisdicción’ (línea 8) inmensa”, ¿qué significa la palabra jurisdicción?",
       "options": [
         "Ámbito sobre el cual alguien tiene autoridad.",
         "Territorio geográfico que se puede recorrer.",
@@ -66,8 +66,8 @@
         "Aunque proviene del lenguaje jurídico, aquí no hay obligaciones legales ni tribunal real.",
         "Un conflicto no es una jurisdicción."
       ],
-      "solution": "La palabra se explica por la frase siguiente: sus «facultades» incluyen eliminar, silenciar y explicar.",
-      "hint": "Lee la oración que viene enseguida para ver qué «jurisdicción» detalla."
+      "solution": "La palabra se explica por la frase siguiente: sus “facultades” incluyen eliminar, silenciar y explicar.",
+      "hint": "Lee la oración que viene enseguida para ver qué “jurisdicción” detalla."
     },
     {
       "qid": "q3",
@@ -78,11 +78,11 @@
         }
       ],
       "b": 1.1,
-      "stem": "En el segundo párrafo, ¿qué efecto humorístico produce la frase «Nadie se atrevió a recordarle que había estado de viaje»?",
+      "stem": "En el segundo párrafo, ¿qué efecto humorístico produce la frase “Nadie se atrevió a recordarle que había estado de viaje”?",
       "options": [
         "Muestra que el narrador siente rencor hacia su tía.",
         "Confirma que la cadena sí produce los milagros que promete.",
-        "Sugiere, sin decirlo, que el recibo bajó porque la tía no estaba en casa, lo cual desmiente su «milagro».",
+        "Sugiere, sin decirlo, que el recibo bajó porque la tía no estaba en casa, lo cual desmiente su “milagro”.",
         "Explica que la familia teme a la tía Remedios."
       ],
       "answer": 2,
@@ -104,7 +104,7 @@
         }
       ],
       "b": 1.3,
-      "stem": "¿Qué revela la frase de Lupita, «Es que los domingos sí se puede» (línea 30), sobre la forma en que decide el grupo?",
+      "stem": "¿Qué revela la frase de Lupita, “Es que los domingos sí se puede” (línea 30), sobre la forma en que decide el grupo?",
       "options": [
         "Que los domingos son el único día en que la mayoría puede reunirse.",
         "Que Lupita tiene autoridad sobre los demás integrantes.",
@@ -118,7 +118,7 @@
         "El narrador propuso sábado; el domingo ganó por aclamación.",
         "Correcto: nadie sabe qué significa la frase y aun así gana."
       ],
-      "solution": "El narrador aclara que «nadie supo explicar qué se podía», y aun así el argumento ganó.",
+      "solution": "El narrador aclara que “nadie supo explicar qué se podía”, y aun así el argumento ganó.",
       "hint": "Observa si la frase ofrece una razón verificable."
     },
     {
@@ -132,10 +132,10 @@
       "b": 1.4,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 30–31: «Nadie supo explicar qué se podía, pero el argumento ganó por aclamación.»",
-        "Líneas 26–27: «Veintidós votaron por el sábado, quince por el domingo y diez compartieron la fotografía de un gato.»",
-        "Línea 26: «Propuse un sábado.»",
-        "Líneas 25–26: «Nada, sin embargo, me preparó para la Gran Controversia de la Fecha de la Reunión.»"
+        "Líneas 30–31: “Nadie supo explicar qué se podía, pero el argumento ganó por aclamación.”",
+        "Líneas 26–27: “Veintidós votaron por el sábado, quince por el domingo y diez compartieron la fotografía de un gato.”",
+        "Línea 26: “Propuse un sábado.”",
+        "Líneas 25–26: “Nada, sin embargo, me preparó para la Gran Controversia de la Fecha de la Reunión.”"
       ],
       "answer": 0,
       "explanations": [
@@ -171,7 +171,7 @@
         "El cierre introduce un matiz emotivo claro.",
         "El texto comienza con humor, no con tristeza."
       ],
-      "solution": "El balance de pérdidas es cómico, pero la imagen de la abuela y el «ok» de madrugada transmite ternura.",
+      "solution": "El balance de pérdidas es cómico, pero la imagen de la abuela y el “ok” de madrugada transmite ternura.",
       "hint": "Compara el inicio del texto con las dos últimas oraciones."
     }
   ]

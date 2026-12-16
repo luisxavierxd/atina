@@ -40,7 +40,7 @@
         "Reúne todos los casos en una categoría adecuada.",
         "Reduce y cambia el sentido."
       ],
-      "solution": "«Materiales de lectura de todo tipo» engloba todos los elementos.",
+      "solution": "“Materiales de lectura de todo tipo” engloba todos los elementos.",
       "hint": "Busca el término más abarcador pero preciso.",
       "operation": "generalización"
     },
@@ -63,8 +63,8 @@
       "answer": 0,
       "explanations": [
         "Subordina la segunda idea con un relativo y evita repeticiones.",
-        "Comas en cadena y repetición de «círculos» y «alumnos».",
-        "«Por lo tanto» no corresponde y omite información.",
+        "Comas en cadena y repetición de “círculos” y “alumnos”.",
+        "“Por lo tanto” no corresponde y omite información.",
         "Sintaxis incorrecta."
       ],
       "solution": "La oración relativa integra las dos ideas con claridad.",
@@ -121,7 +121,7 @@
         "Indica que la recomendación se deriva de los beneficios descritos.",
         "Deja la oración incompleta."
       ],
-      "solution": "«En consecuencia» expresa que la recomendación se deriva de los beneficios mencionados.",
+      "solution": "“En consecuencia” expresa que la recomendación se deriva de los beneficios mencionados.",
       "hint": "Determina la relación lógica entre (8) y lo anterior.",
       "operation": "adición"
     }

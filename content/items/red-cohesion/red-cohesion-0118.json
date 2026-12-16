@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción que completa el enunciado: «Su actitud ___ evitó que el conflicto creciera».",
+  "stem": "Elige la opción que completa el enunciado: “Su actitud ___ evitó que el conflicto creciera”.",
   "options": [
     "conciliadora",
     "consiliadora",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Correcta. «Conciliadora» concuerda en género con «actitud».",
-    "Está mal escrita: el verbo es «conciliar», no «consiliar».",
-    "«Conciliante» no es el adjetivo habitual en la norma culta.",
-    "Es masculino y no concuerda con «actitud»."
+    "Correcta. “Conciliadora” concuerda en género con “actitud”.",
+    "Está mal escrita: el verbo es “conciliar”, no “consiliar”.",
+    "“Conciliante” no es el adjetivo habitual en la norma culta.",
+    "Es masculino y no concuerda con “actitud”."
   ],
-  "solution": "El adjetivo derivado de «conciliar» es «conciliador, -a» y debe concordar con el sustantivo.",
-  "hint": "Concuerda en género con «actitud»."
+  "solution": "El adjetivo derivado de “conciliar” es “conciliador, -a” y debe concordar con el sustantivo.",
+  "hint": "Concuerda en género con “actitud”."
 }

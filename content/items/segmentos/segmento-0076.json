@@ -53,7 +53,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "¿Cuál reescritura de (4) concreta «muchas personas»?",
+      "stem": "¿Cuál reescritura de (4) concreta “muchas personas”?",
       "options": [
         "(4): Esta situación afecta a trabajadores de las fábricas cercanas y a estudiantes de secundaria y preparatoria que dependen de ese servicio todos los días.",
         "(4): Esta situación afecta a algunas personas en ciertos horarios.",
@@ -67,7 +67,7 @@
         "Exagera el alcance: no se puede sostener que afecte a todo el país.",
         "Cambia al destinatario como afectado, sin fundamento."
       ],
-      "solution": "La clave sustituye «muchas personas» por grupos concretos.",
+      "solution": "La clave sustituye “muchas personas” por grupos concretos.",
       "hint": "Busca los ejemplos coherentes con la ruta mencionada.",
       "operation": "particularización"
     },
@@ -89,12 +89,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "«Pero» sugiere oposición entre dos problemas que se suman.",
+        "“Pero” sugiere oposición entre dos problemas que se suman.",
         "Establece una causa que el texto no afirma y omite la hora de mayor afluencia.",
         "Pierde datos importantes: el tiempo del problema y el retraso de cuarenta minutos.",
         "Suma ambos problemas, conserva los datos y evita repetir el sujeto."
       ],
-      "solution": "La clave suma los dos problemas con «y, además» y conserva todos los datos.",
+      "solution": "La clave suma los dos problemas con “y, además” y conserva todos los datos.",
       "hint": "Verifica que el nexo sea aditivo y no se pierda información.",
       "operation": "integración"
     },

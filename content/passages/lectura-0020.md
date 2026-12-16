@@ -15,7 +15,7 @@ Doña Eulalia abría la tintorería a las siete en punto, aunque en el barrio
 nadie llevaba prisa por recoger nada. Detrás del mostrador colgaban, en
 filas de ganchos, los abrigos de todo un invierno que no terminaba de irse:
 un gabán verde botella, una chaqueta de pana, un vestido de novia que nadie
-había reclamado en once años. Ella los llamaba «mis huéspedes».
+había reclamado en once años. Ella los llamaba “mis huéspedes”.
 
 Aquella mañana llegó un niño con una bufanda enrollada en el puño. No dijo
 buenos días; la dejó sobre el mostrador como quien deposita una prueba en

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «¿___ es tu cumpleaños?»",
+  "stem": "Elige la opción correcta: “¿___ es tu cumpleaños?”",
   "options": [
     "Cuando",
     "Cuándo",
@@ -24,10 +24,10 @@
   ],
   "answer": 1,
   "explanations": [
-    "Sin tilde, «cuando» es conjunción o adverbio relativo, no interrogativo.",
-    "Correcta. En preguntas, «cuándo» es interrogativo y lleva tilde.",
-    "«Cúando» acentúa gráficamente la sílaba equivocada.",
-    "«Cuanto» es otra palabra y no pregunta por el tiempo."
+    "Sin tilde, “cuando” es conjunción o adverbio relativo, no interrogativo.",
+    "Correcta. En preguntas, “cuándo” es interrogativo y lleva tilde.",
+    "“Cúando” acentúa gráficamente la sílaba equivocada.",
+    "“Cuanto” es otra palabra y no pregunta por el tiempo."
   ],
   "solution": "Los interrogativos y exclamativos son tónicos y llevan tilde: qué, cómo, cuándo, dónde.",
   "hint": "La oración es una pregunta sobre el tiempo."

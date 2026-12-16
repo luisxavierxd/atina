@@ -63,11 +63,11 @@
       "answer": 1,
       "explanations": [
         "Reduce los casos a uno solo.",
-        "Resume dormir, convivir y practicar deporte en «descanso y vida personal».",
+        "Resume dormir, convivir y practicar deporte en “descanso y vida personal”.",
         "Alarga la enumeración en lugar de generalizarla.",
         "Generaliza en exceso y se vuelve inexacta."
       ],
-      "solution": "Un término como «descanso y vida personal» abarca los tres casos sin exagerar.",
+      "solution": "Un término como “descanso y vida personal” abarca los tres casos sin exagerar.",
       "hint": "Busca una expresión que cubra los ejemplos sin pasarse.",
       "operation": "generalización"
     },
@@ -94,7 +94,7 @@
         "Sigue siendo general: no precisa en qué consiste.",
         "Cambia el sentido y atribuye una causa que el texto no plantea."
       ],
-      "solution": "Particularizar es sustituir «dar retroalimentación» por acciones específicas.",
+      "solution": "Particularizar es sustituir “dar retroalimentación” por acciones específicas.",
       "hint": "Distingue entre lo general y lo concreto.",
       "operation": "particularización"
     },

@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-bt6z",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q4: nota: La opción B también podría tener cierto apoyo, pero D es la que muestra directamente que actuó sin esperar pago. La pregunta 4 depende de la 3 (referencia «pregunta anterior»), lo cual es aceptable en este formato."
+    "notes": "llm: q4: nota: La opción B también podría tener cierto apoyo, pero D es la que muestra directamente que actuó sin esperar pago. La pregunta 4 depende de la 3 (referencia “pregunta anterior”), lo cual es aceptable en este formato."
   },
   "passageId": "lectura-0017",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": -1.4,
-      "stem": "En la línea 8, la palabra «despejaba» significa más cercanamente",
+      "stem": "En la línea 8, la palabra “despejaba” significa más cercanamente",
       "options": [
         "vaciaba",
         "apartaba",
@@ -36,12 +36,12 @@
       ],
       "answer": 2,
       "explanations": [
-        "Incorrecta: «vaciaba» corresponde a despejar un lugar físico, no a atender las preguntas de los vecinos.",
-        "Incorrecta: aunque «despejar» puede significar retirar un obstáculo, aquí se refiere a explicar información.",
-        "Correcta: en el contexto de ayudar a comprender los avisos oficiales, «despejar cualquier duda» equivale a aclararla.",
+        "Incorrecta: “vaciaba” corresponde a despejar un lugar físico, no a atender las preguntas de los vecinos.",
+        "Incorrecta: aunque “despejar” puede significar retirar un obstáculo, aquí se refiere a explicar información.",
+        "Correcta: en el contexto de ayudar a comprender los avisos oficiales, “despejar cualquier duda” equivale a aclararla.",
         "Incorrecta: don Baltazar respondía con paciencia a la gente en lugar de eludir sus dudas."
       ],
-      "solution": "El primer párrafo explica que los vecinos confiaban en don Baltazar porque no solo recitaba los avisos, sino que «despejaba con paciencia cualquier duda», es decir, aclaraba las fechas, pagos o caminos.",
+      "solution": "El primer párrafo explica que los vecinos confiaban en don Baltazar porque no solo recitaba los avisos, sino que “despejaba con paciencia cualquier duda”, es decir, aclaraba las fechas, pagos o caminos.",
       "hint": "Relee el final del primer párrafo y fíjate en qué hacía don Baltazar con las dudas de los vecinos."
     },
     {
@@ -53,7 +53,7 @@
         }
       ],
       "b": -1.1,
-      "stem": "En la línea 24, el narrador describe el aviso impreso como «una puerta cerrada sin llave» principalmente para resaltar que",
+      "stem": "En la línea 24, el narrador describe el aviso impreso como “una puerta cerrada sin llave” principalmente para resaltar que",
       "options": [
         "las autoridades habían prohibido a los vecinos acercarse a los portales de la plaza.",
         "la información del pliego resultaba inaccesible para quienes no sabían leer.",
@@ -65,9 +65,9 @@
         "Incorrecta: los vecinos estaban reunidos libremente frente al muro; no existía ninguna prohibición para acercarse.",
         "Correcta: la metáfora expresa que, sin saber leer, la mayoría de los habitantes no tenía modo de acceder al mensaje escrito.",
         "Incorrecta: el grupo miraba el pliego con desconcierto por no comprenderlo, no por rechazo caprichoso a la novedad.",
-        "Incorrecta: el narrador señala explícitamente que el papel «lucía limpio y elegante», sin mencionar fallas de impresión."
+        "Incorrecta: el narrador señala explícitamente que el papel “lucía limpio y elegante”, sin mencionar fallas de impresión."
       ],
-      "solution": "Justo antes de esa frase, el relato muestra a mujeres mayores y jornaleros mirando en silencio las letras diminutas con el ceño fruncido; así, «una puerta cerrada sin llave» simboliza que el contenido les resultaba inaccesible por no saber leer.",
+      "solution": "Justo antes de esa frase, el relato muestra a mujeres mayores y jornaleros mirando en silencio las letras diminutas con el ceño fruncido; así, “una puerta cerrada sin llave” simboliza que el contenido les resultaba inaccesible por no saber leer.",
       "hint": "Observa cómo reaccionan los vecinos reunidos frente al muro en las oraciones previas a esa expresión."
     },
     {
@@ -107,10 +107,10 @@
       "b": -1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 1–2: «Durante treinta años, don Baltazar fue el pregonero de Santa Clara del Arroyo.»",
-        "Línea 17: «Don Baltazar recibió la noticia sin levantar la voz ni mostrar rencor.»",
-        "Líneas 28–29: «Poco a poco, los hombros tensos se relajaron y un murmullo de alivio recorrió la plaza.»",
-        "Líneas 25–26: «Sin pedir permiso ni esperar pago, don Baltazar se acercó al muro y comenzó a leer el pliego en voz alta.»"
+        "Líneas 1–2: “Durante treinta años, don Baltazar fue el pregonero de Santa Clara del Arroyo.”",
+        "Línea 17: “Don Baltazar recibió la noticia sin levantar la voz ni mostrar rencor.”",
+        "Líneas 28–29: “Poco a poco, los hombros tensos se relajaron y un murmullo de alivio recorrió la plaza.”",
+        "Líneas 25–26: “Sin pedir permiso ni esperar pago, don Baltazar se acercó al muro y comenzó a leer el pliego en voz alta.”"
       ],
       "answer": 3,
       "explanations": [
@@ -119,7 +119,7 @@
         "Incorrecta: describe el alivio de los vecinos al escucharlo, pero no explica la motivación personal de don Baltazar.",
         "Correcta: demuestra directamente que don Baltazar auxilió a la comunidad por iniciativa propia y sin buscar retribución económica."
       ],
-      "solution": "La cita «Sin pedir permiso ni esperar pago, don Baltazar se acercó al muro y comenzó a leer el pliego en voz alta.» respalda de forma directa que actuó por compromiso con sus vecinos y no por dinero.",
+      "solution": "La cita “Sin pedir permiso ni esperar pago, don Baltazar se acercó al muro y comenzó a leer el pliego en voz alta.” respalda de forma directa que actuó por compromiso con sus vecinos y no por dinero.",
       "hint": "Busca la oración del cuarto párrafo que señala qué esperaba o no esperaba don Baltazar al acercarse al muro.",
       "evidenceFor": "q3"
     },

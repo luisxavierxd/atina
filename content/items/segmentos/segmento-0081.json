@@ -35,7 +35,7 @@
       ],
       "answer": 3,
       "explanations": [
-        "«Algunas cosas» es demasiado vago.",
+        "“Algunas cosas” es demasiado vago.",
         "Solo reduce la lista; no usa un término general.",
         "Alarga la lista en vez de generalizar.",
         "Agrupa los animales en una categoría sin perder la idea de que estaban disecados."
@@ -95,7 +95,7 @@
         "Añade información sobre la guía pero no concreta las preguntas."
       ],
       "solution": "Particularizar es indicar sobre qué eran las preguntas, con temas coherentes con la visita.",
-      "hint": "Busca el detalle que concrete «muchas preguntas».",
+      "hint": "Busca el detalle que concrete “muchas preguntas”.",
       "operation": "particularización"
     },
     {

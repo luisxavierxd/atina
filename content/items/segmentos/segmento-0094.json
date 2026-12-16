@@ -62,7 +62,7 @@
       ],
       "answer": 2,
       "explanations": [
-        "«Aunque» expresa una oposición que no existe.",
+        "“Aunque” expresa una oposición que no existe.",
         "Repite el sujeto y une dos oraciones solo con una coma.",
         "Reúne el día, el horario y la duración en una sola oración sin repetir.",
         "Elimina el horario, información útil para el lector."
@@ -90,11 +90,11 @@
       "answer": 3,
       "explanations": [
         "Es ambigua y poco natural.",
-        "Mantiene solo un elemento y añade «otras cosas», que es impreciso.",
+        "Mantiene solo un elemento y añade “otras cosas”, que es impreciso.",
         "Alarga la lista en vez de generalizar.",
-        "«Obras literarias» abarca novelas, cuentos, poemarios y ensayos."
+        "“Obras literarias” abarca novelas, cuentos, poemarios y ensayos."
       ],
-      "solution": "Un término que englobe la enumeración, como «obras literarias», es la generalización adecuada.",
+      "solution": "Un término que englobe la enumeración, como “obras literarias”, es la generalización adecuada.",
       "hint": "Busca el concepto que incluya todos los géneros mencionados.",
       "operation": "generalización"
     },

@@ -26,7 +26,7 @@
         }
       ],
       "b": 0.8,
-      "stem": "¿Qué enunciado debe eliminarse porque se aparta del asunto laboral y deja sin antecedente claro a «ella» en (3)?",
+      "stem": "¿Qué enunciado debe eliminarse porque se aparta del asunto laboral y deja sin antecedente claro a “ella” en (3)?",
       "options": [
         "Eliminar el enunciado (2)",
         "Eliminar el enunciado (4)",
@@ -35,13 +35,13 @@
       ],
       "answer": 0,
       "explanations": [
-        "Trata de las razones para cocinar en casa y separa «ella» (la actividad de reparto) de su antecedente.",
+        "Trata de las razones para cocinar en casa y separa “ella” (la actividad de reparto) de su antecedente.",
         "Matiza la libertad de horarios; es necesario para el argumento.",
         "Ilustra las consecuencias de la falta de seguridad social.",
         "Introduce la propuesta de los especialistas."
       ],
-      "solution": "El enunciado (2) es tangencial y rompe la referencia de «ella» a la actividad de reparto mencionada en (1).",
-      "hint": "Revisa el antecedente de «ella» y busca qué enunciado lo interrumpe.",
+      "solution": "El enunciado (2) es tangencial y rompe la referencia de “ella” a la actividad de reparto mencionada en (1).",
+      "hint": "Revisa el antecedente de “ella” y busca qué enunciado lo interrumpe.",
       "operation": "elisión"
     },
     {
@@ -63,11 +63,11 @@
       "answer": 3,
       "explanations": [
         "Omite la reparación del vehículo y mezcla la causa con la consecuencia.",
-        "«Aunque» plantea una oposición inexistente.",
+        "“Aunque” plantea una oposición inexistente.",
         "Pierde el salario fijo y la reparación del vehículo y desordena la causa.",
         "Conserva la causa de la falta de prestaciones y presenta el accidente como una consecuencia concreta."
       ],
-      "solution": "La clave encadena causa y consecuencia con «de modo que» sin perder información.",
+      "solution": "La clave encadena causa y consecuencia con “de modo que” sin perder información.",
       "hint": "Verifica el orden causa-consecuencia y que no se pierda ningún dato.",
       "operation": "integración"
     },
@@ -80,7 +80,7 @@
         }
       ],
       "b": 1.1,
-      "stem": "¿Qué enunciado conviene agregar después de (4) para ejemplificar la «libertad relativa»?",
+      "stem": "¿Qué enunciado conviene agregar después de (4) para ejemplificar la “libertad relativa”?",
       "options": [
         "Algunos repartidores usan bicicleta y otros motocicleta.",
         "Los clientes pueden calificar el servicio con estrellas.",
@@ -107,7 +107,7 @@
         }
       ],
       "b": 1.2,
-      "stem": "¿Cuál reescritura de (7) concreta la expresión «prestaciones básicas»?",
+      "stem": "¿Cuál reescritura de (7) concreta la expresión “prestaciones básicas”?",
       "options": [
         "(7): Por ello, diversos especialistas proponen que se reconozca su derecho a todas las prestaciones de la ley laboral sin excepción.",
         "(7): Por ello, diversos especialistas proponen que se reconozca su derecho a prestaciones como seguro médico, seguro contra accidentes y días de descanso pagados.",
@@ -116,7 +116,7 @@
       ],
       "answer": 1,
       "explanations": [
-        "Amplía el alcance a todas las prestaciones, contradiciendo «básicas».",
+        "Amplía el alcance a todas las prestaciones, contradiciendo “básicas”.",
         "Enumera prestaciones concretas coherentes con (5) y (6).",
         "Sigue siendo vaga y no precisa cuáles son.",
         "Cambia el sentido: no es una prestación laboral ni responde a los problemas descritos."

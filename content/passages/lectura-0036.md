@@ -45,8 +45,8 @@ dinero de todos, debería servir primero.
 No propongo regalar el patrimonio sin más. Propongo que la entrada sea
 libre para quienes viven en el municipio, y que el boleto se conserve
 para el visitante foráneo, que puede pagarlo y, en general, lo paga sin
-queja. Con ello, el museo dejaría de ser un lugar al que se va «cuando
-hay descuento» y volvería a ser lo que prometen sus carteles: un espacio
+queja. Con ello, el museo dejaría de ser un lugar al que se va “cuando
+hay descuento” y volvería a ser lo que prometen sus carteles: un espacio
 de la comunidad.
 
 Una fila que da la vuelta a la manzana demuestra que hay hambre de

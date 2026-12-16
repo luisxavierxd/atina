@@ -14,7 +14,7 @@
     "model": "gemini-4-neon-high",
     "batch": "2026-12-12-nchl",
     "reviewer": "claude-sonnet-5-5-medium",
-    "notes": "llm: q2: nota: La opción A es incorrecta porque el texto dice que las cosechas se mantuvieron estables. La opción B no está respaldada, porque solo se habla de un aumento porcentual de los pases de carga. La opción C contradice las fechas, ya que el ferrocarril llegó en 1858. El enunciado dice «datos fiscales», au | llm: q3: nota: La clave A es una inferencia razonable, porque las casas mercantiles ya habían tejido redes de crédito y posadas de relevo. La opción C es imposible, ya que el ferroca"
+    "notes": "llm: q2: nota: La opción A es incorrecta porque el texto dice que las cosechas se mantuvieron estables. La opción B no está respaldada, porque solo se habla de un aumento porcentual de los pases de carga. La opción C contradice las fechas, ya que el ferrocarril llegó en 1858. El enunciado dice “datos fiscales”, au | llm: q3: nota: La clave A es una inferencia razonable, porque las casas mercantiles ya habían tejido redes de crédito y posadas de relevo. La opción C es imposible, ya que el ferroca"
   },
   "passageId": "lectura-0001",
   "questions": [
@@ -27,7 +27,7 @@
         }
       ],
       "b": 0.7,
-      "stem": "En la línea 12, la palabra «acusan» significa más precisamente",
+      "stem": "En la línea 12, la palabra “acusan” significa más precisamente",
       "options": [
         "culpan.",
         "evidencian.",
@@ -36,13 +36,13 @@
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta: aunque «acusar» suele usarse para imputar culpa a alguien, aquí el sujeto son los registros fiscales y su complemento es una caída comercial, no un responsable.",
-        "Correcta: en registros formales, «acusar» seguido de un fenómeno o tendencia significa mostrar, revelar o evidenciar; los libros fiscales ponen de manifiesto el descenso previo.",
+        "Incorrecta: aunque “acusar” suele usarse para imputar culpa a alguien, aquí el sujeto son los registros fiscales y su complemento es una caída comercial, no un responsable.",
+        "Correcta: en registros formales, “acusar” seguido de un fenómeno o tendencia significa mostrar, revelar o evidenciar; los libros fiscales ponen de manifiesto el descenso previo.",
         "Incorrecta: el texto no sugiere que los libros de alcabala inflaran o distorsionaran las cifras; al contrario, los presenta como una fuente confiable para corregir la crónica oficial.",
         "Incorrecta: los registros documentan la caída del tráfico comercial, pero no son la causa que la produce."
       ],
-      "solution": "En el segundo párrafo se indica que los libros de alcabala y las guías de carga muestran una baja en los embarques entre 1838 y 1843; por ello, «acusan» equivale a «evidencian».",
-      "hint": "Observa quién realiza la acción de «acusar» y qué objeto le sigue inmediatamente en esa oración del segundo párrafo."
+      "solution": "En el segundo párrafo se indica que los libros de alcabala y las guías de carga muestran una baja en los embarques entre 1838 y 1843; por ello, “acusan” equivale a “evidencian”.",
+      "hint": "Observa quién realiza la acción de “acusar” y qué objeto le sigue inmediatamente en esa oración del segundo párrafo."
     },
     {
       "qid": "q2",
@@ -107,10 +107,10 @@
       "b": 1,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 23–24: «Aunque dragar el canal exigía gastos constantes, el cabildo rehusó destinar el arancel portuario a esas obras.»",
-        "Líneas 29–31: «El desbordamiento arrasó dos bodegas y dañó el embarcadero principal, pero la infraestructura habría podido repararse en dos temporadas»",
-        "Líneas 32–33: «las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo»",
-        "Líneas 34–35: «Cuando el ferrocarril costero llegó catorce años después, no arruinó un puerto próspero»"
+        "Líneas 23–24: “Aunque dragar el canal exigía gastos constantes, el cabildo rehusó destinar el arancel portuario a esas obras.”",
+        "Líneas 29–31: “El desbordamiento arrasó dos bodegas y dañó el embarcadero principal, pero la infraestructura habría podido repararse en dos temporadas”",
+        "Líneas 32–33: “las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo”",
+        "Líneas 34–35: “Cuando el ferrocarril costero llegó catorce años después, no arruinó un puerto próspero”"
       ],
       "answer": 2,
       "explanations": [
@@ -119,7 +119,7 @@
         "Correcta: el fragmento vincula directamente la negativa a cofinanciar la reparación del muelle con la existencia previa de redes de crédito y posadas de relevo, evidencia clara de una inversión terrestre ya consolidada.",
         "Incorrecta: este fragmento descarta al ferrocarril como causante inicial de la ruina, pero no detalla los motivos ni el grado de arraigo del traslado comercial anterior a 1844."
       ],
-      "solution": "La cita «las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo» demuestra que los comerciantes ya habían consolidado una estructura de apoyo en el corredor terrestre, lo cual eliminó el incentivo para invertir en el muelle.",
+      "solution": "La cita “las casas mercantiles declinaron cofinanciar la obra porque ya habían tejido redes de crédito y posadas de relevo” demuestra que los comerciantes ya habían consolidado una estructura de apoyo en el corredor terrestre, lo cual eliminó el incentivo para invertir en el muelle.",
       "hint": "Busca en el cuarto párrafo la oración que explica directamente por qué las casas mercantiles rechazaron apoyar la reconstrucción del embarcadero.",
       "evidenceFor": "q3"
     },

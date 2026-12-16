@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Identifica la forma verbal que concuerda correctamente según la norma culta: «Durante la feria del libro ___ numerosas conferencias sobre literatura latinoamericana».",
+  "stem": "Identifica la forma verbal que concuerda correctamente según la norma culta: “Durante la feria del libro ___ numerosas conferencias sobre literatura latinoamericana”.",
   "options": [
     "hubieron",
     "hubo",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Hubieron» está en plural; el verbo «haber» con valor existencial es impersonal y no concuerda con «numerosas conferencias».",
-    "«Hubo» está en tercera persona del singular, forma obligatoria del verbo impersonal «haber» cuando indica existencia o realización de eventos.",
-    "«Habían» pluraliza indebidamente el verbo impersonal «haber» (la forma normativa en copretérito sería «había»).",
-    "«Habrían» también incurre en pluralización impropia del «haber» impersonal (en pospretérito correspondería «habría»)."
+    "“Hubieron” está en plural; el verbo “haber” con valor existencial es impersonal y no concuerda con “numerosas conferencias”.",
+    "“Hubo” está en tercera persona del singular, forma obligatoria del verbo impersonal “haber” cuando indica existencia o realización de eventos.",
+    "“Habían” pluraliza indebidamente el verbo impersonal “haber” (la forma normativa en copretérito sería “había”).",
+    "“Habrían” también incurre en pluralización impropia del “haber” impersonal (en pospretérito correspondería “habría”)."
   ],
-  "solution": "Cuando «haber» se usa como verbo impersonal para denotar existencia o presencia, carece de sujeto y debe conjugarse siempre en tercera persona del singular («hubo», «había», «habrá»), aunque el complemento directo esté en plural.",
-  "hint": "Cuando el verbo «haber» indica existencia, no tiene sujeto gramatical, por lo que debe conjugarse siempre en un solo número."
+  "solution": "Cuando “haber” se usa como verbo impersonal para denotar existencia o presencia, carece de sujeto y debe conjugarse siempre en tercera persona del singular (“hubo”, “había”, “habrá”), aunque el complemento directo esté en plural.",
+  "hint": "Cuando el verbo “haber” indica existencia, no tiene sujeto gramatical, por lo que debe conjugarse siempre en un solo número."
 }

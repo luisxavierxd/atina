@@ -18,7 +18,7 @@ caminar. Mi mamá le dijo que me dejara en paz. Yo metí una bolita de
 papel en cada punta y salí rumbo a la escuela con el orgullo de un
 capitán de barco.
 
-En el camino, los zapatos hicieron «cloc, cloc, cloc» sobre la
+En el camino, los zapatos hicieron “cloc, cloc, cloc” sobre la
 banqueta. Era un ruido tan contundente que un señor que barría la
 calle se detuvo a mirarme, creyendo, supongo, que venía un caballo.
 Lo saludé con la cabeza y seguí. En el salón, el maestro Beltrán me
@@ -39,15 +39,15 @@ Se hizo un silencio enorme.
 que la pelota seguía sin moverse. Hubo una discusión de quince
 minutos en la que participaron todos los grados y hasta la señora de
 la cooperativa. Al final se decidió, por votación, que el zapato era
-un «gol simbólico» y que yo debía ir a recogerlo, cojeando como un
+un “gol simbólico” y que yo debía ir a recogerlo, cojeando como un
 pirata.
 
 Esa tarde mi mamá miró mis zapatos llenos de tierra y me preguntó
 qué les había pasado. Le conté todo. Se rió tanto que se le cayó la
 cuchara, y luego fue por unas agujetas más largas, que anudó dos
-veces. «Para que duren», dijo.
+veces. “Para que duren”, dijo.
 
 Al día siguiente, nadie en la escuela me llamó por mi nombre. Me
-decían «Cohete». Y la verdad es que, aunque finjo que me molesta, a
+decían “Cohete”. Y la verdad es que, aunque finjo que me molesta, a
 mí me gusta bastante.
 

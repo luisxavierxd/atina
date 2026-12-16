@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Nos dimos cuenta ___ el error era grave».",
+  "stem": "Elige la opción correcta: “Nos dimos cuenta ___ el error era grave”.",
   "options": [
     "que",
     "en que",
@@ -26,9 +26,9 @@
   "explanations": [
     "Queísmo.",
     "Preposición incorrecta.",
-    "«Darse cuenta de» exige preposición.",
+    "“Darse cuenta de” exige preposición.",
     "Preposición incorrecta."
   ],
-  "solution": "«Darse cuenta» rige «de»; omitirla es queísmo.",
-  "hint": "Verbo que exige preposición «de»."
+  "solution": "“Darse cuenta” rige “de”; omitirla es queísmo.",
+  "hint": "Verbo que exige preposición “de”."
 }

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «Yo no ___ la respuesta a esa pregunta».",
+  "stem": "Elige la opción correcta: “Yo no ___ la respuesta a esa pregunta”.",
   "options": [
     "se",
     "sé",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Se» sin tilde es pronombre; aquí hace falta el verbo.",
-    "Correcta. «Sé» es primera persona de «saber» y lleva tilde diacrítica.",
+    "“Se” sin tilde es pronombre; aquí hace falta el verbo.",
+    "Correcta. “Sé” es primera persona de “saber” y lleva tilde diacrítica.",
     "El acento grave no se usa en español.",
-    "«Sey» no es una forma válida."
+    "“Sey” no es una forma válida."
   ],
-  "solution": "«Sé» (del verbo saber o ser) se distingue con tilde del pronombre «se».",
-  "hint": "Se trata de una forma conjugada de «saber»."
+  "solution": "“Sé” (del verbo saber o ser) se distingue con tilde del pronombre “se”.",
+  "hint": "Se trata de una forma conjugada de “saber”."
 }

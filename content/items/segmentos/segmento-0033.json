@@ -36,11 +36,11 @@
       "answer": 0,
       "explanations": [
         "Respeta la gradación del daño: pérdida de color, debilitamiento y posible muerte.",
-        "«Por lo tanto» convierte un dato en consecuencia lógica y omite la posible muerte.",
+        "“Por lo tanto” convierte un dato en consecuencia lógica y omite la posible muerte.",
         "Invierte la relación causal entre expulsar las algas y el blanqueamiento.",
         "Comas entre cláusulas independientes y pérdida del dato de enfermedades."
       ],
-      "solution": "La clave coordina los hechos con punto y coma y «aunque», que conserva la matización.",
+      "solution": "La clave coordina los hechos con punto y coma y “aunque”, que conserva la matización.",
       "hint": "Mira qué relación hay entre blanqueamiento y muerte.",
       "operation": "integración"
     },
@@ -62,8 +62,8 @@
       ],
       "answer": 1,
       "explanations": [
-        "Reduce el grupo a uno solo y contradice «riqueza».",
-        "«Organismos marinos» abarca peces, crustáceos y moluscos.",
+        "Reduce el grupo a uno solo y contradice “riqueza”.",
+        "“Organismos marinos” abarca peces, crustáceos y moluscos.",
         "Sobregeneraliza y pierde alimento y reproducción.",
         "Amplía la lista en lugar de generalizarla."
       ],
@@ -95,7 +95,7 @@
         "Sigue siendo vaga."
       ],
       "solution": "Particulariza con causas humanas coherentes y no redundantes.",
-      "hint": "Revisa cuál ejemplo es realmente «humano» y distinto de (4).",
+      "hint": "Revisa cuál ejemplo es realmente “humano” y distinto de (4).",
       "operation": "particularización"
     },
     {

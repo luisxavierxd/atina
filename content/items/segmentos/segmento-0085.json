@@ -26,7 +26,7 @@
         }
       ],
       "b": 0.8,
-      "stem": "¿Qué enunciado debe eliminarse porque rompe la referencia de «Esa diferencia» y no pertenece al informe?",
+      "stem": "¿Qué enunciado debe eliminarse porque rompe la referencia de “Esa diferencia” y no pertenece al informe?",
       "options": [
         "Eliminar el enunciado (4)",
         "Eliminar el enunciado (7)",
@@ -40,7 +40,7 @@
         "Indica el método de medición.",
         "Expresa una preferencia personal ajena al informe e interrumpe la relación entre (5) y (7)."
       ],
-      "solution": "El enunciado (6) es irrelevante para el informe y separa «Esa diferencia» de su antecedente en (5).",
+      "solution": "El enunciado (6) es irrelevante para el informe y separa “Esa diferencia” de su antecedente en (5).",
       "hint": "Busca el enunciado que interpone una idea ajena entre una comparación y su explicación.",
       "operation": "elisión"
     },
@@ -90,7 +90,7 @@
       "answer": 0,
       "explanations": [
         "Coordina los dos extremos, evita repetir el verbo y conserva las causas de cada uno.",
-        "«Por lo tanto» presenta como consecuencia lo que es un contraste, y omite la explicación del tránsito.",
+        "“Por lo tanto” presenta como consecuencia lo que es un contraste, y omite la explicación del tránsito.",
         "No aclara cuál valor corresponde a cada hora y pierde las explicaciones.",
         "Omite la hora de los valores bajos y la causa de los altos."
       ],

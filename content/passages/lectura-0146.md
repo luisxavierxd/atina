@@ -24,8 +24,8 @@ una réplica hábil.
 El asunto se complica si alguien guardó las tablas viejas y con
 ellas armó otra nave. Ahora hay dos candidatas: una que conserva la
 forma y el servicio a lo largo del tiempo, y otra que conserva la
-materia. Ambas tienen razones, pero no pueden ser a la vez «la
-misma» nave original, porque la identidad, a diferencia de la
+materia. Ambas tienen razones, pero no pueden ser a la vez “la
+misma” nave original, porque la identidad, a diferencia de la
 semejanza, no admite duplicados.
 
 Aunque parezca un acertijo ocioso, tiene consecuencias prácticas.

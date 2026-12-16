@@ -62,12 +62,12 @@
       ],
       "answer": 1,
       "explanations": [
-        "«Mientras que» expresa contraste y omite el dato de los diez días.",
-        "Une ambas ideas con el relativo «cuyo» y conserva todos los datos.",
+        "“Mientras que” expresa contraste y omite el dato de los diez días.",
+        "Une ambas ideas con el relativo “cuyo” y conserva todos los datos.",
         "Invierte la causalidad: el retraso no es consecuencia de la página.",
-        "Mezcla las ideas y vuelve absurdo el sentido: el paquete no se recibe «en la página»."
+        "Mezcla las ideas y vuelve absurdo el sentido: el paquete no se recibe “en la página”."
       ],
-      "solution": "La clave subordina el estado del envío al paquete con «cuyo», sin cambiar relaciones ni perder datos.",
+      "solution": "La clave subordina el estado del envío al paquete con “cuyo”, sin cambiar relaciones ni perder datos.",
       "hint": "Revisa que el nexo exprese la relación real entre las dos ideas.",
       "operation": "integración"
     },
@@ -116,12 +116,12 @@
       ],
       "answer": 3,
       "explanations": [
-        "Cambia «dos veces» por «varias», más impreciso.",
+        "Cambia “dos veces” por “varias”, más impreciso.",
         "La fecha es anterior al pedido del 3 de marzo; es incoherente.",
         "Sigue sin precisar las fechas.",
         "Concreta las fechas, que son posteriores al pedido y anteriores al día de la queja."
       ],
-      "solution": "Particularizar es sustituir «dos veces» por las fechas concretas, coherentes con la cronología.",
+      "solution": "Particularizar es sustituir “dos veces” por las fechas concretas, coherentes con la cronología.",
       "hint": "Verifica que las fechas respeten el orden de los hechos.",
       "operation": "particularización"
     }

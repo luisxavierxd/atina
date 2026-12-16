@@ -27,7 +27,7 @@
         }
       ],
       "b": -0.1,
-      "stem": "En la línea 14, la palabra «volcar» se emplea con el sentido de",
+      "stem": "En la línea 14, la palabra “volcar” se emplea con el sentido de",
       "options": [
         "derramar accidentalmente una carga por falta de equilibrio.",
         "transformar radicalmente el formato técnico de los registros digitales.",
@@ -37,12 +37,12 @@
       "answer": 2,
       "explanations": [
         "Incorrecta: recoge la acepción física y literal del verbo, incompatible con el envío de datos por una red.",
-        "Incorrecta: el contexto no describe una conversión de formato; de hecho, especifica que los datos se envían «sin filtro».",
+        "Incorrecta: el contexto no describe una conversión de formato; de hecho, especifica que los datos se envían “sin filtro”.",
         "Correcta: en la oración se refiere a enviar masivamente datos sin depuración hacia servidores distantes, saturando las redes.",
         "Incorrecta: el fragmento habla de transmisión continua hacia servidores remotos, no de guardado definitivo en discos locales."
       ],
-      "solution": "Al mencionar que «volcar volúmenes masivos de datos sin filtro hacia servidores distantes satura las redes troncales», el autor usa «volcar» en sentido figurado para indicar el envío masivo e indiscriminado de información.",
-      "hint": "Fíjate en las palabras que acompañan a «volcar» en esa oración: «sin filtro» y «hacia servidores distantes»."
+      "solution": "Al mencionar que “volcar volúmenes masivos de datos sin filtro hacia servidores distantes satura las redes troncales”, el autor usa “volcar” en sentido figurado para indicar el envío masivo e indiscriminado de información.",
+      "hint": "Fíjate en las palabras que acompañan a “volcar” en esa oración: “sin filtro” y “hacia servidores distantes”."
     },
     {
       "qid": "q2",
@@ -67,7 +67,7 @@
         "Incorrecta: tergiversa el dato; el 64 % corresponde a la reducción del tráfico enviado a la nube, no a un incremento en la detección de fallas.",
         "Incorrecta: generaliza indebidamente el hallazgo; la reducción de casi un tercio se refiere solo al gasto energético asociado a la transmisión, no al consumo total de la fábrica."
       ],
-      "solution": "El tercer párrafo reporta que, al instalar nodos locales que depuraban las lecturas en tiempo real, «el tráfico enviado a la nube cayó un 64 % y el gasto energético por transmisión bajó casi un tercio, sin pérdida de precisión al detectar fallas mecánicas».",
+      "solution": "El tercer párrafo reporta que, al instalar nodos locales que depuraban las lecturas en tiempo real, “el tráfico enviado a la nube cayó un 64 % y el gasto energético por transmisión bajó casi un tercio, sin pérdida de precisión al detectar fallas mecánicas”.",
       "hint": "Revisa con cuidado qué magnitud corresponde a cada cifra en el tercer párrafo y cuál es el alcance exacto de cada reducción."
     },
     {
@@ -107,15 +107,15 @@
       "b": 0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 30–31: «Descentralizar el cálculo no vuelve obsoleta la nube, sino que exige repartir mejor las tareas.»",
-        "Líneas 35–37: «multiplicar equipos pequeños sin un plan riguroso de mantenimiento abre brechas de ciberseguridad y acelera la acumulación de residuos electrónicos»",
-        "Líneas 31–33: «Los nodos locales poseen memoria limitada y resultan más difíciles de actualizar o blindar contra intrusiones cuando se dispersan por cientos de puntos físicos.»",
-        "Líneas 33–35: «Un gran centro de datos puede resguardarse bajo estrictos controles de seguridad y refrigerarse con sistemas de alta eficiencia»"
+        "Líneas 30–31: “Descentralizar el cálculo no vuelve obsoleta la nube, sino que exige repartir mejor las tareas.”",
+        "Líneas 35–37: “multiplicar equipos pequeños sin un plan riguroso de mantenimiento abre brechas de ciberseguridad y acelera la acumulación de residuos electrónicos”",
+        "Líneas 31–33: “Los nodos locales poseen memoria limitada y resultan más difíciles de actualizar o blindar contra intrusiones cuando se dispersan por cientos de puntos físicos.”",
+        "Líneas 33–35: “Un gran centro de datos puede resguardarse bajo estrictos controles de seguridad y refrigerarse con sistemas de alta eficiencia”"
       ],
       "answer": 1,
       "explanations": [
         "Incorrecta: esta oración plantea la complementariedad entre nube y borde, pero no menciona riesgos de seguridad ni impacto ambiental.",
-        "Correcta: vincula directamente la falta de planificación («sin un plan riguroso de mantenimiento») con los riesgos informáticos («brechas de ciberseguridad») y los desechos tecnológicos («residuos electrónicos»).",
+        "Correcta: vincula directamente la falta de planificación (“sin un plan riguroso de mantenimiento”) con los riesgos informáticos (“brechas de ciberseguridad”) y los desechos tecnológicos (“residuos electrónicos”).",
         "Incorrecta: es parcialmente relevante porque alude a la dificultad de proteger los nodos contra intrusiones, pero omite la condición de falta de mantenimiento y el problema de los residuos electrónicos.",
         "Incorrecta: describe las fortalezas de un centro de datos centralizado, no las consecuencias de adoptar el borde sin planificación."
       ],

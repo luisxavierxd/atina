@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción que completa la pregunta directa: «¿___ no contestaste mi mensaje?»",
+  "stem": "Elige la opción que completa la pregunta directa: “¿___ no contestaste mi mensaje?”",
   "options": [
     "Porque",
     "Por qué",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Porque» es conjunción causal y se usa para responder, no para preguntar.",
-    "Correcta. En preguntas directas se usa el interrogativo «por qué», en dos palabras y con tilde.",
-    "«Porqué» es un sustantivo («el porqué») y exige determinante.",
-    "«Por que» es preposición más relativo, no interrogativo."
+    "“Porque” es conjunción causal y se usa para responder, no para preguntar.",
+    "Correcta. En preguntas directas se usa el interrogativo “por qué”, en dos palabras y con tilde.",
+    "“Porqué” es un sustantivo (“el porqué”) y exige determinante.",
+    "“Por que” es preposición más relativo, no interrogativo."
   ],
-  "solution": "En oraciones interrogativas, directas e indirectas, se escribe «por qué», en dos palabras y con tilde.",
+  "solution": "En oraciones interrogativas, directas e indirectas, se escribe “por qué”, en dos palabras y con tilde.",
   "hint": "Fíjate en que la oración es una pregunta."
 }

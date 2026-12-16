@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Elige la opción que completa correctamente el enunciado conforme a la norma culta de concordancia: «Para resolver la crisis hídrica no ___ medidas aisladas, ya que en los próximos años ___ sequías aún más prolongadas».",
+  "stem": "Elige la opción que completa correctamente el enunciado conforme a la norma culta de concordancia: “Para resolver la crisis hídrica no ___ medidas aisladas, ya que en los próximos años ___ sequías aún más prolongadas”.",
   "options": [
     "basta / pueden haber",
     "basta / puede haber",
@@ -24,11 +24,11 @@
   ],
   "answer": 3,
   "explanations": [
-    "Incorrecta: invierte ambas reglas; deja en singular «basta» pese a tener sujeto plural y pluraliza erróneamente la perífrasis impersonal con «haber».",
-    "Incorrecta: aunque «puede haber» es correcto, «basta» no concuerda con su sujeto pospuesto en plural («medidas aisladas»).",
-    "Incorrecta: aunque «bastan» es correcto, «pueden haber» incurre en el error de concordar el auxiliar con el complemento directo plural («sequías») de un verbo impersonal.",
-    "Correcta: «bastan» concuerda con su sujeto plural pospuesto («medidas aisladas») y «puede haber» mantiene el singular porque el verbo «haber» existencial transfiere su impersonalidad al auxiliar de la perífrasis."
+    "Incorrecta: invierte ambas reglas; deja en singular “basta” pese a tener sujeto plural y pluraliza erróneamente la perífrasis impersonal con “haber”.",
+    "Incorrecta: aunque “puede haber” es correcto, “basta” no concuerda con su sujeto pospuesto en plural (“medidas aisladas”).",
+    "Incorrecta: aunque “bastan” es correcto, “pueden haber” incurre en el error de concordar el auxiliar con el complemento directo plural (“sequías”) de un verbo impersonal.",
+    "Correcta: “bastan” concuerda con su sujeto plural pospuesto (“medidas aisladas”) y “puede haber” mantiene el singular porque el verbo “haber” existencial transfiere su impersonalidad al auxiliar de la perífrasis."
   ],
-  "solution": "El verbo «bastar» concuerda en número con su sujeto, aunque este aparezca pospuesto («no bastan medidas aisladas»). En cambio, cuando el verbo impersonal «haber» forma parte de una perífrasis («poder haber»), el auxiliar debe mantenerse invariable en tercera persona del singular («puede haber sequías»), pues el sustantivo plural funciona como complemento directo y no como sujeto.",
+  "solution": "El verbo “bastar” concuerda en número con su sujeto, aunque este aparezca pospuesto (“no bastan medidas aisladas”). En cambio, cuando el verbo impersonal “haber” forma parte de una perífrasis (“poder haber”), el auxiliar debe mantenerse invariable en tercera persona del singular (“puede haber sequías”), pues el sustantivo plural funciona como complemento directo y no como sujeto.",
   "hint": "Distingue en cuál de las dos cláusulas el sustantivo plural cumple la función de sujeto y en cuál funciona como complemento directo de una construcción impersonal."
 }

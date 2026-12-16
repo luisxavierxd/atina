@@ -58,6 +58,7 @@ for (const it of c.items) {
     const tag = 'qid' in q ? `${q.qid}: ` : '';
     if (new Set(q.options.map((o) => o.trim().toLowerCase())).size !== 4) probs.push(`${tag}opciones repetidas`);
     if (/línea \?|Líneas \?/.test([q.stem, ...q.options].join(' '))) probs.push(`${tag}referencia de línea sin resolver`);
+    if (/[«»]/.test([q.stem, ...q.options, ...(q.explanations ?? []), q.solution ?? ''].join(' '))) probs.push(`${tag}comillas angulares (usa “ ” y ‘ ’)`);
   }
   if (it.type === 'passage-set') {
     const ev = it.questions.filter((q) => q.evidenceFor);
@@ -69,14 +70,14 @@ for (const it of c.items) {
     // Cada cita de evidencia debe estar exactamente en las líneas que anuncia (numeración de la UI:
     // sólo líneas con texto, continua entre Texto A y B).
     const lines = c.passages[it.passageId]?.parts.flatMap((p) => p.lines).filter((l) => l.trim() !== '') ?? [];
-    const normq = (s: string) => s.replace(/[«»“”"]/g, '"').replace(/[‘’]/g, "'").replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim().toLowerCase();
+    const normq = (s: string) => s.replace(/[«»“”"‘’]/g, '"').replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim().toLowerCase();
     let joined = '';
     const starts: number[] = [];
     for (const l of lines) { starts.push(joined.length); joined += normq(l) + ' '; }
     const lineAt = (pos: number) => starts.findLastIndex((s) => s <= pos) + 1;
     for (const q of it.questions)
       for (const o of q.options) {
-        const m = /^L[íi]neas? (\d+)(?:–(\d+))?: «(.+)»$/s.exec(o);
+        const m = /^L[íi]neas? (\d+)(?:–(\d+))?: [«“](.+)[»”]$/s.exec(o);
         if (!m) continue;
         const i = joined.indexOf(normq(m[3]));
         if (i < 0) probs.push(`${q.qid}: la cita «${m[3].slice(0, 30)}…» no está en la lectura`);

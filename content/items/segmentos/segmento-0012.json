@@ -63,11 +63,11 @@
       "answer": 0,
       "explanations": [
         "Une las ideas en orden, sin repetir y con la relación temporal correcta.",
-        "«Sin embargo» marca oposición, que no existe entre ambas ideas.",
-        "Repite «enfriarse» y une con coma dos oraciones completas.",
+        "“Sin embargo” marca oposición, que no existe entre ambas ideas.",
+        "Repite “enfriarse” y une con coma dos oraciones completas.",
         "Elimina el enfriamiento y las gotas, información necesaria."
       ],
-      "solution": "La clave fusiona ambas ideas con una subordinada temporal («al enfriarse») y conserva toda la información.",
+      "solution": "La clave fusiona ambas ideas con una subordinada temporal (“al enfriarse”) y conserva toda la información.",
       "hint": "Revisa que el conector respete la relación entre las ideas.",
       "operation": "integración"
     },
@@ -90,11 +90,11 @@
       "answer": 1,
       "explanations": [
         "Reduce la enumeración a un solo caso; eso no es generalizar.",
-        "«Superficies de agua» abarca mares, ríos y lagos.",
+        "“Superficies de agua” abarca mares, ríos y lagos.",
         "Cambia el sentido: no todo se evapora.",
         "Alarga la enumeración en lugar de resumirla."
       ],
-      "solution": "Generalizar es reemplazar una lista por un término que la abarque; «superficies de agua» lo logra y conserva el sentido.",
+      "solution": "Generalizar es reemplazar una lista por un término que la abarque; “superficies de agua” lo logra y conserva el sentido.",
       "hint": "Un término general debe cubrir todos los casos y ninguno más.",
       "operation": "generalización"
     },
@@ -118,7 +118,7 @@
       "explanations": [
         "Tema ajeno al ciclo del agua.",
         "Es un dato cierto pero no cierra la idea del ciclo.",
-        "«Por eso» no tiene antecedente lógico en el texto.",
+        "“Por eso” no tiene antecedente lógico en el texto.",
         "Retoma el proceso y explica su importancia."
       ],
       "solution": "Un cierre debe retomar la idea central; la clave explica por qué el ciclo importa.",

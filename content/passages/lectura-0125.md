@@ -25,9 +25,9 @@ Reprobación en matemáticas: 22 % antes, 17 % después
 Alumnos inscritos en talleres vespertinos: 64 % antes, 49 % después
 
 Los maestros notaron algo más difícil de medir: en la primera hora,
-los alumnos preguntaban más y se distraían menos. «Antes la primera
-clase era para despertarlos», comentó una profesora de matemáticas.
-«Ahora ya empezamos a trabajar».
+los alumnos preguntaban más y se distraían menos. “Antes la primera
+clase era para despertarlos”, comentó una profesora de matemáticas.
+“Ahora ya empezamos a trabajar”.
 
 El cambio, sin embargo, tuvo un costo. Los talleres de la tarde
 terminaban ahora casi a las siete, cuando varios alumnos debían

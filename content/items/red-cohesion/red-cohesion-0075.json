@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la preposición correcta: «La prueba consiste ___ resolver diez problemas».",
+  "stem": "Elige la preposición correcta: “La prueba consiste ___ resolver diez problemas”.",
   "options": [
     "de",
     "a",
@@ -26,9 +26,9 @@
   "explanations": [
     "Incorrecto.",
     "Incorrecto.",
-    "«Consistir» rige «en».",
+    "“Consistir” rige “en”.",
     "Incorrecto."
   ],
-  "solution": "El verbo «consistir» se construye con «en».",
-  "hint": "Piensa en «consiste en»."
+  "solution": "El verbo “consistir” se construye con “en”.",
+  "hint": "Piensa en “consiste en”."
 }

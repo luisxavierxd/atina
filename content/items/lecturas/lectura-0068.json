@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-tnsn-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q2: nota: Redacción imprecisa: se pregunta «¿cuántas veces mayor es...?» esperando la razón 34/12 ≈ 2.8, aunque estrictamente «veces mayor» alude al incremento relativo (22/12 ≈ 1.8)."
+    "notes": "llm: q2: nota: Redacción imprecisa: se pregunta “¿cuántas veces mayor es...?” esperando la razón 34/12 ≈ 2.8, aunque estrictamente “veces mayor” alude al incremento relativo (22/12 ≈ 1.8)."
   },
   "passageId": "lectura-0068",
   "questions": [
@@ -133,10 +133,10 @@
       "b": 1.2,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 17–18: «Sin embargo, sólo el trabajo con paga se refleja en el ingreso»",
-        "Líneas 36–37: «Los autores advierten, no obstante, que la encuesta se basó en lo que las personas declaran»",
-        "Líneas 29–30: «Reconoce que muchas de las diferencias se explican por horarios laborales rígidos, por la falta de guarderías públicas»",
-        "Líneas 16–17: «Al sumar ambos tipos de trabajo, las mujeres trabajan en promedio 65 horas por semana»"
+        "Líneas 17–18: “Sin embargo, sólo el trabajo con paga se refleja en el ingreso”",
+        "Líneas 36–37: “Los autores advierten, no obstante, que la encuesta se basó en lo que las personas declaran”",
+        "Líneas 29–30: “Reconoce que muchas de las diferencias se explican por horarios laborales rígidos, por la falta de guarderías públicas”",
+        "Líneas 16–17: “Al sumar ambos tipos de trabajo, las mujeres trabajan en promedio 65 horas por semana”"
       ],
       "answer": 2,
       "explanations": [
@@ -158,7 +158,7 @@
         }
       ],
       "b": 1.5,
-      "stem": "Al final, los autores advierten que las cifras son «una aproximación». ¿Cómo afecta esa advertencia a su argumento?",
+      "stem": "Al final, los autores advierten que las cifras son “una aproximación”. ¿Cómo afecta esa advertencia a su argumento?",
       "options": [
         "Lo anula, porque admite que los datos no sirven.",
         "Lo matiza, pues reconoce la imprecisión de las cifras sin negar que exista una desigualdad.",
@@ -173,7 +173,7 @@
         "El texto no ofrece ese dato; sólo señala que las personas cuentan sus tareas de modo diferente."
       ],
       "solution": "Reconocen un límite del método sin retirar sus conclusiones ni sus propuestas.",
-      "hint": "Distingue entre «las cifras son aproximadas» y «las conclusiones son falsas»."
+      "hint": "Distingue entre “las cifras son aproximadas” y “las conclusiones son falsas”."
     }
   ]
 }

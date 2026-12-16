@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «El diagnóstico se hizo ___ los análisis clínicos».",
+  "stem": "Elige la opción correcta: “El diagnóstico se hizo ___ los análisis clínicos”.",
   "options": [
     "con base en",
     "en base a",
@@ -24,11 +24,11 @@
   ],
   "answer": 0,
   "explanations": [
-    "Forma normativa: «con base en» o «sobre la base de».",
+    "Forma normativa: “con base en” o “sobre la base de”.",
     "Calco censurado.",
     "Locución inexistente.",
     "Locución inexistente."
   ],
-  "solution": "La RAE recomienda «con base en» y rechaza «en base a».",
-  "hint": "Existe una locución normativa distinta de «en base a»."
+  "solution": "La RAE recomienda “con base en” y rechaza “en base a”.",
+  "hint": "Existe una locución normativa distinta de “en base a”."
 }

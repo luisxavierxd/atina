@@ -81,10 +81,10 @@
       "b": -0.6,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 21–23: «Si quien cobra el primer turno se retrasa o desaparece, el resto pierde su dinero»",
-        "Línea 15: «La tanda también ofrece un adelanto sin intereses»",
-        "Líneas 13–14: «Esa presión, que podría parecer una molestia, funciona como un candado»",
-        "Líneas 25–26: «reservan los últimos turnos para quienes tienen menos arraigo en la cuadra»"
+        "Líneas 21–23: “Si quien cobra el primer turno se retrasa o desaparece, el resto pierde su dinero”",
+        "Línea 15: “La tanda también ofrece un adelanto sin intereses”",
+        "Líneas 13–14: “Esa presión, que podría parecer una molestia, funciona como un candado”",
+        "Líneas 25–26: “reservan los últimos turnos para quienes tienen menos arraigo en la cuadra”"
       ],
       "answer": 0,
       "explanations": [
@@ -106,7 +106,7 @@
         }
       ],
       "b": -1.2,
-      "stem": "En el cuarto párrafo, ¿qué significa «cimiento» (línea 21) en «un único cimiento: la confianza»?",
+      "stem": "En el cuarto párrafo, ¿qué significa “cimiento” (línea 21) en “un único cimiento: la confianza”?",
       "options": [
         "Obstáculo que impide avanzar",
         "Base sobre la que se sostiene algo",
@@ -115,13 +115,13 @@
       ],
       "answer": 1,
       "explanations": [
-        "Se dice que el sistema «descansa» en él.",
+        "Se dice que el sistema “descansa” en él.",
         "Correcta: la tanda se apoya en la confianza.",
         "No se refiere a dinero.",
         "No se refiere a una sanción."
       ],
-      "solution": "El sistema «descansa» en la confianza, es decir, ésta es su base.",
-      "hint": "Fíjate en el verbo «descansa»."
+      "solution": "El sistema “descansa” en la confianza, es decir, ésta es su base.",
+      "hint": "Fíjate en el verbo “descansa”."
     },
     {
       "qid": "q5",

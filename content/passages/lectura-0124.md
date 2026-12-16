@@ -22,7 +22,7 @@ mitad de gasolina, conducir resulta más barato, y quien antes dudaba
 en hacer un viaje largo ahora no lo piensa dos veces. Si los focos
 gastan poco, nadie se preocupa por dejarlos encendidos. Y si la
 calefacción es eficiente, el termostato sube un grado más porque
-«total, no cuesta tanto».
+“total, no cuesta tanto”.
 
 Un ejemplo ayuda a verlo. Imaginemos una familia que cambia su
 refrigerador viejo por uno que gasta la mitad. Con el dinero que
@@ -35,7 +35,7 @@ Los estudios del fenómeno distinguen varios casos. En el más común,
 el rebote es parcial: de cada cien unidades de energía ahorradas en
 teoría, se pierden quizá veinte o treinta por mayor uso, y el resto
 sí se ahorra. En casos extremos, el uso crece tanto que el consumo
-total sube; es lo que algunos llaman el efecto «bumerán».
+total sube; es lo que algunos llaman el efecto “bumerán”.
 
 Lo revelador es que el problema no está en la tecnología, sino en
 cómo reaccionamos al precio. Cuando algo se abarata, tendemos a usar

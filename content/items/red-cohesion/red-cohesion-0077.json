@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la forma verbal correcta: «Si ___ más tiempo, terminaría el ensayo hoy».",
+  "stem": "Elige la forma verbal correcta: “Si ___ más tiempo, terminaría el ensayo hoy”.",
   "options": [
     "tendría",
     "tuviera",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "El condicional no se usa tras «si» condicional.",
-    "Con condicional en la principal, la subordinada con «si» lleva pretérito de subjuntivo.",
+    "El condicional no se usa tras “si” condicional.",
+    "Con condicional en la principal, la subordinada con “si” lleva pretérito de subjuntivo.",
     "Indicativo: no corresponde a esta condición irreal.",
     "Futuro: no corresponde."
   ],
-  "solution": "En condicionales irreales: «si + imperfecto de subjuntivo, condicional».",
+  "solution": "En condicionales irreales: “si + imperfecto de subjuntivo, condicional”.",
   "hint": "Observa el tiempo verbal de la oración principal."
 }

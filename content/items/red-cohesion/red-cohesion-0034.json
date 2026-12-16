@@ -26,9 +26,9 @@
   "explanations": [
     "Correcta: llegada, espera y salida.",
     "Incorrecta: compra sin haber llegado.",
-    "Incorrecta: «por último» no puede iniciar.",
+    "Incorrecta: “por último” no puede iniciar.",
     "Incorrecta: sube antes de esperar."
   ],
   "solution": "Se llega (2), se compra y espera (3) y por último se sube (1).",
-  "hint": "Ubica «por último»."
+  "hint": "Ubica “por último”."
 }

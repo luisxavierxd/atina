@@ -5,7 +5,7 @@ source:
   model: claude-sonnet-5-5
   batch: 2026-12-14-mujc-cc
 ---
-(1) El pasado jueves el grupo de primero «B» visitó el Museo de Historia Natural.
+(1) El pasado jueves el grupo de primero “B” visitó el Museo de Historia Natural.
 (2) El recorrido duró dos horas y estuvo guiado por una bióloga.
 (3) Primero recorrimos la sala de dinosaurios, donde se exhibía un esqueleto de más de doce metros.
 (4) Después visitamos la sala de mamíferos, donde vimos osos, jaguares, venados y lobos disecados.

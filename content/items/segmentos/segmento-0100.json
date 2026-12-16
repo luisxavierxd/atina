@@ -62,12 +62,12 @@
       ],
       "answer": 0,
       "explanations": [
-        "Coordina las tareas, evita repetir «alumnos» y conserva todos los datos.",
-        "«Por lo tanto» crea una consecuencia inexistente.",
+        "Coordina las tareas, evita repetir “alumnos” y conserva todos los datos.",
+        "“Por lo tanto” crea una consecuencia inexistente.",
         "Pierde el dato de las etiquetas.",
         "Atribuye a ambos grupos una sola tarea y omite el resto."
       ],
-      "solution": "La clave une ambas tareas con «y» y usa elipsis para evitar repeticiones.",
+      "solution": "La clave une ambas tareas con “y” y usa elipsis para evitar repeticiones.",
       "hint": "Revisa que cada grupo conserve su tarea.",
       "operation": "integración"
     },
@@ -94,8 +94,8 @@
         "Contradice el sentido de mejorar espacios comunes.",
         "Concreta qué se comprará y dónde se usará."
       ],
-      "solution": "Particularizar es sustituir «espacios comunes» por un destino concreto que se mantiene dentro de esa idea.",
-      "hint": "Busca el detalle concreto compatible con «espacios comunes».",
+      "solution": "Particularizar es sustituir “espacios comunes” por un destino concreto que se mantiene dentro de esa idea.",
+      "hint": "Busca el detalle concreto compatible con “espacios comunes”.",
       "operation": "particularización"
     },
     {

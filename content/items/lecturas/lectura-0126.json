@@ -52,7 +52,7 @@
         }
       ],
       "b": 0.6,
-      "stem": "En el primer párrafo del Texto A, ¿qué significa «previsibilidad» (línea 6)?",
+      "stem": "En el primer párrafo del Texto A, ¿qué significa “previsibilidad” (línea 6)?",
       "options": [
         "Capacidad de ahorrar dinero",
         "Posibilidad de anticipar lo que ocurrirá",
@@ -92,7 +92,7 @@
         "Correcta: lo traslada a un mercado libre y más caro.",
         "No es lo que B afirma."
       ],
-      "solution": "B dice que las excepciones «atenúan el problema, pero lo trasladan».",
+      "solution": "B dice que las excepciones “atenúan el problema, pero lo trasladan”.",
       "hint": "Busca la respuesta de B a las excepciones."
     },
     {
@@ -106,10 +106,10 @@
       "b": 1.3,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 38–39: «Esa inmovilidad, a gran escala, dificulta que la ciudad ocupe sus espacios con eficiencia»",
-        "Líneas 25–27: «Cuando el precio de un bien se fija por debajo de lo que el mercado pagaría, la demanda aumenta y la oferta se reduce»",
-        "Líneas 34–35: «crean dos mercados, uno regulado y estancado, y otro libre y más caro de lo que sería»",
-        "Líneas 43–44: «Un límite a la renta puede aliviar a una familia este año»"
+        "Líneas 38–39: “Esa inmovilidad, a gran escala, dificulta que la ciudad ocupe sus espacios con eficiencia”",
+        "Líneas 25–27: “Cuando el precio de un bien se fija por debajo de lo que el mercado pagaría, la demanda aumenta y la oferta se reduce”",
+        "Líneas 34–35: “crean dos mercados, uno regulado y estancado, y otro libre y más caro de lo que sería”",
+        "Líneas 43–44: “Un límite a la renta puede aliviar a una familia este año”"
       ],
       "answer": 2,
       "explanations": [

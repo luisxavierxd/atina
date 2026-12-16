@@ -17,8 +17,8 @@ del general Ruperto Valdivia. Quien la recorre a diario rara vez se
 pregunta quién fue. Los archivos municipales, sin embargo, son claros:
 Valdivia, gobernador durante la década de 1890, ordenó desalojar a las
 comunidades ribereñas para construir una presa que beneficiaría a sus
-propias haciendas. Nombrar una avenida es una manera de decir «esto
-merece ser recordado con honra». Los vecinos de la zona, además, cruzan
+propias haciendas. Nombrar una avenida es una manera de decir “esto
+merece ser recordado con honra”. Los vecinos de la zona, además, cruzan
 cada día un letrero que ensalza a quien los desalojó.
 
 Se dice que cambiar el nombre es borrar la historia. El argumento

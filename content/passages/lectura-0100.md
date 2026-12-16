@@ -15,8 +15,8 @@ A los diez años, mi padre me puso detrás del mostrador de la papelería
 y me dijo que ahí se aprendían las matemáticas de verdad. Yo ya sabía
 las de la escuela, pero él las consideraba un ensayo. Las de verdad
 eran las de las doce y media del día, cuando entraban en tropel los de
-la secundaria con billetes arrugados y una sola pregunta: «¿Cuánto
-es?».
+la secundaria con billetes arrugados y una sola pregunta: “¿Cuánto
+es?”.
 
 El negocio se llamaba Papelería La Estrella, aunque nunca hubo una
 estrella. Tenía un anaquel de cuadernos, una vitrina con compases y
@@ -27,13 +27,13 @@ lunes llegaba el distribuidor con cajas de lápices que mi padre abría
 como quien abre una ostra, buscando perlas: la caja con un lápiz de
 más era, según él, una bendición.
 
-Mi primer día me dio una caja de cambio y una lección: «El cliente
-nunca se equivoca en voz alta». No lo entendí hasta semanas después,
+Mi primer día me dio una caja de cambio y una lección: “El cliente
+nunca se equivoca en voz alta”. No lo entendí hasta semanas después,
 cuando una señora reclamó que yo le había dado de menos. Yo estaba
 seguro de haber contado bien. Mi padre, que observaba desde la
 trastienda, se acercó, revisó la caja, sonrió y le devolvió dos pesos
-sin decir palabra. Cuando la señora salió, se volvió hacia mí: «Dos
-pesos son poco; la reputación es mucho». Me quedé callado, humillado y
+sin decir palabra. Cuando la señora salió, se volvió hacia mí: “Dos
+pesos son poco; la reputación es mucho”. Me quedé callado, humillado y
 agradecido a la vez.
 
 Con los años, aprendí que aquel mostrador era una escuela de otra

@@ -63,11 +63,11 @@
       "answer": 0,
       "explanations": [
         "Une los tres pasos con una enumeración clara y conserva toda la información.",
-        "«Por eso» indica una causa que no existe entre los pasos.",
+        "“Por eso” indica una causa que no existe entre los pasos.",
         "Deja la oración incompleta: no se entiende qué pasa durante cinco minutos.",
         "Cambia el sentido: invierte lo que se hierve y lo que se deja reposar."
       ],
-      "solution": "La clave coordina las tres acciones con comas y «y», sin cambiar el orden ni el sentido.",
+      "solution": "La clave coordina las tres acciones con comas y “y”, sin cambiar el orden ni el sentido.",
       "hint": "Verifica que no cambien los pasos ni su orden.",
       "operation": "integración"
     },
@@ -80,7 +80,7 @@
         }
       ],
       "b": -1.4,
-      "stem": "¿Cuál reescritura de (1) vuelve más precisa la parte «un recipiente grande»?",
+      "stem": "¿Cuál reescritura de (1) vuelve más precisa la parte “un recipiente grande”?",
       "options": [
         "(1): Para preparar agua de jamaica necesitas flores secas, azúcar, agua y algunas cosas más.",
         "(1): Para preparar agua de jamaica necesitas flores secas, azúcar, agua y una jarra con capacidad para dos litros.",
@@ -90,11 +90,11 @@
       "answer": 1,
       "explanations": [
         "Es más vago que el original.",
-        "Sustituye «recipiente grande» por un objeto y una medida concretos.",
+        "Sustituye “recipiente grande” por un objeto y una medida concretos.",
         "Repite la vaguedad con otras palabras.",
         "Cambia el elemento y agrega un dato sobre precio sin relación."
       ],
-      "solution": "Particularizar es reemplazar lo general por algo específico; «una jarra de dos litros» lo hace.",
+      "solution": "Particularizar es reemplazar lo general por algo específico; “una jarra de dos litros” lo hace.",
       "hint": "Busca la opción que da un objeto y una medida concretos.",
       "operation": "particularización"
     },

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la palabra correcta: «El tribunal ___ al acusado por falta de pruebas».",
+  "stem": "Elige la palabra correcta: “El tribunal ___ al acusado por falta de pruebas”.",
   "options": [
     "absorbió",
     "absolvió",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Absorber» significa embeber o asimilar; no se aplica a juicios.",
-    "Correcta. «Absolver» es declarar libre de culpa.",
-    "«Absorvió» es una forma mal escrita.",
-    "«Abjurar» es renunciar solemnemente a una creencia."
+    "“Absorber” significa embeber o asimilar; no se aplica a juicios.",
+    "Correcta. “Absolver” es declarar libre de culpa.",
+    "“Absorvió” es una forma mal escrita.",
+    "“Abjurar” es renunciar solemnemente a una creencia."
   ],
-  "solution": "«Absolver» (declarar libre de cargo) no debe confundirse con «absorber» (empapar, asimilar).",
+  "solution": "“Absolver” (declarar libre de cargo) no debe confundirse con “absorber” (empapar, asimilar).",
   "hint": "Piensa en el veredicto del juez."
 }

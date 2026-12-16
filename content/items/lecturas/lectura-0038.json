@@ -52,22 +52,22 @@
         }
       ],
       "b": -0.4,
-      "stem": "En la línea 7, la palabra «articuló» se emplea con el sentido de",
+      "stem": "En la línea 7, la palabra “articuló” se emplea con el sentido de",
       "options": [
-        "«pronunció».",
-        "«vinculó».",
-        "«sustituyó».",
-        "«dividió»."
+        "“pronunció”.",
+        "“vinculó”.",
+        "“sustituyó”.",
+        "“dividió”."
       ],
       "answer": 1,
       "explanations": [
-        "Incorrecta: aunque «articular» puede referirse a pronunciar palabras, ese sentido no corresponde a una red comercial entre dos regiones.",
-        "Correcta: el contexto habla de «una red organizada de trabajo estacional» que conectó o enlazó las cumbres frías con la economía de las tierras bajas.",
+        "Incorrecta: aunque “articular” puede referirse a pronunciar palabras, ese sentido no corresponde a una red comercial entre dos regiones.",
+        "Correcta: el contexto habla de “una red organizada de trabajo estacional” que conectó o enlazó las cumbres frías con la economía de las tierras bajas.",
         "Incorrecta: el comercio no reemplazó una región por otra, sino que estableció un intercambio entre ambas.",
         "Incorrecta: sugiere separación, lo cual contradice la idea de una red que integra la sierra con el valle."
       ],
-      "solution": "En la oración se afirma que la red de trabajo estacional «articuló las cumbres frías con la economía cotidiana de las tierras bajas», es decir, las vinculó de manera funcional.",
-      "hint": "Relee la frase completa en el primer párrafo y fija la atención en las palabras «red organizada» y «con la economía cotidiana»."
+      "solution": "En la oración se afirma que la red de trabajo estacional “articuló las cumbres frías con la economía cotidiana de las tierras bajas”, es decir, las vinculó de manera funcional.",
+      "hint": "Relee la frase completa en el primer párrafo y fija la atención en las palabras “red organizada” y “con la economía cotidiana”."
     },
     {
       "qid": "q3",
@@ -106,10 +106,10 @@
       "b": 0.2,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 15–17: «cubrían la boca del pozo con vigas y tierra apelmazada, de modo que la carga resistiera los meses más secos»",
-        "Líneas 22–24: «Durante mucho tiempo se pensó que aquella nieve servía casi exclusivamente para preparar bebidas heladas en casas acomodadas.»",
-        "Líneas 26–28: «más de dos tercios del volumen registrado se destinaban a bajar fiebres, enfriar ungüentos medicinales y conservar pescado y productos lácteos en buen estado.»",
-        "Líneas 33–35: «Sin embargo, la fábrica producía barras uniformes todo el año, sin depender de las nevadas invernales ni de los caminos serranos»"
+        "Líneas 15–17: “cubrían la boca del pozo con vigas y tierra apelmazada, de modo que la carga resistiera los meses más secos”",
+        "Líneas 22–24: “Durante mucho tiempo se pensó que aquella nieve servía casi exclusivamente para preparar bebidas heladas en casas acomodadas.”",
+        "Líneas 26–28: “más de dos tercios del volumen registrado se destinaban a bajar fiebres, enfriar ungüentos medicinales y conservar pescado y productos lácteos en buen estado.”",
+        "Líneas 33–35: “Sin embargo, la fábrica producía barras uniformes todo el año, sin depender de las nevadas invernales ni de los caminos serranos”"
       ],
       "answer": 2,
       "explanations": [
@@ -118,7 +118,7 @@
         "Correcta: aporta el dato proporcional y concreto de que la gran mayoría del hielo se usaba en salud (fiebres y ungüentos) y en la conservación de alimentos perecederos (pescado y lácteos).",
         "Incorrecta: explica las ventajas productivas de la fábrica mecánica frente al clima y los caminos, no las consecuencias de una falta de nieve en el valle."
       ],
-      "solution": "La cita correcta respalda directamente la inferencia porque cuantifica («más de dos tercios») el destino mayoritario del hielo hacia usos médicos y la conservación de alimentos perecederos.",
+      "solution": "La cita correcta respalda directamente la inferencia porque cuantifica (“más de dos tercios”) el destino mayoritario del hielo hacia usos médicos y la conservación de alimentos perecederos.",
       "hint": "Elige el fragmento que indique con datos concretos en qué actividades se empleaba la mayor parte de la nieve.",
       "evidenceFor": "q3"
     },
@@ -131,7 +131,7 @@
         }
       ],
       "b": -0.1,
-      "stem": "¿Qué función cumple la mención de los «anillos de piedra» en la línea 40 dentro del último párrafo?",
+      "stem": "¿Qué función cumple la mención de los “anillos de piedra” en la línea 40 dentro del último párrafo?",
       "options": [
         "Vincular un vestigio físico actual con la reflexión final sobre el ingenio técnico del pasado.",
         "Explicar paso a paso cómo se revestían con calicanto los pozos antes de las tormentas de invierno.",
@@ -140,7 +140,7 @@
       ],
       "answer": 0,
       "explanations": [
-        "Correcta: el párrafo parte de las huellas visibles hoy en los senderos de Albar para presentarlas como «el rastro material de un ingenio colectivo» y cerrar con una valoración de las soluciones técnicas históricas.",
+        "Correcta: el párrafo parte de las huellas visibles hoy en los senderos de Albar para presentarlas como “el rastro material de un ingenio colectivo” y cerrar con una valoración de las soluciones técnicas históricas.",
         "Incorrecta: el procedimiento de construcción y compactación se trata en el segundo párrafo, no en el cierre del texto.",
         "Incorrecta: el texto no plantea ninguna propuesta turística ni económica para la sierra en la actualidad.",
         "Incorrecta: confunde un detalle del cuarto párrafo, donde las lluvias de verano afectaban los caminos serranos y no a la planta industrial."

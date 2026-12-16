@@ -64,7 +64,7 @@
       "explanations": [
         "Añade una frase innecesaria y mantiene comas encadenadas.",
         "Enlaza los tres pasos en orden y sin perder información.",
-        "«Porque» establece una causa que no existe entre los pasos.",
+        "“Porque” establece una causa que no existe entre los pasos.",
         "Omite el secado y los motivos geométricos."
       ],
       "solution": "La clave conserva la secuencia de pasos en una sola oración coordinada.",
@@ -80,7 +80,7 @@
         }
       ],
       "b": 0.3,
-      "stem": "¿Cuál reescritura de (6) concreta la idea de «rasgos propios»?",
+      "stem": "¿Cuál reescritura de (6) concreta la idea de “rasgos propios”?",
       "options": [
         "(6): Cada familia de artesanos desarrolla rasgos propios, como una paleta de colores o un patrón de puntos, que la distinguen.",
         "(6): Cada familia de artesanos desarrolla rasgos que son distintos de los de otras familias.",

@@ -14,7 +14,7 @@
     "model": "claude-sonnet-5-5",
     "batch": "2026-12-12-jg4n-cc",
     "reviewer": "gemini-4-hydrogen-medium",
-    "notes": "llm: q1: nota: En la opción B falta coma o punto y coma antes de «y otros» para mayor claridad."
+    "notes": "llm: q1: nota: En la opción B falta coma o punto y coma antes de “y otros” para mayor claridad."
   },
   "segmentId": "segmento-0022",
   "questions": [
@@ -54,7 +54,7 @@
         }
       ],
       "b": 1,
-      "stem": "¿Cuál reescritura de (4) concreta «estas habilidades» con precisión?",
+      "stem": "¿Cuál reescritura de (4) concreta “estas habilidades” con precisión?",
       "options": [
         "(4): Estas habilidades, como la planeación y el trabajo en equipo, son valiosas en el estudio y en el trabajo.",
         "(4): Estas habilidades, como la puntería y los reflejos, son valiosas en el estudio y en el trabajo.",
@@ -66,7 +66,7 @@
         "Retoma las habilidades mencionadas y concreta su utilidad.",
         "Nombra habilidades que el texto no menciona.",
         "No concreta.",
-        "Contradice «fuera de la pantalla»."
+        "Contradice “fuera de la pantalla”."
       ],
       "solution": "Particularizar exige conservar el referente y no inventar.",
       "hint": "Verifica qué habilidades se mencionan en (2) y (3).",

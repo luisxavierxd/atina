@@ -92,7 +92,7 @@
         "Presenta una consecuencia falsa y omite los cascarones.",
         "Pierde la idea de capas.",
         "Mantiene el orden de las capas.",
-        "«O» presenta como alternativas pasos sucesivos."
+        "“O” presenta como alternativas pasos sucesivos."
       ],
       "solution": "Los pasos son sucesivos y el conector debe reflejarlo.",
       "hint": "Respeta la secuencia.",

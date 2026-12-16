@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Elige la conjunción que completa correctamente el enunciado: «La colaboración entre médicos ___ ingenieros permitió diseñar una prótesis más ligera».",
+  "stem": "Elige la conjunción que completa correctamente el enunciado: “La colaboración entre médicos ___ ingenieros permitió diseñar una prótesis más ligera”.",
   "options": [
     "y",
     "e",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Aunque «y» expresa adición, la norma exige sustituirla por «e» antes de palabras que comienzan con el sonido /i/ para evitar la cacofonía («médicos y ingenieros»).",
-    "«E» sustituye correctamente a la conjunción copulativa «y» ante palabras que inician con «i-» o «hi-» sin formar diptongo, como «ingenieros».",
-    "«O» indica alternativa o disyunción, lo cual contradice la idea de suma exigida por «colaboración entre».",
-    "«U» es la variante disyuntiva que se usa solo ante palabras que empiezan con «o-» u «ho-», además de no expresar adición."
+    "Aunque “y” expresa adición, la norma exige sustituirla por “e” antes de palabras que comienzan con el sonido /i/ para evitar la cacofonía (“médicos y ingenieros”).",
+    "“E” sustituye correctamente a la conjunción copulativa “y” ante palabras que inician con “i-” o “hi-” sin formar diptongo, como “ingenieros”.",
+    "“O” indica alternativa o disyunción, lo cual contradice la idea de suma exigida por “colaboración entre”.",
+    "“U” es la variante disyuntiva que se usa solo ante palabras que empiezan con “o-” u “ho-”, además de no expresar adición."
   ],
-  "solution": "La conjunción copulativa «y» cambia a «e» cuando la palabra siguiente comienza por el sonido vocálico /i/ (escrito «i-» o «hi-», salvo diptongo como «hie-»): «médicos e ingenieros».",
-  "hint": "Fíjate en el sonido inicial de la palabra que sigue al espacio y en la relación de suma que exige «colaboración entre»."
+  "solution": "La conjunción copulativa “y” cambia a “e” cuando la palabra siguiente comienza por el sonido vocálico /i/ (escrito “i-” o “hi-”, salvo diptongo como “hie-”): “médicos e ingenieros”.",
+  "hint": "Fíjate en el sonido inicial de la palabra que sigue al espacio y en la relación de suma que exige “colaboración entre”."
 }

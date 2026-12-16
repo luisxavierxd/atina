@@ -30,7 +30,7 @@
     "Incorrecta. Se obtiene al olvidar el signo negativo de la temperatura inicial y calcular $4 - 3 + 11 = 12$."
   ],
   "solution": "Representamos los descensos con signo negativo y los aumentos con signo positivo:\n\n1. Temperatura inicial: $-4^\\circ\\text{C}$.\n2. Al descender $3^\\circ\\text{C}$: $-4 - 3 = -7^\\circ\\text{C}$.\n3. Al subir $11^\\circ\\text{C}$: $-7 + 11 = 4^\\circ\\text{C}$.\n\nLa temperatura al mediodía fue de $4^\\circ\\text{C}$.",
-  "hint": "Traduce «descendió» como una resta y «subió» como una suma, partiendo desde $-4$.",
+  "hint": "Traduce “descendió” como una resta y “subió” como una suma, partiendo desde $-4$.",
   "check": {
     "answer": "4",
     "options": [

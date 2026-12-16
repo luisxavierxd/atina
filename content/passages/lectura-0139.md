@@ -42,7 +42,7 @@ estudio cuidadoso de su historia revela que alguna vez fueron
 extranjeras; otras, más recientes, todavía conservan un aire de
 recién llegadas que las delata.
 
-Hay personas que temen que los préstamos «contaminen» la lengua y
+Hay personas que temen que los préstamos “contaminen” la lengua y
 quisieran cerrarle la puerta a todo lo extranjero. Muchos estudiosos
 del lenguaje responden con una observación sencilla: una lengua que
 presta palabras es una lengua que está viva, porque se ajusta a las

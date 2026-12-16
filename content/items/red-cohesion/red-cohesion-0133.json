@@ -15,7 +15,7 @@
     "batch": "2026-12-12-6bgk-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «___ estudias, no aprobarás el examen».",
+  "stem": "Elige la opción correcta: “___ estudias, no aprobarás el examen”.",
   "options": [
     "Sino",
     "Si no",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "«Sino» no expresa condición.",
-    "Correcta. «Si no» es condicional negativa y se escribe en dos palabras.",
-    "«Sí no» no es una secuencia válida.",
-    "«Sin no» no existe."
+    "“Sino” no expresa condición.",
+    "Correcta. “Si no” es condicional negativa y se escribe en dos palabras.",
+    "“Sí no” no es una secuencia válida.",
+    "“Sin no” no existe."
   ],
-  "solution": "«Si no» se escribe separada cuando expresa condición negativa.",
+  "solution": "“Si no” se escribe separada cuando expresa condición negativa.",
   "hint": "Se enuncia una condición."
 }

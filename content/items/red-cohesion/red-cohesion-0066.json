@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige el conector adecuado: «Escribió con tal claridad ___ nadie tuvo dudas».",
+  "stem": "Elige el conector adecuado: “Escribió con tal claridad ___ nadie tuvo dudas”.",
   "options": [
     "como",
     "porque",
@@ -24,11 +24,11 @@
   ],
   "answer": 2,
   "explanations": [
-    "No completa la correlación «tal... que».",
+    "No completa la correlación “tal... que”.",
     "Invertiría la relación lógica.",
-    "La estructura consecutiva «tal... que» expresa consecuencia.",
+    "La estructura consecutiva “tal... que” expresa consecuencia.",
     "Es concesivo; no expresa consecuencia."
   ],
-  "solution": "La construcción consecutiva intensiva usa «tal/tan/tanto... que».",
-  "hint": "Observa la palabra «tal» antes del hueco."
+  "solution": "La construcción consecutiva intensiva usa “tal/tan/tanto... que”.",
+  "hint": "Observa la palabra “tal” antes del hueco."
 }

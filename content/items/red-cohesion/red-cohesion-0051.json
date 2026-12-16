@@ -15,7 +15,7 @@
     "batch": "2026-12-12-at5a",
     "reviewer": "claude-sonnet-5-5-code"
   },
-  "stem": "Elige la opción que completa correctamente el enunciado: «Los estudiantes presentaron una propuesta ___ para ahorrar agua en la escuela».",
+  "stem": "Elige la opción que completa correctamente el enunciado: “Los estudiantes presentaron una propuesta ___ para ahorrar agua en la escuela”.",
   "options": [
     "innovador",
     "innovadora",
@@ -24,11 +24,11 @@
   ],
   "answer": 1,
   "explanations": [
-    "Incorrecta: «innovador» está en masculino singular y no concuerda en género con el sustantivo femenino «propuesta».",
-    "Correcta: «innovadora» está en femenino singular y concuerda en género y número con el sustantivo «propuesta».",
-    "Incorrecta: «innovadores» está en masculino plural; concuerda erróneamente con «Los estudiantes» y no con «propuesta».",
-    "Incorrecta: «innovadoras» está en femenino plural, pero el sustantivo «propuesta» está en singular."
+    "Incorrecta: “innovador” está en masculino singular y no concuerda en género con el sustantivo femenino “propuesta”.",
+    "Correcta: “innovadora” está en femenino singular y concuerda en género y número con el sustantivo “propuesta”.",
+    "Incorrecta: “innovadores” está en masculino plural; concuerda erróneamente con “Los estudiantes” y no con “propuesta”.",
+    "Incorrecta: “innovadoras” está en femenino plural, pero el sustantivo “propuesta” está en singular."
   ],
-  "solution": "El adjetivo debe concordar en género y número con el sustantivo al que modifica. Dado que «propuesta» es femenino singular, corresponde «innovadora».",
+  "solution": "El adjetivo debe concordar en género y número con el sustantivo al que modifica. Dado que “propuesta” es femenino singular, corresponde “innovadora”.",
   "hint": "Identifica exactamente a qué sustantivo califica el adjetivo y revisa su género y número."
 }

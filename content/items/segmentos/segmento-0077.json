@@ -26,7 +26,7 @@
         }
       ],
       "b": 0,
-      "stem": "¿Cuál reescritura de (2) concreta «materiales que había en el lago»?",
+      "stem": "¿Cuál reescritura de (2) concreta “materiales que había en el lago”?",
       "options": [
         "(2): Para formarlas, se usaban materiales de todo tipo traídos de otras regiones.",
         "(2): Para formarlas, se entretejían varas y se llenaban de lodo, restos vegetales y tierra.",
@@ -40,7 +40,7 @@
         "Sigue siendo vaga.",
         "Cambia el procedimiento por uno sin respaldo en el texto."
       ],
-      "solution": "La clave sustituye «materiales» por elementos concretos coherentes con el entorno lacustre.",
+      "solution": "La clave sustituye “materiales” por elementos concretos coherentes con el entorno lacustre.",
       "hint": "Busca la opción que da ejemplos del propio lago.",
       "operation": "particularización"
     },
@@ -65,7 +65,7 @@
         "Deja un solo cultivo; no generaliza.",
         "Alarga la enumeración con otro cultivo.",
         "Contradice la fertilidad del suelo.",
-        "«Diversos productos agrícolas» agrupa la lista de cultivos."
+        "“Diversos productos agrícolas” agrupa la lista de cultivos."
       ],
       "solution": "La clave sustituye la lista por una categoría que la abarca.",
       "hint": "Busca la expresión que agrupe todos los cultivos.",
@@ -90,7 +90,7 @@
       "answer": 0,
       "explanations": [
         "Suma ambas funciones con un nexo aditivo.",
-        "«Pero» introduce una oposición que no existe.",
+        "“Pero” introduce una oposición que no existe.",
         "Falta el nexo entre los dos verbos; la construcción es incorrecta.",
         "Pierde información esencial."
       ],

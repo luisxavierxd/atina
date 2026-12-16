@@ -9,7 +9,9 @@ TAREA: escribe {{N}} reactivos ORIGINALES de opción múltiple sueltos (sin lect
 REGLAS
 1. Cada reactivo presenta una o dos oraciones originales (sin citas de autores reales) y pregunta por la mejor opción: conector adecuado, concordancia, puntuación, orden lógico de enunciados, palabra precisa.
 2. 4 opciones, una sola correcta según la norma culta del español (RAE/ASALE); distractores de errores frecuentes de estudiantes mexicanos.
-3. Si hay un hueco en la oración, márcalo con «___».
+3. Si hay un hueco en la oración, márcalo con “___”.
+   Comillas: “ ” para citar y ‘ ’ dentro de una cita; nunca « ».
+   El enunciado nombra lo que se evalúa: “Elige el conector que…”, “¿Qué opción tiene la puntuación correcta?”, “¿En qué opción concuerdan…?”, “¿Qué orden de los enunciados da un párrafo coherente?”.
 4. `explanations` por opción, `solution` con la regla aplicada, `hint` que oriente sin dar la respuesta.
 
 YA EXISTEN EN EL BANCO (no repitas estos temas, títulos ni planteamientos; busca otros distintos):

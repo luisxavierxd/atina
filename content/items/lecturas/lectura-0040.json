@@ -26,7 +26,7 @@
         }
       ],
       "b": -1.1,
-      "stem": "En la línea 5, la palabra «apremio» significa:",
+      "stem": "En la línea 5, la palabra “apremio” significa:",
       "options": [
         "cuidado",
         "urgencia",
@@ -36,11 +36,11 @@
       "answer": 1,
       "explanations": [
         "Incorrecta: aunque acomodar un atril suele hacerse con atención, la frase siguiente indica rapidez, no minuciosidad.",
-        "Correcta: el texto aclara inmediatamente que Sofía estaba «decidida a no perder ni un segundo», lo que confirma el sentido de prisa o urgencia.",
+        "Correcta: el texto aclara inmediatamente que Sofía estaba “decidida a no perder ni un segundo”, lo que confirma el sentido de prisa o urgencia.",
         "Incorrecta: contradice la actitud entusiasta y resuelta de Sofía en su primer ensayo oficial.",
         "Incorrecta: el contexto inmediato se refiere a no perder tiempo, no a sentir miedo al preparar su lugar."
       ],
-      "solution": "La aclaración «decidida a no perder ni un segundo» muestra que «apremio» alude a la prisa o urgencia con que Sofía se preparó.",
+      "solution": "La aclaración “decidida a no perder ni un segundo” muestra que “apremio” alude a la prisa o urgencia con que Sofía se preparó.",
       "hint": "Lee lo que se dice justo después de la coma en esa misma oración."
     },
     {
@@ -80,10 +80,10 @@
       "b": -0.7,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 3–4: «Era su primer ensayo oficial con la banda municipal y quería demostrar que merecía la silla que le habían confiado.»",
-        "Líneas 12–13: «Mantuvo la mirada fija en su partitura, sin voltear hacia sus compañeros de fila.»",
-        "Líneas 18–20: «Sofía apretó el clarinete contra su pecho, segura de que recibiría un regaño por haberse equivocado de nota.»",
-        "Líneas 32–33: «Sofía asintió despacio, mirando por primera vez las partituras vecinas como partes de una conversación.»"
+        "Líneas 3–4: “Era su primer ensayo oficial con la banda municipal y quería demostrar que merecía la silla que le habían confiado.”",
+        "Líneas 12–13: “Mantuvo la mirada fija en su partitura, sin voltear hacia sus compañeros de fila.”",
+        "Líneas 18–20: “Sofía apretó el clarinete contra su pecho, segura de que recibiría un regaño por haberse equivocado de nota.”",
+        "Líneas 32–33: “Sofía asintió despacio, mirando por primera vez las partituras vecinas como partes de una conversación.”"
       ],
       "answer": 2,
       "explanations": [
@@ -92,7 +92,7 @@
         "Correcta: muestra directamente que, al parar el ensayo, Sofía asumió que la reprenderían por una nota equivocada, no por tocar desconectada del conjunto.",
         "Incorrecta: corresponde a un momento posterior, cuando ya ha escuchado y comprendido la explicación del maestro."
       ],
-      "solution": "La cita muestra explícitamente que Sofía creía que el regaño sería «por haberse equivocado de nota», evidenciando que todavía no identificaba su falta de integración.",
+      "solution": "La cita muestra explícitamente que Sofía creía que el regaño sería “por haberse equivocado de nota”, evidenciando que todavía no identificaba su falta de integración.",
       "hint": "Busca la oración del tercer párrafo que describe qué esperaba Sofía al instante en que se interrumpió el vals.",
       "evidenceFor": "q2"
     },

@@ -15,7 +15,7 @@
     "batch": "2026-12-12-jwge-cc",
     "reviewer": "gemini-4-hydrogen-medium"
   },
-  "stem": "Elige la opción correcta: «___ el reglamento, los alumnos deben portar uniforme».",
+  "stem": "Elige la opción correcta: “___ el reglamento, los alumnos deben portar uniforme”.",
   "options": [
     "De acuerdo a",
     "De acuerdo en",
@@ -29,6 +29,6 @@
     "Locución inexistente.",
     "Forma normativa."
   ],
-  "solution": "La locución es «de acuerdo con».",
-  "hint": "La preposición correcta es «con»."
+  "solution": "La locución es “de acuerdo con”.",
+  "hint": "La preposición correcta es “con”."
 }

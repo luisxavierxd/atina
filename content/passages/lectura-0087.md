@@ -14,9 +14,9 @@ suegro y, antes, a un barbero cuyo nombre nadie recordaba. Era
 grande, de marco dorado y desportillado, y tenía un defecto que don
 Aurelio descubrió el primer día: no mostraba a los clientes tal como
 estaban sentados, sino con el corte que de verdad querían. Un joven
-que pedía «el de siempre, parejito» aparecía con el cabello rapado a
+que pedía “el de siempre, parejito” aparecía con el cabello rapado a
 los lados y una cresta atrevida. Una señora que decía que solo
-quería «despuntar» se veía con una melena corta y rebelde.
+quería “despuntar” se veía con una melena corta y rebelde.
 
 Al principio don Aurelio pensó que se trataba del cansancio. Luego,
 por curiosidad, empezó a hacer lo que el espejo mostraba y no lo que
@@ -29,7 +29,7 @@ preguntaban cuál era su secreto.
 
 Una tarde de lluvia entró un hombre de traje gris, de esos que
 parecen haber nacido ya con corbata. Dijo que quería un corte
-«formal, sin novedades», porque tenía una junta importante. Don
+“formal, sin novedades”, porque tenía una junta importante. Don
 Aurelio lo sentó, le puso la capa y miró el espejo. En el reflejo,
 el hombre tenía el cabello largo, revuelto, hasta los hombros, y una
 sonrisa que en su cara real no existía. Don Aurelio dudó. Una cosa
@@ -42,7 +42,7 @@ largo y su sonrisa, y don Aurelio sintió que lo miraba con reproche.
 A la mitad del corte, el hombre de verdad suspiró y dijo, sin que
 nadie se lo preguntara, que de joven había tocado la guitarra en una
 banda, que tenía el pelo hasta la cintura y que lo dejó todo para
-ser contador porque «había que ser serio». Don Aurelio no contestó.
+ser contador porque “había que ser serio”. Don Aurelio no contestó.
 Dejó las tijeras sobre el mostrador, acomodó el cabello del hombre
 con los dedos y apenas lo recortó por las puntas.
 

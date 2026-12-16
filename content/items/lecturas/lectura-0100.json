@@ -35,7 +35,7 @@
       ],
       "answer": 2,
       "explanations": [
-        "Es lo contrario de «en tropel».",
+        "Es lo contrario de “en tropel”.",
         "Es la manera opuesta.",
         "Correcto: se trata de una multitud que llega de golpe.",
         "El dinero se menciona aparte: billetes arrugados."
@@ -66,7 +66,7 @@
         "El narrador cree haber contado bien; el padre no lo corrige.",
         "Correcto: la lección es que la reputación vale más que dos pesos."
       ],
-      "solution": "La explicación aparece en su frase: «Dos pesos son poco; la reputación es mucho».",
+      "solution": "La explicación aparece en su frase: “Dos pesos son poco; la reputación es mucho”.",
       "hint": "Relee lo que le dice a su hijo cuando la señora sale."
     },
     {
@@ -80,10 +80,10 @@
       "b": 0.3,
       "stem": "¿Qué fragmento ofrece la mejor evidencia para la respuesta a la pregunta anterior?",
       "options": [
-        "Líneas 21–22: «Me quedé callado, humillado y agradecido a la vez»",
-        "Líneas 17–18: «Yo estaba seguro de haber contado bien»",
-        "Líneas 20–21: «Dos pesos son poco; la reputación es mucho»",
-        "Línea 15: «Mi primer día me dio una caja de cambio y una lección»"
+        "Líneas 21–22: “Me quedé callado, humillado y agradecido a la vez”",
+        "Líneas 17–18: “Yo estaba seguro de haber contado bien”",
+        "Líneas 20–21: “Dos pesos son poco; la reputación es mucho”",
+        "Línea 15: “Mi primer día me dio una caja de cambio y una lección”"
       ],
       "answer": 2,
       "explanations": [
@@ -105,7 +105,7 @@
         }
       ],
       "b": 0.5,
-      "stem": "En el cuarto párrafo, las cuentas tachadas «con un garabato apresurado, como el de quien perdona sin decirlo» sugieren que el padre",
+      "stem": "En el cuarto párrafo, las cuentas tachadas “con un garabato apresurado, como el de quien perdona sin decirlo” sugieren que el padre",
       "options": [
         "olvidaba cobrar por distracción.",
         "perdía el control de las cuentas.",
@@ -120,7 +120,7 @@
         "Correcto: el garabato apresurado sugiere un perdón discreto."
       ],
       "solution": "La comparación explica el gesto del padre: perdonar sin decirlo.",
-      "hint": "Atiende a la comparación con «como»."
+      "hint": "Atiende a la comparación con “como”."
     },
     {
       "qid": "q5",

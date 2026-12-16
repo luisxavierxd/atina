@@ -42,10 +42,10 @@ Cuando Saldaña supo que yo era el único fundidor del lugar, me encargó
 dirigir el descenso. Ninguno de sus soldados sabía aflojar el yugo de
 encino ni equilibrar cuatrocientos kilos de bronce sin destrozar la
 cornisa de cantera. Al entregarme el pliego de inventario, el oficial
-esbozó una sonrisa casi cordial. «Debería sentirse honrado,
-maestro», me dijo mientras palmeaba el cuello de su caballo.
-«El metal asciende de oficio: de llamar a los labriegos a misa pasa a
-decidir el rumbo de la república». Lo escuché sin replicar, observando
+esbozó una sonrisa casi cordial. “Debería sentirse honrado,
+maestro”, me dijo mientras palmeaba el cuello de su caballo.
+“El metal asciende de oficio: de llamar a los labriegos a misa pasa a
+decidir el rumbo de la república”. Lo escuché sin replicar, observando
 con qué soltura convertía treinta años de memoria compartida en simple
 materia disponible para el siguiente combate.
 

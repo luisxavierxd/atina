@@ -16,7 +16,7 @@ source:
   model: gemini-4-neon-high
   batch: 2026-12-12-bt6z
 ---
-La metáfora de «la nube» ha resultado tan eficaz que nos hace olvidar
+La metáfora de “la nube” ha resultado tan eficaz que nos hace olvidar
 su peso material. Lejos de flotar en un espacio etéreo, cada archivo
 respaldado y cada consulta digital dependen de enormes centros de
 datos que consumen electricidad continua y millones de litros de agua
