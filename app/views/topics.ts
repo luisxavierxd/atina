@@ -25,9 +25,9 @@ export function topicsView(root: HTMLElement, r: Route) {
             const vs = secOfSubscore(s.id);
             const skills = c.skills.filter((k) => k.subscore === s.id);
             return `<details class="tree__sub" data-sec="${vs}" ${openSub === s.id ? 'open' : ''}>
-              <summary>${bubble(d.subscoreLevel[s.id], vs)}<span>${esc(s.name)}<br><small class="muted" style="font-weight:400">${MASTERY_LABEL[d.subscoreLevel[s.id]]} · ${plural(skills.length, 'habilidad', 'habilidades')}</small></span><span class="chev">${ICON.chev}</span></summary>
+              <summary>${bubble(d.subscoreLevel[s.id], vs)}<span>${esc(s.name)}<br><small class="muted">${MASTERY_LABEL[d.subscoreLevel[s.id]]} · ${plural(skills.length, 'habilidad', 'habilidades')}</small></span><span class="chev" aria-hidden="true">${ICON.chev}</span></summary>
               <ul class="tree__skills">${skills
-                .map((k) => `<li><a class="skill-row" href="#/tema?h=${k.id}">${bubble(d.skillLevel[k.id], vs)}<span>${esc(k.name)}<small>${MASTERY_LABEL[d.skillLevel[k.id]]} · ${plural(d.student.skills[k.id].n, 'respuesta', 'respuestas')}</small></span><span class="go">${ICON.chev}</span></a></li>`)
+                .map((k) => `<li><a class="skill-row" href="#/tema?h=${k.id}">${bubble(d.skillLevel[k.id], vs)}<span>${esc(k.name)}<small>${MASTERY_LABEL[d.skillLevel[k.id]]} · ${plural(d.student.skills[k.id].n, 'respuesta', 'respuestas')}</small></span><span class="go">Practicar${ICON.chev}</span></a></li>`)
                 .join('')}</ul></details>`;
           })
           .join('')}</section>`;
