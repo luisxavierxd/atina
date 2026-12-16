@@ -326,3 +326,12 @@ details > summary.small { min-height: 44px; display: flex; align-items: center; 
 .privacy h2 { font-size: 1.1rem; margin: 18px 0 0; }
 .privacy ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
 .privacy p { margin: 0; }
+
+/* ===== Borrar todo (Ajustes) ===== */
+.danger-zone { margin-top: var(--space-2); padding: 14px; border: 1px solid color-mix(in srgb, var(--bad) 45%, transparent); border-radius: var(--radius-card); background: var(--bad-bg); }
+.danger-zone h3 { margin: 0; color: var(--bad); font-size: 1rem; }
+.danger-zone p { margin: 0; }
+.btn--danger { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 10px 16px; border-radius: var(--radius); border: 1.5px solid var(--bad); background: var(--bad); color: #fff; font-weight: 700; cursor: pointer; }
+.btn--danger:hover { filter: brightness(1.08); }
+.btn--danger svg { width: 18px; height: 18px; }
+:root[data-theme="dark"] .btn--danger { color: #1a0d0c; }

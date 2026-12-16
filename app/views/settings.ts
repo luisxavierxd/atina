@@ -3,7 +3,7 @@
 import { store } from '../store';
 import { exportJson, importJson, resetAll } from '../db';
 import { esc } from '../md';
-import { topbar } from '../ui';
+import { ICON, topbar } from '../ui';
 import { CONSENT_VERSION, deleteSent, sentPackets, telemetryConfigured } from '../telemetry';
 
 const setRootAttr = (key: string, attr: string, v: string | null) => {
@@ -55,7 +55,11 @@ export function settingsView(root: HTMLElement) {
       <div class="row"><button type="button" class="btn btn--ghost" data-export>Exportar progreso</button>
       <label class="btn btn--ghost">Importar progreso<input type="file" accept="application/json,.json" data-import hidden></label></div>
       <p class="small" data-msg role="status"></p>
-      <details><summary class="small">Borrar todo mi progreso…</summary><p class="small">Borra tu progreso y tus ajustes de este navegador. No se puede deshacer.</p><button type="button" class="btn btn--ghost" data-reset style="border-color:var(--bad);color:var(--bad)">Borrar todo mi progreso</button></details>
+      <div class="danger-zone stack">
+        <h3>Borrar todo</h3>
+        <p class="small">Borra tu progreso y tus ajustes de este navegador. Te pediremos confirmación; no se puede deshacer.</p>
+        <div><button type="button" class="btn btn--danger" data-reset>${ICON.trash}Borrar todo mi progreso</button></div>
+      </div>
     </section>
     <section class="panel stack">
       <h2 style="margin:0">IA en el navegador</h2>
