@@ -36,6 +36,8 @@ const bank = {
 
 mkdirSync(join(ROOT, 'public/content'), { recursive: true });
 writeFileSync(join(ROOT, 'public/content/bank.json'), JSON.stringify(bank));
+// Sin calibración todavía se publica una vacía: así el navegador no registra un 404 en cada visita.
 if (existsSync(join(ROOT, 'content/calibration.json'))) copyFileSync(join(ROOT, 'content/calibration.json'), join(ROOT, 'public/content/calibration.json'));
+else writeFileSync(join(ROOT, 'public/content/calibration.json'), JSON.stringify({ items: {} }));
 const byStatus = c.items.reduce<Record<string, number>>((a, it) => ((a[it.status] = (a[it.status] ?? 0) + 1), a), {});
 console.log(`✓ ${version} · ${items.length} reactivos en el banco (${[...statuses].join('+')}) · total por estado ${JSON.stringify(byStatus)}`);
