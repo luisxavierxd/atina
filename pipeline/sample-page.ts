@@ -1,11 +1,14 @@
 // Muestra humana de todos los lotes listos en una sola página para revisar en el navegador.
 //   vite-node pipeline/sample-page.ts -- [--n 20] [--batch <lote>] [--reuse]
 // --reuse vuelve a dibujar la misma muestra (p. ej. tras corregir contenido) sin perder las marcas.
+// Selección: --select secciones.json ([{"title":"…","ids":["lectura-0004",…]}]) --out nombre.html [--before <commit>]
+// dibuja sólo esos reactivos (sin publicar nada) y, con --before, muestra el enunciado anterior si cambió.
 // Guarda .muestras/<lote>.json (lo que usa publish.ts) y .muestras/revision.html. En la página se marcan los
 // reactivos con error (se recuerda en el navegador) y al final arma los comandos de publish por lote.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { md, esc } from '../app/md';
 import { passageHtml } from '../app/components/passage';
 import type { PassageData, SegmentData } from '../app/content';
@@ -16,6 +19,9 @@ const arg = (k: string, d?: string) => (argv.includes(`--${k}`) ? argv[argv.inde
 const N = Number(arg('n', '20'));
 const only = arg('batch');
 const reuse = argv.includes('--reuse');
+const select = arg('select');
+const before = arg('before');
+const outName = arg('out', select ? 'seleccion.html' : 'revision.html')!;
 
 type Json = Record<string, any>;
 const all: Json[] = [];
@@ -43,7 +49,11 @@ for (const it of all.filter(ready)) {
 }
 const SAMPLES = join(ROOT, '.muestras');
 mkdirSync(SAMPLES, { recursive: true });
-const batches = [...byBatch].sort(([a], [b]) => a.localeCompare(b)).map(([batch, pool]) => {
+const sections: { title: string; ids: string[] }[] | null = select ? JSON.parse(readFileSync(select, 'utf8')) : null;
+const byId = new Map(all.map((it) => [it.id, it]));
+const batches = sections
+  ? sections.map((sec) => ({ batch: sec.title, pool: sec.ids.length, pick: sec.ids.map((id) => byId.get(id)).filter((x): x is Json => !!x) }))
+  : [...byBatch].sort(([a], [b]) => a.localeCompare(b)).map(([batch, pool]) => {
   const saved = join(SAMPLES, `${batch}.json`);
   if (reuse && existsSync(saved)) {
     const ids: string[] = JSON.parse(readFileSync(saved, 'utf8'));
@@ -54,9 +64,23 @@ const batches = [...byBatch].sort(([a], [b]) => a.localeCompare(b)).map(([batch,
   return { batch, pool: pool.length, pick };
 });
 
+/** Enunciados en el commit --before, para mostrar qué cambió. */
+const oldStem = (it: Json, q: Json): string | undefined => {
+  if (!before) return;
+  try {
+    const dir = it.passageId ? 'lecturas' : it.segmentId ? 'segmentos' : it.skills[0].id;
+    const old = JSON.parse(execFileSync('git', ['show', `${before}:content/items/${dir}/${it.id}.json`], { cwd: ROOT, encoding: 'utf8' }));
+    const prev = (old.questions ?? [old]).find((x: Json) => (x.qid ?? '') === (q.qid ?? ''));
+    return prev && prev.stem !== q.stem ? prev.stem : undefined;
+  } catch {
+    return;
+  }
+};
+
 const L = 'ABCD';
-const question = (q: Json) => `
+const question = (q: Json, it: Json) => `
   <div class="q">${q.qid ? `<p class="qid">${esc(q.qid)}${q.refs?.length ? ` · líneas ${esc(q.refs.join(', '))}` : ''}</p>` : ''}
+    ${((o) => (o ? `<div class="before"><b>Antes:</b> ${md(o, { inline: true })}</div>` : ''))(oldStem(it, q))}
     <div class="stem">${md(q.stem)}</div>
     ${
       q.options
@@ -79,14 +103,14 @@ const card = (it: Json, batch: string) => `
   <article class="item" data-id="${esc(it.id)}" data-batch="${esc(batch)}">
     <header><h3>${esc(it.id)}</h3><span class="muted">${esc(it.skills.map((s: Json) => skillName[s.id] ?? s.id).join(', '))} · b ${it.b} · ${esc(it.source.model)} → ${esc(it.source.reviewer)}</span></header>
     ${source(it)}
-    ${(it.questions ?? [it]).map(question).join('')}
+    ${(it.questions ?? [it]).map((q: Json) => question(q, it)).join('')}
     ${it.source.notes ? `<details><summary>Notas del revisor</summary><p class="muted">${esc(it.source.notes)}</p></details>` : ''}
     <label class="mark"><input type="checkbox"> Tiene un error</label>
     <textarea class="note" rows="2" placeholder="Qué está mal (opcional)"></textarea>
   </article>`;
 
 // Al reusar, la página conserva su llave de almacenamiento para no perder las marcas.
-const PAGE = join(SAMPLES, 'revision.html');
+const PAGE = join(SAMPLES, outName);
 const prevKey = reuse && existsSync(PAGE) ? /const KEY='([^']+)'/.exec(readFileSync(PAGE, 'utf8'))?.[1] : undefined;
 const storeKey = prevKey ?? `muestra:${new Date().toISOString()}`;
 const total = batches.reduce((s, b) => s + b.pick.length, 0);
@@ -113,20 +137,20 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--muted)}.src summary{font
 .bar{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;z-index:2;font-size:.9rem}
 pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:.85rem}
 button{font:inherit;padding:10px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;min-height:44px}
-.verdict-bad{color:var(--bad);font-weight:700}.verdict-ok{color:var(--ok);font-weight:700}
+.before{font-size:.85rem;color:var(--muted);border-left:3px solid var(--line);padding:2px 8px;margin:4px 0}.verdict-bad{color:var(--bad);font-weight:700}.verdict-ok{color:var(--ok);font-weight:700}
 </style></head><body><main>
-<h1>Muestra humana</h1>
-<p>${total} reactivos de ${batches.length} lotes (hasta ${N} por lote). La clave está en verde. Marca los que tengan cualquier error: clave equivocada, más de una respuesta defendible, distractor ambiguo, explicación o solución incorrecta, redacción confusa. Las marcas se guardan en este navegador. Un lote se publica si sus errores no pasan del 10 %.</p>
+<h1>${sections ? 'Revisión de cambios' : 'Muestra humana'}</h1>
+<p>${sections ? `${total} reactivos. Donde el enunciado cambió, arriba aparece el anterior.` : `${total} reactivos de ${batches.length} lotes (hasta ${N} por lote).`} La clave está en verde. Marca los que tengan cualquier error: clave equivocada, más de una respuesta defendible, distractor ambiguo, explicación o solución incorrecta, redacción confusa. Las marcas se guardan en este navegador. Un lote se publica si sus errores no pasan del 10 %.</p>
 <div class="bar" id="bar"></div>
-${batches.map((b) => `<h2 id="${esc(b.batch)}">Lote ${esc(b.batch)} · ${b.pick.length} de ${b.pool}</h2>${b.pick.map((it) => card(it, b.batch)).join('')}`).join('')}
+${batches.map((b) => `<h2 id="${esc(b.batch)}">${sections ? esc(b.batch) : `Lote ${esc(b.batch)}`} · ${b.pick.length}${sections ? '' : ` de ${b.pool}`}</h2>${b.pick.map((it) => card(it, b.batch)).join('')}`).join('')}
 <h2>Resultado</h2>
 <div id="verdicts"></div>
-<p>Comandos para publicar (cópialos y córrelos, o pégamelos):</p>
+<p>${sections ? 'Lo que marcaste (pégamelo):' : 'Comandos para publicar (cópialos y córrelos, o pégamelos):'}</p>
 <pre id="cmds"></pre><button type="button" id="copy">Copiar</button>
 </main>
 <script>
 const KEY='${storeKey}';
-const sizes=${JSON.stringify(Object.fromEntries(batches.map((b) => [b.batch, b.pick.length])))};
+const sizes=${JSON.stringify(sections ? {} : Object.fromEntries(batches.map((b) => [b.batch, b.pick.length])))};
 let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
 const items=[...document.querySelectorAll('.item')];
@@ -140,7 +164,8 @@ function update(){
     if(ok)c.push('npx vite-node pipeline/publish.ts -- publish --batch '+b+(r.length?' --reject '+r.join(','):''));}
   document.getElementById('verdicts').innerHTML=v.join('');
   const notes=items.filter(el=>st[el.dataset.id]?.bad&&st[el.dataset.id]?.note).map(el=>'# '+el.dataset.id+': '+st[el.dataset.id].note);
-  document.getElementById('cmds').textContent=[...c,...notes].join('\\n');
+  const sel=Object.keys(sizes).length?[]:['# con error: '+(Object.values(bad).flat().join(', ')||'ninguno')];
+  document.getElementById('cmds').textContent=[...sel,...c,...notes].join('\\n');
 }
 for(const el of items){const id=el.dataset.id,cb=el.querySelector('input'),ta=el.querySelector('textarea');const s=st[id]||{};cb.checked=!!s.bad;ta.value=s.note||'';
   cb.addEventListener('change',()=>{st[id]={...st[id],bad:cb.checked};save();update()});
@@ -149,5 +174,5 @@ document.getElementById('copy').addEventListener('click',()=>navigator.clipboard
 update();
 </script></body></html>`;
 writeFileSync(PAGE, html);
-console.log(`muestra: ${total} reactivos de ${batches.length} lotes → .muestras/revision.html`);
+console.log(`${sections ? 'selección' : 'muestra'}: ${total} reactivos de ${batches.length} grupos → .muestras/${outName}`);
 for (const b of batches) console.log(`  ${b.batch}: ${b.pick.length} de ${b.pool}`);
