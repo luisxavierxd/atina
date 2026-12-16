@@ -42,6 +42,7 @@ export interface ScoreLine { center: number; slope: number }
 export interface ExamProfile {
   id: string;
   name: string;
+  short?: string;
   lang: string;
   sections: SectionProfile[];
   subscoreScale: [number, number];

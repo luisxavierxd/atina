@@ -112,6 +112,8 @@ export const examProfile = z
   .object({
     id: z.string(),
     name: z.string(),
+    /** Nombre corto para la barra superior. */
+    short: z.string().optional(),
     lang: z.string(),
     sections: z.array(
       z

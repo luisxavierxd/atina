@@ -1,6 +1,7 @@
 {
   "id": "paa-tec",
   "name": "PAA · Tec de Monterrey",
+  "short": "PAA Tec",
   "lang": "es",
   "sections": [
     { "id": "lr", "name": "Lectura y Redacción", "items": 70, "minutes": 75, "scale": [200, 800],

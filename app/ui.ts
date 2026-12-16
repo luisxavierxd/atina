@@ -92,7 +92,7 @@ document.addEventListener('click', (e) => {
 /** `focus`: práctica y simulacro en curso, sin racha en la barra para no distraer. */
 export function topbar(opts: { back?: string; title?: string; focus?: boolean } = {}) {
   return `<header class="topbar"><div class="topbar__in">
-    ${opts.back ? `<a class="back" href="${opts.back}">${ICON.back}<span>${esc(opts.title ?? 'Volver')}</span></a><span style="margin-right:auto"></span>` : `<a class="topbar__brand" href="#/">${ICON.logo}<span>${esc(APP.name)}<small>${esc(store.content.profile.name)} · no oficial</small></span></a>`}
+    ${opts.back ? `<a class="back" href="${opts.back}">${ICON.back}<span>${esc(opts.title ?? 'Volver')}</span></a><span style="margin-right:auto"></span>` : `<a class="topbar__brand" href="#/">${ICON.logo}<span>${esc(APP.name)}<small>${esc(store.content.profile.short ?? store.content.profile.name)} · no oficial</small></span></a>`}
     ${opts.focus ? '' : streakChip()}
     <a class="icon-btn" href="#/ajustes" aria-label="Ajustes">${ICON.gear}</a>
   </div></header>`;
